@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_rock",
-  "checkedAt": "2026-12-07T17:01:30.088Z",
+  "checkedAt": "2026-12-18T03:15:36.929Z",
   "records": [
     {
       "row": {
@@ -609,6 +609,1434 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-07T17:01:30.088Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Foreigner",
+        "song": "Juke Box Hero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/ce/2a/51ce2ad0-18fc-8237-e9b2-adece60a11ad/mzaf_2198712801714750615.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/ba/5c/1bba5c8d-ba79-9b11-3406-0bbddc5bcb97/603497979752.jpg/600x600bb.jpg",
+        "release_date": "1981-06-29",
+        "duration_sec": "260",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/juke-box-hero/285143156?i=285143165",
+        "recording_id": "apple_music:285143165",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Foreigner",
+        "song": "Juke Box Hero",
+        "recordingUrl": "https://music.apple.com/us/album/juke-box-hero/285143156?i=285143165",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:285143165",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/ce/2a/51ce2ad0-18fc-8237-e9b2-adece60a11ad/mzaf_2198712801714750615.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "285143165",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:12.265Z",
+        "appleArtistId": "564219",
+        "appleCollectionId": "285143156",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/juke-box-hero/285143165",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "483ab762a9232315559b02f0b03c6816f6c2cd93780fd572159402a35f9e7c80",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "3efcbd23b84beeff9f7e6096a0b2badf6ff6c1e76814e3aa876401deeeb17a91",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/ba/5c/1bba5c8d-ba79-9b11-3406-0bbddc5bcb97/603497979752.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.197136274336774
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Poison",
+        "song": "Talk Dirty to Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/29/a9/d429a9bf-c3d3-5d23-fb57-243941ae7ffe/mzaf_1917321353693600767.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/b7/41/4cb741b3-c2a7-b635-ca9e-fe70967ad973/13UABIM53934.rgb.jpg/600x600bb.jpg",
+        "release_date": "1986-05-23",
+        "duration_sec": "224",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/talk-dirty-to-me/716014118?i=716014690",
+        "recording_id": "apple_music:716014690",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Poison",
+        "song": "Talk Dirty to Me",
+        "recordingUrl": "https://music.apple.com/us/album/talk-dirty-to-me/716014118?i=716014690",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:716014690",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/29/a9/d429a9bf-c3d3-5d23-fb57-243941ae7ffe/mzaf_1917321353693600767.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "716014690",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:11.997Z",
+        "appleArtistId": "490189",
+        "appleCollectionId": "716014118",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/talk-dirty-to-me/716014690",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d9bc752f44cdf9f24a74bf649e6d1cf7bc2425687c113e163f16ae17d6f9327f",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c927e7fb5f1df22f0587c66948abb85b99ec6fe075ceb1a4787ee5753402f37e",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/b7/41/4cb741b3-c2a7-b635-ca9e-fe70967ad973/13UABIM53934.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.149466894326134
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "W.A.S.P.",
+        "song": "I Wanna Be Somebody",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/62/55/67625532-8a51-2de2-3d7e-7c90eae36825/mzaf_2154413151425784117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/88/c8/0888c861-916d-4dc2-7aca-9f4e6086b0ca/mzi.jgmgaatl.tif/600x600bb.jpg",
+        "release_date": "1984-08-17",
+        "duration_sec": "224",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/i-wanna-be-somebody/210337187?i=210337232",
+        "recording_id": "apple_music:210337232",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "W.A.S.P.",
+        "song": "I Wanna Be Somebody",
+        "recordingUrl": "https://music.apple.com/us/album/i-wanna-be-somebody/210337187?i=210337232",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:210337232",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/62/55/67625532-8a51-2de2-3d7e-7c90eae36825/mzaf_2154413151425784117.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "210337232",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:12.679Z",
+        "appleArtistId": "3202725",
+        "appleCollectionId": "210337187",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/i-wanna-be-somebody/210337232",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "2f9c9554c58b2a9d96ea98614676e474437133668752c782d4d5399f0ea092ad",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e564579cd02916ca80beee6b413d7283f654c6250de6b96fe9efb4ba58a114cf",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/88/c8/0888c861-916d-4dc2-7aca-9f4e6086b0ca/mzi.jgmgaatl.tif/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.157250075655816
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Rush",
+        "song": "Tom Sawyer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/3b/ce/5f3bce5d-8684-1d69-18df-815402bafc48/mzaf_9405729546932806844.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9e/84/e9/9e84e984-e923-de7d-16e5-982b2cdd1d98/21UMGIM68387.rgb.jpg/600x600bb.jpg",
+        "release_date": "1980-01-01",
+        "duration_sec": "277",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/tom-sawyer/1608979166?i=1608979168",
+        "recording_id": "apple_music:1608979168",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Rush",
+        "song": "Tom Sawyer",
+        "recordingUrl": "https://music.apple.com/us/album/tom-sawyer/1608979166?i=1608979168",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1608979168",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/3b/ce/5f3bce5d-8684-1d69-18df-815402bafc48/mzaf_9405729546932806844.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1608979168",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:12.096Z",
+        "appleArtistId": "50526",
+        "appleCollectionId": "1608979166",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 34,
+          "url": "https://music.apple.com/us/song/tom-sawyer/1608979168",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "22380ecd17782219cdcc37d50186e54c6a5df9201f386a7401983fe53e5d630f",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c1d42bbcf2f0912c40763c3bc661adec459e8b1969f014ad30c11e3d89ea3337",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9e/84/e9/9e84e984-e923-de7d-16e5-982b2cdd1d98/21UMGIM68387.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.167375707656427
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Billy Squier",
+        "song": "Everybody Wants You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/66/ea/fa66ea07-454c-768b-1a54-bf2f5d292100/mzaf_15806625207372613374.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/78/d1/2478d192-1e30-bf24-17f4-87817f0d232f/00602537814404.rgb.jpg/600x600bb.jpg",
+        "release_date": "1982-07-23",
+        "duration_sec": "231",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/everybody-wants-you/1443157440?i=1443157443",
+        "recording_id": "apple_music:1443157443",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Billy Squier",
+        "song": "Everybody Wants You",
+        "recordingUrl": "https://music.apple.com/us/album/everybody-wants-you/1443157440?i=1443157443",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1443157443",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/66/ea/fa66ea07-454c-768b-1a54-bf2f5d292100/mzaf_15806625207372613374.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443157443",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:12.138Z",
+        "appleArtistId": "489167",
+        "appleCollectionId": "1443157440",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/everybody-wants-you/1443157443",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d692548c0e8aa1b6a776aecba77340ade4f46cf3466c05ebee565158eacc2c6d",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "abe8f29affc07e99b401ba8daa2e8aeb78fe5097f2f1285c6ed0bcd23ac6d592",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/78/d1/2478d192-1e30-bf24-17f4-87817f0d232f/00602537814404.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.185588671668374
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Dokken",
+        "song": "Into the Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/5b/06/1c5b06db-d38d-f925-1560-6745378bfec4/mzaf_13742223393617455904.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/98/8e/a4988e34-08d6-47fb-ef02-696362d0198f/0603497879885.jpg/600x600bb.jpg",
+        "release_date": "1984-09-14",
+        "duration_sec": "267",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/into-the-fire/1727790306?i=1727790446",
+        "recording_id": "apple_music:1727790446",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Dokken",
+        "song": "Into the Fire",
+        "recordingUrl": "https://music.apple.com/us/album/into-the-fire/1727790306?i=1727790446",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1727790446",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/5b/06/1c5b06db-d38d-f925-1560-6745378bfec4/mzaf_13742223393617455904.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1727790446",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:14.215Z",
+        "appleArtistId": "578830",
+        "appleCollectionId": "1727790306",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/into-the-fire/1727790446",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5421c76facccb51493f72d538553a5f142a2262a433f6c3bef0ccd8f2ea12fb1",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d3b5d6caa6381825941913db47f3041f2c38f5a5ce25e8fed766c7cf1a959a3a",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/98/8e/a4988e34-08d6-47fb-ef02-696362d0198f/0603497879885.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.199506918997929
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Cinderella",
+        "song": "Nobody's Fool",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/3d/1b/5a3d1bce-4a33-7ab7-f434-e363cb374ee7/mzaf_8946677798103146399.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d6/4f/06/d64f0679-5830-4558-1f1a-028af4446fad/06UMGIM07343.rgb.jpg/600x600bb.jpg",
+        "release_date": "1986-11-21",
+        "duration_sec": "287",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/nobodys-fool/1440494441?i=1440494451",
+        "recording_id": "apple_music:1440494451",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Cinderella",
+        "song": "Nobody's Fool",
+        "recordingUrl": "https://music.apple.com/us/album/nobodys-fool/1440494441?i=1440494451",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1440494451",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/3d/1b/5a3d1bce-4a33-7ab7-f434-e363cb374ee7/mzaf_8946677798103146399.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440494451",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:14.180Z",
+        "appleArtistId": "32317",
+        "appleCollectionId": "1440494441",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/nobodys-fool/1440494451",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ca6d1d816d2606b5545c6d3794677765473b602d07e217e37018a492d8a56076",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7e12f25bb778fbe380de0e94c7f890b9b022ab89fb2e79d291d5319e50775bdb",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d6/4f/06/d64f0679-5830-4558-1f1a-028af4446fad/06UMGIM07343.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1998426633365136
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Survivor",
+        "song": "Eye of the Tiger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/fa/9e/fefa9edd-c023-4d1c-1012-08bfb0ec69e6/mzaf_4651653238471209843.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/02/8f/f9028f63-7a55-235e-f789-1e8946430fa2/614223201122.jpg/600x600bb.jpg",
+        "release_date": "1982-05-31",
+        "duration_sec": "244",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/eye-of-the-tiger/254685010?i=254685026",
+        "recording_id": "apple_music:254685026",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Survivor",
+        "song": "Eye of the Tiger",
+        "recordingUrl": "https://music.apple.com/us/album/eye-of-the-tiger/254685010?i=254685026",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:254685026",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/fa/9e/fefa9edd-c023-4d1c-1012-08bfb0ec69e6/mzaf_4651653238471209843.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "254685026",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:19.532Z",
+        "appleArtistId": "3713599",
+        "appleCollectionId": "254685010",
+        "metadataSha256": "cf27bbceacfee5eba9356e6bd725bc8f458a33bbc2485a9347654541b42080cc",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/eye-of-the-tiger/254685026",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b5351492a7cf184454b3ec771a66bc4643f31e759775004ae0d94a24e3f65136",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "0313ffabc77e2e801bb6100b65e81ff949283bd3713eb13e92b26d484b38cf8e",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/02/8f/f9028f63-7a55-235e-f789-1e8946430fa2/614223201122.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1378484053441893
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "White Lion",
+        "song": "Wait",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/f5/2d/21f52dfd-9b19-62b8-a62e-b97020523557/mzaf_11362860472404575703.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/60/3b/b4603b08-3c91-cba6-7feb-e8aad941da05/603497879892.jpg/600x600bb.jpg",
+        "release_date": "1987-06-21",
+        "duration_sec": "241",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/wait/1092722093?i=1092722103",
+        "recording_id": "apple_music:1092722103",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "White Lion",
+        "song": "Wait",
+        "recordingUrl": "https://music.apple.com/us/album/wait/1092722093?i=1092722103",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1092722103",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/f5/2d/21f52dfd-9b19-62b8-a62e-b97020523557/mzaf_11362860472404575703.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1092722103",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:23.382Z",
+        "appleArtistId": "555580",
+        "appleCollectionId": "1092722093",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 68,
+          "url": "https://music.apple.com/us/song/wait/1092722103",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "f47ca3d6e95402e48ae604cbaaf13ed9d1c759b1ae3122b3e22b7d3fd0b710dc",
+          "durationSec": 30.000816,
+          "method": "afconvert",
+          "pcmBytes": 5296240
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7bd9583d72e2c7880e80fc19c9b8cc482a28b42542762e1568d08370c6c78db6",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/60/3b/b4603b08-3c91-cba6-7feb-e8aad941da05/603497879892.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.223405012000227
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "WarlocK",
+        "song": "All We Are",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/b4/be/c2b4bea5-8e94-8733-2c27-1b1742f638f3/mzaf_16852214515157508102.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/e5/38/32e538a2-6f2b-5349-7d36-600640e5bd29/00042283280427.rgb.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "200",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/all-we-are/1440658703?i=1440658704",
+        "recording_id": "apple_music:1440658704",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "WarlocK",
+        "song": "All We Are",
+        "recordingUrl": "https://music.apple.com/us/album/all-we-are/1440658703?i=1440658704",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1440658704",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/b4/be/c2b4bea5-8e94-8733-2c27-1b1742f638f3/mzaf_16852214515157508102.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440658704",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:23.526Z",
+        "appleArtistId": "1486367759",
+        "appleCollectionId": "1440658703",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 73,
+          "url": "https://music.apple.com/us/song/all-we-are/1440658704",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "7b45a2e94f09230f39cd674bcfc0cc675af152f83b1994374d8cb2e3ca8b7920",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "61048a265f72c0018369913e7ae4e971be5624d4187c5fe3415d1107601c7200",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/e5/38/32e538a2-6f2b-5349-7d36-600640e5bd29/00042283280427.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.190779195333318
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Thin Lizzy",
+        "song": "Chinatown",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/88/3f/94883f07-89c3-a2d5-f1f0-bf13ff901025/mzaf_9102523885083687790.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/48/99/5e/48995e17-3c04-5ec1-db36-199e53aa2b8b/603497088867.jpg/600x600bb.jpg",
+        "release_date": "1980-01-01",
+        "duration_sec": "283",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/chinatown/78981104?i=78981039",
+        "recording_id": "apple_music:78981039",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Thin Lizzy",
+        "song": "Chinatown",
+        "recordingUrl": "https://music.apple.com/us/album/chinatown/78981104?i=78981039",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:78981039",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/88/3f/94883f07-89c3-a2d5-f1f0-bf13ff901025/mzaf_9102523885083687790.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "78981039",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:30.451Z",
+        "appleArtistId": "79217",
+        "appleCollectionId": "78981104",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 75,
+          "url": "https://music.apple.com/us/song/chinatown/78981039",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d3eff6ed193b02f2d45d7769e6a8cfb53d829a68fa5003eb20b604f97210fb23",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "710f7be166eb0b2f122906a51a5b95e59ad704ef7e5dfe73f90a7df2e4bc1fef",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/48/99/5e/48995e17-3c04-5ec1-db36-199e53aa2b8b/603497088867.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.179022855664524
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Rose Tattoo",
+        "song": "Scarred for Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/86/23/d486232b-c8e1-f391-e420-ba27379a2138/mzaf_14339902124651694940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/b4/da/9cb4da66-44a1-2338-93d7-c4182dd8f9a0/0859381102045.jpg/600x600bb.jpg",
+        "release_date": "1982-10-01",
+        "duration_sec": "230",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/scarred-for-life/1450925938?i=1450925939",
+        "recording_id": "apple_music:1450925939",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Rose Tattoo",
+        "song": "Scarred for Life",
+        "recordingUrl": "https://music.apple.com/us/album/scarred-for-life/1450925938?i=1450925939",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1450925939",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/86/23/d486232b-c8e1-f391-e420-ba27379a2138/mzaf_14339902124651694940.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1450925939",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:30.274Z",
+        "appleArtistId": "59974464",
+        "appleCollectionId": "1450925938",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 76,
+          "url": "https://music.apple.com/us/song/scarred-for-life/1450925939",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ea68861ddfe3d393aafc2d7fb08aaf2e9bc98ae5794808252bd680f8c223b57f",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "76debdda6753399360e14538cdc459830c96a40e134a3a81a5815fa101dd1597",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/b4/da/9cb4da66-44a1-2338-93d7-c4182dd8f9a0/0859381102045.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1847972996607243
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Blue Öyster Cult",
+        "song": "Burnin' for You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/b5/86/42b58695-b33d-e8a9-cc6c-35237670d30e/mzaf_6515275323920880559.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/f4/3a/6f/f43a6ffc-03b8-e3d2-14aa-669357648ada/dj.pgfjvbob.jpg/600x600bb.jpg",
+        "release_date": "1981-07-01",
+        "duration_sec": "271",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/burnin-for-you/185865113?i=185865186",
+        "recording_id": "apple_music:185865186",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Blue Öyster Cult",
+        "song": "Burnin' for You",
+        "recordingUrl": "https://music.apple.com/us/album/burnin-for-you/185865113?i=185865186",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:185865186",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/b5/86/42b58695-b33d-e8a9-cc6c-35237670d30e/mzaf_6515275323920880559.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "185865186",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:30.376Z",
+        "appleArtistId": "472017",
+        "appleCollectionId": "185865113",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 82,
+          "url": "https://music.apple.com/us/song/burnin-for-you/185865186",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d6217170dc9066f2d3c74ef081e7029c63fc02cdb6585043be3f94b711bba2ac",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "37386133a58b2382b7e5ec0ef0e004f21999753600a0303a322e349187e80341",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/f4/3a/6f/f43a6ffc-03b8-e3d2-14aa-669357648ada/dj.pgfjvbob.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1770914326708013
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Sammy Hagar",
+        "song": "I Can't Drive 55",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/7f/5e/747f5ebf-92c4-cd74-ee87-cb2e89ad954d/mzaf_10670636965783876106.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b7/77/e2/b777e25f-6799-15b8-a357-62b42c7d8b05/00720642404324.rgb.jpg/600x600bb.jpg",
+        "release_date": "1984-07-23",
+        "duration_sec": "254",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/i-cant-drive-55/1443929429?i=1443929689",
+        "recording_id": "apple_music:1443929689",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Sammy Hagar",
+        "song": "I Can't Drive 55",
+        "recordingUrl": "https://music.apple.com/us/album/i-cant-drive-55/1443929429?i=1443929689",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1443929689",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/7f/5e/747f5ebf-92c4-cd74-ee87-cb2e89ad954d/mzaf_10670636965783876106.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443929689",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:24.141Z",
+        "appleArtistId": "256787",
+        "appleCollectionId": "1443929429",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 84,
+          "url": "https://music.apple.com/us/song/i-cant-drive-55/1443929689",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "e578e75a56100e71d3eb8b79a92999ba42c3759b041d21507cff36a0e03f1b15",
+          "durationSec": 30.009887,
+          "method": "afconvert",
+          "pcmBytes": 5297840
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "742cbb2090dcbd18c1059de778ba0ac56c28ef48e59f9d01cd20d115a0ccc9d1",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b7/77/e2/b777e25f-6799-15b8-a357-62b42c7d8b05/00720642404324.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.144903990668364
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Y&T",
+        "song": "Mean Streak",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/26/62/242662af-f132-6524-1c44-25162aa655c3/mzaf_14801187719808380901.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f4/34/05/f43405ea-7bb4-7d3a-7213-17f3e207d624/00602498885932.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-09-01",
+        "duration_sec": "246",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/mean-streak/1443752928?i=1443753011",
+        "recording_id": "apple_music:1443753011",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Y&T",
+        "song": "Mean Streak",
+        "recordingUrl": "https://music.apple.com/us/album/mean-streak/1443752928?i=1443753011",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1443753011",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/26/62/242662af-f132-6524-1c44-25162aa655c3/mzaf_14801187719808380901.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443753011",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:24.094Z",
+        "appleArtistId": "113637",
+        "appleCollectionId": "1443752928",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 86,
+          "url": "https://music.apple.com/us/song/mean-streak/1443753011",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "f68b18e5a3b862086abc5572e26456ec3571cc27e1c8c2d4db1042f6c28c1242",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b1e59534c7bb4502784a43d3468f33b26a68cbf731720c7e832e9e8630b3df6a",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f4/34/05/f43405ea-7bb4-7d3a-7213-17f3e207d624/00602498885932.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1289333573332425
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Jane's Addiction",
+        "song": "Mountain Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c7/b6/6dc7b6e0-e885-d4ee-97cc-07b6dbb7bb0d/mzaf_9444490103023254445.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/01/10/3e/01103e60-0892-8fe2-3789-31ba2637237d/603497887576.jpg/600x600bb.jpg",
+        "release_date": "1988-08-23",
+        "duration_sec": "243",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/mountain-song/1018518208?i=1018519025",
+        "recording_id": "apple_music:1018519025",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Jane's Addiction",
+        "song": "Mountain Song",
+        "recordingUrl": "https://music.apple.com/us/album/mountain-song/1018518208?i=1018519025",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1018519025",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c7/b6/6dc7b6e0-e885-d4ee-97cc-07b6dbb7bb0d/mzaf_9444490103023254445.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1018519025",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:36.198Z",
+        "appleArtistId": "175958",
+        "appleCollectionId": "1018518208",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 88,
+          "url": "https://music.apple.com/us/song/mountain-song/1018519025",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "48f29467ba163a508ad8f67b72f59d8e0ab43960b9f1d3fb7d06a56af97ab8e4",
+          "durationSec": 30.008707,
+          "method": "afconvert",
+          "pcmBytes": 5297632
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4015464134efca2b55218eca9bdcb85c1fb1e10540468d7242609dd668849d19",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/01/10/3e/01103e60-0892-8fe2-3789-31ba2637237d/603497887576.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.164852432335562
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Living Colour",
+        "song": "Cult of Personality (2023 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/ce/64/5bce6431-59d6-6fb6-822e-08227b168fe9/mzaf_2896090260688592781.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/db/b4/e5dbb437-e4a0-ee47-d08c-58adf1379192/5099746075828.jpg/600x600bb.jpg",
+        "release_date": "1988-05-03",
+        "duration_sec": "295",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/cult-of-personality-2023-remaster/273290580?i=273290630",
+        "recording_id": "apple_music:273290630",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Living Colour",
+        "song": "Cult of Personality (2023 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/cult-of-personality-2023-remaster/273290580?i=273290630",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:273290630",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/ce/64/5bce6431-59d6-6fb6-822e-08227b168fe9/mzaf_2896090260688592781.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "273290630",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:36.050Z",
+        "appleArtistId": "517236",
+        "appleCollectionId": "273290580",
+        "metadataSha256": "7eaace80ad9d7b9ce1395a3c44f809ac74534101b03ec054486051acf9d217d2",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 89,
+          "url": "https://music.apple.com/us/song/cult-of-personality-2023-remaster/273290630",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "fac4fb9169106edd651e45ed18a2d1f7cc948951218925271a3c38977f99699a",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "63e5a42a0a79439a8676f8535eb9e2c1a56564d51eea9b636324dd34ad3380fe",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/db/b4/e5dbb437-e4a0-ee47-d08c-58adf1379192/5099746075828.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.176679751340371
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "David Lee Roth",
+        "song": "Yankee Rose",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/76/64/4b7664b1-be65-5448-a3d2-8164b248d743/mzaf_9704707523552084663.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ab/4c/ba/mzi.jfwaqywf.jpg/600x600bb.jpg",
+        "release_date": "1986-07-07",
+        "duration_sec": "235",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/yankee-rose/432798268?i=432798269",
+        "recording_id": "apple_music:432798269",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "David Lee Roth",
+        "song": "Yankee Rose",
+        "recordingUrl": "https://music.apple.com/us/album/yankee-rose/432798268?i=432798269",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:432798269",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/76/64/4b7664b1-be65-5448-a3d2-8164b248d743/mzaf_9704707523552084663.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "432798269",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:36.262Z",
+        "appleArtistId": "187035",
+        "appleCollectionId": "432798268",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 96,
+          "url": "https://music.apple.com/us/song/yankee-rose/432798269",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "34c8beb90100cc1c494fb750bf0814b1b0c61140e5503aae6436b58534c1341b",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "bfb408682cc24da10283c29d8a38c6d48dd26cd0acd5af0242adbeb1e21ce8c9",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ab/4c/ba/mzi.jfwaqywf.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1215068666646983
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "K.I.X",
+        "song": "Midnite Dynamite",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/09/6a/48096a05-e6b8-cc81-6925-57ec41281d3b/mzaf_7658749015522371068.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/7d/a5/557da5ee-5776-e4ea-cd6f-b781fd44577b/859786171912_cover.jpg/600x600bb.jpg",
+        "release_date": "1985-10-07",
+        "duration_sec": "232",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/midnite-dynamite/1739120891?i=1739121205",
+        "recording_id": "apple_music:1739121205",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "K.I.X",
+        "song": "Midnite Dynamite",
+        "recordingUrl": "https://music.apple.com/us/album/midnite-dynamite/1739120891?i=1739121205",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1739121205",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/09/6a/48096a05-e6b8-cc81-6925-57ec41281d3b/mzaf_7658749015522371068.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1739121205",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:35.883Z",
+        "appleArtistId": "555387",
+        "appleCollectionId": "1739120891",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 97,
+          "url": "https://music.apple.com/us/song/midnite-dynamite/1739121205",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5262af1772ebc8c54c58dd4263b6b2fa12de6a3ab6866e80a6df90a6ada4acab",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "773987489ceb23e8cfed4780652dca3596169f86a87d1f2cb6410e06fc9053ef",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/7d/a5/557da5ee-5776-e4ea-cd6f-b781fd44577b/859786171912_cover.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1861158579953455
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Deep Purple",
+        "song": "Perfect Strangers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/9e/9b/df9e9b56-1866-4b1a-d97a-5906f0d91b69/mzaf_10897569222308607238.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/2f/93/742f932b-551d-76da-2bd0-c7860b803812/18UMGIM31697.rgb.jpg/600x600bb.jpg",
+        "release_date": "1984-10-29",
+        "duration_sec": "328",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/perfect-strangers/1470533922?i=1470534347",
+        "recording_id": "apple_music:1470534347",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Deep Purple",
+        "song": "Perfect Strangers",
+        "recordingUrl": "https://music.apple.com/us/album/perfect-strangers/1470533922?i=1470534347",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1470534347",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/9e/9b/df9e9b56-1866-4b1a-d97a-5906f0d91b69/mzaf_10897569222308607238.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1470534347",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:36.236Z",
+        "appleArtistId": "135532",
+        "appleCollectionId": "1470533922",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 98,
+          "url": "https://music.apple.com/us/song/perfect-strangers/1470534347",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "93a2e1a8fe6f07d348d5fc44b6b1e9383384974d2e5e56c6685abec3df84b753",
+          "durationSec": 30.005624,
+          "method": "afconvert",
+          "pcmBytes": 5297088
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "347b2d701671531135be8abb0af07fa793845efd0a055ed888dc5c0ae2814316",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/2f/93/742f932b-551d-76da-2bd0-c7860b803812/18UMGIM31697.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.209163058993594
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "hard_rock",
+        "artist": "Triumph",
+        "song": "Lay It On The Line",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/3b/e2/543be2f9-0fa9-888f-5584-72036c61494a/mzaf_18091984443113931931.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/4d/0d/e84d0d12-55d8-b52c-9766-d76e74802d09/24CRGIM42829.rgb.jpg/600x600bb.jpg",
+        "release_date": "1976-01-01",
+        "duration_sec": "246",
+        "artist_genre": "hard_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "source_url": "https://music.apple.com/us/album/lay-it-on-the-line/1751197655?i=1751197659",
+        "recording_id": "apple_music:1751197659",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "hard_rock",
+        "artist": "Triumph",
+        "song": "Lay It On The Line",
+        "recordingUrl": "https://music.apple.com/us/album/lay-it-on-the-line/1751197655?i=1751197659",
+        "evidenceUrl": "https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228",
+        "recordingId": "apple_music:1751197659",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in ’80s Hard Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/3b/e2/543be2f9-0fa9-888f-5584-72036c61494a/mzaf_18091984443113931931.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1751197659",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:36.929Z",
+        "appleArtistId": "3560270",
+        "appleCollectionId": "1751197655",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "’80s Hard Rock Essentials",
+          "position": 99,
+          "url": "https://music.apple.com/us/song/lay-it-on-the-line/1751197659",
+          "sha256": "07bd7ca74ebfbdb6810c3f6f2c011185aec9d5c85bf0d085cb34bd360a414180",
+          "observedAt": "2026-12-18T03:09:12.505Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "81fc8c99e896e16326b572773346dd1310cf3c86e3f5aae4aa186fdbb7546168",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b36cad61d647cd8145b10eb45b415f6f60ee8ad12f9320486dfe8a02056fcd28",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/4d/0d/e84d0d12-55d8-b52c-9766-d76e74802d09/24CRGIM42829.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.209339645325689
+        }
       }
     }
   ],

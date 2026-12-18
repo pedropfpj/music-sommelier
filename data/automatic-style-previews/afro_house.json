@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "afro_house",
-  "checkedAt": "2026-12-17T20:09:56.289Z",
+  "checkedAt": "2026-12-18T03:29:47.046Z",
   "records": [
     {
       "row": {
@@ -1423,6 +1423,190 @@
           "extraPlayCalls": 0,
           "receiptSha256": "6561aa6fd0ca0198a870a80ae258d0ae4dd7a1910c8cbb9228bec864f589d222"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Around Pyramids",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/8d/32/3b8d3286-06cd-7047-b461-c401fa7aa33a/mzaf_8860666179006484237.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/d5/9ce1d580-6930-404e-f2fe-6f65e28468e3/859761910253.jpg/600x600bb.jpg",
+        "release_date": "2022-05-06",
+        "duration_sec": "512.016",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "source_url": "https://music.apple.com/gb/album/around-pyramids/1816442423?i=1816442435&uo=4",
+        "recording_id": "apple_music:1816442435",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Around Pyramids",
+        "recordingUrl": "https://music.apple.com/gb/album/around-pyramids/1816442423?i=1816442435&uo=4",
+        "recordingId": "apple_music:1816442435",
+        "provider": "apple_music",
+        "appleTrackId": "1816442435",
+        "releaseTitle": "Pyramids",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/8d/32/3b8d3286-06cd-7047-b461-c401fa7aa33a/mzaf_8860666179006484237.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "evidenceLabel": "Pyramids",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1816442423",
+        "appleArtistId": "1101774218",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/around-pyramids/1816442423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caiiro"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:45.560Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/8d/32/3b8d3286-06cd-7047-b461-c401fa7aa33a/mzaf_8860666179006484237.plus.aac.p.m4a",
+          "sha256": "c8b7197571d264c02b22c943fd1bbacd57452dcf5b9530d7bc38a796978a8810",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2036300c8316ae8c590622ebdcc568069bd441babfe6b8e802185b5ea740a42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2001133673348763,
+          "checkedAt": "2026-12-18T03:29:45.560Z",
+          "recordingId": "apple_music:1816442435",
+          "artist": "Caiiro",
+          "song": "Around Pyramids",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/8d/32/3b8d3286-06cd-7047-b461-c401fa7aa33a/mzaf_8860666179006484237.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2e61d3428527a4d312c2d84aa8551fd287b31f91bdae5e6babd6aa36533271b8"
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:1816442596",
+        "anchorArtistName": "Caiiro",
+        "anchorTrackName": "The Akan"
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Shake Shake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/65/d8/9a65d8ec-d707-fb56-8b24-fb71ea6abe6e/mzaf_14740397519342291062.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/d5/9ce1d580-6930-404e-f2fe-6f65e28468e3/859761910253.jpg/600x600bb.jpg",
+        "release_date": "2022-02-24",
+        "duration_sec": "384.337",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "source_url": "https://music.apple.com/gb/album/shake-shake/1816442423?i=1816442439&uo=4",
+        "recording_id": "apple_music:1816442439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Caiiro",
+        "song": "Shake Shake",
+        "recordingUrl": "https://music.apple.com/gb/album/shake-shake/1816442423?i=1816442439&uo=4",
+        "recordingId": "apple_music:1816442439",
+        "provider": "apple_music",
+        "appleTrackId": "1816442439",
+        "releaseTitle": "Pyramids",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/65/d8/9a65d8ec-d707-fb56-8b24-fb71ea6abe6e/mzaf_14740397519342291062.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-akan/1816442423?i=1816442596&uo=4",
+        "evidenceLabel": "Pyramids",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1816442423",
+        "appleArtistId": "1101774218",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/gb/album/shake-shake/1816442423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caiiro"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:47.046Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/65/d8/9a65d8ec-d707-fb56-8b24-fb71ea6abe6e/mzaf_14740397519342291062.plus.aac.p.m4a",
+          "sha256": "e736d4b9acad70277d8f355f4631e87b7c081eb32cdff60f91402f99652b9cda",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2036300c8316ae8c590622ebdcc568069bd441babfe6b8e802185b5ea740a42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150975054996125,
+          "checkedAt": "2026-12-18T03:29:47.046Z",
+          "recordingId": "apple_music:1816442439",
+          "artist": "Caiiro",
+          "song": "Shake Shake",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/65/d8/9a65d8ec-d707-fb56-8b24-fb71ea6abe6e/mzaf_14740397519342291062.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d227d350ce7f7447cca8df5dcd34e52578b718512bb749f3928c4f6be3770a6d"
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:1816442596",
+        "anchorArtistName": "Caiiro",
+        "anchorTrackName": "The Akan"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "big_room_house",
-  "checkedAt": "2026-12-18T01:13:10.274Z",
+  "checkedAt": "2026-12-18T03:25:00.811Z",
   "records": [
     {
       "row": {
@@ -638,6 +638,198 @@
         "metadataSha256": "0c635917249216fa49a37146a39db12fa758d2349501cb1c0a67491c34a414ce",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "BABY-T",
+        "song": "On My Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/70/40/9270400b-0766-9af1-a41d-cffdc9d5febd/mzaf_8222857745262701345.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/50/4c/8c504cbb-743e-2e21-0010-cc138d53b007/4538182606452_cov.jpg/600x600bb.jpg",
+        "release_date": "2016-01-08",
+        "duration_sec": "354.375",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/j-big-room-house-essentials/pl.0bc91cf5e62044a4b92b41d40dee519a",
+        "source_url": "https://music.apple.com/us/album/on-my-way/1451493110?i=1451493111&uo=4",
+        "recording_id": "apple_music:1451493111",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "BABY-T",
+        "song": "On My Way",
+        "recordingUrl": "https://music.apple.com/us/album/on-my-way/1451493110?i=1451493111&uo=4",
+        "recordingId": "apple_music:1451493111",
+        "provider": "apple_music",
+        "appleTrackId": "1451493111",
+        "releaseTitle": "On My Way - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/70/40/9270400b-0766-9af1-a41d-cffdc9d5febd/mzaf_8222857745262701345.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/j-big-room-house-essentials/pl.0bc91cf5e62044a4b92b41d40dee519a",
+        "evidenceLabel": "Apple Music · J-Big Room House Essentials · On My Way",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451493110",
+        "appleArtistId": "470170985",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/on-my-way/1451493110",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BABY-T"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:00.474Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/70/40/9270400b-0766-9af1-a41d-cffdc9d5febd/mzaf_8222857745262701345.plus.aac.p.m4a",
+          "sha256": "06b0f3af1e7bb17dfa77c90847fe461418e30cd6faa57c46344d069a58710bdf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89af367b0099a7f6e401a41b93bfa8ecfae6a59881e30560617fd96c66a750a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1685977550006976,
+          "checkedAt": "2026-12-18T03:25:00.474Z",
+          "recordingId": "apple_music:1451493111",
+          "artist": "BABY-T",
+          "song": "On My Way",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/92/70/40/9270400b-0766-9af1-a41d-cffdc9d5febd/mzaf_8222857745262701345.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "376dcf93bfe2c5b0954e29609da9415081c52bb82b979995d82e50158918cf18"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "J-Big Room House Essentials",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/on-my-way/1451493111",
+          "observedAt": "2026-12-18T03:19:05.192Z",
+          "sha256": "dc64730eff1608924744dd2bb7ab0d64a525c3cf8b21e201e456cb3a4302eac9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "DJ Yummy & KAN TAKAHIKO",
+        "song": "Godfest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/76/a6/6f76a66e-faa6-6c52-94c4-4dd9604b9ecc/mzaf_9457173304953989866.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/83/c0/fe/83c0feda-d319-3c62-e9e5-3276926c7233/GWA0000001205_DNZ003.jpg/600x600bb.jpg",
+        "release_date": "2013-04-24",
+        "duration_sec": "367.734",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/j-big-room-house-essentials/pl.0bc91cf5e62044a4b92b41d40dee519a",
+        "source_url": "https://music.apple.com/us/album/godfest/625080436?i=625080592&uo=4",
+        "recording_id": "apple_music:625080592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "DJ Yummy & KAN TAKAHIKO",
+        "song": "Godfest",
+        "recordingUrl": "https://music.apple.com/us/album/godfest/625080436?i=625080592&uo=4",
+        "recordingId": "apple_music:625080592",
+        "provider": "apple_music",
+        "appleTrackId": "625080592",
+        "releaseTitle": "Godfest - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/76/a6/6f76a66e-faa6-6c52-94c4-4dd9604b9ecc/mzaf_9457173304953989866.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/j-big-room-house-essentials/pl.0bc91cf5e62044a4b92b41d40dee519a",
+        "evidenceLabel": "Apple Music · J-Big Room House Essentials · Godfest",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "625080436",
+        "appleArtistId": "435297173",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/godfest/625080436",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Yummy & KAN TAKAHIKO"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:00.811Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/76/a6/6f76a66e-faa6-6c52-94c4-4dd9604b9ecc/mzaf_9457173304953989866.plus.aac.p.m4a",
+          "sha256": "9ae1307aa21f25180344a9a78a030d48594ff29426ab1d7748f1a7aadab1f577",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bef5f29ef55c571423aff507cc33f3bab6ab0588973b63c10acc82283dc1b8c6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1724730150037197,
+          "checkedAt": "2026-12-18T03:25:00.811Z",
+          "recordingId": "apple_music:625080592",
+          "artist": "DJ Yummy & KAN TAKAHIKO",
+          "song": "Godfest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/76/a6/6f76a66e-faa6-6c52-94c4-4dd9604b9ecc/mzaf_9457173304953989866.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cbba3a8462516506bd076c6d4ec223f1f8b3616850ce7a9992deaa5df7a78db"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "J-Big Room House Essentials",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/godfest/625080592",
+          "observedAt": "2026-12-18T03:19:05.192Z",
+          "sha256": "dc64730eff1608924744dd2bb7ab0d64a525c3cf8b21e201e456cb3a4302eac9"
+        }
       }
     }
   ],

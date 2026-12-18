@@ -821,12 +821,288 @@
           "approvedInputRecordSha256": "c442824c5516f6ed7402e909020141cbbc71177ff0179d8599b9329aa2ec4838"
         }
       }
+    },
+    {
+      "row": {
+        "style": "neurohop",
+        "artist": "Culprate",
+        "song": "Orange (Sunrise, Sunset)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/21/f0/0e21f042-e889-45db-12f0-2ebab2931ae9/mzaf_2643508189298821630.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/c7/5d/77/c75d77d8-9c1c-a352-aaa9-3fc5822c6adf/5054526967069_1.jpg/600x600bb.jpg",
+        "release_date": "2011-10-28",
+        "duration_sec": "546.18",
+        "artist_genre": "neurohop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/green-urban-rainforest/1255225264?i=1255225636&uo=4",
+        "source_url": "https://music.apple.com/us/album/orange-sunrise-sunset/1255225264?i=1255225267&uo=4",
+        "recording_id": "apple_music:1255225267",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurohop",
+        "artist": "Culprate",
+        "song": "Orange (Sunrise, Sunset)",
+        "recordingUrl": "https://music.apple.com/us/album/orange-sunrise-sunset/1255225264?i=1255225267&uo=4",
+        "recordingId": "apple_music:1255225267",
+        "provider": "apple_music",
+        "appleTrackId": "1255225267",
+        "releaseTitle": "Colours",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/21/f0/0e21f042-e889-45db-12f0-2ebab2931ae9/mzaf_2643508189298821630.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/green-urban-rainforest/1255225264?i=1255225636&uo=4",
+        "evidenceLabel": "Colours",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1255225264",
+        "appleArtistId": "379058129",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/orange-sunrise-sunset/1255225264",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Culprate"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:21.102Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/21/f0/0e21f042-e889-45db-12f0-2ebab2931ae9/mzaf_2643508189298821630.plus.aac.p.m4a",
+          "sha256": "1fbc91d2af719eb2351319b83e891ece571e2f83743a10deb4791c656a8cfe6d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d0f66a8bb5dae56ecddf55c087bcdbd7c98a054b172a72ab1b19e8069f846846",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1013343366626893,
+          "checkedAt": "2026-12-18T03:26:21.102Z",
+          "recordingId": "apple_music:1255225267",
+          "artist": "Culprate",
+          "song": "Orange (Sunrise, Sunset)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/21/f0/0e21f042-e889-45db-12f0-2ebab2931ae9/mzaf_2643508189298821630.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08039431b4fea8c4f6e6dd2234f647de89013e03cdfcc5816347fd751c5de938"
+        },
+        "metadataSha256": "0dfc41877fa60a0561766abc5656f32f8c54a4439e09be675c1abd0560e2db73",
+        "anchorRecordingId": "apple_music:1255225636",
+        "anchorArtistName": "Culprate",
+        "anchorTrackName": "Green (Urban Rainforest)"
+      }
+    },
+    {
+      "row": {
+        "style": "neurohop",
+        "artist": "KOAN Sound",
+        "song": "Embers From Chaos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b7/a9/04b7a9ea-6c47-f716-2e4b-d5e22e622451/mzaf_8006991636745819224.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/cf/2a/cbcf2a47-809f-f43a-94ac-e19c33a05fce/193436347488_LEDBYANCIENTLIGHTStudioKasperPlougmandAugustpx.jpg/600x600bb.jpg",
+        "release_date": "2023-09-08",
+        "duration_sec": "211.734",
+        "artist_genre": "neurohop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/exigence/1700756086?i=1700756363&uo=4",
+        "source_url": "https://music.apple.com/de/album/embers-from-chaos/1700756086?i=1700756087&uo=4",
+        "recording_id": "apple_music:1700756087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurohop",
+        "artist": "KOAN Sound",
+        "song": "Embers From Chaos",
+        "recordingUrl": "https://music.apple.com/de/album/embers-from-chaos/1700756086?i=1700756087&uo=4",
+        "recordingId": "apple_music:1700756087",
+        "provider": "apple_music",
+        "appleTrackId": "1700756087",
+        "releaseTitle": "Led by Ancient Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b7/a9/04b7a9ea-6c47-f716-2e4b-d5e22e622451/mzaf_8006991636745819224.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/exigence/1700756086?i=1700756363&uo=4",
+        "evidenceLabel": "Led by Ancient Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1700756086",
+        "appleArtistId": "294618539",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/embers-from-chaos/1700756086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KOAN Sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:52.656Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b7/a9/04b7a9ea-6c47-f716-2e4b-d5e22e622451/mzaf_8006991636745819224.plus.aac.p.m4a",
+          "sha256": "11d8eb77ed343b7b540bfb5709be02790a2e0c4dd15aac59a5eb07c6d13a505b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf129935a8a13ad53f82748aaf20d8b7e747d1b467eb93ff2ac3e075c7c4a71b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2017929606661064,
+          "checkedAt": "2026-12-18T03:30:52.656Z",
+          "recordingId": "apple_music:1700756087",
+          "artist": "KOAN Sound",
+          "song": "Embers From Chaos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b7/a9/04b7a9ea-6c47-f716-2e4b-d5e22e622451/mzaf_8006991636745819224.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3c322cd8238e69e06535998ffce3a26676b1c80a6246bab45e4ced97d72068b2"
+        },
+        "metadataSha256": "d93cb194ecca4637a2953de7ddcc60d7c8d1429c19e63fb22fdfd414c1ac89ff",
+        "anchorRecordingId": "apple_music:1700756363",
+        "anchorArtistName": "KOAN Sound",
+        "anchorTrackName": "Exigence"
+      }
+    },
+    {
+      "row": {
+        "style": "neurohop",
+        "artist": "KOAN Sound",
+        "song": "Funkblaster",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/b6/b7/ceb6b7ec-a048-8542-bce5-6ca782802519/mzaf_17943216616193941235.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/6c/34/35/6c343512-69e4-edff-3c9b-b5cf8d2dd104/075679922809.jpg/600x600bb.jpg",
+        "release_date": "2011-12-06",
+        "duration_sec": "258.826",
+        "artist_genre": "neurohop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/meanwhile-in-the-future/997601085?i=997601091&uo=4",
+        "source_url": "https://music.apple.com/de/album/funkblaster/997601085?i=997601088&uo=4",
+        "recording_id": "apple_music:997601088",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurohop",
+        "artist": "KOAN Sound",
+        "song": "Funkblaster",
+        "recordingUrl": "https://music.apple.com/de/album/funkblaster/997601085?i=997601088&uo=4",
+        "recordingId": "apple_music:997601088",
+        "provider": "apple_music",
+        "appleTrackId": "997601088",
+        "releaseTitle": "Funk Blaster EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/b6/b7/ceb6b7ec-a048-8542-bce5-6ca782802519/mzaf_17943216616193941235.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/meanwhile-in-the-future/997601085?i=997601091&uo=4",
+        "evidenceLabel": "Funk Blaster EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "997601085",
+        "appleArtistId": "294618539",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/funkblaster/997601085",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KOAN Sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:52.383Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/b6/b7/ceb6b7ec-a048-8542-bce5-6ca782802519/mzaf_17943216616193941235.plus.aac.p.m4a",
+          "sha256": "2bf53d87f7e2ab54e8d927f5249b8f302d125b01088fa8f55ed4b7d31ac20660",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fd77d813dc2aa40a6ed8d1adc946b4eb33f619afb320e57110c9c76eccff4857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.100202424000533,
+          "checkedAt": "2026-12-18T03:30:52.383Z",
+          "recordingId": "apple_music:997601088",
+          "artist": "KOAN Sound",
+          "song": "Funkblaster",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/b6/b7/ceb6b7ec-a048-8542-bce5-6ca782802519/mzaf_17943216616193941235.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d9d270bc5f8c82271bfe698e73f58fe6626a18e5370e8d3cb4aabd071709302"
+        },
+        "metadataSha256": "d93cb194ecca4637a2953de7ddcc60d7c8d1429c19e63fb22fdfd414c1ac89ff",
+        "anchorRecordingId": "apple_music:997601091",
+        "anchorArtistName": "KOAN Sound",
+        "anchorTrackName": "Meanwhile, In The Future"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:04:27.749Z",
+  "checkedAt": "2026-12-18T03:30:52.656Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:583552372",

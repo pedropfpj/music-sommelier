@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardgroove_techno",
-  "checkedAt": "2026-12-18T01:13:53.906Z",
+  "checkedAt": "2026-12-18T03:23:50.694Z",
   "records": [
     {
       "row": {
@@ -1937,6 +1937,742 @@
         "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Channel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/75/c1/27/75c127b5-c341-e44e-b0a3-221794406b4c/mzaf_2304716949599683379.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2016-05-02",
+        "duration_sec": "220.38",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/channel/1103911421?i=1103911431&uo=4",
+        "recording_id": "apple_music:1103911431",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "Channel",
+        "recordingUrl": "https://music.apple.com/gb/album/channel/1103911421?i=1103911431&uo=4",
+        "recordingId": "apple_music:1103911431",
+        "provider": "apple_music",
+        "appleTrackId": "1103911431",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/75/c1/27/75c127b5-c341-e44e-b0a3-221794406b4c/mzaf_2304716949599683379.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/channel/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:45.374Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/75/c1/27/75c127b5-c341-e44e-b0a3-221794406b4c/mzaf_2304716949599683379.plus.aac.p.m4a",
+          "sha256": "60b98e197f7e60534546ca8ff7bc110f27b16d64479a362fdd9b93d65783854f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.195394096665829,
+          "checkedAt": "2026-12-18T03:23:45.374Z",
+          "recordingId": "apple_music:1103911431",
+          "artist": "Paul Mac",
+          "song": "Channel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/75/c1/27/75c127b5-c341-e44e-b0a3-221794406b4c/mzaf_2304716949599683379.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff0bcbf18b7c6259d237293b0b390c8d51c6c85e4d6290086fa4d60c9aefee3c"
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "3 Steps from the Edge",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/0b/e1/bf/0be1bfe8-9dac-5f63-d667-cfd67f97d325/mzaf_2599998977996167222.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ae/91/19/ae911926-65e6-8893-d714-4d468b4964e0/8718723067553.jpg/600x600bb.jpg",
+        "release_date": "2016-05-02",
+        "duration_sec": "269.407",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "source_url": "https://music.apple.com/gb/album/3-steps-from-the-edge/1103911421?i=1103911433&uo=4",
+        "recording_id": "apple_music:1103911433",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Paul Mac",
+        "song": "3 Steps from the Edge",
+        "recordingUrl": "https://music.apple.com/gb/album/3-steps-from-the-edge/1103911421?i=1103911433&uo=4",
+        "recordingId": "apple_music:1103911433",
+        "provider": "apple_music",
+        "appleTrackId": "1103911433",
+        "releaseTitle": "Compiled Archives, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/0b/e1/bf/0be1bfe8-9dac-5f63-d667-cfd67f97d325/mzaf_2599998977996167222.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/binary-cycle/1103911421?i=1103911437&uo=4",
+        "evidenceLabel": "Compiled Archives, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1103911421",
+        "appleArtistId": "1361739954",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/3-steps-from-the-edge/1103911421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mac"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:50.694Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/0b/e1/bf/0be1bfe8-9dac-5f63-d667-cfd67f97d325/mzaf_2599998977996167222.plus.aac.p.m4a",
+          "sha256": "6f879c7b44d119c09b02f5215301930fa26e1a068ac8b7dbe95b5485f950ba4f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d04df2d6e98cfd881645860331367a7c517991ef443c2147ecbc4fd8e64890e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186469227666668,
+          "checkedAt": "2026-12-18T03:23:50.694Z",
+          "recordingId": "apple_music:1103911433",
+          "artist": "Paul Mac",
+          "song": "3 Steps from the Edge",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/0b/e1/bf/0be1bfe8-9dac-5f63-d667-cfd67f97d325/mzaf_2599998977996167222.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "445f35498812e5d7b9802f37fc41d2c254ce5bde147de3a00d9e69f8f3a0b921"
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1103911437",
+        "anchorArtistName": "Paul Mac",
+        "anchorTrackName": "Binary Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Stanny Franssen",
+        "song": "Bazz & Vocalzz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/4e/13/0e/4e130e7e-e3f6-a4f1-f503-4ce3faebc897/mzaf_8197352748243489115.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e7/13/8f/e7138f12-50e5-2fd4-4bf5-455895fc589f/0807297483208.png/600x600bb.jpg",
+        "release_date": "2003-04-15",
+        "duration_sec": "364.627",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/spooky-bedtime-story/1489883759?i=1489883762&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bazz-vocalzz/1489883759?i=1489883760&uo=4",
+        "recording_id": "apple_music:1489883760",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Stanny Franssen",
+        "song": "Bazz & Vocalzz",
+        "recordingUrl": "https://music.apple.com/gb/album/bazz-vocalzz/1489883759?i=1489883760&uo=4",
+        "recordingId": "apple_music:1489883760",
+        "provider": "apple_music",
+        "appleTrackId": "1489883760",
+        "releaseTitle": "Just Another Move - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/4e/13/0e/4e130e7e-e3f6-a4f1-f503-4ce3faebc897/mzaf_8197352748243489115.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/spooky-bedtime-story/1489883759?i=1489883762&uo=4",
+        "evidenceLabel": "Just Another Move - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1489883759",
+        "appleArtistId": "107611681",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/bazz-vocalzz/1489883759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanny Franssen"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:35.338Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/4e/13/0e/4e130e7e-e3f6-a4f1-f503-4ce3faebc897/mzaf_8197352748243489115.plus.aac.p.m4a",
+          "sha256": "95529ea105aacc4398fe7507b9ba592231be9129dc702099741704d6f1c5a67a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4c44b0230fa1ae2086ecf21445e4cbf97cc576bdd69f1f771c90cc2113ca8fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1627173620073603,
+          "checkedAt": "2026-12-18T03:23:35.338Z",
+          "recordingId": "apple_music:1489883760",
+          "artist": "Stanny Franssen",
+          "song": "Bazz & Vocalzz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/4e/13/0e/4e130e7e-e3f6-a4f1-f503-4ce3faebc897/mzaf_8197352748243489115.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0ecb5792feecb6eeccad0813b743540ad25c5d08ef1fcfb5bbf6d46c381e002"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1489883762",
+        "anchorArtistName": "Stanny Franssen",
+        "anchorTrackName": "Spooky Bedtime Story"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Stanny Franssen",
+        "song": "Diggin' at the Break",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ee/c9/39/eec939d7-9ece-2f4c-ce84-68f4b0b1479b/mzaf_5055647476188980985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e7/13/8f/e7138f12-50e5-2fd4-4bf5-455895fc589f/0807297483208.png/600x600bb.jpg",
+        "release_date": "2003-04-15",
+        "duration_sec": "360.32",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/spooky-bedtime-story/1489883759?i=1489883762&uo=4",
+        "source_url": "https://music.apple.com/gb/album/diggin-at-the-break/1489883759?i=1489883761&uo=4",
+        "recording_id": "apple_music:1489883761",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Stanny Franssen",
+        "song": "Diggin' at the Break",
+        "recordingUrl": "https://music.apple.com/gb/album/diggin-at-the-break/1489883759?i=1489883761&uo=4",
+        "recordingId": "apple_music:1489883761",
+        "provider": "apple_music",
+        "appleTrackId": "1489883761",
+        "releaseTitle": "Just Another Move - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ee/c9/39/eec939d7-9ece-2f4c-ce84-68f4b0b1479b/mzaf_5055647476188980985.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/spooky-bedtime-story/1489883759?i=1489883762&uo=4",
+        "evidenceLabel": "Just Another Move - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1489883759",
+        "appleArtistId": "107611681",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/diggin-at-the-break/1489883759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanny Franssen"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:38.275Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ee/c9/39/eec939d7-9ece-2f4c-ce84-68f4b0b1479b/mzaf_5055647476188980985.plus.aac.p.m4a",
+          "sha256": "71f4669edc04171d07cb19cc825bfd74a62ced8d24439084704c936db9120436",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4c44b0230fa1ae2086ecf21445e4cbf97cc576bdd69f1f771c90cc2113ca8fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138604197663809,
+          "checkedAt": "2026-12-18T03:23:38.275Z",
+          "recordingId": "apple_music:1489883761",
+          "artist": "Stanny Franssen",
+          "song": "Diggin' at the Break",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ee/c9/39/eec939d7-9ece-2f4c-ce84-68f4b0b1479b/mzaf_5055647476188980985.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4dfa49f5eddcca3e97fc418a9e669c90c66f52a70fbb490204057c978b41d525"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1489883762",
+        "anchorArtistName": "Stanny Franssen",
+        "anchorTrackName": "Spooky Bedtime Story"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Onto the Body",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/60/64/ad/6064ad7a-c234-978e-3aad-4362c38ad214/mzaf_7820879104181946134.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "271.792",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/onto-the-body/1654715850?i=1654716116&uo=4",
+        "recording_id": "apple_music:1654716116",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Onto the Body",
+        "recordingUrl": "https://music.apple.com/us/album/onto-the-body/1654715850?i=1654716116&uo=4",
+        "recordingId": "apple_music:1654716116",
+        "provider": "apple_music",
+        "appleTrackId": "1654716116",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/60/64/ad/6064ad7a-c234-978e-3aad-4362c38ad214/mzaf_7820879104181946134.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/onto-the-body/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:59.706Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/60/64/ad/6064ad7a-c234-978e-3aad-4362c38ad214/mzaf_7820879104181946134.plus.aac.p.m4a",
+          "sha256": "053b75ab6be2eafe833d1e4ac101c82170d3e9f45f5d2da54ad468a9386513df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.124081827666562,
+          "checkedAt": "2026-12-18T03:20:59.706Z",
+          "recordingId": "apple_music:1654716116",
+          "artist": "DJ Shufflemaster",
+          "song": "Onto the Body",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/60/64/ad/6064ad7a-c234-978e-3aad-4362c38ad214/mzaf_7820879104181946134.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bbb75f39b53a58fc247cac04c06ba71be86836e1438557d9bbdfc4d4c46e4d8"
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Fourthinter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ad/b3/83/adb3836d-d38b-cc58-f40b-ee0db1efab28/mzaf_16420020179717354158.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/ff/99/d0ff994f-6aee-ac42-c836-d48956896a30/5051142009708_3000.jpg/600x600bb.jpg",
+        "release_date": "2001-04-03",
+        "duration_sec": "391.063",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "source_url": "https://music.apple.com/us/album/fourthinter/1654715850?i=1654716123&uo=4",
+        "recording_id": "apple_music:1654716123",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "DJ Shufflemaster",
+        "song": "Fourthinter",
+        "recordingUrl": "https://music.apple.com/us/album/fourthinter/1654715850?i=1654716123&uo=4",
+        "recordingId": "apple_music:1654716123",
+        "provider": "apple_music",
+        "appleTrackId": "1654716123",
+        "releaseTitle": "Exp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ad/b3/83/adb3836d-d38b-cc58-f40b-ee0db1efab28/mzaf_16420020179717354158.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exp/1654715850?i=1654715853&uo=4",
+        "evidenceLabel": "Exp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1654715850",
+        "appleArtistId": "6470065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fourthinter/1654715850",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Shufflemaster"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:58.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ad/b3/83/adb3836d-d38b-cc58-f40b-ee0db1efab28/mzaf_16420020179717354158.plus.aac.p.m4a",
+          "sha256": "11779e09d03cff30db962c70e25e8d5dcc5072c1b7197f971ecf03619a49489b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb985b3c52843609be6fa4f6c9d504d158284644a7d4a546fcb707a024308aa0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1336032903338062,
+          "checkedAt": "2026-12-18T03:20:58.605Z",
+          "recordingId": "apple_music:1654716123",
+          "artist": "DJ Shufflemaster",
+          "song": "Fourthinter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ad/b3/83/adb3836d-d38b-cc58-f40b-ee0db1efab28/mzaf_16420020179717354158.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e4c0a46889fb8301c81fb4a0edfc7c3bae7991ecd5ebabb6184863530deb540"
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1654715853",
+        "anchorArtistName": "DJ Shufflemaster",
+        "anchorTrackName": "EXP"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Nocturnal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/78/38/417838cf-3738-9b1e-cbb7-e25a1581dafb/mzaf_2731649409837900191.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/92/34/b2923430-ac54-5983-080c-5a337a40735e/4065328150178.png/600x600bb.jpg",
+        "release_date": "2004-06-01",
+        "duration_sec": "332.269",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "source_url": "https://music.apple.com/gb/album/nocturnal/1656673008?i=1656673036&uo=4",
+        "recording_id": "apple_music:1656673036",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Nocturnal",
+        "recordingUrl": "https://music.apple.com/gb/album/nocturnal/1656673008?i=1656673036&uo=4",
+        "recordingId": "apple_music:1656673036",
+        "provider": "apple_music",
+        "appleTrackId": "1656673036",
+        "releaseTitle": "Nocturnal",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/78/38/417838cf-3738-9b1e-cbb7-e25a1581dafb/mzaf_2731649409837900191.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cool-out-corners/1656673008?i=1656673040&uo=4",
+        "evidenceLabel": "Nocturnal",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1656673008",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/nocturnal/1656673008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:36.624Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/78/38/417838cf-3738-9b1e-cbb7-e25a1581dafb/mzaf_2731649409837900191.plus.aac.p.m4a",
+          "sha256": "28684f1db2aece2fec2fbdf024e096edd5d41ba19d065cffd8767232a9fbcdc2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "276f6e2962bee0bb1ca5ee864734c16a7bfe4d02a71bd89f7ca0ede727d040e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1996240083375036,
+          "checkedAt": "2026-12-18T03:23:36.624Z",
+          "recordingId": "apple_music:1656673036",
+          "artist": "Samuel L Session",
+          "song": "Nocturnal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/78/38/417838cf-3738-9b1e-cbb7-e25a1581dafb/mzaf_2731649409837900191.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26b9db45e3d4edf6f7a86efa75bffbf52f2bd9e3eb82044068d123d6d64ca7d6"
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1656673040",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Cool out Corners"
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Body N' Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/af/19/bc/af19bccc-4c08-18be-0f8e-894b1f8a97a4/mzaf_15579734296547496679.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/84/fa/8184fa36-ca11-ce0c-f11a-81bd0649ffb3/4065328193298.png/600x600bb.jpg",
+        "release_date": "2003-06-01",
+        "duration_sec": "290.386",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "source_url": "https://music.apple.com/us/album/body-n-soul/1674810535?i=1674810539&uo=4",
+        "recording_id": "apple_music:1674810539",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Samuel L Session",
+        "song": "Body N' Soul",
+        "recordingUrl": "https://music.apple.com/us/album/body-n-soul/1674810535?i=1674810539&uo=4",
+        "recordingId": "apple_music:1674810539",
+        "provider": "apple_music",
+        "appleTrackId": "1674810539",
+        "releaseTitle": "New Soil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/af/19/bc/af19bccc-4c08-18be-0f8e-894b1f8a97a4/mzaf_15579734296547496679.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velvet/1674810535?i=1674810537&uo=4",
+        "evidenceLabel": "New Soil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674810535",
+        "appleArtistId": "258174223",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/body-n-soul/1674810535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samuel L Session"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:41.865Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/af/19/bc/af19bccc-4c08-18be-0f8e-894b1f8a97a4/mzaf_15579734296547496679.plus.aac.p.m4a",
+          "sha256": "a861e8d43af11f071bf140e7bbe5df7fbe9a9e59d994dd2a015ee31e13581883",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8e3892bb62d9df02ef25f91a3030aa67f61a7ec70aaa49604b2c545ca574744",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1521635029920465,
+          "checkedAt": "2026-12-18T03:23:41.865Z",
+          "recordingId": "apple_music:1674810539",
+          "artist": "Samuel L Session",
+          "song": "Body N' Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/af/19/bc/af19bccc-4c08-18be-0f8e-894b1f8a97a4/mzaf_15579734296547496679.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3d3b07aacb5994348f1495e81d006dbdbb56c70cd506afc3189aab1b8a7e9f5"
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:1674810537",
+        "anchorArtistName": "Samuel L Session",
+        "anchorTrackName": "Velvet"
       }
     }
   ],

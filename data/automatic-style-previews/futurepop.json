@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "futurepop",
-  "checkedAt": "2026-12-15T01:05:38.249Z",
+  "checkedAt": "2026-12-18T03:28:28.836Z",
   "records": [
     {
       "row": {
@@ -989,6 +989,1110 @@
           "receiptSha256": "2eac76381c5f77462673de45331d59dd9689276777e36c4a51c44b7c9afea469",
           "approvedInputRecordSha256": "644fb9145cf2fa85ee14be9316c0c57a60f60000078b65bde656e9847b6bbba4"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Faderhead",
+        "song": "Still Missing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/f9/14/4bf91470-c154-2077-94a4-7a965a3ce4d8/mzaf_14624810292739074592.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c3/2c/89/c32c892d-bacc-a457-6862-eb04153848b1/artwork.jpg/600x600bb.jpg",
+        "release_date": "2008-10-10",
+        "duration_sec": "203.184",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tzdv/1291054818?i=1291054837&uo=4",
+        "source_url": "https://music.apple.com/us/album/still-missing/1291054818?i=1291054832&uo=4",
+        "recording_id": "apple_music:1291054832",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Faderhead",
+        "song": "Still Missing",
+        "recordingUrl": "https://music.apple.com/us/album/still-missing/1291054818?i=1291054832&uo=4",
+        "recordingId": "apple_music:1291054832",
+        "provider": "apple_music",
+        "appleTrackId": "1291054832",
+        "releaseTitle": "Fh3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/f9/14/4bf91470-c154-2077-94a4-7a965a3ce4d8/mzaf_14624810292739074592.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tzdv/1291054818?i=1291054837&uo=4",
+        "evidenceLabel": "Fh3",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1291054818",
+        "appleArtistId": "202046521",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/still-missing/1291054818",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Faderhead"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:22.703Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/f9/14/4bf91470-c154-2077-94a4-7a965a3ce4d8/mzaf_14624810292739074592.plus.aac.p.m4a",
+          "sha256": "530976f3d1f65c77c6abd2c28ab747e9f1d7fc621663d70f5d53f7b38a8f58fc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "549860e4d4783eba4e4696712666b805ee184d868dd2510597c21ad47a56f59f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1601192819885857,
+          "checkedAt": "2026-12-18T03:28:22.703Z",
+          "recordingId": "apple_music:1291054832",
+          "artist": "Faderhead",
+          "song": "Still Missing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/f9/14/4bf91470-c154-2077-94a4-7a965a3ce4d8/mzaf_14624810292739074592.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b98677e7db7e8beaf529c1f2d3dbe5baa12006404d3ab4aedebd3a9c51561dba"
+        },
+        "metadataSha256": "8d2948c4bc3cad37beaee37f0bd2f40d0632c4e8ac225b88e20a179dca37ef89",
+        "anchorRecordingId": "apple_music:1291054837",
+        "anchorArtistName": "Faderhead",
+        "anchorTrackName": "TZDV"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Faderhead",
+        "song": "Another Dead Boy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/a8/a9/cfa8a98c-6c3a-4144-266e-15ce72235176/mzaf_3399750614814607261.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c3/2c/89/c32c892d-bacc-a457-6862-eb04153848b1/artwork.jpg/600x600bb.jpg",
+        "release_date": "2008-10-10",
+        "duration_sec": "201.711",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tzdv/1291054818?i=1291054837&uo=4",
+        "source_url": "https://music.apple.com/us/album/another-dead-boy/1291054818?i=1291054833&uo=4",
+        "recording_id": "apple_music:1291054833",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Faderhead",
+        "song": "Another Dead Boy",
+        "recordingUrl": "https://music.apple.com/us/album/another-dead-boy/1291054818?i=1291054833&uo=4",
+        "recordingId": "apple_music:1291054833",
+        "provider": "apple_music",
+        "appleTrackId": "1291054833",
+        "releaseTitle": "Fh3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/a8/a9/cfa8a98c-6c3a-4144-266e-15ce72235176/mzaf_3399750614814607261.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tzdv/1291054818?i=1291054837&uo=4",
+        "evidenceLabel": "Fh3",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1291054818",
+        "appleArtistId": "202046521",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/another-dead-boy/1291054818",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Faderhead"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:28.836Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/a8/a9/cfa8a98c-6c3a-4144-266e-15ce72235176/mzaf_3399750614814607261.plus.aac.p.m4a",
+          "sha256": "ce10806f7d454b53ce1221525a211eb2beff7319fbad5dc29a2fdf468ef236cb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "549860e4d4783eba4e4696712666b805ee184d868dd2510597c21ad47a56f59f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147329225999394,
+          "checkedAt": "2026-12-18T03:28:28.836Z",
+          "recordingId": "apple_music:1291054833",
+          "artist": "Faderhead",
+          "song": "Another Dead Boy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/a8/a9/cfa8a98c-6c3a-4144-266e-15ce72235176/mzaf_3399750614814607261.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b12cbc2daa95bc1b8887d53ae78b8a088ea0d6add77c0d42e2d89ee2933dbf25"
+        },
+        "metadataSha256": "8d2948c4bc3cad37beaee37f0bd2f40d0632c4e8ac225b88e20a179dca37ef89",
+        "anchorRecordingId": "apple_music:1291054837",
+        "anchorArtistName": "Faderhead",
+        "anchorTrackName": "TZDV"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "VNV Nation",
+        "song": "A Million",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/05/c9/0005c961-a56c-a53a-3b1f-bbcaff37e131/mzaf_15067066366508470571.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/1d/5d/5d1d5dce-bc6d-6b63-4b7f-eb6b0552bb97/782388116060_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-12",
+        "duration_sec": "389.28",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-is-the-future/1438183037?i=1438183047&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-million/1438183037?i=1438183038&uo=4",
+        "recording_id": "apple_music:1438183038",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "VNV Nation",
+        "song": "A Million",
+        "recordingUrl": "https://music.apple.com/us/album/a-million/1438183037?i=1438183038&uo=4",
+        "recordingId": "apple_music:1438183038",
+        "provider": "apple_music",
+        "appleTrackId": "1438183038",
+        "releaseTitle": "Noire",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/05/c9/0005c961-a56c-a53a-3b1f-bbcaff37e131/mzaf_15067066366508470571.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-is-the-future/1438183037?i=1438183047&uo=4",
+        "evidenceLabel": "Noire",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1438183037",
+        "appleArtistId": "49251259",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/a-million/1438183037",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VNV Nation"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:20.380Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/05/c9/0005c961-a56c-a53a-3b1f-bbcaff37e131/mzaf_15067066366508470571.plus.aac.p.m4a",
+          "sha256": "23bc2df9cacb3e023ab9b5bfcfd03bde6179ced0907c51155a8b7d9dbaab65cc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c7cf5b77d46708f2d10c2fd3ac2509cf919e41eef5373afd36d06e42da22629",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1484540263390226,
+          "checkedAt": "2026-12-18T03:21:20.380Z",
+          "recordingId": "apple_music:1438183038",
+          "artist": "VNV Nation",
+          "song": "A Million",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/05/c9/0005c961-a56c-a53a-3b1f-bbcaff37e131/mzaf_15067066366508470571.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7edfe6edf791512edc4e40220d0183ff572e72cd437c4a89960a841d24ddb308"
+        },
+        "metadataSha256": "cfde59e48ed1e8e4dfa4112ec202b75831e943f6ff96a46acc9587d50f83b61c",
+        "anchorRecordingId": "apple_music:1438183047",
+        "anchorArtistName": "VNV Nation",
+        "anchorTrackName": "When Is the Future?"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "VNV Nation",
+        "song": "Armour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/81/bc/6581bc5c-e3e9-6ac7-75e7-b83a8bd61d65/mzaf_6648353222318625503.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/1d/5d/5d1d5dce-bc6d-6b63-4b7f-eb6b0552bb97/782388116060_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-12",
+        "duration_sec": "253.56",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-is-the-future/1438183037?i=1438183047&uo=4",
+        "source_url": "https://music.apple.com/us/album/armour/1438183037?i=1438183039&uo=4",
+        "recording_id": "apple_music:1438183039",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "VNV Nation",
+        "song": "Armour",
+        "recordingUrl": "https://music.apple.com/us/album/armour/1438183037?i=1438183039&uo=4",
+        "recordingId": "apple_music:1438183039",
+        "provider": "apple_music",
+        "appleTrackId": "1438183039",
+        "releaseTitle": "Noire",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/81/bc/6581bc5c-e3e9-6ac7-75e7-b83a8bd61d65/mzaf_6648353222318625503.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-is-the-future/1438183037?i=1438183047&uo=4",
+        "evidenceLabel": "Noire",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1438183037",
+        "appleArtistId": "49251259",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/armour/1438183037",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VNV Nation"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:21.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/81/bc/6581bc5c-e3e9-6ac7-75e7-b83a8bd61d65/mzaf_6648353222318625503.plus.aac.p.m4a",
+          "sha256": "4a1078d4972c63ede00cbb698ff227babbf7ab14595b587d54a74feaef5a12f7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c7cf5b77d46708f2d10c2fd3ac2509cf919e41eef5373afd36d06e42da22629",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.204359705326172,
+          "checkedAt": "2026-12-18T03:21:21.311Z",
+          "recordingId": "apple_music:1438183039",
+          "artist": "VNV Nation",
+          "song": "Armour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/81/bc/6581bc5c-e3e9-6ac7-75e7-b83a8bd61d65/mzaf_6648353222318625503.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e09aa3e6a45328727334b0318a4df43b649877c5f966ab9bac9edb34cf59bec0"
+        },
+        "metadataSha256": "cfde59e48ed1e8e4dfa4112ec202b75831e943f6ff96a46acc9587d50f83b61c",
+        "anchorRecordingId": "apple_music:1438183047",
+        "anchorArtistName": "VNV Nation",
+        "anchorTrackName": "When Is the Future?"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Glis",
+        "song": "Into the Flames",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/51/69/92/516992b5-5969-22c0-5393-672bfe0128fe/mzaf_121949649672222597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/ce/d7/85ced7cb-4ec7-afe4-431b-c239412f07d7/882951033821.jpg/600x600bb.jpg",
+        "release_date": "2024-05-17",
+        "duration_sec": "208.0",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ascension/1736489340?i=1736489350&uo=4",
+        "source_url": "https://music.apple.com/us/album/into-the-flames/1736489340?i=1736489346&uo=4",
+        "recording_id": "apple_music:1736489346",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Glis",
+        "song": "Into the Flames",
+        "recordingUrl": "https://music.apple.com/us/album/into-the-flames/1736489340?i=1736489346&uo=4",
+        "recordingId": "apple_music:1736489346",
+        "provider": "apple_music",
+        "appleTrackId": "1736489346",
+        "releaseTitle": "Gateway to Oblivion",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/51/69/92/516992b5-5969-22c0-5393-672bfe0128fe/mzaf_121949649672222597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ascension/1736489340?i=1736489350&uo=4",
+        "evidenceLabel": "Gateway to Oblivion",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1736489340",
+        "appleArtistId": "5141086",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/into-the-flames/1736489340",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:14.080Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/51/69/92/516992b5-5969-22c0-5393-672bfe0128fe/mzaf_121949649672222597.plus.aac.p.m4a",
+          "sha256": "e747a54f9a22b336ae839adeadd52610dc4fcda94c449867941fa145533a92f0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8b35b850762c6cbf34881a43d487a7b7269641aafc5825089bbdb1a42c6a88e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1543660236674205,
+          "checkedAt": "2026-12-18T03:28:14.080Z",
+          "recordingId": "apple_music:1736489346",
+          "artist": "Glis",
+          "song": "Into the Flames",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/51/69/92/516992b5-5969-22c0-5393-672bfe0128fe/mzaf_121949649672222597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b0b228bbfaef49c06655b514176aa98a1e2bdc05f8aac26c439da754caaf536"
+        },
+        "metadataSha256": "1d6bba6a56268a717dd2e8563b28eeac83b897546f6dc838e55bbff244993b8a",
+        "anchorRecordingId": "apple_music:1736489350",
+        "anchorArtistName": "Glis",
+        "anchorTrackName": "Ascension"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Glis",
+        "song": "Control",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/15/43/9f/15439f94-152d-68c5-0873-78de73e34292/mzaf_15061814368969414042.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/ce/d7/85ced7cb-4ec7-afe4-431b-c239412f07d7/882951033821.jpg/600x600bb.jpg",
+        "release_date": "2024-02-23",
+        "duration_sec": "236.444",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ascension/1736489340?i=1736489350&uo=4",
+        "source_url": "https://music.apple.com/us/album/control/1736489340?i=1736489354&uo=4",
+        "recording_id": "apple_music:1736489354",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Glis",
+        "song": "Control",
+        "recordingUrl": "https://music.apple.com/us/album/control/1736489340?i=1736489354&uo=4",
+        "recordingId": "apple_music:1736489354",
+        "provider": "apple_music",
+        "appleTrackId": "1736489354",
+        "releaseTitle": "Gateway to Oblivion",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/15/43/9f/15439f94-152d-68c5-0873-78de73e34292/mzaf_15061814368969414042.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ascension/1736489340?i=1736489350&uo=4",
+        "evidenceLabel": "Gateway to Oblivion",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1736489340",
+        "appleArtistId": "5141086",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/control/1736489340",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:27.469Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/15/43/9f/15439f94-152d-68c5-0873-78de73e34292/mzaf_15061814368969414042.plus.aac.p.m4a",
+          "sha256": "d407535d3bf02e2cb06f63652b9ab4929cc3489b27b9f62c1af662cbb57ae18f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8b35b850762c6cbf34881a43d487a7b7269641aafc5825089bbdb1a42c6a88e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1453060333313725,
+          "checkedAt": "2026-12-18T03:28:27.469Z",
+          "recordingId": "apple_music:1736489354",
+          "artist": "Glis",
+          "song": "Control",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/15/43/9f/15439f94-152d-68c5-0873-78de73e34292/mzaf_15061814368969414042.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df2a271587aef207c77cc22d77939f192081327c31036d1f5d4b79f44bd1eb21"
+        },
+        "metadataSha256": "1d6bba6a56268a717dd2e8563b28eeac83b897546f6dc838e55bbff244993b8a",
+        "anchorRecordingId": "apple_music:1736489350",
+        "anchorArtistName": "Glis",
+        "anchorTrackName": "Ascension"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Assemblage 23",
+        "song": "Believe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/fd/e2/cffde2a6-b1e4-8854-c0b8-b79072a7f686/mzaf_17043773464143954126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/b2/ec/21b2ec01-e7f2-ffcf-972c-941f7536e2bc/782388143066_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-10",
+        "duration_sec": "259.509",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/normal/1846097715?i=1846097727&uo=4",
+        "source_url": "https://music.apple.com/us/album/believe/1846097715?i=1846097717&uo=4",
+        "recording_id": "apple_music:1846097717",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Assemblage 23",
+        "song": "Believe",
+        "recordingUrl": "https://music.apple.com/us/album/believe/1846097715?i=1846097717&uo=4",
+        "recordingId": "apple_music:1846097717",
+        "provider": "apple_music",
+        "appleTrackId": "1846097717",
+        "releaseTitle": "Null",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/fd/e2/cffde2a6-b1e4-8854-c0b8-b79072a7f686/mzaf_17043773464143954126.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/normal/1846097715?i=1846097727&uo=4",
+        "evidenceLabel": "Null",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1846097715",
+        "appleArtistId": "54627594",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/us/album/believe/1846097715",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Assemblage 23"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:12.954Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/fd/e2/cffde2a6-b1e4-8854-c0b8-b79072a7f686/mzaf_17043773464143954126.plus.aac.p.m4a",
+          "sha256": "7b55559c7a49395ae3e64bac590f238c87f2e3159eac8a5acf268a11c39aa0f2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d4675a7be4051b71538a7ee3a91bb308df4bd3c4771debe44df14899ad7e810c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137857988344592,
+          "checkedAt": "2026-12-18T03:28:12.954Z",
+          "recordingId": "apple_music:1846097717",
+          "artist": "Assemblage 23",
+          "song": "Believe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/fd/e2/cffde2a6-b1e4-8854-c0b8-b79072a7f686/mzaf_17043773464143954126.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e9e266d0885c8534ffaf82b675469e94e14c1921a81ab0a2a29c392c58be7375"
+        },
+        "metadataSha256": "cd5c18c119742b9b8bf05e9b4696612f7d402af9ba0856488f3a4c7592621c39",
+        "anchorRecordingId": "apple_music:1846097727",
+        "anchorArtistName": "Assemblage 23",
+        "anchorTrackName": "Normal"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Assemblage 23",
+        "song": "Lunatics",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/ef/89/b4ef89f4-c890-1c07-ae2b-8e4c96872c09/mzaf_16194888121419012117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/b2/ec/21b2ec01-e7f2-ffcf-972c-941f7536e2bc/782388143066_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "271.511",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/normal/1846097715?i=1846097727&uo=4",
+        "source_url": "https://music.apple.com/us/album/lunatics/1846097715?i=1846097719&uo=4",
+        "recording_id": "apple_music:1846097719",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Assemblage 23",
+        "song": "Lunatics",
+        "recordingUrl": "https://music.apple.com/us/album/lunatics/1846097715?i=1846097719&uo=4",
+        "recordingId": "apple_music:1846097719",
+        "provider": "apple_music",
+        "appleTrackId": "1846097719",
+        "releaseTitle": "Null",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/ef/89/b4ef89f4-c890-1c07-ae2b-8e4c96872c09/mzaf_16194888121419012117.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/normal/1846097715?i=1846097727&uo=4",
+        "evidenceLabel": "Null",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1846097715",
+        "appleArtistId": "54627594",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/us/album/lunatics/1846097715",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Assemblage 23"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:18.971Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/ef/89/b4ef89f4-c890-1c07-ae2b-8e4c96872c09/mzaf_16194888121419012117.plus.aac.p.m4a",
+          "sha256": "cb0a0be9ba6bbcd3ca741e4f7f6c08fc4199172652fa88321c4721e176c98b89",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d4675a7be4051b71538a7ee3a91bb308df4bd3c4771debe44df14899ad7e810c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182193575998872,
+          "checkedAt": "2026-12-18T03:28:18.971Z",
+          "recordingId": "apple_music:1846097719",
+          "artist": "Assemblage 23",
+          "song": "Lunatics",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/ef/89/b4ef89f4-c890-1c07-ae2b-8e4c96872c09/mzaf_16194888121419012117.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49802db4bfdab11f1b815d3bbd996c300286140e9517e1d45a48f2653f9548d2"
+        },
+        "metadataSha256": "cd5c18c119742b9b8bf05e9b4696612f7d402af9ba0856488f3a4c7592621c39",
+        "anchorRecordingId": "apple_music:1846097727",
+        "anchorArtistName": "Assemblage 23",
+        "anchorTrackName": "Normal"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Covenant",
+        "song": "Afterhours",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/88/20/23882049-4755-9d18-6d5c-f843db381f93/mzaf_17006952188186789271.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/8e/c5/d78ec584-4a39-aa97-0cb3-c19ce76a6f6f/782388016162_Cover.jpg/600x600bb.jpg",
+        "release_date": "2000-02-29",
+        "duration_sec": "302.373",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/like-tears-in-rain/413111187?i=413111233&uo=4",
+        "source_url": "https://music.apple.com/us/album/afterhours/413111187?i=413111236&uo=4",
+        "recording_id": "apple_music:413111236",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Covenant",
+        "song": "Afterhours",
+        "recordingUrl": "https://music.apple.com/us/album/afterhours/413111187?i=413111236&uo=4",
+        "recordingId": "apple_music:413111236",
+        "provider": "apple_music",
+        "appleTrackId": "413111236",
+        "releaseTitle": "United States of Mind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/88/20/23882049-4755-9d18-6d5c-f843db381f93/mzaf_17006952188186789271.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/like-tears-in-rain/413111187?i=413111233&uo=4",
+        "evidenceLabel": "United States of Mind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "413111187",
+        "appleArtistId": "14674512",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/afterhours/413111187",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Covenant"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:23.054Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/88/20/23882049-4755-9d18-6d5c-f843db381f93/mzaf_17006952188186789271.plus.aac.p.m4a",
+          "sha256": "ac2bae535abf2e327e8bf7f21afe64de95364aa0eab5d427eca3a6acd4be4080",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27f6be2133780d478d4650999d7ed9ae412dc014ebb4828c0775e43101406d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1746010993339486,
+          "checkedAt": "2026-12-18T03:21:23.054Z",
+          "recordingId": "apple_music:413111236",
+          "artist": "Covenant",
+          "song": "Afterhours",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/88/20/23882049-4755-9d18-6d5c-f843db381f93/mzaf_17006952188186789271.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6e4765a72e73ea3bf06203bc0fec249b757ece70d0e7d54dd2fb358666856a0"
+        },
+        "metadataSha256": "f7c8b5cb336f5853656dd6d47fc1082a23fd51bdf8628204900c21cec71f2090",
+        "anchorRecordingId": "apple_music:413111233",
+        "anchorArtistName": "Covenant",
+        "anchorTrackName": "Like Tears in Rain"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Covenant",
+        "song": "Helicopter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/70/07/917007ab-e781-3e77-8b3a-49d7ca5e6a53/mzaf_15643296785432513543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/8e/c5/d78ec584-4a39-aa97-0cb3-c19ce76a6f6f/782388016162_Cover.jpg/600x600bb.jpg",
+        "release_date": "2000-02-02",
+        "duration_sec": "344.293",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/like-tears-in-rain/413111187?i=413111233&uo=4",
+        "source_url": "https://music.apple.com/us/album/helicopter/413111187?i=413111238&uo=4",
+        "recording_id": "apple_music:413111238",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Covenant",
+        "song": "Helicopter",
+        "recordingUrl": "https://music.apple.com/us/album/helicopter/413111187?i=413111238&uo=4",
+        "recordingId": "apple_music:413111238",
+        "provider": "apple_music",
+        "appleTrackId": "413111238",
+        "releaseTitle": "United States of Mind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/70/07/917007ab-e781-3e77-8b3a-49d7ca5e6a53/mzaf_15643296785432513543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/like-tears-in-rain/413111187?i=413111233&uo=4",
+        "evidenceLabel": "United States of Mind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "413111187",
+        "appleArtistId": "14674512",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/helicopter/413111187",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Covenant"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:25.359Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/70/07/917007ab-e781-3e77-8b3a-49d7ca5e6a53/mzaf_15643296785432513543.plus.aac.p.m4a",
+          "sha256": "514baac7758bec3673da8b3363117ba08e31f9e2e1419ecb0cf307b177e856d0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a27f6be2133780d478d4650999d7ed9ae412dc014ebb4828c0775e43101406d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1735198546611776,
+          "checkedAt": "2026-12-18T03:21:25.359Z",
+          "recordingId": "apple_music:413111238",
+          "artist": "Covenant",
+          "song": "Helicopter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/70/07/917007ab-e781-3e77-8b3a-49d7ca5e6a53/mzaf_15643296785432513543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91aacf831cc1ae246400bc21ab145e5dc1195853f8051bc44affeafa69304f5b"
+        },
+        "metadataSha256": "f7c8b5cb336f5853656dd6d47fc1082a23fd51bdf8628204900c21cec71f2090",
+        "anchorRecordingId": "apple_music:413111233",
+        "anchorArtistName": "Covenant",
+        "anchorTrackName": "Like Tears in Rain"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "mind.in.a.box",
+        "song": "Greatest Glory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/19/e4/3519e417-86b8-2268-b386-bdec09cd4264/mzaf_12838989366152109171.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/86/f7/8986f784-de8a-773f-b4d4-e2dd6ab00ffd/885000282584.png/600x600bb.jpg",
+        "release_date": "2026-09-18",
+        "duration_sec": "313.992",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rebuild/6804785673?i=6804785674&uo=4",
+        "source_url": "https://music.apple.com/us/album/greatest-glory/6804785673?i=6804785675&uo=4",
+        "recording_id": "apple_music:6804785675",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "mind.in.a.box",
+        "song": "Greatest Glory",
+        "recordingUrl": "https://music.apple.com/us/album/greatest-glory/6804785673?i=6804785675&uo=4",
+        "recordingId": "apple_music:6804785675",
+        "provider": "apple_music",
+        "appleTrackId": "6804785675",
+        "releaseTitle": "Retaliation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/19/e4/3519e417-86b8-2268-b386-bdec09cd4264/mzaf_12838989366152109171.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rebuild/6804785673?i=6804785674&uo=4",
+        "evidenceLabel": "Retaliation",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6804785673",
+        "appleArtistId": "208809107",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/greatest-glory/6804785673",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mind.in.a.box"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:19.364Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/19/e4/3519e417-86b8-2268-b386-bdec09cd4264/mzaf_12838989366152109171.plus.aac.p.m4a",
+          "sha256": "28639f524a243e707391866b1fbd46ba02b2f85df821bdd0db94925fa4e7eee7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fdecf1bc616a3a183890ae27fe9942461199a864bdfbe11febcb2a9c6ae02c4e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147948416994667,
+          "checkedAt": "2026-12-18T03:28:19.364Z",
+          "recordingId": "apple_music:6804785675",
+          "artist": "mind.in.a.box",
+          "song": "Greatest Glory",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/19/e4/3519e417-86b8-2268-b386-bdec09cd4264/mzaf_12838989366152109171.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dc0c83d898435a1634db9ed66823a79ed160ec0635df9dac05777c2b091de4d7"
+        },
+        "metadataSha256": "4a09a862761e0eb93d91d8ed248885d330db9c518593a1fd3e473f6af2e44d99",
+        "anchorRecordingId": "apple_music:6804785674",
+        "anchorArtistName": "mind.in.a.box",
+        "anchorTrackName": "Rebuild"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "mind.in.a.box",
+        "song": "Stoke the Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/be/9b/abbe9b5d-c012-7283-5a23-9b9709b06af1/mzaf_206825989259391305.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/86/f7/8986f784-de8a-773f-b4d4-e2dd6ab00ffd/885000282584.png/600x600bb.jpg",
+        "release_date": "2026-09-18",
+        "duration_sec": "420.15",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rebuild/6804785673?i=6804785674&uo=4",
+        "source_url": "https://music.apple.com/us/album/stoke-the-fire/6804785673?i=6804785676&uo=4",
+        "recording_id": "apple_music:6804785676",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "mind.in.a.box",
+        "song": "Stoke the Fire",
+        "recordingUrl": "https://music.apple.com/us/album/stoke-the-fire/6804785673?i=6804785676&uo=4",
+        "recordingId": "apple_music:6804785676",
+        "provider": "apple_music",
+        "appleTrackId": "6804785676",
+        "releaseTitle": "Retaliation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/be/9b/abbe9b5d-c012-7283-5a23-9b9709b06af1/mzaf_206825989259391305.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rebuild/6804785673?i=6804785674&uo=4",
+        "evidenceLabel": "Retaliation",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6804785673",
+        "appleArtistId": "208809107",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/stoke-the-fire/6804785673",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mind.in.a.box"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:23.039Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/be/9b/abbe9b5d-c012-7283-5a23-9b9709b06af1/mzaf_206825989259391305.plus.aac.p.m4a",
+          "sha256": "50d3d41617763971b238b234ad9774cf0914c2de1bc4a35372610c164d8cc4aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fdecf1bc616a3a183890ae27fe9942461199a864bdfbe11febcb2a9c6ae02c4e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14312077866703,
+          "checkedAt": "2026-12-18T03:28:23.039Z",
+          "recordingId": "apple_music:6804785676",
+          "artist": "mind.in.a.box",
+          "song": "Stoke the Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/be/9b/abbe9b5d-c012-7283-5a23-9b9709b06af1/mzaf_206825989259391305.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c826f9f0ada73cc42f9eb5be5b5efbf5ebcbebb7c87e3275e81df7ec164d3c5"
+        },
+        "metadataSha256": "4a09a862761e0eb93d91d8ed248885d330db9c518593a1fd3e473f6af2e44d99",
+        "anchorRecordingId": "apple_music:6804785674",
+        "anchorArtistName": "mind.in.a.box",
+        "anchorTrackName": "Rebuild"
       }
     }
   ],

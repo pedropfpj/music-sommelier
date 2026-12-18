@@ -909,12 +909,860 @@
           "receiptSha256": "96129000d457a62a7b170725f62eff0ddefc27645e5b85b6dc072e525dc86d38"
         }
       }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "R3WOT",
+        "song": "Push!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/05/ed/e6/05ede6e3-9562-8bba-a559-2f7cb3c57df1/mzaf_2166743168573269179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/64/33/c6/6433c61d-dc4c-29d8-33aa-4e1f16e01ddf/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-27",
+        "duration_sec": "228.789",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/iron/1180473172?i=1180473176&uo=4",
+        "source_url": "https://music.apple.com/us/album/push/1180473172?i=1180473177&uo=4",
+        "recording_id": "apple_music:1180473177",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "R3WOT",
+        "song": "Push!",
+        "recordingUrl": "https://music.apple.com/us/album/push/1180473172?i=1180473177&uo=4",
+        "recordingId": "apple_music:1180473177",
+        "provider": "apple_music",
+        "appleTrackId": "1180473177",
+        "releaseTitle": "Electro House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/05/ed/e6/05ede6e3-9562-8bba-a559-2f7cb3c57df1/mzaf_2166743168573269179.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/iron/1180473172?i=1180473176&uo=4",
+        "evidenceLabel": "Electro House - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1180473172",
+        "appleArtistId": "1051997710",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/push/1180473172",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "R3WOT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:21.168Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/05/ed/e6/05ede6e3-9562-8bba-a559-2f7cb3c57df1/mzaf_2166743168573269179.plus.aac.p.m4a",
+          "sha256": "660ee86140bff7da4797c1864260e729dcc19d4102d379264bd9a076126b6ddc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37e0614f42112618efd49a3094e4c959c6fe283f3ce77bc780a287a1e8a01e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1704615956597983,
+          "checkedAt": "2026-12-18T03:27:21.168Z",
+          "recordingId": "apple_music:1180473177",
+          "artist": "R3WOT",
+          "song": "Push!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/05/ed/e6/05ede6e3-9562-8bba-a559-2f7cb3c57df1/mzaf_2166743168573269179.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "737d5cef68e6304f0065ef9bf0e458ca457ccde653452e370fc7da5fd0d7addb"
+        },
+        "metadataSha256": "68316d062ef414a801191f15046274c403ee84953b1355b271711c6466a4174e",
+        "anchorRecordingId": "apple_music:1180473176",
+        "anchorArtistName": "R3WOT",
+        "anchorTrackName": "Iron"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "R3WOT",
+        "song": "Voices",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/da/40/ad/da40adcc-a058-7f85-f2e4-c00c85c29542/mzaf_6433400235004164912.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/64/33/c6/6433c61d-dc4c-29d8-33aa-4e1f16e01ddf/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-06-13",
+        "duration_sec": "241.885",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/iron/1180473172?i=1180473176&uo=4",
+        "source_url": "https://music.apple.com/us/album/voices/1180473172?i=1180473178&uo=4",
+        "recording_id": "apple_music:1180473178",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "R3WOT",
+        "song": "Voices",
+        "recordingUrl": "https://music.apple.com/us/album/voices/1180473172?i=1180473178&uo=4",
+        "recordingId": "apple_music:1180473178",
+        "provider": "apple_music",
+        "appleTrackId": "1180473178",
+        "releaseTitle": "Electro House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/da/40/ad/da40adcc-a058-7f85-f2e4-c00c85c29542/mzaf_6433400235004164912.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/iron/1180473172?i=1180473176&uo=4",
+        "evidenceLabel": "Electro House - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1180473172",
+        "appleArtistId": "1051997710",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/voices/1180473172",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "R3WOT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:27.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/da/40/ad/da40adcc-a058-7f85-f2e4-c00c85c29542/mzaf_6433400235004164912.plus.aac.p.m4a",
+          "sha256": "19f70b1b3c7d55681be58631ea7385062cc1d447e7b6d12406bf70b0819d7c04",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37e0614f42112618efd49a3094e4c959c6fe283f3ce77bc780a287a1e8a01e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137236282672908,
+          "checkedAt": "2026-12-18T03:27:27.991Z",
+          "recordingId": "apple_music:1180473178",
+          "artist": "R3WOT",
+          "song": "Voices",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/da/40/ad/da40adcc-a058-7f85-f2e4-c00c85c29542/mzaf_6433400235004164912.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1c52bcfc53c489d7c650c257514e5e243484d016af7a217216c336f174bbe1ca"
+        },
+        "metadataSha256": "68316d062ef414a801191f15046274c403ee84953b1355b271711c6466a4174e",
+        "anchorRecordingId": "apple_music:1180473176",
+        "anchorArtistName": "R3WOT",
+        "anchorTrackName": "Iron"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "John Dahlbäck",
+        "song": "Start Lovin You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/29/a1/cc29a170-b39f-b5dc-dfc6-22b229987166/mzaf_9393514593118321146.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/24/20/b6/2420b66d-1d72-9bfe-4470-359069385a44/8712944432374.jpg/600x600bb.jpg",
+        "release_date": "2012-04-09",
+        "duration_sec": "378.75",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "source_url": "https://music.apple.com/us/album/start-lovin-you/1387497337?i=1387497338&uo=4",
+        "recording_id": "apple_music:1387497338",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "John Dahlbäck",
+        "song": "Start Lovin You",
+        "recordingUrl": "https://music.apple.com/us/album/start-lovin-you/1387497337?i=1387497338&uo=4",
+        "recordingId": "apple_music:1387497338",
+        "provider": "apple_music",
+        "appleTrackId": "1387497338",
+        "releaseTitle": "Start Lovin You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/29/a1/cc29a170-b39f-b5dc-dfc6-22b229987166/mzaf_9393514593118321146.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "evidenceLabel": "Apple Music · Late-Night Electro House · Start Lovin You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1387497337",
+        "appleArtistId": "7063957",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/start-lovin-you/1387497337",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "John Dahlbäck"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:02.190Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/29/a1/cc29a170-b39f-b5dc-dfc6-22b229987166/mzaf_9393514593118321146.plus.aac.p.m4a",
+          "sha256": "d9cb778232e5c2149aca475d8f8d6ab4ec43f0a1e10bbbcadd59c44d00f7a03a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7facad5d7b3055afb82cfaba5626cccb5673833d8b5b1dc2851d590783d4148",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152959276330292,
+          "checkedAt": "2026-12-18T03:24:02.190Z",
+          "recordingId": "apple_music:1387497338",
+          "artist": "John Dahlbäck",
+          "song": "Start Lovin You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/29/a1/cc29a170-b39f-b5dc-dfc6-22b229987166/mzaf_9393514593118321146.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e03548c3d2fca1ca6b7b0d5bab4c4601e718db2427708648a74ee767c390f2bf"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "Late-Night Electro House",
+          "position": 1,
+          "url": "https://music.apple.com/us/song/start-lovin-you/1387497338",
+          "observedAt": "2026-12-18T03:20:28.403Z",
+          "sha256": "824d5b4251e370dcc7ced9604b596f098c0d4937c2ec47f73a87e3e20a3895bd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Sébastien Léger",
+        "song": "Fat Bug",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/07/72/a0077232-c9ab-f260-3252-578e9560e34d/mzaf_9297616967177874723.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/85/0b/47850bb9-6995-5dd7-1687-322fbbd5ed3d/cover.jpg/600x600bb.jpg",
+        "release_date": "2006-12-13",
+        "duration_sec": "336.892",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "source_url": "https://music.apple.com/us/album/fat-bug/208723786?i=208723954&uo=4",
+        "recording_id": "apple_music:208723954",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Sébastien Léger",
+        "song": "Fat Bug",
+        "recordingUrl": "https://music.apple.com/us/album/fat-bug/208723786?i=208723954&uo=4",
+        "recordingId": "apple_music:208723954",
+        "provider": "apple_music",
+        "appleTrackId": "208723954",
+        "releaseTitle": "The Bug - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/07/72/a0077232-c9ab-f260-3252-578e9560e34d/mzaf_9297616967177874723.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "evidenceLabel": "Apple Music · Late-Night Electro House · Fat Bug",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "208723786",
+        "appleArtistId": "29431640",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fat-bug/208723786",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sébastien Léger"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:04.449Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/07/72/a0077232-c9ab-f260-3252-578e9560e34d/mzaf_9297616967177874723.plus.aac.p.m4a",
+          "sha256": "1bf36f925792798cab084388fb6774bca63ec664153291dce47710b1dcffa0df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d743efd317539bc1bab87cf85455922880faac9d7052094b54112bf0d88a78ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151572445670576,
+          "checkedAt": "2026-12-18T03:24:04.449Z",
+          "recordingId": "apple_music:208723954",
+          "artist": "Sébastien Léger",
+          "song": "Fat Bug",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/07/72/a0077232-c9ab-f260-3252-578e9560e34d/mzaf_9297616967177874723.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b777ea689b1a18b863c96c8cc353a54ed02a61e74fd6d96c3c3be33a3c23ed9"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "Late-Night Electro House",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/fat-bug/208723954",
+          "observedAt": "2026-12-18T03:20:28.403Z",
+          "sha256": "824d5b4251e370dcc7ced9604b596f098c0d4937c2ec47f73a87e3e20a3895bd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Gui Boratto & Martin Eyerer",
+        "song": "The Island",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/85/1c/27851c50-6c4e-786d-a4cd-08c76ff61a59/mzaf_2441851782632631342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/9b/81/9c9b8175-dff6-abe7-70ab-8fa86acc3977/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-02-18",
+        "duration_sec": "417.129",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "source_url": "https://music.apple.com/us/album/the-island/273857496?i=273857582&uo=4",
+        "recording_id": "apple_music:273857582",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Gui Boratto & Martin Eyerer",
+        "song": "The Island",
+        "recordingUrl": "https://music.apple.com/us/album/the-island/273857496?i=273857582&uo=4",
+        "recordingId": "apple_music:273857582",
+        "provider": "apple_music",
+        "appleTrackId": "273857582",
+        "releaseTitle": "The Island - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/85/1c/27851c50-6c4e-786d-a4cd-08c76ff61a59/mzaf_2441851782632631342.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "evidenceLabel": "Apple Music · Late-Night Electro House · The Island",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "273857496",
+        "appleArtistId": "5352514",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-island/273857496",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gui Boratto & Martin Eyerer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:05.413Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/85/1c/27851c50-6c4e-786d-a4cd-08c76ff61a59/mzaf_2441851782632631342.plus.aac.p.m4a",
+          "sha256": "0cafd5c17e1487ddd82bf5c6d94fe1a53f6dfd580b1e1547e8ee26e54c692886",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008526,
+            "pcmBytes": 5297600
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14b2be4fda33ebd174b11a8958423c1c0bd277c6de307417bc18c61ed2988ff6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1728573633304413,
+          "checkedAt": "2026-12-18T03:24:05.413Z",
+          "recordingId": "apple_music:273857582",
+          "artist": "Gui Boratto & Martin Eyerer",
+          "song": "The Island",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/85/1c/27851c50-6c4e-786d-a4cd-08c76ff61a59/mzaf_2441851782632631342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1d86fb5b017022dfb0b6a8db1229855c51b021f112209d792dc827ee227ad197"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "Late-Night Electro House",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/the-island/273857582",
+          "observedAt": "2026-12-18T03:20:28.403Z",
+          "sha256": "824d5b4251e370dcc7ced9604b596f098c0d4937c2ec47f73a87e3e20a3895bd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Felguk",
+        "song": "Jelly Jam",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/67/4f/3a674f86-dedd-c5d8-6702-8dbe456d28f6/mzaf_13163831753811995059.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/25/fb/05/mzi.ybolwyxf.jpg/600x600bb.jpg",
+        "release_date": "2008-11-25",
+        "duration_sec": "408.005",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/mutha-beatz/293713821?i=293713830&uo=4",
+        "source_url": "https://music.apple.com/br/album/jelly-jam/293713821?i=293713826&uo=4",
+        "recording_id": "apple_music:293713826",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Felguk",
+        "song": "Jelly Jam",
+        "recordingUrl": "https://music.apple.com/br/album/jelly-jam/293713821?i=293713826&uo=4",
+        "recordingId": "apple_music:293713826",
+        "provider": "apple_music",
+        "appleTrackId": "293713826",
+        "releaseTitle": "Jelly Beatz - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/67/4f/3a674f86-dedd-c5d8-6702-8dbe456d28f6/mzaf_13163831753811995059.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/mutha-beatz/293713821?i=293713830&uo=4",
+        "evidenceLabel": "Jelly Beatz - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "293713821",
+        "appleArtistId": "280760158",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/jelly-jam/293713821",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Felguk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:57.476Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/67/4f/3a674f86-dedd-c5d8-6702-8dbe456d28f6/mzaf_13163831753811995059.plus.aac.p.m4a",
+          "sha256": "2e2789d51f0bb5449d0b28f695a3fde455a79b4a64e9ee82d5e039d4a312eff1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64d7141f8f6c0fd034f268b9b5de129c81ebdb113e811a231fb9753e9493f552",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152454693991393,
+          "checkedAt": "2026-12-18T03:30:57.476Z",
+          "recordingId": "apple_music:293713826",
+          "artist": "Felguk",
+          "song": "Jelly Jam",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/67/4f/3a674f86-dedd-c5d8-6702-8dbe456d28f6/mzaf_13163831753811995059.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cdaa6c7307791d52a3b82ce14f92b9935d3502874e3552d0b2eefbb6f8c91d34"
+        },
+        "metadataSha256": "9363a524f835df135fda2101b14f3b1d0f42e31bc008dd50a8b4f626980cce45",
+        "anchorRecordingId": "apple_music:293713830",
+        "anchorArtistName": "Felguk",
+        "anchorTrackName": "Mutha Beatz"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Steve Angello",
+        "song": "Tribal Inc.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/c9/2c/70c92c1a-1aed-937d-51b2-69bc3eed8224/mzaf_14202166740962479379.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/56/ca/45/mzi.whgwxvhb.jpg/600x600bb.jpg",
+        "release_date": "2004-06-28",
+        "duration_sec": "486.547",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "source_url": "https://music.apple.com/us/album/tribal-inc/295829499?i=295829500&uo=4",
+        "recording_id": "apple_music:295829500",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Steve Angello",
+        "song": "Tribal Inc.",
+        "recordingUrl": "https://music.apple.com/us/album/tribal-inc/295829499?i=295829500&uo=4",
+        "recordingId": "apple_music:295829500",
+        "provider": "apple_music",
+        "appleTrackId": "295829500",
+        "releaseTitle": "Tribal Inc. / Humanity 2 Man / Summer Noise / the Rain",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/c9/2c/70c92c1a-1aed-937d-51b2-69bc3eed8224/mzaf_14202166740962479379.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "evidenceLabel": "Apple Music · Late-Night Electro House · Tribal Inc.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "295829499",
+        "appleArtistId": "57935470",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tribal-inc/295829499",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Angello"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:04.060Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/c9/2c/70c92c1a-1aed-937d-51b2-69bc3eed8224/mzaf_14202166740962479379.plus.aac.p.m4a",
+          "sha256": "41e9cd0243cc1c509d481304ec27f38b7e2d051379a1264d7a11fdd6b264b207",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5cf36d7be7cddafc0122e541096c6d3ce2c91d867b4046cde9516f6d75e78d09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187673558000244,
+          "checkedAt": "2026-12-18T03:24:04.060Z",
+          "recordingId": "apple_music:295829500",
+          "artist": "Steve Angello",
+          "song": "Tribal Inc.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/c9/2c/70c92c1a-1aed-937d-51b2-69bc3eed8224/mzaf_14202166740962479379.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40695be869d85f97702f67008694e10e3d0545ceb7946d6346a93b3dae1340ad"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "Late-Night Electro House",
+          "position": 8,
+          "url": "https://music.apple.com/us/song/tribal-inc/295829500",
+          "observedAt": "2026-12-18T03:20:28.403Z",
+          "sha256": "824d5b4251e370dcc7ced9604b596f098c0d4937c2ec47f73a87e3e20a3895bd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Robert Babicz",
+        "song": "Remote Kiss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/57/0c/86570c14-6b5f-349b-5e05-7710e90c0068/mzaf_11114467965062232567.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/22/5d/4d/mzi.ilbxjpjj.jpg/600x600bb.jpg",
+        "release_date": "2010-07-12",
+        "duration_sec": "493.33",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "source_url": "https://music.apple.com/us/album/remote-kiss/379029810?i=379029816&uo=4",
+        "recording_id": "apple_music:379029816",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Robert Babicz",
+        "song": "Remote Kiss",
+        "recordingUrl": "https://music.apple.com/us/album/remote-kiss/379029810?i=379029816&uo=4",
+        "recordingId": "apple_music:379029816",
+        "provider": "apple_music",
+        "appleTrackId": "379029816",
+        "releaseTitle": "Remote Kiss - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/57/0c/86570c14-6b5f-349b-5e05-7710e90c0068/mzaf_11114467965062232567.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/late-night-electro-house/pl.b05372528f8348c0b29d902fbc8a03b7",
+        "evidenceLabel": "Apple Music · Late-Night Electro House · Remote Kiss",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "379029810",
+        "appleArtistId": "91665514",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/remote-kiss/379029810",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Babicz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:02.359Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/57/0c/86570c14-6b5f-349b-5e05-7710e90c0068/mzaf_11114467965062232567.plus.aac.p.m4a",
+          "sha256": "09992201589a196c5d6234059c5d078aacbe4bb340a2dce6b03809f48f4cdaf3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60cdefe58dfc49fefb514a3945d22da3732c02a64ca700cdf19b308bc2b0c6ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.195282646335274,
+          "checkedAt": "2026-12-18T03:24:02.359Z",
+          "recordingId": "apple_music:379029816",
+          "artist": "Robert Babicz",
+          "song": "Remote Kiss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/57/0c/86570c14-6b5f-349b-5e05-7710e90c0068/mzaf_11114467965062232567.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a53f62ad662a8c504489256d480a322af14791293e423222e4d07d395a0cffe0"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "Late-Night Electro House",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/remote-kiss/379029816",
+          "observedAt": "2026-12-18T03:20:28.403Z",
+          "sha256": "824d5b4251e370dcc7ced9604b596f098c0d4937c2ec47f73a87e3e20a3895bd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Felguk",
+        "song": "Galaxy Traveller",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/9f/fe/84/9ffe8465-29ed-f06a-c04f-46e5fd69a048/mzaf_2735217744121409599.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/10/26/27/102627be-54c9-f0c4-8ded-defa06794c3b/dj.qshiwxkb.jpg/600x600bb.jpg",
+        "release_date": "2010-04-07",
+        "duration_sec": "428.308",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/washem-and-giveem-food/405109354?i=405110029&uo=4",
+        "source_url": "https://music.apple.com/gb/album/galaxy-traveller/405109354?i=405109408&uo=4",
+        "recording_id": "apple_music:405109408",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Felguk",
+        "song": "Galaxy Traveller",
+        "recordingUrl": "https://music.apple.com/gb/album/galaxy-traveller/405109354?i=405109408&uo=4",
+        "recordingId": "apple_music:405109408",
+        "provider": "apple_music",
+        "appleTrackId": "405109408",
+        "releaseTitle": "plasma.digital 100",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/9f/fe/84/9ffe8465-29ed-f06a-c04f-46e5fd69a048/mzaf_2735217744121409599.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/washem-and-giveem-food/405109354?i=405110029&uo=4",
+        "evidenceLabel": "plasma.digital 100",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "405109354",
+        "appleArtistId": "280760158",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/galaxy-traveller/405109354",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Felguk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:59.289Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/9f/fe/84/9ffe8465-29ed-f06a-c04f-46e5fd69a048/mzaf_2735217744121409599.plus.aac.p.m4a",
+          "sha256": "c0beebdbb60095b0030ddcfca61a0d026f44b02fc53c99730d55c39121ef9c12",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f4c43c0e8b515ca93dabd181f44db806f4bab332296419b46919abda810f747e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.178951492992036,
+          "checkedAt": "2026-12-18T03:30:59.289Z",
+          "recordingId": "apple_music:405109408",
+          "artist": "Felguk",
+          "song": "Galaxy Traveller",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/9f/fe/84/9ffe8465-29ed-f06a-c04f-46e5fd69a048/mzaf_2735217744121409599.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ff2524d1733629396f41a92415606917580a1bcdec2099497a17198aba3c8da"
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:405110029",
+        "anchorArtistName": "Felguk",
+        "anchorTrackName": "WashEm And GiveEm Food"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:08:28.454Z",
+  "checkedAt": "2026-12-18T03:30:59.289Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:590419082",

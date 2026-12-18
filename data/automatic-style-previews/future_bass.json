@@ -1185,6 +1185,374 @@
           "receiptSha256": "514b0eb20bd45c64b92956d86a34ff5b8874221c68c32a8899d924fd4719e4a4"
         }
       }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "San Holo",
+        "song": "TRUE LOVE IN A MADE UP WORLD",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/99/40/a19940c2-88bc-164f-e25d-1a4c1c69112e/mzaf_13522863654087826277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/89/f6/d589f62b-57f7-7fab-1029-c0d7492800d5/8721466146317.png/600x600bb.jpg",
+        "release_date": "2026-06-05",
+        "duration_sec": "224.276",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/crying/1885473769?i=1885473770&uo=4",
+        "source_url": "https://music.apple.com/gb/album/true-love-in-a-made-up-world/1885473769?i=1885473776&uo=4",
+        "recording_id": "apple_music:1885473776",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "San Holo",
+        "song": "TRUE LOVE IN A MADE UP WORLD",
+        "recordingUrl": "https://music.apple.com/gb/album/true-love-in-a-made-up-world/1885473769?i=1885473776&uo=4",
+        "recordingId": "apple_music:1885473776",
+        "provider": "apple_music",
+        "appleTrackId": "1885473776",
+        "releaseTitle": "TRUE LOVE IN A MADE UP WORLD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/99/40/a19940c2-88bc-164f-e25d-1a4c1c69112e/mzaf_13522863654087826277.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/crying/1885473769?i=1885473770&uo=4",
+        "evidenceLabel": "TRUE LOVE IN A MADE UP WORLD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885473769",
+        "appleArtistId": "630923298",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/true-love-in-a-made-up-world/1885473769",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "San Holo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:54.213Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/99/40/a19940c2-88bc-164f-e25d-1a4c1c69112e/mzaf_13522863654087826277.plus.aac.p.m4a",
+          "sha256": "856a58938ed0e7c323db0b13a9f726f6711d90f02f4450741a2e92e24b379ec0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008707,
+            "pcmBytes": 5297632
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9a931c7661bae39cc443e503e0eb63f69c688eac9881e9c55de980762398c95c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1987020143386657,
+          "checkedAt": "2026-12-18T03:24:54.213Z",
+          "recordingId": "apple_music:1885473776",
+          "artist": "San Holo",
+          "song": "TRUE LOVE IN A MADE UP WORLD",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/99/40/a19940c2-88bc-164f-e25d-1a4c1c69112e/mzaf_13522863654087826277.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f82da8bd4ad4b16a3a4726ca3161fa74802b0e423fce1f95425c38157ad3c2f5"
+        },
+        "metadataSha256": "3da3099b0f501b1354342adab438fa2685ce1a69d616f4a1322ab8bf764f40ec",
+        "anchorRecordingId": "apple_music:1885473770",
+        "anchorArtistName": "San Holo",
+        "anchorTrackName": "CRYING ↑%"
+      }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "San Holo",
+        "song": "CLOSE YOUR EYES",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/0a/47/5f0a4760-c4cf-b561-4372-4b96fc7474c3/mzaf_14874179052398113366.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/89/f6/d589f62b-57f7-7fab-1029-c0d7492800d5/8721466146317.png/600x600bb.jpg",
+        "release_date": "2025-05-30",
+        "duration_sec": "208.966",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/crying/1885473769?i=1885473770&uo=4",
+        "source_url": "https://music.apple.com/us/album/close-your-eyes/1885473769?i=1885473780&uo=4",
+        "recording_id": "apple_music:1885473780",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "San Holo",
+        "song": "CLOSE YOUR EYES",
+        "recordingUrl": "https://music.apple.com/us/album/close-your-eyes/1885473769?i=1885473780&uo=4",
+        "recordingId": "apple_music:1885473780",
+        "provider": "apple_music",
+        "appleTrackId": "1885473780",
+        "releaseTitle": "TRUE LOVE IN A MADE UP WORLD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/0a/47/5f0a4760-c4cf-b561-4372-4b96fc7474c3/mzaf_14874179052398113366.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/crying/1885473769?i=1885473770&uo=4",
+        "evidenceLabel": "TRUE LOVE IN A MADE UP WORLD",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885473769",
+        "appleArtistId": "630923298",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/close-your-eyes/1885473769",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "San Holo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:54.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/0a/47/5f0a4760-c4cf-b561-4372-4b96fc7474c3/mzaf_14874179052398113366.plus.aac.p.m4a",
+          "sha256": "dd2855317d456d7046c3b06e56eda109323ba759842d2bd702bae8232a34484b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.018957,
+            "pcmBytes": 5299440
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9a931c7661bae39cc443e503e0eb63f69c688eac9881e9c55de980762398c95c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1492525823372994,
+          "checkedAt": "2026-12-18T03:24:54.931Z",
+          "recordingId": "apple_music:1885473780",
+          "artist": "San Holo",
+          "song": "CLOSE YOUR EYES",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/0a/47/5f0a4760-c4cf-b561-4372-4b96fc7474c3/mzaf_14874179052398113366.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "845db20db1a6ea223443661067bde3cc27ec0235fbcb5c1176db9a53809a9d2a"
+        },
+        "metadataSha256": "162dbf4940e191f72e3c4e539d4f88c3622a4a608b2f51da882ca6f7f665b103",
+        "anchorRecordingId": "apple_music:1885473770",
+        "anchorArtistName": "San Holo",
+        "anchorTrackName": "CRYING ↑%"
+      }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "Flume",
+        "song": "Sintra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/73/af/6973aff0-4b1c-39a6-0cfb-55b4db0fcdf3/mzaf_13745772550987337536.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3c/4f/27/3c4f2706-8204-7475-2eb6-087de634c7d5/0602537241231_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-11-09",
+        "duration_sec": "155.316",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/on-top-feat-t-shirt/671804534?i=671805202&uo=4",
+        "source_url": "https://music.apple.com/de/album/sintra/671804534?i=671804925&uo=4",
+        "recording_id": "apple_music:671804925",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "Flume",
+        "song": "Sintra",
+        "recordingUrl": "https://music.apple.com/de/album/sintra/671804534?i=671804925&uo=4",
+        "recordingId": "apple_music:671804925",
+        "provider": "apple_music",
+        "appleTrackId": "671804925",
+        "releaseTitle": "Flume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/73/af/6973aff0-4b1c-39a6-0cfb-55b4db0fcdf3/mzaf_13745772550987337536.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/on-top-feat-t-shirt/671804534?i=671805202&uo=4",
+        "evidenceLabel": "Flume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "671804534",
+        "appleArtistId": "4275634",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/sintra/671804534",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flume"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:02.556Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/73/af/6973aff0-4b1c-39a6-0cfb-55b4db0fcdf3/mzaf_13745772550987337536.plus.aac.p.m4a",
+          "sha256": "edc21adc420a4b7956304cd47998223b923b288a0636e37dcbced0225b061a72",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a1d8ad9d2995a34105bc6dcc3fe5b6deda3ae063cbee199db5ab3abe6c1f94e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.161383807663413,
+          "checkedAt": "2026-12-18T03:21:02.556Z",
+          "recordingId": "apple_music:671804925",
+          "artist": "Flume",
+          "song": "Sintra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/73/af/6973aff0-4b1c-39a6-0cfb-55b4db0fcdf3/mzaf_13745772550987337536.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2614964da604696a62bd0e4fa0a0be63a47fde56bb085599e565d1e407848ced"
+        },
+        "metadataSha256": "1610ac8e60e5769a945603e226f7bf495d714fa6f494dca979a828e7d2c7d92b",
+        "anchorRecordingId": "apple_music:671805202",
+        "anchorArtistName": "Flume",
+        "anchorTrackName": "On Top"
+      }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "Flume",
+        "song": "Stay Close",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/07/a0/d907a015-c620-ce48-b3cc-bc40b05716f8/mzaf_11562277586595839732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3c/4f/27/3c4f2706-8204-7475-2eb6-087de634c7d5/0602537241231_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-11-09",
+        "duration_sec": "176.529",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/on-top-feat-t-shirt/671804534?i=671805202&uo=4",
+        "source_url": "https://music.apple.com/de/album/stay-close/671804534?i=671805303&uo=4",
+        "recording_id": "apple_music:671805303",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "Flume",
+        "song": "Stay Close",
+        "recordingUrl": "https://music.apple.com/de/album/stay-close/671804534?i=671805303&uo=4",
+        "recordingId": "apple_music:671805303",
+        "provider": "apple_music",
+        "appleTrackId": "671805303",
+        "releaseTitle": "Flume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/07/a0/d907a015-c620-ce48-b3cc-bc40b05716f8/mzaf_11562277586595839732.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/on-top-feat-t-shirt/671804534?i=671805202&uo=4",
+        "evidenceLabel": "Flume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "671804534",
+        "appleArtistId": "4275634",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/stay-close/671804534",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flume"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:06.225Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/07/a0/d907a015-c620-ce48-b3cc-bc40b05716f8/mzaf_11562277586595839732.plus.aac.p.m4a",
+          "sha256": "94e825681ba1216089a9b9cd639fa7ec51816919c5dee8c9978648cdb2586546",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a1d8ad9d2995a34105bc6dcc3fe5b6deda3ae063cbee199db5ab3abe6c1f94e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1585530833269897,
+          "checkedAt": "2026-12-18T03:21:06.225Z",
+          "recordingId": "apple_music:671805303",
+          "artist": "Flume",
+          "song": "Stay Close",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/07/a0/d907a015-c620-ce48-b3cc-bc40b05716f8/mzaf_11562277586595839732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9fe0473f4cf5504f9a2ba10ecd5ec9ae298da36bebf68d581a237c3eae1fb0a6"
+        },
+        "metadataSha256": "1610ac8e60e5769a945603e226f7bf495d714fa6f494dca979a828e7d2c7d92b",
+        "anchorRecordingId": "apple_music:671805202",
+        "anchorArtistName": "Flume",
+        "anchorTrackName": "On Top"
+      }
     }
   ],
   "identityAliases": [],
@@ -1223,7 +1591,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-17T20:09:00.640Z",
+  "checkedAt": "2026-12-18T03:24:54.931Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:679247788",

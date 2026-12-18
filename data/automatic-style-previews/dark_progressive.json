@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_progressive",
-  "checkedAt": "2026-12-18T01:14:16.753Z",
+  "checkedAt": "2026-12-18T03:21:59.194Z",
   "records": [
     {
       "row": {
@@ -4401,6 +4401,466 @@
         "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 797
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Chops",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fa/fe/97/fafe9707-299e-4a69-a183-38dbffb6b36e/mzaf_11170744850451042486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/61/4e/7f/614e7f81-a361-b544-7e1e-8a80a2974d7c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2011-02-18",
+        "duration_sec": "435.427",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "source_url": "https://music.apple.com/gb/album/chops/1627109040?i=1627109041&uo=4",
+        "recording_id": "apple_music:1627109041",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Chops",
+        "recordingUrl": "https://music.apple.com/gb/album/chops/1627109040?i=1627109041&uo=4",
+        "recordingId": "apple_music:1627109041",
+        "provider": "apple_music",
+        "appleTrackId": "1627109041",
+        "releaseTitle": "Further",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fa/fe/97/fafe9707-299e-4a69-a183-38dbffb6b36e/mzaf_11170744850451042486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "evidenceLabel": "Further",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627109040",
+        "appleArtistId": "5894247",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/chops/1627109040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grouch"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:57.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fa/fe/97/fafe9707-299e-4a69-a183-38dbffb6b36e/mzaf_11170744850451042486.plus.aac.p.m4a",
+          "sha256": "1f7827b1db77f27a0363e90d62a28c409d290c81f1c1def88e10a321b67d4b7e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c49a0b694c184301c9ad81183a61acbeee6c5c061114f49b00e107e3ccc151e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1914921066720807,
+          "checkedAt": "2026-12-18T03:21:57.311Z",
+          "recordingId": "apple_music:1627109041",
+          "artist": "Grouch",
+          "song": "Chops",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fa/fe/97/fafe9707-299e-4a69-a183-38dbffb6b36e/mzaf_11170744850451042486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d44f61f0738c60e829c216f0aee82206b6c241b3caef68f328c30b8855423e8"
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1627109109",
+        "anchorArtistName": "Grouch",
+        "anchorTrackName": "Monster"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Deep in Your Burgers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/91/83/e1918369-1667-0d63-e20a-98912e4282d3/mzaf_13920712551020834252.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/61/4e/7f/614e7f81-a361-b544-7e1e-8a80a2974d7c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2011-02-18",
+        "duration_sec": "340.107",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "source_url": "https://music.apple.com/gb/album/deep-in-your-burgers/1627109040?i=1627109042&uo=4",
+        "recording_id": "apple_music:1627109042",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Grouch",
+        "song": "Deep in Your Burgers",
+        "recordingUrl": "https://music.apple.com/gb/album/deep-in-your-burgers/1627109040?i=1627109042&uo=4",
+        "recordingId": "apple_music:1627109042",
+        "provider": "apple_music",
+        "appleTrackId": "1627109042",
+        "releaseTitle": "Further",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/91/83/e1918369-1667-0d63-e20a-98912e4282d3/mzaf_13920712551020834252.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/monster/1627109040?i=1627109109&uo=4",
+        "evidenceLabel": "Further",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627109040",
+        "appleArtistId": "5894247",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/deep-in-your-burgers/1627109040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grouch"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:56.557Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/91/83/e1918369-1667-0d63-e20a-98912e4282d3/mzaf_13920712551020834252.plus.aac.p.m4a",
+          "sha256": "9a354c84611c723637d8cf2aaa4deca35b5be3817070b95ef33c7e4d5328e187",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c49a0b694c184301c9ad81183a61acbeee6c5c061114f49b00e107e3ccc151e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143490551331964,
+          "checkedAt": "2026-12-18T03:21:56.557Z",
+          "recordingId": "apple_music:1627109042",
+          "artist": "Grouch",
+          "song": "Deep in Your Burgers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/91/83/e1918369-1667-0d63-e20a-98912e4282d3/mzaf_13920712551020834252.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "23169316837ae3669f7dedcef47c80055fb94bd7f7fc03293adbcaa35482d470"
+        },
+        "metadataSha256": "81567f45837bbdb22d99534ab350d5d686a137093e142ef78f5379708bd01454",
+        "anchorRecordingId": "apple_music:1627109109",
+        "anchorArtistName": "Grouch",
+        "anchorTrackName": "Monster"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "The Quickening",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/e8/3b/2ee83b38-cd09-5755-da61-e741359a5670/mzaf_10275371302423440697.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/1e/05/411e05c2-a464-bf65-f458-6380f3c0d803/5017744101042_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-05-21",
+        "duration_sec": "506.547",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-quickening/472155094?i=472155098&uo=4",
+        "recording_id": "apple_music:472155098",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "The Quickening",
+        "recordingUrl": "https://music.apple.com/gb/album/the-quickening/472155094?i=472155098&uo=4",
+        "recordingId": "apple_music:472155098",
+        "provider": "apple_music",
+        "appleTrackId": "472155098",
+        "releaseTitle": "Psychological Pyrotechnics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/e8/3b/2ee83b38-cd09-5755-da61-e741359a5670/mzaf_10275371302423440697.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "evidenceLabel": "Psychological Pyrotechnics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472155094",
+        "appleArtistId": "256838781",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-quickening/472155094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrameth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:57.680Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/e8/3b/2ee83b38-cd09-5755-da61-e741359a5670/mzaf_10275371302423440697.plus.aac.p.m4a",
+          "sha256": "f3e072a5f63fdfd78ddb7297ffbc10d74286f1d2647ceb2db61020472b322663",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66e36ddfc78c428e1ea3568dd2e9afa44584545bd345f5ecec7492d6440e6ac4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1589324449914233,
+          "checkedAt": "2026-12-18T03:21:57.680Z",
+          "recordingId": "apple_music:472155098",
+          "artist": "Tetrameth",
+          "song": "The Quickening",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/e8/3b/2ee83b38-cd09-5755-da61-e741359a5670/mzaf_10275371302423440697.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62e187486f4df9c92eaaefd8637de77e3e65bf33e8c908513b5e114ad2690c9a"
+        },
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "anchorRecordingId": "apple_music:472155237",
+        "anchorArtistName": "Tetrameth",
+        "anchorTrackName": "Jungle Weapon"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Practice in Blackness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/cf/9f/f5cf9fa8-5e1c-d670-3a25-41ca7f18a9a0/mzaf_6336161464199897210.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/1e/05/411e05c2-a464-bf65-f458-6380f3c0d803/5017744101042_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-05-21",
+        "duration_sec": "361.427",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "source_url": "https://music.apple.com/gb/album/practice-in-blackness/472155094?i=472155099&uo=4",
+        "recording_id": "apple_music:472155099",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Tetrameth",
+        "song": "Practice in Blackness",
+        "recordingUrl": "https://music.apple.com/gb/album/practice-in-blackness/472155094?i=472155099&uo=4",
+        "recordingId": "apple_music:472155099",
+        "provider": "apple_music",
+        "appleTrackId": "472155099",
+        "releaseTitle": "Psychological Pyrotechnics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/cf/9f/f5cf9fa8-5e1c-d670-3a25-41ca7f18a9a0/mzaf_6336161464199897210.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jungle-weapon/472155094?i=472155237&uo=4",
+        "evidenceLabel": "Psychological Pyrotechnics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "472155094",
+        "appleArtistId": "256838781",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/practice-in-blackness/472155094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrameth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:59.194Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/cf/9f/f5cf9fa8-5e1c-d670-3a25-41ca7f18a9a0/mzaf_6336161464199897210.plus.aac.p.m4a",
+          "sha256": "c40933de31879a54d81ebd81c39ebdad59fabc51b99a2296ccb456ebb53fd4bb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66e36ddfc78c428e1ea3568dd2e9afa44584545bd345f5ecec7492d6440e6ac4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1386965289920026,
+          "checkedAt": "2026-12-18T03:21:59.194Z",
+          "recordingId": "apple_music:472155099",
+          "artist": "Tetrameth",
+          "song": "Practice in Blackness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/cf/9f/f5cf9fa8-5e1c-d670-3a25-41ca7f18a9a0/mzaf_6336161464199897210.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33d145f0c9a9798afa1d21fc46191ab61b778f2a4196b1078d2065eb3ee9fcb8"
+        },
+        "metadataSha256": "5aaf7288668835cc0e72a35214e31bd09fc64d304a07124debef03607a4d3f32",
+        "anchorRecordingId": "apple_music:472155237",
+        "anchorArtistName": "Tetrameth",
+        "anchorTrackName": "Jungle Weapon"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "The Link",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/29/68/a129688a-6aa5-0888-b0e0-9e2036c8471e/mzaf_5715002785952170847.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/a4/29/e5a42902-e0c7-0937-7ac9-eadddefcc178/887158154003_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-18",
+        "duration_sec": "557.186",
+        "artist_genre": "dark progressive",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-link/553353579?i=553353583&uo=4",
+        "recording_id": "apple_music:553353583",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_progressive",
+        "artist": "Merkaba",
+        "song": "The Link",
+        "recordingUrl": "https://music.apple.com/us/album/the-link/553353579?i=553353583&uo=4",
+        "recordingId": "apple_music:553353583",
+        "provider": "apple_music",
+        "appleTrackId": "553353583",
+        "releaseTitle": "Language of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/29/68/a129688a-6aa5-0888-b0e0-9e2036c8471e/mzaf_5715002785952170847.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/primal-earthly-pledge/553353579?i=553353584&uo=4",
+        "evidenceLabel": "Language of Light",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "553353579",
+        "appleArtistId": "30837345",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-link/553353579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Merkaba"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:59.096Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/29/68/a129688a-6aa5-0888-b0e0-9e2036c8471e/mzaf_5715002785952170847.plus.aac.p.m4a",
+          "sha256": "7bbd035df19638ad639c2bece711abf4b6ccff5c6300a2509bbb96deb2e13ae9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c26b1ef48214f5f5f8a54e41cf2125e662f49493ed9d5977660f5a622bc6bb91",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1256417673266816,
+          "checkedAt": "2026-12-18T03:21:59.096Z",
+          "recordingId": "apple_music:553353583",
+          "artist": "Merkaba",
+          "song": "The Link",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/29/68/a129688a-6aa5-0888-b0e0-9e2036c8471e/mzaf_5715002785952170847.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "47a443c95ace8c47a5fda8a7ab7ddb190ecb24710e7ead967600d042a8f801dd"
+        },
+        "metadataSha256": "13cbf78acbc6887eeaf0987246220e7af8a0a285c405a2b5562820073b91b802",
+        "anchorRecordingId": "apple_music:553353584",
+        "anchorArtistName": "Merkaba",
+        "anchorTrackName": "Primal Earthly Pledge"
       }
     }
   ],

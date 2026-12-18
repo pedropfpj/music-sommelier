@@ -1519,12 +1519,104 @@
           "receiptSha256": "24103c64824b1aa1443bc1266fe93f91c8f6c038f8f3c570e302f9d1be683481"
         }
       }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Liam Wilson",
+        "song": "Restrictor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a7/76/59a77625-bb36-8691-fc87-c0750041d1fe/mzaf_12894520600728031537.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-10-28",
+        "duration_sec": "548.571",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nyquist/1325965470?i=1325965886&uo=4",
+        "source_url": "https://music.apple.com/us/album/restrictor/1325965470?i=1325965475&uo=4",
+        "recording_id": "apple_music:1325965475",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Liam Wilson",
+        "song": "Restrictor",
+        "recordingUrl": "https://music.apple.com/us/album/restrictor/1325965470?i=1325965475&uo=4",
+        "recordingId": "apple_music:1325965475",
+        "provider": "apple_music",
+        "appleTrackId": "1325965475",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a7/76/59a77625-bb36-8691-fc87-c0750041d1fe/mzaf_12894520600728031537.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nyquist/1325965470?i=1325965886&uo=4",
+        "evidenceLabel": "Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "380855467",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/restrictor/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Liam Wilson"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:40.861Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a7/76/59a77625-bb36-8691-fc87-c0750041d1fe/mzaf_12894520600728031537.plus.aac.p.m4a",
+          "sha256": "5138d681ca97ecb7784a0191ec77615ff59273b42e62e7f5311470048361de06",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1416973440019165,
+          "checkedAt": "2026-12-18T03:28:40.861Z",
+          "recordingId": "apple_music:1325965475",
+          "artist": "Liam Wilson",
+          "song": "Restrictor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/a7/76/59a77625-bb36-8691-fc87-c0750041d1fe/mzaf_12894520600728031537.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd1d6775bb9afc6dbb4a0b5bea2d3127b47c365470b4d7ac406bd2646db39946"
+        },
+        "metadataSha256": "838f4fc5aabecf44cd03df1a17e3f411226bf909741c60aac046c679acbf27fb",
+        "anchorRecordingId": "apple_music:1325965886",
+        "anchorArtistName": "Liam Wilson",
+        "anchorTrackName": "Nyquist"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:07:25.689Z",
+  "checkedAt": "2026-12-18T03:28:40.861Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1325965884",

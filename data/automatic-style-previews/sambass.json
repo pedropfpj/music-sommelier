@@ -1127,6 +1127,190 @@
           "receiptSha256": "5e7fbf4b22a0ae6b8b9fd9888e81dbecd71290870b8045618968b9b696ccc82f"
         }
       }
+    },
+    {
+      "row": {
+        "style": "sambass",
+        "artist": "Rica Amabis",
+        "song": "Samba Tal Sabá",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/40/02/c64002e4-27be-df2c-0c1d-dea7caa0ade4/mzaf_1900509497709463841.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ee/a0/59/eea05982-9129-d0e2-86fd-dcf077b2af35/0.jpg/600x600bb.jpg",
+        "release_date": "1999-03-09",
+        "duration_sec": "285.2",
+        "artist_genre": "sambass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/drum-n-sambass-perder-e-ganhar/1407929006?i=1407929210&uo=4",
+        "source_url": "https://music.apple.com/br/album/samba-tal-sab%C3%A1/1407929006?i=1407929060&uo=4",
+        "recording_id": "apple_music:1407929060",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "sambass",
+        "artist": "Rica Amabis",
+        "song": "Samba Tal Sabá",
+        "recordingUrl": "https://music.apple.com/br/album/samba-tal-sab%C3%A1/1407929006?i=1407929060&uo=4",
+        "recordingId": "apple_music:1407929060",
+        "provider": "apple_music",
+        "appleTrackId": "1407929060",
+        "releaseTitle": "Sambadelic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/40/02/c64002e4-27be-df2c-0c1d-dea7caa0ade4/mzaf_1900509497709463841.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/drum-n-sambass-perder-e-ganhar/1407929006?i=1407929210&uo=4",
+        "evidenceLabel": "Sambadelic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1407929006",
+        "appleArtistId": "172827643",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/samba-tal-sab%C3%A1/1407929006",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rica Amabis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:04.406Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/40/02/c64002e4-27be-df2c-0c1d-dea7caa0ade4/mzaf_1900509497709463841.plus.aac.p.m4a",
+          "sha256": "6af22a498780389ba7dcc710908307982b63a0c42f33f3e2f4a31db4494cc3ae",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a216a3916a118fb6770183df843172de882a1f462b3616f866020d8f4eae1416",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152504066009566,
+          "checkedAt": "2026-12-18T03:25:04.406Z",
+          "recordingId": "apple_music:1407929060",
+          "artist": "Rica Amabis",
+          "song": "Samba Tal Sabá",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/40/02/c64002e4-27be-df2c-0c1d-dea7caa0ade4/mzaf_1900509497709463841.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3c050ff027825fccad996d99f832c0ba74bd30754018cc775da4760dc64b8db8"
+        },
+        "metadataSha256": "34fe9b42ea0dd879c3d9411a1a6669dfd06a72ba1a00f8f516b00fd5c2ed283d",
+        "anchorRecordingId": "apple_music:1407929210",
+        "anchorArtistName": "Rica Amabis",
+        "anchorTrackName": "Drum 'n' Sambass - Perder e Ganhar"
+      }
+    },
+    {
+      "row": {
+        "style": "sambass",
+        "artist": "Rica Amabis",
+        "song": "A Falsa Baiana",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c9/5b/86c95b09-053a-b311-8f50-02f7490253d5/mzaf_1865280427957186467.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ee/a0/59/eea05982-9129-d0e2-86fd-dcf077b2af35/0.jpg/600x600bb.jpg",
+        "release_date": "1999-03-09",
+        "duration_sec": "284.867",
+        "artist_genre": "sambass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/drum-n-sambass-perder-e-ganhar/1407929006?i=1407929210&uo=4",
+        "source_url": "https://music.apple.com/br/album/a-falsa-baiana/1407929006?i=1407929201&uo=4",
+        "recording_id": "apple_music:1407929201",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "sambass",
+        "artist": "Rica Amabis",
+        "song": "A Falsa Baiana",
+        "recordingUrl": "https://music.apple.com/br/album/a-falsa-baiana/1407929006?i=1407929201&uo=4",
+        "recordingId": "apple_music:1407929201",
+        "provider": "apple_music",
+        "appleTrackId": "1407929201",
+        "releaseTitle": "Sambadelic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c9/5b/86c95b09-053a-b311-8f50-02f7490253d5/mzaf_1865280427957186467.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/drum-n-sambass-perder-e-ganhar/1407929006?i=1407929210&uo=4",
+        "evidenceLabel": "Sambadelic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1407929006",
+        "appleArtistId": "172827643",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/a-falsa-baiana/1407929006",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rica Amabis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:23.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c9/5b/86c95b09-053a-b311-8f50-02f7490253d5/mzaf_1865280427957186467.plus.aac.p.m4a",
+          "sha256": "dd0b1b1bfaf6744f8d63da948e9413cf4345aec4b10dfe2bce67f9a18473d650",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a216a3916a118fb6770183df843172de882a1f462b3616f866020d8f4eae1416",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188807856332886,
+          "checkedAt": "2026-12-18T03:25:23.561Z",
+          "recordingId": "apple_music:1407929201",
+          "artist": "Rica Amabis",
+          "song": "A Falsa Baiana",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c9/5b/86c95b09-053a-b311-8f50-02f7490253d5/mzaf_1865280427957186467.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4f79424872fc41ec6d031e6961422d27b058dc8249bd5286e0fb2e0a9142e92"
+        },
+        "metadataSha256": "34fe9b42ea0dd879c3d9411a1a6669dfd06a72ba1a00f8f516b00fd5c2ed283d",
+        "anchorRecordingId": "apple_music:1407929210",
+        "anchorArtistName": "Rica Amabis",
+        "anchorTrackName": "Drum 'n' Sambass - Perder e Ganhar"
+      }
     }
   ],
   "identityAliases": [],
@@ -1183,7 +1367,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-17T20:07:37.556Z",
+  "checkedAt": "2026-12-18T03:25:23.561Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1607398385",

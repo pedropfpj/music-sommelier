@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chillout",
-  "checkedAt": "2026-12-17T20:09:50.158Z",
+  "checkedAt": "2026-12-18T03:31:02.663Z",
   "records": [
     {
       "row": {
@@ -1313,6 +1313,926 @@
           "extraPlayCalls": 0,
           "receiptSha256": "36018ada5f19f4f8303a793f77aac1523ea257ae9974ae54a7cf028f23db379d"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Descending",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/26/78/60267826-b5e0-f51d-5e37-046bbce6ac12/mzaf_6822022157922565063.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "160.758",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/descending/1286844117?i=1286844122&uo=4",
+        "recording_id": "apple_music:1286844122",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "Descending",
+        "recordingUrl": "https://music.apple.com/us/album/descending/1286844117?i=1286844122&uo=4",
+        "recordingId": "apple_music:1286844122",
+        "provider": "apple_music",
+        "appleTrackId": "1286844122",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/26/78/60267826-b5e0-f51d-5e37-046bbce6ac12/mzaf_6822022157922565063.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/descending/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:12.047Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/26/78/60267826-b5e0-f51d-5e37-046bbce6ac12/mzaf_6822022157922565063.plus.aac.p.m4a",
+          "sha256": "b1efed5a0690b31c2451152635dd4857c3cebe80113d329234f683e8850bd05b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1781815193328526,
+          "checkedAt": "2026-12-18T03:27:12.047Z",
+          "recordingId": "apple_music:1286844122",
+          "artist": "Slow Dancing Society",
+          "song": "Descending",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/26/78/60267826-b5e0-f51d-5e37-046bbce6ac12/mzaf_6822022157922565063.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "abd4c5f0d9b97d69c1fc2343f7c3ed416cd8b06aac6fb34209b07c86e1b47693"
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "A Quiet Storm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7f/13/1b/7f131b99-11b3-066b-2688-c339f8c69d10/mzaf_5439816293400232560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/d2/51/d3d25150-d530-0c82-96a6-7b9daa7b49c8/342837.jpg/600x600bb.jpg",
+        "release_date": "2017-05-10",
+        "duration_sec": "189.544",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-quiet-storm/1286844117?i=1286844123&uo=4",
+        "recording_id": "apple_music:1286844123",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Slow Dancing Society",
+        "song": "A Quiet Storm",
+        "recordingUrl": "https://music.apple.com/us/album/a-quiet-storm/1286844117?i=1286844123&uo=4",
+        "recordingId": "apple_music:1286844123",
+        "provider": "apple_music",
+        "appleTrackId": "1286844123",
+        "releaseTitle": "My Blue Heaven",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7f/13/1b/7f131b99-11b3-066b-2688-c339f8c69d10/mzaf_5439816293400232560.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chartreuse/1286844117?i=1286844467&uo=4",
+        "evidenceLabel": "My Blue Heaven",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1286844117",
+        "appleArtistId": "204837919",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/a-quiet-storm/1286844117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slow Dancing Society"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:22.056Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7f/13/1b/7f131b99-11b3-066b-2688-c339f8c69d10/mzaf_5439816293400232560.plus.aac.p.m4a",
+          "sha256": "f632500537d88cca8475f2e8f58500ef619fe9d5bdd9b95d8b7cb977cf32630c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3b12ee07f50aae2ede372f379633b8b27b2e6724bb2e4ef4bcb9b07e6900930",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179700499673357,
+          "checkedAt": "2026-12-18T03:27:22.056Z",
+          "recordingId": "apple_music:1286844123",
+          "artist": "Slow Dancing Society",
+          "song": "A Quiet Storm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7f/13/1b/7f131b99-11b3-066b-2688-c339f8c69d10/mzaf_5439816293400232560.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b030b59409211d385c3278a6e4ad8eec7c346600d4fd84583160c0f4af4a1245"
+        },
+        "metadataSha256": "cb6d5562754124d993d0834e82847b8b149b768cc2d59a428f251ca0c081df77",
+        "anchorRecordingId": "apple_music:1286844467",
+        "anchorArtistName": "Slow Dancing Society",
+        "anchorTrackName": "Chartreuse"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "Get Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/d4/53/9dd45303-8f0b-44e0-e961-5a2abe97b93a/mzaf_15108594651877255399.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/a3/6d/46a36de6-78a0-48c4-7774-16eb51e86acf/680750887092_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-09-08",
+        "duration_sec": "180.347",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "source_url": "https://music.apple.com/us/album/get-up/1454724519?i=1454724525&uo=4",
+        "recording_id": "apple_music:1454724525",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "Get Up",
+        "recordingUrl": "https://music.apple.com/us/album/get-up/1454724519?i=1454724525&uo=4",
+        "recordingId": "apple_music:1454724525",
+        "provider": "apple_music",
+        "appleTrackId": "1454724525",
+        "releaseTitle": "Life of Leisure - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/d4/53/9dd45303-8f0b-44e0-e961-5a2abe97b93a/mzaf_15108594651877255399.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "evidenceLabel": "Life of Leisure - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1454724519",
+        "appleArtistId": "330169462",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/get-up/1454724519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Washed Out"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:02.460Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/d4/53/9dd45303-8f0b-44e0-e961-5a2abe97b93a/mzaf_15108594651877255399.plus.aac.p.m4a",
+          "sha256": "317e29e98f5c8e984a6a8062946bf42b751b64309461314fbaa1c68412cc77d9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a94e0f9434f0dafcc9750892806b15e7d0a442b14249a2659cfcc686382a663a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1501324533260884,
+          "checkedAt": "2026-12-18T03:27:02.460Z",
+          "recordingId": "apple_music:1454724525",
+          "artist": "Washed Out",
+          "song": "Get Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/d4/53/9dd45303-8f0b-44e0-e961-5a2abe97b93a/mzaf_15108594651877255399.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "92541e59ceb6f219c870f451ca31d4160d45387f19a93e644283c2cfd84fc3d2"
+        },
+        "metadataSha256": "655320bf8ed75f928c16a086f87e27b3e7a143c368d8cfc403b1813fd9251d65",
+        "anchorRecordingId": "apple_music:1454724533",
+        "anchorArtistName": "Washed Out",
+        "anchorTrackName": "Feel It All Around"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "New Theory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/c1/76/05c176bb-afac-f4d7-414d-deac2f29f630/mzaf_786043497193895131.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/a3/6d/46a36de6-78a0-48c4-7774-16eb51e86acf/680750887092_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-09-08",
+        "duration_sec": "168.68",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "source_url": "https://music.apple.com/us/album/new-theory/1454724519?i=1454724528&uo=4",
+        "recording_id": "apple_music:1454724528",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Washed Out",
+        "song": "New Theory",
+        "recordingUrl": "https://music.apple.com/us/album/new-theory/1454724519?i=1454724528&uo=4",
+        "recordingId": "apple_music:1454724528",
+        "provider": "apple_music",
+        "appleTrackId": "1454724528",
+        "releaseTitle": "Life of Leisure - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/c1/76/05c176bb-afac-f4d7-414d-deac2f29f630/mzaf_786043497193895131.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feel-it-all-around/1454724519?i=1454724533&uo=4",
+        "evidenceLabel": "Life of Leisure - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1454724519",
+        "appleArtistId": "330169462",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/new-theory/1454724519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Washed Out"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:06.726Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/c1/76/05c176bb-afac-f4d7-414d-deac2f29f630/mzaf_786043497193895131.plus.aac.p.m4a",
+          "sha256": "993a862c28f0b26feaade50c6e3c36f1ebb2ed583fced37cc21fdd3b4833b936",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a94e0f9434f0dafcc9750892806b15e7d0a442b14249a2659cfcc686382a663a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150834756991159,
+          "checkedAt": "2026-12-18T03:27:06.726Z",
+          "recordingId": "apple_music:1454724528",
+          "artist": "Washed Out",
+          "song": "New Theory",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/c1/76/05c176bb-afac-f4d7-414d-deac2f29f630/mzaf_786043497193895131.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c28a340fb3158d3ffeee20857465ae6f1a2c2f1b48a619cb37b0f39142a96df"
+        },
+        "metadataSha256": "655320bf8ed75f928c16a086f87e27b3e7a143c368d8cfc403b1813fd9251d65",
+        "anchorRecordingId": "apple_music:1454724533",
+        "anchorArtistName": "Washed Out",
+        "anchorTrackName": "Feel It All Around"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Obsidian Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/29/3c/47293cdb-9d2b-50ad-8d99-df22931d7bcc/mzaf_1888521410821500122.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/3e/de/903ede5b-4bdb-e095-fd6f-17be4db79dba/0634240351228_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-07",
+        "duration_sec": "504.056",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "source_url": "https://music.apple.com/us/album/obsidian-night/1820114291?i=1820114293&uo=4",
+        "recording_id": "apple_music:1820114293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "Obsidian Night",
+        "recordingUrl": "https://music.apple.com/us/album/obsidian-night/1820114291?i=1820114293&uo=4",
+        "recordingId": "apple_music:1820114293",
+        "provider": "apple_music",
+        "appleTrackId": "1820114293",
+        "releaseTitle": "Hope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/29/3c/47293cdb-9d2b-50ad-8d99-df22931d7bcc/mzaf_1888521410821500122.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "evidenceLabel": "Hope",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1820114291",
+        "appleArtistId": "129465816",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/obsidian-night/1820114291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sync24"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:00.027Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/29/3c/47293cdb-9d2b-50ad-8d99-df22931d7bcc/mzaf_1888521410821500122.plus.aac.p.m4a",
+          "sha256": "f1724626ded82c1d57e61c33b6edab04d617800b5c5e6802daf666c93b2b2e84",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b3e834db07ce21aac7f9472cbd2d75a8be8e4d773fa784f56189fa48930f894",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1494187096664725,
+          "checkedAt": "2026-12-18T03:31:00.027Z",
+          "recordingId": "apple_music:1820114293",
+          "artist": "Sync24",
+          "song": "Obsidian Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/29/3c/47293cdb-9d2b-50ad-8d99-df22931d7bcc/mzaf_1888521410821500122.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ebfb00e7c197c781bdd5e1541cc7e700cf987265aee26724c6a8cf1219996aee"
+        },
+        "metadataSha256": "a34cedae66f62b0e19b2c7ace53e22f0d0e1edd9458ed183c341083b94d8d5ef",
+        "anchorRecordingId": "apple_music:1820114294",
+        "anchorArtistName": "Sync24",
+        "anchorTrackName": "Bioluminescent Creatures"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "The Frog and the Bubble",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/f5/80/2cf58063-ba92-d319-0a37-a2f6af5d8c2c/mzaf_17868147831085749446.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/3e/de/903ede5b-4bdb-e095-fd6f-17be4db79dba/0634240351228_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-07",
+        "duration_sec": "278.4",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-frog-and-the-bubble/1820114291?i=1820114295&uo=4",
+        "recording_id": "apple_music:1820114295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Sync24",
+        "song": "The Frog and the Bubble",
+        "recordingUrl": "https://music.apple.com/us/album/the-frog-and-the-bubble/1820114291?i=1820114295&uo=4",
+        "recordingId": "apple_music:1820114295",
+        "provider": "apple_music",
+        "appleTrackId": "1820114295",
+        "releaseTitle": "Hope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/f5/80/2cf58063-ba92-d319-0a37-a2f6af5d8c2c/mzaf_17868147831085749446.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bioluminescent-creatures/1820114291?i=1820114294&uo=4",
+        "evidenceLabel": "Hope",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1820114291",
+        "appleArtistId": "129465816",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/the-frog-and-the-bubble/1820114291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sync24"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:02.663Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/f5/80/2cf58063-ba92-d319-0a37-a2f6af5d8c2c/mzaf_17868147831085749446.plus.aac.p.m4a",
+          "sha256": "835eb7509479dd65e19900998042410220f76e305a05f47a862ef9925d5e2d2f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b3e834db07ce21aac7f9472cbd2d75a8be8e4d773fa784f56189fa48930f894",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1412791189949867,
+          "checkedAt": "2026-12-18T03:31:02.663Z",
+          "recordingId": "apple_music:1820114295",
+          "artist": "Sync24",
+          "song": "The Frog and the Bubble",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/f5/80/2cf58063-ba92-d319-0a37-a2f6af5d8c2c/mzaf_17868147831085749446.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f329c579fdef64d1df1472e437aca0c0d6bf369d329723bd7c88df4344d6fe2c"
+        },
+        "metadataSha256": "a34cedae66f62b0e19b2c7ace53e22f0d0e1edd9458ed183c341083b94d8d5ef",
+        "anchorRecordingId": "apple_music:1820114294",
+        "anchorArtistName": "Sync24",
+        "anchorTrackName": "Bioluminescent Creatures"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Age Of Capricorn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/90/e1/a490e13e-8237-fdcf-3c55-cc027b09d64f/mzaf_7477088309335549915.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/f7/ee/18f7ee40-b891-3d7f-e0b3-e4e2470cbdac/5056818808906.png/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "232.55",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "source_url": "https://music.apple.com/us/album/age-of-capricorn/1890015523?i=1890015527&uo=4",
+        "recording_id": "apple_music:1890015527",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Age Of Capricorn",
+        "recordingUrl": "https://music.apple.com/us/album/age-of-capricorn/1890015523?i=1890015527&uo=4",
+        "recordingId": "apple_music:1890015527",
+        "provider": "apple_music",
+        "appleTrackId": "1890015527",
+        "releaseTitle": "Inferno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/90/e1/a490e13e-8237-fdcf-3c55-cc027b09d64f/mzaf_7477088309335549915.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "evidenceLabel": "Inferno",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1890015523",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/age-of-capricorn/1890015523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:04.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/90/e1/a490e13e-8237-fdcf-3c55-cc027b09d64f/mzaf_7477088309335549915.plus.aac.p.m4a",
+          "sha256": "6e0b8885ba74fae56470685804cc6f2179a4a924d0b671e326fc97965ce73936",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f69a7a1a432583a35bf4c67c9b0cd72ac64a9ac687865cecca14a50e4c293116",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1452330646626057,
+          "checkedAt": "2026-12-18T03:20:04.407Z",
+          "recordingId": "apple_music:1890015527",
+          "artist": "Boards of Canada",
+          "song": "Age Of Capricorn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/90/e1/a490e13e-8237-fdcf-3c55-cc027b09d64f/mzaf_7477088309335549915.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33248a3437dfd2229f71cb9e5551e214aca0f8673dc74eb2d8dadbe8520910c6"
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:1890015653",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "The Word Becomes Flesh"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Father And Son",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ec/17/9fec1724-4e6f-10e0-9baf-a1a2583bd90a/mzaf_3004279600850246427.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/f7/ee/18f7ee40-b891-3d7f-e0b3-e4e2470cbdac/5056818808906.png/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "204.835",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "source_url": "https://music.apple.com/us/album/father-and-son/1890015523?i=1890015528&uo=4",
+        "recording_id": "apple_music:1890015528",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Boards of Canada",
+        "song": "Father And Son",
+        "recordingUrl": "https://music.apple.com/us/album/father-and-son/1890015523?i=1890015528&uo=4",
+        "recordingId": "apple_music:1890015528",
+        "provider": "apple_music",
+        "appleTrackId": "1890015528",
+        "releaseTitle": "Inferno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ec/17/9fec1724-4e6f-10e0-9baf-a1a2583bd90a/mzaf_3004279600850246427.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-word-becomes-flesh/1890015523?i=1890015653&uo=4",
+        "evidenceLabel": "Inferno",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1890015523",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/father-and-son/1890015523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:03.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ec/17/9fec1724-4e6f-10e0-9baf-a1a2583bd90a/mzaf_3004279600850246427.plus.aac.p.m4a",
+          "sha256": "f17dc0b2cc960d0ddfe1993c9ef22f9be53f182049560e360471bb6dd1da662c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f69a7a1a432583a35bf4c67c9b0cd72ac64a9ac687865cecca14a50e4c293116",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1559709680049024,
+          "checkedAt": "2026-12-18T03:20:03.992Z",
+          "recordingId": "apple_music:1890015528",
+          "artist": "Boards of Canada",
+          "song": "Father And Son",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ec/17/9fec1724-4e6f-10e0-9baf-a1a2583bd90a/mzaf_3004279600850246427.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "51c6b0d97bde0e0947005d333834a043cad218e54c4c00b3d4c0f55fc706e18f"
+        },
+        "metadataSha256": "852b8d9f3a43d737c1160001d2f654f6666cd94f7681e2373935a79aa9c85157",
+        "anchorRecordingId": "apple_music:1890015653",
+        "anchorArtistName": "Boards of Canada",
+        "anchorTrackName": "The Word Becomes Flesh"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Zutto Mae",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/fd/e5/b4fde52e-526c-5e1a-22ce-d86db387e6da/mzaf_9314892935125569957.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/1e/b9/fc1eb983-43bb-e5cd-d4ba-55e76fcd0548/8718723330725.jpg/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "162.778",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "source_url": "https://music.apple.com/us/album/zutto-mae/6814505721?i=6814505724&uo=4",
+        "recording_id": "apple_music:6814505724",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Zutto Mae",
+        "recordingUrl": "https://music.apple.com/us/album/zutto-mae/6814505721?i=6814505724&uo=4",
+        "recordingId": "apple_music:6814505724",
+        "provider": "apple_music",
+        "appleTrackId": "6814505724",
+        "releaseTitle": "New Lights",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/fd/e5/b4fde52e-526c-5e1a-22ce-d86db387e6da/mzaf_9314892935125569957.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "evidenceLabel": "New Lights",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6814505721",
+        "appleArtistId": "1716809666",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/zutto-mae/6814505721",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igaxx"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:10.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/fd/e5/b4fde52e-526c-5e1a-22ce-d86db387e6da/mzaf_9314892935125569957.plus.aac.p.m4a",
+          "sha256": "dd0ff62333e2aaefcbdca269af3f89f45516a9e2ab1c82f63dd863b16c571e60",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009977,
+            "pcmBytes": 5297856
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f5ff8852a5c34a2a401232a5e72c80386e2d27537577dbbd18c0abbdfe41a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2003220843325515,
+          "checkedAt": "2026-12-18T03:27:10.363Z",
+          "recordingId": "apple_music:6814505724",
+          "artist": "Igaxx",
+          "song": "Zutto Mae",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/fd/e5/b4fde52e-526c-5e1a-22ce-d86db387e6da/mzaf_9314892935125569957.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57628c8a89e4cb11fa0167b8c87fde43078e155f495377260c8347fe17164d60"
+        },
+        "metadataSha256": "e4ebcf1cc11805c5f53335a96698599dfa104c83a1f67359af4d5979228f15db",
+        "anchorRecordingId": "apple_music:6814505723",
+        "anchorArtistName": "Igaxx",
+        "anchorTrackName": "Something Like Astral"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Motion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/40/ee/0740ee54-9a88-6d0e-5bee-cd882ebac70a/mzaf_11810011755510154843.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/1e/b9/fc1eb983-43bb-e5cd-d4ba-55e76fcd0548/8718723330725.jpg/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "288.462",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "source_url": "https://music.apple.com/us/album/motion/6814505721?i=6814505728&uo=4",
+        "recording_id": "apple_music:6814505728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Igaxx",
+        "song": "Motion",
+        "recordingUrl": "https://music.apple.com/us/album/motion/6814505721?i=6814505728&uo=4",
+        "recordingId": "apple_music:6814505728",
+        "provider": "apple_music",
+        "appleTrackId": "6814505728",
+        "releaseTitle": "New Lights",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/40/ee/0740ee54-9a88-6d0e-5bee-cd882ebac70a/mzaf_11810011755510154843.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/something-like-astral/6814505721?i=6814505723&uo=4",
+        "evidenceLabel": "New Lights",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6814505721",
+        "appleArtistId": "1716809666",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/motion/6814505721",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igaxx"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:30.468Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/40/ee/0740ee54-9a88-6d0e-5bee-cd882ebac70a/mzaf_11810011755510154843.plus.aac.p.m4a",
+          "sha256": "4739c777867702f833992ea80ce772147adacca97ca360261c8b8578abc0cfe2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003991,
+            "pcmBytes": 5296800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f5ff8852a5c34a2a401232a5e72c80386e2d27537577dbbd18c0abbdfe41a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1472619086588987,
+          "checkedAt": "2026-12-18T03:27:30.468Z",
+          "recordingId": "apple_music:6814505728",
+          "artist": "Igaxx",
+          "song": "Motion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/40/ee/0740ee54-9a88-6d0e-5bee-cd882ebac70a/mzaf_11810011755510154843.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1afa21ee0b553cecdd1404718196eceeac916ff8fc65ee05e6610647a6a6f784"
+        },
+        "metadataSha256": "e4ebcf1cc11805c5f53335a96698599dfa104c83a1f67359af4d5979228f15db",
+        "anchorRecordingId": "apple_music:6814505723",
+        "anchorArtistName": "Igaxx",
+        "anchorTrackName": "Something Like Astral"
       }
     }
   ],

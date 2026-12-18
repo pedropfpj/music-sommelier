@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jersey_club",
-  "checkedAt": "2026-12-17T20:09:49.123Z",
+  "checkedAt": "2026-12-18T03:27:30.388Z",
   "records": [
     {
       "row": {
@@ -1465,6 +1465,374 @@
           "extraPlayCalls": 0,
           "receiptSha256": "8171c085f501ec9a255037bb6498dd25c2a9b55703b6e59be92ef5c715a94e39"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "AM to PM",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/48/46/db4846e6-2a18-ca02-4560-411a8c1dc811/mzaf_8818712591166673126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/34/f0/b4/34f0b4b6-1095-8bda-009a-dbbc0d485b85/3663729017772_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-24",
+        "duration_sec": "132.75",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "source_url": "https://music.apple.com/us/album/am-to-pm/1208712270?i=1208713901&uo=4",
+        "recording_id": "apple_music:1208713901",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "AM to PM",
+        "recordingUrl": "https://music.apple.com/us/album/am-to-pm/1208712270?i=1208713901&uo=4",
+        "recordingId": "apple_music:1208713901",
+        "provider": "apple_music",
+        "appleTrackId": "1208713901",
+        "releaseTitle": "King",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/48/46/db4846e6-2a18-ca02-4560-411a8c1dc811/mzaf_8818712591166673126.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "evidenceLabel": "King",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208712270",
+        "appleArtistId": "514485082",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/am-to-pm/1208712270",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Jayhood"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:14.280Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/48/46/db4846e6-2a18-ca02-4560-411a8c1dc811/mzaf_8818712591166673126.plus.aac.p.m4a",
+          "sha256": "90ff6e25859c431099a62822d262976264935fe940f42a9ebfd4d69ec29b95f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "edbf5f96ba07fc01da170370470d144e8935a59be484c77c3e4efcabdcc6eed9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1074493949939064,
+          "checkedAt": "2026-12-18T03:27:14.280Z",
+          "recordingId": "apple_music:1208713901",
+          "artist": "DJ Jayhood",
+          "song": "AM to PM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/48/46/db4846e6-2a18-ca02-4560-411a8c1dc811/mzaf_8818712591166673126.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e0a028b66261c724716fdcfa39a5722c503bcb0f1031db05b46b4df91c50509"
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1208713566",
+        "anchorArtistName": "DJ Jayhood",
+        "anchorTrackName": "Hands on Ya Hips"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "Ass on the Floor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/33/34/a93334df-5dde-709b-dffe-ce4dae6f8aad/mzaf_3712236924141900625.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/34/f0/b4/34f0b4b6-1095-8bda-009a-dbbc0d485b85/3663729017772_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-24",
+        "duration_sec": "114.625",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "source_url": "https://music.apple.com/us/album/ass-on-the-floor/1208712270?i=1208714684&uo=4",
+        "recording_id": "apple_music:1208714684",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Jayhood",
+        "song": "Ass on the Floor",
+        "recordingUrl": "https://music.apple.com/us/album/ass-on-the-floor/1208712270?i=1208714684&uo=4",
+        "recordingId": "apple_music:1208714684",
+        "provider": "apple_music",
+        "appleTrackId": "1208714684",
+        "releaseTitle": "King",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/33/34/a93334df-5dde-709b-dffe-ce4dae6f8aad/mzaf_3712236924141900625.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hands-on-ya-hips-feat-adolf-joker/1208712270?i=1208713566&uo=4",
+        "evidenceLabel": "King",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208712270",
+        "appleArtistId": "514485082",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ass-on-the-floor/1208712270",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Jayhood"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:30.388Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/33/34/a93334df-5dde-709b-dffe-ce4dae6f8aad/mzaf_3712236924141900625.plus.aac.p.m4a",
+          "sha256": "402e5a86fd67552cc952025cef0a91365694fa325819f318171bac1c9cd3d74b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "edbf5f96ba07fc01da170370470d144e8935a59be484c77c3e4efcabdcc6eed9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1509026756764404,
+          "checkedAt": "2026-12-18T03:27:30.388Z",
+          "recordingId": "apple_music:1208714684",
+          "artist": "DJ Jayhood",
+          "song": "Ass on the Floor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/33/34/a93334df-5dde-709b-dffe-ce4dae6f8aad/mzaf_3712236924141900625.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3063bada413bd639116bcd69873a21b95d0c5ed49876e0b6761882bf65b8e505"
+        },
+        "metadataSha256": "41ed142999e5b48440dd08edeaca3c403d11dd957409df32cacf3a6f513189fd",
+        "anchorRecordingId": "apple_music:1208713566",
+        "anchorArtistName": "DJ Jayhood",
+        "anchorTrackName": "Hands on Ya Hips"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "UNIIQU3",
+        "song": "Shame on Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/3c/6e/933c6e9f-a280-71d0-0aa0-68a818ed1b60/mzaf_13703578608457027390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5a/c2/86/5ac28649-9791-8f28-5a35-632332797625/3663729224095_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-10-08",
+        "duration_sec": "178.286",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/unavailable-feat-r3ll/1649980411?i=1649980414&uo=4",
+        "source_url": "https://music.apple.com/gb/album/shame-on-me/1649980411?i=1649980413&uo=4",
+        "recording_id": "apple_music:1649980413",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "UNIIQU3",
+        "song": "Shame on Me",
+        "recordingUrl": "https://music.apple.com/gb/album/shame-on-me/1649980411?i=1649980413&uo=4",
+        "recordingId": "apple_music:1649980413",
+        "provider": "apple_music",
+        "appleTrackId": "1649980413",
+        "releaseTitle": "Heartbeats",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/3c/6e/933c6e9f-a280-71d0-0aa0-68a818ed1b60/mzaf_13703578608457027390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/unavailable-feat-r3ll/1649980411?i=1649980414&uo=4",
+        "evidenceLabel": "Heartbeats",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1649980411",
+        "appleArtistId": "954381329",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/shame-on-me/1649980411",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "UNIIQU3"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:56.938Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/3c/6e/933c6e9f-a280-71d0-0aa0-68a818ed1b60/mzaf_13703578608457027390.plus.aac.p.m4a",
+          "sha256": "dab4f8db89645dc4c74756b3319192cceb1e2ca324a56c183ce6c68d1b017d73",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2f5aa311da79dc8d33f3e64ddb9c5a8050eafa25366de44c8b30413c271bdb99",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.10834108734044,
+          "checkedAt": "2026-12-18T03:26:56.938Z",
+          "recordingId": "apple_music:1649980413",
+          "artist": "UNIIQU3",
+          "song": "Shame on Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/3c/6e/933c6e9f-a280-71d0-0aa0-68a818ed1b60/mzaf_13703578608457027390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9df6abfb5ab0bfff6ae3c8ef8a4cdbda9a141d2c811141bf7add0cc24ee7472e"
+        },
+        "metadataSha256": "17aa386476c17a3403ea3834e3a799b3b3cc379f665e72e10d775798c27c4a32",
+        "anchorRecordingId": "apple_music:1649980414",
+        "anchorArtistName": "UNIIQU3",
+        "anchorTrackName": "Unavailable"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Dj Sliink",
+        "song": "Put Cha Back in It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/d4/5a/b7d45a0b-5b6b-c86c-77f3-58307dc3cb3f/mzaf_17304158013182096403.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/b1/10/69/b1106924-a730-2bf8-ad05-ea1c1fe34734/816769012563.jpg/600x600bb.jpg",
+        "release_date": "2012-01-01",
+        "duration_sec": "128.955",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/vibrate/969512250?i=969512253&uo=4",
+        "source_url": "https://music.apple.com/us/album/put-cha-back-in-it/969512250?i=969512316&uo=4",
+        "recording_id": "apple_music:969512316",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Dj Sliink",
+        "song": "Put Cha Back in It",
+        "recordingUrl": "https://music.apple.com/us/album/put-cha-back-in-it/969512250?i=969512316&uo=4",
+        "recordingId": "apple_music:969512316",
+        "provider": "apple_music",
+        "appleTrackId": "969512316",
+        "releaseTitle": "Vibrate - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/d4/5a/b7d45a0b-5b6b-c86c-77f3-58307dc3cb3f/mzaf_17304158013182096403.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/vibrate/969512250?i=969512253&uo=4",
+        "evidenceLabel": "Vibrate - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "969512250",
+        "appleArtistId": "496813972",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/put-cha-back-in-it/969512250",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Sliink"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:26.596Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/d4/5a/b7d45a0b-5b6b-c86c-77f3-58307dc3cb3f/mzaf_17304158013182096403.plus.aac.p.m4a",
+          "sha256": "4bdce43a1814549282d371125221583acc70ade331aa15a21a85a609d3f57c60",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5c7c7ac94a7107fddeeda39feac3ef68214b604c08b8f08ece3741c6df1f8ac9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2003156023393613,
+          "checkedAt": "2026-12-18T03:27:26.596Z",
+          "recordingId": "apple_music:969512316",
+          "artist": "Dj Sliink",
+          "song": "Put Cha Back in It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/d4/5a/b7d45a0b-5b6b-c86c-77f3-58307dc3cb3f/mzaf_17304158013182096403.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bc32f687b8f8030a730c6d962eb3f6bbbd9efc95067b09254c5ade897e33321"
+        },
+        "metadataSha256": "61171fc271002b7a51774c2b533660ebec7ba704c6390337c051eedb23e355ae",
+        "anchorRecordingId": "apple_music:969512253",
+        "anchorArtistName": "Dj Sliink",
+        "anchorTrackName": "Vibrate"
       }
     }
   ],

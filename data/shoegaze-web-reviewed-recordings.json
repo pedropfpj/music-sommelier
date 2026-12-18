@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "shoegaze",
-  "checkedAt": "2026-12-07T17:01:30.088Z",
+  "checkedAt": "2026-12-18T03:13:45.772Z",
   "records": [
     {
       "row": {
@@ -609,6 +609,1706 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-07T17:01:30.088Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "The Verve",
+        "song": "Slide Away (2016 Remastered)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/c7/ff/d2c7ff87-4e65-7e11-7256-4f217d94d116/mzaf_10231475019349200292.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8f/e2/31/8fe2318c-8393-e34f-8435-7c9aa848d240/00602547865892.rgb.jpg/600x600bb.jpg",
+        "release_date": "1993-06-21",
+        "duration_sec": "243",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/slide-away-2016-remastered/1442805711?i=1442805716",
+        "recording_id": "apple_music:1442805716",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "The Verve",
+        "song": "Slide Away (2016 Remastered)",
+        "recordingUrl": "https://music.apple.com/us/album/slide-away-2016-remastered/1442805711?i=1442805716",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1442805716",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/c7/ff/d2c7ff87-4e65-7e11-7256-4f217d94d116/mzaf_10231475019349200292.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1442805716",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:19.269Z",
+        "appleArtistId": "528110",
+        "appleCollectionId": "1442805711",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 2,
+          "url": "https://music.apple.com/us/song/slide-away-2016-remastered/1442805716",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "0722c0cec503baedf0dc1ca26478f8a2c337b8a9203999c5138e4f96a5d6a0e8",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c89a104bab397ad393dec4643c41671ea4dfb82b35abb9336010f22cefbf8c9c",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8f/e2/31/8fe2318c-8393-e34f-8435-7c9aa848d240/00602547865892.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1761350013370713
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "The House of Love",
+        "song": "Christine (2018 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/80/1e/cd801e12-1dc4-c469-de45-b9478f67b3a0/mzaf_4465593300441768408.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6e/e5/94/6ee594fa-7c75-a1fd-9c71-f7a952ec9a12/885890744742.jpg/600x600bb.jpg",
+        "release_date": "2012-11-26",
+        "duration_sec": "207",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/christine-2018-remaster/1660293479?i=1660293490",
+        "recording_id": "apple_music:1660293490",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "The House of Love",
+        "song": "Christine (2018 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/christine-2018-remaster/1660293479?i=1660293490",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1660293490",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/80/1e/cd801e12-1dc4-c469-de45-b9478f67b3a0/mzaf_4465593300441768408.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1660293490",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:19.807Z",
+        "appleArtistId": "138122",
+        "appleCollectionId": "1660293479",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 18,
+          "url": "https://music.apple.com/us/song/christine-2018-remaster/1660293490",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "6a2e4a02433882c0e5460388d3d8e2e4b059c31f415d68a3d61db9c37a35be3f",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "42b534aab54418ad47279496e841037918b958cab3b60d8fec5e819d57a85936",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6e/e5/94/6ee594fa-7c75-a1fd-9c71-f7a952ec9a12/885890744742.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.124200361332493
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Blonde Redhead",
+        "song": "23",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/4e/19/844e1924-a041-c09e-7a1c-01a237e920d8/mzaf_10543718494368876742.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/f9/f9/c1f9f9b0-c0f7-13e2-7962-fd758fdea1f9/652637271782.png/600x600bb.jpg",
+        "release_date": "2007-04-10",
+        "duration_sec": "319",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/23/251042367?i=251042368",
+        "recording_id": "apple_music:251042368",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Blonde Redhead",
+        "song": "23",
+        "recordingUrl": "https://music.apple.com/us/album/23/251042367?i=251042368",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:251042368",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/4e/19/844e1924-a041-c09e-7a1c-01a237e920d8/mzaf_10543718494368876742.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "251042368",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:23.042Z",
+        "appleArtistId": "6112096",
+        "appleCollectionId": "251042367",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 25,
+          "url": "https://music.apple.com/us/song/23/251042368",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "e86317c96674f2cc60706ce736600dc2450935c5dbafe38165750de8beaf55d1",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "35ab09c864fa85babbbeb2210fcbbea9303148724b3dbfd8c5d887e3d417b4e3",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/f9/f9/c1f9f9b0-c0f7-13e2-7962-fd758fdea1f9/652637271782.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.193731599003118
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "A Place to Bury Strangers",
+        "song": "To Fix the Gash In Your Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/b3/62/67b362db-e67f-d9dd-b119-b8d7eeeb59ea/mzaf_10802602356884643710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/cc/c3/c6ccc3b8-c317-d0af-450d-fd3304d966cc/dj.ywzjkini.tif/600x600bb.jpg",
+        "release_date": "2006-01-01",
+        "duration_sec": "231",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/to-fix-the-gash-in-your-head/264350167?i=264350426",
+        "recording_id": "apple_music:264350426",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "A Place to Bury Strangers",
+        "song": "To Fix the Gash In Your Head",
+        "recordingUrl": "https://music.apple.com/us/album/to-fix-the-gash-in-your-head/264350167?i=264350426",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:264350426",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/b3/62/67b362db-e67f-d9dd-b119-b8d7eeeb59ea/mzaf_10802602356884643710.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "264350426",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:23.089Z",
+        "appleArtistId": "264350175",
+        "appleCollectionId": "264350167",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/to-fix-the-gash-in-your-head/264350426",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "6a3e9c70d4afb24143eb7302ecae0df31fe894e91f077264d59e0c8a27cde26d",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "ef4fd73efb9b13097bb50a92b5e61e0bf2f2f2a8ba2e5ad016a20e564c275352",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/cc/c3/c6ccc3b8-c317-d0af-450d-fd3304d966cc/dj.ywzjkini.tif/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1473631453388697
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Loop",
+        "song": "Too Real to Feel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/66/48/ca6648d7-2ae3-aad1-2135-de9add26583f/mzaf_17615675315613322553.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/03/ae/0f03ae40-ca25-e7bd-6a2a-d06d46b997e1/119900.jpg/600x600bb.jpg",
+        "release_date": "1987-11-01",
+        "duration_sec": "317",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/too-real-to-feel/1853138606?i=1853138953",
+        "recording_id": "apple_music:1853138953",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Loop",
+        "song": "Too Real to Feel",
+        "recordingUrl": "https://music.apple.com/us/album/too-real-to-feel/1853138606?i=1853138953",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1853138953",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/66/48/ca6648d7-2ae3-aad1-2135-de9add26583f/mzaf_17615675315613322553.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1853138953",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:22.020Z",
+        "appleArtistId": "3031934",
+        "appleCollectionId": "1853138606",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/too-real-to-feel/1853138953",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "94143fec779a0fd9554b201139860461044c5e2338ec90e6bd0df160c3977c4d",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c6c9f5fae1179dfb223bf3962ba76b2034df9e792bd03fde766cfbed11eac0f7",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/03/ae/0f03ae40-ca25-e7bd-6a2a-d06d46b997e1/119900.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.188654673335357
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Seefeel",
+        "song": "Climactic Phase No.3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b0/c6/afb0c622-ec29-7f72-9555-588a53849553/mzaf_1821783867850082776.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/6a/41/366a4102-a143-4206-9373-56ebef166482/644918819462.png/600x600bb.jpg",
+        "release_date": "2007-03-20",
+        "duration_sec": "505",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/climactic-phase-no-3/1475817544?i=1475817545",
+        "recording_id": "apple_music:1475817545",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Seefeel",
+        "song": "Climactic Phase No.3",
+        "recordingUrl": "https://music.apple.com/us/album/climactic-phase-no-3/1475817544?i=1475817545",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1475817545",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b0/c6/afb0c622-ec29-7f72-9555-588a53849553/mzaf_1821783867850082776.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1475817545",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:19.909Z",
+        "appleArtistId": "74460658",
+        "appleCollectionId": "1475817544",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/climactic-phase-no-3/1475817545",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ace33de901118a95ab06563e8a69b772c25723a961796ff9860b138bcb0b2e7a",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b4ce68e75b655a69fec51fec554553a180a5715bd3f937132ef061ebeff3ec72",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/6a/41/366a4102-a143-4206-9373-56ebef166482/644918819462.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.14308400300274
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "The Jesus and Mary Chain",
+        "song": "Just Like Honey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/1b/af/a71baf22-92bf-c08f-1222-1629316881d6/mzaf_10833746998537339985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e4/0e/5c/e40e5c8f-9622-c75e-b7a2-de7ce61c0a91/artwork.jpg/600x600bb.jpg",
+        "release_date": "1985-09-01",
+        "duration_sec": "182",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/just-like-honey/1676759774?i=1676759775",
+        "recording_id": "apple_music:1676759775",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "The Jesus and Mary Chain",
+        "song": "Just Like Honey",
+        "recordingUrl": "https://music.apple.com/us/album/just-like-honey/1676759774?i=1676759775",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1676759775",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/1b/af/a71baf22-92bf-c08f-1222-1629316881d6/mzaf_10833746998537339985.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1676759775",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:21.982Z",
+        "appleArtistId": "206071588",
+        "appleCollectionId": "1676759774",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/just-like-honey/1676759775",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5140358649adcb18de64096b7aac66b72959e459e45900dc360732c1b164e43f",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b169e00ff00439ff4a1ad385892fe41fc9cf75f9bfbe180b7e8beaf7413b631e",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e4/0e/5c/e40e5c8f-9622-c75e-b7a2-de7ce61c0a91/artwork.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1689500146700254
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Bailter Space",
+        "song": "Splat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/c6/62/6fc662bc-767c-f195-72c1-b930420a0451/mzaf_15156861764988862293.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ad/ea/0e/adea0e42-5ecc-5600-0f3d-6a9cbe784f55/744861014263.png/600x600bb.jpg",
+        "release_date": "2021-02-12",
+        "duration_sec": "230",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/splat/1589265457?i=1589265475",
+        "recording_id": "apple_music:1589265475",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Bailter Space",
+        "song": "Splat",
+        "recordingUrl": "https://music.apple.com/us/album/splat/1589265457?i=1589265475",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1589265475",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/c6/62/6fc662bc-767c-f195-72c1-b930420a0451/mzaf_15156861764988862293.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1589265475",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:27.138Z",
+        "appleArtistId": "61360289",
+        "appleCollectionId": "1589265457",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/splat/1589265475",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "62b1f5609ff5e0730415a3aa724f0e377e7b193e4951589034b79542b91d12aa",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "316a6d1ef45037b20427c406cc0f1c6f1eca4b28a782a629f0798c45e5dda94e",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ad/ea/0e/adea0e42-5ecc-5600-0f3d-6a9cbe784f55/744861014263.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1605953576645667
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "A.R. Kane",
+        "song": "Lollita",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/8b/64/2f8b645c-d3d3-080e-5409-87a8722f650b/mzaf_18290243345447894126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/27/5f/a8275fa9-1d40-c7c5-89bc-1bdd2df26531/652637070460.png/600x600bb.jpg",
+        "release_date": "1987-07-01",
+        "duration_sec": "259",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/lollita/531336544?i=531336548",
+        "recording_id": "apple_music:531336548",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "A.R. Kane",
+        "song": "Lollita",
+        "recordingUrl": "https://music.apple.com/us/album/lollita/531336544?i=531336548",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:531336548",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/8b/64/2f8b645c-d3d3-080e-5409-87a8722f650b/mzaf_18290243345447894126.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "531336548",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:26.976Z",
+        "appleArtistId": "3736610",
+        "appleCollectionId": "531336544",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/lollita/531336548",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "7454898c75273abbfb5c0b9f4e665e9819450d45b155ce790107c6a78f686007",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "346574a2740c451d03f68040e0183cd7298dc78c838f452a174c5e092af636e5",
+          "width": 597,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/27/5f/a8275fa9-1d40-c7c5-89bc-1bdd2df26531/652637070460.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1790583436656377
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Lilys",
+        "song": "Elizabeth Colour Wheel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/ad/52/b4ad520f-d3c2-96b0-4296-ddb584d2ed69/mzaf_14428881016363345098.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/0e/7b/1b0e7bec-44e4-95c7-1ecf-bfddcf5eae35/018663108827.png/600x600bb.jpg",
+        "release_date": "1992-09-04",
+        "duration_sec": "419",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/elizabeth-colour-wheel/1832541036?i=1832541041",
+        "recording_id": "apple_music:1832541041",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Lilys",
+        "song": "Elizabeth Colour Wheel",
+        "recordingUrl": "https://music.apple.com/us/album/elizabeth-colour-wheel/1832541036?i=1832541041",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1832541041",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/ad/52/b4ad520f-d3c2-96b0-4296-ddb584d2ed69/mzaf_14428881016363345098.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1832541041",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:27.105Z",
+        "appleArtistId": "3871622",
+        "appleCollectionId": "1832541036",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/elizabeth-colour-wheel/1832541041",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "dcc9b26e308881c270ef3fdf2b1193e9f6514f078fd2b0b294a7c37a30525beb",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c9bf3e9cb2756e2548dfe16473af3202966bfacad56b8eb6076ccafbf110047b",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/0e/7b/1b0e7bec-44e4-95c7-1ecf-bfddcf5eae35/018663108827.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1922632883361315
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "The Veldt",
+        "song": "Soul In a Jar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/8e/8d/658e8d22-3a17-7cd2-0451-bb592a295654/mzaf_6990706124751156601.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c9/c0/92/c9c092a5-7c4a-5029-3e75-6e025c7caa1b/00602557719758.rgb.jpg/600x600bb.jpg",
+        "release_date": "1993-01-01",
+        "duration_sec": "289",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/soul-in-a-jar/1442226808?i=1442227031",
+        "recording_id": "apple_music:1442227031",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "The Veldt",
+        "song": "Soul In a Jar",
+        "recordingUrl": "https://music.apple.com/us/album/soul-in-a-jar/1442226808?i=1442227031",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1442227031",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/8e/8d/658e8d22-3a17-7cd2-0451-bb592a295654/mzaf_6990706124751156601.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1442227031",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:26.933Z",
+        "appleArtistId": "610609733",
+        "appleCollectionId": "1442226808",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 43,
+          "url": "https://music.apple.com/us/song/soul-in-a-jar/1442227031",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d62cd0bcc3aa5c7d0f7236512807b26cb40666c7b8347986d140ec23d31f46c5",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4cc017101e91064da91a13648f2400514e56ff4a9e4eb7f8398cb3279483211f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c9/c0/92/c9c092a5-7c4a-5029-3e75-6e025c7caa1b/00602557719758.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.163568998340383
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Hum",
+        "song": "The Pod",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/fc/11/5ffc1138-26aa-558c-6a34-43c901578e8c/mzaf_6914052051847312838.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/21/7e/9c/217e9cb2-93f5-5a87-a7ec-3569d876cc3f/dj.bzfzcihp.jpg/600x600bb.jpg",
+        "release_date": "1995-04-11",
+        "duration_sec": "278",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/the-pod/298512389?i=298512583",
+        "recording_id": "apple_music:298512583",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Hum",
+        "song": "The Pod",
+        "recordingUrl": "https://music.apple.com/us/album/the-pod/298512389?i=298512583",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:298512583",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/fc/11/5ffc1138-26aa-558c-6a34-43c901578e8c/mzaf_6914052051847312838.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "298512583",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:27.840Z",
+        "appleArtistId": "509823",
+        "appleCollectionId": "298512389",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 45,
+          "url": "https://music.apple.com/us/song/the-pod/298512583",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d02aa7c4c6022d1f5410d9b9102e1a5eff86f02012188a646b84b2b4806e5038",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "5ffff3d532ab00a7f85bd1d9d3c1fc3b3e4be743af27dd73b9f9b6c59adaefbf",
+          "width": 596,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/21/7e/9c/217e9cb2-93f5-5a87-a7ec-3569d876cc3f/dj.bzfzcihp.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1384624706651323
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Cranes",
+        "song": "Shining Road",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/36/8f/30368f83-748a-c0d6-f0e3-fac67530bd8d/mzaf_15599672776783662042.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/ed/c8/48edc8c7-1f52-2b22-38aa-6e6599b1c586/mzi.mguzhvfa.jpg/600x600bb.jpg",
+        "release_date": "1993-12-06",
+        "duration_sec": "231",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/shining-road/270570899?i=270570902",
+        "recording_id": "apple_music:270570902",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Cranes",
+        "song": "Shining Road",
+        "recordingUrl": "https://music.apple.com/us/album/shining-road/270570899?i=270570902",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:270570902",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/36/8f/30368f83-748a-c0d6-f0e3-fac67530bd8d/mzaf_15599672776783662042.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "270570902",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:27.939Z",
+        "appleArtistId": "313977",
+        "appleCollectionId": "270570899",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/shining-road/270570902",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "c461d5a4342600f1c0ab782e46c97128fa1714efd6390dc9d6d4bc2b806960a0",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e9f9ec7a2ac2237bc99c7081ce5efc4e7afafd83d4731df5e7d85029deb8c356",
+          "width": 600,
+          "height": 577,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/ed/c8/48edc8c7-1f52-2b22-38aa-6e6599b1c586/mzi.mguzhvfa.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1588680143258174
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Flying Saucer Attack",
+        "song": "My Dreaming Hill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/4f/9c/f94f9cf4-4d1b-d4be-e98d-3c22c9a26ee4/mzaf_13511931877113456010.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/02/8c/10028c46-bc32-d200-4b2f-17ee207e0175/s05.lmagpaay.tif/600x600bb.jpg",
+        "release_date": "1993-01-01",
+        "duration_sec": "372",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/my-dreaming-hill/41500020?i=41499998",
+        "recording_id": "apple_music:41499998",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Flying Saucer Attack",
+        "song": "My Dreaming Hill",
+        "recordingUrl": "https://music.apple.com/us/album/my-dreaming-hill/41500020?i=41499998",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:41499998",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/4f/9c/f94f9cf4-4d1b-d4be-e98d-3c22c9a26ee4/mzaf_13511931877113456010.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "41499998",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:31.247Z",
+        "appleArtistId": "15145340",
+        "appleCollectionId": "41500020",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/my-dreaming-hill/41499998",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ea1250d4e67a706be117220afd403f9930de11ae2e874006ee11a781fd775752",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "6de4f674662f17d7622c705c1a2f85c35e209bbc487f6c2ec2d772993b1f5cef",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/02/8c/10028c46-bc32-d200-4b2f-17ee207e0175/s05.lmagpaay.tif/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.231013169677628
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Boris",
+        "song": "Farewell",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/78/8f/56788f37-b2ea-4cda-cf31-47f58f69d44d/mzaf_2450452555059901002.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7c/94/60/7c946034-a3f8-e1d8-6745-656ee44a5ceb/artwork.jpg/600x600bb.jpg",
+        "release_date": "2005-11-18",
+        "duration_sec": "453",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/farewell/1580076290?i=1580076291",
+        "recording_id": "apple_music:1580076291",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Boris",
+        "song": "Farewell",
+        "recordingUrl": "https://music.apple.com/us/album/farewell/1580076290?i=1580076291",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1580076291",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/78/8f/56788f37-b2ea-4cda-cf31-47f58f69d44d/mzaf_2450452555059901002.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1580076291",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:28.049Z",
+        "appleArtistId": "429514621",
+        "appleCollectionId": "1580076290",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 66,
+          "url": "https://music.apple.com/us/song/farewell/1580076291",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "7c52392fcf6038541ce25dd8ac736ff1e81a065b2fb62c5904b0d04cb0d572fe",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d50312e1f014ead7c8948dcfd1cf4a79169d7e3b6cb627b12ceb56ffe324d1ed",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7c/94/60/7c946034-a3f8-e1d8-6745-656ee44a5ceb/artwork.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.18005895733252
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Title Fight",
+        "song": "Head in the Ceiling Fan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/74/94/357494d9-9dfd-3c71-7bf3-f89977219a9a/mzaf_8115963955801915190.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/15/bb/4d15bb56-54f3-2b4f-1513-5e8ca4f3fa51/109570.jpg/600x600bb.jpg",
+        "release_date": "2012-09-18",
+        "duration_sec": "240",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/head-in-the-ceiling-fan/1880759521?i=1880759800",
+        "recording_id": "apple_music:1880759800",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Title Fight",
+        "song": "Head in the Ceiling Fan",
+        "recordingUrl": "https://music.apple.com/us/album/head-in-the-ceiling-fan/1880759521?i=1880759800",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1880759800",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/74/94/357494d9-9dfd-3c71-7bf3-f89977219a9a/mzaf_8115963955801915190.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1880759800",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:35.664Z",
+        "appleArtistId": "262589827",
+        "appleCollectionId": "1880759521",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 79,
+          "url": "https://music.apple.com/us/song/head-in-the-ceiling-fan/1880759800",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "fa75e172d3f135f52911e361a7b9e76be78b9789923e3d22cc00836e99366e2f",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c48527dbe85e39d28c0589dc6b0a32415dc1fb6820138ddb013f4c4ef50a7170",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/15/bb/4d15bb56-54f3-2b4f-1513-5e8ca4f3fa51/109570.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1873759313393846
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Pale Saints",
+        "song": "Kinky Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/50/6e/42506eea-3a82-cc1d-42d3-ee5de20fffac/mzaf_16739159243354394054.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/4f/5c/5c4f5c13-a4a3-8199-c745-8a741285b25d/652637100983.png/600x600bb.jpg",
+        "release_date": "1991-06-24",
+        "duration_sec": "244",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/kinky-love/291383178?i=291383181",
+        "recording_id": "apple_music:291383181",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Pale Saints",
+        "song": "Kinky Love",
+        "recordingUrl": "https://music.apple.com/us/album/kinky-love/291383178?i=291383181",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:291383181",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/50/6e/42506eea-3a82-cc1d-42d3-ee5de20fffac/mzaf_16739159243354394054.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "291383181",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:35.901Z",
+        "appleArtistId": "120108634",
+        "appleCollectionId": "291383178",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 83,
+          "url": "https://music.apple.com/us/song/kinky-love/291383181",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "9fb19a6b9d91672a0ee9a0ca098c82a6f88130141f71a1e68de87eb99fac4f28",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "03ae9fd8202fafb688e18bd31dc2e925f1eb049b1f9c5e27a70b7897559e3038",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/4f/5c/5c4f5c13-a4a3-8199-c745-8a741285b25d/652637100983.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.137785972999228
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Velocity Girl",
+        "song": "Crazy Town",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/af/b5/41afb502-244f-cb7f-acd7-9b0d859b08f6/mzaf_2840868580503325641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/e4/63/9be46311-20eb-4463-4462-14356247303e/s05.wakdyfbi.jpg/600x600bb.jpg",
+        "release_date": "1992-09-01",
+        "duration_sec": "228",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/crazy-town/3246985?i=3246922",
+        "recording_id": "apple_music:3246922",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Velocity Girl",
+        "song": "Crazy Town",
+        "recordingUrl": "https://music.apple.com/us/album/crazy-town/3246985?i=3246922",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:3246922",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/af/b5/41afb502-244f-cb7f-acd7-9b0d859b08f6/mzaf_2840868580503325641.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "3246922",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:35.838Z",
+        "appleArtistId": "3246917",
+        "appleCollectionId": "3246985",
+        "metadataSha256": "f95717cbedb9621b9343ddb66efd0e4f6fdf1a1bc308f7117b830f26c325aaa3",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 85,
+          "url": "https://music.apple.com/us/song/crazy-town/3246922",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "433e5ec4506284dbb173cab29e40600e167c012440359b833a14d9d4c79ffed6",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "374499707e1d6b5da169d23178ba4930ff65c1e3deca68ccc536dd539f830751",
+          "width": 352,
+          "height": 350,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/e4/63/9be46311-20eb-4463-4462-14356247303e/s05.wakdyfbi.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1851788420095795
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Engineers",
+        "song": "Clean Coloured Wire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a1/a0/1e/a1a01ef2-2481-6779-4c96-4ee0df46d4f6/mzaf_6556552248408553416.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/3a/f9/2b3af908-3b2d-1386-1bf8-03b8d9ace7e6/4050538295658.jpg/600x600bb.jpg",
+        "release_date": "2009-01-01",
+        "duration_sec": "312",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/clean-coloured-wire/1451531945?i=1451531946",
+        "recording_id": "apple_music:1451531946",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Engineers",
+        "song": "Clean Coloured Wire",
+        "recordingUrl": "https://music.apple.com/us/album/clean-coloured-wire/1451531945?i=1451531946",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1451531946",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a1/a0/1e/a1a01ef2-2481-6779-4c96-4ee0df46d4f6/mzaf_6556552248408553416.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1451531946",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:37.713Z",
+        "appleArtistId": "428018508",
+        "appleCollectionId": "1451531945",
+        "metadataSha256": "8cfefed26776764fad0c2609ef1d24d27db27191ad5684c2566d04305f107566",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 89,
+          "url": "https://music.apple.com/us/song/clean-coloured-wire/1451531946",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ff111ceee66e1b5235c3a8629cc17cab0360d83381eaba360c124c61ecd1cb1a",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "ce807907e3faa34c7ad816cbed2354cc84fc599586c7066ad833180807acb22d",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/3a/f9/2b3af908-3b2d-1386-1bf8-03b8d9ace7e6/4050538295658.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2047939263341636
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Tears Run Rings",
+        "song": "Mind the Wires",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/81/01/c78101c5-55a2-cc47-111b-277f27581089/mzaf_9571121211248146779.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/be/7d/e3be7df6-dd40-e9a0-540f-4c56ea1b0735/mzi.nxebxunn.jpg/600x600bb.jpg",
+        "release_date": "2008-04-08",
+        "duration_sec": "293",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/mind-the-wires/278496648?i=278496705",
+        "recording_id": "apple_music:278496705",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Tears Run Rings",
+        "song": "Mind the Wires",
+        "recordingUrl": "https://music.apple.com/us/album/mind-the-wires/278496648?i=278496705",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:278496705",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/81/01/c78101c5-55a2-cc47-111b-277f27581089/mzaf_9571121211248146779.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "278496705",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:37.671Z",
+        "appleArtistId": "278496650",
+        "appleCollectionId": "278496648",
+        "metadataSha256": "8cfefed26776764fad0c2609ef1d24d27db27191ad5684c2566d04305f107566",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 90,
+          "url": "https://music.apple.com/us/song/mind-the-wires/278496705",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "2d3fb6fa3ef540cbcd71bce9dffbab5277cf6e49800c75433e9111ca5c2abbf7",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "100074482f37915d537912b0373309e16b4596886a1da3c49df691fde9ead55d",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/be/7d/e3be7df6-dd40-e9a0-540f-4c56ea1b0735/mzi.nxebxunn.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1880755050065743
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Swirlies",
+        "song": "Pancake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/ea/47/c2ea4767-b816-093c-467b-1bf288a6738e/mzaf_11025100026550241169.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/35/4c/ac354c7c-f94d-f992-5f5a-af9d36d7227a/dj.sfvfbyjw.jpg/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "196",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/pancake/321147113?i=321147184",
+        "recording_id": "apple_music:321147184",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Swirlies",
+        "song": "Pancake",
+        "recordingUrl": "https://music.apple.com/us/album/pancake/321147113?i=321147184",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:321147184",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/ea/47/c2ea4767-b816-093c-467b-1bf288a6738e/mzaf_11025100026550241169.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "321147184",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:37.710Z",
+        "appleArtistId": "205714775",
+        "appleCollectionId": "321147113",
+        "metadataSha256": "8cfefed26776764fad0c2609ef1d24d27db27191ad5684c2566d04305f107566",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 91,
+          "url": "https://music.apple.com/us/song/pancake/321147184",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "637db51bba84696370c7f204f73bb04d093f81039e6ef0e4e9628e057c7ffd50",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "25306ad7336eedf66456efe229049d3d18c4a1c33040baefa0e4fa3373296f06",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/35/4c/ac354c7c-f94d-f992-5f5a-af9d36d7227a/dj.sfvfbyjw.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1816887983315745
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Lovesliescrushing",
+        "song": "babysbreath",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/ad/d9/61add95b-e4de-dff0-14ea-e2d1ca783f36/mzaf_4111436964297564924.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/5e/bd/3e5ebddf-f491-1070-4181-39097312856a/54379.jpg/600x600bb.jpg",
+        "release_date": "1993-07-15",
+        "duration_sec": "231",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/babysbreath/1813959100?i=1813959101",
+        "recording_id": "apple_music:1813959101",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Lovesliescrushing",
+        "song": "babysbreath",
+        "recordingUrl": "https://music.apple.com/us/album/babysbreath/1813959100?i=1813959101",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1813959101",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/ad/d9/61add95b-e4de-dff0-14ea-e2d1ca783f36/mzaf_4111436964297564924.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1813959101",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:35.770Z",
+        "appleArtistId": "80919399",
+        "appleCollectionId": "1813959100",
+        "metadataSha256": "8cfefed26776764fad0c2609ef1d24d27db27191ad5684c2566d04305f107566",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 93,
+          "url": "https://music.apple.com/us/song/babysbreath/1813959101",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "c7fab9bb458fe56710fa3b378cf4615769bf53885082c8202b6157112ed5f5d8",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "11e2b8bfd63647e3dc9e9c97a12d88bcbcec8f9b8384bd5ca81117062b574cf6",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/5e/bd/3e5ebddf-f491-1070-4181-39097312856a/54379.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1621629596617487
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Starflyer 59",
+        "song": "A House Wife Love Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/7f/63/347f6396-8b1b-32de-efad-a011ed899061/mzaf_3085676062251214371.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/22/af/ad/22afad1b-cfb7-858c-6ed9-e0fb83f85afc/00724347766251.jpg/600x600bb.jpg",
+        "release_date": "1995-06-27",
+        "duration_sec": "253",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/a-house-wife-love-song/724314840?i=724314989",
+        "recording_id": "apple_music:724314989",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Starflyer 59",
+        "song": "A House Wife Love Song",
+        "recordingUrl": "https://music.apple.com/us/album/a-house-wife-love-song/724314840?i=724314989",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:724314989",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/7f/63/347f6396-8b1b-32de-efad-a011ed899061/mzaf_3085676062251214371.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "724314989",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:40.246Z",
+        "appleArtistId": "468636",
+        "appleCollectionId": "724314840",
+        "metadataSha256": "8cfefed26776764fad0c2609ef1d24d27db27191ad5684c2566d04305f107566",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 94,
+          "url": "https://music.apple.com/us/song/a-house-wife-love-song/724314989",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "4b3f091c814fd1fad6e0fcbc12f7fe068256c87c0949ae651599e2f601652cbc",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "70409573ca20639cf52716b56ae34a505fb1f0a0f011973a7c83dd5bb69d7cf8",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/22/af/ad/22afad1b-cfb7-858c-6ed9-e0fb83f85afc/00724347766251.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1864252610046138
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Kitchens of Distinction",
+        "song": "Drive That Fast",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/9f/65/199f65a4-bb9c-8ec2-b9fb-ec5c1d3b8ce2/mzaf_10706858386584823710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/c8/4b/cac84bbe-76e9-98a4-70f5-13dcbdbc0a05/5016958092030.png/600x600bb.jpg",
+        "release_date": "1991-02-19",
+        "duration_sec": "336",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/drive-that-fast/1726661007?i=1726661016",
+        "recording_id": "apple_music:1726661016",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Kitchens of Distinction",
+        "song": "Drive That Fast",
+        "recordingUrl": "https://music.apple.com/us/album/drive-that-fast/1726661007?i=1726661016",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1726661016",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/9f/65/199f65a4-bb9c-8ec2-b9fb-ec5c1d3b8ce2/mzaf_10706858386584823710.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1726661016",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:45.441Z",
+        "appleArtistId": "14070677",
+        "appleCollectionId": "1726661007",
+        "metadataSha256": "8cfefed26776764fad0c2609ef1d24d27db27191ad5684c2566d04305f107566",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 95,
+          "url": "https://music.apple.com/us/song/drive-that-fast/1726661016",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "0e5e2595b05003417431b95a7fd778f70191481f87c3fc7e7b5005dd4240dc06",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "70ae285a9c74b0a028b309e80e111bdcac3dc545593d6d3713d569e3a937fd2b",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/c8/4b/cac84bbe-76e9-98a4-70f5-13dcbdbc0a05/5016958092030.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.179361845339543
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "shoegaze",
+        "artist": "Curve",
+        "song": "Nowhere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/79/ed/dd79edb0-68ad-933d-6329-94b3fd515a0a/mzaf_10422338080740833923.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/82/41/e7/8241e79d-9e83-6774-7762-32d0e8a17ee0/00731453452220.rgb.jpg/600x600bb.jpg",
+        "release_date": "1997-05-09",
+        "duration_sec": "249",
+        "artist_genre": "shoegaze",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "source_url": "https://music.apple.com/us/album/nowhere/1446014959?i=1446015403",
+        "recording_id": "apple_music:1446015403",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "shoegaze",
+        "artist": "Curve",
+        "song": "Nowhere",
+        "recordingUrl": "https://music.apple.com/us/album/nowhere/1446014959?i=1446015403",
+        "evidenceUrl": "https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7",
+        "recordingId": "apple_music:1446015403",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Essential Shoegaze and Dreampop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/79/ed/dd79edb0-68ad-933d-6329-94b3fd515a0a/mzaf_10422338080740833923.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1446015403",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:45.772Z",
+        "appleArtistId": "100065",
+        "appleCollectionId": "1446014959",
+        "metadataSha256": "8cfefed26776764fad0c2609ef1d24d27db27191ad5684c2566d04305f107566",
+        "playlist": {
+          "name": "Essential Shoegaze and Dreampop",
+          "position": 97,
+          "url": "https://music.apple.com/us/song/nowhere/1446015403",
+          "sha256": "75acdd873f02a32028cedf5cb42349dcca0ce310df35ff9dfd77783808cf8d64",
+          "observedAt": "2026-12-18T03:09:09.077Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "7202fa6b97545316aa6770b1259a80b657add610e1b34ff928faf6b78c71ad85",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "cf349e987bf6e53a977d49224b77724287250db6c666a0a4f662eabacc69ebc4",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/82/41/e7/8241e79d-9e83-6774-7762-32d0e8a17ee0/00731453452220.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1440889416685884
+        }
       }
     }
   ],

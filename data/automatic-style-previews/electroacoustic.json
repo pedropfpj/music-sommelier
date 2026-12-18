@@ -1737,12 +1737,1279 @@
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
       }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Diane Thome",
+        "song": "Ringing, Stillness, Pearl Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview22/v4/a4/62/2f/a4622f88-c211-b5fc-2de0-7e5ad687db9b/mzaf_4010449872520347343.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/45/18/eb/4518eb3a-f0aa-fc41-1793-e8cc60b35c10/044747222929.jpg/600x600bb.jpg",
+        "release_date": "2016-08-12",
+        "duration_sec": "778.0",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/masks-of-eternity-i/1141510017?i=1141510024&uo=4",
+        "source_url": "https://music.apple.com/us/album/ringing-stillness-pearl-light/1141510017?i=1141510139&uo=4",
+        "recording_id": "apple_music:1141510139",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Diane Thome",
+        "song": "Ringing, Stillness, Pearl Light",
+        "recordingUrl": "https://music.apple.com/us/album/ringing-stillness-pearl-light/1141510017?i=1141510139&uo=4",
+        "recordingId": "apple_music:1141510139",
+        "provider": "apple_music",
+        "appleTrackId": "1141510139",
+        "releaseTitle": "Palaces of Memory: Electro-acoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview22/v4/a4/62/2f/a4622f88-c211-b5fc-2de0-7e5ad687db9b/mzaf_4010449872520347343.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/masks-of-eternity-i/1141510017?i=1141510024&uo=4",
+        "evidenceLabel": "Palaces of Memory: Electro-acoustic Music",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1141510017",
+        "appleArtistId": "325387067",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/ringing-stillness-pearl-light/1141510017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Diane Thome"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:28.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview22/v4/a4/62/2f/a4622f88-c211-b5fc-2de0-7e5ad687db9b/mzaf_4010449872520347343.plus.aac.p.m4a",
+          "sha256": "518dbb899c90fe363fb4a10cba75cde0442507dc0052a06ba1d8f17942ea38b7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "05ab9a328853ef9f51aa7224e301c77147f7f768ab12fdb398a43d17b42ee839",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133530255335003,
+          "checkedAt": "2026-12-18T03:25:28.940Z",
+          "recordingId": "apple_music:1141510139",
+          "artist": "Diane Thome",
+          "song": "Ringing, Stillness, Pearl Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview22/v4/a4/62/2f/a4622f88-c211-b5fc-2de0-7e5ad687db9b/mzaf_4010449872520347343.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09b1199e2763a25f2a522f427c2975e424975eac57810a847889799f9dc8008d"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:1141510024",
+        "anchorArtistName": "Diane Thome",
+        "anchorTrackName": "Masks of Eternity: I. —"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Tom Peters & Ken Walicki",
+        "song": "Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/40/dc/86/40dc869a-8075-37df-1446-a19fcc19b380/mzaf_2063924460391092768.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/46/64/c0/4664c010-d98e-98a0-4bfa-6434a95a7fda/636160196019.jpg/600x600bb.jpg",
+        "release_date": "2017-09-08",
+        "duration_sec": "645.043",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/light/1265875793",
+        "source_url": "https://music.apple.com/us/album/light/1265875793?i=1265876247&uo=4",
+        "recording_id": "apple_music:1265876247",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Tom Peters & Ken Walicki",
+        "song": "Light",
+        "recordingUrl": "https://music.apple.com/us/album/light/1265875793?i=1265876247&uo=4",
+        "recordingId": "apple_music:1265876247",
+        "provider": "apple_music",
+        "appleTrackId": "1265876247",
+        "releaseTitle": "Cyberistan: The Electro-Acoustic Music of Ken Walicki",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/40/dc/86/40dc869a-8075-37df-1446-a19fcc19b380/mzaf_2063924460391092768.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/light/1265875793",
+        "evidenceLabel": "Apple Music · Cyberistan: The Electro-Acoustic Music of Ken Walicki",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1265875793",
+        "appleArtistId": "274030034",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/light/1265875793",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tom Peters & Ken Walicki"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:53.813Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/40/dc/86/40dc869a-8075-37df-1446-a19fcc19b380/mzaf_2063924460391092768.plus.aac.p.m4a",
+          "sha256": "be7695cd2d747c6947640e928345421fcbd763a9a0fbea7412fedfb46b67a531",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "79a2f94befbacb6d1238989b54cf237f9b85b776d6877a8f144e404916c4c890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1997007489892164,
+          "checkedAt": "2026-12-18T03:17:53.813Z",
+          "recordingId": "apple_music:1265876247",
+          "artist": "Tom Peters & Ken Walicki",
+          "song": "Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/40/dc/86/40dc869a-8075-37df-1446-a19fcc19b380/mzaf_2063924460391092768.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "67d89b44946ea1bc3c60af33dab14e3a97ab5d5a27d5e86e4445df00662fd613"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Jennifer Hymer",
+        "song": "Tine Curve Preludes: Movement III",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/be/05/5bbe05d7-4d2f-bd2a-e8f0-f3e96cc40bde/mzaf_18364179121845955456.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/8d/f7/f38df7eb-34f8-b90b-a99a-b938f36e8757/34061171027.jpg/600x600bb.jpg",
+        "release_date": "2018-04-01",
+        "duration_sec": "196.973",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tine-curve-preludes-movement-i/1360794477?i=1360794543&uo=4",
+        "source_url": "https://music.apple.com/us/album/tine-curve-preludes-movement-iii/1360794477?i=1360794549&uo=4",
+        "recording_id": "apple_music:1360794549",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Jennifer Hymer",
+        "song": "Tine Curve Preludes: Movement III",
+        "recordingUrl": "https://music.apple.com/us/album/tine-curve-preludes-movement-iii/1360794477?i=1360794549&uo=4",
+        "recordingId": "apple_music:1360794549",
+        "provider": "apple_music",
+        "appleTrackId": "1360794549",
+        "releaseTitle": "Anthony Paul De Ritis: Electroacoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/be/05/5bbe05d7-4d2f-bd2a-e8f0-f3e96cc40bde/mzaf_18364179121845955456.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tine-curve-preludes-movement-i/1360794477?i=1360794543&uo=4",
+        "evidenceLabel": "Anthony Paul De Ritis: Electroacoustic Music",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1360794477",
+        "appleArtistId": "1147991539",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/tine-curve-preludes-movement-iii/1360794477",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jennifer Hymer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:25.998Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/be/05/5bbe05d7-4d2f-bd2a-e8f0-f3e96cc40bde/mzaf_18364179121845955456.plus.aac.p.m4a",
+          "sha256": "728dc23e669eaf05158371395ab2519e2572cfe95f30956f3da52bb032f5627c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21094e0cbaa6e2e27d8816755778ba5f7123e455eebb8ae75bd4678a3c5e0b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1561801009926675,
+          "checkedAt": "2026-12-18T03:25:25.998Z",
+          "recordingId": "apple_music:1360794549",
+          "artist": "Jennifer Hymer",
+          "song": "Tine Curve Preludes: Movement III",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/be/05/5bbe05d7-4d2f-bd2a-e8f0-f3e96cc40bde/mzaf_18364179121845955456.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ade939841e1cd5571dd2eee68f75f0d91ca3fc62544473aec4fb748cc4866544"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:1360794543",
+        "anchorArtistName": "Jennifer Hymer",
+        "anchorTrackName": "Tine Curve Preludes: Movement I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Vicky Chow",
+        "song": "Leo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/bb/80/d4bb8090-0926-cfec-38d5-8a533fa8289e/mzaf_4467407371761265329.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/8d/f7/f38df7eb-34f8-b90b-a99a-b938f36e8757/34061171027.jpg/600x600bb.jpg",
+        "release_date": "2018-04-01",
+        "duration_sec": "217.08",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tangled-impressions/1360794477?i=1360794528&uo=4",
+        "source_url": "https://music.apple.com/us/album/leo/1360794477?i=1360794789&uo=4",
+        "recording_id": "apple_music:1360794789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Vicky Chow",
+        "song": "Leo",
+        "recordingUrl": "https://music.apple.com/us/album/leo/1360794477?i=1360794789&uo=4",
+        "recordingId": "apple_music:1360794789",
+        "provider": "apple_music",
+        "appleTrackId": "1360794789",
+        "releaseTitle": "Anthony Paul De Ritis: Electroacoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/bb/80/d4bb8090-0926-cfec-38d5-8a533fa8289e/mzaf_4467407371761265329.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tangled-impressions/1360794477?i=1360794528&uo=4",
+        "evidenceLabel": "Anthony Paul De Ritis: Electroacoustic Music",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1360794477",
+        "appleArtistId": "442525538",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/leo/1360794477",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vicky Chow"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:36.834Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/bb/80/d4bb8090-0926-cfec-38d5-8a533fa8289e/mzaf_4467407371761265329.plus.aac.p.m4a",
+          "sha256": "c672a684d4efbf35b1ee309c6afbf1ed00f0bc0bde8225d7ab282c377e6c0b23",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21094e0cbaa6e2e27d8816755778ba5f7123e455eebb8ae75bd4678a3c5e0b87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1484379136615326,
+          "checkedAt": "2026-12-18T03:25:36.834Z",
+          "recordingId": "apple_music:1360794789",
+          "artist": "Vicky Chow",
+          "song": "Leo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d4/bb/80/d4bb8090-0926-cfec-38d5-8a533fa8289e/mzaf_4467407371761265329.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "addc8572dc0639b477b59e094bc41b5b22d8d79cfee0e5cec57feaf1301634d9"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:1360794528",
+        "anchorArtistName": "Vicky Chow",
+        "anchorTrackName": "Tangled Impressions"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Suk-Jun Kim",
+        "song": "Thin Lines (2018)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/49/3f/00493fda-275c-2b05-9d9d-1e94a2cb73b1/mzaf_2227083197354067447.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/58/82/4f/58824f74-ec04-309e-bf9e-2b770a41eddc/850869006428.jpg/600x600bb.jpg",
+        "release_date": "2019-10-18",
+        "duration_sec": "655.159",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/thin-lines-2018/1483965925",
+        "source_url": "https://music.apple.com/us/album/thin-lines-2018/1483965925?i=1483966089&uo=4",
+        "recording_id": "apple_music:1483966089",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Suk-Jun Kim",
+        "song": "Thin Lines (2018)",
+        "recordingUrl": "https://music.apple.com/us/album/thin-lines-2018/1483965925?i=1483966089&uo=4",
+        "recordingId": "apple_music:1483966089",
+        "provider": "apple_music",
+        "appleTrackId": "1483966089",
+        "releaseTitle": "Humming: Electroacoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/49/3f/00493fda-275c-2b05-9d9d-1e94a2cb73b1/mzaf_2227083197354067447.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/thin-lines-2018/1483965925",
+        "evidenceLabel": "Apple Music · Humming: Electroacoustic Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1483965925",
+        "appleArtistId": "1445269528",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/thin-lines-2018/1483965925",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suk-Jun Kim"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:52.841Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/49/3f/00493fda-275c-2b05-9d9d-1e94a2cb73b1/mzaf_2227083197354067447.plus.aac.p.m4a",
+          "sha256": "d0085f8e4c4737baf7224fb06126dcddbe82a3ebabbe954203edbc915c333993",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7b626d225ef1d1e8c837bfd377b2d3059dffe1024a39545caa6ed23d0d1ed6b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2055857613438503,
+          "checkedAt": "2026-12-18T03:17:52.841Z",
+          "recordingId": "apple_music:1483966089",
+          "artist": "Suk-Jun Kim",
+          "song": "Thin Lines (2018)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/49/3f/00493fda-275c-2b05-9d9d-1e94a2cb73b1/mzaf_2227083197354067447.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f948bea038bb9289ce2788f3983d60af28fcf54e1415e920c439f462cc594532"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bruno Strobl",
+        "song": "Glasskizze",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b7/12/7b/b7127bda-1edc-35d8-266f-386d55cfe4b9/mzaf_5132765382819667666.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d1/a6/c6/d1a6c606-4d5e-ce39-9def-76f67a529a4e/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-01",
+        "duration_sec": "382.76",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/glasskizze/1624059679",
+        "source_url": "https://music.apple.com/us/album/glasskizze/1624059679?i=1624059906&uo=4",
+        "recording_id": "apple_music:1624059906",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bruno Strobl",
+        "song": "Glasskizze",
+        "recordingUrl": "https://music.apple.com/us/album/glasskizze/1624059679?i=1624059906&uo=4",
+        "recordingId": "apple_music:1624059906",
+        "provider": "apple_music",
+        "appleTrackId": "1624059906",
+        "releaseTitle": "Bruno Strobl: Electroacoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b7/12/7b/b7127bda-1edc-35d8-266f-386d55cfe4b9/mzaf_5132765382819667666.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/glasskizze/1624059679",
+        "evidenceLabel": "Apple Music · Bruno Strobl: Electroacoustic Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1624059679",
+        "appleArtistId": "351471582",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/glasskizze/1624059679",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bruno Strobl"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:50.663Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b7/12/7b/b7127bda-1edc-35d8-266f-386d55cfe4b9/mzaf_5132765382819667666.plus.aac.p.m4a",
+          "sha256": "b5a7394d6d579dbd9eb63f86efa02d533c57990b28d1d13e7c419fb398dadd3f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "59f250e7eac7465cb1246e7a81e3be2a6362193612f67c2f0bb51f21f1fe8ec5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.161772320999819,
+          "checkedAt": "2026-12-18T03:17:50.663Z",
+          "recordingId": "apple_music:1624059906",
+          "artist": "Bruno Strobl",
+          "song": "Glasskizze",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b7/12/7b/b7127bda-1edc-35d8-266f-386d55cfe4b9/mzaf_5132765382819667666.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac7c412f477e433136ba58be4a49566fd6f99219d601fe59168b3de919c813f2"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Ahmed Essyad",
+        "song": "Toubkal, Pt. I",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f8/d0/dff8d045-ff43-d246-6858-5ccb8a92a2ed/mzaf_7129077324071113890.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/a2/74/e1a2744d-0d99-4d9c-7ec1-14cd34e11810/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-11",
+        "duration_sec": "386.787",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/toubkal-pt-i/1782354886",
+        "source_url": "https://music.apple.com/us/album/toubkal-pt-i/1782354886?i=1782355070&uo=4",
+        "recording_id": "apple_music:1782355070",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Ahmed Essyad",
+        "song": "Toubkal, Pt. I",
+        "recordingUrl": "https://music.apple.com/us/album/toubkal-pt-i/1782354886?i=1782355070&uo=4",
+        "recordingId": "apple_music:1782355070",
+        "provider": "apple_music",
+        "appleTrackId": "1782355070",
+        "releaseTitle": "Moroccan Electroacoustic Music 1972-74",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f8/d0/dff8d045-ff43-d246-6858-5ccb8a92a2ed/mzaf_7129077324071113890.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/toubkal-pt-i/1782354886",
+        "evidenceLabel": "Apple Music · Moroccan Electroacoustic Music 1972-74",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1782354886",
+        "appleArtistId": "219741501",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/toubkal-pt-i/1782354886",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ahmed Essyad"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:54.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f8/d0/dff8d045-ff43-d246-6858-5ccb8a92a2ed/mzaf_7129077324071113890.plus.aac.p.m4a",
+          "sha256": "9c90d2d2e192519822007d25e389a2f501d932fb9d36251fc5f1df14d13321f7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61aa948505e4a1f21b57fb8976dbd5e57ee69ad60233c2235f329f88042d67b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1657485670062266,
+          "checkedAt": "2026-12-18T03:17:54.878Z",
+          "recordingId": "apple_music:1782355070",
+          "artist": "Ahmed Essyad",
+          "song": "Toubkal, Pt. I",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f8/d0/dff8d045-ff43-d246-6858-5ccb8a92a2ed/mzaf_7129077324071113890.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dcc89a1b2afb237d213ca3259d5889cd55da7f1ba98cf75340b516fbb131f51d"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "NARCISSUS ECHO",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/90/31/48903147-c2ec-822d-4617-128fc109508f/mzaf_2121704279856127900.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "344.683",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/narcissus-echo/1838662602?i=1838662859&uo=4",
+        "recording_id": "apple_music:1838662859",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "NARCISSUS ECHO",
+        "recordingUrl": "https://music.apple.com/us/album/narcissus-echo/1838662602?i=1838662859&uo=4",
+        "recordingId": "apple_music:1838662859",
+        "provider": "apple_music",
+        "appleTrackId": "1838662859",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/90/31/48903147-c2ec-822d-4617-128fc109508f/mzaf_2121704279856127900.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/narcissus-echo/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:06.128Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/90/31/48903147-c2ec-822d-4617-128fc109508f/mzaf_2121704279856127900.plus.aac.p.m4a",
+          "sha256": "521ddd935085896d604ec829deee5fb9ce24a18213cff905bc48354f27c8c6eb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1419326219964425,
+          "checkedAt": "2026-12-18T03:21:06.128Z",
+          "recordingId": "apple_music:1838662859",
+          "artist": "Bernard Parmegiani",
+          "song": "NARCISSUS ECHO",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/90/31/48903147-c2ec-822d-4617-128fc109508f/mzaf_2121704279856127900.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28b4a412c5efd4c401cc8ea38f78fc633c4b6cb8a2747b39aa9f3d8c173e798e"
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "SABLES",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/6a/7c/566a7c7a-b7a1-e8d0-7f2a-6ea78c6cdea6/mzaf_13922581043356443130.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/d5/b4/77d5b4b1-60e1-3f18-6e29-169fc656b648/3760179358377.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "210.947",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "source_url": "https://music.apple.com/us/album/sables/1838662602?i=1838662869&uo=4",
+        "recording_id": "apple_music:1838662869",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Bernard Parmegiani",
+        "song": "SABLES",
+        "recordingUrl": "https://music.apple.com/us/album/sables/1838662602?i=1838662869&uo=4",
+        "recordingId": "apple_music:1838662869",
+        "provider": "apple_music",
+        "appleTrackId": "1838662869",
+        "releaseTitle": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/6a/7c/566a7c7a-b7a1-e8d0-7f2a-6ea78c6cdea6/mzaf_13922581043356443130.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/laraigne-le-phant-i/1838662602?i=1838662614&uo=4",
+        "evidenceLabel": "Mémoire Magnétique, Vol.3 (1967-1971) [Album]",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838662602",
+        "appleArtistId": "214539079",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sables/1838662602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernard Parmegiani"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:14.183Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/6a/7c/566a7c7a-b7a1-e8d0-7f2a-6ea78c6cdea6/mzaf_13922581043356443130.plus.aac.p.m4a",
+          "sha256": "95176b696bc8b016b114127a3fb03b2a3388188b501f5a6826be53187786eb80",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "297693f54269521d25655b4d073d5b19aa3bae9ee4c2c082ec627369847c8029",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1520975293318205,
+          "checkedAt": "2026-12-18T03:21:14.183Z",
+          "recordingId": "apple_music:1838662869",
+          "artist": "Bernard Parmegiani",
+          "song": "SABLES",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/6a/7c/566a7c7a-b7a1-e8d0-7f2a-6ea78c6cdea6/mzaf_13922581043356443130.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a01c286859e91999222eaa9a949c02e49caba3a75d0af2ef9fa8cd126438b33b"
+        },
+        "metadataSha256": "d747f5e6162fe2508b8b536d1f49749e46c3dd8ac3572ca1eb64af3561a00b0e",
+        "anchorRecordingId": "apple_music:1838662614",
+        "anchorArtistName": "Bernard Parmegiani",
+        "anchorTrackName": "L'ARAIGNÉLÉPHANT I"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Josef Tal",
+        "song": "Piano Concerto No.6",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/7e/51/fe7e5144-e51e-f972-5eb9-7bf8909cfdf3/mzaf_6374501655563173688.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b7/31/5d/mzi.gvqaecjb.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "853.52",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/piano-concerto-no-6/265219813",
+        "source_url": "https://music.apple.com/us/album/piano-concerto-no-6/265219813?i=265220261&uo=4",
+        "recording_id": "apple_music:265220261",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Josef Tal",
+        "song": "Piano Concerto No.6",
+        "recordingUrl": "https://music.apple.com/us/album/piano-concerto-no-6/265219813?i=265220261&uo=4",
+        "recordingId": "apple_music:265220261",
+        "provider": "apple_music",
+        "appleTrackId": "265220261",
+        "releaseTitle": "Israeli Electroacoustic Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/7e/51/fe7e5144-e51e-f972-5eb9-7bf8909cfdf3/mzaf_6374501655563173688.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/piano-concerto-no-6/265219813",
+        "evidenceLabel": "Apple Music · Israeli Electroacoustic Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "265219813",
+        "appleArtistId": "265220417",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/piano-concerto-no-6/265219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Josef Tal"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:53.953Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/7e/51/fe7e5144-e51e-f972-5eb9-7bf8909cfdf3/mzaf_6374501655563173688.plus.aac.p.m4a",
+          "sha256": "72e7902e9f14aa3eaac9d88983b61ec16421f50032799b78d286d192593f9b26",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2eb7ead6a5322c87294e8132061ab9f75dcbb9392b8a42501104deb1af4cdb3f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.178437754659181,
+          "checkedAt": "2026-12-18T03:17:53.953Z",
+          "recordingId": "apple_music:265220261",
+          "artist": "Josef Tal",
+          "song": "Piano Concerto No.6",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/7e/51/fe7e5144-e51e-f972-5eb9-7bf8909cfdf3/mzaf_6374501655563173688.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56bb6b9d305636d45b1f24e79ed6e7d7d485a93c6706b9a9c41ae72024168cf2"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Jacob's Ladder",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/f4/84/c0f4849d-7e2f-e710-e661-abe2d1ad60e1/mzaf_7933242934397606480.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4e/7b/78/4e7b7883-2124-29f2-6bef-12df8d3a1c23/803680574102.jpg/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "472.493",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "source_url": "https://music.apple.com/us/album/jacobs-ladder/41364448?i=41364424&uo=4",
+        "recording_id": "apple_music:41364424",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Jacob's Ladder",
+        "recordingUrl": "https://music.apple.com/us/album/jacobs-ladder/41364448?i=41364424&uo=4",
+        "recordingId": "apple_music:41364424",
+        "provider": "apple_music",
+        "appleTrackId": "41364424",
+        "releaseTitle": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/f4/84/c0f4849d-7e2f-e710-e661-abe2d1ad60e1/mzaf_7933242934397606480.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "evidenceLabel": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41364448",
+        "appleArtistId": "41364421",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/jacobs-ladder/41364448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noah Creshevsky"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:13.106Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/f4/84/c0f4849d-7e2f-e710-e661-abe2d1ad60e1/mzaf_7933242934397606480.plus.aac.p.m4a",
+          "sha256": "cee82aea94fb534b6fa21cfa851776104c460679e61f442ef096e8378d510136",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81d702221b683362219e83788118b6ffbf3432de0f6c3ee2dfe9c2e246a5e9f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148947341341154,
+          "checkedAt": "2026-12-18T03:25:13.106Z",
+          "recordingId": "apple_music:41364424",
+          "artist": "Noah Creshevsky",
+          "song": "Jacob's Ladder",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/f4/84/c0f4849d-7e2f-e710-e661-abe2d1ad60e1/mzaf_7933242934397606480.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d00ddb3fa1001c28c79fe6924d27a2d198d19f1fc1b81d8af42094065bcb7bb2"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:41364419",
+        "anchorArtistName": "Noah Creshevsky",
+        "anchorTrackName": "Canto Di Malavita"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Vol-au-vent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7f/27/be/7f27beb7-3306-71b5-18fb-74ba9c133582/mzaf_8217194521022479692.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4e/7b/78/4e7b7883-2124-29f2-6bef-12df8d3a1c23/803680574102.jpg/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "310.213",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "source_url": "https://music.apple.com/us/album/vol-au-vent/41364448?i=41364436&uo=4",
+        "recording_id": "apple_music:41364436",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Noah Creshevsky",
+        "song": "Vol-au-vent",
+        "recordingUrl": "https://music.apple.com/us/album/vol-au-vent/41364448?i=41364436&uo=4",
+        "recordingId": "apple_music:41364436",
+        "provider": "apple_music",
+        "appleTrackId": "41364436",
+        "releaseTitle": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7f/27/be/7f27beb7-3306-71b5-18fb-74ba9c133582/mzaf_8217194521022479692.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canto-di-malavita/41364448?i=41364419&uo=4",
+        "evidenceLabel": "Hyperrealism: Electroacoustic Music By Noah Creshevsky",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41364448",
+        "appleArtistId": "41364421",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vol-au-vent/41364448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noah Creshevsky"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:22.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7f/27/be/7f27beb7-3306-71b5-18fb-74ba9c133582/mzaf_8217194521022479692.plus.aac.p.m4a",
+          "sha256": "08a40fe3836dc00bcbd083fc3e99ad5ef74bb7eae899213ca744a6a3a0115130",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81d702221b683362219e83788118b6ffbf3432de0f6c3ee2dfe9c2e246a5e9f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1423777170040883,
+          "checkedAt": "2026-12-18T03:25:22.407Z",
+          "recordingId": "apple_music:41364436",
+          "artist": "Noah Creshevsky",
+          "song": "Vol-au-vent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7f/27/be/7f27beb7-3306-71b5-18fb-74ba9c133582/mzaf_8217194521022479692.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d60a1397909cb42276d1f2339bee9315eb34e5c13891101c793ccbedf458c81"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f",
+        "anchorRecordingId": "apple_music:41364419",
+        "anchorArtistName": "Noah Creshevsky",
+        "anchorTrackName": "Canto Di Malavita"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Ake Hodell",
+        "song": "Mr. Smith in Rhodesia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/3c/a8/593ca8f9-93d3-8074-a721-5d60d4efc508/mzaf_4645883628044583727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e0/28/e4/mzi.pjnqkmbz.jpg/600x600bb.jpg",
+        "release_date": "1988-01-01",
+        "duration_sec": "982.04",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mr-smith-in-rhodesia/466195758",
+        "source_url": "https://music.apple.com/us/album/mr-smith-in-rhodesia/466195758?i=466195889&uo=4",
+        "recording_id": "apple_music:466195889",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Ake Hodell",
+        "song": "Mr. Smith in Rhodesia",
+        "recordingUrl": "https://music.apple.com/us/album/mr-smith-in-rhodesia/466195758?i=466195889&uo=4",
+        "recordingId": "apple_music:466195889",
+        "provider": "apple_music",
+        "appleTrackId": "466195889",
+        "releaseTitle": "Electro-Acoustic Music from Sweden",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/3c/a8/593ca8f9-93d3-8074-a721-5d60d4efc508/mzaf_4645883628044583727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mr-smith-in-rhodesia/466195758",
+        "evidenceLabel": "Apple Music · Electro-Acoustic Music from Sweden",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "466195758",
+        "appleArtistId": "447175450",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/mr-smith-in-rhodesia/466195758",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ake Hodell"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:51.921Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/3c/a8/593ca8f9-93d3-8074-a721-5d60d4efc508/mzaf_4645883628044583727.plus.aac.p.m4a",
+          "sha256": "9544ce4952aaa2052d8dd4d6002893c0e06d83eb1a0658e22731d6c47bff0802",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6a2f4a2e63697e7a2e04fb15d027adf335fb843401bf3914474c7cd16a504d37",
+          "width": 600,
+          "height": 510,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.119968546998118,
+          "checkedAt": "2026-12-18T03:17:51.921Z",
+          "recordingId": "apple_music:466195889",
+          "artist": "Ake Hodell",
+          "song": "Mr. Smith in Rhodesia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/3c/a8/593ca8f9-93d3-8074-a721-5d60d4efc508/mzaf_4645883628044583727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26e17d0a83a95b33b96764d3b602104084f7c26e55cdde29a4d53d1d6fa18898"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Akos Rozmann",
+        "song": "Orgelstycke 1980",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/4f/b0/1e4fb0ca-3d1f-ddff-0b11-aa45292a98ef/mzaf_3330771226175345234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e0/28/e4/mzi.pjnqkmbz.jpg/600x600bb.jpg",
+        "release_date": "1988-01-01",
+        "duration_sec": "947.6",
+        "artist_genre": "electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/orgelstycke-1980/466195758",
+        "source_url": "https://music.apple.com/us/album/orgelstycke-1980/466195758?i=466195901&uo=4",
+        "recording_id": "apple_music:466195901",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Akos Rozmann",
+        "song": "Orgelstycke 1980",
+        "recordingUrl": "https://music.apple.com/us/album/orgelstycke-1980/466195758?i=466195901&uo=4",
+        "recordingId": "apple_music:466195901",
+        "provider": "apple_music",
+        "appleTrackId": "466195901",
+        "releaseTitle": "Electro-Acoustic Music from Sweden",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/4f/b0/1e4fb0ca-3d1f-ddff-0b11-aa45292a98ef/mzaf_3330771226175345234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/orgelstycke-1980/466195758",
+        "evidenceLabel": "Apple Music · Electro-Acoustic Music from Sweden",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "466195758",
+        "appleArtistId": "281643972",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/orgelstycke-1980/466195758",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Akos Rozmann"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:50.963Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/4f/b0/1e4fb0ca-3d1f-ddff-0b11-aa45292a98ef/mzaf_3330771226175345234.plus.aac.p.m4a",
+          "sha256": "26e421ef7030f0f8345670c740551eedf7e977b3ed4bc0cde24cbf4b29923308",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6a2f4a2e63697e7a2e04fb15d027adf335fb843401bf3914474c7cd16a504d37",
+          "width": 600,
+          "height": 510,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.165971337668862,
+          "checkedAt": "2026-12-18T03:17:50.963Z",
+          "recordingId": "apple_music:466195901",
+          "artist": "Akos Rozmann",
+          "song": "Orgelstycke 1980",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/4f/b0/1e4fb0ca-3d1f-ddff-0b11-aa45292a98ef/mzaf_3330771226175345234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a05ad8f5fd55a5d4a63e611447f6778f017158518b1e148f366c89d285b8950"
+        },
+        "metadataSha256": "70d540100d43c4143caf36afff324f85313678555bd15bc252213b0fbdf0004f"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T01:13:18.550Z",
+  "checkedAt": "2026-12-18T03:25:36.834Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1589249397",

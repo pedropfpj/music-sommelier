@@ -903,12 +903,196 @@
           "approvedInputRecordSha256": "a538b46efab1d994780130fa1772cfd079435b53ba42d7c6167300b4e844dabf"
         }
       }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Funky Flow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/7c/90/f87c9047-f31d-61c1-4cd0-05cb2b8c2224/mzaf_16221386070923142002.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "297.707",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/funky-flow/1321522747?i=1321522749&uo=4",
+        "recording_id": "apple_music:1321522749",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Funky Flow",
+        "recordingUrl": "https://music.apple.com/gb/album/funky-flow/1321522747?i=1321522749&uo=4",
+        "recordingId": "apple_music:1321522749",
+        "provider": "apple_music",
+        "appleTrackId": "1321522749",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/7c/90/f87c9047-f31d-61c1-4cd0-05cb2b8c2224/mzaf_16221386070923142002.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/funky-flow/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:04.298Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/7c/90/f87c9047-f31d-61c1-4cd0-05cb2b8c2224/mzaf_16221386070923142002.plus.aac.p.m4a",
+          "sha256": "7c7d50c0217111914d8f9bdcb727f25b6c00f9f1e19a6313715c01e753de1870",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014875,
+            "pcmBytes": 5298720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197376349668441,
+          "checkedAt": "2026-12-18T03:21:04.298Z",
+          "recordingId": "apple_music:1321522749",
+          "artist": "Dillinja",
+          "song": "Funky Flow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/7c/90/f87c9047-f31d-61c1-4cd0-05cb2b8c2224/mzaf_16221386070923142002.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7f345ef15c4829c8bbd8dac5649b072aec6aba4d72824d2a137b9d622b1fb367"
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Human B Bop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/24/71/0c247122-1490-6100-3e6d-9eb337c9e69b/mzaf_6281627879600354469.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/6b/b2/4c6bb290-e1a2-5c7f-45f3-687e420137f0/190295706098.jpg/600x600bb.jpg",
+        "release_date": "2001-02-05",
+        "duration_sec": "320.8",
+        "artist_genre": "hardstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "source_url": "https://music.apple.com/gb/album/human-b-bop/1321522747?i=1321523059&uo=4",
+        "recording_id": "apple_music:1321523059",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstep",
+        "artist": "Dillinja",
+        "song": "Human B Bop",
+        "recordingUrl": "https://music.apple.com/gb/album/human-b-bop/1321522747?i=1321523059&uo=4",
+        "recordingId": "apple_music:1321523059",
+        "provider": "apple_music",
+        "appleTrackId": "1321523059",
+        "releaseTitle": "My Sound (1993-2004)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/24/71/0c247122-1490-6100-3e6d-9eb337c9e69b/mzaf_6281627879600354469.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty-ways-feat-lorreia-loushy/1321522747?i=1321523053&uo=4",
+        "evidenceLabel": "My Sound (1993-2004)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1321522747",
+        "appleArtistId": "4514127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/human-b-bop/1321522747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:10.065Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/24/71/0c247122-1490-6100-3e6d-9eb337c9e69b/mzaf_6281627879600354469.plus.aac.p.m4a",
+          "sha256": "cb25e23b0a8d3ab0dc914480269cf7a82612764d1a9c58864ee10644e01769a1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015986,
+            "pcmBytes": 5298916
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b82440d7d2a5ac6108787f1dfb89841199533ae1809d87b16f726769261c8ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.11127886432393,
+          "checkedAt": "2026-12-18T03:21:10.065Z",
+          "recordingId": "apple_music:1321523059",
+          "artist": "Dillinja",
+          "song": "Human B Bop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/24/71/0c247122-1490-6100-3e6d-9eb337c9e69b/mzaf_6281627879600354469.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ffec0e26df324c0a7e66f75788a02c6675f2de7f3255971d9df0875c7eb8719"
+        },
+        "metadataSha256": "4055176b48610247f06ce6cff9b543bd8d88f095c00a1683445db7a20fd96670",
+        "anchorRecordingId": "apple_music:1321523053",
+        "anchorArtistName": "Dillinja",
+        "anchorTrackName": "Nasty Ways (feat. Lorreia Loushy)"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:04:30.920Z",
+  "checkedAt": "2026-12-18T03:21:10.065Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:374500461",

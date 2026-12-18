@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "freeform",
-  "checkedAt": "2026-12-17T20:07:07.444Z",
+  "checkedAt": "2026-12-18T03:19:55.969Z",
   "records": [
     {
       "row": {
@@ -1366,6 +1366,466 @@
           "extraPlayCalls": 0,
           "receiptSha256": "e7aca6df7ec692ba74ce64e43b2a4773b1c0db816f9470bd99f9cae20c4bb7c9"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Hector Sector",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/c9/45/6cc945db-fc3f-a11b-a26a-a6a12f43eefe/mzaf_737371598639347972.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/bd/9c/72bd9c11-6b4a-3ec4-1567-2c69a12f5f5a/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "357.04",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "source_url": "https://music.apple.com/us/album/hector-sector/1069844937?i=1069845206&uo=4",
+        "recording_id": "apple_music:1069845206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Texas Faggott",
+        "song": "Hector Sector",
+        "recordingUrl": "https://music.apple.com/us/album/hector-sector/1069844937?i=1069845206&uo=4",
+        "recordingId": "apple_music:1069845206",
+        "provider": "apple_music",
+        "appleTrackId": "1069845206",
+        "releaseTitle": "Petoman's Peflett",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/c9/45/6cc945db-fc3f-a11b-a26a-a6a12f43eefe/mzaf_737371598639347972.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hoosianna/1069844937?i=1069845211&uo=4",
+        "evidenceLabel": "Petoman's Peflett",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1069844937",
+        "appleArtistId": "199278530",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hector-sector/1069844937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Texas Faggott"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:55.969Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/c9/45/6cc945db-fc3f-a11b-a26a-a6a12f43eefe/mzaf_737371598639347972.plus.aac.p.m4a",
+          "sha256": "78aafbdc72436be3a7eaf211c1c6e8bb77c0d87ceba530971502d8d5f54a44ca",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "560939c383335b626bdad227e824f20c46953689bd4955db78c90d51a0e67124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1569016979981663,
+          "checkedAt": "2026-12-18T03:19:55.969Z",
+          "recordingId": "apple_music:1069845206",
+          "artist": "Texas Faggott",
+          "song": "Hector Sector",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/c9/45/6cc945db-fc3f-a11b-a26a-a6a12f43eefe/mzaf_737371598639347972.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b47902c2305df38598f3e22ad22f35c2528380a04ca94619f9372e1bce67dabc"
+        },
+        "metadataSha256": "42ad3a3f1e3658b26a44d3d634d761447a465d46bf4f13c13d6d70bf086f3196",
+        "anchorRecordingId": "apple_music:1069845211",
+        "anchorArtistName": "Texas Faggott",
+        "anchorTrackName": "Hoosianna"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Akrabadabra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/6a/48/026a48c3-e50f-88aa-adc0-f62dead0b122/mzaf_5803315035775316530.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "480.0",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/akrabadabra/1437629120?i=1437629124&uo=4",
+        "recording_id": "apple_music:1437629124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Akrabadabra",
+        "recordingUrl": "https://music.apple.com/us/album/akrabadabra/1437629120?i=1437629124&uo=4",
+        "recordingId": "apple_music:1437629124",
+        "provider": "apple_music",
+        "appleTrackId": "1437629124",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/6a/48/026a48c3-e50f-88aa-adc0-f62dead0b122/mzaf_5803315035775316530.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/akrabadabra/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:41.725Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/6a/48/026a48c3-e50f-88aa-adc0-f62dead0b122/mzaf_5803315035775316530.plus.aac.p.m4a",
+          "sha256": "bfdf4688a54ae3276eaeb257653d26f21a02db94227f07744c9c6ce9d67a8763",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1631945689959116,
+          "checkedAt": "2026-12-18T03:19:41.725Z",
+          "recordingId": "apple_music:1437629124",
+          "artist": "Igor Swamp",
+          "song": "Akrabadabra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/6a/48/026a48c3-e50f-88aa-adc0-f62dead0b122/mzaf_5803315035775316530.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e477eda54663766158b0cb5b9c6dbf336940c271555e953811e25e57c5a9671d"
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Story Is a Story",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e3/96/1d/e3961d40-a3f4-4297-a589-73d66ffca7dd/mzaf_3624369007940108659.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/63/27/ef63271e-b227-7c19-2873-2f065aa9d43c/9008798267996_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-27",
+        "duration_sec": "405.405",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "source_url": "https://music.apple.com/us/album/story-is-a-story/1437629120?i=1437629134&uo=4",
+        "recording_id": "apple_music:1437629134",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Story Is a Story",
+        "recordingUrl": "https://music.apple.com/us/album/story-is-a-story/1437629120?i=1437629134&uo=4",
+        "recordingId": "apple_music:1437629134",
+        "provider": "apple_music",
+        "appleTrackId": "1437629134",
+        "releaseTitle": "Akrabadabra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e3/96/1d/e3961d40-a3f4-4297-a589-73d66ffca7dd/mzaf_3624369007940108659.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attack-from-far-east/1437629120?i=1437629133&uo=4",
+        "evidenceLabel": "Akrabadabra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437629120",
+        "appleArtistId": "272944694",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/story-is-a-story/1437629120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:44.611Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e3/96/1d/e3961d40-a3f4-4297-a589-73d66ffca7dd/mzaf_3624369007940108659.plus.aac.p.m4a",
+          "sha256": "8c4cbe2106e4eacd8a44fe42a67b79d811c40cacefb873e58de1139f0a2711bf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bef6789b3cbffef9803f33e3ff6fa7d449fd443013fef88978b52acdc4c3e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1463403533378833,
+          "checkedAt": "2026-12-18T03:19:44.611Z",
+          "recordingId": "apple_music:1437629134",
+          "artist": "Igor Swamp",
+          "song": "Story Is a Story",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e3/96/1d/e3961d40-a3f4-4297-a589-73d66ffca7dd/mzaf_3624369007940108659.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2824cc09cdda325bb9baa3f1f7c67f52928cdb1602a35374bbeaddd9f97eb71d"
+        },
+        "metadataSha256": "6be84ba2a27d289d774510046ffe2f1c4f31ceb62945d1dbe05171c3c21daf9d",
+        "anchorRecordingId": "apple_music:1437629133",
+        "anchorArtistName": "Igor Swamp",
+        "anchorTrackName": "Attack From Far East"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "At Work",
+        "song": "Lunar Odyssey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/36/56/dc365645-1ad1-f466-65e6-9a59552b52ee/mzaf_2362325892355833054.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/78/3d/b8783d7b-e64d-425a-cadd-7077b8db021f/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-11-11",
+        "duration_sec": "388.521",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/orgasmo-em-pratigi/1777818120?i=1777818126&uo=4",
+        "source_url": "https://music.apple.com/gb/album/lunar-odyssey/1777818120?i=1777818121&uo=4",
+        "recording_id": "apple_music:1777818121",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "At Work",
+        "song": "Lunar Odyssey",
+        "recordingUrl": "https://music.apple.com/gb/album/lunar-odyssey/1777818120?i=1777818121&uo=4",
+        "recordingId": "apple_music:1777818121",
+        "provider": "apple_music",
+        "appleTrackId": "1777818121",
+        "releaseTitle": "Something for Your Mind, Something for Your Ass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/36/56/dc365645-1ad1-f466-65e6-9a59552b52ee/mzaf_2362325892355833054.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/orgasmo-em-pratigi/1777818120?i=1777818126&uo=4",
+        "evidenceLabel": "Something for Your Mind, Something for Your Ass",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1777818120",
+        "appleArtistId": "252903535",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/lunar-odyssey/1777818120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "At Work"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:41.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/36/56/dc365645-1ad1-f466-65e6-9a59552b52ee/mzaf_2362325892355833054.plus.aac.p.m4a",
+          "sha256": "4ddc6da6a0e3e5a8ac0e13656d5d3e10e6f624597c815e0827f0323188f21fd2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fd4b344ad1fe2c1b5bd9b37fd82eefad966523e1e624b6de0719d0d4c53aa4c8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142894278659454,
+          "checkedAt": "2026-12-18T03:19:41.620Z",
+          "recordingId": "apple_music:1777818121",
+          "artist": "At Work",
+          "song": "Lunar Odyssey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/36/56/dc365645-1ad1-f466-65e6-9a59552b52ee/mzaf_2362325892355833054.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "837a2bd57d4217d77938aa4a7091b9eb88e1bd71b8309d1216801787235ff9ae"
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1777818126",
+        "anchorArtistName": "At Work",
+        "anchorTrackName": "Orgasmo Em Pratigi"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "At Work",
+        "song": "Bolo de Cenoura",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/c9/52/89c95251-6182-5ff8-5038-7cc96a759bc3/mzaf_13162914015990880531.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/78/3d/b8783d7b-e64d-425a-cadd-7077b8db021f/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-11-11",
+        "duration_sec": "433.424",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/orgasmo-em-pratigi/1777818120?i=1777818126&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bolo-de-cenoura/1777818120?i=1777818127&uo=4",
+        "recording_id": "apple_music:1777818127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "At Work",
+        "song": "Bolo de Cenoura",
+        "recordingUrl": "https://music.apple.com/gb/album/bolo-de-cenoura/1777818120?i=1777818127&uo=4",
+        "recordingId": "apple_music:1777818127",
+        "provider": "apple_music",
+        "appleTrackId": "1777818127",
+        "releaseTitle": "Something for Your Mind, Something for Your Ass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/c9/52/89c95251-6182-5ff8-5038-7cc96a759bc3/mzaf_13162914015990880531.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/orgasmo-em-pratigi/1777818120?i=1777818126&uo=4",
+        "evidenceLabel": "Something for Your Mind, Something for Your Ass",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1777818120",
+        "appleArtistId": "252903535",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/bolo-de-cenoura/1777818120",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "At Work"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:46.313Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/c9/52/89c95251-6182-5ff8-5038-7cc96a759bc3/mzaf_13162914015990880531.plus.aac.p.m4a",
+          "sha256": "ab9505dfe750f77e14731da3f8a914842416a98421afd8f666ded0a61e8f8f60",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.013605,
+            "pcmBytes": 5298496
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fd4b344ad1fe2c1b5bd9b37fd82eefad966523e1e624b6de0719d0d4c53aa4c8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140326841328275,
+          "checkedAt": "2026-12-18T03:19:46.313Z",
+          "recordingId": "apple_music:1777818127",
+          "artist": "At Work",
+          "song": "Bolo de Cenoura",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/c9/52/89c95251-6182-5ff8-5038-7cc96a759bc3/mzaf_13162914015990880531.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f2c80b9a67b0b8e4fcf8590e4d5f8f0a2d991dac81f5db37264bff2177159cf"
+        },
+        "metadataSha256": "1020a0d3115719ebbcaa7dd8320f0de09bdc4a57ced97c5ede4a908671a8bd00",
+        "anchorRecordingId": "apple_music:1777818126",
+        "anchorArtistName": "At Work",
+        "anchorTrackName": "Orgasmo Em Pratigi"
       }
     }
   ],

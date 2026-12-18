@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psybient",
-  "checkedAt": "2026-12-18T01:13:55.159Z",
+  "checkedAt": "2026-12-18T03:19:58.095Z",
   "records": [
     {
       "row": {
@@ -508,6 +508,466 @@
         "metadataSha256": "a5c3689574845880ea19887e14a6f4d8e843ae2ec53127760c99f799e53d4c89",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 772
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Ott",
+        "song": "From Trunch To Stromness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/4b/fe/c44bfe72-7664-a6a7-c27a-60e7e4ce69eb/mzaf_15186639930225000542.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/47/a6/07/47a607e8-4403-18bf-ec20-de3e2b9482b5/artwork.jpg/600x600bb.jpg",
+        "release_date": "2008-01-25",
+        "duration_sec": "718.307",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-queen-of-all-everything/1629469265?i=1629469660&uo=4",
+        "source_url": "https://music.apple.com/us/album/from-trunch-to-stromness/1629469265?i=1629469659&uo=4",
+        "recording_id": "apple_music:1629469659",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Ott",
+        "song": "From Trunch To Stromness",
+        "recordingUrl": "https://music.apple.com/us/album/from-trunch-to-stromness/1629469265?i=1629469659&uo=4",
+        "recordingId": "apple_music:1629469659",
+        "provider": "apple_music",
+        "appleTrackId": "1629469659",
+        "releaseTitle": "Skylon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/4b/fe/c44bfe72-7664-a6a7-c27a-60e7e4ce69eb/mzaf_15186639930225000542.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-queen-of-all-everything/1629469265?i=1629469660&uo=4",
+        "evidenceLabel": "Skylon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1629469265",
+        "appleArtistId": "414806878",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/from-trunch-to-stromness/1629469265",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ott"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:58.095Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/4b/fe/c44bfe72-7664-a6a7-c27a-60e7e4ce69eb/mzaf_15186639930225000542.plus.aac.p.m4a",
+          "sha256": "9c4fc775127559a33b535d1d55b92d41b9be48fd289aead97e1f847f05f323a5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8691f2adbb0ff718537aaa77c56bb18d3a41e17b15373f570f4d69027c00b842",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1488078646606024,
+          "checkedAt": "2026-12-18T03:19:58.095Z",
+          "recordingId": "apple_music:1629469659",
+          "artist": "Ott",
+          "song": "From Trunch To Stromness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c4/4b/fe/c44bfe72-7664-a6a7-c27a-60e7e4ce69eb/mzaf_15186639930225000542.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a4f2c858e17acfb96f4ae4aeb0dca7f4745d72c7c0cade85ad77d1550249136"
+        },
+        "metadataSha256": "a5c3689574845880ea19887e14a6f4d8e843ae2ec53127760c99f799e53d4c89",
+        "anchorRecordingId": "apple_music:1629469660",
+        "anchorArtistName": "Ott",
+        "anchorTrackName": "The Queen Of All Everything"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Androcell",
+        "song": "Efflorescence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2b/cb/de/2bcbdec1-ae4b-530d-9670-5f4964bde1a1/mzaf_14775019225320916590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/58/49/9f/mzi.kpmwlafc.jpg/600x600bb.jpg",
+        "release_date": "2006-01-01",
+        "duration_sec": "531.73",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neurosomatic-circuit/365395473?i=365395782&uo=4",
+        "source_url": "https://music.apple.com/us/album/efflorescence/365395473?i=365396363&uo=4",
+        "recording_id": "apple_music:365396363",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Androcell",
+        "song": "Efflorescence",
+        "recordingUrl": "https://music.apple.com/us/album/efflorescence/365395473?i=365396363&uo=4",
+        "recordingId": "apple_music:365396363",
+        "provider": "apple_music",
+        "appleTrackId": "365396363",
+        "releaseTitle": "Efflorescence [CD Rec 003](Chill-out / Psy-dub / Downtempo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2b/cb/de/2bcbdec1-ae4b-530d-9670-5f4964bde1a1/mzaf_14775019225320916590.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neurosomatic-circuit/365395473?i=365395782&uo=4",
+        "evidenceLabel": "Efflorescence [CD Rec 003](Chill-out / Psy-dub / Downtempo)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "365395473",
+        "appleArtistId": "268783771",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/efflorescence/365395473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Androcell"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:36.618Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2b/cb/de/2bcbdec1-ae4b-530d-9670-5f4964bde1a1/mzaf_14775019225320916590.plus.aac.p.m4a",
+          "sha256": "d0bfa3e9cbf889d2069008fcae738b5b0c951380e8165bbcc194b4c7f89fcfe1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea810106b49d9f5f61f7fd5e47e87491214129655336f10c7e0377eb94d44334",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176289650663792,
+          "checkedAt": "2026-12-18T03:19:36.618Z",
+          "recordingId": "apple_music:365396363",
+          "artist": "Androcell",
+          "song": "Efflorescence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2b/cb/de/2bcbdec1-ae4b-530d-9670-5f4964bde1a1/mzaf_14775019225320916590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f1a01b09c0c47592f26a1200f48baa27246082fe22116b1cde1c0162f92e0956"
+        },
+        "metadataSha256": "90c195f9354f670a683e6794c19fa506b8d94500c0934535abbfcb2c74d20f42",
+        "anchorRecordingId": "apple_music:365395782",
+        "anchorArtistName": "Androcell",
+        "anchorTrackName": "Neurosomatic Circuit"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Androcell",
+        "song": "Dub Crickets",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/e6/c2/e9e6c2e8-245f-0360-31e9-6a5c7e25e2a3/mzaf_4552398311279633087.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/58/49/9f/mzi.kpmwlafc.jpg/600x600bb.jpg",
+        "release_date": "2006-01-01",
+        "duration_sec": "422.597",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neurosomatic-circuit/365395473?i=365395782&uo=4",
+        "source_url": "https://music.apple.com/us/album/dub-crickets/365395473?i=365396625&uo=4",
+        "recording_id": "apple_music:365396625",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Androcell",
+        "song": "Dub Crickets",
+        "recordingUrl": "https://music.apple.com/us/album/dub-crickets/365395473?i=365396625&uo=4",
+        "recordingId": "apple_music:365396625",
+        "provider": "apple_music",
+        "appleTrackId": "365396625",
+        "releaseTitle": "Efflorescence [CD Rec 003](Chill-out / Psy-dub / Downtempo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/e6/c2/e9e6c2e8-245f-0360-31e9-6a5c7e25e2a3/mzaf_4552398311279633087.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neurosomatic-circuit/365395473?i=365395782&uo=4",
+        "evidenceLabel": "Efflorescence [CD Rec 003](Chill-out / Psy-dub / Downtempo)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "365395473",
+        "appleArtistId": "268783771",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dub-crickets/365395473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Androcell"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:36.198Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/e6/c2/e9e6c2e8-245f-0360-31e9-6a5c7e25e2a3/mzaf_4552398311279633087.plus.aac.p.m4a",
+          "sha256": "6594255508a055d68dc69595d98dbaaa2bb8b11b6288ab07d79769bb13656333",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea810106b49d9f5f61f7fd5e47e87491214129655336f10c7e0377eb94d44334",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1825397103302446,
+          "checkedAt": "2026-12-18T03:19:36.198Z",
+          "recordingId": "apple_music:365396625",
+          "artist": "Androcell",
+          "song": "Dub Crickets",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/e6/c2/e9e6c2e8-245f-0360-31e9-6a5c7e25e2a3/mzaf_4552398311279633087.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e54bab6016ad884a1ed792e376baff16a5c0a402a8717f0de636e51c755a0a6f"
+        },
+        "metadataSha256": "90c195f9354f670a683e6794c19fa506b8d94500c0934535abbfcb2c74d20f42",
+        "anchorRecordingId": "apple_music:365395782",
+        "anchorArtistName": "Androcell",
+        "anchorTrackName": "Neurosomatic Circuit"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Shpongle",
+        "song": "Botanical Dimensions",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/2f/42/c22f42e7-537f-e9db-bdd8-c4646b0aac27/mzaf_13727373504068622660.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4b/4b/ec/4b4bec01-a41d-ef90-8af9-c0121dc4b35d/630883004125_Cover.jpg/600x600bb.jpg",
+        "release_date": "2005-06-08",
+        "duration_sec": "278.082",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/outer-shpongolia/72868496?i=72868402&uo=4",
+        "source_url": "https://music.apple.com/us/album/botanical-dimensions/72868496?i=72868398&uo=4",
+        "recording_id": "apple_music:72868398",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Shpongle",
+        "song": "Botanical Dimensions",
+        "recordingUrl": "https://music.apple.com/us/album/botanical-dimensions/72868496?i=72868398&uo=4",
+        "recordingId": "apple_music:72868398",
+        "provider": "apple_music",
+        "appleTrackId": "72868398",
+        "releaseTitle": "Nothing Lasts... But Nothing Is Lost",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/2f/42/c22f42e7-537f-e9db-bdd8-c4646b0aac27/mzaf_13727373504068622660.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/outer-shpongolia/72868496?i=72868402&uo=4",
+        "evidenceLabel": "Nothing Lasts... But Nothing Is Lost",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "72868496",
+        "appleArtistId": "4695467",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/botanical-dimensions/72868496",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shpongle"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:33.544Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/2f/42/c22f42e7-537f-e9db-bdd8-c4646b0aac27/mzaf_13727373504068622660.plus.aac.p.m4a",
+          "sha256": "2c500e1361d3b5438b2296001fc737e4e7506da5c0a4839bec32ec18a3166ef4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2a59cd4db09847cbf44ccca0ec4da4297bc1c6e36149f8494bd786cfa401c474",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1735536486635776,
+          "checkedAt": "2026-12-18T03:19:33.544Z",
+          "recordingId": "apple_music:72868398",
+          "artist": "Shpongle",
+          "song": "Botanical Dimensions",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/2f/42/c22f42e7-537f-e9db-bdd8-c4646b0aac27/mzaf_13727373504068622660.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de0bb96c05d9035010f97a1a89f1ea2a548626f27b626998e55b25ce4863b392"
+        },
+        "metadataSha256": "e1cb406981c2765865440718d7e194eb3b6003500720c6d5b5b67bab7336a1c5",
+        "anchorRecordingId": "apple_music:72868402",
+        "anchorArtistName": "Shpongle",
+        "anchorTrackName": "Outer Shpongolia"
+      }
+    },
+    {
+      "row": {
+        "style": "psybient",
+        "artist": "Shpongle",
+        "song": "Levitation Nation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/ef/f2/00eff2ab-6d3a-6344-60e5-42ab51fc1fea/mzaf_6842873270807747771.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4b/4b/ec/4b4bec01-a41d-ef90-8af9-c0121dc4b35d/630883004125_Cover.jpg/600x600bb.jpg",
+        "release_date": "2005-06-08",
+        "duration_sec": "220.4",
+        "artist_genre": "psybient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/outer-shpongolia/72868496?i=72868402&uo=4",
+        "source_url": "https://music.apple.com/us/album/levitation-nation/72868496?i=72868404&uo=4",
+        "recording_id": "apple_music:72868404",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybient",
+        "artist": "Shpongle",
+        "song": "Levitation Nation",
+        "recordingUrl": "https://music.apple.com/us/album/levitation-nation/72868496?i=72868404&uo=4",
+        "recordingId": "apple_music:72868404",
+        "provider": "apple_music",
+        "appleTrackId": "72868404",
+        "releaseTitle": "Nothing Lasts... But Nothing Is Lost",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/ef/f2/00eff2ab-6d3a-6344-60e5-42ab51fc1fea/mzaf_6842873270807747771.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/outer-shpongolia/72868496?i=72868402&uo=4",
+        "evidenceLabel": "Nothing Lasts... But Nothing Is Lost",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "72868496",
+        "appleArtistId": "4695467",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/levitation-nation/72868496",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shpongle"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:34.762Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/ef/f2/00eff2ab-6d3a-6344-60e5-42ab51fc1fea/mzaf_6842873270807747771.plus.aac.p.m4a",
+          "sha256": "557ab25244c0ffcf9831d63832339a53e150ff177070080eadd072ef5b307258",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2a59cd4db09847cbf44ccca0ec4da4297bc1c6e36149f8494bd786cfa401c474",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197140253341563,
+          "checkedAt": "2026-12-18T03:19:34.762Z",
+          "recordingId": "apple_music:72868404",
+          "artist": "Shpongle",
+          "song": "Levitation Nation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/ef/f2/00eff2ab-6d3a-6344-60e5-42ab51fc1fea/mzaf_6842873270807747771.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1dbcca154cdd5d1655b8a3c8b545d22594c0e13e8c478f51e9e99a3566cb5a4d"
+        },
+        "metadataSha256": "e1cb406981c2765865440718d7e194eb3b6003500720c6d5b5b67bab7336a1c5",
+        "anchorRecordingId": "apple_music:72868402",
+        "anchorArtistName": "Shpongle",
+        "anchorTrackName": "Outer Shpongolia"
       }
     }
   ],

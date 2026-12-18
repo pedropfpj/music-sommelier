@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "full_on",
-  "checkedAt": "2026-12-14T20:27:57.604Z",
+  "checkedAt": "2026-12-18T03:22:01.504Z",
   "records": [
     {
       "row": {
@@ -2833,6 +2833,466 @@
           "receiptSha256": "c9f983db0d37366e43cb824d201b6ccaf3d7b0aace609492b06a9f77e163ebed",
           "approvedInputRecordSha256": "84d0810879fbeaf06e3b570553d80c5b83f4d42fdd0506a456e38d7bb48ea145"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Sesto Sento",
+        "song": "Lost Key",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d7/2a/1bd72a01-745b-ec55-9dfd-9b81e5a6dfda/mzaf_12164858293523456392.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a4/c5/6e/a4c56e5e-c801-4e1e-f3ac-d8ca2cd5bff3/5414582982305.jpg/600x600bb.jpg",
+        "release_date": "2008-02-29",
+        "duration_sec": "417.173",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/funk-a-delic/1496624327?i=1496624337&uo=4",
+        "source_url": "https://music.apple.com/us/album/lost-key/1496624327?i=1496624340&uo=4",
+        "recording_id": "apple_music:1496624340",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Sesto Sento",
+        "song": "Lost Key",
+        "recordingUrl": "https://music.apple.com/us/album/lost-key/1496624327?i=1496624340&uo=4",
+        "recordingId": "apple_music:1496624340",
+        "provider": "apple_music",
+        "appleTrackId": "1496624340",
+        "releaseTitle": "Key to the Universe",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d7/2a/1bd72a01-745b-ec55-9dfd-9b81e5a6dfda/mzaf_12164858293523456392.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/funk-a-delic/1496624327?i=1496624337&uo=4",
+        "evidenceLabel": "Key to the Universe",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496624327",
+        "appleArtistId": "83338404",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lost-key/1496624327",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sesto Sento"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:32.522Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d7/2a/1bd72a01-745b-ec55-9dfd-9b81e5a6dfda/mzaf_12164858293523456392.plus.aac.p.m4a",
+          "sha256": "b261c8c2f7f2596ea040a520062c750e0cb08d21f0f67d8c33b8fe165222f541",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022494,
+            "pcmBytes": 5300064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ca329a84834aa50a6903efc3321ba6c00b57bbce7cc99c52f34f0421849783e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1653180960005636,
+          "checkedAt": "2026-12-18T03:20:32.522Z",
+          "recordingId": "apple_music:1496624340",
+          "artist": "Sesto Sento",
+          "song": "Lost Key",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d7/2a/1bd72a01-745b-ec55-9dfd-9b81e5a6dfda/mzaf_12164858293523456392.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aea07310b2d37abbfcc0538e78b423873ef629a723bf54b44a88038230bd12e4"
+        },
+        "metadataSha256": "e64c6be5162e5f70d47a7a26df9d29cca78e36cbe2e7dc033cdaefa395b982ca",
+        "anchorRecordingId": "apple_music:1496624337",
+        "anchorArtistName": "Sesto Sento",
+        "anchorTrackName": "Funk-a-delic"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Vibe Tribe",
+        "song": "Vinyla Sky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/84/bd/6a/84bd6ab9-e0bd-f753-650e-2fbaeb9b9f6f/mzaf_141400003476512756.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/32/5f/12325fed-1774-fde8-6360-268143dc8786/8718723071536_cover.jpg/600x600bb.jpg",
+        "release_date": "2005-02-01",
+        "duration_sec": "482.253",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stringadelic/1730769205?i=1730769212&uo=4",
+        "source_url": "https://music.apple.com/us/album/vinyla-sky/1730769205?i=1730769206&uo=4",
+        "recording_id": "apple_music:1730769206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Vibe Tribe",
+        "song": "Vinyla Sky",
+        "recordingUrl": "https://music.apple.com/us/album/vinyla-sky/1730769205?i=1730769206&uo=4",
+        "recordingId": "apple_music:1730769206",
+        "provider": "apple_music",
+        "appleTrackId": "1730769206",
+        "releaseTitle": "Melodrama",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/84/bd/6a/84bd6ab9-e0bd-f753-650e-2fbaeb9b9f6f/mzaf_141400003476512756.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stringadelic/1730769205?i=1730769212&uo=4",
+        "evidenceLabel": "Melodrama",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730769205",
+        "appleArtistId": "41710974",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/vinyla-sky/1730769205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vibe Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:01.483Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/84/bd/6a/84bd6ab9-e0bd-f753-650e-2fbaeb9b9f6f/mzaf_141400003476512756.plus.aac.p.m4a",
+          "sha256": "7b135a60103bfdc1fe67ba3a49f2a57f33cfe4f52f14250e9ceb9c04c60b80b9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a1d478ba167c5deb7f1f0a7486047315340b06a22faa3ebaf18b43557708e31d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18525199734586,
+          "checkedAt": "2026-12-18T03:22:01.483Z",
+          "recordingId": "apple_music:1730769206",
+          "artist": "Vibe Tribe",
+          "song": "Vinyla Sky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/84/bd/6a/84bd6ab9-e0bd-f753-650e-2fbaeb9b9f6f/mzaf_141400003476512756.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30c194714c99cae3c7731b918c92a0a47088b35ff0038edaaa6f1ee2408b2012"
+        },
+        "metadataSha256": "9fe0a46a48554059f9e147577ac98cc464fb903f9c459450105ace9a2da9f670",
+        "anchorRecordingId": "apple_music:1730769212",
+        "anchorArtistName": "Vibe Tribe",
+        "anchorTrackName": "Stringadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Vibe Tribe",
+        "song": "Spun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/d7/b6/d5d7b639-a88f-8d53-d37e-224bee9a69c2/mzaf_8666770066112248945.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/32/5f/12325fed-1774-fde8-6360-268143dc8786/8718723071536_cover.jpg/600x600bb.jpg",
+        "release_date": "2005-02-01",
+        "duration_sec": "409.627",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stringadelic/1730769205?i=1730769212&uo=4",
+        "source_url": "https://music.apple.com/us/album/spun/1730769205?i=1730769207&uo=4",
+        "recording_id": "apple_music:1730769207",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Vibe Tribe",
+        "song": "Spun",
+        "recordingUrl": "https://music.apple.com/us/album/spun/1730769205?i=1730769207&uo=4",
+        "recordingId": "apple_music:1730769207",
+        "provider": "apple_music",
+        "appleTrackId": "1730769207",
+        "releaseTitle": "Melodrama",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/d7/b6/d5d7b639-a88f-8d53-d37e-224bee9a69c2/mzaf_8666770066112248945.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stringadelic/1730769205?i=1730769212&uo=4",
+        "evidenceLabel": "Melodrama",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730769205",
+        "appleArtistId": "41710974",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/spun/1730769205",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vibe Tribe"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:01.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/d7/b6/d5d7b639-a88f-8d53-d37e-224bee9a69c2/mzaf_8666770066112248945.plus.aac.p.m4a",
+          "sha256": "d6a2deb555dc8079c726084186188b2abf68e23deed164a2aab074eb2ed998ed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a1d478ba167c5deb7f1f0a7486047315340b06a22faa3ebaf18b43557708e31d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1476083453295716,
+          "checkedAt": "2026-12-18T03:22:01.272Z",
+          "recordingId": "apple_music:1730769207",
+          "artist": "Vibe Tribe",
+          "song": "Spun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/d7/b6/d5d7b639-a88f-8d53-d37e-224bee9a69c2/mzaf_8666770066112248945.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7d59713d28f30b35040b0e4ddc988380c10739bef9274b6d79a273b853e61ce"
+        },
+        "metadataSha256": "9fe0a46a48554059f9e147577ac98cc464fb903f9c459450105ace9a2da9f670",
+        "anchorRecordingId": "apple_music:1730769212",
+        "anchorArtistName": "Vibe Tribe",
+        "anchorTrackName": "Stringadelic"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Rinkadink",
+        "song": "Move Your Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/95/53/13955343-ee0b-da03-b3d0-58971ce3e79f/mzaf_14499316711962876604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/b6/32/95b6322c-21b6-3d12-c78c-67cf1994418b/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-04-05",
+        "duration_sec": "466.68",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/marauder/1840465935?i=1840465949&uo=4",
+        "source_url": "https://music.apple.com/gb/album/move-your-party/1840465935?i=1840465938&uo=4",
+        "recording_id": "apple_music:1840465938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Rinkadink",
+        "song": "Move Your Party",
+        "recordingUrl": "https://music.apple.com/gb/album/move-your-party/1840465935?i=1840465938&uo=4",
+        "recordingId": "apple_music:1840465938",
+        "provider": "apple_music",
+        "appleTrackId": "1840465938",
+        "releaseTitle": "Masters of Psytrance, Vol. 15",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/95/53/13955343-ee0b-da03-b3d0-58971ce3e79f/mzaf_14499316711962876604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/marauder/1840465935?i=1840465949&uo=4",
+        "evidenceLabel": "Masters of Psytrance, Vol. 15",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840465935",
+        "appleArtistId": "68896351",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/move-your-party/1840465935",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rinkadink"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:01.504Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/95/53/13955343-ee0b-da03-b3d0-58971ce3e79f/mzaf_14499316711962876604.plus.aac.p.m4a",
+          "sha256": "bb9d4049d60f1923e75fae958c73feb3451f4c1bf4fd7c1d8f3ddd019e462af6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "400d815d9b661894b5e9356b2c2c072de3aeed0cef5a82a749c907f836b68c0f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1389979976624063,
+          "checkedAt": "2026-12-18T03:22:01.504Z",
+          "recordingId": "apple_music:1840465938",
+          "artist": "Rinkadink",
+          "song": "Move Your Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/95/53/13955343-ee0b-da03-b3d0-58971ce3e79f/mzaf_14499316711962876604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8da8090ca862bba980661e23cfc52825e8fc5f691d52668ade838ce490658835"
+        },
+        "metadataSha256": "35892a680a29c8da6a10bc37204d197f0cdee2e8bc77701b19aff2a461cfd6e2",
+        "anchorRecordingId": "apple_music:1840465949",
+        "anchorArtistName": "Rinkadink",
+        "anchorTrackName": "Marauder"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on",
+        "artist": "Deedrah",
+        "song": "Body & Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/40/24/364024f2-edbb-fe89-acf8-b8aa46b21195/mzaf_1256760156099306286.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/15/c2/9815c255-b3f9-5b26-a13b-2917b41256bd/881034013767_cover.jpg/600x600bb.jpg",
+        "release_date": "2003-11-01",
+        "duration_sec": "433.12",
+        "artist_genre": "full on",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/goa-sunrise/6780685843?i=6780685846&uo=4",
+        "source_url": "https://music.apple.com/gb/album/body-soul/6780685843?i=6780685844&uo=4",
+        "recording_id": "apple_music:6780685844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on",
+        "artist": "Deedrah",
+        "song": "Body & Soul",
+        "recordingUrl": "https://music.apple.com/gb/album/body-soul/6780685843?i=6780685844&uo=4",
+        "recordingId": "apple_music:6780685844",
+        "provider": "apple_music",
+        "appleTrackId": "6780685844",
+        "releaseTitle": "Body & Soul",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/40/24/364024f2-edbb-fe89-acf8-b8aa46b21195/mzaf_1256760156099306286.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/goa-sunrise/6780685843?i=6780685846&uo=4",
+        "evidenceLabel": "Body & Soul",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6780685843",
+        "appleArtistId": "90321205",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/body-soul/6780685843",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deedrah"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:01.357Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/40/24/364024f2-edbb-fe89-acf8-b8aa46b21195/mzaf_1256760156099306286.plus.aac.p.m4a",
+          "sha256": "fe142b79ac0a9f9f6891ad54dcd05d451b1c97155d26c31416ef7a7c801bee57",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f52914fe97bed68342e2a14749f77c9bbf02694f0b9a9d4ef815253f960864",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1648762586714567,
+          "checkedAt": "2026-12-18T03:22:01.357Z",
+          "recordingId": "apple_music:6780685844",
+          "artist": "Deedrah",
+          "song": "Body & Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/40/24/364024f2-edbb-fe89-acf8-b8aa46b21195/mzaf_1256760156099306286.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b4705b29af5631b56d6cadc6ed85a6caf07e92a9e9c572508d0cbbacb479ca9"
+        },
+        "metadataSha256": "fdc96657a16a0bbfaa1c62613845d896bdcde11c1d5114b7d21b9e44c0cf097e",
+        "anchorRecordingId": "apple_music:6780685846",
+        "anchorArtistName": "Deedrah",
+        "anchorTrackName": "Goa Sunrise"
       }
     }
   ],

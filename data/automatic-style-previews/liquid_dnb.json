@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "liquid_dnb",
-  "checkedAt": "2026-12-17T20:08:13.008Z",
+  "checkedAt": "2026-12-18T03:31:19.000Z",
   "records": [
     {
       "row": {
@@ -1129,6 +1129,1294 @@
           "extraPlayCalls": 0,
           "receiptSha256": "1bb5a64601107ff64e214a1ea4b96d3a14263d3fe78383619bce73c210eddf9a"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "SpectraSoul",
+        "song": "The Mantra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/7f/0b/827f0be6-ad1f-e668-14ee-a3ffb366ba8b/mzaf_17418471672229266573.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/d4/28/0fd428c5-98af-1c96-6949-5f9fd0d50cec/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-10-20",
+        "duration_sec": "340.855",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/say-what-feat-madi-lane/1482819749?i=1482819760&uo=4",
+        "source_url": "https://music.apple.com/br/album/the-mantra/1482819749?i=1482819755&uo=4",
+        "recording_id": "apple_music:1482819755",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "SpectraSoul",
+        "song": "The Mantra",
+        "recordingUrl": "https://music.apple.com/br/album/the-mantra/1482819749?i=1482819755&uo=4",
+        "recordingId": "apple_music:1482819755",
+        "provider": "apple_music",
+        "appleTrackId": "1482819755",
+        "releaseTitle": "How We Live",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/7f/0b/827f0be6-ad1f-e668-14ee-a3ffb366ba8b/mzaf_17418471672229266573.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/say-what-feat-madi-lane/1482819749?i=1482819760&uo=4",
+        "evidenceLabel": "How We Live",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482819749",
+        "appleArtistId": "281520842",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/br/album/the-mantra/1482819749",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SpectraSoul"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:39.601Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/7f/0b/827f0be6-ad1f-e668-14ee-a3ffb366ba8b/mzaf_17418471672229266573.plus.aac.p.m4a",
+          "sha256": "f581f0c7f7e5b91ae31313674d2a0b1053665224bd35677b8bc0bdfc3e954aa5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "40f5edce53ed7142191475300acacad5fe468f027ca1111b49caf5b24aec42c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169245853667966,
+          "checkedAt": "2026-12-18T03:21:39.601Z",
+          "recordingId": "apple_music:1482819755",
+          "artist": "SpectraSoul",
+          "song": "The Mantra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/7f/0b/827f0be6-ad1f-e668-14ee-a3ffb366ba8b/mzaf_17418471672229266573.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "048587d1ff7320a629e9f35181a0cac17bd3bcf186beaf0bcd70438a63a251d8"
+        },
+        "metadataSha256": "49639a6768e6d71a6d019c76946940cdcc812342da6c863e2e5a4c3de6e95459",
+        "anchorRecordingId": "apple_music:1482819760",
+        "anchorArtistName": "SpectraSoul",
+        "anchorTrackName": "Say What"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "SpectraSoul",
+        "song": "Heartbeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/f2/d0/46f2d0e2-b985-4cab-5df8-6a79c489ff0f/mzaf_3125636446278765642.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/d4/28/0fd428c5-98af-1c96-6949-5f9fd0d50cec/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-10-20",
+        "duration_sec": "351.529",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/say-what-feat-madi-lane/1482819749?i=1482819760&uo=4",
+        "source_url": "https://music.apple.com/br/album/heartbeat/1482819749?i=1482819756&uo=4",
+        "recording_id": "apple_music:1482819756",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "SpectraSoul",
+        "song": "Heartbeat",
+        "recordingUrl": "https://music.apple.com/br/album/heartbeat/1482819749?i=1482819756&uo=4",
+        "recordingId": "apple_music:1482819756",
+        "provider": "apple_music",
+        "appleTrackId": "1482819756",
+        "releaseTitle": "How We Live",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/f2/d0/46f2d0e2-b985-4cab-5df8-6a79c489ff0f/mzaf_3125636446278765642.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/say-what-feat-madi-lane/1482819749?i=1482819760&uo=4",
+        "evidenceLabel": "How We Live",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482819749",
+        "appleArtistId": "281520842",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/br/album/heartbeat/1482819749",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SpectraSoul"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:46.946Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/f2/d0/46f2d0e2-b985-4cab-5df8-6a79c489ff0f/mzaf_3125636446278765642.plus.aac.p.m4a",
+          "sha256": "7e7d98dbff675543dbf6b70a58ccec0e8324d25b84db066e92c4c1256f7b21fe",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "40f5edce53ed7142191475300acacad5fe468f027ca1111b49caf5b24aec42c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1779841823435766,
+          "checkedAt": "2026-12-18T03:21:46.946Z",
+          "recordingId": "apple_music:1482819756",
+          "artist": "SpectraSoul",
+          "song": "Heartbeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/f2/d0/46f2d0e2-b985-4cab-5df8-6a79c489ff0f/mzaf_3125636446278765642.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e1ab21cbaba3a6461b107416cd0bc9033e6ff1ed6f4a5d84a9e3426e584f040c"
+        },
+        "metadataSha256": "49639a6768e6d71a6d019c76946940cdcc812342da6c863e2e5a4c3de6e95459",
+        "anchorRecordingId": "apple_music:1482819760",
+        "anchorArtistName": "SpectraSoul",
+        "anchorTrackName": "Say What"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "LSB",
+        "song": "I Need Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/70/72/8d/70728d89-12b3-b541-026b-f64beed9fdaa/mzaf_1939453163385043091.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6d/3d/c3/6d3dc319-538d-6b21-cf4c-1129f7541c49/889326786498_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-04",
+        "duration_sec": "395.264",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-optimist/1699871975?i=1699871979&uo=4",
+        "source_url": "https://music.apple.com/gb/album/i-need-love/1699871975?i=1699871980&uo=4",
+        "recording_id": "apple_music:1699871980",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "LSB",
+        "song": "I Need Love",
+        "recordingUrl": "https://music.apple.com/gb/album/i-need-love/1699871975?i=1699871980&uo=4",
+        "recordingId": "apple_music:1699871980",
+        "provider": "apple_music",
+        "appleTrackId": "1699871980",
+        "releaseTitle": "Content",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/70/72/8d/70728d89-12b3-b541-026b-f64beed9fdaa/mzaf_1939453163385043091.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-optimist/1699871975?i=1699871979&uo=4",
+        "evidenceLabel": "Content",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1699871975",
+        "appleArtistId": "199165667",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/i-need-love/1699871975",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LSB"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:47.534Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/70/72/8d/70728d89-12b3-b541-026b-f64beed9fdaa/mzaf_1939453163385043091.plus.aac.p.m4a",
+          "sha256": "2da98f0623fff79116487927ebd4efe162680afdc5c24ac34930a00798e8ade8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "62a987dd5c6b818d446fb16d901afff9e1b869dce33c240a631e31f5e12f3b8f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.166707858003691,
+          "checkedAt": "2026-12-18T03:21:47.534Z",
+          "recordingId": "apple_music:1699871980",
+          "artist": "LSB",
+          "song": "I Need Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/70/72/8d/70728d89-12b3-b541-026b-f64beed9fdaa/mzaf_1939453163385043091.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56d6f99e7bf77e2e2adecb9460277759854e20e73183340f57f014de3f8064b6"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1699871979",
+        "anchorArtistName": "LSB",
+        "anchorTrackName": "The Optimist"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "LSB",
+        "song": "Blinding",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/65/99/9e65998a-00a5-52d2-9e94-4f76d98e651d/mzaf_1345774033175381625.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6d/3d/c3/6d3dc319-538d-6b21-cf4c-1129f7541c49/889326786498_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-04",
+        "duration_sec": "491.952",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-optimist/1699871975?i=1699871979&uo=4",
+        "source_url": "https://music.apple.com/gb/album/blinding/1699871975?i=1699871982&uo=4",
+        "recording_id": "apple_music:1699871982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "LSB",
+        "song": "Blinding",
+        "recordingUrl": "https://music.apple.com/gb/album/blinding/1699871975?i=1699871982&uo=4",
+        "recordingId": "apple_music:1699871982",
+        "provider": "apple_music",
+        "appleTrackId": "1699871982",
+        "releaseTitle": "Content",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/65/99/9e65998a-00a5-52d2-9e94-4f76d98e651d/mzaf_1345774033175381625.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-optimist/1699871975?i=1699871979&uo=4",
+        "evidenceLabel": "Content",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1699871975",
+        "appleArtistId": "199165667",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/blinding/1699871975",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LSB"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:46.050Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/65/99/9e65998a-00a5-52d2-9e94-4f76d98e651d/mzaf_1345774033175381625.plus.aac.p.m4a",
+          "sha256": "cbdc1bbda95cff124041993d76d57c41f2425e113bc826f6bb822eca16bc98ff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "62a987dd5c6b818d446fb16d901afff9e1b869dce33c240a631e31f5e12f3b8f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.135692008672174,
+          "checkedAt": "2026-12-18T03:21:46.050Z",
+          "recordingId": "apple_music:1699871982",
+          "artist": "LSB",
+          "song": "Blinding",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/65/99/9e65998a-00a5-52d2-9e94-4f76d98e651d/mzaf_1345774033175381625.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14c394a4dee11cfcc621992388e6c00135b009a1103018666cc76596a789570e"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1699871979",
+        "anchorArtistName": "LSB",
+        "anchorTrackName": "The Optimist"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Halogenix",
+        "song": "Keeping You Close",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/eb/9b/15eb9b54-0e09-ac43-781f-0a9a289ed71b/mzaf_8193508887118214958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/04/da/7f04daed-2ebf-7c54-c816-27f59df95fe4/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-03-05",
+        "duration_sec": "193.412",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cut-loose/1789792126?i=1789792314&uo=4",
+        "source_url": "https://music.apple.com/us/album/keeping-you-close/1789792126?i=1789792128&uo=4",
+        "recording_id": "apple_music:1789792128",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Halogenix",
+        "song": "Keeping You Close",
+        "recordingUrl": "https://music.apple.com/us/album/keeping-you-close/1789792126?i=1789792128&uo=4",
+        "recordingId": "apple_music:1789792128",
+        "provider": "apple_music",
+        "appleTrackId": "1789792128",
+        "releaseTitle": "Passions",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/eb/9b/15eb9b54-0e09-ac43-781f-0a9a289ed71b/mzaf_8193508887118214958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cut-loose/1789792126?i=1789792314&uo=4",
+        "evidenceLabel": "Passions",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1789792126",
+        "appleArtistId": "448614354",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/keeping-you-close/1789792126",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Halogenix"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:36.802Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/eb/9b/15eb9b54-0e09-ac43-781f-0a9a289ed71b/mzaf_8193508887118214958.plus.aac.p.m4a",
+          "sha256": "de52ed87f1ad3a66420abc6f3942ab32c7be43d59e721852018961aabc7aeb04",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01288,
+            "pcmBytes": 5298368
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd7f799c17f02da005de7eb5b407a5738e1b9fa7ef5a6fd69530e200e46ddd32",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1021805673399183,
+          "checkedAt": "2026-12-18T03:21:36.802Z",
+          "recordingId": "apple_music:1789792128",
+          "artist": "Halogenix",
+          "song": "Keeping You Close",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/eb/9b/15eb9b54-0e09-ac43-781f-0a9a289ed71b/mzaf_8193508887118214958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4cd3b660e6ea0c08aabce5b144b13dc7c53988ec225d7371c777aadc620af09"
+        },
+        "metadataSha256": "4bb4cbd864fc94dea924f1f24b4a7404805f4973bd3eea5eb808e81f0549ecba",
+        "anchorRecordingId": "apple_music:1789792314",
+        "anchorArtistName": "Halogenix",
+        "anchorTrackName": "Cut Loose"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Halogenix",
+        "song": "No More",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/fd/26/4bfd261d-f8e5-e6f4-469d-a0c6079b15b5/mzaf_17852058006272331946.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/04/da/7f04daed-2ebf-7c54-c816-27f59df95fe4/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-04-26",
+        "duration_sec": "272.784",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cut-loose/1789792126?i=1789792314&uo=4",
+        "source_url": "https://music.apple.com/gb/album/no-more/1789792126?i=1789792311&uo=4",
+        "recording_id": "apple_music:1789792311",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Halogenix",
+        "song": "No More",
+        "recordingUrl": "https://music.apple.com/gb/album/no-more/1789792126?i=1789792311&uo=4",
+        "recordingId": "apple_music:1789792311",
+        "provider": "apple_music",
+        "appleTrackId": "1789792311",
+        "releaseTitle": "Passions",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/fd/26/4bfd261d-f8e5-e6f4-469d-a0c6079b15b5/mzaf_17852058006272331946.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cut-loose/1789792126?i=1789792314&uo=4",
+        "evidenceLabel": "Passions",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1789792126",
+        "appleArtistId": "448614354",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/no-more/1789792126",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Halogenix"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:44.687Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/fd/26/4bfd261d-f8e5-e6f4-469d-a0c6079b15b5/mzaf_17852058006272331946.plus.aac.p.m4a",
+          "sha256": "d48ca655b1072d00e8cbcb1f76a0f66dd78bd43f436e44cd0698c3ec687624ce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020862,
+            "pcmBytes": 5299776
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd7f799c17f02da005de7eb5b407a5738e1b9fa7ef5a6fd69530e200e46ddd32",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136067115004165,
+          "checkedAt": "2026-12-18T03:21:44.687Z",
+          "recordingId": "apple_music:1789792311",
+          "artist": "Halogenix",
+          "song": "No More",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/fd/26/4bfd261d-f8e5-e6f4-469d-a0c6079b15b5/mzaf_17852058006272331946.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "294e57b8b8b52bfb45022ded24908b2b64c928e347b361451d919472b35c206d"
+        },
+        "metadataSha256": "82a1bb0a28337cd0732950c797f85fef8dcacc0647fba46e386004851cdec5e7",
+        "anchorRecordingId": "apple_music:1789792314",
+        "anchorArtistName": "Halogenix",
+        "anchorTrackName": "Cut Loose"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Logistics",
+        "song": "Beatbox Master",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/8e/6e/2f8e6ef2-3175-ee26-813e-72722d4e883f/mzaf_6523100251898442049.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4b/e3/47/4be34769-11a2-e393-7d2f-9ca2c771e463/dj.jqdszlzz.jpg/600x600bb.jpg",
+        "release_date": "2006-09-12",
+        "duration_sec": "296.12",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/call-me-back/191250656?i=191251324&uo=4",
+        "source_url": "https://music.apple.com/gb/album/beatbox-master/191250656?i=191250722&uo=4",
+        "recording_id": "apple_music:191250722",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Logistics",
+        "song": "Beatbox Master",
+        "recordingUrl": "https://music.apple.com/gb/album/beatbox-master/191250656?i=191250722&uo=4",
+        "recordingId": "apple_music:191250722",
+        "provider": "apple_music",
+        "appleTrackId": "191250722",
+        "releaseTitle": "Now More Than Ever",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/8e/6e/2f8e6ef2-3175-ee26-813e-72722d4e883f/mzaf_6523100251898442049.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/call-me-back/191250656?i=191251324&uo=4",
+        "evidenceLabel": "Now More Than Ever",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "191250656",
+        "appleArtistId": "6908894",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/beatbox-master/191250656",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Logistics"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:40.786Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/8e/6e/2f8e6ef2-3175-ee26-813e-72722d4e883f/mzaf_6523100251898442049.plus.aac.p.m4a",
+          "sha256": "f98c5edb3b180cc6ec8f8d07f284e300bef4ea359467f2e6305643ecf9ecfa99",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8725c1f0164744b39c265a007636df5ef3d9629f84159d01adb81690f87bd4c7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1581210639905675,
+          "checkedAt": "2026-12-18T03:21:40.786Z",
+          "recordingId": "apple_music:191250722",
+          "artist": "Logistics",
+          "song": "Beatbox Master",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/8e/6e/2f8e6ef2-3175-ee26-813e-72722d4e883f/mzaf_6523100251898442049.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "adb8b77de64f82fa890b870bff7defcf05dd485d481009af642b80611d10bafc"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:191251324",
+        "anchorArtistName": "Logistics",
+        "anchorTrackName": "Call Me Back"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Logistics",
+        "song": "Welcome to the Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/2b/d1/4b2bd1a0-8de9-1f86-1c1a-82b0e1df94b2/mzaf_6486622106775697352.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4b/e3/47/4be34769-11a2-e393-7d2f-9ca2c771e463/dj.jqdszlzz.jpg/600x600bb.jpg",
+        "release_date": "2006-09-12",
+        "duration_sec": "216.747",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/call-me-back/191250656?i=191251324&uo=4",
+        "source_url": "https://music.apple.com/gb/album/welcome-to-the-future/191250656?i=191257452&uo=4",
+        "recording_id": "apple_music:191257452",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Logistics",
+        "song": "Welcome to the Future",
+        "recordingUrl": "https://music.apple.com/gb/album/welcome-to-the-future/191250656?i=191257452&uo=4",
+        "recordingId": "apple_music:191257452",
+        "provider": "apple_music",
+        "appleTrackId": "191257452",
+        "releaseTitle": "Now More Than Ever",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/2b/d1/4b2bd1a0-8de9-1f86-1c1a-82b0e1df94b2/mzaf_6486622106775697352.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/call-me-back/191250656?i=191251324&uo=4",
+        "evidenceLabel": "Now More Than Ever",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "191250656",
+        "appleArtistId": "6908894",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/welcome-to-the-future/191250656",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Logistics"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:39.657Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/2b/d1/4b2bd1a0-8de9-1f86-1c1a-82b0e1df94b2/mzaf_6486622106775697352.plus.aac.p.m4a",
+          "sha256": "a34315c2b919013415cef8627ed7f45836138ba5f69dd79dbaa0b0fc5c9c4fdc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8725c1f0164744b39c265a007636df5ef3d9629f84159d01adb81690f87bd4c7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142688611007937,
+          "checkedAt": "2026-12-18T03:21:39.657Z",
+          "recordingId": "apple_music:191257452",
+          "artist": "Logistics",
+          "song": "Welcome to the Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/2b/d1/4b2bd1a0-8de9-1f86-1c1a-82b0e1df94b2/mzaf_6486622106775697352.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cccda7b5bab54987518d7d3b7817dd5ba20b86985680ec85126d835222881cd1"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:191251324",
+        "anchorArtistName": "Logistics",
+        "anchorTrackName": "Call Me Back"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Nu:Tone",
+        "song": "Beliefs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/9a/c5/f29ac5e7-70ad-d8dc-9aef-3f3bbe5abfce/mzaf_7448319388427787961.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/35/ab/b4/mzi.wkyhdezi.tif/600x600bb.jpg",
+        "release_date": "2007-06-18",
+        "duration_sec": "246.08",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beatnik/254483873?i=254486318&uo=4",
+        "source_url": "https://music.apple.com/us/album/beliefs/254483873?i=254483880&uo=4",
+        "recording_id": "apple_music:254483880",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Nu:Tone",
+        "song": "Beliefs",
+        "recordingUrl": "https://music.apple.com/us/album/beliefs/254483873?i=254483880&uo=4",
+        "recordingId": "apple_music:254483880",
+        "provider": "apple_music",
+        "appleTrackId": "254483880",
+        "releaseTitle": "Back of Beyond",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/9a/c5/f29ac5e7-70ad-d8dc-9aef-3f3bbe5abfce/mzaf_7448319388427787961.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beatnik/254483873?i=254486318&uo=4",
+        "evidenceLabel": "Back of Beyond",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "254483873",
+        "appleArtistId": "15792445",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/beliefs/254483873",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nu:Tone"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:48.830Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/9a/c5/f29ac5e7-70ad-d8dc-9aef-3f3bbe5abfce/mzaf_7448319388427787961.plus.aac.p.m4a",
+          "sha256": "dbd86cc1f0a9679674ef04a49e24decabbd4f437fbd947045f6b7d8e8826364f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "06f2364f27a2108ca01cda29b8369af513caf0c32adf1a6407177ae3a7ad07dd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1425680789909998,
+          "checkedAt": "2026-12-18T03:29:48.830Z",
+          "recordingId": "apple_music:254483880",
+          "artist": "Nu:Tone",
+          "song": "Beliefs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/9a/c5/f29ac5e7-70ad-d8dc-9aef-3f3bbe5abfce/mzaf_7448319388427787961.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fef0bf23439d5c36e60d7f98592f216e4f4e18c3b368982f8aaf985462d144a1"
+        },
+        "metadataSha256": "7f2ef8ad0f3f9445d25d539acfb4ff486892327848e64fbe90f19188456921ee",
+        "anchorRecordingId": "apple_music:254486318",
+        "anchorArtistName": "Nu:Tone",
+        "anchorTrackName": "Beatnik"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Seba",
+        "song": "Predator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/6b/bc/376bbcae-2901-04e6-1358-edea68f1118c/mzaf_17629989299191859586.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dc/45/d7/dc45d7ba-841a-3ec2-0361-f8f4eba3b45f/7640152970603_Cover.jpg/600x600bb.jpg",
+        "release_date": "2003-02-24",
+        "duration_sec": "400.5",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/planetary-funk-alert/595765271?i=595765561&uo=4",
+        "source_url": "https://music.apple.com/us/album/predator/595765271?i=595765743&uo=4",
+        "recording_id": "apple_music:595765743",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Seba",
+        "song": "Predator",
+        "recordingUrl": "https://music.apple.com/us/album/predator/595765271?i=595765743&uo=4",
+        "recordingId": "apple_music:595765743",
+        "provider": "apple_music",
+        "appleTrackId": "595765743",
+        "releaseTitle": "Producer 06",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/6b/bc/376bbcae-2901-04e6-1358-edea68f1118c/mzaf_17629989299191859586.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/planetary-funk-alert/595765271?i=595765561&uo=4",
+        "evidenceLabel": "Producer 06",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "595765271",
+        "appleArtistId": "1718766700",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/predator/595765271",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Seba"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:16.092Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/6b/bc/376bbcae-2901-04e6-1358-edea68f1118c/mzaf_17629989299191859586.plus.aac.p.m4a",
+          "sha256": "7c4fedfb9ff21299ed973807ba418d705cbc67512f87fbfa7a898fe9643acbf7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c8ae2bc3a574b363a31ecd590008e2f163063d02b239e82f8858a0740f71d00d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1508692176796487,
+          "checkedAt": "2026-12-18T03:31:16.092Z",
+          "recordingId": "apple_music:595765743",
+          "artist": "Seba",
+          "song": "Predator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/6b/bc/376bbcae-2901-04e6-1358-edea68f1118c/mzaf_17629989299191859586.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1dbdc937afe05bfbdea4bd8b186e4288486cf6a5e51abafcdd061c686fe23799"
+        },
+        "metadataSha256": "36fff676bc00dfd851d7bc8c6eed067a613af6bc7ad4a62494e273ad65e87c3d",
+        "anchorRecordingId": "apple_music:595765561",
+        "anchorArtistName": "Seba",
+        "anchorTrackName": "Planetary Funk Alert"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Seba",
+        "song": "Remedy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/14/f1/5214f1b6-2f36-f756-e8cc-eeef18c4b35f/mzaf_326677887622845131.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dc/45/d7/dc45d7ba-841a-3ec2-0361-f8f4eba3b45f/7640152970603_Cover.jpg/600x600bb.jpg",
+        "release_date": "2003-02-24",
+        "duration_sec": "517.5",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/planetary-funk-alert/595765271?i=595765561&uo=4",
+        "source_url": "https://music.apple.com/us/album/remedy/595765271?i=595765746&uo=4",
+        "recording_id": "apple_music:595765746",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Seba",
+        "song": "Remedy",
+        "recordingUrl": "https://music.apple.com/us/album/remedy/595765271?i=595765746&uo=4",
+        "recordingId": "apple_music:595765746",
+        "provider": "apple_music",
+        "appleTrackId": "595765746",
+        "releaseTitle": "Producer 06",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/14/f1/5214f1b6-2f36-f756-e8cc-eeef18c4b35f/mzaf_326677887622845131.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/planetary-funk-alert/595765271?i=595765561&uo=4",
+        "evidenceLabel": "Producer 06",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "595765271",
+        "appleArtistId": "1718766700",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/remedy/595765271",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Seba"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:19.000Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/14/f1/5214f1b6-2f36-f756-e8cc-eeef18c4b35f/mzaf_326677887622845131.plus.aac.p.m4a",
+          "sha256": "f76f2094989a0eda57f48ba0d7c3b9463bafa4d29417c5baea9bf56136730a04",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c8ae2bc3a574b363a31ecd590008e2f163063d02b239e82f8858a0740f71d00d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1575767126674856,
+          "checkedAt": "2026-12-18T03:31:19.000Z",
+          "recordingId": "apple_music:595765746",
+          "artist": "Seba",
+          "song": "Remedy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/14/f1/5214f1b6-2f36-f756-e8cc-eeef18c4b35f/mzaf_326677887622845131.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "febcb19e933d12b6a954c1d067e83fc0db97670bf0df4c2b9e50a7701d7057c9"
+        },
+        "metadataSha256": "36fff676bc00dfd851d7bc8c6eed067a613af6bc7ad4a62494e273ad65e87c3d",
+        "anchorRecordingId": "apple_music:595765561",
+        "anchorArtistName": "Seba",
+        "anchorTrackName": "Planetary Funk Alert"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Calibre",
+        "song": "Running",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/37/ae/ae37ae34-64bd-6578-e3e8-20a46d4705f5/mzaf_15119068299634993587.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/2d/b5/3e2db5c7-954d-1cb3-126a-47c208c057ae/SIGCD009.jpg/600x600bb.jpg",
+        "release_date": "2013-05-20",
+        "duration_sec": "357.793",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/think-on/904571251?i=904571254&uo=4",
+        "source_url": "https://music.apple.com/us/album/running/904571251?i=904571253&uo=4",
+        "recording_id": "apple_music:904571253",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Calibre",
+        "song": "Running",
+        "recordingUrl": "https://music.apple.com/us/album/running/904571251?i=904571253&uo=4",
+        "recordingId": "apple_music:904571253",
+        "provider": "apple_music",
+        "appleTrackId": "904571253",
+        "releaseTitle": "Spill",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/37/ae/ae37ae34-64bd-6578-e3e8-20a46d4705f5/mzaf_15119068299634993587.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/think-on/904571251?i=904571254&uo=4",
+        "evidenceLabel": "Spill",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "904571251",
+        "appleArtistId": "16340142",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/running/904571251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Calibre"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:41.510Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/37/ae/ae37ae34-64bd-6578-e3e8-20a46d4705f5/mzaf_15119068299634993587.plus.aac.p.m4a",
+          "sha256": "2e426a43bb19dc456c5132c4cef3f12c5506ea3c03282382d6a1d1357ac2d16a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "09ebf9c5ebe06679f810b0307a557a8fbadf64b053b322589ac959534e5cb261",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2029332220009565,
+          "checkedAt": "2026-12-18T03:21:41.510Z",
+          "recordingId": "apple_music:904571253",
+          "artist": "Calibre",
+          "song": "Running",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ae/37/ae/ae37ae34-64bd-6578-e3e8-20a46d4705f5/mzaf_15119068299634993587.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b589efe28e2455245a4bc8fdcbf7ca71d29bdd35ae2ab7a3158f1b62242672aa"
+        },
+        "metadataSha256": "78b5885051748b8c83f25271278f9142161048dfd127af9afcc692fa35ad7548",
+        "anchorRecordingId": "apple_music:904571254",
+        "anchorArtistName": "Calibre",
+        "anchorTrackName": "Think On"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Calibre",
+        "song": "Keep Control",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/f0/53/17f053ad-3f8f-c096-a61d-32ebef382098/mzaf_16114278580793301251.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/2d/b5/3e2db5c7-954d-1cb3-126a-47c208c057ae/SIGCD009.jpg/600x600bb.jpg",
+        "release_date": "2013-05-20",
+        "duration_sec": "342.993",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/think-on/904571251?i=904571254&uo=4",
+        "source_url": "https://music.apple.com/us/album/keep-control/904571251?i=904571255&uo=4",
+        "recording_id": "apple_music:904571255",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Calibre",
+        "song": "Keep Control",
+        "recordingUrl": "https://music.apple.com/us/album/keep-control/904571251?i=904571255&uo=4",
+        "recordingId": "apple_music:904571255",
+        "provider": "apple_music",
+        "appleTrackId": "904571255",
+        "releaseTitle": "Spill",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/f0/53/17f053ad-3f8f-c096-a61d-32ebef382098/mzaf_16114278580793301251.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/think-on/904571251?i=904571254&uo=4",
+        "evidenceLabel": "Spill",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "904571251",
+        "appleArtistId": "16340142",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/keep-control/904571251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Calibre"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:43.719Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/f0/53/17f053ad-3f8f-c096-a61d-32ebef382098/mzaf_16114278580793301251.plus.aac.p.m4a",
+          "sha256": "761a8f48777855a6e52c5d8fb22c9bd42b2baaebedcc9c48966660cca151e925",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "09ebf9c5ebe06679f810b0307a557a8fbadf64b053b322589ac959534e5cb261",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191878619324355,
+          "checkedAt": "2026-12-18T03:21:43.719Z",
+          "recordingId": "apple_music:904571255",
+          "artist": "Calibre",
+          "song": "Keep Control",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/f0/53/17f053ad-3f8f-c096-a61d-32ebef382098/mzaf_16114278580793301251.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "859695fef70a21fb64b516a83fded9680f523d78618530e27d4a0fe91e18d169"
+        },
+        "metadataSha256": "78b5885051748b8c83f25271278f9142161048dfd127af9afcc692fa35ad7548",
+        "anchorRecordingId": "apple_music:904571254",
+        "anchorArtistName": "Calibre",
+        "anchorTrackName": "Think On"
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Nu:Tone",
+        "song": "'Til Dawn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/40/03/6c400356-0027-72b1-28ae-774c45b16ec8/mzaf_17723623582117944779.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/cc/76/c9/cc76c9b1-82ce-672f-92bd-0c9f82679cbe/NHS265-Packshot-2400px.jpg/600x600bb.jpg",
+        "release_date": "2014-11-10",
+        "duration_sec": "348.107",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tides-feat-lea-lea/929172285?i=929172294&uo=4",
+        "source_url": "https://music.apple.com/us/album/til-dawn/929172285?i=929172289&uo=4",
+        "recording_id": "apple_music:929172289",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Nu:Tone",
+        "song": "'Til Dawn",
+        "recordingUrl": "https://music.apple.com/us/album/til-dawn/929172285?i=929172289&uo=4",
+        "recordingId": "apple_music:929172289",
+        "provider": "apple_music",
+        "appleTrackId": "929172289",
+        "releaseTitle": "Future History",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/40/03/6c400356-0027-72b1-28ae-774c45b16ec8/mzaf_17723623582117944779.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tides-feat-lea-lea/929172285?i=929172294&uo=4",
+        "evidenceLabel": "Future History",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "929172285",
+        "appleArtistId": "15792445",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/til-dawn/929172285",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nu:Tone"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:45.251Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/40/03/6c400356-0027-72b1-28ae-774c45b16ec8/mzaf_17723623582117944779.plus.aac.p.m4a",
+          "sha256": "ca1d8f9225db871c5402ae532c3b49192177018e42cfcfd261843f78d51d3448",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "83d8a7a723a394ad359e5720115abbbb2b2be174d50f015772c7031ce43df6e8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1469935326605145,
+          "checkedAt": "2026-12-18T03:29:45.251Z",
+          "recordingId": "apple_music:929172289",
+          "artist": "Nu:Tone",
+          "song": "'Til Dawn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/40/03/6c400356-0027-72b1-28ae-774c45b16ec8/mzaf_17723623582117944779.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7afe0f784ee96c733466c4af2bd56adca5704a1ac6650ee618feb2a25346ea35"
+        },
+        "metadataSha256": "7f2ef8ad0f3f9445d25d539acfb4ff486892327848e64fbe90f19188456921ee",
+        "anchorRecordingId": "apple_music:929172294",
+        "anchorArtistName": "Nu:Tone",
+        "anchorTrackName": "Tides"
       }
     }
   ],

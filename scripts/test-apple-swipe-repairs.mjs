@@ -109,6 +109,7 @@ test('all published bindings have verified provider URLs and preserve the bundle
     .filter(file => file.endsWith('.json')).map(file => 'automatic-style-previews/' + file);
   const added = new Set([...packs, 'batida-reviewed-recordings.json']
     .flatMap(file => JSON.parse(text(file)).varietyCheck?.addedIds || []));
+  const previousCatalog = new Set(), releaseIds = new Set();
   const newDepth = new Set(packs.flatMap(file => JSON.parse(text(file)).records
     .filter(({proof}) => proof.requiredTags.includes('automatic_variety_20261217'))
     .map(({row}) => row.recording_id)));
@@ -121,6 +122,14 @@ test('all published bindings have verified provider URLs and preserve the bundle
     for (const track of catalog(file)) {
       const title = token(track.artist) + '::' + token(track.song);
       expanded.add(title);
+      const tags = track.source_tags?.split(';') || [];
+      if (tags.includes('automatic_variety_20261218') || tags.includes('rock_editorial_20261218')) {
+        assert.ok(!tags.includes('apple_swipe_audio_verified'));
+        assert.ok(track.recording_id && !releaseIds.has(track.recording_id), track.recording_id);
+        releaseIds.add(track.recording_id);
+        continue;
+      }
+      previousCatalog.add(title);
       if (!newStyles.has(track.style) && !newDepth.has(track.recording_id)) {
         prior.add(title);
         if (!added.has(track.recording_id)) original.add(title);
@@ -150,6 +159,8 @@ test('all published bindings have verified provider URLs and preserve the bundle
   assert.equal(byKey.size, 0);
   assert.equal(original.size, 12116);
   assert.equal(prior.size, 12995);
-  assert.equal(expanded.size, 14242);
+  assert.equal(previousCatalog.size, 14242);
+  assert.equal(releaseIds.size, 1587);
+  assert.equal(expanded.size, previousCatalog.size + releaseIds.size);
   assert.equal(manifest.catalogSummary.titleCount, expanded.size);
 });

@@ -1443,12 +1443,748 @@
           "receiptSha256": "f01e4c8d1b07fd48cc8709bdcd7e5c6aedcc02a039cc59ffdd6d9f7cf1b1d1a5"
         }
       }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Avicii",
+        "song": "You Make Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/bd/3c/dbbd3c27-3edb-52f5-b6b5-dde58b214612/mzaf_1514652502982651358.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/5b/1e/185b1ef5-5d97-19d8-aebf-8e29e41874ef/13UAAIM59255.rgb.jpg/600x600bb.jpg",
+        "release_date": "2013-08-30",
+        "duration_sec": "233.217",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wake-me-up/1440872730?i=1440872929&uo=4",
+        "source_url": "https://music.apple.com/gb/album/you-make-me/1440872730?i=1440872944&uo=4",
+        "recording_id": "apple_music:1440872944",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Avicii",
+        "song": "You Make Me",
+        "recordingUrl": "https://music.apple.com/gb/album/you-make-me/1440872730?i=1440872944&uo=4",
+        "recordingId": "apple_music:1440872944",
+        "provider": "apple_music",
+        "appleTrackId": "1440872944",
+        "releaseTitle": "True",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/bd/3c/dbbd3c27-3edb-52f5-b6b5-dde58b214612/mzaf_1514652502982651358.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wake-me-up/1440872730?i=1440872929&uo=4",
+        "evidenceLabel": "True",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440872730",
+        "appleArtistId": "298496035",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/you-make-me/1440872730",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Avicii"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:15.727Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/bd/3c/dbbd3c27-3edb-52f5-b6b5-dde58b214612/mzaf_1514652502982651358.plus.aac.p.m4a",
+          "sha256": "86a8df09484c43d97cb7faae849f144766e22372b2325430d6db8bded2ed0d9d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.013991,
+            "pcmBytes": 5298564
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3ab152b92a23777db474aa80d4e5f55bcd8829dabae0567e92fc01330c03d382",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2014560100091325,
+          "checkedAt": "2026-12-18T03:20:15.727Z",
+          "recordingId": "apple_music:1440872944",
+          "artist": "Avicii",
+          "song": "You Make Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/bd/3c/dbbd3c27-3edb-52f5-b6b5-dde58b214612/mzaf_1514652502982651358.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18699de5b9c6fdca36290779e866ac3266c069730079f119898357b301e8e8aa"
+        },
+        "metadataSha256": "9da6da4537bb86d582cf13e6109e4d812e9fe75c964b9f655dd3a833f0f2fa9a",
+        "anchorRecordingId": "apple_music:1440872929",
+        "anchorArtistName": "Avicii",
+        "anchorTrackName": "Wake Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Avicii",
+        "song": "Dear Boy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/47/15/614715d4-fc04-2453-22af-eb4c892810f5/mzaf_8601060114142040510.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/5b/1e/185b1ef5-5d97-19d8-aebf-8e29e41874ef/13UAAIM59255.rgb.jpg/600x600bb.jpg",
+        "release_date": "2013-09-13",
+        "duration_sec": "479.33",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wake-me-up/1440872730?i=1440872929&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dear-boy/1440872730?i=1440873129&uo=4",
+        "recording_id": "apple_music:1440873129",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Avicii",
+        "song": "Dear Boy",
+        "recordingUrl": "https://music.apple.com/gb/album/dear-boy/1440872730?i=1440873129&uo=4",
+        "recordingId": "apple_music:1440873129",
+        "provider": "apple_music",
+        "appleTrackId": "1440873129",
+        "releaseTitle": "True",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/47/15/614715d4-fc04-2453-22af-eb4c892810f5/mzaf_8601060114142040510.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wake-me-up/1440872730?i=1440872929&uo=4",
+        "evidenceLabel": "True",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440872730",
+        "appleArtistId": "298496035",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/dear-boy/1440872730",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Avicii"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:17.422Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/47/15/614715d4-fc04-2453-22af-eb4c892810f5/mzaf_8601060114142040510.plus.aac.p.m4a",
+          "sha256": "d0512887bb403240edbe34f1b5ebb91f620c971957208723f87278a5b7041160",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3ab152b92a23777db474aa80d4e5f55bcd8829dabae0567e92fc01330c03d382",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190273065334797,
+          "checkedAt": "2026-12-18T03:20:17.422Z",
+          "recordingId": "apple_music:1440873129",
+          "artist": "Avicii",
+          "song": "Dear Boy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/47/15/614715d4-fc04-2453-22af-eb4c892810f5/mzaf_8601060114142040510.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e03f62a8c5a0141633d7a67a326bda2747bbcb6c43752b158800ae83d8909533"
+        },
+        "metadataSha256": "9da6da4537bb86d582cf13e6109e4d812e9fe75c964b9f655dd3a833f0f2fa9a",
+        "anchorRecordingId": "apple_music:1440872929",
+        "anchorArtistName": "Avicii",
+        "anchorTrackName": "Wake Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Frost Children",
+        "song": "Position Famous",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/39/5a/be395af5-b3fe-6fcf-82de-f1590e20b925/mzaf_16743354447534586680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/14/8f/ef148f63-6d89-7703-30a8-239e480e1411/198704498367_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-09-12",
+        "duration_sec": "204.501",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/2-l%C3%B8ve/1814923974?i=1814924233&uo=4",
+        "source_url": "https://music.apple.com/br/album/position-famous/1814923974?i=1814923978&uo=4",
+        "recording_id": "apple_music:1814923978",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Frost Children",
+        "song": "Position Famous",
+        "recordingUrl": "https://music.apple.com/br/album/position-famous/1814923974?i=1814923978&uo=4",
+        "recordingId": "apple_music:1814923978",
+        "provider": "apple_music",
+        "appleTrackId": "1814923978",
+        "releaseTitle": "SISTER",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/39/5a/be395af5-b3fe-6fcf-82de-f1590e20b925/mzaf_16743354447534586680.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/2-l%C3%B8ve/1814923974?i=1814924233&uo=4",
+        "evidenceLabel": "SISTER",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1814923974",
+        "appleArtistId": "1505504789",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/position-famous/1814923974",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frost Children"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:36.196Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/39/5a/be395af5-b3fe-6fcf-82de-f1590e20b925/mzaf_16743354447534586680.plus.aac.p.m4a",
+          "sha256": "e90748b83e2a74e734b97dfff991afb64e65af4a2899e8b8fd9d3eda9f513ddd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "536f33ba222b628c2b3ff6aad450edad44aaa19bff743ab72177a138eddc88f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1590737266644906,
+          "checkedAt": "2026-12-18T03:27:36.196Z",
+          "recordingId": "apple_music:1814923978",
+          "artist": "Frost Children",
+          "song": "Position Famous",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/39/5a/be395af5-b3fe-6fcf-82de-f1590e20b925/mzaf_16743354447534586680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15de9121b6ca1fe015f35598d6ce84f7d033d632c18f58281bd2342df170626d"
+        },
+        "metadataSha256": "3495c0ad2a66cb7e0ca2fd384883428da6785b9d3bffcd2e91ea89c961a94753",
+        "anchorRecordingId": "apple_music:1814924233",
+        "anchorArtistName": "Frost Children",
+        "anchorTrackName": "2 LØVE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Frost Children",
+        "song": "Falling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/7e/64/047e64bc-4d7d-81bb-baa5-195f39592581/mzaf_9651434033810581138.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/14/8f/ef148f63-6d89-7703-30a8-239e480e1411/198704498367_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-01",
+        "duration_sec": "227.273",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/2-l%C3%B8ve/1814923974?i=1814924233&uo=4",
+        "source_url": "https://music.apple.com/br/album/falling/1814923974?i=1814923981&uo=4",
+        "recording_id": "apple_music:1814923981",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Frost Children",
+        "song": "Falling",
+        "recordingUrl": "https://music.apple.com/br/album/falling/1814923974?i=1814923981&uo=4",
+        "recordingId": "apple_music:1814923981",
+        "provider": "apple_music",
+        "appleTrackId": "1814923981",
+        "releaseTitle": "SISTER",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/7e/64/047e64bc-4d7d-81bb-baa5-195f39592581/mzaf_9651434033810581138.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/2-l%C3%B8ve/1814923974?i=1814924233&uo=4",
+        "evidenceLabel": "SISTER",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1814923974",
+        "appleArtistId": "1505504789",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/falling/1814923974",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frost Children"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:38.873Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/7e/64/047e64bc-4d7d-81bb-baa5-195f39592581/mzaf_9651434033810581138.plus.aac.p.m4a",
+          "sha256": "f42c14c311ce049da65b61d0611d106bf9fbcc1cc400f8409beb3177c3ac52c6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "536f33ba222b628c2b3ff6aad450edad44aaa19bff743ab72177a138eddc88f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1851458306610594,
+          "checkedAt": "2026-12-18T03:27:38.873Z",
+          "recordingId": "apple_music:1814923981",
+          "artist": "Frost Children",
+          "song": "Falling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/7e/64/047e64bc-4d7d-81bb-baa5-195f39592581/mzaf_9651434033810581138.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b05182788318632b13492c4137e7a9e753dca52f7043fda5db6ee0425ebcaa66"
+        },
+        "metadataSha256": "3495c0ad2a66cb7e0ca2fd384883428da6785b9d3bffcd2e91ea89c961a94753",
+        "anchorRecordingId": "apple_music:1814924233",
+        "anchorArtistName": "Frost Children",
+        "anchorTrackName": "2 LØVE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Ninajirachi",
+        "song": "London Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1b/29/4c1b29ad-87d1-9968-28d5-486985a9e115/mzaf_4242511936604317546.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/41/9c/51419c3f-dce3-5072-eb94-fc453f6fdb87/199350974793.jpg/600x600bb.jpg",
+        "release_date": "2025-08-08",
+        "duration_sec": "195.049",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/infohazard/1824602984?i=1824603219&uo=4",
+        "source_url": "https://music.apple.com/gb/album/london-song/1824602984?i=1824602985&uo=4",
+        "recording_id": "apple_music:1824602985",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Ninajirachi",
+        "song": "London Song",
+        "recordingUrl": "https://music.apple.com/gb/album/london-song/1824602984?i=1824602985&uo=4",
+        "recordingId": "apple_music:1824602985",
+        "provider": "apple_music",
+        "appleTrackId": "1824602985",
+        "releaseTitle": "I Love My Computer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1b/29/4c1b29ad-87d1-9968-28d5-486985a9e115/mzaf_4242511936604317546.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/infohazard/1824602984?i=1824603219&uo=4",
+        "evidenceLabel": "I Love My Computer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1824602984",
+        "appleArtistId": "1210938233",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/london-song/1824602984",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ninajirachi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:39.250Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1b/29/4c1b29ad-87d1-9968-28d5-486985a9e115/mzaf_4242511936604317546.plus.aac.p.m4a",
+          "sha256": "6fafd7306effaf9eacfe6adf4d1522f904177e7ea15bc6b8d876134d60ae4890",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.012698,
+            "pcmBytes": 5298336
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dbc44a544ac86cf056f4a2e52fc2384b001c630181ed61b05fcde39a950480d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1376240446651282,
+          "checkedAt": "2026-12-18T03:27:39.250Z",
+          "recordingId": "apple_music:1824602985",
+          "artist": "Ninajirachi",
+          "song": "London Song",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/1b/29/4c1b29ad-87d1-9968-28d5-486985a9e115/mzaf_4242511936604317546.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6627db2daade8b6506420103dea5f60093ffb9e80f68b761d7c721b189881bb9"
+        },
+        "metadataSha256": "5f00d3ca73a12f0b9ac3ea2fddf34f7de097b9dba8c68e204a985823c95dd1c7",
+        "anchorRecordingId": "apple_music:1824603219",
+        "anchorArtistName": "Ninajirachi",
+        "anchorTrackName": "Infohazard"
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Ninajirachi",
+        "song": "Fuck My Computer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/f4/9e/77f49e98-bb8e-3542-0dcf-1df57e5fed03/mzaf_2170367476349080803.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/41/9c/51419c3f-dce3-5072-eb94-fc453f6fdb87/199350974793.jpg/600x600bb.jpg",
+        "release_date": "2025-08-08",
+        "duration_sec": "190.578",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/infohazard/1824602984?i=1824603219&uo=4",
+        "source_url": "https://music.apple.com/gb/album/fuck-my-computer/1824602984?i=1824602992&uo=4",
+        "recording_id": "apple_music:1824602992",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Ninajirachi",
+        "song": "Fuck My Computer",
+        "recordingUrl": "https://music.apple.com/gb/album/fuck-my-computer/1824602984?i=1824602992&uo=4",
+        "recordingId": "apple_music:1824602992",
+        "provider": "apple_music",
+        "appleTrackId": "1824602992",
+        "releaseTitle": "I Love My Computer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/f4/9e/77f49e98-bb8e-3542-0dcf-1df57e5fed03/mzaf_2170367476349080803.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/infohazard/1824602984?i=1824603219&uo=4",
+        "evidenceLabel": "I Love My Computer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1824602984",
+        "appleArtistId": "1210938233",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/fuck-my-computer/1824602984",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ninajirachi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:42.842Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/f4/9e/77f49e98-bb8e-3542-0dcf-1df57e5fed03/mzaf_2170367476349080803.plus.aac.p.m4a",
+          "sha256": "a5e641b76aabcd5379bb0a4f80793d56a50f6666f0505447ea76981f2e30a412",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.004989,
+            "pcmBytes": 5296976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dbc44a544ac86cf056f4a2e52fc2384b001c630181ed61b05fcde39a950480d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1465982473429674,
+          "checkedAt": "2026-12-18T03:27:42.842Z",
+          "recordingId": "apple_music:1824602992",
+          "artist": "Ninajirachi",
+          "song": "Fuck My Computer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/f4/9e/77f49e98-bb8e-3542-0dcf-1df57e5fed03/mzaf_2170367476349080803.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "859b15de03c58c958fa80317c171336aca4dda66e3252c1a315c2fd9df83e5a7"
+        },
+        "metadataSha256": "5f00d3ca73a12f0b9ac3ea2fddf34f7de097b9dba8c68e204a985823c95dd1c7",
+        "anchorRecordingId": "apple_music:1824603219",
+        "anchorArtistName": "Ninajirachi",
+        "anchorTrackName": "Infohazard"
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Mystery Skulls",
+        "song": "Untouchable Champions",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/4a/06/f54a067d-94ba-436b-2650-b4b507eee3e3/mzaf_6596905821306604444.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/a2/e7/94a2e76d-2b87-d658-745a-61dc4ea868b9/193436459570_maxjoycovercompsorangehands.jpg/600x600bb.jpg",
+        "release_date": "2026-02-20",
+        "duration_sec": "182.36",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/read-my-mind/1874344435?i=1874344436&uo=4",
+        "source_url": "https://music.apple.com/us/album/untouchable-champions/1874344435?i=1874344437&uo=4",
+        "recording_id": "apple_music:1874344437",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Mystery Skulls",
+        "song": "Untouchable Champions",
+        "recordingUrl": "https://music.apple.com/us/album/untouchable-champions/1874344435?i=1874344437&uo=4",
+        "recordingId": "apple_music:1874344437",
+        "provider": "apple_music",
+        "appleTrackId": "1874344437",
+        "releaseTitle": "Maximum Joy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/4a/06/f54a067d-94ba-436b-2650-b4b507eee3e3/mzaf_6596905821306604444.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/read-my-mind/1874344435?i=1874344436&uo=4",
+        "evidenceLabel": "Maximum Joy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1874344435",
+        "appleArtistId": "483317050",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/untouchable-champions/1874344435",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mystery Skulls"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:38.685Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/4a/06/f54a067d-94ba-436b-2650-b4b507eee3e3/mzaf_6596905821306604444.plus.aac.p.m4a",
+          "sha256": "1b946e227018718b5ac918b7a611e80a1ef8ba53554a37424a3f2e85c588b1de",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "693fcf178107165bafca6fb472d9be43455ac87f4afeb6a46bb87e675fd264f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1666286746788646,
+          "checkedAt": "2026-12-18T03:27:38.685Z",
+          "recordingId": "apple_music:1874344437",
+          "artist": "Mystery Skulls",
+          "song": "Untouchable Champions",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/4a/06/f54a067d-94ba-436b-2650-b4b507eee3e3/mzaf_6596905821306604444.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48bbd73c0d02982b05cfd13e3ae69466757c423562a27ffc89f8a59b4e90e273"
+        },
+        "metadataSha256": "41aa8c811b69c7f099155ac666c1ea78d45f2315c1225adfbc55249447067755",
+        "anchorRecordingId": "apple_music:1874344436",
+        "anchorArtistName": "Mystery Skulls",
+        "anchorTrackName": "Read My Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Mystery Skulls",
+        "song": "Meaningless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/53/e8/bf53e8c9-1e51-5baa-61cf-c1b527812755/mzaf_9770865638751961330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/a2/e7/94a2e76d-2b87-d658-745a-61dc4ea868b9/193436459570_maxjoycovercompsorangehands.jpg/600x600bb.jpg",
+        "release_date": "2026-02-20",
+        "duration_sec": "164.789",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/read-my-mind/1874344435?i=1874344436&uo=4",
+        "source_url": "https://music.apple.com/us/album/meaningless/1874344435?i=1874344439&uo=4",
+        "recording_id": "apple_music:1874344439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Mystery Skulls",
+        "song": "Meaningless",
+        "recordingUrl": "https://music.apple.com/us/album/meaningless/1874344435?i=1874344439&uo=4",
+        "recordingId": "apple_music:1874344439",
+        "provider": "apple_music",
+        "appleTrackId": "1874344439",
+        "releaseTitle": "Maximum Joy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/53/e8/bf53e8c9-1e51-5baa-61cf-c1b527812755/mzaf_9770865638751961330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/read-my-mind/1874344435?i=1874344436&uo=4",
+        "evidenceLabel": "Maximum Joy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1874344435",
+        "appleArtistId": "483317050",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/meaningless/1874344435",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mystery Skulls"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:47.489Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/53/e8/bf53e8c9-1e51-5baa-61cf-c1b527812755/mzaf_9770865638751961330.plus.aac.p.m4a",
+          "sha256": "cb5f9161601584bcf12b5940f0b93a63cd1c97759aefee82be59bb36a8c4df90",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "693fcf178107165bafca6fb472d9be43455ac87f4afeb6a46bb87e675fd264f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.101321534666094,
+          "checkedAt": "2026-12-18T03:27:47.489Z",
+          "recordingId": "apple_music:1874344439",
+          "artist": "Mystery Skulls",
+          "song": "Meaningless",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/53/e8/bf53e8c9-1e51-5baa-61cf-c1b527812755/mzaf_9770865638751961330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d258bc3c75a36661b23bf65053693b18fa3179b15f23b64de3c7550a50076d6d"
+        },
+        "metadataSha256": "41aa8c811b69c7f099155ac666c1ea78d45f2315c1225adfbc55249447067755",
+        "anchorRecordingId": "apple_music:1874344436",
+        "anchorArtistName": "Mystery Skulls",
+        "anchorTrackName": "Read My Mind"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:10:09.858Z",
+  "checkedAt": "2026-12-18T03:27:47.489Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1020751954",

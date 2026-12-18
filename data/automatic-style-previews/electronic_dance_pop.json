@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "electronic_dance_pop",
-  "checkedAt": "2026-12-17T20:04:31.152Z",
+  "checkedAt": "2026-12-18T03:24:39.499Z",
   "records": [
     {
       "row": {
@@ -1013,6 +1013,463 @@
           "extraPlayCalls": 0,
           "receiptSha256": "89dd17820b6ce2629cf8bb7b158c852526ac3f53f86c977e7b32d459030c10cb"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Technotronic",
+        "song": "Get Up (Before the Night Is Over)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/f2/9c/f7f29cd6-7324-b65f-2f64-7e52fb744883/mzaf_7726071962749120060.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e7/44/13/e74413fd-065a-fb7a-e3b1-f0e273fc2e12/00602527036281.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-11-28",
+        "duration_sec": "337.093",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pump-up-the-jam/1440800110?i=1440800296&uo=4",
+        "source_url": "https://music.apple.com/us/album/get-up-before-the-night-is-over/1440800110?i=1440800304&uo=4",
+        "recording_id": "apple_music:1440800304",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Technotronic",
+        "song": "Get Up (Before the Night Is Over)",
+        "recordingUrl": "https://music.apple.com/us/album/get-up-before-the-night-is-over/1440800110?i=1440800304&uo=4",
+        "recordingId": "apple_music:1440800304",
+        "provider": "apple_music",
+        "appleTrackId": "1440800304",
+        "releaseTitle": "Pump Up the Jam",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/f2/9c/f7f29cd6-7324-b65f-2f64-7e52fb744883/mzaf_7726071962749120060.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pump-up-the-jam/1440800110?i=1440800296&uo=4",
+        "evidenceLabel": "Pump Up the Jam",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440800110",
+        "appleArtistId": "676034",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-up-before-the-night-is-over/1440800110",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Technotronic"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:19.211Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/f2/9c/f7f29cd6-7324-b65f-2f64-7e52fb744883/mzaf_7726071962749120060.plus.aac.p.m4a",
+          "sha256": "8f573be26aa6d5d0a5c6ce9f14d97c79ffe737f1eeb6ed39b8b3e665c0cc60b8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16fc820c25e0abfc6b5997583e240149ad957aa783b8c2e6368950ae2ee89456",
+          "width": 600,
+          "height": 597,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1488183566706587,
+          "checkedAt": "2026-12-18T03:22:19.211Z",
+          "recordingId": "apple_music:1440800304",
+          "artist": "Technotronic",
+          "song": "Get Up (Before the Night Is Over)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/f2/9c/f7f29cd6-7324-b65f-2f64-7e52fb744883/mzaf_7726071962749120060.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4eb89ea2e05787899c4b9079ad8b89e480cc199c8b787de856f45447baf74e67"
+        },
+        "metadataSha256": "61171fc271002b7a51774c2b533660ebec7ba704c6390337c051eedb23e355ae",
+        "anchorRecordingId": "apple_music:1440800296",
+        "anchorArtistName": "Technotronic",
+        "anchorTrackName": "Pump Up the Jam"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "Done With Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/e5/01/8ae50153-7c37-fbdf-bad2-69e66f94189a/mzaf_1480914363201839278.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/b6/57/2db6571e-c770-ee80-7567-f8cb94a6f370/15UMGIM20773.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "296.28",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "source_url": "https://music.apple.com/de/album/done-with-love/1470706630?i=1470706910&uo=4",
+        "recording_id": "apple_music:1470706910",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "Done With Love",
+        "recordingUrl": "https://music.apple.com/de/album/done-with-love/1470706630?i=1470706910&uo=4",
+        "recordingId": "apple_music:1470706910",
+        "provider": "apple_music",
+        "appleTrackId": "1470706910",
+        "releaseTitle": "True Colors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/e5/01/8ae50153-7c37-fbdf-bad2-69e66f94189a/mzaf_1480914363201839278.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "evidenceLabel": "True Colors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470706630",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/done-with-love/1470706630",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:05.913Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/e5/01/8ae50153-7c37-fbdf-bad2-69e66f94189a/mzaf_1480914363201839278.plus.aac.p.m4a",
+          "sha256": "865dafcfa6cbb7f6f192e45fd9aa478559e107690afd81bf27b565c3c31ab954",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9763bce820b4bfc37ea59daabb81e209f4c80dd6bce0ec6db0abcf61a05cd5b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1116136516757726,
+          "checkedAt": "2026-12-18T03:22:05.913Z",
+          "recordingId": "apple_music:1470706910",
+          "artist": "Zedd",
+          "song": "Done With Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/e5/01/8ae50153-7c37-fbdf-bad2-69e66f94189a/mzaf_1480914363201839278.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40f6282c0f448420060b53d578ac20136c2c382172a5f23b3a134e28b6557ada"
+        },
+        "metadataSha256": "c719b452990e9660703c70eb7d5525a77063b3d44a9880959ddf7e7e8293e61b",
+        "anchorRecordingId": "apple_music:1470706637",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "I Want You To Know"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "True Colors",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/29/5f/55295f25-ed75-3c4c-7543-6f2534e7b988/mzaf_18189077822525582819.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/b6/57/2db6571e-c770-ee80-7567-f8cb94a6f370/15UMGIM20773.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-05-18",
+        "duration_sec": "228.147",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "source_url": "https://music.apple.com/de/album/true-colors/1470706630?i=1470706912&uo=4",
+        "recording_id": "apple_music:1470706912",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Zedd",
+        "song": "True Colors",
+        "recordingUrl": "https://music.apple.com/de/album/true-colors/1470706630?i=1470706912&uo=4",
+        "recordingId": "apple_music:1470706912",
+        "provider": "apple_music",
+        "appleTrackId": "1470706912",
+        "releaseTitle": "True Colors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/29/5f/55295f25-ed75-3c4c-7543-6f2534e7b988/mzaf_18189077822525582819.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-want-you-to-know-feat-selena-gomez/1470706630?i=1470706637&uo=4",
+        "evidenceLabel": "True Colors",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1470706630",
+        "appleArtistId": "368433979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/true-colors/1470706630",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zedd"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:07.572Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/29/5f/55295f25-ed75-3c4c-7543-6f2534e7b988/mzaf_18189077822525582819.plus.aac.p.m4a",
+          "sha256": "79484f490c127db0fe1e58e78c5c451ad60c94faa5a0a247fb0eb1ee50315614",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9763bce820b4bfc37ea59daabb81e209f4c80dd6bce0ec6db0abcf61a05cd5b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1520018783379413,
+          "checkedAt": "2026-12-18T03:22:07.572Z",
+          "recordingId": "apple_music:1470706912",
+          "artist": "Zedd",
+          "song": "True Colors",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/29/5f/55295f25-ed75-3c4c-7543-6f2534e7b988/mzaf_18189077822525582819.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d098daac62ac3c3c3709e27b21a16a5f89ac91005b9e7ae957c2708e9fd61bc"
+        },
+        "metadataSha256": "c719b452990e9660703c70eb7d5525a77063b3d44a9880959ddf7e7e8293e61b",
+        "anchorRecordingId": "apple_music:1470706637",
+        "anchorArtistName": "Zedd",
+        "anchorTrackName": "I Want You To Know"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Matoma & Brando",
+        "song": "The Bender",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/5b/f5/54/5bf55466-851b-935c-bf24-2c049296e301/mzaf_12230172819331727596.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/a1/e2/44a1e2bc-2e17-567a-2f21-cad516f1b0b9/5059460139442.jpg/600x600bb.jpg",
+        "release_date": "2020-04-24",
+        "duration_sec": "184.32",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-bender/1630087682",
+        "source_url": "https://music.apple.com/gb/album/the-bender/1630087682?i=1630088380&uo=4",
+        "recording_id": "apple_music:1630088380",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Matoma & Brando",
+        "song": "The Bender",
+        "recordingUrl": "https://music.apple.com/gb/album/the-bender/1630087682?i=1630088380&uo=4",
+        "recordingId": "apple_music:1630088380",
+        "provider": "apple_music",
+        "appleTrackId": "1630088380",
+        "releaseTitle": "Overpass Graffitti - 20's Dance Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/5b/f5/54/5bf55466-851b-935c-bf24-2c049296e301/mzaf_12230172819331727596.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-bender/1630087682",
+        "evidenceLabel": "Apple Music · Overpass Graffitti - 20's Dance Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630087682",
+        "appleArtistId": "915444636",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-bender/1630087682",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matoma & Brando"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:43.953Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/5b/f5/54/5bf55466-851b-935c-bf24-2c049296e301/mzaf_12230172819331727596.plus.aac.p.m4a",
+          "sha256": "28b36194d94ebcf73fc86ee5bf1777aa649eecc76c1666726feb3fd3218ce0b9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4b7d098f9246cb9b5d0c59ee94a3fa4d5de93696063c6f469310174995b47c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.167456643666966,
+          "checkedAt": "2026-12-18T03:17:43.953Z",
+          "recordingId": "apple_music:1630088380",
+          "artist": "Matoma & Brando",
+          "song": "The Bender",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/5b/f5/54/5bf55466-851b-935c-bf24-2c049296e301/mzaf_12230172819331727596.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac8c16c096b8c45a39bd96f04275602af406959cd1595050f3e4695bc889738f"
+        },
+        "metadataSha256": "367f6aad2aa53ae0bb6c122efae271ba290ff6895e0b5e584276b47667a70a9d"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Calvin Harris",
+        "song": "Faith",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/e3/d648e357-799c-c2eb-7161-d18244db23cd/mzaf_16093837470998040986.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/50/cc/da50cc80-3515-a38d-369b-0d700ffd249d/886444820448.jpg/600x600bb.jpg",
+        "release_date": "2014-10-31",
+        "duration_sec": "219.2",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/summer/922876176?i=922876189&uo=4",
+        "source_url": "https://music.apple.com/br/album/faith/922876176?i=922876182&uo=4",
+        "recording_id": "apple_music:922876182",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Calvin Harris",
+        "song": "Faith",
+        "recordingUrl": "https://music.apple.com/br/album/faith/922876176?i=922876182&uo=4",
+        "recordingId": "apple_music:922876182",
+        "provider": "apple_music",
+        "appleTrackId": "922876182",
+        "releaseTitle": "Motion",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/e3/d648e357-799c-c2eb-7161-d18244db23cd/mzaf_16093837470998040986.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/summer/922876176?i=922876189&uo=4",
+        "evidenceLabel": "Motion",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "922876176",
+        "appleArtistId": "201955086",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/faith/922876176",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Calvin Harris"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:39.499Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/e3/d648e357-799c-c2eb-7161-d18244db23cd/mzaf_16093837470998040986.plus.aac.p.m4a",
+          "sha256": "aa4b2dd26eda8ad7114f298ce8c892d1162515f856a709909fba5c4ba6eea055",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.010998,
+            "pcmBytes": 5298036
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "651a7b734befe8f9b321ef7d7f3c275e3bbebafca0cbcd46897a71db65cc7297",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1590252783351214,
+          "checkedAt": "2026-12-18T03:24:39.499Z",
+          "recordingId": "apple_music:922876182",
+          "artist": "Calvin Harris",
+          "song": "Faith",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/48/e3/d648e357-799c-c2eb-7161-d18244db23cd/mzaf_16093837470998040986.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1d93d43d092225defd1ffa26260354ed275929c49995452809320de2870b007"
+        },
+        "metadataSha256": "68cb7ba50eca8960a6a5a192e3ac62bf4be151752a4a407d46ec4ebb6defda73",
+        "anchorRecordingId": "apple_music:922876189",
+        "anchorArtistName": "Calvin Harris",
+        "anchorTrackName": "Summer"
       }
     }
   ],

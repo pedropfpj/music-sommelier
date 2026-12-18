@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "minimal_techno",
-  "checkedAt": "2026-12-18T01:13:32.209Z",
+  "checkedAt": "2026-12-18T03:31:14.208Z",
   "records": [
     {
       "row": {
@@ -811,6 +811,1226 @@
         "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 733
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Baby Ford",
+        "song": "Westway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/77/8f/03778f1a-7065-b382-4c65-5cf9c1ceb3e3/mzaf_4402415650365392359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ca/33/02/ca3302e0-aa6d-4fff-869b-4ca49f4d904d/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-07-13",
+        "duration_sec": "503.534",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tin-of-worms/1422800232?i=1422800235&uo=4",
+        "source_url": "https://music.apple.com/us/album/westway/1422800232?i=1422800236&uo=4",
+        "recording_id": "apple_music:1422800236",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Baby Ford",
+        "song": "Westway",
+        "recordingUrl": "https://music.apple.com/us/album/westway/1422800232?i=1422800236&uo=4",
+        "recordingId": "apple_music:1422800236",
+        "provider": "apple_music",
+        "appleTrackId": "1422800236",
+        "releaseTitle": "Tin of Worms - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/77/8f/03778f1a-7065-b382-4c65-5cf9c1ceb3e3/mzaf_4402415650365392359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tin-of-worms/1422800232?i=1422800235&uo=4",
+        "evidenceLabel": "Tin of Worms - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1422800232",
+        "appleArtistId": "158549619",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/westway/1422800232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baby Ford"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:14.804Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/77/8f/03778f1a-7065-b382-4c65-5cf9c1ceb3e3/mzaf_4402415650365392359.plus.aac.p.m4a",
+          "sha256": "f679881cfc982460d7a55c01d59795b09e7d12d89f15249d7f00810c9dd5549d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1b012e0ed520fd4e8a7000dfabf8542516daa2520709d5a68d0a3e81dccd8904",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185303611680116,
+          "checkedAt": "2026-12-18T03:29:14.804Z",
+          "recordingId": "apple_music:1422800236",
+          "artist": "Baby Ford",
+          "song": "Westway",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/77/8f/03778f1a-7065-b382-4c65-5cf9c1ceb3e3/mzaf_4402415650365392359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d738d4335e0ff199f41bc0f10eb36d504b904249c58b54e610cb2f4d6f2a0dca"
+        },
+        "metadataSha256": "a0d0ba90a74d1d267bf7e69405632fddd4b84c7ac9ef282a2363f9bab8b69dc9",
+        "anchorRecordingId": "apple_music:1422800235",
+        "anchorArtistName": "Baby Ford",
+        "anchorTrackName": "Tin Of Worms"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Marc Houle",
+        "song": "Bay of Figs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7b/71/25/7b712562-5fa3-99a0-6864-e2a307f556ee/mzaf_18113354635749808842.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/fc/ac/9cfcacbb-6e27-8ef4-8c0c-5721f3f9cefd/00881390584260_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-09-21",
+        "duration_sec": "362.733",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "source_url": "https://music.apple.com/us/album/bay-of-figs/1499743248?i=1499743249&uo=4",
+        "recording_id": "apple_music:1499743249",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Marc Houle",
+        "song": "Bay of Figs",
+        "recordingUrl": "https://music.apple.com/us/album/bay-of-figs/1499743248?i=1499743249&uo=4",
+        "recordingId": "apple_music:1499743249",
+        "provider": "apple_music",
+        "appleTrackId": "1499743249",
+        "releaseTitle": "Bay of Figs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7b/71/25/7b712562-5fa3-99a0-6864-e2a307f556ee/mzaf_18113354635749808842.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "evidenceLabel": "Apple Music · Dancing to Minimal Techno · Bay of Figs",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1499743248",
+        "appleArtistId": "201038311",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/bay-of-figs/1499743248",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marc Houle"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:34.661Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7b/71/25/7b712562-5fa3-99a0-6864-e2a307f556ee/mzaf_18113354635749808842.plus.aac.p.m4a",
+          "sha256": "d95e34abcf4876bba58226a74cacc3575b266ed34d0e8da6965134d7ae670f74",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f60f57c12ac1c005b6a76777b074eaed182ee6367780905d40b9f96c00fa406",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1423905613414944,
+          "checkedAt": "2026-12-18T03:25:34.661Z",
+          "recordingId": "apple_music:1499743249",
+          "artist": "Marc Houle",
+          "song": "Bay of Figs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7b/71/25/7b712562-5fa3-99a0-6864-e2a307f556ee/mzaf_18113354635749808842.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e49363d5b700cb3848d4ca42defea5b166f36bf441cd355dd87eea93ccde4246"
+        },
+        "metadataSha256": "7904c6d36d98c9cdca7216cc9800927d3bd770f2871245ccacc57e178e3f36c8",
+        "playlist": {
+          "name": "Dancing to Minimal Techno",
+          "position": 5,
+          "url": "https://music.apple.com/us/song/bay-of-figs/1499743249",
+          "observedAt": "2026-12-18T03:20:27.515Z",
+          "sha256": "21f497eb5cde3b94cb718422cd50bbc2bfe7a82c930b353b5f2e77a68717e5f7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Korridor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/63/84/696384a1-e12e-5079-a8f7-f8ef042b5801/mzaf_6033019814534616018.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "349.093",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/korridor/1508238359?i=1508238363&uo=4",
+        "recording_id": "apple_music:1508238363",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Korridor",
+        "recordingUrl": "https://music.apple.com/gb/album/korridor/1508238359?i=1508238363&uo=4",
+        "recordingId": "apple_music:1508238363",
+        "provider": "apple_music",
+        "appleTrackId": "1508238363",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/63/84/696384a1-e12e-5079-a8f7-f8ef042b5801/mzaf_6033019814534616018.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Artifakts (BC)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "appleArtistId": "19379976",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/korridor/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:10.422Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/63/84/696384a1-e12e-5079-a8f7-f8ef042b5801/mzaf_6033019814534616018.plus.aac.p.m4a",
+          "sha256": "ab401731bce9f45fbd7f815938fa407689736c9a5c949a33b9a9ae4b9093faa0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151992046333712,
+          "checkedAt": "2026-12-18T03:29:10.422Z",
+          "recordingId": "apple_music:1508238363",
+          "artist": "Plastikman",
+          "song": "Korridor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/63/84/696384a1-e12e-5079-a8f7-f8ef042b5801/mzaf_6033019814534616018.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20a191295937a8573a1ef59263d35c7b99af5fbd316ebe9a2b091810a20169dd"
+        },
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "anchorRecordingId": "apple_music:1508238613",
+        "anchorArtistName": "Plastikman",
+        "anchorTrackName": "Pakard"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Psyk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/f8/b5/c9f8b59f-32eb-1ac8-9bb8-82576881832e/mzaf_15406750120972243680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/e6/4e/d9e64e50-5f4c-5720-fa13-ebccd203e308/192641482212_Cover.jpg/600x600bb.jpg",
+        "release_date": "1998-11-02",
+        "duration_sec": "510.533",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "source_url": "https://music.apple.com/gb/album/psyk/1508238359?i=1508238607&uo=4",
+        "recording_id": "apple_music:1508238607",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Plastikman",
+        "song": "Psyk",
+        "recordingUrl": "https://music.apple.com/gb/album/psyk/1508238359?i=1508238607&uo=4",
+        "recordingId": "apple_music:1508238607",
+        "provider": "apple_music",
+        "appleTrackId": "1508238607",
+        "releaseTitle": "Artifakts (BC)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/f8/b5/c9f8b59f-32eb-1ac8-9bb8-82576881832e/mzaf_15406750120972243680.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pakard/1508238359?i=1508238613&uo=4",
+        "evidenceLabel": "Artifakts (BC)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508238359",
+        "appleArtistId": "19379976",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/psyk/1508238359",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastikman"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:13.062Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/f8/b5/c9f8b59f-32eb-1ac8-9bb8-82576881832e/mzaf_15406750120972243680.plus.aac.p.m4a",
+          "sha256": "209251e1eb9081a84e9a9e9f461ebb50a5d5fd1605c128916dbf62395932ebc2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bf44476d09cb7f13a5b1a080cc2b67be2955eb5371df1c0b5b7570c8df74386",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150985201670867,
+          "checkedAt": "2026-12-18T03:29:13.062Z",
+          "recordingId": "apple_music:1508238607",
+          "artist": "Plastikman",
+          "song": "Psyk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/f8/b5/c9f8b59f-32eb-1ac8-9bb8-82576881832e/mzaf_15406750120972243680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e83177cc6a9d39355d0f396fa146be2ed263fcedff380d377c12c9772211c72"
+        },
+        "metadataSha256": "8e43ab178082206d70649ba048d3f2e73912aa991532c1ff3a07046bfb75248e",
+        "anchorRecordingId": "apple_music:1508238613",
+        "anchorArtistName": "Plastikman",
+        "anchorTrackName": "Pakard"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Barac",
+        "song": "I Shall Not Be Shaken",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/37/7a/57377a6b-3e65-50f0-5c42-4f06476f18de/mzaf_344141888065519505.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bc/96/9b/bc969bb6-a9b5-3e16-91c2-1c86a1560a54/4058765763711.png/600x600bb.jpg",
+        "release_date": "2021-08-06",
+        "duration_sec": "420.49",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beyond-the-gates-they-were-free/1571646351?i=1571646352&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-shall-not-be-shaken/1571646351?i=1571646353&uo=4",
+        "recording_id": "apple_music:1571646353",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Barac",
+        "song": "I Shall Not Be Shaken",
+        "recordingUrl": "https://music.apple.com/us/album/i-shall-not-be-shaken/1571646351?i=1571646353&uo=4",
+        "recordingId": "apple_music:1571646353",
+        "provider": "apple_music",
+        "appleTrackId": "1571646353",
+        "releaseTitle": "Beyond the Gates, They Were Free - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/37/7a/57377a6b-3e65-50f0-5c42-4f06476f18de/mzaf_344141888065519505.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beyond-the-gates-they-were-free/1571646351?i=1571646352&uo=4",
+        "evidenceLabel": "Beyond the Gates, They Were Free - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1571646351",
+        "appleArtistId": "213827893",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/i-shall-not-be-shaken/1571646351",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Barac"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:14.460Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/37/7a/57377a6b-3e65-50f0-5c42-4f06476f18de/mzaf_344141888065519505.plus.aac.p.m4a",
+          "sha256": "cc4cf96030e7f6084d4cca6c168c6a4b6ba57890d8156a885d835f6b702b6ef8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64cde295f751bd549437ecb5195829859440901f05111d67ce41bed6b1359a04",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1823467040015125,
+          "checkedAt": "2026-12-18T03:29:14.460Z",
+          "recordingId": "apple_music:1571646353",
+          "artist": "Barac",
+          "song": "I Shall Not Be Shaken",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/37/7a/57377a6b-3e65-50f0-5c42-4f06476f18de/mzaf_344141888065519505.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03be0e050c40996cbee5e164f08377a292a881490d0727a32dae3d5cd2c0f977"
+        },
+        "metadataSha256": "97724f144135f688bd082b907a3fa1ec0d17ea71c05f1625cce0047685eb3fd6",
+        "anchorRecordingId": "apple_music:1571646352",
+        "anchorArtistName": "Barac",
+        "anchorTrackName": "Beyond the Gates, They Were Free"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Barac",
+        "song": "The Fall of Man",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/da/50/d4da502a-6b6b-7f96-ad86-1f8dbbd48d68/mzaf_13022833601633110012.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bc/96/9b/bc969bb6-a9b5-3e16-91c2-1c86a1560a54/4058765763711.png/600x600bb.jpg",
+        "release_date": "2021-08-06",
+        "duration_sec": "480.07",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beyond-the-gates-they-were-free/1571646351?i=1571646352&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-fall-of-man/1571646351?i=1571646354&uo=4",
+        "recording_id": "apple_music:1571646354",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Barac",
+        "song": "The Fall of Man",
+        "recordingUrl": "https://music.apple.com/us/album/the-fall-of-man/1571646351?i=1571646354&uo=4",
+        "recordingId": "apple_music:1571646354",
+        "provider": "apple_music",
+        "appleTrackId": "1571646354",
+        "releaseTitle": "Beyond the Gates, They Were Free - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/da/50/d4da502a-6b6b-7f96-ad86-1f8dbbd48d68/mzaf_13022833601633110012.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beyond-the-gates-they-were-free/1571646351?i=1571646352&uo=4",
+        "evidenceLabel": "Beyond the Gates, They Were Free - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1571646351",
+        "appleArtistId": "213827893",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-fall-of-man/1571646351",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Barac"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:24.079Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/da/50/d4da502a-6b6b-7f96-ad86-1f8dbbd48d68/mzaf_13022833601633110012.plus.aac.p.m4a",
+          "sha256": "1f47d4390b0c12ba79bb77149fb703c481d8b627af1f79005b88d3bc01d764f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64cde295f751bd549437ecb5195829859440901f05111d67ce41bed6b1359a04",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1519087213452512,
+          "checkedAt": "2026-12-18T03:29:24.079Z",
+          "recordingId": "apple_music:1571646354",
+          "artist": "Barac",
+          "song": "The Fall of Man",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/da/50/d4da502a-6b6b-7f96-ad86-1f8dbbd48d68/mzaf_13022833601633110012.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "215f9e45320d959396138b0f153b823d5fc908fe02df639a28900c43db50eafb"
+        },
+        "metadataSha256": "97724f144135f688bd082b907a3fa1ec0d17ea71c05f1625cce0047685eb3fd6",
+        "anchorRecordingId": "apple_music:1571646352",
+        "anchorArtistName": "Barac",
+        "anchorTrackName": "Beyond the Gates, They Were Free"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Steve Bug",
+        "song": "Those Grooves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/49/77/ec497793-b7b9-a438-cecd-614633378e01/mzaf_15008788975351613152.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/84/e7/1c/84e71cd7-1d8e-345d-b8e0-e98ae32b7551/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-06-18",
+        "duration_sec": "587.433",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tell-me-why/1606147893?i=1606148196&uo=4",
+        "source_url": "https://music.apple.com/us/album/those-grooves/1606147893?i=1606148218&uo=4",
+        "recording_id": "apple_music:1606148218",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Steve Bug",
+        "song": "Those Grooves",
+        "recordingUrl": "https://music.apple.com/us/album/those-grooves/1606147893?i=1606148218&uo=4",
+        "recordingId": "apple_music:1606148218",
+        "provider": "apple_music",
+        "appleTrackId": "1606148218",
+        "releaseTitle": "Noir",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/49/77/ec497793-b7b9-a438-cecd-614633378e01/mzaf_15008788975351613152.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tell-me-why/1606147893?i=1606148196&uo=4",
+        "evidenceLabel": "Noir",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606147893",
+        "appleArtistId": "3824571",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/those-grooves/1606147893",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Bug"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:26.258Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/49/77/ec497793-b7b9-a438-cecd-614633378e01/mzaf_15008788975351613152.plus.aac.p.m4a",
+          "sha256": "1a830aea0ba9ac3446df2a634f54b9ef75346dae2a12f7b15d66b1c67ea7123a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cebc1181ab4fb6f511a6f47507493287bf45741b47c32584fa8b037bf9e088d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1897304256743393,
+          "checkedAt": "2026-12-18T03:29:26.258Z",
+          "recordingId": "apple_music:1606148218",
+          "artist": "Steve Bug",
+          "song": "Those Grooves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/49/77/ec497793-b7b9-a438-cecd-614633378e01/mzaf_15008788975351613152.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe8e1428f91dd9b31e77f3615f0505c522e2808e0ca3423dbcef0cfcb6d5721e"
+        },
+        "metadataSha256": "e93d4240c6d16a3a629502567e797f97619090b932e339b5db7139695fe44b80",
+        "anchorRecordingId": "apple_music:1606148196",
+        "anchorArtistName": "Steve Bug",
+        "anchorTrackName": "Tell Me Why"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Mathew Jonson",
+        "song": "Cold Blooded",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/6e/b2/9d6eb218-bff2-a291-da86-218db5fe3d6b/mzaf_3312865505610087176.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f2/21/ea/f221eac1-c24f-b4dc-a12a-4e6215ad244a/5060247381770.jpg/600x600bb.jpg",
+        "release_date": "2011-11-18",
+        "duration_sec": "496.087",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dayz/1677645967?i=1677646191&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cold-blooded/1677645967?i=1677646204&uo=4",
+        "recording_id": "apple_music:1677646204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Mathew Jonson",
+        "song": "Cold Blooded",
+        "recordingUrl": "https://music.apple.com/gb/album/cold-blooded/1677645967?i=1677646204&uo=4",
+        "recordingId": "apple_music:1677646204",
+        "provider": "apple_music",
+        "appleTrackId": "1677646204",
+        "releaseTitle": "Dayz - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/6e/b2/9d6eb218-bff2-a291-da86-218db5fe3d6b/mzaf_3312865505610087176.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dayz/1677645967?i=1677646191&uo=4",
+        "evidenceLabel": "Dayz - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1677645967",
+        "appleArtistId": "196558699",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/cold-blooded/1677645967",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mathew Jonson"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:14.208Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/6e/b2/9d6eb218-bff2-a291-da86-218db5fe3d6b/mzaf_3312865505610087176.plus.aac.p.m4a",
+          "sha256": "e2381a2a3bcfdbc7edbfbf259f1572f2e4d923b1d53e86ddf3e85a99cd8fd2f8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "00ed59b684a3bf5c2b92f687752b1e67722e387bca6107f6d05bf3045269ce98",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144654423657294,
+          "checkedAt": "2026-12-18T03:31:14.208Z",
+          "recordingId": "apple_music:1677646204",
+          "artist": "Mathew Jonson",
+          "song": "Cold Blooded",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/6e/b2/9d6eb218-bff2-a291-da86-218db5fe3d6b/mzaf_3312865505610087176.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0797365a30d6b502d6a7f84da7cf0debb11e082e4f7bc45adeb0b31ab2300583"
+        },
+        "metadataSha256": "9aa728c0f54059575e28918310789830bfd3bf1b7a39088e94ecd7feedf1cf2c",
+        "anchorRecordingId": "apple_music:1677646191",
+        "anchorArtistName": "Mathew Jonson",
+        "anchorTrackName": "Dayz"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Michael Mayer",
+        "song": "Speaker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/df/30/22df3050-192c-62fb-b75b-e72f7c52f36b/mzaf_14162146384946717958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e9/6c/de/e96cdec3-51ed-4d6a-d234-d24e466c8867/mzi.hcgsqxfh.tif/600x600bb.jpg",
+        "release_date": "2002-10-30",
+        "duration_sec": "403.4",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "source_url": "https://music.apple.com/us/album/speaker/287109040?i=287109079&uo=4",
+        "recording_id": "apple_music:287109079",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Michael Mayer",
+        "song": "Speaker",
+        "recordingUrl": "https://music.apple.com/us/album/speaker/287109040?i=287109079&uo=4",
+        "recordingId": "apple_music:287109079",
+        "provider": "apple_music",
+        "appleTrackId": "287109079",
+        "releaseTitle": "Total 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/df/30/22df3050-192c-62fb-b75b-e72f7c52f36b/mzaf_14162146384946717958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "evidenceLabel": "Apple Music · Dancing to Minimal Techno · Speaker",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287109040",
+        "appleArtistId": "40725172",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/speaker/287109040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Michael Mayer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:39.039Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/df/30/22df3050-192c-62fb-b75b-e72f7c52f36b/mzaf_14162146384946717958.plus.aac.p.m4a",
+          "sha256": "8fcb446beffa4cc821a8d1a8c6cd296d796193c02441f5d3befde15d0c54912b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "354d7f9a4bfb55aefa642aef90090203f86831dbc02ec947321fc4ee387a5780",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1620416306699703,
+          "checkedAt": "2026-12-18T03:25:39.039Z",
+          "recordingId": "apple_music:287109079",
+          "artist": "Michael Mayer",
+          "song": "Speaker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/df/30/22df3050-192c-62fb-b75b-e72f7c52f36b/mzaf_14162146384946717958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "47bec20de9d0d67d1050c831e19555f1a5712fe50b899f348d1ab35fda79930f"
+        },
+        "metadataSha256": "7904c6d36d98c9cdca7216cc9800927d3bd770f2871245ccacc57e178e3f36c8",
+        "playlist": {
+          "name": "Dancing to Minimal Techno",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/speaker/287109079",
+          "observedAt": "2026-12-18T03:20:27.515Z",
+          "sha256": "21f497eb5cde3b94cb718422cd50bbc2bfe7a82c930b353b5f2e77a68717e5f7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Joachim Spieth",
+        "song": "Abi 99 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/78/33/2a783326-7c76-8c72-316f-eb873a3a6682/mzaf_758261354745297715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/3a/9c/173a9c9c-4a94-98db-d94b-0f5395057d37/4250101400087_cover.jpg/600x600bb.jpg",
+        "release_date": "1999-03-11",
+        "duration_sec": "258.413",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "source_url": "https://music.apple.com/us/album/abi-99-1/287187131?i=287187339&uo=4",
+        "recording_id": "apple_music:287187339",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Joachim Spieth",
+        "song": "Abi 99 1",
+        "recordingUrl": "https://music.apple.com/us/album/abi-99-1/287187131?i=287187339&uo=4",
+        "recordingId": "apple_music:287187339",
+        "provider": "apple_music",
+        "appleTrackId": "287187339",
+        "releaseTitle": "Total 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/78/33/2a783326-7c76-8c72-316f-eb873a3a6682/mzaf_758261354745297715.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "evidenceLabel": "Apple Music · Dancing to Minimal Techno · Abi 99 1",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287187131",
+        "appleArtistId": "33972660",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/abi-99-1/287187131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joachim Spieth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:36.194Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/78/33/2a783326-7c76-8c72-316f-eb873a3a6682/mzaf_758261354745297715.plus.aac.p.m4a",
+          "sha256": "a267a6dcfad677c0b7137da4a3207ae8834050c3a1ceca69acbd10d418bc05c3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ecca27832258a621d465d587b7cfbd4336092a104665181538708cc87d8c677c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1432247856770883,
+          "checkedAt": "2026-12-18T03:25:36.194Z",
+          "recordingId": "apple_music:287187339",
+          "artist": "Joachim Spieth",
+          "song": "Abi 99 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/78/33/2a783326-7c76-8c72-316f-eb873a3a6682/mzaf_758261354745297715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca48332abe9e2ada741cdb009e3d3b232be4e07ee70f6f11948701a4afa4fe99"
+        },
+        "metadataSha256": "7904c6d36d98c9cdca7216cc9800927d3bd770f2871245ccacc57e178e3f36c8",
+        "playlist": {
+          "name": "Dancing to Minimal Techno",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/abi-99-1/287187339",
+          "observedAt": "2026-12-18T03:20:27.515Z",
+          "sha256": "21f497eb5cde3b94cb718422cd50bbc2bfe7a82c930b353b5f2e77a68717e5f7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Matias Aguayo",
+        "song": "Minimal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a2/d7/c0a2d714-4f34-cbc6-fdb9-be1fa0e41ebf/mzaf_15105512740737110993.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/7b/ab/f87bab35-a8cd-ba12-d24d-ee549e45fbcd/880319036729_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-08-18",
+        "duration_sec": "393.542",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "source_url": "https://music.apple.com/us/album/minimal/287791170?i=287791439&uo=4",
+        "recording_id": "apple_music:287791439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Matias Aguayo",
+        "song": "Minimal",
+        "recordingUrl": "https://music.apple.com/us/album/minimal/287791170?i=287791439&uo=4",
+        "recordingId": "apple_music:287791439",
+        "provider": "apple_music",
+        "appleTrackId": "287791439",
+        "releaseTitle": "Kompakt: Total 9",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a2/d7/c0a2d714-4f34-cbc6-fdb9-be1fa0e41ebf/mzaf_15105512740737110993.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "evidenceLabel": "Apple Music · Dancing to Minimal Techno · Minimal",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287791170",
+        "appleArtistId": "282227761",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/minimal/287791170",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matias Aguayo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:34.168Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a2/d7/c0a2d714-4f34-cbc6-fdb9-be1fa0e41ebf/mzaf_15105512740737110993.plus.aac.p.m4a",
+          "sha256": "ab1fd51862f231e1e8f2d9f1690cf5ded0c4e605970182805f46cdcf82eede5c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8705097e15337387dcf1245f1bc17d4bfb1a7ca3902349cdb66da303987c5d3c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1459906873353027,
+          "checkedAt": "2026-12-18T03:25:34.168Z",
+          "recordingId": "apple_music:287791439",
+          "artist": "Matias Aguayo",
+          "song": "Minimal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a2/d7/c0a2d714-4f34-cbc6-fdb9-be1fa0e41ebf/mzaf_15105512740737110993.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bf0e74235b70584fed88e1a0a24b8da50ee8fa607a8655120f8eb4a027fba5e"
+        },
+        "metadataSha256": "7904c6d36d98c9cdca7216cc9800927d3bd770f2871245ccacc57e178e3f36c8",
+        "playlist": {
+          "name": "Dancing to Minimal Techno",
+          "position": 6,
+          "url": "https://music.apple.com/us/song/minimal/287791439",
+          "observedAt": "2026-12-18T03:20:27.515Z",
+          "sha256": "21f497eb5cde3b94cb718422cd50bbc2bfe7a82c930b353b5f2e77a68717e5f7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Audion",
+        "song": "Mouth to Mouth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/09/d6/a5/09d6a5ac-8550-460a-be99-6232b1dc02cf/mzaf_12814946842406654020.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/38/6d/30/mzi.chshevsy.jpg/600x600bb.jpg",
+        "release_date": "2006-09-19",
+        "duration_sec": "774.653",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "source_url": "https://music.apple.com/us/album/mouth-to-mouth/304593937?i=304593940&uo=4",
+        "recording_id": "apple_music:304593940",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Audion",
+        "song": "Mouth to Mouth",
+        "recordingUrl": "https://music.apple.com/us/album/mouth-to-mouth/304593937?i=304593940&uo=4",
+        "recordingId": "apple_music:304593940",
+        "provider": "apple_music",
+        "appleTrackId": "304593940",
+        "releaseTitle": "Mouth to Mouth - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/09/d6/a5/09d6a5ac-8550-460a-be99-6232b1dc02cf/mzaf_12814946842406654020.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "evidenceLabel": "Apple Music · Dancing to Minimal Techno · Mouth to Mouth",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "304593937",
+        "appleArtistId": "73111718",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mouth-to-mouth/304593937",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audion"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:34.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/09/d6/a5/09d6a5ac-8550-460a-be99-6232b1dc02cf/mzaf_12814946842406654020.plus.aac.p.m4a",
+          "sha256": "93179bf02a1ff0c7c6f5eaa584b4a85309a91182efa1c0eb6c71d898d055ffc4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "998c0700a81afc69300933f89fa93aab616e8bb6a2c96e8d2696fa590c738e3c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182953268001054,
+          "checkedAt": "2026-12-18T03:25:34.171Z",
+          "recordingId": "apple_music:304593940",
+          "artist": "Audion",
+          "song": "Mouth to Mouth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/09/d6/a5/09d6a5ac-8550-460a-be99-6232b1dc02cf/mzaf_12814946842406654020.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12d07a1946400149e8d3f6415c8c73d4e1f8e2c31456cedf07b15a83ddc88132"
+        },
+        "metadataSha256": "7904c6d36d98c9cdca7216cc9800927d3bd770f2871245ccacc57e178e3f36c8",
+        "playlist": {
+          "name": "Dancing to Minimal Techno",
+          "position": 8,
+          "url": "https://music.apple.com/us/song/mouth-to-mouth/304593940",
+          "observedAt": "2026-12-18T03:20:27.515Z",
+          "sha256": "21f497eb5cde3b94cb718422cd50bbc2bfe7a82c930b353b5f2e77a68717e5f7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "DJ Koze",
+        "song": "Mrs. Bojangels",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/78/15/b4781558-68c7-c395-8abd-9d60488985b1/mzaf_14974205535953255068.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/55/05/61/mzi.elbieekb.jpg/600x600bb.jpg",
+        "release_date": "2009-05-04",
+        "duration_sec": "589.007",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "source_url": "https://music.apple.com/us/album/mrs-bojangels/316407633?i=316407808&uo=4",
+        "recording_id": "apple_music:316407808",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "DJ Koze",
+        "song": "Mrs. Bojangels",
+        "recordingUrl": "https://music.apple.com/us/album/mrs-bojangels/316407633?i=316407808&uo=4",
+        "recordingId": "apple_music:316407808",
+        "provider": "apple_music",
+        "appleTrackId": "316407808",
+        "releaseTitle": "Mrs. Bojangels - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/78/15/b4781558-68c7-c395-8abd-9d60488985b1/mzaf_14974205535953255068.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dancing-to-minimal-techno/pl.90876b0837fb43fbb107ce5cd2c48817",
+        "evidenceLabel": "Apple Music · Dancing to Minimal Techno · Mrs. Bojangels",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "316407633",
+        "appleArtistId": "93239996",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/mrs-bojangels/316407633",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Koze"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:36.663Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/78/15/b4781558-68c7-c395-8abd-9d60488985b1/mzaf_14974205535953255068.plus.aac.p.m4a",
+          "sha256": "70449c2babf0883577626073940e9b51a353020d973dce8f54c3cad1aff7ef5e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.012993,
+            "pcmBytes": 5298388
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bb73c29e6f29e0d129a9330cbcef23f09d305f4849c6c50a21055db495b740d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18094787333737,
+          "checkedAt": "2026-12-18T03:25:36.663Z",
+          "recordingId": "apple_music:316407808",
+          "artist": "DJ Koze",
+          "song": "Mrs. Bojangels",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/78/15/b4781558-68c7-c395-8abd-9d60488985b1/mzaf_14974205535953255068.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "facac53976aa368f6bd879696eb9ecbbbbc95e7ba099a4c8d2f64a3387cd46ca"
+        },
+        "metadataSha256": "7904c6d36d98c9cdca7216cc9800927d3bd770f2871245ccacc57e178e3f36c8",
+        "playlist": {
+          "name": "Dancing to Minimal Techno",
+          "position": 7,
+          "url": "https://music.apple.com/us/song/mrs-bojangels/316407808",
+          "observedAt": "2026-12-18T03:20:27.515Z",
+          "sha256": "21f497eb5cde3b94cb718422cd50bbc2bfe7a82c930b353b5f2e77a68717e5f7"
+        }
       }
     }
   ],

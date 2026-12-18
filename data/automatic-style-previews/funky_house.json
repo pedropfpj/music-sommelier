@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "funky_house",
-  "checkedAt": "2026-12-17T20:07:03.751Z",
+  "checkedAt": "2026-12-18T03:30:44.949Z",
   "records": [
     {
       "row": {
@@ -1111,6 +1111,552 @@
           "extraPlayCalls": 0,
           "receiptSha256": "a3ecc8fa3b253fd399ba3025f76c9d7126b3fa9fc769ebf058dcab191a642bdc"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Inland Knights",
+        "song": "Don't Forget",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/68/c5/b868c515-808c-990c-b6a4-e7b2410d3989/mzaf_11720592161882015193.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/61/e2/4461e2f5-1ae2-0a8a-7934-ae13e21b2ec5/5060084070912.jpg/600x600bb.jpg",
+        "release_date": "1999-12-01",
+        "duration_sec": "360.053",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/over-you/1836164294?i=1836164297&uo=4",
+        "source_url": "https://music.apple.com/us/album/dont-forget/1836164294?i=1836164295&uo=4",
+        "recording_id": "apple_music:1836164295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Inland Knights",
+        "song": "Don't Forget",
+        "recordingUrl": "https://music.apple.com/us/album/dont-forget/1836164294?i=1836164295&uo=4",
+        "recordingId": "apple_music:1836164295",
+        "provider": "apple_music",
+        "appleTrackId": "1836164295",
+        "releaseTitle": "Filter Interference - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/68/c5/b868c515-808c-990c-b6a4-e7b2410d3989/mzaf_11720592161882015193.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/over-you/1836164294?i=1836164297&uo=4",
+        "evidenceLabel": "Filter Interference - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1836164294",
+        "appleArtistId": "6924277",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dont-forget/1836164294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inland Knights"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:43.649Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/68/c5/b868c515-808c-990c-b6a4-e7b2410d3989/mzaf_11720592161882015193.plus.aac.p.m4a",
+          "sha256": "8b676c66145eca7b96980714aed1b782bd7a00a5063cd5ff17de2791a944789d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a3132d8fad68d24d077ae37e997e4aa626542b184ab04050086023f910d77cc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146186807333673,
+          "checkedAt": "2026-12-18T03:30:43.649Z",
+          "recordingId": "apple_music:1836164295",
+          "artist": "Inland Knights",
+          "song": "Don't Forget",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/68/c5/b868c515-808c-990c-b6a4-e7b2410d3989/mzaf_11720592161882015193.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9052afaffd7bff2a7342251f4bf51d352b9f2aaae0356f39800cf753c0f2e1ca"
+        },
+        "metadataSha256": "d68f9ff810c0312ecd82117fc78ba856bb7a0ca451e8784dbb192a4ca0307ee7",
+        "anchorRecordingId": "apple_music:1836164297",
+        "anchorArtistName": "Inland Knights",
+        "anchorTrackName": "Over You"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Inland Knights",
+        "song": "Try",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/68/c2/b168c24a-ef6b-b376-b698-ee6235c5469d/mzaf_13660352611295027860.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/61/e2/4461e2f5-1ae2-0a8a-7934-ae13e21b2ec5/5060084070912.jpg/600x600bb.jpg",
+        "release_date": "1999-12-01",
+        "duration_sec": "357.133",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/over-you/1836164294?i=1836164297&uo=4",
+        "source_url": "https://music.apple.com/us/album/try/1836164294?i=1836164296&uo=4",
+        "recording_id": "apple_music:1836164296",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Inland Knights",
+        "song": "Try",
+        "recordingUrl": "https://music.apple.com/us/album/try/1836164294?i=1836164296&uo=4",
+        "recordingId": "apple_music:1836164296",
+        "provider": "apple_music",
+        "appleTrackId": "1836164296",
+        "releaseTitle": "Filter Interference - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/68/c2/b168c24a-ef6b-b376-b698-ee6235c5469d/mzaf_13660352611295027860.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/over-you/1836164294?i=1836164297&uo=4",
+        "evidenceLabel": "Filter Interference - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1836164294",
+        "appleArtistId": "6924277",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/try/1836164294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inland Knights"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:44.949Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/68/c2/b168c24a-ef6b-b376-b698-ee6235c5469d/mzaf_13660352611295027860.plus.aac.p.m4a",
+          "sha256": "e60a7534f423a89245fdd5d369aea812365e737f7843ca292c23e3fed36508ea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a3132d8fad68d24d077ae37e997e4aa626542b184ab04050086023f910d77cc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173660844340452,
+          "checkedAt": "2026-12-18T03:30:44.949Z",
+          "recordingId": "apple_music:1836164296",
+          "artist": "Inland Knights",
+          "song": "Try",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/68/c2/b168c24a-ef6b-b376-b698-ee6235c5469d/mzaf_13660352611295027860.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22a3129a83958b1059ac62b71bf032d1f0b594cad05815d1ad3ad3308c2909a0"
+        },
+        "metadataSha256": "d68f9ff810c0312ecd82117fc78ba856bb7a0ca451e8784dbb192a4ca0307ee7",
+        "anchorRecordingId": "apple_music:1836164297",
+        "anchorArtistName": "Inland Knights",
+        "anchorTrackName": "Over You"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Gilgamesch & Jim West",
+        "song": "Wa Wa Wesss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/8b/a3/0c8ba322-d815-0ccd-5159-4dadc018162f/mzaf_13201515306683631032.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/61/17/ef61171b-2ee5-198e-1732-5754b7b84d9f/151526.jpg/600x600bb.jpg",
+        "release_date": "2020-09-04",
+        "duration_sec": "281.311",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wa-wa-wesss/1882281193",
+        "source_url": "https://music.apple.com/us/album/wa-wa-wesss/1882281193?i=1882281196&uo=4",
+        "recording_id": "apple_music:1882281196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Gilgamesch & Jim West",
+        "song": "Wa Wa Wesss",
+        "recordingUrl": "https://music.apple.com/us/album/wa-wa-wesss/1882281193?i=1882281196&uo=4",
+        "recordingId": "apple_music:1882281196",
+        "provider": "apple_music",
+        "appleTrackId": "1882281196",
+        "releaseTitle": "Funky House - Volume 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/8b/a3/0c8ba322-d815-0ccd-5159-4dadc018162f/mzaf_13201515306683631032.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wa-wa-wesss/1882281193",
+        "evidenceLabel": "Apple Music · Funky House - Volume 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1882281193",
+        "appleArtistId": "1549797077",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/wa-wa-wesss/1882281193",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gilgamesch & Jim West"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:44.364Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/8b/a3/0c8ba322-d815-0ccd-5159-4dadc018162f/mzaf_13201515306683631032.plus.aac.p.m4a",
+          "sha256": "de4c1784a022df51dac5225e1b617451c84f4db2883957b6695d66511069819f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a10e30036dde6373b6b2d9ee0cf1e62b620f825597b867856684d2a8ccafae11",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.155731799331788,
+          "checkedAt": "2026-12-18T03:17:44.364Z",
+          "recordingId": "apple_music:1882281196",
+          "artist": "Gilgamesch & Jim West",
+          "song": "Wa Wa Wesss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/8b/a3/0c8ba322-d815-0ccd-5159-4dadc018162f/mzaf_13201515306683631032.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "967ecd4506c1ef78194d6db7fa9eba9b48727811b57aa56848a30175ecf72c65"
+        },
+        "metadataSha256": "715eba183d78d759b0321d49a2f0711000c6b49483c72eeb075c136d13ff6da8"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Jackers Revenge & Martina Budde",
+        "song": "Tainted Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/64/4b/38644b34-cd2f-95ce-223f-f7145e38541a/mzaf_1093375314504096047.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/61/17/ef61171b-2ee5-198e-1732-5754b7b84d9f/151526.jpg/600x600bb.jpg",
+        "release_date": "2020-05-01",
+        "duration_sec": "284.13",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tainted-love/1882281193",
+        "source_url": "https://music.apple.com/us/album/tainted-love/1882281193?i=1882281207&uo=4",
+        "recording_id": "apple_music:1882281207",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Jackers Revenge & Martina Budde",
+        "song": "Tainted Love",
+        "recordingUrl": "https://music.apple.com/us/album/tainted-love/1882281193?i=1882281207&uo=4",
+        "recordingId": "apple_music:1882281207",
+        "provider": "apple_music",
+        "appleTrackId": "1882281207",
+        "releaseTitle": "Funky House - Volume 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/64/4b/38644b34-cd2f-95ce-223f-f7145e38541a/mzaf_1093375314504096047.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tainted-love/1882281193",
+        "evidenceLabel": "Apple Music · Funky House - Volume 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1882281193",
+        "appleArtistId": "472108186",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/tainted-love/1882281193",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jackers Revenge & Martina Budde"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:44.471Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/64/4b/38644b34-cd2f-95ce-223f-f7145e38541a/mzaf_1093375314504096047.plus.aac.p.m4a",
+          "sha256": "bf564445f9fdd2b59879220e0129bafd56f12b63ca1f50abf8f6e12a6ff75bc5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a10e30036dde6373b6b2d9ee0cf1e62b620f825597b867856684d2a8ccafae11",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2021359513292325,
+          "checkedAt": "2026-12-18T03:17:44.471Z",
+          "recordingId": "apple_music:1882281207",
+          "artist": "Jackers Revenge & Martina Budde",
+          "song": "Tainted Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/64/4b/38644b34-cd2f-95ce-223f-f7145e38541a/mzaf_1093375314504096047.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e5ab76d58a212965f3cf689da405f3a04def6951c2b1d23fe1d71b5018b428c4"
+        },
+        "metadataSha256": "715eba183d78d759b0321d49a2f0711000c6b49483c72eeb075c136d13ff6da8"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Trust It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/48/79/fc487928-51f3-dcf1-c292-3d415aa16715/mzaf_600019937739689439.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "360.667",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/trust-it/555146422?i=555146649&uo=4",
+        "recording_id": "apple_music:555146649",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Trust It",
+        "recordingUrl": "https://music.apple.com/gb/album/trust-it/555146422?i=555146649&uo=4",
+        "recordingId": "apple_music:555146649",
+        "provider": "apple_music",
+        "appleTrackId": "555146649",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/48/79/fc487928-51f3-dcf1-c292-3d415aa16715/mzaf_600019937739689439.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/trust-it/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:11.759Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/48/79/fc487928-51f3-dcf1-c292-3d415aa16715/mzaf_600019937739689439.plus.aac.p.m4a",
+          "sha256": "1f0c16eb80dc7bce5a4c95932dde3fcdf8712bc02c9a03aa40e25e311bb6abdb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1407209339950546,
+          "checkedAt": "2026-12-18T03:21:11.759Z",
+          "recordingId": "apple_music:555146649",
+          "artist": "Junior Jack",
+          "song": "Trust It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/48/79/fc487928-51f3-dcf1-c292-3d415aa16715/mzaf_600019937739689439.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f65bef8c85b0491250ca29d2c6316cd55dfdc0e3dd71aaf028c24d895fdfc8d3"
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Da Hype",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/fe/b9/52feb9f1-7187-ca6e-f241-fc31f34c0fd0/mzaf_9066484321099871739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/50/af/a050afab-3c0f-52b3-a037-30e2160c73a1/5414939284373_cover.jpg/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "410.0",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "source_url": "https://music.apple.com/gb/album/da-hype/555146422?i=555146650&uo=4",
+        "recording_id": "apple_music:555146650",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Junior Jack",
+        "song": "Da Hype",
+        "recordingUrl": "https://music.apple.com/gb/album/da-hype/555146422?i=555146650&uo=4",
+        "recordingId": "apple_music:555146650",
+        "provider": "apple_music",
+        "appleTrackId": "555146650",
+        "releaseTitle": "Trust It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/fe/b9/52feb9f1-7187-ca6e-f241-fc31f34c0fd0/mzaf_9066484321099871739.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thrill-me/555146422?i=555146658&uo=4",
+        "evidenceLabel": "Trust It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "555146422",
+        "appleArtistId": "16596533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/da-hype/555146422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Junior Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:07.633Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/fe/b9/52feb9f1-7187-ca6e-f241-fc31f34c0fd0/mzaf_9066484321099871739.plus.aac.p.m4a",
+          "sha256": "46d4e312cb8b5e59752e9619c5f4c5da25f1981ba61f67b56127d66c4e69e694",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3c4fa5a22629cd0578875c54ab827577e7f86d35fbcca60b3cf01abbb46ceb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1717467903423677,
+          "checkedAt": "2026-12-18T03:21:07.633Z",
+          "recordingId": "apple_music:555146650",
+          "artist": "Junior Jack",
+          "song": "Da Hype",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/fe/b9/52feb9f1-7187-ca6e-f241-fc31f34c0fd0/mzaf_9066484321099871739.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c40f58d7e1aaf38ebd6160893d0d7f25acd9558c8a5b13d3533cea8710a4828"
+        },
+        "metadataSha256": "db0403219fd5a5cb01b5905b19c3512e2b467641effc9b8dc85159f7ea302cef",
+        "anchorRecordingId": "apple_music:555146658",
+        "anchorArtistName": "Junior Jack",
+        "anchorTrackName": "Thrill Me"
       }
     }
   ],

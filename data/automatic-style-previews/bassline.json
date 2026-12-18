@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "bassline",
-  "checkedAt": "2026-12-17T20:10:23.867Z",
+  "checkedAt": "2026-12-18T03:24:19.326Z",
   "records": [
     {
       "row": {
@@ -1266,6 +1266,926 @@
           "extraPlayCalls": 0,
           "receiptSha256": "54ef3b506eb9d6594ac1cb335215fb4076ef854b46178105eb7b08cd1339110a"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "DJ Q",
+        "song": "It's You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/0a/6f/400a6f90-788e-9518-48d3-b7930d07fe52/mzaf_9640428537627195359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9d/e9/9a/9de99a52-64df-d15b-6ce2-d6d1e8284d3b/3663729262677_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-28",
+        "duration_sec": "197.0",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/close-your-eyes/1699600744?i=1699601684&uo=4",
+        "source_url": "https://music.apple.com/us/album/its-you/1699600744?i=1699600781&uo=4",
+        "recording_id": "apple_music:1699600781",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "DJ Q",
+        "song": "It's You",
+        "recordingUrl": "https://music.apple.com/us/album/its-you/1699600744?i=1699600781&uo=4",
+        "recordingId": "apple_music:1699600781",
+        "provider": "apple_music",
+        "appleTrackId": "1699600781",
+        "releaseTitle": "Est. 2003",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/0a/6f/400a6f90-788e-9518-48d3-b7930d07fe52/mzaf_9640428537627195359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/close-your-eyes/1699600744?i=1699601684&uo=4",
+        "evidenceLabel": "Est. 2003",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1699600744",
+        "appleArtistId": "854606175",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/its-you/1699600744",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Q"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:57.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/0a/6f/400a6f90-788e-9518-48d3-b7930d07fe52/mzaf_9640428537627195359.plus.aac.p.m4a",
+          "sha256": "9fe08967b118b96a3ac7562c44734a57ad4dc28ba3c86f016d3e1c939d82a119",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36408bdbfdcc0e116309390d4b3714ecc003a013325083e4719863baea18e33b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1073239850012433,
+          "checkedAt": "2026-12-18T03:23:57.610Z",
+          "recordingId": "apple_music:1699600781",
+          "artist": "DJ Q",
+          "song": "It's You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/0a/6f/400a6f90-788e-9518-48d3-b7930d07fe52/mzaf_9640428537627195359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7bc4cc6ce61d784fe3e5f324af629c2e6f0d250532adc083210cb8e03b02cb1"
+        },
+        "metadataSha256": "162dbf4940e191f72e3c4e539d4f88c3622a4a608b2f51da882ca6f7f665b103",
+        "anchorRecordingId": "apple_music:1699601684",
+        "anchorArtistName": "DJ Q",
+        "anchorTrackName": "Close Your Eyes"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Mattik",
+        "song": "It's Not Over",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/ff/6a/5aff6a42-432a-ae59-ce01-065b2016d9fd/mzaf_9864840934597591335.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/be/9c/53be9c73-1f8e-9e5d-bfac-a6bcd75396f7/859790118422_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "352.727",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/soundboy-murda/1753998762?i=1753999114&uo=4",
+        "source_url": "https://music.apple.com/us/album/its-not-over/1753998762?i=1753999116&uo=4",
+        "recording_id": "apple_music:1753999116",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Mattik",
+        "song": "It's Not Over",
+        "recordingUrl": "https://music.apple.com/us/album/its-not-over/1753998762?i=1753999116&uo=4",
+        "recordingId": "apple_music:1753999116",
+        "provider": "apple_music",
+        "appleTrackId": "1753999116",
+        "releaseTitle": "Soundboy Murda - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/ff/6a/5aff6a42-432a-ae59-ce01-065b2016d9fd/mzaf_9864840934597591335.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/soundboy-murda/1753998762?i=1753999114&uo=4",
+        "evidenceLabel": "Soundboy Murda - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753998762",
+        "appleArtistId": "1629699740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/its-not-over/1753998762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mattik"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:04.291Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/ff/6a/5aff6a42-432a-ae59-ce01-065b2016d9fd/mzaf_9864840934597591335.plus.aac.p.m4a",
+          "sha256": "69576d07932eeca6b179b3272ac8e45acb3b3d08009cf83d085d72b3d68cafe1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c7a69bb932eb344003e86658c16035c3fa2032e1b25cc98ddd31ddad1808bf6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1328875989971428,
+          "checkedAt": "2026-12-18T03:24:04.291Z",
+          "recordingId": "apple_music:1753999116",
+          "artist": "Mattik",
+          "song": "It's Not Over",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/ff/6a/5aff6a42-432a-ae59-ce01-065b2016d9fd/mzaf_9864840934597591335.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "113fe06c1b42499873116a119888de0273cd95c6acb884db1e59a719ef189b70"
+        },
+        "metadataSha256": "5e2ff75fe139f852419bae97b0651ea46c8deb1f5729ffb3db3c8ad20b23f2c5",
+        "anchorRecordingId": "apple_music:1753999114",
+        "anchorArtistName": "Mattik",
+        "anchorTrackName": "Soundboy Murda"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Mattik",
+        "song": "Inside the Place",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/59/1f/b3591ffb-55de-6481-b427-8bbfa650ad57/mzaf_7807205518289229418.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/be/9c/53be9c73-1f8e-9e5d-bfac-a6bcd75396f7/859790118422_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "351.0",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/soundboy-murda/1753998762?i=1753999114&uo=4",
+        "source_url": "https://music.apple.com/us/album/inside-the-place/1753998762?i=1753999120&uo=4",
+        "recording_id": "apple_music:1753999120",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Mattik",
+        "song": "Inside the Place",
+        "recordingUrl": "https://music.apple.com/us/album/inside-the-place/1753998762?i=1753999120&uo=4",
+        "recordingId": "apple_music:1753999120",
+        "provider": "apple_music",
+        "appleTrackId": "1753999120",
+        "releaseTitle": "Soundboy Murda - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/59/1f/b3591ffb-55de-6481-b427-8bbfa650ad57/mzaf_7807205518289229418.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/soundboy-murda/1753998762?i=1753999114&uo=4",
+        "evidenceLabel": "Soundboy Murda - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753998762",
+        "appleArtistId": "1629699740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/inside-the-place/1753998762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mattik"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:12.185Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/59/1f/b3591ffb-55de-6481-b427-8bbfa650ad57/mzaf_7807205518289229418.plus.aac.p.m4a",
+          "sha256": "1017a76b32d5c4964dd387e4609642cb50ad896f3deddc527c382a4abb1f5946",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c7a69bb932eb344003e86658c16035c3fa2032e1b25cc98ddd31ddad1808bf6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1587961590134435,
+          "checkedAt": "2026-12-18T03:24:12.185Z",
+          "recordingId": "apple_music:1753999120",
+          "artist": "Mattik",
+          "song": "Inside the Place",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/59/1f/b3591ffb-55de-6481-b427-8bbfa650ad57/mzaf_7807205518289229418.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e19586cfad747b4cae9f69946d535257198d6f78d7a67e0a6df9739c1fd04c75"
+        },
+        "metadataSha256": "5e2ff75fe139f852419bae97b0651ea46c8deb1f5729ffb3db3c8ad20b23f2c5",
+        "anchorRecordingId": "apple_music:1753999114",
+        "anchorArtistName": "Mattik",
+        "anchorTrackName": "Soundboy Murda"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Silva Bumpa",
+        "song": "Wickedest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b7/57/5db75736-e2e8-ba1a-181c-77ef887dd0bf/mzaf_12995791644112430645.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/1f/48/b81f4823-c0c2-6bcd-5e55-4b9f9ec94c32/5378.jpg/600x600bb.jpg",
+        "release_date": "2023-01-27",
+        "duration_sec": "283.133",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feel-aight/1869326110?i=1869326112&uo=4",
+        "source_url": "https://music.apple.com/us/album/wickedest/1869326110?i=1869326118&uo=4",
+        "recording_id": "apple_music:1869326118",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Silva Bumpa",
+        "song": "Wickedest",
+        "recordingUrl": "https://music.apple.com/us/album/wickedest/1869326110?i=1869326118&uo=4",
+        "recordingId": "apple_music:1869326118",
+        "provider": "apple_music",
+        "appleTrackId": "1869326118",
+        "releaseTitle": "Feel Aight/Wickedest - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b7/57/5db75736-e2e8-ba1a-181c-77ef887dd0bf/mzaf_12995791644112430645.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feel-aight/1869326110?i=1869326112&uo=4",
+        "evidenceLabel": "Feel Aight/Wickedest - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1869326110",
+        "appleArtistId": "1660983808",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/wickedest/1869326110",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Silva Bumpa"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:18.450Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b7/57/5db75736-e2e8-ba1a-181c-77ef887dd0bf/mzaf_12995791644112430645.plus.aac.p.m4a",
+          "sha256": "b586394eea8cd7fc07f3197cfe2d675f236c32d5f3ea2bdd15506eca673fa592",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "65bf502e14e3b4e4677958268be5fc11d09a8f510411ea564e158af694340ef2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1147585820069326,
+          "checkedAt": "2026-12-18T03:22:18.450Z",
+          "recordingId": "apple_music:1869326118",
+          "artist": "Silva Bumpa",
+          "song": "Wickedest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b7/57/5db75736-e2e8-ba1a-181c-77ef887dd0bf/mzaf_12995791644112430645.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "064cdf04e690e66c5641b9462e6b95e012487b94271276a6676efb194a2e4ef3"
+        },
+        "metadataSha256": "cad123efa11b09a91f34de5866c87f765fa46421dc5f2b81dde1f5f08e006b90",
+        "anchorRecordingId": "apple_music:1869326112",
+        "anchorArtistName": "Silva Bumpa",
+        "anchorTrackName": "Feel Aight"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "front left with my cap on backwards",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/f7/b8/baf7b812-9059-44bd-ba64-5f95ec1833d8/mzaf_16287156891061640431.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/82/0e/76820e58-81d9-3ebf-0011-95d82a2475b8/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-19",
+        "duration_sec": "176.276",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "source_url": "https://music.apple.com/us/album/front-left-with-my-cap-on-backwards/1885683333?i=1885683336&uo=4",
+        "recording_id": "apple_music:1885683336",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "front left with my cap on backwards",
+        "recordingUrl": "https://music.apple.com/us/album/front-left-with-my-cap-on-backwards/1885683333?i=1885683336&uo=4",
+        "recordingId": "apple_music:1885683336",
+        "provider": "apple_music",
+        "appleTrackId": "1885683336",
+        "releaseTitle": "jenny and the generators",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/f7/b8/baf7b812-9059-44bd-ba64-5f95ec1833d8/mzaf_16287156891061640431.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "evidenceLabel": "jenny and the generators",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885683333",
+        "appleArtistId": "1679749078",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/front-left-with-my-cap-on-backwards/1885683333",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jenny Sparks"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:09.641Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/f7/b8/baf7b812-9059-44bd-ba64-5f95ec1833d8/mzaf_16287156891061640431.plus.aac.p.m4a",
+          "sha256": "c304a16295cfeef39dc51234b13b4ee548879cec0f99b23d567d95ae7c516808",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac605dc324ced9e8d272ac94297ce218210531caeccde60b05657417ceb9d1b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.102798489340245,
+          "checkedAt": "2026-12-18T03:24:09.641Z",
+          "recordingId": "apple_music:1885683336",
+          "artist": "Jenny Sparks",
+          "song": "front left with my cap on backwards",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/f7/b8/baf7b812-9059-44bd-ba64-5f95ec1833d8/mzaf_16287156891061640431.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77b5410c4c592259aabb01b49717da525e74ff32a640f780f93d98e76697d248"
+        },
+        "metadataSha256": "0f4db59918cbf5a7c513f9a3ceab520f57eb7f0dfa6e488a31e23a0ffc22e1f0",
+        "anchorRecordingId": "apple_music:1885683339",
+        "anchorArtistName": "Jenny Sparks",
+        "anchorTrackName": "average sw party"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "glue sniffers anonymous",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/8b/f2/a28bf2ef-c56b-1655-999e-0418addef981/mzaf_9216244539807804212.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/82/0e/76820e58-81d9-3ebf-0011-95d82a2475b8/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-19",
+        "duration_sec": "291.429",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "source_url": "https://music.apple.com/us/album/glue-sniffers-anonymous/1885683333?i=1885683341&uo=4",
+        "recording_id": "apple_music:1885683341",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Jenny Sparks",
+        "song": "glue sniffers anonymous",
+        "recordingUrl": "https://music.apple.com/us/album/glue-sniffers-anonymous/1885683333?i=1885683341&uo=4",
+        "recordingId": "apple_music:1885683341",
+        "provider": "apple_music",
+        "appleTrackId": "1885683341",
+        "releaseTitle": "jenny and the generators",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/8b/f2/a28bf2ef-c56b-1655-999e-0418addef981/mzaf_9216244539807804212.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/average-sw-party/1885683333?i=1885683339&uo=4",
+        "evidenceLabel": "jenny and the generators",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885683333",
+        "appleArtistId": "1679749078",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/glue-sniffers-anonymous/1885683333",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jenny Sparks"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:19.326Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/8b/f2/a28bf2ef-c56b-1655-999e-0418addef981/mzaf_9216244539807804212.plus.aac.p.m4a",
+          "sha256": "6f6a8f6c55a6438ae36526f894bad1060f1bd2c3ec802d5894bf7cfb58ce2c07",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac605dc324ced9e8d272ac94297ce218210531caeccde60b05657417ceb9d1b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15055570300255,
+          "checkedAt": "2026-12-18T03:24:19.326Z",
+          "recordingId": "apple_music:1885683341",
+          "artist": "Jenny Sparks",
+          "song": "glue sniffers anonymous",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/8b/f2/a28bf2ef-c56b-1655-999e-0418addef981/mzaf_9216244539807804212.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42165b9ca35a3216c04a5c61a400770fcd8236e6d78dafcc67107c31b848f340"
+        },
+        "metadataSha256": "0f4db59918cbf5a7c513f9a3ceab520f57eb7f0dfa6e488a31e23a0ffc22e1f0",
+        "anchorRecordingId": "apple_music:1885683339",
+        "anchorArtistName": "Jenny Sparks",
+        "anchorTrackName": "average sw party"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Douvelle19",
+        "song": "Get The Money",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/5d/12/175d1287-9075-f566-6078-97d8031f7e90/mzaf_11769589322968919927.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/e4/40/d5e440bc-3582-ad9d-69e4-6a471541f9ed/612891253740.jpg/600x600bb.jpg",
+        "release_date": "2026-10-16",
+        "duration_sec": "261.33",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/everything/6813677648?i=6813677649&uo=4",
+        "source_url": "https://music.apple.com/us/album/get-the-money/6813677648?i=6813677656&uo=4",
+        "recording_id": "apple_music:6813677656",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Douvelle19",
+        "song": "Get The Money",
+        "recordingUrl": "https://music.apple.com/us/album/get-the-money/6813677648?i=6813677656&uo=4",
+        "recordingId": "apple_music:6813677656",
+        "provider": "apple_music",
+        "appleTrackId": "6813677656",
+        "releaseTitle": "Everything EP - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/5d/12/175d1287-9075-f566-6078-97d8031f7e90/mzaf_11769589322968919927.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/everything/6813677648?i=6813677649&uo=4",
+        "evidenceLabel": "Everything EP - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6813677648",
+        "appleArtistId": "1431666609",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-the-money/6813677648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Douvelle19"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:00.486Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/5d/12/175d1287-9075-f566-6078-97d8031f7e90/mzaf_11769589322968919927.plus.aac.p.m4a",
+          "sha256": "6e12db167d93394a8010a0723860d95d0aed6b740df7b70446430fe2f8892125",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d0bab7e376e4b9ec68681d3b5d73b4b4fa36c985c755c685ad5ff1228ba6e6b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198515855323623,
+          "checkedAt": "2026-12-18T03:24:00.486Z",
+          "recordingId": "apple_music:6813677656",
+          "artist": "Douvelle19",
+          "song": "Get The Money",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/5d/12/175d1287-9075-f566-6078-97d8031f7e90/mzaf_11769589322968919927.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "627431eeafeedd063a5e926a6f2591f3f6c01b0a91a7c5ce496f0ed7ab5ec373"
+        },
+        "metadataSha256": "64735d2a3809b5ad2b620ceee70fffc1ab503a7c803a82580bf14f399653ae78",
+        "anchorRecordingId": "apple_music:6813677649",
+        "anchorArtistName": "Douvelle19",
+        "anchorTrackName": "Everything"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Douvelle19",
+        "song": "Microtonic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/78/59/6c785997-c599-982f-5c19-07e342a2118a/mzaf_4008634027148974311.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/e4/40/d5e440bc-3582-ad9d-69e4-6a471541f9ed/612891253740.jpg/600x600bb.jpg",
+        "release_date": "2026-10-16",
+        "duration_sec": "215.32",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/everything/6813677648?i=6813677649&uo=4",
+        "source_url": "https://music.apple.com/us/album/microtonic/6813677648?i=6813677658&uo=4",
+        "recording_id": "apple_music:6813677658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Douvelle19",
+        "song": "Microtonic",
+        "recordingUrl": "https://music.apple.com/us/album/microtonic/6813677648?i=6813677658&uo=4",
+        "recordingId": "apple_music:6813677658",
+        "provider": "apple_music",
+        "appleTrackId": "6813677658",
+        "releaseTitle": "Everything EP - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/78/59/6c785997-c599-982f-5c19-07e342a2118a/mzaf_4008634027148974311.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/everything/6813677648?i=6813677649&uo=4",
+        "evidenceLabel": "Everything EP - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6813677648",
+        "appleArtistId": "1431666609",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/microtonic/6813677648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Douvelle19"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:06.029Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/78/59/6c785997-c599-982f-5c19-07e342a2118a/mzaf_4008634027148974311.plus.aac.p.m4a",
+          "sha256": "d575d3ae17a7068dc67431664c03a0be390693b1bc6c436f2cd471b5e5fcf639",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d0bab7e376e4b9ec68681d3b5d73b4b4fa36c985c755c685ad5ff1228ba6e6b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1651549993253396,
+          "checkedAt": "2026-12-18T03:24:06.029Z",
+          "recordingId": "apple_music:6813677658",
+          "artist": "Douvelle19",
+          "song": "Microtonic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/78/59/6c785997-c599-982f-5c19-07e342a2118a/mzaf_4008634027148974311.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e887b6641f814c0ffbc291cd4d0963ec3d8f576ae82c970b534ef49a0559c2ee"
+        },
+        "metadataSha256": "64735d2a3809b5ad2b620ceee70fffc1ab503a7c803a82580bf14f399653ae78",
+        "anchorRecordingId": "apple_music:6813677649",
+        "anchorArtistName": "Douvelle19",
+        "anchorTrackName": "Everything"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "young lean mandy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/5c/92/275c9204-671b-e9e8-c7e3-614e92467a7a/mzaf_7994613698099505777.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/d6/db/66d6db84-4f48-2fb5-e18f-974adb043d55/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "235.066",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "source_url": "https://music.apple.com/us/album/young-lean-mandy/6823018143?i=6823018146&uo=4",
+        "recording_id": "apple_music:6823018146",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "young lean mandy",
+        "recordingUrl": "https://music.apple.com/us/album/young-lean-mandy/6823018143?i=6823018146&uo=4",
+        "recordingId": "apple_music:6823018146",
+        "provider": "apple_music",
+        "appleTrackId": "6823018146",
+        "releaseTitle": "1,000,000%",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/5c/92/275c9204-671b-e9e8-c7e3-614e92467a7a/mzaf_7994613698099505777.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "evidenceLabel": "1,000,000%",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823018143",
+        "appleArtistId": "6822938052",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/young-lean-mandy/6823018143",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "lukeattack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:58.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/5c/92/275c9204-671b-e9e8-c7e3-614e92467a7a/mzaf_7994613698099505777.plus.aac.p.m4a",
+          "sha256": "291d98c8b3b4947c4dd517ccacf148613cd3d500527b8b89a9c2e573a019d650",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afec9b9bbea237ce1dad643f25e48caeeb7a59a232589df9f7e03bed990bca95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1953027156687837,
+          "checkedAt": "2026-12-18T03:23:58.991Z",
+          "recordingId": "apple_music:6823018146",
+          "artist": "lukeattack",
+          "song": "young lean mandy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/5c/92/275c9204-671b-e9e8-c7e3-614e92467a7a/mzaf_7994613698099505777.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11c7c25cd891f3bd7c121e992ae80de381df6000e95bf677a5bd69fa4b556f9b"
+        },
+        "metadataSha256": "87a826eca7f41c7afc4a58858279cc46e2d1bf72028ed497ddb278afa05b055f",
+        "anchorRecordingId": "apple_music:6823018144",
+        "anchorArtistName": "lukeattack",
+        "anchorTrackName": "Stroob gang <3"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "big in the woods",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/87/57/a287578f-2ff1-352c-de55-05d10d184139/mzaf_3791812457599808330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/d6/db/66d6db84-4f48-2fb5-e18f-974adb043d55/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "273.18",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "source_url": "https://music.apple.com/us/album/big-in-the-woods/6823018143?i=6823018147&uo=4",
+        "recording_id": "apple_music:6823018147",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "lukeattack",
+        "song": "big in the woods",
+        "recordingUrl": "https://music.apple.com/us/album/big-in-the-woods/6823018143?i=6823018147&uo=4",
+        "recordingId": "apple_music:6823018147",
+        "provider": "apple_music",
+        "appleTrackId": "6823018147",
+        "releaseTitle": "1,000,000%",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/87/57/a287578f-2ff1-352c-de55-05d10d184139/mzaf_3791812457599808330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stroob-gang-3/6823018143?i=6823018144&uo=4",
+        "evidenceLabel": "1,000,000%",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823018143",
+        "appleArtistId": "6822938052",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/big-in-the-woods/6823018143",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "lukeattack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:08.288Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/87/57/a287578f-2ff1-352c-de55-05d10d184139/mzaf_3791812457599808330.plus.aac.p.m4a",
+          "sha256": "661582b67e5c044dcb54eb0faeed17fb02351acd29b4fe30793617a7d054adf2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afec9b9bbea237ce1dad643f25e48caeeb7a59a232589df9f7e03bed990bca95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150085218996503,
+          "checkedAt": "2026-12-18T03:24:08.288Z",
+          "recordingId": "apple_music:6823018147",
+          "artist": "lukeattack",
+          "song": "big in the woods",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/87/57/a287578f-2ff1-352c-de55-05d10d184139/mzaf_3791812457599808330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa038e7a6f2aace1ba63fea5e1efbf1f8c82eb1d07002093e75dbd2083254a22"
+        },
+        "metadataSha256": "87a826eca7f41c7afc4a58858279cc46e2d1bf72028ed497ddb278afa05b055f",
+        "anchorRecordingId": "apple_music:6823018144",
+        "anchorArtistName": "lukeattack",
+        "anchorTrackName": "Stroob gang <3"
       }
     }
   ],

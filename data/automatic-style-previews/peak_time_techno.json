@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "peak_time_techno",
-  "checkedAt": "2026-12-18T01:14:03.159Z",
+  "checkedAt": "2026-12-18T03:27:45.227Z",
   "records": [
     {
       "row": {
@@ -3430,6 +3430,374 @@
         "metadataSha256": "aaa2adcee03247d7943597d281c87a14f634b9d81a52622dfc24889996be7d43",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "DRUNKEN KONG",
+        "song": "Strange Feeling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/36/0e/ac360efb-6bd7-3b30-5d86-9c28d78eb05e/mzaf_9577269525051572579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8c/3b/6e/8c3b6edf-d6bb-6c7f-b50e-003217fb2d14/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-10-28",
+        "duration_sec": "322.401",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/tonight/1648788510?i=1648788511&uo=4",
+        "source_url": "https://music.apple.com/gb/album/strange-feeling/1648788510?i=1648788513&uo=4",
+        "recording_id": "apple_music:1648788513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "DRUNKEN KONG",
+        "song": "Strange Feeling",
+        "recordingUrl": "https://music.apple.com/gb/album/strange-feeling/1648788510?i=1648788513&uo=4",
+        "recordingId": "apple_music:1648788513",
+        "provider": "apple_music",
+        "appleTrackId": "1648788513",
+        "releaseTitle": "Tonight - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/36/0e/ac360efb-6bd7-3b30-5d86-9c28d78eb05e/mzaf_9577269525051572579.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/tonight/1648788510?i=1648788511&uo=4",
+        "evidenceLabel": "Tonight - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1648788510",
+        "appleArtistId": "448301675",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/strange-feeling/1648788510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DRUNKEN KONG"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:41.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/36/0e/ac360efb-6bd7-3b30-5d86-9c28d78eb05e/mzaf_9577269525051572579.plus.aac.p.m4a",
+          "sha256": "6ae821bb3b40cf5ce4afb182dd8c3bc250101814ae7ec0a8726fff8d728dadea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "98a4cc1180fec3d1c38d7e22c9a9ea2492a663c5e580896793c97771b474e562",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.196351410333984,
+          "checkedAt": "2026-12-18T03:27:41.872Z",
+          "recordingId": "apple_music:1648788513",
+          "artist": "DRUNKEN KONG",
+          "song": "Strange Feeling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/36/0e/ac360efb-6bd7-3b30-5d86-9c28d78eb05e/mzaf_9577269525051572579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83764f050d6e7abf2629329092bb445e4acf9d07acd59a8fe83543fb45129965"
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1648788511",
+        "anchorArtistName": "DRUNKEN KONG",
+        "anchorTrackName": "Tonight"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "DRUNKEN KONG",
+        "song": "That's It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/fb/2b/78fb2bbc-238f-5464-080b-59a2703b4fe0/mzaf_4972313021170309646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/68/88/85688844-7641-5367-c038-d840e811de95/5060191681018.jpg/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "240.902",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/i-want-to-see/1685942071?i=1685942370&uo=4",
+        "source_url": "https://music.apple.com/gb/album/thats-it/1685942071?i=1685942721&uo=4",
+        "recording_id": "apple_music:1685942721",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "DRUNKEN KONG",
+        "song": "That's It",
+        "recordingUrl": "https://music.apple.com/gb/album/thats-it/1685942071?i=1685942721&uo=4",
+        "recordingId": "apple_music:1685942721",
+        "provider": "apple_music",
+        "appleTrackId": "1685942721",
+        "releaseTitle": "I Want to See - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/fb/2b/78fb2bbc-238f-5464-080b-59a2703b4fe0/mzaf_4972313021170309646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/i-want-to-see/1685942071?i=1685942370&uo=4",
+        "evidenceLabel": "I Want to See - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1685942071",
+        "appleArtistId": "448301675",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/thats-it/1685942071",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DRUNKEN KONG"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:41.675Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/fb/2b/78fb2bbc-238f-5464-080b-59a2703b4fe0/mzaf_4972313021170309646.plus.aac.p.m4a",
+          "sha256": "86504422a5daeb0291b41277057afcad663d55d2b1c90dc06a224d29ff325d09",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8aa892fb870a9aba9d7741087eb55b30400f84ff5e12bcef3b3dab1bdcd83a14",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1678323930072287,
+          "checkedAt": "2026-12-18T03:27:41.675Z",
+          "recordingId": "apple_music:1685942721",
+          "artist": "DRUNKEN KONG",
+          "song": "That's It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/fb/2b/78fb2bbc-238f-5464-080b-59a2703b4fe0/mzaf_4972313021170309646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "791ae44dec8db6b1fb7adbd6f0a17b720c6942793a37a47b455f9789da09a7ca"
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1685942370",
+        "anchorArtistName": "DRUNKEN KONG",
+        "anchorTrackName": "I Want to See"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Leben",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/03/ca/0403caef-2181-7e2f-6e55-880ebc04bd4d/mzaf_11069853156619668410.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-06-23",
+        "duration_sec": "336.0",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/leben/1690790874?i=1690790878&uo=4",
+        "recording_id": "apple_music:1690790878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Leben",
+        "recordingUrl": "https://music.apple.com/gb/album/leben/1690790874?i=1690790878&uo=4",
+        "recordingId": "apple_music:1690790878",
+        "provider": "apple_music",
+        "appleTrackId": "1690790878",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/03/ca/0403caef-2181-7e2f-6e55-880ebc04bd4d/mzaf_11069853156619668410.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/leben/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:37.450Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/03/ca/0403caef-2181-7e2f-6e55-880ebc04bd4d/mzaf_11069853156619668410.plus.aac.p.m4a",
+          "sha256": "18d18b0e7ae97bd215be01490e014b8374ec7db2ae9944d1876d36020442566f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1309561886643387,
+          "checkedAt": "2026-12-18T03:27:37.450Z",
+          "recordingId": "apple_music:1690790878",
+          "artist": "Joyhauser",
+          "song": "Leben",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/04/03/ca/0403caef-2181-7e2f-6e55-880ebc04bd4d/mzaf_11069853156619668410.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e9f63eb4db1f0fbb7c2b1de7bdcb62e789fa91ab57c5dafb0717ae4890cc368"
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Bassdrone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/79/7e/dc797e65-c544-bf42-fb04-a3e66204a0ec/mzaf_17739147383161654267.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/ae/5e/d9ae5e6e-598d-f1e3-f909-9c22e8fcff1a/4065328245089.png/600x600bb.jpg",
+        "release_date": "2023-04-21",
+        "duration_sec": "284.139",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bassdrone/1690790874?i=1690790882&uo=4",
+        "recording_id": "apple_music:1690790882",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Joyhauser",
+        "song": "Bassdrone",
+        "recordingUrl": "https://music.apple.com/gb/album/bassdrone/1690790874?i=1690790882&uo=4",
+        "recordingId": "apple_music:1690790882",
+        "provider": "apple_music",
+        "appleTrackId": "1690790882",
+        "releaseTitle": "In Memoro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/79/7e/dc797e65-c544-bf42-fb04-a3e66204a0ec/mzaf_17739147383161654267.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lxr02/1690790874?i=1690790881&uo=4",
+        "evidenceLabel": "In Memoro",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1690790874",
+        "appleArtistId": "766450661",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/bassdrone/1690790874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joyhauser"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:45.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/79/7e/dc797e65-c544-bf42-fb04-a3e66204a0ec/mzaf_17739147383161654267.plus.aac.p.m4a",
+          "sha256": "825a2d63e234406ce22de7aa377e4442b7235cb48f060b17258da43b471c5fc1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30103da2a57306b2dae6b3903d66eb382e271d1bc63e16dae59922c931460e13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144172200664808,
+          "checkedAt": "2026-12-18T03:27:45.227Z",
+          "recordingId": "apple_music:1690790882",
+          "artist": "Joyhauser",
+          "song": "Bassdrone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/dc/79/7e/dc797e65-c544-bf42-fb04-a3e66204a0ec/mzaf_17739147383161654267.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09b1c436b6d88d379a6ceac1f2589c471901ab58971e1c7d9eda2172b00f9b64"
+        },
+        "metadataSha256": "bfd937426d250dcc283b8db36c9d919fe28f0b2748753290d67b5ba64944f3ee",
+        "anchorRecordingId": "apple_music:1690790881",
+        "anchorArtistName": "Joyhauser",
+        "anchorTrackName": "LXR02"
       }
     }
   ],

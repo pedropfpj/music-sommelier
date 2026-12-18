@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "drumfunk",
-  "checkedAt": "2026-12-17T20:08:14.118Z",
+  "checkedAt": "2026-12-18T03:24:37.739Z",
   "records": [
     {
       "row": {
@@ -1293,6 +1293,98 @@
           "extraPlayCalls": 0,
           "receiptSha256": "6ec4b9f0a23ce5a6141eeb113a0c74b1578363c2d02cb46644852fb5a72c0c9e"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "E-Z Rollers",
+        "song": "Movin' Target",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/1e/ae/f61eae40-68fd-213b-d9a5-1d31edc41758/mzaf_4794232258094061353.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/c1/62/d9c162c9-f919-40ac-ef66-0fc851b7e06e/dj.ecpmazoz.jpg/600x600bb.jpg",
+        "release_date": "1998-08-31",
+        "duration_sec": "462.164",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/brass-function/81485771?i=81485715&uo=4",
+        "source_url": "https://music.apple.com/us/album/movin-target/81485771?i=81485736&uo=4",
+        "recording_id": "apple_music:81485736",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "E-Z Rollers",
+        "song": "Movin' Target",
+        "recordingUrl": "https://music.apple.com/us/album/movin-target/81485771?i=81485736&uo=4",
+        "recordingId": "apple_music:81485736",
+        "provider": "apple_music",
+        "appleTrackId": "81485736",
+        "releaseTitle": "Drumfunk Hooliganz",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/1e/ae/f61eae40-68fd-213b-d9a5-1d31edc41758/mzaf_4794232258094061353.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/brass-function/81485771?i=81485715&uo=4",
+        "evidenceLabel": "Drumfunk Hooliganz",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "81485771",
+        "appleArtistId": "81281762",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/movin-target/81485771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "E-Z Rollers"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:37.739Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/1e/ae/f61eae40-68fd-213b-d9a5-1d31edc41758/mzaf_4794232258094061353.plus.aac.p.m4a",
+          "sha256": "662295690e47494fd4664c9521f4b46bf55bd4f07d82ba44ad41c36f95bb6556",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7dd310d033226b5a6d605001c9e53bf16033678a87722993065d07c62ac76fea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2034751509873507,
+          "checkedAt": "2026-12-18T03:24:37.739Z",
+          "recordingId": "apple_music:81485736",
+          "artist": "E-Z Rollers",
+          "song": "Movin' Target",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/1e/ae/f61eae40-68fd-213b-d9a5-1d31edc41758/mzaf_4794232258094061353.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29a9bdecaadd96c60c533f092f3cd95051a3104b4c8510ae9810f2dc25712939"
+        },
+        "metadataSha256": "0faa62ad8c964c20578e6abfeccde7c81b14a61859668f2bed609bbd9b9065d5",
+        "anchorRecordingId": "apple_music:81485715",
+        "anchorArtistName": "E-Z Rollers",
+        "anchorTrackName": "Brass Function"
       }
     }
   ],

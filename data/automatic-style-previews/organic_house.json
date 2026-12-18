@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "organic_house",
-  "checkedAt": "2026-12-17T20:10:01.734Z",
+  "checkedAt": "2026-12-18T03:29:46.143Z",
   "records": [
     {
       "row": {
@@ -1327,6 +1327,834 @@
           "extraPlayCalls": 0,
           "receiptSha256": "c56ec933d130a7156a285ae8d7ba7b25158e899a198cb3b3f3d32ed38cf56a7b"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Viken Arman",
+        "song": "Red",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/84/4d/5a844da2-dc56-7910-58e9-28fa61bf249b/mzaf_12258655685915136538.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/7d/e6/ab7de62b-2b54-4126-a405-a21c660fd27f/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-09-07",
+        "duration_sec": "419.174",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lose-yourself/1119977433?i=1119977525&uo=4",
+        "source_url": "https://music.apple.com/gb/album/red/1119977433?i=1119977526&uo=4",
+        "recording_id": "apple_music:1119977526",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Viken Arman",
+        "song": "Red",
+        "recordingUrl": "https://music.apple.com/gb/album/red/1119977433?i=1119977526&uo=4",
+        "recordingId": "apple_music:1119977526",
+        "provider": "apple_music",
+        "appleTrackId": "1119977526",
+        "releaseTitle": "Lose Yourself - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/84/4d/5a844da2-dc56-7910-58e9-28fa61bf249b/mzaf_12258655685915136538.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lose-yourself/1119977433?i=1119977525&uo=4",
+        "evidenceLabel": "Lose Yourself - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1119977433",
+        "appleArtistId": "621645905",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/red/1119977433",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Viken Arman"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:42.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/84/4d/5a844da2-dc56-7910-58e9-28fa61bf249b/mzaf_12258655685915136538.plus.aac.p.m4a",
+          "sha256": "ccf44a2ecb54d90c196aaebdf36ee7a29c2c073180c21166e6c719b9a30ec4bc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d171ed484687cf16a7c4ee7b186ceb5e8ac8ae323d7d1099905641bf2d22b17a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1562399370094667,
+          "checkedAt": "2026-12-18T03:29:42.187Z",
+          "recordingId": "apple_music:1119977526",
+          "artist": "Viken Arman",
+          "song": "Red",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/84/4d/5a844da2-dc56-7910-58e9-28fa61bf249b/mzaf_12258655685915136538.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "862aa0d9c808acee81cee788d4efc8e235b70ccc4862cf4c6633e6754b4e3d89"
+        },
+        "metadataSha256": "c9964e761398997aba129aea8eab2160a9d2d6a30fd6029b829fad8aa3fb900b",
+        "anchorRecordingId": "apple_music:1119977525",
+        "anchorArtistName": "Viken Arman",
+        "anchorTrackName": "Lose Yourself"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Volen Sentir",
+        "song": "Manasarovar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/fe/ec/56feec6a-4751-2102-5486-e5db015b0dc4/mzaf_6558278445710283811.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/59/d7/07/59d707bb-1579-6346-c0fa-8f1cc3d4eeb5/859731419687_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-01-01",
+        "duration_sec": "491.901",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fatoumata/1457382874?i=1457382876&uo=4",
+        "source_url": "https://music.apple.com/us/album/manasarovar/1457382874?i=1457382878&uo=4",
+        "recording_id": "apple_music:1457382878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Volen Sentir",
+        "song": "Manasarovar",
+        "recordingUrl": "https://music.apple.com/us/album/manasarovar/1457382874?i=1457382878&uo=4",
+        "recordingId": "apple_music:1457382878",
+        "provider": "apple_music",
+        "appleTrackId": "1457382878",
+        "releaseTitle": "Manasarovar - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/fe/ec/56feec6a-4751-2102-5486-e5db015b0dc4/mzaf_6558278445710283811.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fatoumata/1457382874?i=1457382876&uo=4",
+        "evidenceLabel": "Manasarovar - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1457382874",
+        "appleArtistId": "1286774632",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/manasarovar/1457382874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volen Sentir"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:44.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/fe/ec/56feec6a-4751-2102-5486-e5db015b0dc4/mzaf_6558278445710283811.plus.aac.p.m4a",
+          "sha256": "e0d958922a19e840ac1f32aac3960b399d82877923cdf7b15f9e123d35323b9b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "56d2361daef37ecdc78c7912b2b71a83dbc2fa926ab5fd6d87bd9126acdd6e62",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143485284999698,
+          "checkedAt": "2026-12-18T03:29:44.564Z",
+          "recordingId": "apple_music:1457382878",
+          "artist": "Volen Sentir",
+          "song": "Manasarovar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/fe/ec/56feec6a-4751-2102-5486-e5db015b0dc4/mzaf_6558278445710283811.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91f31198e82404d22be0f9de0f96be68962411a7c43b999a055429a1632c6f86"
+        },
+        "metadataSha256": "c0c57c93fcca97bcf84f9522c356b12fe17e14ba7cc8784ef24cff2c5605964f",
+        "anchorRecordingId": "apple_music:1457382876",
+        "anchorArtistName": "Volen Sentir",
+        "anchorTrackName": "Fatoumata"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "Jebel Barkal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/69/a2/8769a2f8-ffd3-60a7-7822-8c251ae723fd/mzaf_15225683151187603489.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/f7/9a/50f79a50-cdc9-82fa-4acb-31554b1ab4af/4251625934256_3000.jpg/600x600bb.jpg",
+        "release_date": "2020-01-10",
+        "duration_sec": "385.924",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/meyha/1492700424?i=1492700930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/jebel-barkal/1492700424?i=1492700614&uo=4",
+        "recording_id": "apple_music:1492700614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "Jebel Barkal",
+        "recordingUrl": "https://music.apple.com/gb/album/jebel-barkal/1492700424?i=1492700614&uo=4",
+        "recordingId": "apple_music:1492700614",
+        "provider": "apple_music",
+        "appleTrackId": "1492700614",
+        "releaseTitle": "Salt of the Earth - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/69/a2/8769a2f8-ffd3-60a7-7822-8c251ae723fd/mzaf_15225683151187603489.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/meyha/1492700424?i=1492700930&uo=4",
+        "evidenceLabel": "Salt of the Earth - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1492700424",
+        "appleArtistId": "1436659666",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/jebel-barkal/1492700424",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nhii"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:37.954Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/69/a2/8769a2f8-ffd3-60a7-7822-8c251ae723fd/mzaf_15225683151187603489.plus.aac.p.m4a",
+          "sha256": "dfcd7d007a5c7cba71476853f4411cb31fe2926519660d33ad0aebb6dfca6311",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab3b265c9440f43a0ec8d2bf57ea9a2d38a8cad0aba90e63c84e5387b50d9b4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1016730583360106,
+          "checkedAt": "2026-12-18T03:29:37.954Z",
+          "recordingId": "apple_music:1492700614",
+          "artist": "Nhii",
+          "song": "Jebel Barkal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/69/a2/8769a2f8-ffd3-60a7-7822-8c251ae723fd/mzaf_15225683151187603489.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c43e8082ba628827ec658c5618569765da8012e9af4a05c433a8b8ef8efcdf2c"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1492700930",
+        "anchorArtistName": "Nhii",
+        "anchorTrackName": "Meyha"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Volen Sentir",
+        "song": "Elemental",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/e3/0a/54e30a06-d310-63b6-c943-388cd49fb7e2/mzaf_2442037997341689818.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/bb/e5/84bbe570-7f18-b175-b491-a9b89cb257d4/5414165114765.png/600x600bb.jpg",
+        "release_date": "2020-02-24",
+        "duration_sec": "476.098",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-great-escape/1495666547?i=1495666549&uo=4",
+        "source_url": "https://music.apple.com/us/album/elemental/1495666547?i=1495666550&uo=4",
+        "recording_id": "apple_music:1495666550",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Volen Sentir",
+        "song": "Elemental",
+        "recordingUrl": "https://music.apple.com/us/album/elemental/1495666547?i=1495666550&uo=4",
+        "recordingId": "apple_music:1495666550",
+        "provider": "apple_music",
+        "appleTrackId": "1495666550",
+        "releaseTitle": "The Great Escape / Elemental - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/e3/0a/54e30a06-d310-63b6-c943-388cd49fb7e2/mzaf_2442037997341689818.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-great-escape/1495666547?i=1495666549&uo=4",
+        "evidenceLabel": "The Great Escape / Elemental - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1495666547",
+        "appleArtistId": "1286774632",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/elemental/1495666547",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Volen Sentir"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:43.239Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/e3/0a/54e30a06-d310-63b6-c943-388cd49fb7e2/mzaf_2442037997341689818.plus.aac.p.m4a",
+          "sha256": "ab730e866a174d79d7d591b01b3b53291224eec748f281dbae0599a8c2426a95",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8071be6cdb97ff0f1847e551feff85d9889157f42e57f25c86cc1c41d09e9580",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18429154667807,
+          "checkedAt": "2026-12-18T03:29:43.239Z",
+          "recordingId": "apple_music:1495666550",
+          "artist": "Volen Sentir",
+          "song": "Elemental",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/e3/0a/54e30a06-d310-63b6-c943-388cd49fb7e2/mzaf_2442037997341689818.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "75df58bcc84a82af291e6b9cbc2ea9a095858e5e71f00b75ffec457f0fd7ad34"
+        },
+        "metadataSha256": "c0c57c93fcca97bcf84f9522c356b12fe17e14ba7cc8784ef24cff2c5605964f",
+        "anchorRecordingId": "apple_music:1495666549",
+        "anchorArtistName": "Volen Sentir",
+        "anchorTrackName": "The Great Escape"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "Decisive Acumen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/1a/09/961a09da-f49d-c289-7230-d5c19463830e/mzaf_7149024789912978173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/82/33/dd/8233dda4-479d-9579-b56d-ce2c747e2036/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2020-05-06",
+        "duration_sec": "388.364",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-secret-drums-of-bwiti-turu-anasi-remix/1508047823?i=1508047827&uo=4",
+        "source_url": "https://music.apple.com/gb/album/decisive-acumen/1508047823?i=1508047825&uo=4",
+        "recording_id": "apple_music:1508047825",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Nhii",
+        "song": "Decisive Acumen",
+        "recordingUrl": "https://music.apple.com/gb/album/decisive-acumen/1508047823?i=1508047825&uo=4",
+        "recordingId": "apple_music:1508047825",
+        "provider": "apple_music",
+        "appleTrackId": "1508047825",
+        "releaseTitle": "The Secret Drums of Bwiti - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/1a/09/961a09da-f49d-c289-7230-d5c19463830e/mzaf_7149024789912978173.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-secret-drums-of-bwiti-turu-anasi-remix/1508047823?i=1508047827&uo=4",
+        "evidenceLabel": "The Secret Drums of Bwiti - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1508047823",
+        "appleArtistId": "1436659666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/decisive-acumen/1508047823",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nhii"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:41.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/1a/09/961a09da-f49d-c289-7230-d5c19463830e/mzaf_7149024789912978173.plus.aac.p.m4a",
+          "sha256": "879b7ff4b9d9b1d0fb94cc183fa250afd20c9b11cff98e70dd4045c085cbd10a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd3b5dd4a37d94c4a4a7a59f71ba20b2fddf542630dd01197de8cd20c28023a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142578381991677,
+          "checkedAt": "2026-12-18T03:29:41.920Z",
+          "recordingId": "apple_music:1508047825",
+          "artist": "Nhii",
+          "song": "Decisive Acumen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/1a/09/961a09da-f49d-c289-7230-d5c19463830e/mzaf_7149024789912978173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d40943b7e27d354a7220010a084044863cb09bde5301ab752f3303cf4f2be512"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1508047827",
+        "anchorArtistName": "Nhii",
+        "anchorTrackName": "The Secret Drums of Bwiti"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Oceanvs Orientalis",
+        "song": "Beachwalk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/8d/d8/f88dd817-fb43-7409-546b-7347b84fb814/mzaf_13413227118890262019.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/15/ec/85/15ec85c4-e8e1-4b0c-e8e5-6ea05b5e93d2/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2020-10-15",
+        "duration_sec": "403.712",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gran-tribulaci%C3%B3n-feat-cengiz-can/1530538370?i=1530538373&uo=4",
+        "source_url": "https://music.apple.com/gb/album/beachwalk/1530538370?i=1530538371&uo=4",
+        "recording_id": "apple_music:1530538371",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Oceanvs Orientalis",
+        "song": "Beachwalk",
+        "recordingUrl": "https://music.apple.com/gb/album/beachwalk/1530538370?i=1530538371&uo=4",
+        "recordingId": "apple_music:1530538371",
+        "provider": "apple_music",
+        "appleTrackId": "1530538371",
+        "releaseTitle": "Gran Tribulación - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/8d/d8/f88dd817-fb43-7409-546b-7347b84fb814/mzaf_13413227118890262019.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gran-tribulaci%C3%B3n-feat-cengiz-can/1530538370?i=1530538373&uo=4",
+        "evidenceLabel": "Gran Tribulación - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1530538370",
+        "appleArtistId": "985290605",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/beachwalk/1530538370",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oceanvs Orientalis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:41.667Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/8d/d8/f88dd817-fb43-7409-546b-7347b84fb814/mzaf_13413227118890262019.plus.aac.p.m4a",
+          "sha256": "c4760dcf307632120a09e23e36ef027dbdfeabe9160e785e08f2e48271af7a40",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "09cf74215022f647dea5439e8027abd86fa49c617cc76953fb226b74b5292fcc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1480095940095434,
+          "checkedAt": "2026-12-18T03:29:41.667Z",
+          "recordingId": "apple_music:1530538371",
+          "artist": "Oceanvs Orientalis",
+          "song": "Beachwalk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/8d/d8/f88dd817-fb43-7409-546b-7347b84fb814/mzaf_13413227118890262019.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28e887c76c6d91baeb6d9d1561524a911382c7e808c6e5ca15706648d5a73cb0"
+        },
+        "metadataSha256": "b4ba015935464edf7952cc5abd7e453bf12f794194a788f3536413bb241b8723",
+        "anchorRecordingId": "apple_music:1530538373",
+        "anchorArtistName": "Oceanvs Orientalis",
+        "anchorTrackName": "Gran Tribulación"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Oceanvs Orientalis",
+        "song": "Forlorn Hope",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/bc/3d/50bc3dec-87b5-57a1-9907-8c91384f72b3/mzaf_11160755618187733969.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/15/ec/85/15ec85c4-e8e1-4b0c-e8e5-6ea05b5e93d2/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2020-09-11",
+        "duration_sec": "520.043",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gran-tribulaci%C3%B3n-feat-cengiz-can/1530538370?i=1530538373&uo=4",
+        "source_url": "https://music.apple.com/gb/album/forlorn-hope/1530538370?i=1530538372&uo=4",
+        "recording_id": "apple_music:1530538372",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Oceanvs Orientalis",
+        "song": "Forlorn Hope",
+        "recordingUrl": "https://music.apple.com/gb/album/forlorn-hope/1530538370?i=1530538372&uo=4",
+        "recordingId": "apple_music:1530538372",
+        "provider": "apple_music",
+        "appleTrackId": "1530538372",
+        "releaseTitle": "Gran Tribulación - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/bc/3d/50bc3dec-87b5-57a1-9907-8c91384f72b3/mzaf_11160755618187733969.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gran-tribulaci%C3%B3n-feat-cengiz-can/1530538370?i=1530538373&uo=4",
+        "evidenceLabel": "Gran Tribulación - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1530538370",
+        "appleArtistId": "985290605",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/forlorn-hope/1530538370",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oceanvs Orientalis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:46.143Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/bc/3d/50bc3dec-87b5-57a1-9907-8c91384f72b3/mzaf_11160755618187733969.plus.aac.p.m4a",
+          "sha256": "099415f116ac8da937e5df980dd7a58de9d1ff4363466441e1d16f716898e51a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "09cf74215022f647dea5439e8027abd86fa49c617cc76953fb226b74b5292fcc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186793770668555,
+          "checkedAt": "2026-12-18T03:29:46.143Z",
+          "recordingId": "apple_music:1530538372",
+          "artist": "Oceanvs Orientalis",
+          "song": "Forlorn Hope",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/bc/3d/50bc3dec-87b5-57a1-9907-8c91384f72b3/mzaf_11160755618187733969.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "014f2591b6048fa527ee07ebd87f85a77733b18bc67464b00fc71599104065a9"
+        },
+        "metadataSha256": "b4ba015935464edf7952cc5abd7e453bf12f794194a788f3536413bb241b8723",
+        "anchorRecordingId": "apple_music:1530538373",
+        "anchorArtistName": "Oceanvs Orientalis",
+        "anchorTrackName": "Gran Tribulación"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "YokoO",
+        "song": "Melancholy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/b4/c5/00b4c54c-c22f-bc30-d27a-6419ecaa8bd2/mzaf_11672611469725253985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ad/8b/6c/ad8b6cc3-16a8-3c8a-6522-bae19ffb1b34/4025858554532.png/600x600bb.jpg",
+        "release_date": "2011-04-08",
+        "duration_sec": "503.226",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/underwater-romance/438617408?i=438617497&uo=4",
+        "source_url": "https://music.apple.com/gb/album/melancholy/438617408?i=438617494&uo=4",
+        "recording_id": "apple_music:438617494",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "YokoO",
+        "song": "Melancholy",
+        "recordingUrl": "https://music.apple.com/gb/album/melancholy/438617408?i=438617494&uo=4",
+        "recordingId": "apple_music:438617494",
+        "provider": "apple_music",
+        "appleTrackId": "438617494",
+        "releaseTitle": "Melancholy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/b4/c5/00b4c54c-c22f-bc30-d27a-6419ecaa8bd2/mzaf_11672611469725253985.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/underwater-romance/438617408?i=438617497&uo=4",
+        "evidenceLabel": "Melancholy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438617408",
+        "appleArtistId": "345667933",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/melancholy/438617408",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "YokoO"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:39.486Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/b4/c5/00b4c54c-c22f-bc30-d27a-6419ecaa8bd2/mzaf_11672611469725253985.plus.aac.p.m4a",
+          "sha256": "d839a9d3abfea458c9115db1ee4a6fead00590c92b8f9e6edf87a5202cef0781",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60566bfd317a59d6a467cb2479287305da12df29855a2be6b50ed997dec7d411",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1616704189976113,
+          "checkedAt": "2026-12-18T03:29:39.486Z",
+          "recordingId": "apple_music:438617494",
+          "artist": "YokoO",
+          "song": "Melancholy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/b4/c5/00b4c54c-c22f-bc30-d27a-6419ecaa8bd2/mzaf_11672611469725253985.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4e7c771f80bd426451f96cab506df27fb2bcbee53803bffe0001aa708d0681d"
+        },
+        "metadataSha256": "b4ba015935464edf7952cc5abd7e453bf12f794194a788f3536413bb241b8723",
+        "anchorRecordingId": "apple_music:438617497",
+        "anchorArtistName": "YokoO",
+        "anchorTrackName": "Underwater Romance"
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Viken Arman",
+        "song": "A White Shadow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/70/b9/d470b90a-ee01-0b20-e7f1-00e78c0a6340/mzaf_11914420124168880521.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/f1/30/0ff13054-1983-90b3-e60c-f4a2383a7f44/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-04",
+        "duration_sec": "454.0",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/on-a-blue-road/6788099741?i=6788099744&uo=4",
+        "source_url": "https://music.apple.com/gb/album/a-white-shadow/6788099741?i=6788099742&uo=4",
+        "recording_id": "apple_music:6788099742",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Viken Arman",
+        "song": "A White Shadow",
+        "recordingUrl": "https://music.apple.com/gb/album/a-white-shadow/6788099741?i=6788099742&uo=4",
+        "recordingId": "apple_music:6788099742",
+        "provider": "apple_music",
+        "appleTrackId": "6788099742",
+        "releaseTitle": "On a Blue Road - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/70/b9/d470b90a-ee01-0b20-e7f1-00e78c0a6340/mzaf_11914420124168880521.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/on-a-blue-road/6788099741?i=6788099744&uo=4",
+        "evidenceLabel": "On a Blue Road - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6788099741",
+        "appleArtistId": "621645905",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/a-white-shadow/6788099741",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Viken Arman"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:40.897Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/70/b9/d470b90a-ee01-0b20-e7f1-00e78c0a6340/mzaf_11914420124168880521.plus.aac.p.m4a",
+          "sha256": "8f6be7cad0cc5bb8f42e247be70a33f696b2fd89ba03e235891ea9af8da4664b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.021406,
+            "pcmBytes": 5299872
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "20e12bb6bf54093b54dd8432d6a2bf5ad02e73ef869cd2f1ee4660c27073c7e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1430804309979985,
+          "checkedAt": "2026-12-18T03:29:40.897Z",
+          "recordingId": "apple_music:6788099742",
+          "artist": "Viken Arman",
+          "song": "A White Shadow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/70/b9/d470b90a-ee01-0b20-e7f1-00e78c0a6340/mzaf_11914420124168880521.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d865eefdd534dccb4715ef84d8489361a9b0f2ff05fc50dcb8ac6e9ace5a951"
+        },
+        "metadataSha256": "c9964e761398997aba129aea8eab2160a9d2d6a30fd6029b829fad8aa3fb900b",
+        "anchorRecordingId": "apple_music:6788099744",
+        "anchorArtistName": "Viken Arman",
+        "anchorTrackName": "On A Blue Road"
       }
     }
   ],

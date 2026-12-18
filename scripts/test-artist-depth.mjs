@@ -30,14 +30,16 @@ async function verifyReceipts() {
   const ids = new Set(), urls = new Set(), audio = new Set();
   const packs = [...AUTOMATIC_REVIEWED_STYLE_SOURCES, ['data/batida-reviewed-recordings.json', 'batida']];
   let legacy = 0;
-  const recovered = new Set(), editions = new Set();
+  const recovered = new Set(), editions = new Set(), incoming = new Set();
   const added = new Set(), addedArtists = new Set(), addedStyles = new Set();
   for (const [file, style] of packs) {
     const pack = await read(file);
+    let shard;
     for (const {row, proof} of pack.records) {
       const existingTitle = proof.requiredTags?.includes('catalog_single_review_20261217');
       const alternate = proof.requiredTags?.includes('catalog_edition_recovery_46');
-      if (!existingTitle && !alternate && !proof.requiredTags?.includes('automatic_variety_20261217')) continue;
+      const newTitle = proof.requiredTags?.includes('automatic_variety_20261218');
+      if (!existingTitle && !alternate && !newTitle && !proof.requiredTags?.includes('automatic_variety_20261217')) continue;
       assert.equal(row.style, style);
       assert.ok(app.reviewedCatalogRowMatches(row, proof), row.recording_id);
       assert.equal(new URL(proof.evidenceUrl).protocol, 'https:');
@@ -53,7 +55,29 @@ async function verifyReceipts() {
       assert.ok(cover.httpStatus === 200 && cover.width >= 300 && cover.height >= 300);
       assert.match(cover.sha256, /^[a-f0-9]{64}$/);
       assert.match(check.sha256, /^[a-f0-9]{64}$/);
-      if (existingTitle || alternate) {
+      if (newTitle) {
+        unique(incoming, [row.recording_id], 'Discovery recording');
+        assert.match(playback.receiptSha256, /^[a-f0-9]{64}$/);
+        assert.match(proof.metadataSha256, /^[a-f0-9]{64}$/);
+        assert.equal(new URL(row.source_url).searchParams.get('i'), proof.appleTrackId);
+        assert.equal(new URL(row.source_url).pathname.split('/').pop(), proof.appleCollectionId);
+        shard ??= await read('data/runtime-catalog-v1/' + manifest.styles[style]);
+        assert.ok(shard.some(r => r.recording_id === row.recording_id && r.preview_url === row.preview_url));
+        if (proof.evidenceKind === 'same_artist_release') {
+          const anchor = shard.find(r => r.recording_id === proof.anchorRecordingId);
+          const link = new URL(proof.evidenceUrl);
+          assert.ok(anchor && anchor.recording_id !== row.recording_id, proof.anchorRecordingId);
+          assert.equal(anchor.recording_id, 'apple_music:' + link.searchParams.get('i'));
+          assert.equal(link.pathname.split('/').pop(), proof.appleCollectionId);
+          const norm = a => a.normalize('NFKD').toLowerCase().replace(/&/g, 'and').replace(/ø/g, 'o').replace(/[^a-z0-9]/g, '');
+          assert.equal(norm(anchor.artist), norm(row.artist));
+          assert.equal(proof.anchorTrackName, anchor.song);
+        } else if (proof.playlist) {
+          assert.equal(new URL(proof.playlist.url).pathname.split('/').pop(), proof.appleTrackId);
+          assert.match(proof.playlist.sha256, /^[a-f0-9]{64}$/);
+          assert.ok(proof.playlist.position > 0);
+        }
+      } else if (existingTitle || alternate) {
         // These are original titles with an Apple URL that was previously
         // filtered out. They must remain bound to the original catalog row.
         const rows = await read('data/runtime-catalog-v1/' + manifest.styles[style]);
@@ -131,6 +155,8 @@ async function verifyReceipts() {
       assert.equal(app.reviewedLegacyApplePreviewMatches(badUrl, other), false);
     }
   }
+  assert.equal(incoming.size, 1348);
+  for (const id of incoming) assert.ok(!ids.has(id) && !added.has(id) && !editions.has(id) && !recovered.has(id), id);
   assert.equal(legacy, 27);
   assert.equal(ids.size, 890);
   assert.equal(editions.size, 62);

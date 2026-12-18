@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "electro",
-  "checkedAt": "2026-12-10T20:08:01.853Z",
+  "checkedAt": "2026-12-18T03:21:54.862Z",
   "records": [
     {
       "row": {
@@ -1795,6 +1795,466 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "electro",
+        "artist": "Helena Hauff",
+        "song": "Hdowed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/65/82/5d658291-a4de-c9f3-5d31-82c83027fb1e/mzaf_2921070103341478004.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/dd/41/21dd41b5-934e-f486-04d2-209c35f0c391/191515328854_Cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-25",
+        "duration_sec": "279.789",
+        "artist_genre": "electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/c45p/1224861988?i=1224861992&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hdowed/1224861988?i=1224861993&uo=4",
+        "recording_id": "apple_music:1224861993",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro",
+        "artist": "Helena Hauff",
+        "song": "Hdowed",
+        "recordingUrl": "https://music.apple.com/gb/album/hdowed/1224861988?i=1224861993&uo=4",
+        "recordingId": "apple_music:1224861993",
+        "provider": "apple_music",
+        "appleTrackId": "1224861993",
+        "releaseTitle": "A Tape",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/65/82/5d658291-a4de-c9f3-5d31-82c83027fb1e/mzaf_2921070103341478004.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/c45p/1224861988?i=1224861992&uo=4",
+        "evidenceLabel": "A Tape",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1224861988",
+        "appleArtistId": "661110323",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/hdowed/1224861988",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Helena Hauff"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:52.641Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/65/82/5d658291-a4de-c9f3-5d31-82c83027fb1e/mzaf_2921070103341478004.plus.aac.p.m4a",
+          "sha256": "5097d8470ecbc109e75d661954fa7593f8cd5170513a67827d16276ad250339b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7c2cae46983b4ea9617f3beafcb006f4e517b85a1a6a483fa66b03a7461e3a33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1490659096666,
+          "checkedAt": "2026-12-18T03:21:52.641Z",
+          "recordingId": "apple_music:1224861993",
+          "artist": "Helena Hauff",
+          "song": "Hdowed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/65/82/5d658291-a4de-c9f3-5d31-82c83027fb1e/mzaf_2921070103341478004.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8383ffb542ad49a5dc5ffc94dc7b1df21f18f10075a35a1f49f82e4c406b1041"
+        },
+        "metadataSha256": "9a7a42dc76595a055acce94f027bd3763d0dc53f51d8e87efdc781ddb9bea17d",
+        "anchorRecordingId": "apple_music:1224861992",
+        "anchorArtistName": "Helena Hauff",
+        "anchorTrackName": "C45p"
+      }
+    },
+    {
+      "row": {
+        "style": "electro",
+        "artist": "Helena Hauff",
+        "song": "For I Am Dead",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/4f/fa/e94ffae1-8c01-33c8-7447-73de5c88f1ea/mzaf_7871965546464768109.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/dd/41/21dd41b5-934e-f486-04d2-209c35f0c391/191515328854_Cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-25",
+        "duration_sec": "133.661",
+        "artist_genre": "electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/c45p/1224861988?i=1224861992&uo=4",
+        "source_url": "https://music.apple.com/gb/album/for-i-am-dead/1224861988?i=1224861994&uo=4",
+        "recording_id": "apple_music:1224861994",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro",
+        "artist": "Helena Hauff",
+        "song": "For I Am Dead",
+        "recordingUrl": "https://music.apple.com/gb/album/for-i-am-dead/1224861988?i=1224861994&uo=4",
+        "recordingId": "apple_music:1224861994",
+        "provider": "apple_music",
+        "appleTrackId": "1224861994",
+        "releaseTitle": "A Tape",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/4f/fa/e94ffae1-8c01-33c8-7447-73de5c88f1ea/mzaf_7871965546464768109.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/c45p/1224861988?i=1224861992&uo=4",
+        "evidenceLabel": "A Tape",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1224861988",
+        "appleArtistId": "661110323",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/for-i-am-dead/1224861988",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Helena Hauff"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:54.862Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/4f/fa/e94ffae1-8c01-33c8-7447-73de5c88f1ea/mzaf_7871965546464768109.plus.aac.p.m4a",
+          "sha256": "ed891eadfdf723b662a08f0e1b707687d27a384240702dcc9a6fe55b42fdf729",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7c2cae46983b4ea9617f3beafcb006f4e517b85a1a6a483fa66b03a7461e3a33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157082303343808,
+          "checkedAt": "2026-12-18T03:21:54.862Z",
+          "recordingId": "apple_music:1224861994",
+          "artist": "Helena Hauff",
+          "song": "For I Am Dead",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/4f/fa/e94ffae1-8c01-33c8-7447-73de5c88f1ea/mzaf_7871965546464768109.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8066dd2fc91285e79dc1b3e392b9d26c0034aeee8de2ba0612b0a2f80d2d9b6"
+        },
+        "metadataSha256": "9a7a42dc76595a055acce94f027bd3763d0dc53f51d8e87efdc781ddb9bea17d",
+        "anchorRecordingId": "apple_music:1224861992",
+        "anchorArtistName": "Helena Hauff",
+        "anchorTrackName": "C45p"
+      }
+    },
+    {
+      "row": {
+        "style": "electro",
+        "artist": "Plant43",
+        "song": "Three Dimensions",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/05/04/27/05042705-ff14-a8cc-75ee-9469b53047e9/mzaf_2174955307480184007.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3e/57/38/3e573889-fd01-bb5b-1597-43df9f567723/5050580706743.png/600x600bb.jpg",
+        "release_date": "2019-03-29",
+        "duration_sec": "331.765",
+        "artist_genre": "electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lo-res-dreams/1456000768?i=1456000771&uo=4",
+        "source_url": "https://music.apple.com/us/album/three-dimensions/1456000768?i=1456000770&uo=4",
+        "recording_id": "apple_music:1456000770",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro",
+        "artist": "Plant43",
+        "song": "Three Dimensions",
+        "recordingUrl": "https://music.apple.com/us/album/three-dimensions/1456000768?i=1456000770&uo=4",
+        "recordingId": "apple_music:1456000770",
+        "provider": "apple_music",
+        "appleTrackId": "1456000770",
+        "releaseTitle": "Three Dimensions",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/05/04/27/05042705-ff14-a8cc-75ee-9469b53047e9/mzaf_2174955307480184007.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lo-res-dreams/1456000768?i=1456000771&uo=4",
+        "evidenceLabel": "Three Dimensions",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1456000768",
+        "appleArtistId": "252137817",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/three-dimensions/1456000768",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plant43"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:52.174Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/05/04/27/05042705-ff14-a8cc-75ee-9469b53047e9/mzaf_2174955307480184007.plus.aac.p.m4a",
+          "sha256": "0dfbadcc0d0368e601e0bab821f72528e40a050af3e0d24b040f7ac99f68fb08",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a35a2458c346678fdacc7b50cb34cac09995ac62f84dfd7e70ceb44eefc9d355",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199241313654723,
+          "checkedAt": "2026-12-18T03:21:52.174Z",
+          "recordingId": "apple_music:1456000770",
+          "artist": "Plant43",
+          "song": "Three Dimensions",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/05/04/27/05042705-ff14-a8cc-75ee-9469b53047e9/mzaf_2174955307480184007.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0925b40b36a76fa7c8b4216688278d4c206bc79225fde37081f22111647217de"
+        },
+        "metadataSha256": "a14e34ba9d3e48c489efdd2778610e3f4a439022ba6272da2a05bacf8f6bfb03",
+        "anchorRecordingId": "apple_music:1456000771",
+        "anchorArtistName": "Plant43",
+        "anchorTrackName": "Lo-res Dreams"
+      }
+    },
+    {
+      "row": {
+        "style": "electro",
+        "artist": "Anthony Rother",
+        "song": "Back Home",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/96/b6/2396b6dd-be09-fcb8-c0f1-f4d2bc534c97/mzaf_10529743483119416221.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/db/e3/39dbe325-45af-7e26-bd89-0de9ce62890f/cover.jpg/600x600bb.jpg",
+        "release_date": "2003-09-01",
+        "duration_sec": "447.426",
+        "artist_genre": "electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/father/1674354044?i=1674354280&uo=4",
+        "source_url": "https://music.apple.com/gb/album/back-home/1674354044?i=1674354649&uo=4",
+        "recording_id": "apple_music:1674354649",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro",
+        "artist": "Anthony Rother",
+        "song": "Back Home",
+        "recordingUrl": "https://music.apple.com/gb/album/back-home/1674354044?i=1674354649&uo=4",
+        "recordingId": "apple_music:1674354649",
+        "provider": "apple_music",
+        "appleTrackId": "1674354649",
+        "releaseTitle": "Popkiller",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/96/b6/2396b6dd-be09-fcb8-c0f1-f4d2bc534c97/mzaf_10529743483119416221.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/father/1674354044?i=1674354280&uo=4",
+        "evidenceLabel": "Popkiller",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1674354044",
+        "appleArtistId": "73391852",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/back-home/1674354044",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anthony Rother"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:54.758Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/96/b6/2396b6dd-be09-fcb8-c0f1-f4d2bc534c97/mzaf_10529743483119416221.plus.aac.p.m4a",
+          "sha256": "50154cbf73a94ae023024a4467a3efbbb428bb18989b0737127a70096401a954",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "747cbffeaa3bf03e842b52cc9e8e16b6db518092b5e04fccabaf052ce6237a28",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.135481588664578,
+          "checkedAt": "2026-12-18T03:21:54.758Z",
+          "recordingId": "apple_music:1674354649",
+          "artist": "Anthony Rother",
+          "song": "Back Home",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/96/b6/2396b6dd-be09-fcb8-c0f1-f4d2bc534c97/mzaf_10529743483119416221.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d64b83bef965f70e6d918733636ba529163fc1428299bcbd333be6ff69163920"
+        },
+        "metadataSha256": "469d75b4ff6f7bc610ce373898d8ba3c1ea7580dfb90daac68f5b70c99f0dbc7",
+        "anchorRecordingId": "apple_music:1674354280",
+        "anchorArtistName": "Anthony Rother",
+        "anchorTrackName": "Father"
+      }
+    },
+    {
+      "row": {
+        "style": "electro",
+        "artist": "The Hacker",
+        "song": "Sequenced Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/23/de/7b23deb5-a634-2f2b-f623-c1243d64c8e0/mzaf_196231827824833794.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/20/38/a3/mzi.bbjgzcnr.tif/600x600bb.jpg",
+        "release_date": "2004-10-18",
+        "duration_sec": "343.413",
+        "artist_genre": "electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-brutalist/273164910?i=273166649&uo=4",
+        "source_url": "https://music.apple.com/gb/album/sequenced-life/273164910?i=273165187&uo=4",
+        "recording_id": "apple_music:273165187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro",
+        "artist": "The Hacker",
+        "song": "Sequenced Life",
+        "recordingUrl": "https://music.apple.com/gb/album/sequenced-life/273164910?i=273165187&uo=4",
+        "recordingId": "apple_music:273165187",
+        "provider": "apple_music",
+        "appleTrackId": "273165187",
+        "releaseTitle": "Rêves Mecaniques",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/23/de/7b23deb5-a634-2f2b-f623-c1243d64c8e0/mzaf_196231827824833794.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-brutalist/273164910?i=273166649&uo=4",
+        "evidenceLabel": "Rêves Mecaniques",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "273164910",
+        "appleArtistId": "3087953",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/sequenced-life/273164910",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Hacker"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:52.532Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/23/de/7b23deb5-a634-2f2b-f623-c1243d64c8e0/mzaf_196231827824833794.plus.aac.p.m4a",
+          "sha256": "df5d76f8fdf91b12abcb3064dfff1feb1e70c08c1b42c1c0bc8f2ebc267c5aa8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae462a6978404b2d25671487c9c96556fe6f216430d4686747d6f5d00ecd1178",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.131382025337641,
+          "checkedAt": "2026-12-18T03:21:52.532Z",
+          "recordingId": "apple_music:273165187",
+          "artist": "The Hacker",
+          "song": "Sequenced Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/23/de/7b23deb5-a634-2f2b-f623-c1243d64c8e0/mzaf_196231827824833794.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "176e62f124225d6ccbeda1a7245cea1f6627fa824ed412c56f7138cf00f7e5b0"
+        },
+        "metadataSha256": "9a7a42dc76595a055acce94f027bd3763d0dc53f51d8e87efdc781ddb9bea17d",
+        "anchorRecordingId": "apple_music:273166649",
+        "anchorArtistName": "The Hacker",
+        "anchorTrackName": "The Brutalist"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "forest_psy",
-  "checkedAt": "2026-12-18T01:14:18.601Z",
+  "checkedAt": "2026-12-18T03:22:05.567Z",
   "records": [
     {
       "row": {
@@ -3722,6 +3722,466 @@
         "metadataSha256": "781448d89516238ec6759773f5ae1f140e00409b6abfb6ee6466ccf5447dee7a",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 849
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Archaic",
+        "song": "Tonal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/3c/1a/5c3c1ac1-691b-1e1e-4efc-4530663c94bc/mzaf_10616869909698000672.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a8/a9/53/a8a953bf-a68d-082d-cd4e-8f7a7e7d8438/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-11-19",
+        "duration_sec": "469.696",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/audio-phenomena/1563039029?i=1563039034&uo=4",
+        "source_url": "https://music.apple.com/gb/album/tonal/1563039029?i=1563039030&uo=4",
+        "recording_id": "apple_music:1563039030",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Archaic",
+        "song": "Tonal",
+        "recordingUrl": "https://music.apple.com/gb/album/tonal/1563039029?i=1563039030&uo=4",
+        "recordingId": "apple_music:1563039030",
+        "provider": "apple_music",
+        "appleTrackId": "1563039030",
+        "releaseTitle": "Parvati Records Kykeon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/3c/1a/5c3c1ac1-691b-1e1e-4efc-4530663c94bc/mzaf_10616869909698000672.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/audio-phenomena/1563039029?i=1563039034&uo=4",
+        "evidenceLabel": "Parvati Records Kykeon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563039029",
+        "appleArtistId": "300507737",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/tonal/1563039029",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Archaic"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:02.132Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/3c/1a/5c3c1ac1-691b-1e1e-4efc-4530663c94bc/mzaf_10616869909698000672.plus.aac.p.m4a",
+          "sha256": "d6c66ab0a1a1f68e3abf732b58a7e6144c22a95b3ef271887cd61276aefce060",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8e65ee5889fde9e872686f92ac0a9078b1092d8c21c76c63603b7f1c1918ca0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1725901149986764,
+          "checkedAt": "2026-12-18T03:22:02.132Z",
+          "recordingId": "apple_music:1563039030",
+          "artist": "Archaic",
+          "song": "Tonal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/3c/1a/5c3c1ac1-691b-1e1e-4efc-4530663c94bc/mzaf_10616869909698000672.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43578f711bc8f456491ac6f33f34c373504e3188f2cdf4fca169210caa62d57c"
+        },
+        "metadataSha256": "72b722164565e9c2fd4f8cbbfb6f49cd199f939bc3516269bd7c4b0188fe0c75",
+        "anchorRecordingId": "apple_music:1563039034",
+        "anchorArtistName": "Archaic",
+        "anchorTrackName": "Audio Phenomena"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Pantomiman",
+        "song": "Cookie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/c3/a7/8fc3a739-f4b0-eb54-05fa-911d5ee95f3b/mzaf_16173032432324660536.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/19/8c/cc198c8e-a0c5-71d9-0ccb-0ae430f59a3b/4250928381897_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-28",
+        "duration_sec": "461.888",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/yello-blast/1843325728?i=1843325977&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cookie/1843325728?i=1843325729&uo=4",
+        "recording_id": "apple_music:1843325729",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Pantomiman",
+        "song": "Cookie",
+        "recordingUrl": "https://music.apple.com/gb/album/cookie/1843325728?i=1843325729&uo=4",
+        "recordingId": "apple_music:1843325729",
+        "provider": "apple_music",
+        "appleTrackId": "1843325729",
+        "releaseTitle": "Amphe-Theater",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/c3/a7/8fc3a739-f4b0-eb54-05fa-911d5ee95f3b/mzaf_16173032432324660536.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/yello-blast/1843325728?i=1843325977&uo=4",
+        "evidenceLabel": "Amphe-Theater",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1843325728",
+        "appleArtistId": "374106071",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/cookie/1843325728",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pantomiman"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:05.567Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/c3/a7/8fc3a739-f4b0-eb54-05fa-911d5ee95f3b/mzaf_16173032432324660536.plus.aac.p.m4a",
+          "sha256": "a85c02464f6cdfd7e204fa55f355ed58f6903bcf16a39c18008ca92b3101bfc6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017982,
+            "pcmBytes": 5299268
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f424f57cab41020bf5d88c3588d4a5d2d30b94b34724c147c72e7fa6ceb6e71d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1885662743229255,
+          "checkedAt": "2026-12-18T03:22:05.567Z",
+          "recordingId": "apple_music:1843325729",
+          "artist": "Pantomiman",
+          "song": "Cookie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/c3/a7/8fc3a739-f4b0-eb54-05fa-911d5ee95f3b/mzaf_16173032432324660536.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b2a5c02cd56989de265ccd31e4b75ef625d5600d23d439b754b037026d18d83"
+        },
+        "metadataSha256": "9ddb6f1fac34424e83713c2a15eb3931fd1c82b0a373b57890ce49accd77f0f6",
+        "anchorRecordingId": "apple_music:1843325977",
+        "anchorArtistName": "Pantomiman",
+        "anchorTrackName": "Yello Blast"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Derango",
+        "song": "Deranged",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/0d/5a/210d5a01-a64a-e2e0-f058-560063b49e44/mzaf_17786285862576109036.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/21/9d/cf/219dcf16-c38b-43ee-6104-36b2a1c747d1/cover.jpg/600x600bb.jpg",
+        "release_date": "2005-10-01",
+        "duration_sec": "520.373",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-poisonous-square/665641671?i=665641681&uo=4",
+        "source_url": "https://music.apple.com/us/album/deranged/665641671?i=665641675&uo=4",
+        "recording_id": "apple_music:665641675",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Derango",
+        "song": "Deranged",
+        "recordingUrl": "https://music.apple.com/us/album/deranged/665641671?i=665641675&uo=4",
+        "recordingId": "apple_music:665641675",
+        "provider": "apple_music",
+        "appleTrackId": "665641675",
+        "releaseTitle": "Tumult",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/0d/5a/210d5a01-a64a-e2e0-f058-560063b49e44/mzaf_17786285862576109036.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-poisonous-square/665641671?i=665641681&uo=4",
+        "evidenceLabel": "Tumult",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "665641671",
+        "appleArtistId": "205871699",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/deranged/665641671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Derango"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:02.184Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/0d/5a/210d5a01-a64a-e2e0-f058-560063b49e44/mzaf_17786285862576109036.plus.aac.p.m4a",
+          "sha256": "f2421a212dac9c91d6ca6999e1a153a092a90b397cd1f1032402fe113d72bcb2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51878ca7d6f574bb9e6fab7026187f17bfe4d8620b9c130b4bef9b0269293799",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1362476433349675,
+          "checkedAt": "2026-12-18T03:20:02.184Z",
+          "recordingId": "apple_music:665641675",
+          "artist": "Derango",
+          "song": "Deranged",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/0d/5a/210d5a01-a64a-e2e0-f058-560063b49e44/mzaf_17786285862576109036.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e82211ecdd3040f7810b9ca65a5bffe92774faddfeb6a724f067388ded2ceb1"
+        },
+        "metadataSha256": "8dbd6c30e2e8b0260d635b42032392aeecd735c9e1a831d268ac5281ed0fd307",
+        "anchorRecordingId": "apple_music:665641681",
+        "anchorArtistName": "Derango",
+        "anchorTrackName": "The poisonous square"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Derango",
+        "song": "Confusion Is Next",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/0a/78/4d0a780e-9b56-b826-7e8a-a9102febf27e/mzaf_18348805071492155421.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/21/9d/cf/219dcf16-c38b-43ee-6104-36b2a1c747d1/cover.jpg/600x600bb.jpg",
+        "release_date": "2005-10-01",
+        "duration_sec": "470.64",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-poisonous-square/665641671?i=665641681&uo=4",
+        "source_url": "https://music.apple.com/us/album/confusion-is-next/665641671?i=665641676&uo=4",
+        "recording_id": "apple_music:665641676",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Derango",
+        "song": "Confusion Is Next",
+        "recordingUrl": "https://music.apple.com/us/album/confusion-is-next/665641671?i=665641676&uo=4",
+        "recordingId": "apple_music:665641676",
+        "provider": "apple_music",
+        "appleTrackId": "665641676",
+        "releaseTitle": "Tumult",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/0a/78/4d0a780e-9b56-b826-7e8a-a9102febf27e/mzaf_18348805071492155421.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-poisonous-square/665641671?i=665641681&uo=4",
+        "evidenceLabel": "Tumult",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "665641671",
+        "appleArtistId": "205871699",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/confusion-is-next/665641671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Derango"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:59.537Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/0a/78/4d0a780e-9b56-b826-7e8a-a9102febf27e/mzaf_18348805071492155421.plus.aac.p.m4a",
+          "sha256": "8ae500fc00046ae44affbad87f49eada370670fa940bbd08e59a15ea50441f9a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51878ca7d6f574bb9e6fab7026187f17bfe4d8620b9c130b4bef9b0269293799",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136985774665731,
+          "checkedAt": "2026-12-18T03:19:59.537Z",
+          "recordingId": "apple_music:665641676",
+          "artist": "Derango",
+          "song": "Confusion Is Next",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/0a/78/4d0a780e-9b56-b826-7e8a-a9102febf27e/mzaf_18348805071492155421.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12158e9351284a1ccfb2bdd559a6809ac361cc3c34fbc53fa069c48e08e30992"
+        },
+        "metadataSha256": "8dbd6c30e2e8b0260d635b42032392aeecd735c9e1a831d268ac5281ed0fd307",
+        "anchorRecordingId": "apple_music:665641681",
+        "anchorArtistName": "Derango",
+        "anchorTrackName": "The poisonous square"
+      }
+    },
+    {
+      "row": {
+        "style": "forest_psy",
+        "artist": "Hutti Heita",
+        "song": "Travel Scrabble",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/45/88/1d45881f-a999-860c-756d-289e28ab863b/mzaf_1014226330802925379.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/13/bb/41/13bb4173-717a-2c0d-afc8-5568a6fb74fd/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-01-27",
+        "duration_sec": "489.987",
+        "artist_genre": "forest psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bom-bim-bam/954877464?i=954877466&uo=4",
+        "source_url": "https://music.apple.com/us/album/travel-scrabble/954877464?i=954877465&uo=4",
+        "recording_id": "apple_music:954877465",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "forest_psy",
+        "artist": "Hutti Heita",
+        "song": "Travel Scrabble",
+        "recordingUrl": "https://music.apple.com/us/album/travel-scrabble/954877464?i=954877465&uo=4",
+        "recordingId": "apple_music:954877465",
+        "provider": "apple_music",
+        "appleTrackId": "954877465",
+        "releaseTitle": "Hutti Heita",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/45/88/1d45881f-a999-860c-756d-289e28ab863b/mzaf_1014226330802925379.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bom-bim-bam/954877464?i=954877466&uo=4",
+        "evidenceLabel": "Hutti Heita",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "954877464",
+        "appleArtistId": "288032948",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/travel-scrabble/954877464",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hutti Heita"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:51.466Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/45/88/1d45881f-a999-860c-756d-289e28ab863b/mzaf_1014226330802925379.plus.aac.p.m4a",
+          "sha256": "c76b5a8628238ad4ed613392b5b24cbcead4538891f70d6e45aa5cea776e5faf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30e0a7c5f5dbee0876061af47a1de927a3f0241df4cc907239d8e74e28e007a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1739169323344405,
+          "checkedAt": "2026-12-18T03:19:51.466Z",
+          "recordingId": "apple_music:954877465",
+          "artist": "Hutti Heita",
+          "song": "Travel Scrabble",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/45/88/1d45881f-a999-860c-756d-289e28ab863b/mzaf_1014226330802925379.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f28294efeb66355860ab82c9c8e48357c6a11828c1676dace459383f77b4639b"
+        },
+        "metadataSha256": "0ca737bcb45e12cb7e221572431268977a7d1ae4e4b45bafdf6c7c89c4118290",
+        "anchorRecordingId": "apple_music:954877466",
+        "anchorArtistName": "Hutti Heita",
+        "anchorTrackName": "Bom Bim Bam"
       }
     }
   ],

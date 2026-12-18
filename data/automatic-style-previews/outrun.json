@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "outrun",
-  "checkedAt": "2026-12-17T20:06:38.077Z",
+  "checkedAt": "2026-12-18T03:31:04.202Z",
   "records": [
     {
       "row": {
@@ -1327,6 +1327,558 @@
           "extraPlayCalls": 0,
           "receiptSha256": "876e707ee51aaf86e12fdd50ab6045a97db74aedfcfd798a1700210d7a1f35e4"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Clutch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/3c/20/8d3c20ce-55a0-06d1-c5fb-a4d8bcef2741/mzaf_15187903962705275916.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/0d/ef/e90def6c-8ac9-f1d0-9ae6-0a19827663ea/887158040009.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "261.12",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "source_url": "https://music.apple.com/gb/album/clutch/1278142384?i=1278142386&uo=4",
+        "recording_id": "apple_music:1278142386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "Clutch",
+        "recordingUrl": "https://music.apple.com/gb/album/clutch/1278142384?i=1278142386&uo=4",
+        "recordingId": "apple_music:1278142386",
+        "provider": "apple_music",
+        "appleTrackId": "1278142386",
+        "releaseTitle": "Turbulence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/3c/20/8d3c20ce-55a0-06d1-c5fb-a4d8bcef2741/mzaf_15187903962705275916.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "evidenceLabel": "Turbulence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278142384",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/clutch/1278142384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:47.651Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/3c/20/8d3c20ce-55a0-06d1-c5fb-a4d8bcef2741/mzaf_15187903962705275916.plus.aac.p.m4a",
+          "sha256": "86e52d29d9488eb0acc9666a97fe3f1a1619764095a13dc06955e073975f71bd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe275b8157a9461efc09857bafd860c1445e76a60d033c42de5840ef74a5a241",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1975509469968104,
+          "checkedAt": "2026-12-18T03:19:47.651Z",
+          "recordingId": "apple_music:1278142386",
+          "artist": "Miami Nights 1984",
+          "song": "Clutch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/3c/20/8d3c20ce-55a0-06d1-c5fb-a4d8bcef2741/mzaf_15187903962705275916.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "51782c625917adb4f8a99643254a5e46e255b765221e49ceba622248227c1624"
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1278142387",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Ocean Drive"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "The Getaway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/8d/78/ba8d78b2-0418-1459-ead2-a9f5e97f3225/mzaf_2551996263682521860.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/0d/ef/e90def6c-8ac9-f1d0-9ae6-0a19827663ea/887158040009.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "236.0",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-getaway/1278142384?i=1278142388&uo=4",
+        "recording_id": "apple_music:1278142388",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Nights 1984",
+        "song": "The Getaway",
+        "recordingUrl": "https://music.apple.com/gb/album/the-getaway/1278142384?i=1278142388&uo=4",
+        "recordingId": "apple_music:1278142388",
+        "provider": "apple_music",
+        "appleTrackId": "1278142388",
+        "releaseTitle": "Turbulence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/8d/78/ba8d78b2-0418-1459-ead2-a9f5e97f3225/mzaf_2551996263682521860.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ocean-drive/1278142384?i=1278142387&uo=4",
+        "evidenceLabel": "Turbulence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278142384",
+        "appleArtistId": "382861266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-getaway/1278142384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Nights 1984"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:47.467Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/8d/78/ba8d78b2-0418-1459-ead2-a9f5e97f3225/mzaf_2551996263682521860.plus.aac.p.m4a",
+          "sha256": "a4bea661c9b6976be3e95323a53677066f5338e174d5e103a2061eac85e1f2dd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe275b8157a9461efc09857bafd860c1445e76a60d033c42de5840ef74a5a241",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1825093553343855,
+          "checkedAt": "2026-12-18T03:19:47.467Z",
+          "recordingId": "apple_music:1278142388",
+          "artist": "Miami Nights 1984",
+          "song": "The Getaway",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/8d/78/ba8d78b2-0418-1459-ead2-a9f5e97f3225/mzaf_2551996263682521860.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae31ec0b4753e1413eb97541b3773b9f65cc5a3173360f93447512e9ed9e54c6"
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:1278142387",
+        "anchorArtistName": "Miami Nights 1984",
+        "anchorTrackName": "Ocean Drive"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Masked",
+        "song": "The Sun Doesn't Rise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/46/53/b446534a-e477-bf24-03d1-38bc312bc50c/mzaf_15651180284119099715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-08-01",
+        "duration_sec": "336.038",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neo-city-night/1504543880?i=1504543887&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-sun-doesnt-rise/1504543880?i=1504543892&uo=4",
+        "recording_id": "apple_music:1504543892",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Masked",
+        "song": "The Sun Doesn't Rise",
+        "recordingUrl": "https://music.apple.com/us/album/the-sun-doesnt-rise/1504543880?i=1504543892&uo=4",
+        "recordingId": "apple_music:1504543892",
+        "provider": "apple_music",
+        "appleTrackId": "1504543892",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/46/53/b446534a-e477-bf24-03d1-38bc312bc50c/mzaf_15651180284119099715.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neo-city-night/1504543880?i=1504543887&uo=4",
+        "evidenceLabel": "Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "577675243",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/the-sun-doesnt-rise/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Masked"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:32.837Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/46/53/b446534a-e477-bf24-03d1-38bc312bc50c/mzaf_15651180284119099715.plus.aac.p.m4a",
+          "sha256": "cdee961c84024f55a472306e20ff2e8a2c06066d6ff89d129e178114c699e775",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c5a98c8de17d7ad32f7df5c3f09cb80101fd7e62d9fc955838b49cc05e3db74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1386462800000077,
+          "checkedAt": "2026-12-18T03:28:32.837Z",
+          "recordingId": "apple_music:1504543892",
+          "artist": "Masked",
+          "song": "The Sun Doesn't Rise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/46/53/b446534a-e477-bf24-03d1-38bc312bc50c/mzaf_15651180284119099715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d775fa4db6b4ca91af908739e96a55ace8590c27091313edafdb9dfad6cf7f7"
+        },
+        "metadataSha256": "da74965a5cf77774ccf05763d13d406fd266cf4f56eff417676f11bb67c585a3",
+        "anchorRecordingId": "apple_music:1504543887",
+        "anchorArtistName": "Masked",
+        "anchorTrackName": "Neo City Night"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "The Affirmation",
+        "song": "Future Tides",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ed/6f/cf/ed6fcfd0-826b-167a-b447-99942f92f575/mzaf_5439755601886926928.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-24",
+        "duration_sec": "337.232",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/time/1504543880?i=1504543890&uo=4",
+        "source_url": "https://music.apple.com/us/album/future-tides/1504543880?i=1504543893&uo=4",
+        "recording_id": "apple_music:1504543893",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "The Affirmation",
+        "song": "Future Tides",
+        "recordingUrl": "https://music.apple.com/us/album/future-tides/1504543880?i=1504543893&uo=4",
+        "recordingId": "apple_music:1504543893",
+        "provider": "apple_music",
+        "appleTrackId": "1504543893",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ed/6f/cf/ed6fcfd0-826b-167a-b447-99942f92f575/mzaf_5439755601886926928.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/time/1504543880?i=1504543890&uo=4",
+        "evidenceLabel": "Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "1239507518",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/future-tides/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Affirmation"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:36.511Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ed/6f/cf/ed6fcfd0-826b-167a-b447-99942f92f575/mzaf_5439755601886926928.plus.aac.p.m4a",
+          "sha256": "8091ab1161fcbb8d0c6e393266a35717f17a7dab6c67e0747756278ad06b59ca",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c5a98c8de17d7ad32f7df5c3f09cb80101fd7e62d9fc955838b49cc05e3db74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1436247930076666,
+          "checkedAt": "2026-12-18T03:28:36.511Z",
+          "recordingId": "apple_music:1504543893",
+          "artist": "The Affirmation",
+          "song": "Future Tides",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ed/6f/cf/ed6fcfd0-826b-167a-b447-99942f92f575/mzaf_5439755601886926928.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc4cd32a8a3fcc71a10c57496346fe834fc844a9f44e0d9d28234b82b1f3b3c5"
+        },
+        "metadataSha256": "da74965a5cf77774ccf05763d13d406fd266cf4f56eff417676f11bb67c585a3",
+        "anchorRecordingId": "apple_music:1504543890",
+        "anchorArtistName": "The Affirmation",
+        "anchorTrackName": "Time"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Breaking Waves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c4/81/43c48133-0ca9-cc21-9a38-031da4e281f2/mzaf_8671898046958006804.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/89/72/bc/8972bc72-08f7-09e7-b4fa-bbe18666f618/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-12-17",
+        "duration_sec": "258.274",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/remember-when/784962387?i=784962455&uo=4",
+        "source_url": "https://music.apple.com/gb/album/breaking-waves/784962387?i=784962453&uo=4",
+        "recording_id": "apple_music:784962453",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Breaking Waves",
+        "recordingUrl": "https://music.apple.com/gb/album/breaking-waves/784962387?i=784962453&uo=4",
+        "recordingId": "apple_music:784962453",
+        "provider": "apple_music",
+        "appleTrackId": "784962453",
+        "releaseTitle": "This is Now - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c4/81/43c48133-0ca9-cc21-9a38-031da4e281f2/mzaf_8671898046958006804.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/remember-when/784962387?i=784962455&uo=4",
+        "evidenceLabel": "This is Now - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "784962387",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/breaking-waves/784962387",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:04.155Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c4/81/43c48133-0ca9-cc21-9a38-031da4e281f2/mzaf_8671898046958006804.plus.aac.p.m4a",
+          "sha256": "cd3f2b5b136572d4fcf5139ed77dad0e70412f49b9d030c46083e8232a4014b8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a743775260b046281a1e2b6cd48af4f5029ea46534a73ad625ab3261c5563909",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1817653183305548,
+          "checkedAt": "2026-12-18T03:31:04.155Z",
+          "recordingId": "apple_music:784962453",
+          "artist": "mitch murder",
+          "song": "Breaking Waves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c4/81/43c48133-0ca9-cc21-9a38-031da4e281f2/mzaf_8671898046958006804.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a62ef9e6852ce4359ae217ede9751167f715b4776c363c29615c0e4591b6384"
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:784962455",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Remember When"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Saturdays",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/c2/9a/a9c29ac2-0acc-52a1-8590-a9f5955a965c/mzaf_16103354930237377802.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/1a/8b/0c1a8b69-e34d-b541-071b-504308e384fc/278.jpg/600x600bb.jpg",
+        "release_date": "2014-07-29",
+        "duration_sec": "240.108",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/interceptor/885134793?i=885134881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/saturdays/885134793?i=885134877&uo=4",
+        "recording_id": "apple_music:885134877",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "mitch murder",
+        "song": "Saturdays",
+        "recordingUrl": "https://music.apple.com/gb/album/saturdays/885134793?i=885134877&uo=4",
+        "recordingId": "apple_music:885134877",
+        "provider": "apple_music",
+        "appleTrackId": "885134877",
+        "releaseTitle": "Interceptor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/c2/9a/a9c29ac2-0acc-52a1-8590-a9f5955a965c/mzaf_16103354930237377802.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/interceptor/885134793?i=885134881&uo=4",
+        "evidenceLabel": "Interceptor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "885134793",
+        "appleArtistId": "341216581",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/saturdays/885134793",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mitch murder"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:04.202Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/c2/9a/a9c29ac2-0acc-52a1-8590-a9f5955a965c/mzaf_16103354930237377802.plus.aac.p.m4a",
+          "sha256": "c0f825ec5f0421b0950f6e3eb6c2d32b0574991d50bddc069be4a55b4920cbea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.00644,
+            "pcmBytes": 5297232
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d15aa3d0dee28654f622ffa10792fb7810a6796962aae36cc4b4eed5a347edc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1434448566632835,
+          "checkedAt": "2026-12-18T03:31:04.202Z",
+          "recordingId": "apple_music:885134877",
+          "artist": "mitch murder",
+          "song": "Saturdays",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/c2/9a/a9c29ac2-0acc-52a1-8590-a9f5955a965c/mzaf_16103354930237377802.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6b5ac3787cb9ea3d8d6fc05738a1fb6c6a9c37040cd0c19842eaa0c67e3c4db"
+        },
+        "metadataSha256": "25b556883766085c6225eac06bedebbb999df4fc4036c31f14aa4169f7acb6e8",
+        "anchorRecordingId": "apple_music:885134881",
+        "anchorArtistName": "mitch murder",
+        "anchorTrackName": "Interceptor"
       }
     }
   ],

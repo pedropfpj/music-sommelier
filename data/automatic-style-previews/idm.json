@@ -1373,6 +1373,650 @@
           "receiptSha256": "847f5a7023b96707fd69fe772b61fe8b3079ef986ce57d2e7b491b299d189877"
         }
       }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Kettel",
+        "song": "Shimamoto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/5a/eb/095aeb41-0a73-a209-d806-19d235c9262c/mzaf_1931151971896498071.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a6/e4/b3/a6e4b396-88c5-dbeb-6cdf-2a6e1a02627c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2008-04-15",
+        "duration_sec": "244.04",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/twinkle-twinkle/1457504000?i=1457504342&uo=4",
+        "source_url": "https://music.apple.com/us/album/shimamoto/1457504000?i=1457504336&uo=4",
+        "recording_id": "apple_music:1457504336",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Kettel",
+        "song": "Shimamoto",
+        "recordingUrl": "https://music.apple.com/us/album/shimamoto/1457504000?i=1457504336&uo=4",
+        "recordingId": "apple_music:1457504336",
+        "provider": "apple_music",
+        "appleTrackId": "1457504336",
+        "releaseTitle": "Myam James, Pt. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/5a/eb/095aeb41-0a73-a209-d806-19d235c9262c/mzaf_1931151971896498071.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/twinkle-twinkle/1457504000?i=1457504342&uo=4",
+        "evidenceLabel": "Myam James, Pt. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1457504000",
+        "appleArtistId": "73658572",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/shimamoto/1457504000",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kettel"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:39.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/5a/eb/095aeb41-0a73-a209-d806-19d235c9262c/mzaf_1931151971896498071.plus.aac.p.m4a",
+          "sha256": "0b6e7c9181fca00592fcb919aeb72d0dab26d77e8af2fda434107ec74559d37c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74bbfb9de796287478801dd36fbe0f1bff898c8aaa596291c105450499e28a3b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13572700399175,
+          "checkedAt": "2026-12-18T03:19:39.564Z",
+          "recordingId": "apple_music:1457504336",
+          "artist": "Kettel",
+          "song": "Shimamoto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/5a/eb/095aeb41-0a73-a209-d806-19d235c9262c/mzaf_1931151971896498071.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce625db955d837c27f391e207063e28ce90d7988ae27196ff06a538629caa938"
+        },
+        "metadataSha256": "abca8699742b1ff3f5535022d41db788f7d463fdb1c7eb0378741028c1b3972e",
+        "anchorRecordingId": "apple_music:1457504342",
+        "anchorArtistName": "Kettel",
+        "anchorTrackName": "Twinkle Twinkle"
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Kettel",
+        "song": "Church",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/ea/c6/dfeac676-4737-715b-fa1b-bb2fe1cbba37/mzaf_2970795524430377451.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a6/e4/b3/a6e4b396-88c5-dbeb-6cdf-2a6e1a02627c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2008-04-15",
+        "duration_sec": "232.147",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/twinkle-twinkle/1457504000?i=1457504342&uo=4",
+        "source_url": "https://music.apple.com/us/album/church/1457504000?i=1457504337&uo=4",
+        "recording_id": "apple_music:1457504337",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Kettel",
+        "song": "Church",
+        "recordingUrl": "https://music.apple.com/us/album/church/1457504000?i=1457504337&uo=4",
+        "recordingId": "apple_music:1457504337",
+        "provider": "apple_music",
+        "appleTrackId": "1457504337",
+        "releaseTitle": "Myam James, Pt. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/ea/c6/dfeac676-4737-715b-fa1b-bb2fe1cbba37/mzaf_2970795524430377451.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/twinkle-twinkle/1457504000?i=1457504342&uo=4",
+        "evidenceLabel": "Myam James, Pt. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1457504000",
+        "appleArtistId": "73658572",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/church/1457504000",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kettel"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:39.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/ea/c6/dfeac676-4737-715b-fa1b-bb2fe1cbba37/mzaf_2970795524430377451.plus.aac.p.m4a",
+          "sha256": "53f84c62c1a8e5216b14e7d97637f7461976604494b06f71b2c48eb98b0ae8eb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74bbfb9de796287478801dd36fbe0f1bff898c8aaa596291c105450499e28a3b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1744762773386723,
+          "checkedAt": "2026-12-18T03:19:39.517Z",
+          "recordingId": "apple_music:1457504337",
+          "artist": "Kettel",
+          "song": "Church",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/ea/c6/dfeac676-4737-715b-fa1b-bb2fe1cbba37/mzaf_2970795524430377451.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de5fcb4c7fe6f9d5fce121666e374cc2bdc7ebc66f5096d2de6b0f04febbecba"
+        },
+        "metadataSha256": "abca8699742b1ff3f5535022d41db788f7d463fdb1c7eb0378741028c1b3972e",
+        "anchorRecordingId": "apple_music:1457504342",
+        "anchorArtistName": "Kettel",
+        "anchorTrackName": "Twinkle Twinkle"
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Monolake",
+        "song": "Abundance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/0c/fb/880cfb06-3cc7-2b2f-8646-fa5c268d9716/mzaf_13086760106150903869.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/51/e6/8a/51e68a74-8f96-c95f-0b2a-6b8ba15874c4/dj.fesegefq.jpg/600x600bb.jpg",
+        "release_date": "1999-02-10",
+        "duration_sec": "623.907",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tangent-i/15946338?i=15946318&uo=4",
+        "source_url": "https://music.apple.com/gb/album/abundance/15946338?i=15946303&uo=4",
+        "recording_id": "apple_music:15946303",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Monolake",
+        "song": "Abundance",
+        "recordingUrl": "https://music.apple.com/gb/album/abundance/15946338?i=15946303&uo=4",
+        "recordingId": "apple_music:15946303",
+        "provider": "apple_music",
+        "appleTrackId": "15946303",
+        "releaseTitle": "Interstate",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/0c/fb/880cfb06-3cc7-2b2f-8646-fa5c268d9716/mzaf_13086760106150903869.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tangent-i/15946338?i=15946318&uo=4",
+        "evidenceLabel": "Interstate",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "15946338",
+        "appleArtistId": "13765460",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/abundance/15946338",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Monolake"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:26.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/0c/fb/880cfb06-3cc7-2b2f-8646-fa5c268d9716/mzaf_13086760106150903869.plus.aac.p.m4a",
+          "sha256": "2edba8f11088e8dffc8d8d8b40e17c0e65d38d0a88812871cdd914c67ee76750",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b31c37ba905a10fc30e791d29c1bd939506408e4e0b23088ee398f698a87ba90",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186865948991281,
+          "checkedAt": "2026-12-18T03:31:26.112Z",
+          "recordingId": "apple_music:15946303",
+          "artist": "Monolake",
+          "song": "Abundance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/0c/fb/880cfb06-3cc7-2b2f-8646-fa5c268d9716/mzaf_13086760106150903869.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3c10ca3bd624fd450642a01bf4c8f753fdd0d537926042ce360bc0f386cf6a7"
+        },
+        "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
+        "anchorRecordingId": "apple_music:15946318",
+        "anchorArtistName": "Monolake",
+        "anchorTrackName": "Tangent I"
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Monolake",
+        "song": "Gecko",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/5c/5e/e65c5e23-6004-b220-755f-da3636fc6b59/mzaf_10618670066919234280.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/51/e6/8a/51e68a74-8f96-c95f-0b2a-6b8ba15874c4/dj.fesegefq.jpg/600x600bb.jpg",
+        "release_date": "1999-02-10",
+        "duration_sec": "454.2",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tangent-i/15946338?i=15946318&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gecko/15946338?i=15946312&uo=4",
+        "recording_id": "apple_music:15946312",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Monolake",
+        "song": "Gecko",
+        "recordingUrl": "https://music.apple.com/gb/album/gecko/15946338?i=15946312&uo=4",
+        "recordingId": "apple_music:15946312",
+        "provider": "apple_music",
+        "appleTrackId": "15946312",
+        "releaseTitle": "Interstate",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/5c/5e/e65c5e23-6004-b220-755f-da3636fc6b59/mzaf_10618670066919234280.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tangent-i/15946338?i=15946318&uo=4",
+        "evidenceLabel": "Interstate",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "15946338",
+        "appleArtistId": "13765460",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/gecko/15946338",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Monolake"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:25.049Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/5c/5e/e65c5e23-6004-b220-755f-da3636fc6b59/mzaf_10618670066919234280.plus.aac.p.m4a",
+          "sha256": "105771440b7120b05382060efb398b4ed24420901ed16eb13628cc2fbaeaa0f7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b31c37ba905a10fc30e791d29c1bd939506408e4e0b23088ee398f698a87ba90",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1480818033366065,
+          "checkedAt": "2026-12-18T03:31:25.049Z",
+          "recordingId": "apple_music:15946312",
+          "artist": "Monolake",
+          "song": "Gecko",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/5c/5e/e65c5e23-6004-b220-755f-da3636fc6b59/mzaf_10618670066919234280.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b99b1c2969bb9a81dea92e5946d01f348b7eafb2979cd7a30fba89c902569ac"
+        },
+        "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
+        "anchorRecordingId": "apple_music:15946318",
+        "anchorArtistName": "Monolake",
+        "anchorTrackName": "Tangent I"
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "The Black Dog",
+        "song": "Barbola Work",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/50/45/825045d8-a3d3-d9dc-4b2a-964f25838bb5/mzaf_14871027835921097714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/42/49/a642491a-565d-5bca-cf37-1fd6cfa9f0dc/0801061303730.png/600x600bb.jpg",
+        "release_date": "1995-01-16",
+        "duration_sec": "402.652",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/raxmus/261144643?i=261144645&uo=4",
+        "source_url": "https://music.apple.com/gb/album/barbola-work/261144643?i=261144740&uo=4",
+        "recording_id": "apple_music:261144740",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "The Black Dog",
+        "song": "Barbola Work",
+        "recordingUrl": "https://music.apple.com/gb/album/barbola-work/261144643?i=261144740&uo=4",
+        "recordingId": "apple_music:261144740",
+        "provider": "apple_music",
+        "appleTrackId": "261144740",
+        "releaseTitle": "Spanners",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/50/45/825045d8-a3d3-d9dc-4b2a-964f25838bb5/mzaf_14871027835921097714.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/raxmus/261144643?i=261144645&uo=4",
+        "evidenceLabel": "Spanners",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "261144643",
+        "appleArtistId": "137162588",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/barbola-work/261144643",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Black Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:09.677Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/50/45/825045d8-a3d3-d9dc-4b2a-964f25838bb5/mzaf_14871027835921097714.plus.aac.p.m4a",
+          "sha256": "e7264b2acd56235180a86af90c8717ab1e2f79945c168393776cbb621e4645f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "956e68badab696a6eb5574b7b440c64a60d99e8e34202bf643a8e0eab3111142",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1459159903353986,
+          "checkedAt": "2026-12-18T03:30:09.677Z",
+          "recordingId": "apple_music:261144740",
+          "artist": "The Black Dog",
+          "song": "Barbola Work",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/50/45/825045d8-a3d3-d9dc-4b2a-964f25838bb5/mzaf_14871027835921097714.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "542e65675666e4d926a7c873020e6aa2bb63dda6d1bee33f8938f68830a5c6b6"
+        },
+        "metadataSha256": "cceec58d7eea5c11cebd1f2d33b6cec8e7789112f80d4bf847283237ac4da491",
+        "anchorRecordingId": "apple_music:261144645",
+        "anchorArtistName": "The Black Dog",
+        "anchorTrackName": "Raxmus"
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "The Black Dog",
+        "song": "Chase the Manhattan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/fb/9d/e7fb9d9c-f211-4211-1763-3211479e1ccf/mzaf_11685478566189513954.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/42/49/a642491a-565d-5bca-cf37-1fd6cfa9f0dc/0801061303730.png/600x600bb.jpg",
+        "release_date": "1995-01-16",
+        "duration_sec": "342.674",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/raxmus/261144643?i=261144645&uo=4",
+        "source_url": "https://music.apple.com/gb/album/chase-the-manhattan/261144643?i=261144912&uo=4",
+        "recording_id": "apple_music:261144912",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "The Black Dog",
+        "song": "Chase the Manhattan",
+        "recordingUrl": "https://music.apple.com/gb/album/chase-the-manhattan/261144643?i=261144912&uo=4",
+        "recordingId": "apple_music:261144912",
+        "provider": "apple_music",
+        "appleTrackId": "261144912",
+        "releaseTitle": "Spanners",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/fb/9d/e7fb9d9c-f211-4211-1763-3211479e1ccf/mzaf_11685478566189513954.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/raxmus/261144643?i=261144645&uo=4",
+        "evidenceLabel": "Spanners",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "261144643",
+        "appleArtistId": "137162588",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/chase-the-manhattan/261144643",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Black Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:09.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/fb/9d/e7fb9d9c-f211-4211-1763-3211479e1ccf/mzaf_11685478566189513954.plus.aac.p.m4a",
+          "sha256": "34cdb96459782e279f4ca52323c530bc84bd16987eac145cd2417d5153e08471",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "956e68badab696a6eb5574b7b440c64a60d99e8e34202bf643a8e0eab3111142",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1478433896688007,
+          "checkedAt": "2026-12-18T03:30:09.593Z",
+          "recordingId": "apple_music:261144912",
+          "artist": "The Black Dog",
+          "song": "Chase the Manhattan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/fb/9d/e7fb9d9c-f211-4211-1763-3211479e1ccf/mzaf_11685478566189513954.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66a1ed537571725bb145dbddf8d810bf1b993ac904238a2a00ba23b82f3df64e"
+        },
+        "metadataSha256": "cceec58d7eea5c11cebd1f2d33b6cec8e7789112f80d4bf847283237ac4da491",
+        "anchorRecordingId": "apple_music:261144645",
+        "anchorArtistName": "The Black Dog",
+        "anchorTrackName": "Raxmus"
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "µ-Ziq",
+        "song": "Hasty Boom Alert",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/ca/df/18cadfc6-a69c-f8a0-a6d6-d62eb50552ce/mzaf_15732481041223996741.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/3c/cb/523ccb57-c0e6-acc0-ee09-d7c6fb0a7b33/00724384430955.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "315.133",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brace-yourself-jason/724922213?i=724922931&uo=4",
+        "source_url": "https://music.apple.com/us/album/hasty-boom-alert/724922213?i=724922943&uo=4",
+        "recording_id": "apple_music:724922943",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "µ-Ziq",
+        "song": "Hasty Boom Alert",
+        "recordingUrl": "https://music.apple.com/us/album/hasty-boom-alert/724922213?i=724922943&uo=4",
+        "recordingId": "apple_music:724922943",
+        "provider": "apple_music",
+        "appleTrackId": "724922943",
+        "releaseTitle": "Lunatic Harness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/ca/df/18cadfc6-a69c-f8a0-a6d6-d62eb50552ce/mzaf_15732481041223996741.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brace-yourself-jason/724922213?i=724922931&uo=4",
+        "evidenceLabel": "Lunatic Harness",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724922213",
+        "appleArtistId": "64949011",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hasty-boom-alert/724922213",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "µ-Ziq"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:05.968Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/ca/df/18cadfc6-a69c-f8a0-a6d6-d62eb50552ce/mzaf_15732481041223996741.plus.aac.p.m4a",
+          "sha256": "1e5d49183c9ef46b73332fe396b80d7ba1df6e0305e4ffae422cf140d738d6d6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c467c60695341b06700a219430826dfc1b89cc9c0f52cced8369f68d187a59a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1073217403317117,
+          "checkedAt": "2026-12-18T03:30:05.968Z",
+          "recordingId": "apple_music:724922943",
+          "artist": "µ-Ziq",
+          "song": "Hasty Boom Alert",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/ca/df/18cadfc6-a69c-f8a0-a6d6-d62eb50552ce/mzaf_15732481041223996741.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4794036ea54ac7427f6aa5b22a5ac386534e4b5a50f4ed3a0f1ef2db4c5b2c45"
+        },
+        "metadataSha256": "a25109117ed80f0dc8fed222b87623685a014398d480b5b64356e96740528244",
+        "anchorRecordingId": "apple_music:724922931",
+        "anchorArtistName": "µ-Ziq",
+        "anchorTrackName": "Brace Yourself Jason"
+      }
     }
   ],
   "identityAliases": [],
@@ -1395,7 +2039,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-17T20:07:11.219Z",
+  "checkedAt": "2026-12-18T03:31:26.112Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:724922931",

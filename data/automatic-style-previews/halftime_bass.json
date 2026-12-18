@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "halftime_bass",
-  "checkedAt": "2026-12-10T20:07:08.052Z",
+  "checkedAt": "2026-12-18T03:28:32.692Z",
   "records": [
     {
       "row": {
@@ -1820,6 +1820,1386 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Tsuruda",
+        "song": "Spaced",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/80/ca/0380cadf-308f-edbe-e379-09d469fa56e3/mzaf_10052018030676267910.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/37/9a/8e/379a8e9e-3015-c5f9-bd90-47a773f31763/5057272043940.png/600x600bb.jpg",
+        "release_date": "2017-06-16",
+        "duration_sec": "173.2",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/peanut-butter/1247791588?i=1247791875&uo=4",
+        "source_url": "https://music.apple.com/gb/album/spaced/1247791588?i=1247791874&uo=4",
+        "recording_id": "apple_music:1247791874",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Tsuruda",
+        "song": "Spaced",
+        "recordingUrl": "https://music.apple.com/gb/album/spaced/1247791588?i=1247791874&uo=4",
+        "recordingId": "apple_music:1247791874",
+        "provider": "apple_music",
+        "appleTrackId": "1247791874",
+        "releaseTitle": "Move",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/80/ca/0380cadf-308f-edbe-e379-09d469fa56e3/mzaf_10052018030676267910.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/peanut-butter/1247791588?i=1247791875&uo=4",
+        "evidenceLabel": "Move",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1247791588",
+        "appleArtistId": "1055940036",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/spaced/1247791588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tsuruda"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:17.016Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/80/ca/0380cadf-308f-edbe-e379-09d469fa56e3/mzaf_10052018030676267910.plus.aac.p.m4a",
+          "sha256": "064072afc978269940194b36cc425a79acc27673289d2a88052ac9a5fe8490a9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a134a59d67320143e34afc6ab23f1c739f796380bd7691f4ee80d258d214dd61",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.104217860001768,
+          "checkedAt": "2026-12-18T03:28:17.016Z",
+          "recordingId": "apple_music:1247791874",
+          "artist": "Tsuruda",
+          "song": "Spaced",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/80/ca/0380cadf-308f-edbe-e379-09d469fa56e3/mzaf_10052018030676267910.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4ed94ceb11f7df637a312a4c1ca0af4a10fdb17b3c0c6c811d4b918caa8fb01"
+        },
+        "metadataSha256": "b5ae3915042ee6e6c68f568742c75e4a4ce075da391770c2e75d39c9b820e786",
+        "anchorRecordingId": "apple_music:1247791875",
+        "anchorArtistName": "Tsuruda",
+        "anchorTrackName": "Peanut Butter"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Tsuruda",
+        "song": "Brrrap!!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/a2/a5/48a2a53d-4397-0d41-7e68-d6352c24093f/mzaf_9683295783858549370.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/37/9a/8e/379a8e9e-3015-c5f9-bd90-47a773f31763/5057272043940.png/600x600bb.jpg",
+        "release_date": "2017-05-12",
+        "duration_sec": "218.733",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/peanut-butter/1247791588?i=1247791875&uo=4",
+        "source_url": "https://music.apple.com/gb/album/brrrap/1247791588?i=1247791876&uo=4",
+        "recording_id": "apple_music:1247791876",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Tsuruda",
+        "song": "Brrrap!!",
+        "recordingUrl": "https://music.apple.com/gb/album/brrrap/1247791588?i=1247791876&uo=4",
+        "recordingId": "apple_music:1247791876",
+        "provider": "apple_music",
+        "appleTrackId": "1247791876",
+        "releaseTitle": "Move",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/a2/a5/48a2a53d-4397-0d41-7e68-d6352c24093f/mzaf_9683295783858549370.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/peanut-butter/1247791588?i=1247791875&uo=4",
+        "evidenceLabel": "Move",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1247791588",
+        "appleArtistId": "1055940036",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/brrrap/1247791588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tsuruda"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:20.804Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/a2/a5/48a2a53d-4397-0d41-7e68-d6352c24093f/mzaf_9683295783858549370.plus.aac.p.m4a",
+          "sha256": "4906aede8e58e11815b37aaf61c64f9e118f0f1757e587d52230a9407b844b04",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a134a59d67320143e34afc6ab23f1c739f796380bd7691f4ee80d258d214dd61",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137666443327733,
+          "checkedAt": "2026-12-18T03:28:20.804Z",
+          "recordingId": "apple_music:1247791876",
+          "artist": "Tsuruda",
+          "song": "Brrrap!!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/a2/a5/48a2a53d-4397-0d41-7e68-d6352c24093f/mzaf_9683295783858549370.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "522844e6f77eecc483dbf910b243314f1dce336256718eaea00113ed9fdc8059"
+        },
+        "metadataSha256": "b5ae3915042ee6e6c68f568742c75e4a4ce075da391770c2e75d39c9b820e786",
+        "anchorRecordingId": "apple_music:1247791875",
+        "anchorArtistName": "Tsuruda",
+        "anchorTrackName": "Peanut Butter"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Chee",
+        "song": "Blood Thirsty",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/b5/2b/b3b52ba9-8f83-7069-085d-3b4cf457dc2f/mzaf_6598997844207854161.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c3/13/d8/c313d89a-83e4-d952-ba35-2e8b22da3ed6/20UMGIM25860.rgb.jpg/600x600bb.jpg",
+        "release_date": "2020-04-03",
+        "duration_sec": "183.121",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neck-crack-flashback/1506217233?i=1506217339&uo=4",
+        "source_url": "https://music.apple.com/gb/album/blood-thirsty/1506217233?i=1506217331&uo=4",
+        "recording_id": "apple_music:1506217331",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Chee",
+        "song": "Blood Thirsty",
+        "recordingUrl": "https://music.apple.com/gb/album/blood-thirsty/1506217233?i=1506217331&uo=4",
+        "recordingId": "apple_music:1506217331",
+        "provider": "apple_music",
+        "appleTrackId": "1506217331",
+        "releaseTitle": "Quarter Inch - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/b5/2b/b3b52ba9-8f83-7069-085d-3b4cf457dc2f/mzaf_6598997844207854161.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neck-crack-flashback/1506217233?i=1506217339&uo=4",
+        "evidenceLabel": "Quarter Inch - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506217233",
+        "appleArtistId": "1415062798",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/blood-thirsty/1506217233",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chee"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:15.592Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/b5/2b/b3b52ba9-8f83-7069-085d-3b4cf457dc2f/mzaf_6598997844207854161.plus.aac.p.m4a",
+          "sha256": "b839e265abc87030a08171c828f4cb549b193a20e7d10bf0f9d69720e17b6526",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9e0763d4dfbaa52c3edbf46481229c270cf262c03e3c02f933a37062d1625b1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1306210686682725,
+          "checkedAt": "2026-12-18T03:28:15.592Z",
+          "recordingId": "apple_music:1506217331",
+          "artist": "Chee",
+          "song": "Blood Thirsty",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/b5/2b/b3b52ba9-8f83-7069-085d-3b4cf457dc2f/mzaf_6598997844207854161.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd9ea25ef45d4d1cb241d0a5f1f70f9ff1cdfb0e640b9056a15acf60bc8ae046"
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1506217339",
+        "anchorArtistName": "Chee",
+        "anchorTrackName": "Neck Crack Flashback"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Chee",
+        "song": "Beaver Fever",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/ab/60/90ab6033-75c0-abfe-62b1-f1a713cbde42/mzaf_5628269613273368534.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c3/13/d8/c313d89a-83e4-d952-ba35-2e8b22da3ed6/20UMGIM25860.rgb.jpg/600x600bb.jpg",
+        "release_date": "2020-04-17",
+        "duration_sec": "222.857",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neck-crack-flashback/1506217233?i=1506217339&uo=4",
+        "source_url": "https://music.apple.com/gb/album/beaver-fever/1506217233?i=1506217514&uo=4",
+        "recording_id": "apple_music:1506217514",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Chee",
+        "song": "Beaver Fever",
+        "recordingUrl": "https://music.apple.com/gb/album/beaver-fever/1506217233?i=1506217514&uo=4",
+        "recordingId": "apple_music:1506217514",
+        "provider": "apple_music",
+        "appleTrackId": "1506217514",
+        "releaseTitle": "Quarter Inch - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/ab/60/90ab6033-75c0-abfe-62b1-f1a713cbde42/mzaf_5628269613273368534.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neck-crack-flashback/1506217233?i=1506217339&uo=4",
+        "evidenceLabel": "Quarter Inch - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506217233",
+        "appleArtistId": "1415062798",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/beaver-fever/1506217233",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chee"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:32.074Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/ab/60/90ab6033-75c0-abfe-62b1-f1a713cbde42/mzaf_5628269613273368534.plus.aac.p.m4a",
+          "sha256": "67d3b5128809734634116518ae252a726d5167f54cd67ecd5be06554c0c372c5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9e0763d4dfbaa52c3edbf46481229c270cf262c03e3c02f933a37062d1625b1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1403742580096914,
+          "checkedAt": "2026-12-18T03:28:32.074Z",
+          "recordingId": "apple_music:1506217514",
+          "artist": "Chee",
+          "song": "Beaver Fever",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/ab/60/90ab6033-75c0-abfe-62b1-f1a713cbde42/mzaf_5628269613273368534.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa6a8d99d0b926a29c0f35cc1821e64cc8171a0a1f835757a37025ccd5609841"
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1506217339",
+        "anchorArtistName": "Chee",
+        "anchorTrackName": "Neck Crack Flashback"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Ivy Lab",
+        "song": "Celeste",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/2c/62/202c62b4-86d0-cc7c-c1fd-bf6f43ab7e92/mzaf_12865077021097146942.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/60/e2/9760e26f-bcdf-dcb7-7629-5d02109c0c93/669158570560.jpg/600x600bb.jpg",
+        "release_date": "2022-10-14",
+        "duration_sec": "184.213",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dogma-infinite-falling-ground/1743472914?i=1743473209&uo=4",
+        "source_url": "https://music.apple.com/us/album/celeste/1743472914?i=1743472927&uo=4",
+        "recording_id": "apple_music:1743472927",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Ivy Lab",
+        "song": "Celeste",
+        "recordingUrl": "https://music.apple.com/us/album/celeste/1743472914?i=1743472927&uo=4",
+        "recordingId": "apple_music:1743472927",
+        "provider": "apple_music",
+        "appleTrackId": "1743472927",
+        "releaseTitle": "Infinite Falling Ground",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/2c/62/202c62b4-86d0-cc7c-c1fd-bf6f43ab7e92/mzaf_12865077021097146942.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dogma-infinite-falling-ground/1743472914?i=1743473209&uo=4",
+        "evidenceLabel": "Infinite Falling Ground",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1743472914",
+        "appleArtistId": "592742957",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/celeste/1743472914",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ivy Lab"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:29.501Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/2c/62/202c62b4-86d0-cc7c-c1fd-bf6f43ab7e92/mzaf_12865077021097146942.plus.aac.p.m4a",
+          "sha256": "1a8e68929e5838c89d4b3dc5bffb0ae82c1de776fd0f29f19f3139f283de38ed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "668e2214f50197b75daf9426da4d2a8165440a80df53e39ec2fd477524e99e5d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1090759049937553,
+          "checkedAt": "2026-12-18T03:19:29.501Z",
+          "recordingId": "apple_music:1743472927",
+          "artist": "Ivy Lab",
+          "song": "Celeste",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/2c/62/202c62b4-86d0-cc7c-c1fd-bf6f43ab7e92/mzaf_12865077021097146942.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "deb2e2b579bcce649192565cb4cfa99f91f9b4075dcd6497e7ba172a04c7e465"
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:1743473209",
+        "anchorArtistName": "Ivy Lab",
+        "anchorTrackName": "Dogma (Infinite Falling Ground)"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Ivy Lab",
+        "song": "Everythingmustchange",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/ea/f9/9feaf9b0-1434-4ce6-d8fc-ec8338f65fa8/mzaf_16939545002088193914.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/60/e2/9760e26f-bcdf-dcb7-7629-5d02109c0c93/669158570560.jpg/600x600bb.jpg",
+        "release_date": "2021-07-23",
+        "duration_sec": "216.011",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dogma-infinite-falling-ground/1743472914?i=1743473209&uo=4",
+        "source_url": "https://music.apple.com/us/album/everythingmustchange/1743472914?i=1743473228&uo=4",
+        "recording_id": "apple_music:1743473228",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Ivy Lab",
+        "song": "Everythingmustchange",
+        "recordingUrl": "https://music.apple.com/us/album/everythingmustchange/1743472914?i=1743473228&uo=4",
+        "recordingId": "apple_music:1743473228",
+        "provider": "apple_music",
+        "appleTrackId": "1743473228",
+        "releaseTitle": "Infinite Falling Ground",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/ea/f9/9feaf9b0-1434-4ce6-d8fc-ec8338f65fa8/mzaf_16939545002088193914.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dogma-infinite-falling-ground/1743472914?i=1743473209&uo=4",
+        "evidenceLabel": "Infinite Falling Ground",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1743472914",
+        "appleArtistId": "592742957",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/everythingmustchange/1743472914",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ivy Lab"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:29.503Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/ea/f9/9feaf9b0-1434-4ce6-d8fc-ec8338f65fa8/mzaf_16939545002088193914.plus.aac.p.m4a",
+          "sha256": "c603e9cc0d31080e0042a374e87119150cd467b9ef1154347d3ad164a1c4ead3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "668e2214f50197b75daf9426da4d2a8165440a80df53e39ec2fd477524e99e5d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1435203260060853,
+          "checkedAt": "2026-12-18T03:19:29.503Z",
+          "recordingId": "apple_music:1743473228",
+          "artist": "Ivy Lab",
+          "song": "Everythingmustchange",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/ea/f9/9feaf9b0-1434-4ce6-d8fc-ec8338f65fa8/mzaf_16939545002088193914.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0eb7ae6a7ac84dc76a5764473808e7702b1a4ea052fca4fbd2f2f6e2b26715d5"
+        },
+        "metadataSha256": "5abf4d5e9c337e4573a1387164699aae8f98ac010efb64e77c37900735b2e142",
+        "anchorRecordingId": "apple_music:1743473209",
+        "anchorArtistName": "Ivy Lab",
+        "anchorTrackName": "Dogma (Infinite Falling Ground)"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Aawadh",
+        "song": "Ignys",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/48/c1/b348c1d8-1601-d52f-c400-4d0cfa0aa914/mzaf_4584069970453328806.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/07/de/c807de0d-df5c-088b-ab66-c58b01feb168/663918184172.jpg/600x600bb.jpg",
+        "release_date": "2025-05-02",
+        "duration_sec": "230.137",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alkymis/1807872520?i=1807872528&uo=4",
+        "source_url": "https://music.apple.com/us/album/ignys/1807872520?i=1807872834&uo=4",
+        "recording_id": "apple_music:1807872834",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Aawadh",
+        "song": "Ignys",
+        "recordingUrl": "https://music.apple.com/us/album/ignys/1807872520?i=1807872834&uo=4",
+        "recordingId": "apple_music:1807872834",
+        "provider": "apple_music",
+        "appleTrackId": "1807872834",
+        "releaseTitle": "Dyadica",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/48/c1/b348c1d8-1601-d52f-c400-4d0cfa0aa914/mzaf_4584069970453328806.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alkymis/1807872520?i=1807872528&uo=4",
+        "evidenceLabel": "Dyadica",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1807872520",
+        "appleArtistId": "1794979065",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ignys/1807872520",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aawadh"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:32.588Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/48/c1/b348c1d8-1601-d52f-c400-4d0cfa0aa914/mzaf_4584069970453328806.plus.aac.p.m4a",
+          "sha256": "6e6536fa0ae9f043fe120f450958425b5bda4d0e5fadeb03eca8f16cc76d3485",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11a22144e5b212ab00618580513e28473ada941b38de89fe2a4ee78dcfe5ea4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14553281600434,
+          "checkedAt": "2026-12-18T03:28:32.588Z",
+          "recordingId": "apple_music:1807872834",
+          "artist": "Aawadh",
+          "song": "Ignys",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/48/c1/b348c1d8-1601-d52f-c400-4d0cfa0aa914/mzaf_4584069970453328806.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25ebb13cf1816910f9aec33e9f85a2f697039cd97cb4b88bcedadbcfa3d44fa9"
+        },
+        "metadataSha256": "4cde51bb167b6abd4fda52efb6f6a7295445eb5fc0213c406ac3cb465b158afe",
+        "anchorRecordingId": "apple_music:1807872528",
+        "anchorArtistName": "Aawadh",
+        "anchorTrackName": "Alkymis"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Helmahof",
+        "song": "Tired",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/85/cf/4585cfc1-1b54-e977-3162-da1ca9502f11/mzaf_1182658761300266133.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/6d/48/6c6d488c-d706-e3e1-fe54-0e41b75dd273/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-08-04",
+        "duration_sec": "360.694",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/distracted/6797872461?i=6797872462&uo=4",
+        "source_url": "https://music.apple.com/us/album/tired/6797872461?i=6797872463&uo=4",
+        "recording_id": "apple_music:6797872463",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Helmahof",
+        "song": "Tired",
+        "recordingUrl": "https://music.apple.com/us/album/tired/6797872461?i=6797872463&uo=4",
+        "recordingId": "apple_music:6797872463",
+        "provider": "apple_music",
+        "appleTrackId": "6797872463",
+        "releaseTitle": "Distracted",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/85/cf/4585cfc1-1b54-e977-3162-da1ca9502f11/mzaf_1182658761300266133.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/distracted/6797872461?i=6797872462&uo=4",
+        "evidenceLabel": "Distracted",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6797872461",
+        "appleArtistId": "1844683840",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/tired/6797872461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Helmahof"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:19.871Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/85/cf/4585cfc1-1b54-e977-3162-da1ca9502f11/mzaf_1182658761300266133.plus.aac.p.m4a",
+          "sha256": "35e1c344acf8471c984360990b7a94d67b723f1178c2112b127d71b469415893",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d0aa388352ca22038e652df176e19a4cb2f4bb306191f197c21a2ece334adbe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1434201843317164,
+          "checkedAt": "2026-12-18T03:28:19.871Z",
+          "recordingId": "apple_music:6797872463",
+          "artist": "Helmahof",
+          "song": "Tired",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/85/cf/4585cfc1-1b54-e977-3162-da1ca9502f11/mzaf_1182658761300266133.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb71ac4c6860549d0acaff58b9077c4832642fed19b9b78dd4ef09fd12c275df"
+        },
+        "metadataSha256": "68bc6e0c81d31534b5ae58c0aa851044294294b609f3602d5849d30b740aeb80",
+        "anchorRecordingId": "apple_music:6797872462",
+        "anchorArtistName": "Helmahof",
+        "anchorTrackName": "Distracted"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Helmahof",
+        "song": "Exile",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/57/09/a4570964-a47a-90e0-2b45-b22581667c23/mzaf_11376907813090761404.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/6d/48/6c6d488c-d706-e3e1-fe54-0e41b75dd273/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-08-04",
+        "duration_sec": "385.113",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/distracted/6797872461?i=6797872462&uo=4",
+        "source_url": "https://music.apple.com/us/album/exile/6797872461?i=6797872464&uo=4",
+        "recording_id": "apple_music:6797872464",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Helmahof",
+        "song": "Exile",
+        "recordingUrl": "https://music.apple.com/us/album/exile/6797872461?i=6797872464&uo=4",
+        "recordingId": "apple_music:6797872464",
+        "provider": "apple_music",
+        "appleTrackId": "6797872464",
+        "releaseTitle": "Distracted",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/57/09/a4570964-a47a-90e0-2b45-b22581667c23/mzaf_11376907813090761404.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/distracted/6797872461?i=6797872462&uo=4",
+        "evidenceLabel": "Distracted",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6797872461",
+        "appleArtistId": "1844683840",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/exile/6797872461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Helmahof"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:23.868Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/57/09/a4570964-a47a-90e0-2b45-b22581667c23/mzaf_11376907813090761404.plus.aac.p.m4a",
+          "sha256": "ec81a27deb9fced1a4904c4b7d2e32693dfdf727f8aa0a797163ec0b424c39b4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d0aa388352ca22038e652df176e19a4cb2f4bb306191f197c21a2ece334adbe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128644223659343,
+          "checkedAt": "2026-12-18T03:28:23.868Z",
+          "recordingId": "apple_music:6797872464",
+          "artist": "Helmahof",
+          "song": "Exile",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/57/09/a4570964-a47a-90e0-2b45-b22581667c23/mzaf_11376907813090761404.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "002122994fb7b050503927285e794c950650a5f76da57986f29c59882ed2bb11"
+        },
+        "metadataSha256": "68bc6e0c81d31534b5ae58c0aa851044294294b609f3602d5849d30b740aeb80",
+        "anchorRecordingId": "apple_music:6797872462",
+        "anchorArtistName": "Helmahof",
+        "anchorTrackName": "Distracted"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Bemah",
+        "song": "Smooth Operator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/68/89/fe6889e9-8d67-72e0-a425-d76607828d5a/mzaf_15587610945132446126.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/9a/8c/989a8c94-4fa7-962d-bda7-1dc8d622ba9d/881453745430_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-24",
+        "duration_sec": "156.632",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kick-this/6805958331?i=6805958332&uo=4",
+        "source_url": "https://music.apple.com/us/album/smooth-operator/6805958331?i=6805958334&uo=4",
+        "recording_id": "apple_music:6805958334",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Bemah",
+        "song": "Smooth Operator",
+        "recordingUrl": "https://music.apple.com/us/album/smooth-operator/6805958331?i=6805958334&uo=4",
+        "recordingId": "apple_music:6805958334",
+        "provider": "apple_music",
+        "appleTrackId": "6805958334",
+        "releaseTitle": "No Gimmicks - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/68/89/fe6889e9-8d67-72e0-a425-d76607828d5a/mzaf_15587610945132446126.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kick-this/6805958331?i=6805958332&uo=4",
+        "evidenceLabel": "No Gimmicks - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6805958331",
+        "appleArtistId": "1437224814",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/smooth-operator/6805958331",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bemah"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:32.692Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/68/89/fe6889e9-8d67-72e0-a425-d76607828d5a/mzaf_15587610945132446126.plus.aac.p.m4a",
+          "sha256": "a1255c8b9f7ec4829b0f0670346ee86098726340bb5d811e193cae9a1d1d4993",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e13358388ed68d41e5471901f7b41f0639b5980f76efa4fbec6f915c149d0590",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.164854507000571,
+          "checkedAt": "2026-12-18T03:28:32.692Z",
+          "recordingId": "apple_music:6805958334",
+          "artist": "Bemah",
+          "song": "Smooth Operator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/68/89/fe6889e9-8d67-72e0-a425-d76607828d5a/mzaf_15587610945132446126.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e7a716af0ec33995d549b6399a23a60ae860ebdace81a9110ac13e12d18a1ce"
+        },
+        "metadataSha256": "d6c4dd484fdb1b96cefbf4d7f109b4c96d6a75d1622ea0538d264c4ed0b6e800",
+        "anchorRecordingId": "apple_music:6805958332",
+        "anchorArtistName": "Bemah",
+        "anchorTrackName": "Kick This"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Bemah",
+        "song": "Never Come Close",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/f9/c7/daf9c7b1-d78c-da62-3922-f1c10bfbf6b1/mzaf_15689344371884244850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/9a/8c/989a8c94-4fa7-962d-bda7-1dc8d622ba9d/881453745430_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-24",
+        "duration_sec": "147.273",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kick-this/6805958331?i=6805958332&uo=4",
+        "source_url": "https://music.apple.com/us/album/never-come-close/6805958331?i=6805958335&uo=4",
+        "recording_id": "apple_music:6805958335",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Bemah",
+        "song": "Never Come Close",
+        "recordingUrl": "https://music.apple.com/us/album/never-come-close/6805958331?i=6805958335&uo=4",
+        "recordingId": "apple_music:6805958335",
+        "provider": "apple_music",
+        "appleTrackId": "6805958335",
+        "releaseTitle": "No Gimmicks - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/f9/c7/daf9c7b1-d78c-da62-3922-f1c10bfbf6b1/mzaf_15689344371884244850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kick-this/6805958331?i=6805958332&uo=4",
+        "evidenceLabel": "No Gimmicks - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6805958331",
+        "appleArtistId": "1437224814",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/never-come-close/6805958331",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bemah"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:29.985Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/f9/c7/daf9c7b1-d78c-da62-3922-f1c10bfbf6b1/mzaf_15689344371884244850.plus.aac.p.m4a",
+          "sha256": "21b0749c72c4bad54f32ca9f279efd3ad3a7f23549b93942e8f29343b47441d9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e13358388ed68d41e5471901f7b41f0639b5980f76efa4fbec6f915c149d0590",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187098446329561,
+          "checkedAt": "2026-12-18T03:28:29.985Z",
+          "recordingId": "apple_music:6805958335",
+          "artist": "Bemah",
+          "song": "Never Come Close",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/f9/c7/daf9c7b1-d78c-da62-3922-f1c10bfbf6b1/mzaf_15689344371884244850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e22ed47d0c7eff3f76f81250a1af0ec41e39e41f9111f24bdea9ca002ead28d"
+        },
+        "metadataSha256": "d6c4dd484fdb1b96cefbf4d7f109b4c96d6a75d1622ea0538d264c4ed0b6e800",
+        "anchorRecordingId": "apple_music:6805958332",
+        "anchorArtistName": "Bemah",
+        "anchorTrackName": "Kick This"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Folding Waves",
+        "song": "Sermon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/16/bc/9516bc02-34e6-6d22-aa57-987f6f071e07/mzaf_2844376461472478162.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/50/39/c8503953-cbe0-4291-a8ac-e543ec2faa54/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "365.792",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/apparition/6812150341?i=6812150342&uo=4",
+        "source_url": "https://music.apple.com/us/album/sermon/6812150341?i=6812150343&uo=4",
+        "recording_id": "apple_music:6812150343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Folding Waves",
+        "song": "Sermon",
+        "recordingUrl": "https://music.apple.com/us/album/sermon/6812150341?i=6812150343&uo=4",
+        "recordingId": "apple_music:6812150343",
+        "provider": "apple_music",
+        "appleTrackId": "6812150343",
+        "releaseTitle": "Apparition - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/16/bc/9516bc02-34e6-6d22-aa57-987f6f071e07/mzaf_2844376461472478162.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/apparition/6812150341?i=6812150342&uo=4",
+        "evidenceLabel": "Apparition - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6812150341",
+        "appleArtistId": "1794538380",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/sermon/6812150341",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folding Waves"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:25.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/16/bc/9516bc02-34e6-6d22-aa57-987f6f071e07/mzaf_2844376461472478162.plus.aac.p.m4a",
+          "sha256": "a1547ce49d4e2020c92224fbceb123f3af3d433b729615cdcb061547d4df6044",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.019592,
+            "pcmBytes": 5299552
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e5d4779736f06494d709deed1c256859020c94c0279c07f3a5fd3653bca335f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142170374662669,
+          "checkedAt": "2026-12-18T03:28:25.077Z",
+          "recordingId": "apple_music:6812150343",
+          "artist": "Folding Waves",
+          "song": "Sermon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/16/bc/9516bc02-34e6-6d22-aa57-987f6f071e07/mzaf_2844376461472478162.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f12878001d44ad0a3ee82e8189287b9e1af9be155aedc376e983dc72dbd6083f"
+        },
+        "metadataSha256": "cbe8cfe567e42886d678a7dc8d7aee782815dc62d8643b15e421ec6a8275534b",
+        "anchorRecordingId": "apple_music:6812150342",
+        "anchorArtistName": "Folding Waves",
+        "anchorTrackName": "Apparition"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Folding Waves",
+        "song": "Ringer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/45/33/324533ce-d863-5d1a-2cbb-700225e51905/mzaf_8882122758634880263.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/50/39/c8503953-cbe0-4291-a8ac-e543ec2faa54/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "322.934",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/apparition/6812150341?i=6812150342&uo=4",
+        "source_url": "https://music.apple.com/us/album/ringer/6812150341?i=6812150344&uo=4",
+        "recording_id": "apple_music:6812150344",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Folding Waves",
+        "song": "Ringer",
+        "recordingUrl": "https://music.apple.com/us/album/ringer/6812150341?i=6812150344&uo=4",
+        "recordingId": "apple_music:6812150344",
+        "provider": "apple_music",
+        "appleTrackId": "6812150344",
+        "releaseTitle": "Apparition - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/45/33/324533ce-d863-5d1a-2cbb-700225e51905/mzaf_8882122758634880263.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/apparition/6812150341?i=6812150342&uo=4",
+        "evidenceLabel": "Apparition - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6812150341",
+        "appleArtistId": "1794538380",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/ringer/6812150341",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folding Waves"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:26.826Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/45/33/324533ce-d863-5d1a-2cbb-700225e51905/mzaf_8882122758634880263.plus.aac.p.m4a",
+          "sha256": "b5bc4eaf3b28a5dbea1a4d65b02b407aaef8bddde5cd9744f7a954e4c16b5b51",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.005533,
+            "pcmBytes": 5297072
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e5d4779736f06494d709deed1c256859020c94c0279c07f3a5fd3653bca335f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1003924756712333,
+          "checkedAt": "2026-12-18T03:28:26.826Z",
+          "recordingId": "apple_music:6812150344",
+          "artist": "Folding Waves",
+          "song": "Ringer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/45/33/324533ce-d863-5d1a-2cbb-700225e51905/mzaf_8882122758634880263.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "79546fd1e277f80ba76597a55921089eff9e177c55d90526408b33397283aea8"
+        },
+        "metadataSha256": "cbe8cfe567e42886d678a7dc8d7aee782815dc62d8643b15e421ec6a8275534b",
+        "anchorRecordingId": "apple_music:6812150342",
+        "anchorArtistName": "Folding Waves",
+        "anchorTrackName": "Apparition"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Kessler",
+        "song": "Pythagoras Riddim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/14/56/95145648-2394-057d-042e-32ba0277825d/mzaf_4405648360315875714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/06/fb/bf06fbd1-f168-1ed3-41e5-6578f0fcb1bc/8718723324625.jpg/600x600bb.jpg",
+        "release_date": "2026-10-02",
+        "duration_sec": "282.462",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dohm-dub/6816371957?i=6816371958&uo=4",
+        "source_url": "https://music.apple.com/us/album/pythagoras-riddim/6816371957?i=6816371959&uo=4",
+        "recording_id": "apple_music:6816371959",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Kessler",
+        "song": "Pythagoras Riddim",
+        "recordingUrl": "https://music.apple.com/us/album/pythagoras-riddim/6816371957?i=6816371959&uo=4",
+        "recordingId": "apple_music:6816371959",
+        "provider": "apple_music",
+        "appleTrackId": "6816371959",
+        "releaseTitle": "Thorned Rose - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/14/56/95145648-2394-057d-042e-32ba0277825d/mzaf_4405648360315875714.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dohm-dub/6816371957?i=6816371958&uo=4",
+        "evidenceLabel": "Thorned Rose - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6816371957",
+        "appleArtistId": "68236862",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pythagoras-riddim/6816371957",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kessler"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:18.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/14/56/95145648-2394-057d-042e-32ba0277825d/mzaf_4405648360315875714.plus.aac.p.m4a",
+          "sha256": "5205390c1b48a4df20b3f04955f24ba278f9a7a348b12fd765f0ed93181a9877",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "542cd83fa764c783c673f447f5404c91d6c10b95e6f46320cfa6939f3e5c46d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1429377753355308,
+          "checkedAt": "2026-12-18T03:28:18.676Z",
+          "recordingId": "apple_music:6816371959",
+          "artist": "Kessler",
+          "song": "Pythagoras Riddim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/14/56/95145648-2394-057d-042e-32ba0277825d/mzaf_4405648360315875714.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aae879339bb1c5b26435c781ccdb986606f7e831b2ae23c920e7aa4ac159b0dd"
+        },
+        "metadataSha256": "fd9f9c20a4ce9cf97b157f3dcd321681de62798408456efc750d66ca2762127d",
+        "anchorRecordingId": "apple_music:6816371958",
+        "anchorArtistName": "Kessler",
+        "anchorTrackName": "Dohm Dub"
+      }
+    },
+    {
+      "row": {
+        "style": "halftime_bass",
+        "artist": "Kessler",
+        "song": "Thorned Rose",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/1c/02/c51c0207-9ebf-2374-57a5-2e4475fe700e/mzaf_2601614655410143493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/06/fb/bf06fbd1-f168-1ed3-41e5-6578f0fcb1bc/8718723324625.jpg/600x600bb.jpg",
+        "release_date": "2026-10-02",
+        "duration_sec": "313.846",
+        "artist_genre": "halftime bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dohm-dub/6816371957?i=6816371958&uo=4",
+        "source_url": "https://music.apple.com/us/album/thorned-rose/6816371957?i=6816371960&uo=4",
+        "recording_id": "apple_music:6816371960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "halftime_bass",
+        "artist": "Kessler",
+        "song": "Thorned Rose",
+        "recordingUrl": "https://music.apple.com/us/album/thorned-rose/6816371957?i=6816371960&uo=4",
+        "recordingId": "apple_music:6816371960",
+        "provider": "apple_music",
+        "appleTrackId": "6816371960",
+        "releaseTitle": "Thorned Rose - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/1c/02/c51c0207-9ebf-2374-57a5-2e4475fe700e/mzaf_2601614655410143493.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dohm-dub/6816371957?i=6816371958&uo=4",
+        "evidenceLabel": "Thorned Rose - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6816371957",
+        "appleArtistId": "68236862",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/thorned-rose/6816371957",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kessler"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:21.487Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/1c/02/c51c0207-9ebf-2374-57a5-2e4475fe700e/mzaf_2601614655410143493.plus.aac.p.m4a",
+          "sha256": "69b3df0d1be485fbd5c7ca772959ae0313a0d215aa05ca5145fdfda9e86065d2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009705,
+            "pcmBytes": 5297808
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "542cd83fa764c783c673f447f5404c91d6c10b95e6f46320cfa6939f3e5c46d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1357474576649915,
+          "checkedAt": "2026-12-18T03:28:21.487Z",
+          "recordingId": "apple_music:6816371960",
+          "artist": "Kessler",
+          "song": "Thorned Rose",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/1c/02/c51c0207-9ebf-2374-57a5-2e4475fe700e/mzaf_2601614655410143493.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "721916ae503a90546b0dcaf0f6ff6df37a2065d1acde12ab70c6ba7af43619ab"
+        },
+        "metadataSha256": "fd9f9c20a4ce9cf97b157f3dcd321681de62798408456efc750d66ca2762127d",
+        "anchorRecordingId": "apple_music:6816371958",
+        "anchorArtistName": "Kessler",
+        "anchorTrackName": "Dohm Dub"
       }
     }
   ],

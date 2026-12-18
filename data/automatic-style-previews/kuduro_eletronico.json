@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kuduro_eletronico",
-  "checkedAt": "2026-12-17T20:08:05.625Z",
+  "checkedAt": "2026-12-18T03:27:56.751Z",
   "records": [
     {
       "row": {
@@ -1611,6 +1611,558 @@
           "extraPlayCalls": 0,
           "receiptSha256": "7a596bac422b5b7a2f78c56a60d6545b0cd254b39824fc8f4b761950de34ba33"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "Hypnotized",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/ee/6b/aeee6b35-eaf0-da16-e289-d5a7c932d55d/mzaf_17448036694745676474.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/72/b0/d972b065-c9f3-fe0b-a9dd-7bd50cd6fe05/4018939229153.png/600x600bb.jpg",
+        "release_date": "2011-10-28",
+        "duration_sec": "293.507",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hangover-bababa/1512868049?i=1512868664&uo=4",
+        "source_url": "https://music.apple.com/us/album/hypnotized/1512868049?i=1512868294&uo=4",
+        "recording_id": "apple_music:1512868294",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "Hypnotized",
+        "recordingUrl": "https://music.apple.com/us/album/hypnotized/1512868049?i=1512868294&uo=4",
+        "recordingId": "apple_music:1512868294",
+        "provider": "apple_music",
+        "appleTrackId": "1512868294",
+        "releaseTitle": "Komba",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/ee/6b/aeee6b35-eaf0-da16-e289-d5a7c932d55d/mzaf_17448036694745676474.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hangover-bababa/1512868049?i=1512868664&uo=4",
+        "evidenceLabel": "Komba",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1512868049",
+        "appleArtistId": "195511742",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hypnotized/1512868049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Buraka Som Sistema"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:19.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/ee/6b/aeee6b35-eaf0-da16-e289-d5a7c932d55d/mzaf_17448036694745676474.plus.aac.p.m4a",
+          "sha256": "a0d488e84c0fdd8e5df76937540205a90fb90a57697cd5f716e6d441fc1a2884",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3321ce85714e3bccbf32efdb8ba5ca1b8c9a8ecdfb38e1b369c8920716b48fe2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159502464332292,
+          "checkedAt": "2026-12-18T03:21:19.112Z",
+          "recordingId": "apple_music:1512868294",
+          "artist": "Buraka Som Sistema",
+          "song": "Hypnotized",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/ee/6b/aeee6b35-eaf0-da16-e289-d5a7c932d55d/mzaf_17448036694745676474.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aeb7d5989706781b28fb54fed8f36127d8f70cc1f8d3c23e37c783e5e2c01ce3"
+        },
+        "metadataSha256": "ba4dbaf7a5f7074d0cc38e9fc4ce92afed8db036157cd0dbfebe6ce6f2169580",
+        "anchorRecordingId": "apple_music:1512868664",
+        "anchorArtistName": "Buraka Som Sistema",
+        "anchorTrackName": "Hangover ( BaBaBa )"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "Candonga",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/8e/6e/7b8e6e15-e50d-b987-618f-750cfe40006b/mzaf_194413027493837650.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/72/b0/d972b065-c9f3-fe0b-a9dd-7bd50cd6fe05/4018939229153.png/600x600bb.jpg",
+        "release_date": "2011-10-03",
+        "duration_sec": "287.387",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hangover-bababa/1512868049?i=1512868664&uo=4",
+        "source_url": "https://music.apple.com/us/album/candonga/1512868049?i=1512868662&uo=4",
+        "recording_id": "apple_music:1512868662",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Buraka Som Sistema",
+        "song": "Candonga",
+        "recordingUrl": "https://music.apple.com/us/album/candonga/1512868049?i=1512868662&uo=4",
+        "recordingId": "apple_music:1512868662",
+        "provider": "apple_music",
+        "appleTrackId": "1512868662",
+        "releaseTitle": "Komba",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/8e/6e/7b8e6e15-e50d-b987-618f-750cfe40006b/mzaf_194413027493837650.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hangover-bababa/1512868049?i=1512868664&uo=4",
+        "evidenceLabel": "Komba",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1512868049",
+        "appleArtistId": "195511742",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/candonga/1512868049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Buraka Som Sistema"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:19.834Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/8e/6e/7b8e6e15-e50d-b987-618f-750cfe40006b/mzaf_194413027493837650.plus.aac.p.m4a",
+          "sha256": "98915f66eb16dadf07f5a9914e79c9b3d53e496c0a7a5b892e61328d6c8bf836",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3321ce85714e3bccbf32efdb8ba5ca1b8c9a8ecdfb38e1b369c8920716b48fe2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132801946326266,
+          "checkedAt": "2026-12-18T03:21:19.834Z",
+          "recordingId": "apple_music:1512868662",
+          "artist": "Buraka Som Sistema",
+          "song": "Candonga",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/8e/6e/7b8e6e15-e50d-b987-618f-750cfe40006b/mzaf_194413027493837650.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e11a3f0842f7bb80c7af7a81e11f254c2622aa2c8b8e56a2eba05a396f9e53e0"
+        },
+        "metadataSha256": "ba4dbaf7a5f7074d0cc38e9fc4ce92afed8db036157cd0dbfebe6ce6f2169580",
+        "anchorRecordingId": "apple_music:1512868664",
+        "anchorArtistName": "Buraka Som Sistema",
+        "anchorTrackName": "Hangover ( BaBaBa )"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Marimba",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/bb/69/edbb696a-1327-f312-3ddb-54a43ff38501/mzaf_1365129654222315919.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/82/9c/c3/829cc3e4-7652-bad1-df6a-932e0dccb8e5/40253.jpg/600x600bb.jpg",
+        "release_date": "2021-10-08",
+        "duration_sec": "227.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "source_url": "https://music.apple.com/us/album/marimba/1696342488?i=1696342490&uo=4",
+        "recording_id": "apple_music:1696342490",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "Marimba",
+        "recordingUrl": "https://music.apple.com/us/album/marimba/1696342488?i=1696342490&uo=4",
+        "recordingId": "apple_music:1696342490",
+        "provider": "apple_music",
+        "appleTrackId": "1696342490",
+        "releaseTitle": "Inventor Vol 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/bb/69/edbb696a-1327-f312-3ddb-54a43ff38501/mzaf_1365129654222315919.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "evidenceLabel": "Inventor Vol 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1696342488",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/marimba/1696342488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:16.030Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/bb/69/edbb696a-1327-f312-3ddb-54a43ff38501/mzaf_1365129654222315919.plus.aac.p.m4a",
+          "sha256": "431fd6230b70c9be679e7e7edec60b8db1e525657fea59e78609e1b16dc2956f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5178ad25ec8289a597ea27ad056a9b2359f29cd761e9961a97d47a2cdc280870",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149478957993576,
+          "checkedAt": "2026-12-18T03:21:16.030Z",
+          "recordingId": "apple_music:1696342490",
+          "artist": "DJ Znobia",
+          "song": "Marimba",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/bb/69/edbb696a-1327-f312-3ddb-54a43ff38501/mzaf_1365129654222315919.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5931bd406a5ab86c2ea3e5a7b77ed458a201a966fbbaaa2744648036d7eae38d"
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1696342504",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Cuba em Angola"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "U Uu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/29/2e/92/292e9283-4679-4837-75a4-511c649cf832/mzaf_18238293483207019278.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/82/9c/c3/829cc3e4-7652-bad1-df6a-932e0dccb8e5/40253.jpg/600x600bb.jpg",
+        "release_date": "2023-09-22",
+        "duration_sec": "214.0",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "source_url": "https://music.apple.com/us/album/u-uu/1696342488?i=1696342496&uo=4",
+        "recording_id": "apple_music:1696342496",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Znobia",
+        "song": "U Uu",
+        "recordingUrl": "https://music.apple.com/us/album/u-uu/1696342488?i=1696342496&uo=4",
+        "recordingId": "apple_music:1696342496",
+        "provider": "apple_music",
+        "appleTrackId": "1696342496",
+        "releaseTitle": "Inventor Vol 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/29/2e/92/292e9283-4679-4837-75a4-511c649cf832/mzaf_18238293483207019278.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cuba-em-angola/1696342488?i=1696342504&uo=4",
+        "evidenceLabel": "Inventor Vol 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1696342488",
+        "appleArtistId": "293241974",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/u-uu/1696342488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Znobia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:19.013Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/29/2e/92/292e9283-4679-4837-75a4-511c649cf832/mzaf_18238293483207019278.plus.aac.p.m4a",
+          "sha256": "df0c73d8bbfa88dd34a0bdf6ff2b97c51e524c54d04499e75b81acf627c99f23",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5178ad25ec8289a597ea27ad056a9b2359f29cd761e9961a97d47a2cdc280870",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1397191726526867,
+          "checkedAt": "2026-12-18T03:21:19.013Z",
+          "recordingId": "apple_music:1696342496",
+          "artist": "DJ Znobia",
+          "song": "U Uu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/29/2e/92/292e9283-4679-4837-75a4-511c649cf832/mzaf_18238293483207019278.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05e8363b27ada369b266dacfb64db5b944a6d26e609c47699adaa0b89c87ed67"
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:1696342504",
+        "anchorArtistName": "DJ Znobia",
+        "anchorTrackName": "Cuba em Angola"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Chão",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/ec/31/38ec3144-9959-0047-e408-5aceb92ac60d/mzaf_14118465910962174835.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/e2/96/91e29698-39d6-d179-964d-828ed1b93fa1/8447053225028.jpg/600x600bb.jpg",
+        "release_date": "2011-10-15",
+        "duration_sec": "232.653",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "source_url": "https://music.apple.com/us/album/ch%C3%A3o/1774241059?i=1774241239&uo=4",
+        "recording_id": "apple_music:1774241239",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Chão",
+        "recordingUrl": "https://music.apple.com/us/album/ch%C3%A3o/1774241059?i=1774241239&uo=4",
+        "recordingId": "apple_music:1774241239",
+        "provider": "apple_music",
+        "appleTrackId": "1774241239",
+        "releaseTitle": "Chão",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/ec/31/38ec3144-9959-0047-e408-5aceb92ac60d/mzaf_14118465910962174835.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/olha-o-boneco-feat-ary/1774241059?i=1774241513&uo=4",
+        "evidenceLabel": "Chão",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774241059",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/ch%C3%A3o/1774241059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:55.603Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/ec/31/38ec3144-9959-0047-e408-5aceb92ac60d/mzaf_14118465910962174835.plus.aac.p.m4a",
+          "sha256": "d07682d751cef0a866dd65744e5cefcef189f38fd7cc2ac9dd1df0f44b0022ba",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "896b747533c9d3fc405ddd1f687b517b296d4b9d61cbbdae9d9a62ac820740c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1947676643254392,
+          "checkedAt": "2026-12-18T03:27:55.603Z",
+          "recordingId": "apple_music:1774241239",
+          "artist": "Titica",
+          "song": "Chão",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/ec/31/38ec3144-9959-0047-e408-5aceb92ac60d/mzaf_14118465910962174835.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36e6309fa3ef567cdfaad1e8956526570c764ebeb9e6f55fd6dbfd68eda6a218"
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774241513",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Olha o Boneco"
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Come e Baza",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/66/d2/d566d2d2-0fb5-7c5b-200a-4416e1211891/mzaf_2641973499083311025.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/35/87/f335874a-6e76-4efb-a944-7868212c0d1c/8447053229385.jpg/600x600bb.jpg",
+        "release_date": "2018-03-23",
+        "duration_sec": "211.884",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "source_url": "https://music.apple.com/us/album/come-e-baza/1774284971?i=1774285204&uo=4",
+        "recording_id": "apple_music:1774285204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Titica",
+        "song": "Come e Baza",
+        "recordingUrl": "https://music.apple.com/us/album/come-e-baza/1774284971?i=1774285204&uo=4",
+        "recordingId": "apple_music:1774285204",
+        "provider": "apple_music",
+        "appleTrackId": "1774285204",
+        "releaseTitle": "Pra quê julgar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/66/d2/d566d2d2-0fb5-7c5b-200a-4416e1211891/mzaf_2641973499083311025.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/giro-de-bicicleta-feat-laton-cordeiro/1774284971?i=1774285581&uo=4",
+        "evidenceLabel": "Pra quê julgar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1774284971",
+        "appleArtistId": "515957363",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/come-e-baza/1774284971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Titica"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:56.751Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/66/d2/d566d2d2-0fb5-7c5b-200a-4416e1211891/mzaf_2641973499083311025.plus.aac.p.m4a",
+          "sha256": "e9d6707e753d3843faef5a87d3a93665887677c7b51c5236ce983f2e86e32fde",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a842f3282940c54a5b4b42d53c8aeac11e8d20b9ca55b5a51c901bb0995a5f50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1490382333303315,
+          "checkedAt": "2026-12-18T03:27:56.751Z",
+          "recordingId": "apple_music:1774285204",
+          "artist": "Titica",
+          "song": "Come e Baza",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/66/d2/d566d2d2-0fb5-7c5b-200a-4416e1211891/mzaf_2641973499083311025.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c507f9381c7bcd3274a82823221a9b7a8662565d514ccaed18fd7d5173928b4"
+        },
+        "metadataSha256": "7605fec3d7f51811906ae472686809affa6e32b3b2b1c94a9e63d78227577009",
+        "anchorRecordingId": "apple_music:1774285581",
+        "anchorArtistName": "Titica",
+        "anchorTrackName": "Giro de Bicicleta"
       }
     }
   ],

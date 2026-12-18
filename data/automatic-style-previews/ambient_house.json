@@ -1085,12 +1085,656 @@
           "receiptSha256": "29ef81d1ec595ebd51288e1315bd60da97e0ee59f160c6ce48e336cb785aa9cc"
         }
       }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "San Francisco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/89/8e/80898e31-a6c4-eb37-30a9-664ffd18e644/mzaf_1488202825024322133.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/e0/3a/a7e03a05-9794-92ef-56a3-7da1a9e9230b/20UMGIM87799.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-03-04",
+        "duration_sec": "297.427",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "source_url": "https://music.apple.com/us/album/san-francisco/1535210729?i=1535210730&uo=4",
+        "recording_id": "apple_music:1535210730",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "San Francisco",
+        "recordingUrl": "https://music.apple.com/us/album/san-francisco/1535210729?i=1535210730&uo=4",
+        "recordingId": "apple_music:1535210730",
+        "provider": "apple_music",
+        "appleTrackId": "1535210730",
+        "releaseTitle": "ex:el",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/89/8e/80898e31-a6c4-eb37-30a9-664ffd18e644/mzaf_1488202825024322133.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "evidenceLabel": "ex:el",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535210729",
+        "appleArtistId": "1290740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/san-francisco/1535210729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "808 State"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:10.630Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/89/8e/80898e31-a6c4-eb37-30a9-664ffd18e644/mzaf_1488202825024322133.plus.aac.p.m4a",
+          "sha256": "5df9a28ce57890fc6857aba3f45dbdf06f644cfd2d784d60d17bf5ce658db995",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "827198d435c8dfd380a73ff9404762b91bc20e68a0a0363978c4ac4ff887af8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1260017563371925,
+          "checkedAt": "2026-12-18T03:23:10.630Z",
+          "recordingId": "apple_music:1535210730",
+          "artist": "808 State",
+          "song": "San Francisco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/89/8e/80898e31-a6c4-eb37-30a9-664ffd18e644/mzaf_1488202825024322133.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a132f84a2cad455c3971963b8efe56173161760fc6327882a24a8e0ea517fec2"
+        },
+        "metadataSha256": "085347b056687750ec96bd4e3336cf6a79217316b2cf5c2a6e59ed02edf5bdb1",
+        "anchorRecordingId": "apple_music:1535210981",
+        "anchorArtistName": "808 State",
+        "anchorTrackName": "Ooops"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Leo Leo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/ab/3d/58ab3dc6-2e91-bc88-7c93-97f0bb1c7fb2/mzaf_3683908881771752392.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/e0/3a/a7e03a05-9794-92ef-56a3-7da1a9e9230b/20UMGIM87799.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-03-04",
+        "duration_sec": "241.547",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "source_url": "https://music.apple.com/us/album/leo-leo/1535210729?i=1535210976&uo=4",
+        "recording_id": "apple_music:1535210976",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "808 State",
+        "song": "Leo Leo",
+        "recordingUrl": "https://music.apple.com/us/album/leo-leo/1535210729?i=1535210976&uo=4",
+        "recordingId": "apple_music:1535210976",
+        "provider": "apple_music",
+        "appleTrackId": "1535210976",
+        "releaseTitle": "ex:el",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/ab/3d/58ab3dc6-2e91-bc88-7c93-97f0bb1c7fb2/mzaf_3683908881771752392.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ooops-feat-bj%C3%B6rk/1535210729?i=1535210981&uo=4",
+        "evidenceLabel": "ex:el",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535210729",
+        "appleArtistId": "1290740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/leo-leo/1535210729",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "808 State"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:11.674Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/ab/3d/58ab3dc6-2e91-bc88-7c93-97f0bb1c7fb2/mzaf_3683908881771752392.plus.aac.p.m4a",
+          "sha256": "998aef02fbdb05274eecf65c0ab8ee7c60fe185e5e2c673eaab41574a8c34ab6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "827198d435c8dfd380a73ff9404762b91bc20e68a0a0363978c4ac4ff887af8b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.166874577658691,
+          "checkedAt": "2026-12-18T03:23:11.674Z",
+          "recordingId": "apple_music:1535210976",
+          "artist": "808 State",
+          "song": "Leo Leo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/ab/3d/58ab3dc6-2e91-bc88-7c93-97f0bb1c7fb2/mzaf_3683908881771752392.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54537b9d2b07c71ae521570ae953a5253b40b98699e6318003233264ea72d185"
+        },
+        "metadataSha256": "085347b056687750ec96bd4e3336cf6a79217316b2cf5c2a6e59ed02edf5bdb1",
+        "anchorRecordingId": "apple_music:1535210981",
+        "anchorArtistName": "808 State",
+        "anchorTrackName": "Ooops"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Tranquil Elephantizer",
+        "song": "Slow Brew",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/b3/c1/43b3c174-a619-904c-2049-98c831052d46/mzaf_6507596714258453438.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/68/3b/38683bc0-2490-408d-fdd9-ba0e613874c7/5060913706968.jpg/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "423.072",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sugarlump/1678045104?i=1678045117&uo=4",
+        "source_url": "https://music.apple.com/us/album/slow-brew/1678045104?i=1678045439&uo=4",
+        "recording_id": "apple_music:1678045439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Tranquil Elephantizer",
+        "song": "Slow Brew",
+        "recordingUrl": "https://music.apple.com/us/album/slow-brew/1678045104?i=1678045439&uo=4",
+        "recordingId": "apple_music:1678045439",
+        "provider": "apple_music",
+        "appleTrackId": "1678045439",
+        "releaseTitle": "Moon City EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/b3/c1/43b3c174-a619-904c-2049-98c831052d46/mzaf_6507596714258453438.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sugarlump/1678045104?i=1678045117&uo=4",
+        "evidenceLabel": "Moon City EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678045104",
+        "appleArtistId": "1004304398",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/slow-brew/1678045104",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tranquil Elephantizer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:13.017Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/b3/c1/43b3c174-a619-904c-2049-98c831052d46/mzaf_6507596714258453438.plus.aac.p.m4a",
+          "sha256": "918f2bdec2e2a1355880ea79c3081864b0a2a8edb1ccfb86e38c01ddb056b0d7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eeecadacbbb55267e902416ace562f6f575e0944f75f635527cc8839e7741558",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1458929583254784,
+          "checkedAt": "2026-12-18T03:23:13.017Z",
+          "recordingId": "apple_music:1678045439",
+          "artist": "Tranquil Elephantizer",
+          "song": "Slow Brew",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/b3/c1/43b3c174-a619-904c-2049-98c831052d46/mzaf_6507596714258453438.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b705f134a605d8cb9243f42fe09cca7229cd273bff1cbe94c75d629963f1b6c0"
+        },
+        "metadataSha256": "e525c4254e851abc2c7c7e4ff5a8bbe419ef3095667416edb1329320c6293caa",
+        "anchorRecordingId": "apple_music:1678045117",
+        "anchorArtistName": "Tranquil Elephantizer",
+        "anchorTrackName": "Sugarlump"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Acid Test",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/db/4a/9bdb4a0c-c26a-e973-d073-55e8c5407769/mzaf_14294048622273137015.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/f5/d8/d9f5d801-1f75-1904-4a67-bbb0c5e9cc1a/198500538694.jpg/600x600bb.jpg",
+        "release_date": "2022-11-17",
+        "duration_sec": "476.0",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "source_url": "https://music.apple.com/us/album/acid-test/1738361978?i=1738361980&uo=4",
+        "recording_id": "apple_music:1738361980",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Acid Test",
+        "recordingUrl": "https://music.apple.com/us/album/acid-test/1738361978?i=1738361980&uo=4",
+        "recordingId": "apple_music:1738361980",
+        "provider": "apple_music",
+        "appleTrackId": "1738361980",
+        "releaseTitle": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/db/4a/9bdb4a0c-c26a-e973-d073-55e8c5407769/mzaf_14294048622273137015.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "evidenceLabel": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738361978",
+        "appleArtistId": "287205094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/acid-test/1738361978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Barber"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:09.307Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/db/4a/9bdb4a0c-c26a-e973-d073-55e8c5407769/mzaf_14294048622273137015.plus.aac.p.m4a",
+          "sha256": "26d8fd094df3fd330810f4f719ed4f7c21ec466a1e3393181e63f868d6f2d2e1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdd66b85011c6eb976fe30ff12e9e9d97db89de2696dcc3a2ec1a316c0631760",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173360022332642,
+          "checkedAt": "2026-12-18T03:23:09.307Z",
+          "recordingId": "apple_music:1738361980",
+          "artist": "Nick Barber",
+          "song": "Acid Test",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/db/4a/9bdb4a0c-c26a-e973-d073-55e8c5407769/mzaf_14294048622273137015.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4adcdd99a7fb79dd1c7141818b846076a6ddef77c9817f1b07f11aedfb0cfda3"
+        },
+        "metadataSha256": "daa7886c1e3f8c95926e2a53855c6a4c4ef99b7dd87b882992720870bcf7573c",
+        "anchorRecordingId": "apple_music:1738361979",
+        "anchorArtistName": "Nick Barber",
+        "anchorTrackName": "A New Church of Acid"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Avalon Acid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/21/10/a8211091-9eb8-23d8-e6de-40bab207c71f/mzaf_4242963744504989894.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/f5/d8/d9f5d801-1f75-1904-4a67-bbb0c5e9cc1a/198500538694.jpg/600x600bb.jpg",
+        "release_date": "2022-11-17",
+        "duration_sec": "548.413",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "source_url": "https://music.apple.com/us/album/avalon-acid/1738361978?i=1738361981&uo=4",
+        "recording_id": "apple_music:1738361981",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Nick Barber",
+        "song": "Avalon Acid",
+        "recordingUrl": "https://music.apple.com/us/album/avalon-acid/1738361978?i=1738361981&uo=4",
+        "recordingId": "apple_music:1738361981",
+        "provider": "apple_music",
+        "appleTrackId": "1738361981",
+        "releaseTitle": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/21/10/a8211091-9eb8-23d8-e6de-40bab207c71f/mzaf_4242963744504989894.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-new-church-of-acid/1738361978?i=1738361979&uo=4",
+        "evidenceLabel": "Nick-Doof-Barber Presents: A.N.C.O.A Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738361978",
+        "appleArtistId": "287205094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/avalon-acid/1738361978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Barber"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:13.126Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/21/10/a8211091-9eb8-23d8-e6de-40bab207c71f/mzaf_4242963744504989894.plus.aac.p.m4a",
+          "sha256": "2fec7e08e7c3491dcf9240566edc65f203c2c758813dd64d9e0e05e56c52837c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdd66b85011c6eb976fe30ff12e9e9d97db89de2696dcc3a2ec1a316c0631760",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1690770270014967,
+          "checkedAt": "2026-12-18T03:23:13.126Z",
+          "recordingId": "apple_music:1738361981",
+          "artist": "Nick Barber",
+          "song": "Avalon Acid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/21/10/a8211091-9eb8-23d8-e6de-40bab207c71f/mzaf_4242963744504989894.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a904646e41ec89c2f0e91c49b31ee89e4790bf69fd1dea4d6bc8b1dcf132f8c1"
+        },
+        "metadataSha256": "daa7886c1e3f8c95926e2a53855c6a4c4ef99b7dd87b882992720870bcf7573c",
+        "anchorRecordingId": "apple_music:1738361979",
+        "anchorArtistName": "Nick Barber",
+        "anchorTrackName": "A New Church of Acid"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Martin Roth",
+        "song": "Cosmos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/2a/93/002a933b-9a4d-154a-e421-37bcdf1fec53/mzaf_14425941361853183092.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/3e/46/3c3e4645-5d76-cedc-509d-b30e4f429ec8/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "372.857",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/java/1877916072?i=1877916091&uo=4",
+        "source_url": "https://music.apple.com/us/album/cosmos/1877916072?i=1877916228&uo=4",
+        "recording_id": "apple_music:1877916228",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Martin Roth",
+        "song": "Cosmos",
+        "recordingUrl": "https://music.apple.com/us/album/cosmos/1877916072?i=1877916228&uo=4",
+        "recordingId": "apple_music:1877916228",
+        "provider": "apple_music",
+        "appleTrackId": "1877916228",
+        "releaseTitle": "Ambient House - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/2a/93/002a933b-9a4d-154a-e421-37bcdf1fec53/mzaf_14425941361853183092.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/java/1877916072?i=1877916091&uo=4",
+        "evidenceLabel": "Ambient House - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1877916072",
+        "appleArtistId": "1530243074",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/cosmos/1877916072",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Roth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:09.641Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/2a/93/002a933b-9a4d-154a-e421-37bcdf1fec53/mzaf_14425941361853183092.plus.aac.p.m4a",
+          "sha256": "44c0c1de2e8268f4cc4445d1fbc73d9181c09545ca17f102f8e124225e6bbabb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0303cbe51a0236bee87fa0c150655d61d1a2ca53f84c16c7c43f6bbfe5aee1e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1814623646624836,
+          "checkedAt": "2026-12-18T03:23:09.641Z",
+          "recordingId": "apple_music:1877916228",
+          "artist": "Martin Roth",
+          "song": "Cosmos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/2a/93/002a933b-9a4d-154a-e421-37bcdf1fec53/mzaf_14425941361853183092.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f5e924e3c86af9bebe900eaee8aa26a1529bb99a6095343875574e934e5ad879"
+        },
+        "metadataSha256": "05d6ad9e3d066fa80dea8e5168c8c41ee307b07cb99e94dba566ea868298f88a",
+        "anchorRecordingId": "apple_music:1877916091",
+        "anchorArtistName": "Martin Roth",
+        "anchorTrackName": "Java"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Martin Roth",
+        "song": "Delusion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/ab/10/61ab102a-c5d3-0853-3998-f70887e1bc6f/mzaf_8971234623739607556.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/3e/46/3c3e4645-5d76-cedc-509d-b30e4f429ec8/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "367.166",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/java/1877916072?i=1877916091&uo=4",
+        "source_url": "https://music.apple.com/us/album/delusion/1877916072?i=1877916241&uo=4",
+        "recording_id": "apple_music:1877916241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Martin Roth",
+        "song": "Delusion",
+        "recordingUrl": "https://music.apple.com/us/album/delusion/1877916072?i=1877916241&uo=4",
+        "recordingId": "apple_music:1877916241",
+        "provider": "apple_music",
+        "appleTrackId": "1877916241",
+        "releaseTitle": "Ambient House - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/ab/10/61ab102a-c5d3-0853-3998-f70887e1bc6f/mzaf_8971234623739607556.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/java/1877916072?i=1877916091&uo=4",
+        "evidenceLabel": "Ambient House - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1877916072",
+        "appleArtistId": "1530243074",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/delusion/1877916072",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Roth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:11.570Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/ab/10/61ab102a-c5d3-0853-3998-f70887e1bc6f/mzaf_8971234623739607556.plus.aac.p.m4a",
+          "sha256": "e4bb6db493f90a8d3cc2053c66fa20ade593a003e907a15631a30aeebdc42933",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0303cbe51a0236bee87fa0c150655d61d1a2ca53f84c16c7c43f6bbfe5aee1e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1491717806728303,
+          "checkedAt": "2026-12-18T03:23:11.570Z",
+          "recordingId": "apple_music:1877916241",
+          "artist": "Martin Roth",
+          "song": "Delusion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/ab/10/61ab102a-c5d3-0853-3998-f70887e1bc6f/mzaf_8971234623739607556.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb2f530d920054e83b02ce79be1dd0dc01a8cf79646eeb81ea55d21cd4b09adb"
+        },
+        "metadataSha256": "05d6ad9e3d066fa80dea8e5168c8c41ee307b07cb99e94dba566ea868298f88a",
+        "anchorRecordingId": "apple_music:1877916091",
+        "anchorArtistName": "Martin Roth",
+        "anchorTrackName": "Java"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:09:33.744Z",
+  "checkedAt": "2026-12-18T03:23:13.126Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:267756358",

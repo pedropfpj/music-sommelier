@@ -1437,12 +1437,380 @@
           "receiptSha256": "0cffb4cde86f2a20c1dc3a05004a6cdc1c66e31f38388ca29cb9165e0dcb8427"
         }
       }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Sisso",
+        "song": "Biti No 5",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/4b/b4/5b4bb4b0-6784-ee3f-7528-44cda4e927df/mzaf_3156923099588843897.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/12/89/cf1289e0-1d50-0715-8a1b-5b1c8c293868/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-06",
+        "duration_sec": "302.559",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/biti-no-1/1548359464?i=1548360013&uo=4",
+        "source_url": "https://music.apple.com/us/album/biti-no-5/1548359464?i=1548359465&uo=4",
+        "recording_id": "apple_music:1548359465",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Sisso",
+        "song": "Biti No 5",
+        "recordingUrl": "https://music.apple.com/us/album/biti-no-5/1548359464?i=1548359465&uo=4",
+        "recordingId": "apple_music:1548359465",
+        "provider": "apple_music",
+        "appleTrackId": "1548359465",
+        "releaseTitle": "Mateso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/4b/b4/5b4bb4b0-6784-ee3f-7528-44cda4e927df/mzaf_3156923099588843897.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/biti-no-1/1548359464?i=1548360013&uo=4",
+        "evidenceLabel": "Mateso",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1548359464",
+        "appleArtistId": "476585861",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/biti-no-5/1548359464",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sisso"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:27.044Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/4b/b4/5b4bb4b0-6784-ee3f-7528-44cda4e927df/mzaf_3156923099588843897.plus.aac.p.m4a",
+          "sha256": "29c49f6d635b56866a59138a21feed0918bda9a25b1d107f9171761c9b7df50d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe6829627311023f3677c3d2f1c4e99f17abeb753cd485d03b7c2dda750aadf2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1567949000067808,
+          "checkedAt": "2026-12-18T03:21:27.044Z",
+          "recordingId": "apple_music:1548359465",
+          "artist": "Sisso",
+          "song": "Biti No 5",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/4b/b4/5b4bb4b0-6784-ee3f-7528-44cda4e927df/mzaf_3156923099588843897.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "21cf9d504c1856d530893dacc6283ea230b016a493546f60787d21b06dc8528e"
+        },
+        "metadataSha256": "e0d484f4de916c15e9cc7b23a2ea69875e10175eb03b0e50a2accfe519eb8039",
+        "anchorRecordingId": "apple_music:1548360013",
+        "anchorArtistName": "Sisso",
+        "anchorTrackName": "Biti No 1"
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Sisso",
+        "song": "Biti No 7",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/98/3a/d5983ad2-ea13-12de-704f-3c292441d67f/mzaf_12896498130416581259.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/12/89/cf1289e0-1d50-0715-8a1b-5b1c8c293868/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-06",
+        "duration_sec": "233.896",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/biti-no-1/1548359464?i=1548360013&uo=4",
+        "source_url": "https://music.apple.com/us/album/biti-no-7/1548359464?i=1548360010&uo=4",
+        "recording_id": "apple_music:1548360010",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Sisso",
+        "song": "Biti No 7",
+        "recordingUrl": "https://music.apple.com/us/album/biti-no-7/1548359464?i=1548360010&uo=4",
+        "recordingId": "apple_music:1548360010",
+        "provider": "apple_music",
+        "appleTrackId": "1548360010",
+        "releaseTitle": "Mateso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/98/3a/d5983ad2-ea13-12de-704f-3c292441d67f/mzaf_12896498130416581259.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/biti-no-1/1548359464?i=1548360013&uo=4",
+        "evidenceLabel": "Mateso",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1548359464",
+        "appleArtistId": "476585861",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/biti-no-7/1548359464",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sisso"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:27.714Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/98/3a/d5983ad2-ea13-12de-704f-3c292441d67f/mzaf_12896498130416581259.plus.aac.p.m4a",
+          "sha256": "2d8f907512c4217906706ad8476da8cf6a32f662b1b7b97d0d1883983d323e9b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fe6829627311023f3677c3d2f1c4e99f17abeb753cd485d03b7c2dda750aadf2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140775948997153,
+          "checkedAt": "2026-12-18T03:21:27.714Z",
+          "recordingId": "apple_music:1548360010",
+          "artist": "Sisso",
+          "song": "Biti No 7",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/98/3a/d5983ad2-ea13-12de-704f-3c292441d67f/mzaf_12896498130416581259.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "db9fddc710f370ba1a73b6bbde5e535da2e6022c5ba6c3ef87f188c1ccd9cfbf"
+        },
+        "metadataSha256": "e0d484f4de916c15e9cc7b23a2ea69875e10175eb03b0e50a2accfe519eb8039",
+        "anchorRecordingId": "apple_music:1548360013",
+        "anchorArtistName": "Sisso",
+        "anchorTrackName": "Biti No 1"
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Easy Man",
+        "song": "Kasoro Wewe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a1/c0/d9a1c08f-d6d1-62a1-2e2a-9b08ed585ea1/mzaf_5705501467541701213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/01/0d/33010daf-587a-a350-e1b4-9df8bad50a86/198595356449.jpg/600x600bb.jpg",
+        "release_date": "2024-07-25",
+        "duration_sec": "281.784",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/singeli-kitambi/1758842275?i=1758842290&uo=4",
+        "source_url": "https://music.apple.com/us/album/kasoro-wewe/1758842275?i=1758842276&uo=4",
+        "recording_id": "apple_music:1758842276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Easy Man",
+        "song": "Kasoro Wewe",
+        "recordingUrl": "https://music.apple.com/us/album/kasoro-wewe/1758842275?i=1758842276&uo=4",
+        "recordingId": "apple_music:1758842276",
+        "provider": "apple_music",
+        "appleTrackId": "1758842276",
+        "releaseTitle": "Sound Of Singeli",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a1/c0/d9a1c08f-d6d1-62a1-2e2a-9b08ed585ea1/mzaf_5705501467541701213.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/singeli-kitambi/1758842275?i=1758842290&uo=4",
+        "evidenceLabel": "Sound Of Singeli",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1758842275",
+        "appleArtistId": "1758840339",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/kasoro-wewe/1758842275",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Easy Man"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:39.431Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a1/c0/d9a1c08f-d6d1-62a1-2e2a-9b08ed585ea1/mzaf_5705501467541701213.plus.aac.p.m4a",
+          "sha256": "0d849b06e6bb9a409ec7da8ccb0675718a5eedf7de9a60a15bb83f3777968256",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e29d40bc7f0f43bc5f3a05894018bcf2c98194efae039fe7a6488c3588901d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1631099150071953,
+          "checkedAt": "2026-12-18T03:28:39.431Z",
+          "recordingId": "apple_music:1758842276",
+          "artist": "Easy Man",
+          "song": "Kasoro Wewe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/a1/c0/d9a1c08f-d6d1-62a1-2e2a-9b08ed585ea1/mzaf_5705501467541701213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9e0e9a52d4e88ed29a97a402f191477119f2b811f2cd5d176f38448755a602b"
+        },
+        "metadataSha256": "f460d035fe0faae49f8364273d0fef6dafda101641b24b470f7d510863871ea4",
+        "anchorRecordingId": "apple_music:1758842290",
+        "anchorArtistName": "Easy Man",
+        "anchorTrackName": "Singeli Kitambi"
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Easy Man",
+        "song": "Sasha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/ae/5b/98ae5bde-87f5-9dc1-5a88-c31064e38105/mzaf_526153652565630201.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/01/0d/33010daf-587a-a350-e1b4-9df8bad50a86/198595356449.jpg/600x600bb.jpg",
+        "release_date": "2024-07-25",
+        "duration_sec": "262.009",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/singeli-kitambi/1758842275?i=1758842290&uo=4",
+        "source_url": "https://music.apple.com/us/album/sasha/1758842275?i=1758842277&uo=4",
+        "recording_id": "apple_music:1758842277",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Easy Man",
+        "song": "Sasha",
+        "recordingUrl": "https://music.apple.com/us/album/sasha/1758842275?i=1758842277&uo=4",
+        "recordingId": "apple_music:1758842277",
+        "provider": "apple_music",
+        "appleTrackId": "1758842277",
+        "releaseTitle": "Sound Of Singeli",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/ae/5b/98ae5bde-87f5-9dc1-5a88-c31064e38105/mzaf_526153652565630201.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/singeli-kitambi/1758842275?i=1758842290&uo=4",
+        "evidenceLabel": "Sound Of Singeli",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1758842275",
+        "appleArtistId": "1758840339",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/sasha/1758842275",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Easy Man"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:42.575Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/ae/5b/98ae5bde-87f5-9dc1-5a88-c31064e38105/mzaf_526153652565630201.plus.aac.p.m4a",
+          "sha256": "9eb960998467987ac516a9293b020524acd0659aad2078ebeddc220541f6dee3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e29d40bc7f0f43bc5f3a05894018bcf2c98194efae039fe7a6488c3588901d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1481185923299932,
+          "checkedAt": "2026-12-18T03:28:42.575Z",
+          "recordingId": "apple_music:1758842277",
+          "artist": "Easy Man",
+          "song": "Sasha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/ae/5b/98ae5bde-87f5-9dc1-5a88-c31064e38105/mzaf_526153652565630201.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f04c72839243e8e1fc965efded097621db5aefcac4efc21345ebad28658395a"
+        },
+        "metadataSha256": "f460d035fe0faae49f8364273d0fef6dafda101641b24b470f7d510863871ea4",
+        "anchorRecordingId": "apple_music:1758842290",
+        "anchorArtistName": "Easy Man",
+        "anchorTrackName": "Singeli Kitambi"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:06:34.457Z",
+  "checkedAt": "2026-12-18T03:28:42.575Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1758842290",

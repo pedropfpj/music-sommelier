@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "progressive_psy",
-  "checkedAt": "2026-12-10T20:01:09.444Z",
+  "checkedAt": "2026-12-18T03:22:05.821Z",
   "records": [
     {
       "row": {
@@ -1798,6 +1798,466 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Vibrasphere",
+        "song": "Reservoir",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/90/23/2e9023a1-758d-f5a5-d7a7-03393775fc73/mzaf_17316909178458479404.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e1/f5/96/e1f5961d-5b83-bc81-1fad-211de4e8f665/mzi.svqdqxbv.jpg/600x600bb.jpg",
+        "release_date": "2006-04-11",
+        "duration_sec": "521.173",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/seven-days-to-daylight/180824249?i=180827667&uo=4",
+        "source_url": "https://music.apple.com/gb/album/reservoir/180824249?i=180826054&uo=4",
+        "recording_id": "apple_music:180826054",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Vibrasphere",
+        "song": "Reservoir",
+        "recordingUrl": "https://music.apple.com/gb/album/reservoir/180824249?i=180826054&uo=4",
+        "recordingId": "apple_music:180826054",
+        "provider": "apple_music",
+        "appleTrackId": "180826054",
+        "releaseTitle": "Archipelago",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/90/23/2e9023a1-758d-f5a5-d7a7-03393775fc73/mzaf_17316909178458479404.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/seven-days-to-daylight/180824249?i=180827667&uo=4",
+        "evidenceLabel": "Archipelago",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "180824249",
+        "appleArtistId": "7301023",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/reservoir/180824249",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vibrasphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:59.147Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/90/23/2e9023a1-758d-f5a5-d7a7-03393775fc73/mzaf_17316909178458479404.plus.aac.p.m4a",
+          "sha256": "56b5de10e9780a6b55d4480941bfa4459aa3c7d34a3f9dbef4b701a09d18673c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3e91e3bece51302d955e5a39ec38db7357eb5ec5f1474259f3b5af8d2d0e55fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1769948426607244,
+          "checkedAt": "2026-12-18T03:19:59.147Z",
+          "recordingId": "apple_music:180826054",
+          "artist": "Vibrasphere",
+          "song": "Reservoir",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/90/23/2e9023a1-758d-f5a5-d7a7-03393775fc73/mzaf_17316909178458479404.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b1dca717e5c14aca3f6372475f141928d5e858cc226b8df2e130c9bb67d5b3d"
+        },
+        "metadataSha256": "495fdfba9387c7835bfd76ed025135b1ac0b8262e3d21f0c80bc13a6e5e3d758",
+        "anchorRecordingId": "apple_music:180827667",
+        "anchorArtistName": "Vibrasphere",
+        "anchorTrackName": "Seven Days to Daylight"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Vibrasphere",
+        "song": "Landmark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e6/58/7de6582a-51d2-efda-c6a4-84059edf67f9/mzaf_11788819476894398042.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e1/f5/96/e1f5961d-5b83-bc81-1fad-211de4e8f665/mzi.svqdqxbv.jpg/600x600bb.jpg",
+        "release_date": "2006-04-01",
+        "duration_sec": "518.347",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/seven-days-to-daylight/180824249?i=180827667&uo=4",
+        "source_url": "https://music.apple.com/gb/album/landmark/180824249?i=180826731&uo=4",
+        "recording_id": "apple_music:180826731",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Vibrasphere",
+        "song": "Landmark",
+        "recordingUrl": "https://music.apple.com/gb/album/landmark/180824249?i=180826731&uo=4",
+        "recordingId": "apple_music:180826731",
+        "provider": "apple_music",
+        "appleTrackId": "180826731",
+        "releaseTitle": "Archipelago",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e6/58/7de6582a-51d2-efda-c6a4-84059edf67f9/mzaf_11788819476894398042.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/seven-days-to-daylight/180824249?i=180827667&uo=4",
+        "evidenceLabel": "Archipelago",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "180824249",
+        "appleArtistId": "7301023",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/landmark/180824249",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vibrasphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:00.684Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e6/58/7de6582a-51d2-efda-c6a4-84059edf67f9/mzaf_11788819476894398042.plus.aac.p.m4a",
+          "sha256": "e3a6c6601f2dc327c541c1d613effbad7121d54fa0897f9e94af991db025f856",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3e91e3bece51302d955e5a39ec38db7357eb5ec5f1474259f3b5af8d2d0e55fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1785174789932507,
+          "checkedAt": "2026-12-18T03:20:00.684Z",
+          "recordingId": "apple_music:180826731",
+          "artist": "Vibrasphere",
+          "song": "Landmark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e6/58/7de6582a-51d2-efda-c6a4-84059edf67f9/mzaf_11788819476894398042.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd6e34a223ab2a6e1c03d2260a34fd682dd0259cf78247436149aa64e2e74311"
+        },
+        "metadataSha256": "495fdfba9387c7835bfd76ed025135b1ac0b8262e3d21f0c80bc13a6e5e3d758",
+        "anchorRecordingId": "apple_music:180827667",
+        "anchorArtistName": "Vibrasphere",
+        "anchorTrackName": "Seven Days to Daylight"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Hi Profile",
+        "song": "Angel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/0a/ffe60ae3-8254-c677-70f0-5bdaa25f36d4/mzaf_9730390911011069204.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/91/35/119135ba-d5bc-c2e3-4f4c-d813fea2bb63/0.jpg/600x600bb.jpg",
+        "release_date": "2022-08-10",
+        "duration_sec": "374.07",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/machines-in-heaven/1819333390?i=1819333400&uo=4",
+        "source_url": "https://music.apple.com/gb/album/angel/1819333390?i=1819333391&uo=4",
+        "recording_id": "apple_music:1819333391",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Hi Profile",
+        "song": "Angel",
+        "recordingUrl": "https://music.apple.com/gb/album/angel/1819333390?i=1819333391&uo=4",
+        "recordingId": "apple_music:1819333391",
+        "provider": "apple_music",
+        "appleTrackId": "1819333391",
+        "releaseTitle": "Origins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/0a/ffe60ae3-8254-c677-70f0-5bdaa25f36d4/mzaf_9730390911011069204.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/machines-in-heaven/1819333390?i=1819333400&uo=4",
+        "evidenceLabel": "Origins",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1819333390",
+        "appleArtistId": "326276739",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/angel/1819333390",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hi Profile"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:02.882Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/0a/ffe60ae3-8254-c677-70f0-5bdaa25f36d4/mzaf_9730390911011069204.plus.aac.p.m4a",
+          "sha256": "992f85a4ba0c09d14bc8683cf126056693cff7ab243308cd0e9b9543271c627b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3b945eb0dae8813780cfe971bf2af4aface3e2323344be6880473c2b9e41424d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152731579333185,
+          "checkedAt": "2026-12-18T03:22:02.882Z",
+          "recordingId": "apple_music:1819333391",
+          "artist": "Hi Profile",
+          "song": "Angel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/0a/ffe60ae3-8254-c677-70f0-5bdaa25f36d4/mzaf_9730390911011069204.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8d24b0663f3293f9953683c730a523172b6cd9dcab468a7081f69c1b7f82a0c"
+        },
+        "metadataSha256": "faab3641796810f2fbcb6f3501fd6152d387dc90c50f19759d929899635b6587",
+        "anchorRecordingId": "apple_music:1819333400",
+        "anchorArtistName": "Hi Profile",
+        "anchorTrackName": "Machines in Heaven"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Hi Profile",
+        "song": "Archangel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2d/1a/742d1a86-4927-3815-bb4f-f78c8ce809fc/mzaf_12807403910031322860.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/91/35/119135ba-d5bc-c2e3-4f4c-d813fea2bb63/0.jpg/600x600bb.jpg",
+        "release_date": "2015-11-16",
+        "duration_sec": "562.0",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/machines-in-heaven/1819333390?i=1819333400&uo=4",
+        "source_url": "https://music.apple.com/us/album/archangel/1819333390?i=1819333392&uo=4",
+        "recording_id": "apple_music:1819333392",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Hi Profile",
+        "song": "Archangel",
+        "recordingUrl": "https://music.apple.com/us/album/archangel/1819333390?i=1819333392&uo=4",
+        "recordingId": "apple_music:1819333392",
+        "provider": "apple_music",
+        "appleTrackId": "1819333392",
+        "releaseTitle": "Origins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2d/1a/742d1a86-4927-3815-bb4f-f78c8ce809fc/mzaf_12807403910031322860.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/machines-in-heaven/1819333390?i=1819333400&uo=4",
+        "evidenceLabel": "Origins",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1819333390",
+        "appleArtistId": "326276739",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/archangel/1819333390",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hi Profile"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:05.821Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2d/1a/742d1a86-4927-3815-bb4f-f78c8ce809fc/mzaf_12807403910031322860.plus.aac.p.m4a",
+          "sha256": "c36c3e1dd6c8397adb5ee9a360be41cad386d0e4ac1f4fe1dcc57499910c4b49",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3b945eb0dae8813780cfe971bf2af4aface3e2323344be6880473c2b9e41424d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190425708668875,
+          "checkedAt": "2026-12-18T03:22:05.821Z",
+          "recordingId": "apple_music:1819333392",
+          "artist": "Hi Profile",
+          "song": "Archangel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2d/1a/742d1a86-4927-3815-bb4f-f78c8ce809fc/mzaf_12807403910031322860.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03898044e3d4def88b2a5b043f9fab525c5146f65160b8974d6110961fb5ceba"
+        },
+        "metadataSha256": "ad5ef3683e0d22abb8106b2473f2906be23c80401658612113519ac8afc61fa0",
+        "anchorRecordingId": "apple_music:1819333400",
+        "anchorArtistName": "Hi Profile",
+        "anchorTrackName": "Machines in Heaven"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_psy",
+        "artist": "Motion Drive",
+        "song": "Atoms",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/30/e9/20/30e9207c-b2ec-ab95-f2ff-819db5d1f165/mzaf_4727356500322739817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/98/60/25/mzi.wiysjhuh.jpg/600x600bb.jpg",
+        "release_date": "2010-08-10",
+        "duration_sec": "557.014",
+        "artist_genre": "progressive psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-journey/380126557?i=380126625&uo=4",
+        "source_url": "https://music.apple.com/us/album/atoms/380126557?i=380126561&uo=4",
+        "recording_id": "apple_music:380126561",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_psy",
+        "artist": "Motion Drive",
+        "song": "Atoms",
+        "recordingUrl": "https://music.apple.com/us/album/atoms/380126557?i=380126561&uo=4",
+        "recordingId": "apple_music:380126561",
+        "provider": "apple_music",
+        "appleTrackId": "380126561",
+        "releaseTitle": "In the Dirt",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/30/e9/20/30e9207c-b2ec-ab95-f2ff-819db5d1f165/mzaf_4727356500322739817.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-journey/380126557?i=380126625&uo=4",
+        "evidenceLabel": "In the Dirt",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "380126557",
+        "appleArtistId": "256835458",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/atoms/380126557",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Motion Drive"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:05.367Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/30/e9/20/30e9207c-b2ec-ab95-f2ff-819db5d1f165/mzaf_4727356500322739817.plus.aac.p.m4a",
+          "sha256": "33853d3551a72d2d23a4c76570de2721d69f7b8913a9c9fcfbac4ed7eece18d0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b12dd2a06a4ad106c46540dcedf01f385568ed9f0f5b6a29e600bf85b1e23c0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15548994499969,
+          "checkedAt": "2026-12-18T03:22:05.367Z",
+          "recordingId": "apple_music:380126561",
+          "artist": "Motion Drive",
+          "song": "Atoms",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/30/e9/20/30e9207c-b2ec-ab95-f2ff-819db5d1f165/mzaf_4727356500322739817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "083c7d78eb99e6588ec61104763958208af83064b56ec271785c8a93ca018761"
+        },
+        "metadataSha256": "01ca881f9bc6ea9d0b4b8a6dbc6ab8313c69877e76a75c1f36d920e85828cc5d",
+        "anchorRecordingId": "apple_music:380126625",
+        "anchorArtistName": "Motion Drive",
+        "anchorTrackName": "The journey"
       }
     }
   ],

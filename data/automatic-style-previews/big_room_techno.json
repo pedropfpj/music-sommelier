@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "big_room_techno",
-  "checkedAt": "2026-12-17T20:09:04.561Z",
+  "checkedAt": "2026-12-18T03:29:05.852Z",
   "records": [
     {
       "row": {
@@ -1595,6 +1595,282 @@
           "extraPlayCalls": 0,
           "receiptSha256": "fd95f1b03a46ff21387093c13cc16c89e8280fcc2f4f95e585651544257fb36a"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Simon Carter",
+        "song": "Fat One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/01/ea/c201eaf8-c35c-2d0a-3b91-e1ff4884252a/mzaf_17392423162280422732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/68/42/a36842f4-f1fc-f48b-e743-614a8486b0ca/198500458954.jpg/600x600bb.jpg",
+        "release_date": "2024-08-02",
+        "duration_sec": "345.346",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pain-destroys/1739976265?i=1739976266&uo=4",
+        "source_url": "https://music.apple.com/us/album/fat-one/1739976265?i=1739976267&uo=4",
+        "recording_id": "apple_music:1739976267",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Simon Carter",
+        "song": "Fat One",
+        "recordingUrl": "https://music.apple.com/us/album/fat-one/1739976265?i=1739976267&uo=4",
+        "recordingId": "apple_music:1739976267",
+        "provider": "apple_music",
+        "appleTrackId": "1739976267",
+        "releaseTitle": "Ignite - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/01/ea/c201eaf8-c35c-2d0a-3b91-e1ff4884252a/mzaf_17392423162280422732.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pain-destroys/1739976265?i=1739976266&uo=4",
+        "evidenceLabel": "Ignite - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1739976265",
+        "appleArtistId": "170002341",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fat-one/1739976265",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Simon Carter"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:00.855Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/01/ea/c201eaf8-c35c-2d0a-3b91-e1ff4884252a/mzaf_17392423162280422732.plus.aac.p.m4a",
+          "sha256": "5d3588f86a7f85969114c6b9cfb93ea3e4c4f94700541b34c1857d89da9b5e41",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c467d70fa62aec5c2f30b42862d7b58c78593d20064fe936e94c56e9af82f325",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145538024002142,
+          "checkedAt": "2026-12-18T03:29:00.855Z",
+          "recordingId": "apple_music:1739976267",
+          "artist": "Simon Carter",
+          "song": "Fat One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/01/ea/c201eaf8-c35c-2d0a-3b91-e1ff4884252a/mzaf_17392423162280422732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bce69b1ee38907cbabee51ad163c00976aa35b67fb44e33eddd7120077b60222"
+        },
+        "metadataSha256": "d939d4f6623ef4e9e8db560c8cf202bdaed4f59db84f2233ec8363a87aa1a327",
+        "anchorRecordingId": "apple_music:1739976266",
+        "anchorArtistName": "Simon Carter",
+        "anchorTrackName": "Pain Destroys"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Simon Carter",
+        "song": "Ignite the Dancefloor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/08/65/0008658d-02ca-901c-e288-e9f3b97dc8e8/mzaf_5628239001901436441.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/68/42/a36842f4-f1fc-f48b-e743-614a8486b0ca/198500458954.jpg/600x600bb.jpg",
+        "release_date": "2024-08-02",
+        "duration_sec": "214.066",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pain-destroys/1739976265?i=1739976266&uo=4",
+        "source_url": "https://music.apple.com/us/album/ignite-the-dancefloor/1739976265?i=1739976268&uo=4",
+        "recording_id": "apple_music:1739976268",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Simon Carter",
+        "song": "Ignite the Dancefloor",
+        "recordingUrl": "https://music.apple.com/us/album/ignite-the-dancefloor/1739976265?i=1739976268&uo=4",
+        "recordingId": "apple_music:1739976268",
+        "provider": "apple_music",
+        "appleTrackId": "1739976268",
+        "releaseTitle": "Ignite - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/08/65/0008658d-02ca-901c-e288-e9f3b97dc8e8/mzaf_5628239001901436441.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pain-destroys/1739976265?i=1739976266&uo=4",
+        "evidenceLabel": "Ignite - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1739976265",
+        "appleArtistId": "170002341",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ignite-the-dancefloor/1739976265",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Simon Carter"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:05.852Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/08/65/0008658d-02ca-901c-e288-e9f3b97dc8e8/mzaf_5628239001901436441.plus.aac.p.m4a",
+          "sha256": "0664236d5f860a78ea5d2e736d6213c8ee1f82c7e880951c3fd1d553f0edb01c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c467d70fa62aec5c2f30b42862d7b58c78593d20064fe936e94c56e9af82f325",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1078954570012556,
+          "checkedAt": "2026-12-18T03:29:05.852Z",
+          "recordingId": "apple_music:1739976268",
+          "artist": "Simon Carter",
+          "song": "Ignite the Dancefloor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/08/65/0008658d-02ca-901c-e288-e9f3b97dc8e8/mzaf_5628239001901436441.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5ac6ecff7bfd5fc4a264c2e0112496bcd203212d3085520479be2a4273b15d0c"
+        },
+        "metadataSha256": "d939d4f6623ef4e9e8db560c8cf202bdaed4f59db84f2233ec8363a87aa1a327",
+        "anchorRecordingId": "apple_music:1739976266",
+        "anchorArtistName": "Simon Carter",
+        "anchorTrackName": "Pain Destroys"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Klaps",
+        "song": "Eartickle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f1/a8/1df1a8a4-84b2-3190-9624-492788e56af3/mzaf_17528672901076527103.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/97/83/d6978386-023a-7b25-f0da-ba7d36f435a6/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-05-05",
+        "duration_sec": "357.641",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stuck-in-the-void/1742790637?i=1742790638&uo=4",
+        "source_url": "https://music.apple.com/us/album/eartickle/1742790637?i=1742790639&uo=4",
+        "recording_id": "apple_music:1742790639",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Klaps",
+        "song": "Eartickle",
+        "recordingUrl": "https://music.apple.com/us/album/eartickle/1742790637?i=1742790639&uo=4",
+        "recordingId": "apple_music:1742790639",
+        "provider": "apple_music",
+        "appleTrackId": "1742790639",
+        "releaseTitle": "Stuck in the Void - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f1/a8/1df1a8a4-84b2-3190-9624-492788e56af3/mzaf_17528672901076527103.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stuck-in-the-void/1742790637?i=1742790638&uo=4",
+        "evidenceLabel": "Stuck in the Void - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1742790637",
+        "appleArtistId": "430879110",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/eartickle/1742790637",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Klaps"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:56.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f1/a8/1df1a8a4-84b2-3190-9624-492788e56af3/mzaf_17528672901076527103.plus.aac.p.m4a",
+          "sha256": "9efbae1ba646a43fdf05d083bab5dea2b1af1fe36593e7da57e795154a723532",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.00254,
+            "pcmBytes": 5296544
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2456848fd505613d242d9f988eb94b8459cb19d98e9b730b354cc6e9b7338dc2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1753777883353997,
+          "checkedAt": "2026-12-18T03:28:56.961Z",
+          "recordingId": "apple_music:1742790639",
+          "artist": "Klaps",
+          "song": "Eartickle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f1/a8/1df1a8a4-84b2-3190-9624-492788e56af3/mzaf_17528672901076527103.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "973de3db88b4a0694751ec5a2368e2b10c5004c57a61df215d9117e9dea81331"
+        },
+        "metadataSha256": "3c2517bb8c2af76d00b7823d6ee2c939f0a3a26129c655020f13dc3bca8c62ba",
+        "anchorRecordingId": "apple_music:1742790638",
+        "anchorArtistName": "Klaps",
+        "anchorTrackName": "Stuck In The Void"
       }
     }
   ],

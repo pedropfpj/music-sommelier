@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jackin_house",
-  "checkedAt": "2026-12-17T20:08:54.784Z",
+  "checkedAt": "2026-12-18T03:22:13.994Z",
   "records": [
     {
       "row": {
@@ -1965,6 +1965,374 @@
           "extraPlayCalls": 0,
           "receiptSha256": "f0bbb36ba564ab770aa45b1adda5f8c363a555e30e652a39f08507faba723632"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "DJ Sneak",
+        "song": "Expand Your Horizons",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/70/42/8c/70428c71-7cc9-2a26-2e02-5876ffb12d4c/mzaf_10442904791481557039.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/57/c0/e957c064-2b4c-88a4-b36d-42da0f7fd752/8718026035976.png/600x600bb.jpg",
+        "release_date": "1995-01-05",
+        "duration_sec": "509.266",
+        "artist_genre": "jackin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/show-me-the-way/1199100125?i=1199100263&uo=4",
+        "source_url": "https://music.apple.com/br/album/expand-your-horizons/1199100125?i=1199100259&uo=4",
+        "recording_id": "apple_music:1199100259",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "DJ Sneak",
+        "song": "Expand Your Horizons",
+        "recordingUrl": "https://music.apple.com/br/album/expand-your-horizons/1199100125?i=1199100259&uo=4",
+        "recordingId": "apple_music:1199100259",
+        "provider": "apple_music",
+        "appleTrackId": "1199100259",
+        "releaseTitle": "Polyester (The Complete Story)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/70/42/8c/70428c71-7cc9-2a26-2e02-5876ffb12d4c/mzaf_10442904791481557039.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/show-me-the-way/1199100125?i=1199100263&uo=4",
+        "evidenceLabel": "Polyester (The Complete Story)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1199100125",
+        "appleArtistId": "4040231",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/expand-your-horizons/1199100125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Sneak"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:10.002Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/70/42/8c/70428c71-7cc9-2a26-2e02-5876ffb12d4c/mzaf_10442904791481557039.plus.aac.p.m4a",
+          "sha256": "c1e49d4e437b0fba38a4ae411d948c3462d0dad434e38b93099cbcf62ec34c1f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3ba8bcf35d3d67d5d62a929480c51e4f2e94729f3a24eff123c78aade5f7cfa5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1514819079874328,
+          "checkedAt": "2026-12-18T03:22:10.002Z",
+          "recordingId": "apple_music:1199100259",
+          "artist": "DJ Sneak",
+          "song": "Expand Your Horizons",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/70/42/8c/70428c71-7cc9-2a26-2e02-5876ffb12d4c/mzaf_10442904791481557039.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81ad133fe977d44a1dc75bb4e3537d8643d1b54150700d6dadc0b2d4bd2b5713"
+        },
+        "metadataSha256": "aded9b0f71fea03e84022e965dfbec5dc34d94755eecdf3f2698fcfe7eb46c7e",
+        "anchorRecordingId": "apple_music:1199100263",
+        "anchorArtistName": "DJ Sneak",
+        "anchorTrackName": "Show Me The Way"
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "DJ Sneak",
+        "song": "Who's the Boss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/a2/ca/90/a2ca901c-9945-4c49-7616-6502c8e73b4a/mzaf_3827208923927081116.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/57/c0/e957c064-2b4c-88a4-b36d-42da0f7fd752/8718026035976.png/600x600bb.jpg",
+        "release_date": "1995-01-05",
+        "duration_sec": "374.17",
+        "artist_genre": "jackin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/show-me-the-way/1199100125?i=1199100263&uo=4",
+        "source_url": "https://music.apple.com/de/album/whos-the-boss/1199100125?i=1199100260&uo=4",
+        "recording_id": "apple_music:1199100260",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "DJ Sneak",
+        "song": "Who's the Boss",
+        "recordingUrl": "https://music.apple.com/de/album/whos-the-boss/1199100125?i=1199100260&uo=4",
+        "recordingId": "apple_music:1199100260",
+        "provider": "apple_music",
+        "appleTrackId": "1199100260",
+        "releaseTitle": "Polyester (The Complete Story)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/a2/ca/90/a2ca901c-9945-4c49-7616-6502c8e73b4a/mzaf_3827208923927081116.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/show-me-the-way/1199100125?i=1199100263&uo=4",
+        "evidenceLabel": "Polyester (The Complete Story)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1199100125",
+        "appleArtistId": "4040231",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/de/album/whos-the-boss/1199100125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Sneak"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:13.994Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/a2/ca/90/a2ca901c-9945-4c49-7616-6502c8e73b4a/mzaf_3827208923927081116.plus.aac.p.m4a",
+          "sha256": "a0263432040456918624c47bb324800046bb14e93308ed76bcc4fe668e448542",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3ba8bcf35d3d67d5d62a929480c51e4f2e94729f3a24eff123c78aade5f7cfa5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.114183315328343,
+          "checkedAt": "2026-12-18T03:22:13.994Z",
+          "recordingId": "apple_music:1199100260",
+          "artist": "DJ Sneak",
+          "song": "Who's the Boss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/a2/ca/90/a2ca901c-9945-4c49-7616-6502c8e73b4a/mzaf_3827208923927081116.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "246fd59565362d124fb5b83ecb9b08fa9c5ea00fda760fce01d6aeb666198b1e"
+        },
+        "metadataSha256": "2ac525157e6d913eceecc04a7fb4c1a4153309b59a7b716fd9110c3dc6f7adad",
+        "anchorRecordingId": "apple_music:1199100263",
+        "anchorArtistName": "DJ Sneak",
+        "anchorTrackName": "Show Me The Way"
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Mark Farina",
+        "song": "Leaving SF",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/d7/e4/aed7e461-0c0c-e9cf-0f20-fa198579e5f8/mzaf_3536230982478494199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d01/h12/s03.cmmmxueg.jpg/600x600bb.jpg",
+        "release_date": "2003-10-07",
+        "duration_sec": "250.507",
+        "artist_genre": "jackin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/to-do/2859073?i=2858988&uo=4",
+        "source_url": "https://music.apple.com/de/album/leaving-sf/2859073?i=2858977&uo=4",
+        "recording_id": "apple_music:2858977",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Mark Farina",
+        "song": "Leaving SF",
+        "recordingUrl": "https://music.apple.com/de/album/leaving-sf/2859073?i=2858977&uo=4",
+        "recordingId": "apple_music:2858977",
+        "provider": "apple_music",
+        "appleTrackId": "2858977",
+        "releaseTitle": "Air Farina",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/d7/e4/aed7e461-0c0c-e9cf-0f20-fa198579e5f8/mzaf_3536230982478494199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/to-do/2859073?i=2858988&uo=4",
+        "evidenceLabel": "Air Farina",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "2859073",
+        "appleArtistId": "2856635",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/leaving-sf/2859073",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mark Farina"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:30.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/d7/e4/aed7e461-0c0c-e9cf-0f20-fa198579e5f8/mzaf_3536230982478494199.plus.aac.p.m4a",
+          "sha256": "dfcad0ab2c6ab182cc88081c1c8e8f7660cf4c925826c62a58f3fbdb897e1e10",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e7c61036351cbddfdee0c16366202f4beae96c36c73f516c330d20d0195aacd",
+          "width": 352,
+          "height": 350,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1921773846571404,
+          "checkedAt": "2026-12-18T03:21:30.066Z",
+          "recordingId": "apple_music:2858977",
+          "artist": "Mark Farina",
+          "song": "Leaving SF",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/d7/e4/aed7e461-0c0c-e9cf-0f20-fa198579e5f8/mzaf_3536230982478494199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fca119d99be627d25279645d31299997ecc1124fa443a68ebcabda7a1306e2f8"
+        },
+        "metadataSha256": "f0237c28d453f6c5fe3c8673c4e86169b72398997b9a1952889c6ff6b456a5e9",
+        "anchorRecordingId": "apple_music:2858988",
+        "anchorArtistName": "Mark Farina",
+        "anchorTrackName": "To Do"
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Mark Farina",
+        "song": "Talk to Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/e5/79/a0e57905-0b02-02d3-0950-facb14f36dc9/mzaf_11421020312096124769.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d01/h12/s03.cmmmxueg.jpg/600x600bb.jpg",
+        "release_date": "2003-10-07",
+        "duration_sec": "239.8",
+        "artist_genre": "jackin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/to-do/2859073?i=2858988&uo=4",
+        "source_url": "https://music.apple.com/de/album/talk-to-me/2859073?i=2859009&uo=4",
+        "recording_id": "apple_music:2859009",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Mark Farina",
+        "song": "Talk to Me",
+        "recordingUrl": "https://music.apple.com/de/album/talk-to-me/2859073?i=2859009&uo=4",
+        "recordingId": "apple_music:2859009",
+        "provider": "apple_music",
+        "appleTrackId": "2859009",
+        "releaseTitle": "Air Farina",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/e5/79/a0e57905-0b02-02d3-0950-facb14f36dc9/mzaf_11421020312096124769.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/to-do/2859073?i=2858988&uo=4",
+        "evidenceLabel": "Air Farina",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "2859073",
+        "appleArtistId": "2856635",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/talk-to-me/2859073",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mark Farina"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:32.743Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/e5/79/a0e57905-0b02-02d3-0950-facb14f36dc9/mzaf_11421020312096124769.plus.aac.p.m4a",
+          "sha256": "a851fb644f87968ae0580624199aadd54105b1237b59987d9814c3e83d4e9eff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e7c61036351cbddfdee0c16366202f4beae96c36c73f516c330d20d0195aacd",
+          "width": 352,
+          "height": 350,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1394609863333844,
+          "checkedAt": "2026-12-18T03:21:32.743Z",
+          "recordingId": "apple_music:2859009",
+          "artist": "Mark Farina",
+          "song": "Talk to Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/e5/79/a0e57905-0b02-02d3-0950-facb14f36dc9/mzaf_11421020312096124769.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee587faffcca45838de93d0cff1b00a18bc9940a19b91feaed3c3dcddf497868"
+        },
+        "metadataSha256": "f0237c28d453f6c5fe3c8673c4e86169b72398997b9a1952889c6ff6b456a5e9",
+        "anchorRecordingId": "apple_music:2858988",
+        "anchorArtistName": "Mark Farina",
+        "anchorTrackName": "To Do"
       }
     }
   ],

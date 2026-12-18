@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "melodic_techno",
-  "checkedAt": "2026-12-13T22:23:52.660Z",
+  "checkedAt": "2026-12-18T03:30:20.437Z",
   "records": [
     {
       "row": {
@@ -441,6 +441,466 @@
           "receiptSha256": "6de40047a85478abc0095e54fb042e72af4ee55f1da74ee8275784f01c7351e5",
           "approvedInputRecordSha256": "2f4c09483b9e36f079847e5eb652f9d072a0d9630585a5b77ffbc2d321df5172"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_techno",
+        "artist": "Recondite",
+        "song": "Capable",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/12/c3/1912c342-e5bd-e522-ecb4-f7b1d4504591/mzaf_9255652805084553860.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/6c/25/b8/6c25b8dc-dc4b-8da9-13a1-e5bc671375bc/804297827315.jpg/600x600bb.jpg",
+        "release_date": "2016-11-11",
+        "duration_sec": "436.234",
+        "artist_genre": "melodic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/corvus/1159446352?i=1159446869&uo=4",
+        "source_url": "https://music.apple.com/us/album/capable/1159446352?i=1159446865&uo=4",
+        "recording_id": "apple_music:1159446865",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_techno",
+        "artist": "Recondite",
+        "song": "Capable",
+        "recordingUrl": "https://music.apple.com/us/album/capable/1159446352?i=1159446865&uo=4",
+        "recordingId": "apple_music:1159446865",
+        "provider": "apple_music",
+        "appleTrackId": "1159446865",
+        "releaseTitle": "Corvus",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/12/c3/1912c342-e5bd-e522-ecb4-f7b1d4504591/mzaf_9255652805084553860.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/corvus/1159446352?i=1159446869&uo=4",
+        "evidenceLabel": "Corvus",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1159446352",
+        "appleArtistId": "468047391",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/capable/1159446352",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Recondite"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:17.859Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/12/c3/1912c342-e5bd-e522-ecb4-f7b1d4504591/mzaf_9255652805084553860.plus.aac.p.m4a",
+          "sha256": "cb4948c405d401e85d9b953c0f9ac49d09dc1f66b7f18eddbe6c49f92c39bd03",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46c76be842a493a89029bfd73b2379265816b4a43b360faa9f528c6fe1f81730",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1958412579980693,
+          "checkedAt": "2026-12-18T03:30:17.859Z",
+          "recordingId": "apple_music:1159446865",
+          "artist": "Recondite",
+          "song": "Capable",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/12/c3/1912c342-e5bd-e522-ecb4-f7b1d4504591/mzaf_9255652805084553860.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "89022dcdd221503c8646d94049b434a768c933f4abcf49759979647f7d0758f6"
+        },
+        "metadataSha256": "8685cc8652c79aa873758d0abe64ef5428a40ecc1927ecdb41f5158000988b1a",
+        "anchorRecordingId": "apple_music:1159446869",
+        "anchorArtistName": "Recondite",
+        "anchorTrackName": "Corvus"
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_techno",
+        "artist": "Stephan Bodzin",
+        "song": "Earth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/bb/7d/c8bb7d45-5f95-f63a-596a-2aa25bbb88f9/mzaf_8809960054186537879.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/d4/d3/1ad4d313-9426-efa5-56c5-2c967fe7c518/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-10-08",
+        "duration_sec": "452.877",
+        "artist_genre": "melodic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/collider/1583971189?i=1583972173&uo=4",
+        "source_url": "https://music.apple.com/gb/album/earth/1583971189?i=1583971194&uo=4",
+        "recording_id": "apple_music:1583971194",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_techno",
+        "artist": "Stephan Bodzin",
+        "song": "Earth",
+        "recordingUrl": "https://music.apple.com/gb/album/earth/1583971189?i=1583971194&uo=4",
+        "recordingId": "apple_music:1583971194",
+        "provider": "apple_music",
+        "appleTrackId": "1583971194",
+        "releaseTitle": "Boavista",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/bb/7d/c8bb7d45-5f95-f63a-596a-2aa25bbb88f9/mzaf_8809960054186537879.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/collider/1583971189?i=1583972173&uo=4",
+        "evidenceLabel": "Boavista",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1583971189",
+        "appleArtistId": "110835036",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/earth/1583971189",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stephan Bodzin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:15.447Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/bb/7d/c8bb7d45-5f95-f63a-596a-2aa25bbb88f9/mzaf_8809960054186537879.plus.aac.p.m4a",
+          "sha256": "a7c75cc03abcf5248b162fc4db2076523be8e7cba3c25a30ca24a25bf858ca3a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "973e21d0351b861dc0d3fa17360457f41544ef5e82dc98f2cb0ee34ab5a8885a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1063040016581316,
+          "checkedAt": "2026-12-18T03:30:15.447Z",
+          "recordingId": "apple_music:1583971194",
+          "artist": "Stephan Bodzin",
+          "song": "Earth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/bb/7d/c8bb7d45-5f95-f63a-596a-2aa25bbb88f9/mzaf_8809960054186537879.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d6c24e7d37c5a4a58d23c71fc3bb9f1850b7d2fdc1e280babcb7f9c34ab9dbd"
+        },
+        "metadataSha256": "950a5829b1e22ea2104e2a9cd8408fbdd0079f1aef7f81632f0d4b0c2710c0d5",
+        "anchorRecordingId": "apple_music:1583972173",
+        "anchorArtistName": "Stephan Bodzin",
+        "anchorTrackName": "Collider"
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_techno",
+        "artist": "Rodriguez Jr.",
+        "song": "An Evidence Of Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/a1/91/fea1911f-5692-288f-1947-24ec828163e4/mzaf_18172010991946592518.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/84/7f/8c847f87-e938-2b23-2629-a8087b5d5552/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-02",
+        "duration_sec": "257.989",
+        "artist_genre": "melodic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/heal-me/1711075145?i=1711075506&uo=4",
+        "source_url": "https://music.apple.com/gb/album/an-evidence-of-time/1711075145?i=1711075495&uo=4",
+        "recording_id": "apple_music:1711075495",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_techno",
+        "artist": "Rodriguez Jr.",
+        "song": "An Evidence Of Time",
+        "recordingUrl": "https://music.apple.com/gb/album/an-evidence-of-time/1711075145?i=1711075495&uo=4",
+        "recordingId": "apple_music:1711075495",
+        "provider": "apple_music",
+        "appleTrackId": "1711075495",
+        "releaseTitle": "Baobab",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/a1/91/fea1911f-5692-288f-1947-24ec828163e4/mzaf_18172010991946592518.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/heal-me/1711075145?i=1711075506&uo=4",
+        "evidenceLabel": "Baobab",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1711075145",
+        "appleArtistId": "128219119",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/an-evidence-of-time/1711075145",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rodriguez Jr."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:17.668Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/a1/91/fea1911f-5692-288f-1947-24ec828163e4/mzaf_18172010991946592518.plus.aac.p.m4a",
+          "sha256": "46690d94ce97bc50757c5deecd8d89b4ea976ed1167dee44d5186237ac36e844",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7465327b1018a01e212a97194bee15d03cdf4052403a60d2d9684f2887921817",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188633747335201,
+          "checkedAt": "2026-12-18T03:30:17.668Z",
+          "recordingId": "apple_music:1711075495",
+          "artist": "Rodriguez Jr.",
+          "song": "An Evidence Of Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/a1/91/fea1911f-5692-288f-1947-24ec828163e4/mzaf_18172010991946592518.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba7cd8e95fbc1b7e87174f982b5b9967f3fbe2674baf3d3dace0df8ced02da42"
+        },
+        "metadataSha256": "950a5829b1e22ea2104e2a9cd8408fbdd0079f1aef7f81632f0d4b0c2710c0d5",
+        "anchorRecordingId": "apple_music:1711075506",
+        "anchorArtistName": "Rodriguez Jr.",
+        "anchorTrackName": "Heal Me"
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_techno",
+        "artist": "Patrice Bäumel",
+        "song": "The Hatchet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ab/18/6eab18c3-1864-47fc-7038-d25d1ca9c302/mzaf_5995487806639222891.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/7a/ef/c47aefa9-2464-67cc-d0a4-805d6bb64e7d/425135320715_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-04-06",
+        "duration_sec": "406.435",
+        "artist_genre": "melodic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/serpent/1716714981?i=1716714985&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-hatchet/1716714981?i=1716714984&uo=4",
+        "recording_id": "apple_music:1716714984",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_techno",
+        "artist": "Patrice Bäumel",
+        "song": "The Hatchet",
+        "recordingUrl": "https://music.apple.com/gb/album/the-hatchet/1716714981?i=1716714984&uo=4",
+        "recordingId": "apple_music:1716714984",
+        "provider": "apple_music",
+        "appleTrackId": "1716714984",
+        "releaseTitle": "The Hatchet - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ab/18/6eab18c3-1864-47fc-7038-d25d1ca9c302/mzaf_5995487806639222891.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/serpent/1716714981?i=1716714985&uo=4",
+        "evidenceLabel": "The Hatchet - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1716714981",
+        "appleArtistId": "214854277",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/the-hatchet/1716714981",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Patrice Bäumel"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:17.712Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ab/18/6eab18c3-1864-47fc-7038-d25d1ca9c302/mzaf_5995487806639222891.plus.aac.p.m4a",
+          "sha256": "89f35bb814d90c4cc280435972965d2a15c523deeab28caa709e99a7209ec403",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc992614601f8a35fbf524f344a6fd2e595817cdf7e1327c8bac40cc1c059039",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1454458463296366,
+          "checkedAt": "2026-12-18T03:30:17.712Z",
+          "recordingId": "apple_music:1716714984",
+          "artist": "Patrice Bäumel",
+          "song": "The Hatchet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ab/18/6eab18c3-1864-47fc-7038-d25d1ca9c302/mzaf_5995487806639222891.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "63388c64d604c5d897f72c2d51eda167ca541851e1eefb08671f8b2ecc7dac6b"
+        },
+        "metadataSha256": "a06c13a5fc4b376f825bc9823b25734928cf6fc667f2b5d7747965e45d694978",
+        "anchorRecordingId": "apple_music:1716714985",
+        "anchorArtistName": "Patrice Bäumel",
+        "anchorTrackName": "Serpent"
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_techno",
+        "artist": "Recondite",
+        "song": "Baro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/7f/d3/a27fd361-ed31-058f-1935-04107fa83c2b/mzaf_3572799067208697998.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/cc/0a/04cc0ab3-4bf8-6e20-0d74-0083926aa017/0810458010083.png/600x600bb.jpg",
+        "release_date": "2014-11-10",
+        "duration_sec": "355.84",
+        "artist_genre": "melodic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/buteo/921967050?i=921967061&uo=4",
+        "source_url": "https://music.apple.com/us/album/baro/921967050?i=921967057&uo=4",
+        "recording_id": "apple_music:921967057",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_techno",
+        "artist": "Recondite",
+        "song": "Baro",
+        "recordingUrl": "https://music.apple.com/us/album/baro/921967050?i=921967057&uo=4",
+        "recordingId": "apple_music:921967057",
+        "provider": "apple_music",
+        "appleTrackId": "921967057",
+        "releaseTitle": "Iffy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/7f/d3/a27fd361-ed31-058f-1935-04107fa83c2b/mzaf_3572799067208697998.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/buteo/921967050?i=921967061&uo=4",
+        "evidenceLabel": "Iffy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "921967050",
+        "appleArtistId": "468047391",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/baro/921967050",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Recondite"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:20.437Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/7f/d3/a27fd361-ed31-058f-1935-04107fa83c2b/mzaf_3572799067208697998.plus.aac.p.m4a",
+          "sha256": "7971e98be9929e4f6e9a7fe0477205ea1c275130ff6444d98eb80554c8f2248e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1e6d09680b3eaa5589d410841812c92913cc9afc484e8adf86b42c4858b3f3e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.201854496334463,
+          "checkedAt": "2026-12-18T03:30:20.437Z",
+          "recordingId": "apple_music:921967057",
+          "artist": "Recondite",
+          "song": "Baro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/7f/d3/a27fd361-ed31-058f-1935-04107fa83c2b/mzaf_3572799067208697998.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "873ff1742537bdcd1d6e218fe70c620c97faced3a8b4554184340002e9db5f87"
+        },
+        "metadataSha256": "8685cc8652c79aa873758d0abe64ef5428a40ecc1927ecdb41f5158000988b1a",
+        "anchorRecordingId": "apple_music:921967061",
+        "anchorArtistName": "Recondite",
+        "anchorTrackName": "Buteo"
       }
     }
   ],

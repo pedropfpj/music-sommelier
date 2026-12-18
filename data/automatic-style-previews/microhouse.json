@@ -1793,12 +1793,1392 @@
           "receiptSha256": "746f2ce0f60f34ce489b57804da629542560ac2811b81af3b84769d87f621f4a"
         }
       }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Akufen",
+        "song": "My Blue House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/80/76/9880764c-f0f7-6bda-f6f2-34b6bd6e8cce/mzaf_18261041787317636734.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a2/12/59/a21259ba-8091-f267-72ba-3a5242240b8c/4251648404422_3000.jpg/600x600bb.jpg",
+        "release_date": "2019-04-29",
+        "duration_sec": "417.022",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-look-delicious/1459366128?i=1459366133&uo=4",
+        "source_url": "https://music.apple.com/us/album/my-blue-house/1459366128?i=1459366130&uo=4",
+        "recording_id": "apple_music:1459366130",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Akufen",
+        "song": "My Blue House",
+        "recordingUrl": "https://music.apple.com/us/album/my-blue-house/1459366128?i=1459366130&uo=4",
+        "recordingId": "apple_music:1459366130",
+        "provider": "apple_music",
+        "appleTrackId": "1459366130",
+        "releaseTitle": "My Blue House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/80/76/9880764c-f0f7-6bda-f6f2-34b6bd6e8cce/mzaf_18261041787317636734.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-look-delicious/1459366128?i=1459366133&uo=4",
+        "evidenceLabel": "My Blue House - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459366128",
+        "appleArtistId": "1498625105",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/my-blue-house/1459366128",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Akufen"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:48.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/80/76/9880764c-f0f7-6bda-f6f2-34b6bd6e8cce/mzaf_18261041787317636734.plus.aac.p.m4a",
+          "sha256": "48dddf69357d8b1d4268bf1a1216978c06e77b6d607e127728ecb5ce15014169",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bfb2028d38bc163b106754da95d501c0ac31a2875cc1933cd1cfe97fdbd77ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187350705992971,
+          "checkedAt": "2026-12-18T03:27:48.171Z",
+          "recordingId": "apple_music:1459366130",
+          "artist": "Akufen",
+          "song": "My Blue House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/80/76/9880764c-f0f7-6bda-f6f2-34b6bd6e8cce/mzaf_18261041787317636734.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e6832540ecd4fb50bccd9047cde7aa8ad27abee42a7672df5f26b46b35eb6081"
+        },
+        "metadataSha256": "73b1511232d82a5476caf9f9f9f211270ddb2c833c67d502594c31291f113d88",
+        "anchorRecordingId": "apple_music:1459366133",
+        "anchorArtistName": "Akufen",
+        "anchorTrackName": "You Look Delicious"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Akufen",
+        "song": "Forever in Love With You (To Camille)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/c8/c7/3dc8c766-3700-e6d7-f9b8-8b50eb03063e/mzaf_6036562436092951608.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a2/12/59/a21259ba-8091-f267-72ba-3a5242240b8c/4251648404422_3000.jpg/600x600bb.jpg",
+        "release_date": "2019-04-29",
+        "duration_sec": "436.078",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-look-delicious/1459366128?i=1459366133&uo=4",
+        "source_url": "https://music.apple.com/us/album/forever-in-love-with-you-to-camille/1459366128?i=1459366132&uo=4",
+        "recording_id": "apple_music:1459366132",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Akufen",
+        "song": "Forever in Love With You (To Camille)",
+        "recordingUrl": "https://music.apple.com/us/album/forever-in-love-with-you-to-camille/1459366128?i=1459366132&uo=4",
+        "recordingId": "apple_music:1459366132",
+        "provider": "apple_music",
+        "appleTrackId": "1459366132",
+        "releaseTitle": "My Blue House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/c8/c7/3dc8c766-3700-e6d7-f9b8-8b50eb03063e/mzaf_6036562436092951608.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-look-delicious/1459366128?i=1459366133&uo=4",
+        "evidenceLabel": "My Blue House - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459366128",
+        "appleArtistId": "1498625105",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/forever-in-love-with-you-to-camille/1459366128",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Akufen"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:52.320Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/c8/c7/3dc8c766-3700-e6d7-f9b8-8b50eb03063e/mzaf_6036562436092951608.plus.aac.p.m4a",
+          "sha256": "33250e879e7dac7c651d6f0f8631524e1837ecb940831e6a047fc1f6d6e53d1f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3bfb2028d38bc163b106754da95d501c0ac31a2875cc1933cd1cfe97fdbd77ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1493246026654034,
+          "checkedAt": "2026-12-18T03:27:52.320Z",
+          "recordingId": "apple_music:1459366132",
+          "artist": "Akufen",
+          "song": "Forever in Love With You (To Camille)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/c8/c7/3dc8c766-3700-e6d7-f9b8-8b50eb03063e/mzaf_6036562436092951608.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9fb039547ebb6b0cca429350a84a1b9c80922d19165855629f0381a8dad219f"
+        },
+        "metadataSha256": "73b1511232d82a5476caf9f9f9f211270ddb2c833c67d502594c31291f113d88",
+        "anchorRecordingId": "apple_music:1459366133",
+        "anchorArtistName": "Akufen",
+        "anchorTrackName": "You Look Delicious"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Isolée",
+        "song": "Logiciel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c9/79/17c979a7-3e48-a2c4-dc87-4afd4f3774e7/mzaf_17705203944813453580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/ce/5b/f8ce5b27-1e1f-fa05-4d4c-3b82a8067f52/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "328.387",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beau-mot-plage/1783616587?i=1783616596&uo=4",
+        "source_url": "https://music.apple.com/us/album/logiciel/1783616587?i=1783616591&uo=4",
+        "recording_id": "apple_music:1783616591",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Isolée",
+        "song": "Logiciel",
+        "recordingUrl": "https://music.apple.com/us/album/logiciel/1783616587?i=1783616591&uo=4",
+        "recordingId": "apple_music:1783616591",
+        "provider": "apple_music",
+        "appleTrackId": "1783616591",
+        "releaseTitle": "Rest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c9/79/17c979a7-3e48-a2c4-dc87-4afd4f3774e7/mzaf_17705203944813453580.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beau-mot-plage/1783616587?i=1783616596&uo=4",
+        "evidenceLabel": "Rest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783616587",
+        "appleArtistId": "4040057",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/logiciel/1783616587",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Isolée"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:17.969Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c9/79/17c979a7-3e48-a2c4-dc87-4afd4f3774e7/mzaf_17705203944813453580.plus.aac.p.m4a",
+          "sha256": "b4ea4957e976a5de9f4319eb7ec318d545861b6b5624d400befd036db13bf063",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19a7e3f956e269039e62616fed0c2f087bb13698ebbf23ec233e04e16f7d25f7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1389621616687755,
+          "checkedAt": "2026-12-18T03:20:17.969Z",
+          "recordingId": "apple_music:1783616591",
+          "artist": "Isolée",
+          "song": "Logiciel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c9/79/17c979a7-3e48-a2c4-dc87-4afd4f3774e7/mzaf_17705203944813453580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d35b47e786d0b0f1e11593a0eabdd37673516633e7c07efb133c77e2f0c142f9"
+        },
+        "metadataSha256": "8deb5c48b8914381e54403b04278c93b63850433231d990ce3eec4a8090aeaf7",
+        "anchorRecordingId": "apple_music:1783616596",
+        "anchorArtistName": "Isolée",
+        "anchorTrackName": "Beau mot plage"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Isolée",
+        "song": "I Owe You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/8d/2b/ed8d2b67-18f6-f0a8-49e6-94b07fd3cf87/mzaf_2499241029374558585.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/ce/5b/f8ce5b27-1e1f-fa05-4d4c-3b82a8067f52/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "366.867",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beau-mot-plage/1783616587?i=1783616596&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-owe-you/1783616587?i=1783616594&uo=4",
+        "recording_id": "apple_music:1783616594",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Isolée",
+        "song": "I Owe You",
+        "recordingUrl": "https://music.apple.com/us/album/i-owe-you/1783616587?i=1783616594&uo=4",
+        "recordingId": "apple_music:1783616594",
+        "provider": "apple_music",
+        "appleTrackId": "1783616594",
+        "releaseTitle": "Rest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/8d/2b/ed8d2b67-18f6-f0a8-49e6-94b07fd3cf87/mzaf_2499241029374558585.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beau-mot-plage/1783616587?i=1783616596&uo=4",
+        "evidenceLabel": "Rest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783616587",
+        "appleArtistId": "4040057",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/i-owe-you/1783616587",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Isolée"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:17.796Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/8d/2b/ed8d2b67-18f6-f0a8-49e6-94b07fd3cf87/mzaf_2499241029374558585.plus.aac.p.m4a",
+          "sha256": "aedf01c69a804f4975ed635c1e668d6baed88ad6ce21fd901c6cdd6518821eab",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19a7e3f956e269039e62616fed0c2f087bb13698ebbf23ec233e04e16f7d25f7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1360597470027223,
+          "checkedAt": "2026-12-18T03:20:17.796Z",
+          "recordingId": "apple_music:1783616594",
+          "artist": "Isolée",
+          "song": "I Owe You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/8d/2b/ed8d2b67-18f6-f0a8-49e6-94b07fd3cf87/mzaf_2499241029374558585.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40b433664766c1a929ea0bc048fd11ab0cebb6d4376592367fcd1c76d618d9bc"
+        },
+        "metadataSha256": "8deb5c48b8914381e54403b04278c93b63850433231d990ce3eec4a8090aeaf7",
+        "anchorRecordingId": "apple_music:1783616596",
+        "anchorArtistName": "Isolée",
+        "anchorTrackName": "Beau mot plage"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Cobblestone Jazz",
+        "song": "Slap the Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/d1/ff/5ed1ff15-e573-9cd3-2a65-c0efc08a3e7a/mzaf_9006988308578637952.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/11/33/d0/mzi.bvkndovy.jpg/600x600bb.jpg",
+        "release_date": "2007-10-15",
+        "duration_sec": "419.227",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lime-in-da-coconut/265967783?i=265970365&uo=4",
+        "source_url": "https://music.apple.com/us/album/slap-the-back/265967783?i=265968722&uo=4",
+        "recording_id": "apple_music:265968722",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Cobblestone Jazz",
+        "song": "Slap the Back",
+        "recordingUrl": "https://music.apple.com/us/album/slap-the-back/265967783?i=265968722&uo=4",
+        "recordingId": "apple_music:265968722",
+        "provider": "apple_music",
+        "appleTrackId": "265968722",
+        "releaseTitle": "23 Seconds (Bonus Track Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/d1/ff/5ed1ff15-e573-9cd3-2a65-c0efc08a3e7a/mzaf_9006988308578637952.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lime-in-da-coconut/265967783?i=265970365&uo=4",
+        "evidenceLabel": "23 Seconds (Bonus Track Version)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "265967783",
+        "appleArtistId": "252803471",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/slap-the-back/265967783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cobblestone Jazz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:07.710Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/d1/ff/5ed1ff15-e573-9cd3-2a65-c0efc08a3e7a/mzaf_9006988308578637952.plus.aac.p.m4a",
+          "sha256": "e51d774372a17a2d9cce22dd21592cc1bed83a45561c7c20bb0db535901632c8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d970f082a4e8ab378fc5ca380797eb1303130cc32d9d13a2ac35db14eb784757",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.184131223665254,
+          "checkedAt": "2026-12-18T03:28:07.710Z",
+          "recordingId": "apple_music:265968722",
+          "artist": "Cobblestone Jazz",
+          "song": "Slap the Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/d1/ff/5ed1ff15-e573-9cd3-2a65-c0efc08a3e7a/mzaf_9006988308578637952.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf3e89d4c08a9357a0041136a7bb77f143f2eb716f11e0167109fa7f8c0059a8"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:265970365",
+        "anchorArtistName": "Cobblestone Jazz",
+        "anchorTrackName": "Lime In Da Coconut"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Cobblestone Jazz",
+        "song": "Hired Touch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/98/45/d8984556-c316-ff2f-73c8-030f30239c46/mzaf_8691529350245802275.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/11/33/d0/mzi.bvkndovy.jpg/600x600bb.jpg",
+        "release_date": "2007-10-15",
+        "duration_sec": "428.787",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lime-in-da-coconut/265967783?i=265970365&uo=4",
+        "source_url": "https://music.apple.com/us/album/hired-touch/265967783?i=265973908&uo=4",
+        "recording_id": "apple_music:265973908",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Cobblestone Jazz",
+        "song": "Hired Touch",
+        "recordingUrl": "https://music.apple.com/us/album/hired-touch/265967783?i=265973908&uo=4",
+        "recordingId": "apple_music:265973908",
+        "provider": "apple_music",
+        "appleTrackId": "265973908",
+        "releaseTitle": "23 Seconds (Bonus Track Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/98/45/d8984556-c316-ff2f-73c8-030f30239c46/mzaf_8691529350245802275.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lime-in-da-coconut/265967783?i=265970365&uo=4",
+        "evidenceLabel": "23 Seconds (Bonus Track Version)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "265967783",
+        "appleArtistId": "252803471",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hired-touch/265967783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cobblestone Jazz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:59.136Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/98/45/d8984556-c316-ff2f-73c8-030f30239c46/mzaf_8691529350245802275.plus.aac.p.m4a",
+          "sha256": "dcc9e739c03cdd403ca54dda105b0319947e6134ab1f4ac254ad1959ef0f7b51",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d970f082a4e8ab378fc5ca380797eb1303130cc32d9d13a2ac35db14eb784757",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143329098673841,
+          "checkedAt": "2026-12-18T03:27:59.136Z",
+          "recordingId": "apple_music:265973908",
+          "artist": "Cobblestone Jazz",
+          "song": "Hired Touch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/98/45/d8984556-c316-ff2f-73c8-030f30239c46/mzaf_8691529350245802275.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "877aabe8854998beefc456367147103c61e8888a7a02e41941f5c0c3a50cd553"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:265970365",
+        "anchorArtistName": "Cobblestone Jazz",
+        "anchorTrackName": "Lime In Da Coconut"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "James Holden",
+        "song": "10101",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/8d/c0/ec8dc0ac-7c2b-7807-6adf-7f446db36305/mzaf_13361061245789375604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/71/d2/52/mzi.smauobls.tif/600x600bb.jpg",
+        "release_date": "2006-10-30",
+        "duration_sec": "365.307",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lump/275762367?i=275762386&uo=4",
+        "source_url": "https://music.apple.com/us/album/10101/275762367?i=275762395&uo=4",
+        "recording_id": "apple_music:275762395",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "James Holden",
+        "song": "10101",
+        "recordingUrl": "https://music.apple.com/us/album/10101/275762367?i=275762395&uo=4",
+        "recordingId": "apple_music:275762395",
+        "provider": "apple_music",
+        "appleTrackId": "275762395",
+        "releaseTitle": "The Idiots Are Winning",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/8d/c0/ec8dc0ac-7c2b-7807-6adf-7f446db36305/mzaf_13361061245789375604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lump/275762367?i=275762386&uo=4",
+        "evidenceLabel": "The Idiots Are Winning",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "275762367",
+        "appleArtistId": "27010214",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/10101/275762367",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "James Holden"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:03.057Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/8d/c0/ec8dc0ac-7c2b-7807-6adf-7f446db36305/mzaf_13361061245789375604.plus.aac.p.m4a",
+          "sha256": "a04b149131a730222671d6338da4e2836acd2745f9007ca1135a03b7a3eabf5a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b93f79c13cba3675e454b003dc752b77a99d09b8a8056da6f79eb4ba011b7dc4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1409633223248252,
+          "checkedAt": "2026-12-18T03:28:03.057Z",
+          "recordingId": "apple_music:275762395",
+          "artist": "James Holden",
+          "song": "10101",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/8d/c0/ec8dc0ac-7c2b-7807-6adf-7f446db36305/mzaf_13361061245789375604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e1988c2f7c815e81f37fb64b29cb173f38638dfb8f5ebd22824bdc4f9d1377da"
+        },
+        "metadataSha256": "a25109117ed80f0dc8fed222b87623685a014398d480b5b64356e96740528244",
+        "anchorRecordingId": "apple_music:275762386",
+        "anchorArtistName": "James Holden",
+        "anchorTrackName": "Lump"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Michael Mayer",
+        "song": "Privat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/fb/d5/f4fbd5f5-4fb7-3a92-1828-cc38bc4dd42f/mzaf_10732739839822882933.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/4f/20/mzi.vvacbxup.tif/600x600bb.jpg",
+        "release_date": "2003-12-01",
+        "duration_sec": "354.867",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/touch/282222958?i=282223023&uo=4",
+        "source_url": "https://music.apple.com/us/album/privat/282222958?i=282223082&uo=4",
+        "recording_id": "apple_music:282223082",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Michael Mayer",
+        "song": "Privat",
+        "recordingUrl": "https://music.apple.com/us/album/privat/282222958?i=282223082&uo=4",
+        "recordingId": "apple_music:282223082",
+        "provider": "apple_music",
+        "appleTrackId": "282223082",
+        "releaseTitle": "Touch",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/fb/d5/f4fbd5f5-4fb7-3a92-1828-cc38bc4dd42f/mzaf_10732739839822882933.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/touch/282222958?i=282223023&uo=4",
+        "evidenceLabel": "Touch",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282222958",
+        "appleArtistId": "40725172",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/privat/282222958",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Michael Mayer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:59.223Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/fb/d5/f4fbd5f5-4fb7-3a92-1828-cc38bc4dd42f/mzaf_10732739839822882933.plus.aac.p.m4a",
+          "sha256": "87a238555e1f5b0dece77fafc994c0de44dd27ed214a97a8a350aecd26a00e60",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "625b6f41ef550985cfb8afa0883200a648fe0e651329fffcafc11563e0f33963",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1462938573327808,
+          "checkedAt": "2026-12-18T03:27:59.223Z",
+          "recordingId": "apple_music:282223082",
+          "artist": "Michael Mayer",
+          "song": "Privat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/fb/d5/f4fbd5f5-4fb7-3a92-1828-cc38bc4dd42f/mzaf_10732739839822882933.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a74eb1f81912a482a8c407fbb2e5af265599b790f606c3a2f0200d13e2a19888"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:282223023",
+        "anchorArtistName": "Michael Mayer",
+        "anchorTrackName": "Touch"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Closer Musik",
+        "song": "Departures",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/d3/cf/afd3cff4-b06b-af09-04d0-0cc63aede66b/mzaf_3967909285706337102.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6a/27/dd/mzi.ialifutc.tif/600x600bb.jpg",
+        "release_date": "2001-07-31",
+        "duration_sec": "442.72",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/closer-dancer/282227751?i=282227758&uo=4",
+        "source_url": "https://music.apple.com/us/album/departures/282227751?i=282227767&uo=4",
+        "recording_id": "apple_music:282227767",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Closer Musik",
+        "song": "Departures",
+        "recordingUrl": "https://music.apple.com/us/album/departures/282227751?i=282227767&uo=4",
+        "recordingId": "apple_music:282227767",
+        "provider": "apple_music",
+        "appleTrackId": "282227767",
+        "releaseTitle": "After Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/d3/cf/afd3cff4-b06b-af09-04d0-0cc63aede66b/mzaf_3967909285706337102.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/closer-dancer/282227751?i=282227758&uo=4",
+        "evidenceLabel": "After Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282227751",
+        "appleArtistId": "67675069",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/departures/282227751",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Closer Musik"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:57.694Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/d3/cf/afd3cff4-b06b-af09-04d0-0cc63aede66b/mzaf_3967909285706337102.plus.aac.p.m4a",
+          "sha256": "fb512fa8236fd29e36280eb972809240346bf1b200f97292f3482a095924b15a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1d679ae260a89b102026fcb9ea85609bfc4d2f7112ea1ee1cc233c89d57b41c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153516460669094,
+          "checkedAt": "2026-12-18T03:27:57.694Z",
+          "recordingId": "apple_music:282227767",
+          "artist": "Closer Musik",
+          "song": "Departures",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/d3/cf/afd3cff4-b06b-af09-04d0-0cc63aede66b/mzaf_3967909285706337102.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "79405f3d93f6d2be023a54b0b70d592d16884768b8b7bb672fe5ec95c53b95d1"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:282227758",
+        "anchorArtistName": "Closer Musik",
+        "anchorTrackName": "Closer Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Closer Musik",
+        "song": "Giganten",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/16/52/7d16528c-a729-5be0-3bc6-03efaeff64a0/mzaf_15082909143748824881.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6a/27/dd/mzi.ialifutc.tif/600x600bb.jpg",
+        "release_date": "2002-04-02",
+        "duration_sec": "552.427",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/closer-dancer/282227751?i=282227758&uo=4",
+        "source_url": "https://music.apple.com/us/album/giganten/282227751?i=282227798&uo=4",
+        "recording_id": "apple_music:282227798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Closer Musik",
+        "song": "Giganten",
+        "recordingUrl": "https://music.apple.com/us/album/giganten/282227751?i=282227798&uo=4",
+        "recordingId": "apple_music:282227798",
+        "provider": "apple_music",
+        "appleTrackId": "282227798",
+        "releaseTitle": "After Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/16/52/7d16528c-a729-5be0-3bc6-03efaeff64a0/mzaf_15082909143748824881.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/closer-dancer/282227751?i=282227758&uo=4",
+        "evidenceLabel": "After Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282227751",
+        "appleArtistId": "67675069",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/giganten/282227751",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Closer Musik"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:12.703Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/16/52/7d16528c-a729-5be0-3bc6-03efaeff64a0/mzaf_15082909143748824881.plus.aac.p.m4a",
+          "sha256": "ca580f5a8e0b7b4b42b274e031f960444cee55d494a2e8771153f92ed4cd85af",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1d679ae260a89b102026fcb9ea85609bfc4d2f7112ea1ee1cc233c89d57b41c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1433658873427945,
+          "checkedAt": "2026-12-18T03:28:12.703Z",
+          "recordingId": "apple_music:282227798",
+          "artist": "Closer Musik",
+          "song": "Giganten",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/16/52/7d16528c-a729-5be0-3bc6-03efaeff64a0/mzaf_15082909143748824881.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f3f8ee7ffac8c33b7824138042d5ad3ad242f388accde744174e684109a9ef99"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:282227758",
+        "anchorArtistName": "Closer Musik",
+        "anchorTrackName": "Closer Dancer"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Studio 1",
+        "song": "Green",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d8/3f/37/d83f37f1-5d10-563d-ecab-341d792065f9/mzaf_8293871077956888488.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/28/83/4e/mzi.foqnvbtx.jpg/600x600bb.jpg",
+        "release_date": "1997-04-07",
+        "duration_sec": "282.2",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/yellow/302348742?i=302348762&uo=4",
+        "source_url": "https://music.apple.com/us/album/green/302348742?i=302348750&uo=4",
+        "recording_id": "apple_music:302348750",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Studio 1",
+        "song": "Green",
+        "recordingUrl": "https://music.apple.com/us/album/green/302348742?i=302348750&uo=4",
+        "recordingId": "apple_music:302348750",
+        "provider": "apple_music",
+        "appleTrackId": "302348750",
+        "releaseTitle": "Studio 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d8/3f/37/d83f37f1-5d10-563d-ecab-341d792065f9/mzaf_8293871077956888488.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/yellow/302348742?i=302348762&uo=4",
+        "evidenceLabel": "Studio 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "302348742",
+        "appleArtistId": "287109952",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/green/302348742",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Studio 1"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:50.252Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d8/3f/37/d83f37f1-5d10-563d-ecab-341d792065f9/mzaf_8293871077956888488.plus.aac.p.m4a",
+          "sha256": "363d08e05bb3971a88c5eb2a3ddac2bbdafb1f0d902e08e35b5793e583fb77b9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4a69368ddc67dcdc92d5fd148cba3f7698b1f89d2b182e3cb9be97c42e372e8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.134345117002331,
+          "checkedAt": "2026-12-18T03:27:50.252Z",
+          "recordingId": "apple_music:302348750",
+          "artist": "Studio 1",
+          "song": "Green",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d8/3f/37/d83f37f1-5d10-563d-ecab-341d792065f9/mzaf_8293871077956888488.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5734840a5630bf72f63ff459975c6b4d18992fe9568a09ac205bc58e823a62ef"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:302348762",
+        "anchorArtistName": "Studio 1",
+        "anchorTrackName": "Yellow"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Farben",
+        "song": "Love Oh Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/56/21/0e56217b-e035-6877-7840-7c36f5cf37df/mzaf_5215482620862680186.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/55/84/mzi.wzjehgba.jpg/600x600bb.jpg",
+        "release_date": "2002-04-08",
+        "duration_sec": "414.827",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/so-much-love/415660880?i=415660912&uo=4",
+        "source_url": "https://music.apple.com/gb/album/love-oh-love/415660880?i=415660890&uo=4",
+        "recording_id": "apple_music:415660890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Farben",
+        "song": "Love Oh Love",
+        "recordingUrl": "https://music.apple.com/gb/album/love-oh-love/415660880?i=415660890&uo=4",
+        "recordingId": "apple_music:415660890",
+        "provider": "apple_music",
+        "appleTrackId": "415660890",
+        "releaseTitle": "Farben Says_Don't Fight Phrases",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/56/21/0e56217b-e035-6877-7840-7c36f5cf37df/mzaf_5215482620862680186.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/so-much-love/415660880?i=415660912&uo=4",
+        "evidenceLabel": "Farben Says_Don't Fight Phrases",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "415660880",
+        "appleArtistId": "5434436",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/love-oh-love/415660880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farben"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:45.486Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/56/21/0e56217b-e035-6877-7840-7c36f5cf37df/mzaf_5215482620862680186.plus.aac.p.m4a",
+          "sha256": "da711ac166a20586ea4681d9aae330956bbb6a6e239fd28d7b8d18df0e285f8e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81bff070037c85e26533c723758814d9e63aa6b131f064f22c10eeede0e6051e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146388653663779,
+          "checkedAt": "2026-12-18T03:27:45.486Z",
+          "recordingId": "apple_music:415660890",
+          "artist": "Farben",
+          "song": "Love Oh Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/56/21/0e56217b-e035-6877-7840-7c36f5cf37df/mzaf_5215482620862680186.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "76e6bb0d7e3babe6ebb431f917171b444f71b503fa5cc9bbfeb0bf0fade65268"
+        },
+        "metadataSha256": "838f3d48607f555adc6a573804479562619fd1cfeb83a55a9749a858eda9cdb3",
+        "anchorRecordingId": "apple_music:415660912",
+        "anchorArtistName": "Farben",
+        "anchorTrackName": "So Much Love"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Farben",
+        "song": "Love To Love You Baby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1d/c1/35/1dc135b8-83e0-97e5-6b85-ace44c5f7630/mzaf_3164354822173326637.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/55/84/mzi.wzjehgba.jpg/600x600bb.jpg",
+        "release_date": "2002-04-08",
+        "duration_sec": "376.547",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/so-much-love/415660880?i=415660912&uo=4",
+        "source_url": "https://music.apple.com/gb/album/love-to-love-you-baby/415660880?i=415660892&uo=4",
+        "recording_id": "apple_music:415660892",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Farben",
+        "song": "Love To Love You Baby",
+        "recordingUrl": "https://music.apple.com/gb/album/love-to-love-you-baby/415660880?i=415660892&uo=4",
+        "recordingId": "apple_music:415660892",
+        "provider": "apple_music",
+        "appleTrackId": "415660892",
+        "releaseTitle": "Farben Says_Don't Fight Phrases",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1d/c1/35/1dc135b8-83e0-97e5-6b85-ace44c5f7630/mzaf_3164354822173326637.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/so-much-love/415660880?i=415660912&uo=4",
+        "evidenceLabel": "Farben Says_Don't Fight Phrases",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "415660880",
+        "appleArtistId": "5434436",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/love-to-love-you-baby/415660880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farben"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:51.995Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1d/c1/35/1dc135b8-83e0-97e5-6b85-ace44c5f7630/mzaf_3164354822173326637.plus.aac.p.m4a",
+          "sha256": "ea8cdefcb326b71853f49e6e9b2d93a99a40066ce644a3af3c57e0709cd1cc91",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81bff070037c85e26533c723758814d9e63aa6b131f064f22c10eeede0e6051e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149779710659157,
+          "checkedAt": "2026-12-18T03:27:51.995Z",
+          "recordingId": "apple_music:415660892",
+          "artist": "Farben",
+          "song": "Love To Love You Baby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1d/c1/35/1dc135b8-83e0-97e5-6b85-ace44c5f7630/mzaf_3164354822173326637.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57195532de0baa7e3c979bb81ab2d1e9dea01dc4418e0f2115b46fd929d8cc22"
+        },
+        "metadataSha256": "838f3d48607f555adc6a573804479562619fd1cfeb83a55a9749a858eda9cdb3",
+        "anchorRecordingId": "apple_music:415660912",
+        "anchorArtistName": "Farben",
+        "anchorTrackName": "So Much Love"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Efdemin",
+        "song": "Knocking At the Grand",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/ef/08/e5ef0896-004f-4da3-d994-0efa2a138795/mzaf_15950807042111721264.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ce/d6/de/mzi.cpdjjjib.jpg/600x600bb.jpg",
+        "release_date": "2007-05-07",
+        "duration_sec": "308.533",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bergwein/441159892?i=441159987&uo=4",
+        "source_url": "https://music.apple.com/us/album/knocking-at-the-grand/441159892?i=441159905&uo=4",
+        "recording_id": "apple_music:441159905",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Efdemin",
+        "song": "Knocking At the Grand",
+        "recordingUrl": "https://music.apple.com/us/album/knocking-at-the-grand/441159892?i=441159905&uo=4",
+        "recordingId": "apple_music:441159905",
+        "provider": "apple_music",
+        "appleTrackId": "441159905",
+        "releaseTitle": "Efdemin",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/ef/08/e5ef0896-004f-4da3-d994-0efa2a138795/mzaf_15950807042111721264.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bergwein/441159892?i=441159987&uo=4",
+        "evidenceLabel": "Efdemin",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "441159892",
+        "appleArtistId": "187025980",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/knocking-at-the-grand/441159892",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Efdemin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:51.035Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/ef/08/e5ef0896-004f-4da3-d994-0efa2a138795/mzaf_15950807042111721264.plus.aac.p.m4a",
+          "sha256": "16d8ffca8e620290399f1bc99c5ad24cdaaef0627262f42a02239eb5dd62a740",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "39dd74958138ea91542489d289a97f4f99e7c183c608554f7618cdd30eca26e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1497154590069316,
+          "checkedAt": "2026-12-18T03:27:51.035Z",
+          "recordingId": "apple_music:441159905",
+          "artist": "Efdemin",
+          "song": "Knocking At the Grand",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/ef/08/e5ef0896-004f-4da3-d994-0efa2a138795/mzaf_15950807042111721264.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90fc6d1efb13340b76dab2b239b8715e33da5dbc099ac9f21704cf992b4fa51d"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:441159987",
+        "anchorArtistName": "Efdemin",
+        "anchorTrackName": "Bergwein"
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Efdemin",
+        "song": "Lohn & Brot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/10/bb/a810bb15-aa3f-a9ca-45c8-58f251874e14/mzaf_1826224868711798496.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ce/d6/de/mzi.cpdjjjib.jpg/600x600bb.jpg",
+        "release_date": "2007-05-07",
+        "duration_sec": "487.2",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bergwein/441159892?i=441159987&uo=4",
+        "source_url": "https://music.apple.com/us/album/lohn-brot/441159892?i=441159934&uo=4",
+        "recording_id": "apple_music:441159934",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Efdemin",
+        "song": "Lohn & Brot",
+        "recordingUrl": "https://music.apple.com/us/album/lohn-brot/441159892?i=441159934&uo=4",
+        "recordingId": "apple_music:441159934",
+        "provider": "apple_music",
+        "appleTrackId": "441159934",
+        "releaseTitle": "Efdemin",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/10/bb/a810bb15-aa3f-a9ca-45c8-58f251874e14/mzaf_1826224868711798496.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bergwein/441159892?i=441159987&uo=4",
+        "evidenceLabel": "Efdemin",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "441159892",
+        "appleArtistId": "187025980",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lohn-brot/441159892",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Efdemin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:57.429Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/10/bb/a810bb15-aa3f-a9ca-45c8-58f251874e14/mzaf_1826224868711798496.plus.aac.p.m4a",
+          "sha256": "1c168c5bdcc1f438009d91b8eb8639d05e1b2021dcc39f01151aef1bb3717b21",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "39dd74958138ea91542489d289a97f4f99e7c183c608554f7618cdd30eca26e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1445518126614935,
+          "checkedAt": "2026-12-18T03:27:57.429Z",
+          "recordingId": "apple_music:441159934",
+          "artist": "Efdemin",
+          "song": "Lohn & Brot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/10/bb/a810bb15-aa3f-a9ca-45c8-58f251874e14/mzaf_1826224868711798496.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "47dfb8f28ffce5e21aa8ebae8c043c9da4a0d9e2f6ea2e0ed22ea77557f2873f"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:441159987",
+        "anchorArtistName": "Efdemin",
+        "anchorTrackName": "Bergwein"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T22:06:19.379Z",
+  "checkedAt": "2026-12-18T03:28:12.703Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:265970365",

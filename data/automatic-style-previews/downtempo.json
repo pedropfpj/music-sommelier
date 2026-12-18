@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "downtempo",
-  "checkedAt": "2026-12-18T01:13:31.547Z",
+  "checkedAt": "2026-12-18T03:31:52.191Z",
   "records": [
     {
       "row": {
@@ -1140,6 +1140,650 @@
         "metadataSha256": "8b1f13031a646b04cc5e3fe4b96bd3bd333311d102307ce557d6df1c27a87d3f",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 874
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Biosphere",
+        "song": "Shenzhou",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/b2/b9/60b2b954-9a44-ef5d-b027-dc0e40542d47/mzaf_74355442496170754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7f/7d/af/7f7dafe8-f3a6-5b0b-4f42-6da236a60e3e/5050580682696.png/600x600bb.jpg",
+        "release_date": "2002-05-01",
+        "duration_sec": "299.284",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/ancient-campfire/1309578060?i=1309578067&uo=4",
+        "source_url": "https://music.apple.com/us/album/shenzhou/1309578060?i=1309578064&uo=4",
+        "recording_id": "apple_music:1309578064",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Biosphere",
+        "song": "Shenzhou",
+        "recordingUrl": "https://music.apple.com/us/album/shenzhou/1309578060?i=1309578064&uo=4",
+        "recordingId": "apple_music:1309578064",
+        "provider": "apple_music",
+        "appleTrackId": "1309578064",
+        "releaseTitle": "Shenzhou (Reissue)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/b2/b9/60b2b954-9a44-ef5d-b027-dc0e40542d47/mzaf_74355442496170754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/ancient-campfire/1309578060?i=1309578067&uo=4",
+        "evidenceLabel": "Shenzhou (Reissue)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1309578060",
+        "appleArtistId": "741110886",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/shenzhou/1309578060",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Biosphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:52.191Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/b2/b9/60b2b954-9a44-ef5d-b027-dc0e40542d47/mzaf_74355442496170754.plus.aac.p.m4a",
+          "sha256": "abde2cecf5256dddf1c3b31d8aa25b7fa9bff78b18f61d3a457a0a8c1f56bc24",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "846e0e83de54b4223d7ed0fd627af4f4679c292459e0df469dcecfdd8111e3c3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153612127994411,
+          "checkedAt": "2026-12-18T03:31:52.191Z",
+          "recordingId": "apple_music:1309578064",
+          "artist": "Biosphere",
+          "song": "Shenzhou",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/b2/b9/60b2b954-9a44-ef5d-b027-dc0e40542d47/mzaf_74355442496170754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10f5b944c67f15ca0cda7db1b412d2a67adab87bca337322103671ee38581d8d"
+        },
+        "metadataSha256": "bbced3a84ff3882432f9e9190305ea7b291dcc678e64da2f5cd4aa0001459bea",
+        "anchorRecordingId": "apple_music:1309578067",
+        "anchorArtistName": "Biosphere",
+        "anchorTrackName": "Ancient Campfire"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Duncan Thornley",
+        "song": "Crofton Mist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/97/d0/4197d072-2fa0-6a7a-ac8d-ed7c5efffc48/mzaf_1338190698201746342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/d1/e5/c1d1e54b-d988-38e0-6b8e-74791d1568ef/1963627049113_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-15",
+        "duration_sec": "255.605",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/capricorn/1614659634?i=1614659635&uo=4",
+        "source_url": "https://music.apple.com/us/album/crofton-mist/1614659634?i=1614659637&uo=4",
+        "recording_id": "apple_music:1614659637",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Duncan Thornley",
+        "song": "Crofton Mist",
+        "recordingUrl": "https://music.apple.com/us/album/crofton-mist/1614659634?i=1614659637&uo=4",
+        "recordingId": "apple_music:1614659637",
+        "provider": "apple_music",
+        "appleTrackId": "1614659637",
+        "releaseTitle": "Downtempo Chillout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/97/d0/4197d072-2fa0-6a7a-ac8d-ed7c5efffc48/mzaf_1338190698201746342.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/capricorn/1614659634?i=1614659635&uo=4",
+        "evidenceLabel": "Downtempo Chillout",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614659634",
+        "appleArtistId": "1090577834",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/crofton-mist/1614659634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Duncan Thornley"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:13.515Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/97/d0/4197d072-2fa0-6a7a-ac8d-ed7c5efffc48/mzaf_1338190698201746342.plus.aac.p.m4a",
+          "sha256": "06d93957a37f0728ed6a41761122ee7f2fc0f7ccb90b62fd21247d34e2dc2fc7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "149142bda00088592ca732dfd33cbe83c57bee2133b255991572e9030ec91903",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1737708326635965,
+          "checkedAt": "2026-12-18T03:24:13.515Z",
+          "recordingId": "apple_music:1614659637",
+          "artist": "Duncan Thornley",
+          "song": "Crofton Mist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/97/d0/4197d072-2fa0-6a7a-ac8d-ed7c5efffc48/mzaf_1338190698201746342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef7f51832233fd7b86ed45e8a88d993a38c5aba8f53df774fc984e03b3936728"
+        },
+        "metadataSha256": "07163ba6189a45cfd76e18f9f1ba28980d2c247dd11d1e13c5ba1211576b7d0b",
+        "anchorRecordingId": "apple_music:1614659635",
+        "anchorArtistName": "Duncan Thornley",
+        "anchorTrackName": "Capricorn"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Duncan Thornley",
+        "song": "Invisible",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4d/6e/ce/4d6ecee3-8045-4212-2304-68e6ba80b7be/mzaf_1038509336299109590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/d1/e5/c1d1e54b-d988-38e0-6b8e-74791d1568ef/1963627049113_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-15",
+        "duration_sec": "285.269",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/capricorn/1614659634?i=1614659635&uo=4",
+        "source_url": "https://music.apple.com/us/album/invisible/1614659634?i=1614659640&uo=4",
+        "recording_id": "apple_music:1614659640",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Duncan Thornley",
+        "song": "Invisible",
+        "recordingUrl": "https://music.apple.com/us/album/invisible/1614659634?i=1614659640&uo=4",
+        "recordingId": "apple_music:1614659640",
+        "provider": "apple_music",
+        "appleTrackId": "1614659640",
+        "releaseTitle": "Downtempo Chillout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4d/6e/ce/4d6ecee3-8045-4212-2304-68e6ba80b7be/mzaf_1038509336299109590.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/capricorn/1614659634?i=1614659635&uo=4",
+        "evidenceLabel": "Downtempo Chillout",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614659634",
+        "appleArtistId": "1090577834",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/invisible/1614659634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Duncan Thornley"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:17.326Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4d/6e/ce/4d6ecee3-8045-4212-2304-68e6ba80b7be/mzaf_1038509336299109590.plus.aac.p.m4a",
+          "sha256": "9225053550eaea3aef85f8936b2ff1fb71c2e3f5fe08f0e56410f3ef37471fbf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "149142bda00088592ca732dfd33cbe83c57bee2133b255991572e9030ec91903",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197927431670642,
+          "checkedAt": "2026-12-18T03:24:17.326Z",
+          "recordingId": "apple_music:1614659640",
+          "artist": "Duncan Thornley",
+          "song": "Invisible",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4d/6e/ce/4d6ecee3-8045-4212-2304-68e6ba80b7be/mzaf_1038509336299109590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31e567143ffb5d3246d931564f1593498617c2f4aba19fd3e8e1644a0fe16b56"
+        },
+        "metadataSha256": "07163ba6189a45cfd76e18f9f1ba28980d2c247dd11d1e13c5ba1211576b7d0b",
+        "anchorRecordingId": "apple_music:1614659635",
+        "anchorArtistName": "Duncan Thornley",
+        "anchorTrackName": "Capricorn"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Human Shape",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/f4/39/d1f439ae-f039-dd5c-8ca5-8a55086bd39a/mzaf_9084774957117977256.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/be/cf/01becf41-7eea-2e33-1c56-c10c481bf5d1/196779283741.png/600x600bb.jpg",
+        "release_date": "2022-04-08",
+        "duration_sec": "206.37",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "source_url": "https://music.apple.com/us/album/human-shape/1766270763?i=1766270765&uo=4",
+        "recording_id": "apple_music:1766270765",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Human Shape",
+        "recordingUrl": "https://music.apple.com/us/album/human-shape/1766270763?i=1766270765&uo=4",
+        "recordingId": "apple_music:1766270765",
+        "provider": "apple_music",
+        "appleTrackId": "1766270765",
+        "releaseTitle": "Dream Soup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/f4/39/d1f439ae-f039-dd5c-8ca5-8a55086bd39a/mzaf_9084774957117977256.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/its-ok-its-not-ok/1766270763?i=1766270766&uo=4",
+        "evidenceLabel": "Dream Soup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1766270763",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/human-shape/1766270763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:33.502Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/f4/39/d1f439ae-f039-dd5c-8ca5-8a55086bd39a/mzaf_9084774957117977256.plus.aac.p.m4a",
+          "sha256": "ec6c96ba20daf06ead1945da99e1e23f7bee83e252236668efee10fb17daa374",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8512b99bd2af8a82f1c9184f793c80cdcc377fc35c3b20d628ec2d624008513f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1615535536645716,
+          "checkedAt": "2026-12-18T03:30:33.502Z",
+          "recordingId": "apple_music:1766270765",
+          "artist": "Mindchatter",
+          "song": "Human Shape",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/f4/39/d1f439ae-f039-dd5c-8ca5-8a55086bd39a/mzaf_9084774957117977256.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "afedbde30f469712ef12fad16c01262d29bed7e5c997a7fd7ee69e3318f8092b"
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1766270766",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "It's Ok (it's Not Ok)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Blame Game",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/c7/86/c7c7861c-d997-7869-4d32-7e2761c685da/mzaf_667712010213087636.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/8c/32/868c3275-2989-e1f7-248a-6aa482597528/195597280734.png/600x600bb.jpg",
+        "release_date": "2020-10-21",
+        "duration_sec": "201.255",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "source_url": "https://music.apple.com/us/album/blame-game/1767145668?i=1767145819&uo=4",
+        "recording_id": "apple_music:1767145819",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mindchatter",
+        "song": "Blame Game",
+        "recordingUrl": "https://music.apple.com/us/album/blame-game/1767145668?i=1767145819&uo=4",
+        "recordingId": "apple_music:1767145819",
+        "provider": "apple_music",
+        "appleTrackId": "1767145819",
+        "releaseTitle": "Imaginary Audience",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/c7/86/c7c7861c-d997-7869-4d32-7e2761c685da/mzaf_667712010213087636.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scared-to-go-home/1767145668?i=1767145821&uo=4",
+        "evidenceLabel": "Imaginary Audience",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1767145668",
+        "appleArtistId": "1448296984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/blame-game/1767145668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindchatter"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:33.857Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/c7/86/c7c7861c-d997-7869-4d32-7e2761c685da/mzaf_667712010213087636.plus.aac.p.m4a",
+          "sha256": "015b864bf270cea5dca5a69b1dae3b65a170c5152ac9fc4833639ab268d1db0a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ccd1f356aa83b8848aed090775fa848145dab87ac4c60c1bbded9fa3c1e63161",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1765764666654124,
+          "checkedAt": "2026-12-18T03:30:33.857Z",
+          "recordingId": "apple_music:1767145819",
+          "artist": "Mindchatter",
+          "song": "Blame Game",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/c7/86/c7c7861c-d997-7869-4d32-7e2761c685da/mzaf_667712010213087636.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cf3cd74fd5093333c6088568047983e919a70d733e48f3187d10f1fc7d75bc5f"
+        },
+        "metadataSha256": "59acf39c4b10f044a86c0fafa72448139482e74611601d0f0cba24763caec33a",
+        "anchorRecordingId": "apple_music:1767145821",
+        "anchorArtistName": "Mindchatter",
+        "anchorTrackName": "Scared to Go Home"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Silver",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/cf/02/5bcf02a6-4dae-1a14-aca9-78c245b3617d/mzaf_13366738272456907646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/0d/e2/e70de2bb-85bd-c6b8-3eee-2e2836778f4a/56931.jpg/600x600bb.jpg",
+        "release_date": "2014-10-03",
+        "duration_sec": "316.653",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "source_url": "https://music.apple.com/us/album/silver/1839122272?i=1839122274&uo=4",
+        "recording_id": "apple_music:1839122274",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "Silver",
+        "recordingUrl": "https://music.apple.com/us/album/silver/1839122272?i=1839122274&uo=4",
+        "recordingId": "apple_music:1839122274",
+        "provider": "apple_music",
+        "appleTrackId": "1839122274",
+        "releaseTitle": "Our Love (Expanded Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/cf/02/5bcf02a6-4dae-1a14-aca9-78c245b3617d/mzaf_13366738272456907646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "evidenceLabel": "Our Love (Expanded Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1839122272",
+        "appleArtistId": "45464574",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/silver/1839122272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caribou"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:57.056Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/cf/02/5bcf02a6-4dae-1a14-aca9-78c245b3617d/mzaf_13366738272456907646.plus.aac.p.m4a",
+          "sha256": "b6e41d1d7bc72d6c76adc907f6d218cd34713a6c1a050be701471a036d554823",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fc5f9b8fcf6bf246e65cbb1b5d4f228242fc748b3640012b4664896a605a6d1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152358071993139,
+          "checkedAt": "2026-12-18T03:23:57.056Z",
+          "recordingId": "apple_music:1839122274",
+          "artist": "Caribou",
+          "song": "Silver",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/cf/02/5bcf02a6-4dae-1a14-aca9-78c245b3617d/mzaf_13366738272456907646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "633e019bce812866ed5eba18a7327bafa7700c7566f7c3f2056b6780651e5f3c"
+        },
+        "metadataSha256": "23701b8ec2be62fb189289521459ee99c7fc559d0f345a300f6fe304e2ea9e8b",
+        "anchorRecordingId": "apple_music:1839122436",
+        "anchorArtistName": "Caribou",
+        "anchorTrackName": "Can't Do Without You (Extended Mix)"
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "All I Ever Need",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/1f/a4/d51fa436-b369-d3fa-a9aa-a9f0d9475a9e/mzaf_8252809962996523721.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/0d/e2/e70de2bb-85bd-c6b8-3eee-2e2836778f4a/56931.jpg/600x600bb.jpg",
+        "release_date": "2014-10-03",
+        "duration_sec": "232.747",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "source_url": "https://music.apple.com/us/album/all-i-ever-need/1839122272?i=1839122275&uo=4",
+        "recording_id": "apple_music:1839122275",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Caribou",
+        "song": "All I Ever Need",
+        "recordingUrl": "https://music.apple.com/us/album/all-i-ever-need/1839122272?i=1839122275&uo=4",
+        "recordingId": "apple_music:1839122275",
+        "provider": "apple_music",
+        "appleTrackId": "1839122275",
+        "releaseTitle": "Our Love (Expanded Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/1f/a4/d51fa436-b369-d3fa-a9aa-a9f0d9475a9e/mzaf_8252809962996523721.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cant-do-without-you-extended-mix/1839122272?i=1839122436&uo=4",
+        "evidenceLabel": "Our Love (Expanded Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1839122272",
+        "appleArtistId": "45464574",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/all-i-ever-need/1839122272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Caribou"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:05.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/1f/a4/d51fa436-b369-d3fa-a9aa-a9f0d9475a9e/mzaf_8252809962996523721.plus.aac.p.m4a",
+          "sha256": "1a74ca9b9fd8d43f02ce30011cb2e38941d7ddb7af5973635ed807087e845a80",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fc5f9b8fcf6bf246e65cbb1b5d4f228242fc748b3640012b4664896a605a6d1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148999220328977,
+          "checkedAt": "2026-12-18T03:24:05.506Z",
+          "recordingId": "apple_music:1839122275",
+          "artist": "Caribou",
+          "song": "All I Ever Need",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/1f/a4/d51fa436-b369-d3fa-a9aa-a9f0d9475a9e/mzaf_8252809962996523721.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ce8e905864efa63109cc3db78efaccd00bc80e66da566bb7f1bc1a854885427"
+        },
+        "metadataSha256": "23701b8ec2be62fb189289521459ee99c7fc559d0f345a300f6fe304e2ea9e8b",
+        "anchorRecordingId": "apple_music:1839122436",
+        "anchorArtistName": "Caribou",
+        "anchorTrackName": "Can't Do Without You (Extended Mix)"
       }
     }
   ],

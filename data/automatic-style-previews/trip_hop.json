@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "trip_hop",
-  "checkedAt": "2026-12-13T22:20:10.817Z",
+  "checkedAt": "2026-12-18T03:21:52.903Z",
   "records": [
     {
       "row": {
@@ -451,6 +451,555 @@
           "receiptSha256": "874e379ae0b725ca7a9af8fe1c08dfde08cece95655a0d5353a0a9f772180621",
           "approvedInputRecordSha256": "d42e8e831208c8f29d7428201a2ae49c93566cade10f522be8cad9bc26fa5060"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Portishead",
+        "song": "Pedestal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/79/0a/de790a43-e116-ba7f-7720-357f1a60505e/mzaf_2285304572877661197.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/71/93/c1719342-df7d-e9c5-c87c-53dae5afb289/00042282855329.rgb.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "220.4",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/glory-box/1440653096?i=1440653206&uo=4",
+        "source_url": "https://music.apple.com/br/album/pedestal/1440653096?i=1440653204&uo=4",
+        "recording_id": "apple_music:1440653204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Portishead",
+        "song": "Pedestal",
+        "recordingUrl": "https://music.apple.com/br/album/pedestal/1440653096?i=1440653204&uo=4",
+        "recordingId": "apple_music:1440653204",
+        "provider": "apple_music",
+        "appleTrackId": "1440653204",
+        "releaseTitle": "Dummy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/79/0a/de790a43-e116-ba7f-7720-357f1a60505e/mzaf_2285304572877661197.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/glory-box/1440653096?i=1440653206&uo=4",
+        "evidenceLabel": "Dummy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440653096",
+        "appleArtistId": "853090",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/pedestal/1440653096",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Portishead"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:55.014Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/79/0a/de790a43-e116-ba7f-7720-357f1a60505e/mzaf_2285304572877661197.plus.aac.p.m4a",
+          "sha256": "a3f2e33a0f825e38f0225e9b6067ac6a571b04d5f801dcbd8d9f4b6a58ea0008",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c16842a4560d2cd537c4dabfe8e5e80cb3dfa359db766daf6ec7d29a19323d90",
+          "width": 592,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1384583706603832,
+          "checkedAt": "2026-12-18T03:19:55.014Z",
+          "recordingId": "apple_music:1440653204",
+          "artist": "Portishead",
+          "song": "Pedestal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/79/0a/de790a43-e116-ba7f-7720-357f1a60505e/mzaf_2285304572877661197.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2fdaaa5b1c2f6c52ed61628f586370747c7978f35ce8dbfa97b8f73e01a9b8bd"
+        },
+        "metadataSha256": "de8e48fa27361bc58339d4e6d984e8342ce417a9753ed8f0a5522fd2faf82095",
+        "anchorRecordingId": "apple_music:1440653206",
+        "anchorArtistName": "Portishead",
+        "anchorTrackName": "Glory Box"
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Emancipator",
+        "song": "Greenland",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/ed/37/fded3759-6350-2d92-c0a0-56bb6b9068c6/mzaf_15252002881098582451.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/26/53/5b2653dc-ddde-afca-41ac-189ddd8e07f1/798304096101_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-01-19",
+        "duration_sec": "191.067",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nevergreen/1565281417?i=1565281431&uo=4",
+        "source_url": "https://music.apple.com/us/album/greenland/1565281417?i=1565281418&uo=4",
+        "recording_id": "apple_music:1565281418",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Emancipator",
+        "song": "Greenland",
+        "recordingUrl": "https://music.apple.com/us/album/greenland/1565281417?i=1565281418&uo=4",
+        "recordingId": "apple_music:1565281418",
+        "provider": "apple_music",
+        "appleTrackId": "1565281418",
+        "releaseTitle": "Safe in the Steep Cliffs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/ed/37/fded3759-6350-2d92-c0a0-56bb6b9068c6/mzaf_15252002881098582451.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nevergreen/1565281417?i=1565281431&uo=4",
+        "evidenceLabel": "Safe in the Steep Cliffs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1565281417",
+        "appleArtistId": "209711341",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/greenland/1565281417",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Emancipator"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:52.200Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/ed/37/fded3759-6350-2d92-c0a0-56bb6b9068c6/mzaf_15252002881098582451.plus.aac.p.m4a",
+          "sha256": "1b2aadcc70b98daf2726b6b01c4d19d2c2edec14f81263953b2edf7563f83048",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "62013c63d1ac51e6a30d97a3690c748a1c181db4a4cd4a8b7adebb0d266afdef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1390622956685994,
+          "checkedAt": "2026-12-18T03:21:52.200Z",
+          "recordingId": "apple_music:1565281418",
+          "artist": "Emancipator",
+          "song": "Greenland",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/ed/37/fded3759-6350-2d92-c0a0-56bb6b9068c6/mzaf_15252002881098582451.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30f0dd173571666228c02d18882d37e3a1c3bdc1310559b6c86ebdf3138ecf1b"
+        },
+        "metadataSha256": "a5f0ec1d721d5990265f207e169310084e0a1434744765e9ce565e35b4b92f34",
+        "anchorRecordingId": "apple_music:1565281431",
+        "anchorArtistName": "Emancipator",
+        "anchorTrackName": "Nevergreen"
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Thievery Corporation",
+        "song": "Heaven's Gonna Burn Your Eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/d6/1e/70d61e24-2da9-f352-8fb7-7790765c37ee/mzaf_17209493254200316185.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/68/55/da6855a7-4db5-11fc-10c2-47a335c5b146/00792755854150_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-09-17",
+        "duration_sec": "250.36",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-that-we-perceive/1875052085?i=1875052339&uo=4",
+        "source_url": "https://music.apple.com/us/album/heavens-gonna-burn-your-eyes/1875052085?i=1875052327&uo=4",
+        "recording_id": "apple_music:1875052327",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Thievery Corporation",
+        "song": "Heaven's Gonna Burn Your Eyes",
+        "recordingUrl": "https://music.apple.com/us/album/heavens-gonna-burn-your-eyes/1875052085?i=1875052327&uo=4",
+        "recordingId": "apple_music:1875052327",
+        "provider": "apple_music",
+        "appleTrackId": "1875052327",
+        "releaseTitle": "The Richest Man In Babylon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/d6/1e/70d61e24-2da9-f352-8fb7-7790765c37ee/mzaf_17209493254200316185.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-that-we-perceive/1875052085?i=1875052339&uo=4",
+        "evidenceLabel": "The Richest Man In Babylon",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1875052085",
+        "appleArtistId": "2726532",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/heavens-gonna-burn-your-eyes/1875052085",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thievery Corporation"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:52.903Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/d6/1e/70d61e24-2da9-f352-8fb7-7790765c37ee/mzaf_17209493254200316185.plus.aac.p.m4a",
+          "sha256": "8db5f15819a88a05939dd6b6f8ece9723715ad273759ad9ae5c69f2a62363e0a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91372159f23e1023dea7a0bca6bc0453a2838a62d0f8bbf2cf3daed291cb23eb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15331407933097,
+          "checkedAt": "2026-12-18T03:21:52.903Z",
+          "recordingId": "apple_music:1875052327",
+          "artist": "Thievery Corporation",
+          "song": "Heaven's Gonna Burn Your Eyes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/d6/1e/70d61e24-2da9-f352-8fb7-7790765c37ee/mzaf_17209493254200316185.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ae821f5ef7050920b4fa896f28828f124bdc8eb2a58cfa5f3329245945df614"
+        },
+        "metadataSha256": "c04c2941dbe398c33abe8f2f768d2b9402c80ce919ebac654c60e2a13176dd43",
+        "anchorRecordingId": "apple_music:1875052339",
+        "anchorArtistName": "Thievery Corporation",
+        "anchorTrackName": "All That We Perceive"
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Earthling",
+        "song": "In the Sky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/8b/ef/a08bef66-d3a5-fc85-4710-7bedfbcfc7ba/mzaf_15896817682920343685.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/39/fd/0839fde7-26f0-252a-42b1-4c9d1832fa44/3596972784699_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "180.186",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-sky/668602305",
+        "source_url": "https://music.apple.com/us/album/in-the-sky/668602305?i=668603071&uo=4",
+        "recording_id": "apple_music:668603071",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Earthling",
+        "song": "In the Sky",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-sky/668602305?i=668603071&uo=4",
+        "recordingId": "apple_music:668603071",
+        "provider": "apple_music",
+        "appleTrackId": "668603071",
+        "releaseTitle": "Trip Hop Classics By Kid Loco, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/8b/ef/a08bef66-d3a5-fc85-4710-7bedfbcfc7ba/mzaf_15896817682920343685.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-sky/668602305",
+        "evidenceLabel": "Apple Music · Trip Hop Classics By Kid Loco, Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "668602305",
+        "appleArtistId": "16643458",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/in-the-sky/668602305",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Earthling"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:26.626Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/8b/ef/a08bef66-d3a5-fc85-4710-7bedfbcfc7ba/mzaf_15896817682920343685.plus.aac.p.m4a",
+          "sha256": "7eb415c577172675465ca3a5a42662e652e173bf1eb31c6146d961c212e3430f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "606350d824942870ba4319bbfdd5def607ecbe68d2c6b6f37433b5b28e3f90e0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150112724658923,
+          "checkedAt": "2026-12-18T03:18:26.626Z",
+          "recordingId": "apple_music:668603071",
+          "artist": "Earthling",
+          "song": "In the Sky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/8b/ef/a08bef66-d3a5-fc85-4710-7bedfbcfc7ba/mzaf_15896817682920343685.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c74f518e03bb47d637a285d7932bd67fedff3f8928b4958d0cb9fe1d3d0c660a"
+        },
+        "metadataSha256": "e1cb406981c2765865440718d7e194eb3b6003500720c6d5b5b67bab7336a1c5"
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Massive Attack",
+        "song": "Mezzanine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/e5/f6/23e5f60a-f497-dfc4-1db6-ec0bb88e24a5/mzaf_18094856939554462923.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/98/55/0a98555b-8d9d-3b46-660a-b91261557d17/00724384559953.rgb.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "356.8",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/angel/724466069?i=724466660&uo=4",
+        "source_url": "https://music.apple.com/br/album/mezzanine/724466069?i=724467035&uo=4",
+        "recording_id": "apple_music:724467035",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Massive Attack",
+        "song": "Mezzanine",
+        "recordingUrl": "https://music.apple.com/br/album/mezzanine/724466069?i=724467035&uo=4",
+        "recordingId": "apple_music:724467035",
+        "provider": "apple_music",
+        "appleTrackId": "724467035",
+        "releaseTitle": "Mezzanine",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/e5/f6/23e5f60a-f497-dfc4-1db6-ec0bb88e24a5/mzaf_18094856939554462923.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/angel/724466069?i=724466660&uo=4",
+        "evidenceLabel": "Mezzanine",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724466069",
+        "appleArtistId": "526404",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/mezzanine/724466069",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Massive Attack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:34.796Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/e5/f6/23e5f60a-f497-dfc4-1db6-ec0bb88e24a5/mzaf_18094856939554462923.plus.aac.p.m4a",
+          "sha256": "1a472e4d931befa457b034813724b56487841541477211a4cadd04d8da420de2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "283f839f005bd504a66666c8a38abca6e597c5c71c4d8320808eed859116bbb0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146449716668784,
+          "checkedAt": "2026-12-18T03:19:34.796Z",
+          "recordingId": "apple_music:724467035",
+          "artist": "Massive Attack",
+          "song": "Mezzanine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/e5/f6/23e5f60a-f497-dfc4-1db6-ec0bb88e24a5/mzaf_18094856939554462923.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7066bac5d1084ceb79d70383ddaf59683deffa7221b330cb046c7a03e13a9da3"
+        },
+        "metadataSha256": "ec494718e839b5c1576cceaf0eaea56f4cf87b4b5a0bf7b8bdeefc0114543634",
+        "anchorRecordingId": "apple_music:724466660",
+        "anchorArtistName": "Massive Attack",
+        "anchorTrackName": "Angel"
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Massive Attack",
+        "song": "Group Four",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/15/0d/ed150d79-8d5b-b7d6-bce8-007f80d041bd/mzaf_17884173441420242604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/98/55/0a98555b-8d9d-3b46-660a-b91261557d17/00724384559953.rgb.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "492.267",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/angel/724466069?i=724466660&uo=4",
+        "source_url": "https://music.apple.com/br/album/group-four/724466069?i=724467042&uo=4",
+        "recording_id": "apple_music:724467042",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Massive Attack",
+        "song": "Group Four",
+        "recordingUrl": "https://music.apple.com/br/album/group-four/724466069?i=724467042&uo=4",
+        "recordingId": "apple_music:724467042",
+        "provider": "apple_music",
+        "appleTrackId": "724467042",
+        "releaseTitle": "Mezzanine",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/15/0d/ed150d79-8d5b-b7d6-bce8-007f80d041bd/mzaf_17884173441420242604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/angel/724466069?i=724466660&uo=4",
+        "evidenceLabel": "Mezzanine",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724466069",
+        "appleArtistId": "526404",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/group-four/724466069",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Massive Attack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:35.201Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/15/0d/ed150d79-8d5b-b7d6-bce8-007f80d041bd/mzaf_17884173441420242604.plus.aac.p.m4a",
+          "sha256": "8c2e7454ca2428c14d90eb12cd917e538db49715e0e8cbeae9588607d85cc6e5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "283f839f005bd504a66666c8a38abca6e597c5c71c4d8320808eed859116bbb0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.125194020668746,
+          "checkedAt": "2026-12-18T03:19:35.201Z",
+          "recordingId": "apple_music:724467042",
+          "artist": "Massive Attack",
+          "song": "Group Four",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/15/0d/ed150d79-8d5b-b7d6-bce8-007f80d041bd/mzaf_17884173441420242604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f71c1dbe736da53945486714a13ee5eb08cdb7d4dd5f3959f06886508e6e4277"
+        },
+        "metadataSha256": "ec494718e839b5c1576cceaf0eaea56f4cf87b4b5a0bf7b8bdeefc0114543634",
+        "anchorRecordingId": "apple_music:724466660",
+        "anchorArtistName": "Massive Attack",
+        "anchorTrackName": "Angel"
       }
     }
   ],

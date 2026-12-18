@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "darksynth",
-  "checkedAt": "2026-12-17T20:09:51.055Z",
+  "checkedAt": "2026-12-18T03:31:46.923Z",
   "records": [
     {
       "row": {
@@ -1263,6 +1263,1018 @@
           "extraPlayCalls": 0,
           "receiptSha256": "dd12b0feb21bd841c066e498670c55b9ef95437b8d0e9c2352ee61b7af049343"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Perturbator",
+        "song": "Weapons for Children",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/cf/5d/e1cf5d97-c414-11b9-e2d9-5b3e25b730d9/mzaf_13889630920536740323.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/d1/5b/b2d15bd9-6ade-7b4d-6426-2fa0e194a71a/764072823713_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-05-06",
+        "duration_sec": "331.866",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/venger-feat-greta-link/1093276294?i=1093276554&uo=4",
+        "source_url": "https://music.apple.com/gb/album/weapons-for-children/1093276294?i=1093276532&uo=4",
+        "recording_id": "apple_music:1093276532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Perturbator",
+        "song": "Weapons for Children",
+        "recordingUrl": "https://music.apple.com/gb/album/weapons-for-children/1093276294?i=1093276532&uo=4",
+        "recordingId": "apple_music:1093276532",
+        "provider": "apple_music",
+        "appleTrackId": "1093276532",
+        "releaseTitle": "The Uncanny Valley",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/cf/5d/e1cf5d97-c414-11b9-e2d9-5b3e25b730d9/mzaf_13889630920536740323.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/venger-feat-greta-link/1093276294?i=1093276554&uo=4",
+        "evidenceLabel": "The Uncanny Valley",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1093276294",
+        "appleArtistId": "548930485",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/weapons-for-children/1093276294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Perturbator"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:15.026Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/cf/5d/e1cf5d97-c414-11b9-e2d9-5b3e25b730d9/mzaf_13889630920536740323.plus.aac.p.m4a",
+          "sha256": "330d0a1630f2a9486500cbc26c17b63aaa33cf727cd24ff068818de4df27a7bd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784e143d39fa45ea3ad93975e3342152d5a4ce34492580905933b693584c32c4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15843288767792,
+          "checkedAt": "2026-12-18T03:22:15.026Z",
+          "recordingId": "apple_music:1093276532",
+          "artist": "Perturbator",
+          "song": "Weapons for Children",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/cf/5d/e1cf5d97-c414-11b9-e2d9-5b3e25b730d9/mzaf_13889630920536740323.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2e569ebc7e3de6143a1e67be762935cd96806cd6d5172307b8c8b44f0ae50d79"
+        },
+        "metadataSha256": "ff00a0bdea01fc1147309edd6d3d8a5b6a825853ea47f234d816c7c0a475ff4b",
+        "anchorRecordingId": "apple_music:1093276554",
+        "anchorArtistName": "Perturbator",
+        "anchorTrackName": "Venger (feat. Greta Link)"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Perturbator",
+        "song": "Death Squad",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/94/e6/5294e692-4f88-3d1d-58e2-c54d6bf88129/mzaf_7827258581560079079.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/d1/5b/b2d15bd9-6ade-7b4d-6426-2fa0e194a71a/764072823713_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-05-06",
+        "duration_sec": "265.265",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/venger-feat-greta-link/1093276294?i=1093276554&uo=4",
+        "source_url": "https://music.apple.com/gb/album/death-squad/1093276294?i=1093276544&uo=4",
+        "recording_id": "apple_music:1093276544",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Perturbator",
+        "song": "Death Squad",
+        "recordingUrl": "https://music.apple.com/gb/album/death-squad/1093276294?i=1093276544&uo=4",
+        "recordingId": "apple_music:1093276544",
+        "provider": "apple_music",
+        "appleTrackId": "1093276544",
+        "releaseTitle": "The Uncanny Valley",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/94/e6/5294e692-4f88-3d1d-58e2-c54d6bf88129/mzaf_7827258581560079079.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/venger-feat-greta-link/1093276294?i=1093276554&uo=4",
+        "evidenceLabel": "The Uncanny Valley",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1093276294",
+        "appleArtistId": "548930485",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/death-squad/1093276294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Perturbator"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:14.096Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/94/e6/5294e692-4f88-3d1d-58e2-c54d6bf88129/mzaf_7827258581560079079.plus.aac.p.m4a",
+          "sha256": "536f754b8079d109d823aa8b6df68bc875b87777f37696c4459d7250daef3ac7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "784e143d39fa45ea3ad93975e3342152d5a4ce34492580905933b693584c32c4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1461836403359595,
+          "checkedAt": "2026-12-18T03:22:14.096Z",
+          "recordingId": "apple_music:1093276544",
+          "artist": "Perturbator",
+          "song": "Death Squad",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/94/e6/5294e692-4f88-3d1d-58e2-c54d6bf88129/mzaf_7827258581560079079.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "39cc4f83328331dff572f4ca373e0599abc478815d9463eeb299ea8542be8247"
+        },
+        "metadataSha256": "ff00a0bdea01fc1147309edd6d3d8a5b6a825853ea47f234d816c7c0a475ff4b",
+        "anchorRecordingId": "apple_music:1093276554",
+        "anchorArtistName": "Perturbator",
+        "anchorTrackName": "Venger (feat. Greta Link)"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Occams Laser",
+        "song": "Abandoned Vows",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/1d/6c/461d6c9d-350b-bff1-c3c2-3888c83f0a02/mzaf_16559608597258626205.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/df/99/84df9970-569a-8e61-339b-d3c210a493b2/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-02-21",
+        "duration_sec": "316.987",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deficient-justice/1208078513?i=1208078585&uo=4",
+        "source_url": "https://music.apple.com/us/album/abandoned-vows/1208078513?i=1208078584&uo=4",
+        "recording_id": "apple_music:1208078584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Occams Laser",
+        "song": "Abandoned Vows",
+        "recordingUrl": "https://music.apple.com/us/album/abandoned-vows/1208078513?i=1208078584&uo=4",
+        "recordingId": "apple_music:1208078584",
+        "provider": "apple_music",
+        "appleTrackId": "1208078584",
+        "releaseTitle": "Ascension",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/1d/6c/461d6c9d-350b-bff1-c3c2-3888c83f0a02/mzaf_16559608597258626205.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deficient-justice/1208078513?i=1208078585&uo=4",
+        "evidenceLabel": "Ascension",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208078513",
+        "appleArtistId": "946414874",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/abandoned-vows/1208078513",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Occams Laser"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:08.630Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/1d/6c/461d6c9d-350b-bff1-c3c2-3888c83f0a02/mzaf_16559608597258626205.plus.aac.p.m4a",
+          "sha256": "23ba728dc1b81ac2af14f92c2245dc74523e4b3c9bba2270827382861cbca468",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8cd810f765ac8242fc1f1d08a160b193934dfa625c4cd9d2c3a93afe09699397",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151880948662717,
+          "checkedAt": "2026-12-18T03:29:08.630Z",
+          "recordingId": "apple_music:1208078584",
+          "artist": "Occams Laser",
+          "song": "Abandoned Vows",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/1d/6c/461d6c9d-350b-bff1-c3c2-3888c83f0a02/mzaf_16559608597258626205.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56971af97c806f389e4044d3e7310a9105cb35c89ca8417bd8655e8183c801ac"
+        },
+        "metadataSha256": "87fadb87f6225dc060c998864603538c365800bc0f766fb8f1a0740e53ae4a68",
+        "anchorRecordingId": "apple_music:1208078585",
+        "anchorArtistName": "Occams Laser",
+        "anchorTrackName": "Deficient Justice"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Occams Laser",
+        "song": "The Lovers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/64/cc/2464cc43-f68e-8c40-b10c-3566c60e3ee2/mzaf_3103235290332360353.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/df/99/84df9970-569a-8e61-339b-d3c210a493b2/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-02-21",
+        "duration_sec": "251.449",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deficient-justice/1208078513?i=1208078585&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-lovers/1208078513?i=1208078586&uo=4",
+        "recording_id": "apple_music:1208078586",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Occams Laser",
+        "song": "The Lovers",
+        "recordingUrl": "https://music.apple.com/us/album/the-lovers/1208078513?i=1208078586&uo=4",
+        "recordingId": "apple_music:1208078586",
+        "provider": "apple_music",
+        "appleTrackId": "1208078586",
+        "releaseTitle": "Ascension",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/64/cc/2464cc43-f68e-8c40-b10c-3566c60e3ee2/mzaf_3103235290332360353.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deficient-justice/1208078513?i=1208078585&uo=4",
+        "evidenceLabel": "Ascension",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208078513",
+        "appleArtistId": "946414874",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/the-lovers/1208078513",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Occams Laser"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:24.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/64/cc/2464cc43-f68e-8c40-b10c-3566c60e3ee2/mzaf_3103235290332360353.plus.aac.p.m4a",
+          "sha256": "4b3d382de4e27102b9316aeefe379afc365a271e5dca670d01fa4e60d8c8a631",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8cd810f765ac8242fc1f1d08a160b193934dfa625c4cd9d2c3a93afe09699397",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1445939099939064,
+          "checkedAt": "2026-12-18T03:29:24.151Z",
+          "recordingId": "apple_music:1208078586",
+          "artist": "Occams Laser",
+          "song": "The Lovers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/64/cc/2464cc43-f68e-8c40-b10c-3566c60e3ee2/mzaf_3103235290332360353.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2947ec307f2a5f72a2e90c5fb3b7d87cf8fba91beab7a598b83fb45c1e02992c"
+        },
+        "metadataSha256": "87fadb87f6225dc060c998864603538c365800bc0f766fb8f1a0740e53ae4a68",
+        "anchorRecordingId": "apple_music:1208078585",
+        "anchorArtistName": "Occams Laser",
+        "anchorTrackName": "Deficient Justice"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "DEADLIFE",
+        "song": "Entrée",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/33/25/ff332580-6e45-eb92-f2cf-f3f6258e7493/mzaf_10232352224641471274.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/93/91/2f9391a8-8521-6de9-678b-6f05f8c391e5/5057728182599_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-01-01",
+        "duration_sec": "116.104",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deviant/1346088212?i=1346088389&uo=4",
+        "source_url": "https://music.apple.com/us/album/entr%C3%A9e/1346088212?i=1346088388&uo=4",
+        "recording_id": "apple_music:1346088388",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "DEADLIFE",
+        "song": "Entrée",
+        "recordingUrl": "https://music.apple.com/us/album/entr%C3%A9e/1346088212?i=1346088388&uo=4",
+        "recordingId": "apple_music:1346088388",
+        "provider": "apple_music",
+        "appleTrackId": "1346088388",
+        "releaseTitle": "Bionic Chrysalis",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/33/25/ff332580-6e45-eb92-f2cf-f3f6258e7493/mzaf_10232352224641471274.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deviant/1346088212?i=1346088389&uo=4",
+        "evidenceLabel": "Bionic Chrysalis",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1346088212",
+        "appleArtistId": "1180523925",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/entr%C3%A9e/1346088212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DEADLIFE"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:11.614Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/33/25/ff332580-6e45-eb92-f2cf-f3f6258e7493/mzaf_10232352224641471274.plus.aac.p.m4a",
+          "sha256": "2a133d48ee254b8526b2d9cc639451dad69d267ba8b7124c7e8b029843f415c5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a667ff9d30d99ab24067df325984d13079a5494a69914fd31525237d4cafe7ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1509399309925037,
+          "checkedAt": "2026-12-18T03:29:11.614Z",
+          "recordingId": "apple_music:1346088388",
+          "artist": "DEADLIFE",
+          "song": "Entrée",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/33/25/ff332580-6e45-eb92-f2cf-f3f6258e7493/mzaf_10232352224641471274.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e3f8c390d39c1230802bd99ae57690951074043a704cc51d366d9ce4773a98cb"
+        },
+        "metadataSha256": "79eee9f15351e99d994f8830513a9b3e4351f08aa89c4f463d26a748dba66325",
+        "anchorRecordingId": "apple_music:1346088389",
+        "anchorArtistName": "DEADLIFE",
+        "anchorTrackName": "Deviant"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "DEADLIFE",
+        "song": "Trash",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/f4/5f/21f45f79-eb68-16ba-2070-d3f1f1800611/mzaf_14768070827692248032.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/93/91/2f9391a8-8521-6de9-678b-6f05f8c391e5/5057728182599_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-01-01",
+        "duration_sec": "277.031",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deviant/1346088212?i=1346088389&uo=4",
+        "source_url": "https://music.apple.com/us/album/trash/1346088212?i=1346088391&uo=4",
+        "recording_id": "apple_music:1346088391",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "DEADLIFE",
+        "song": "Trash",
+        "recordingUrl": "https://music.apple.com/us/album/trash/1346088212?i=1346088391&uo=4",
+        "recordingId": "apple_music:1346088391",
+        "provider": "apple_music",
+        "appleTrackId": "1346088391",
+        "releaseTitle": "Bionic Chrysalis",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/f4/5f/21f45f79-eb68-16ba-2070-d3f1f1800611/mzaf_14768070827692248032.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deviant/1346088212?i=1346088389&uo=4",
+        "evidenceLabel": "Bionic Chrysalis",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1346088212",
+        "appleArtistId": "1180523925",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/trash/1346088212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DEADLIFE"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:20.394Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/f4/5f/21f45f79-eb68-16ba-2070-d3f1f1800611/mzaf_14768070827692248032.plus.aac.p.m4a",
+          "sha256": "e017fa6008d9fe4955b60f3355705d3710cfb3260058917ffd0e1ca90439e7da",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a667ff9d30d99ab24067df325984d13079a5494a69914fd31525237d4cafe7ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1439354593376163,
+          "checkedAt": "2026-12-18T03:29:20.394Z",
+          "recordingId": "apple_music:1346088391",
+          "artist": "DEADLIFE",
+          "song": "Trash",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/f4/5f/21f45f79-eb68-16ba-2070-d3f1f1800611/mzaf_14768070827692248032.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b791366eb8ac9942ebe5d9907b8c3a0e84b9e51ee58040cc28696182cf4de479"
+        },
+        "metadataSha256": "79eee9f15351e99d994f8830513a9b3e4351f08aa89c4f463d26a748dba66325",
+        "anchorRecordingId": "apple_music:1346088389",
+        "anchorArtistName": "DEADLIFE",
+        "anchorTrackName": "Deviant"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Carpenter Brut",
+        "song": "Escape From Midwich Valley",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/5d/9c/bd5d9cbc-e423-9ac5-7c4b-5d643d39cb43/mzaf_5689442412305241635.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/67/b9/f367b929-406d-ef08-6b62-a4322c62c8da/00602557606782.rgb.jpg/600x600bb.jpg",
+        "release_date": "2013-01-29",
+        "duration_sec": "403.679",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/roller-mobster/1440894748?i=1440894861&uo=4",
+        "source_url": "https://music.apple.com/us/album/escape-from-midwich-valley/1440894748?i=1440894833&uo=4",
+        "recording_id": "apple_music:1440894833",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Carpenter Brut",
+        "song": "Escape From Midwich Valley",
+        "recordingUrl": "https://music.apple.com/us/album/escape-from-midwich-valley/1440894748?i=1440894833&uo=4",
+        "recordingId": "apple_music:1440894833",
+        "provider": "apple_music",
+        "appleTrackId": "1440894833",
+        "releaseTitle": "Trilogy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/5d/9c/bd5d9cbc-e423-9ac5-7c4b-5d643d39cb43/mzaf_5689442412305241635.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/roller-mobster/1440894748?i=1440894861&uo=4",
+        "evidenceLabel": "Trilogy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440894748",
+        "appleArtistId": "593656958",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/escape-from-midwich-valley/1440894748",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Carpenter Brut"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:46.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/5d/9c/bd5d9cbc-e423-9ac5-7c4b-5d643d39cb43/mzaf_5689442412305241635.plus.aac.p.m4a",
+          "sha256": "3a588a279cd57704904d0238805a24e1108185c2789e8e770805285828b12583",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d7492c97308ad3f8c391501fdff6ac1695d7ee77778eef4c196090b59318c9d2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1766532560091476,
+          "checkedAt": "2026-12-18T03:31:46.923Z",
+          "recordingId": "apple_music:1440894833",
+          "artist": "Carpenter Brut",
+          "song": "Escape From Midwich Valley",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/5d/9c/bd5d9cbc-e423-9ac5-7c4b-5d643d39cb43/mzaf_5689442412305241635.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbd15166490ff5b7b44c467829fcf08f2519474dcf38dc85e472d3b71361cf38"
+        },
+        "metadataSha256": "2af786f6c7326656cc46f3adba51d7e95e8201944d034a95f613e088b35e3c0f",
+        "anchorRecordingId": "apple_music:1440894861",
+        "anchorArtistName": "Carpenter Brut",
+        "anchorTrackName": "Roller Mobster"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "MAGNAVOLT",
+        "song": "Executioner",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/08/22/ac082256-6d86-85c5-291a-d3eb7587e39b/mzaf_16212750972848902880.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6e/19/4c/6e194c36-5a74-2466-fb0f-713977a01124/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-02-16",
+        "duration_sec": "246.007",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-darkest-hour/1731500470?i=1731500473&uo=4",
+        "source_url": "https://music.apple.com/us/album/executioner/1731500470?i=1731500474&uo=4",
+        "recording_id": "apple_music:1731500474",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "MAGNAVOLT",
+        "song": "Executioner",
+        "recordingUrl": "https://music.apple.com/us/album/executioner/1731500470?i=1731500474&uo=4",
+        "recordingId": "apple_music:1731500474",
+        "provider": "apple_music",
+        "appleTrackId": "1731500474",
+        "releaseTitle": "Vengeance - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/08/22/ac082256-6d86-85c5-291a-d3eb7587e39b/mzaf_16212750972848902880.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-darkest-hour/1731500470?i=1731500473&uo=4",
+        "evidenceLabel": "Vengeance - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731500470",
+        "appleArtistId": "1293273031",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/executioner/1731500470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MAGNAVOLT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:21.473Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/08/22/ac082256-6d86-85c5-291a-d3eb7587e39b/mzaf_16212750972848902880.plus.aac.p.m4a",
+          "sha256": "4652ced39652922c79d67b22d04b97dced5532f4facab86f24ad0147b76308e6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f555622d2ed36ad8f0c25eff0776dcfefc0e59afdc288c5ca23074d572edcac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.196039848340969,
+          "checkedAt": "2026-12-18T03:29:21.473Z",
+          "recordingId": "apple_music:1731500474",
+          "artist": "MAGNAVOLT",
+          "song": "Executioner",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ac/08/22/ac082256-6d86-85c5-291a-d3eb7587e39b/mzaf_16212750972848902880.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5adaca210d3133aae83bf285235ad10548f1b435125f0fdc482d38b4edabfbb"
+        },
+        "metadataSha256": "83318030784303fcd83cd18af2b42bf113119259d9833f2b0dd4d12b62e9dfae",
+        "anchorRecordingId": "apple_music:1731500473",
+        "anchorArtistName": "MAGNAVOLT",
+        "anchorTrackName": "The Darkest Hour"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "MAGNAVOLT",
+        "song": "Murder Death Kill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1e/62/05/1e620565-32e9-66c5-fb0c-88f5d16db0a1/mzaf_2888490783067624840.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6e/19/4c/6e194c36-5a74-2466-fb0f-713977a01124/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-02-16",
+        "duration_sec": "206.199",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-darkest-hour/1731500470?i=1731500473&uo=4",
+        "source_url": "https://music.apple.com/gb/album/murder-death-kill/1731500470?i=1731500476&uo=4",
+        "recording_id": "apple_music:1731500476",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "MAGNAVOLT",
+        "song": "Murder Death Kill",
+        "recordingUrl": "https://music.apple.com/gb/album/murder-death-kill/1731500470?i=1731500476&uo=4",
+        "recordingId": "apple_music:1731500476",
+        "provider": "apple_music",
+        "appleTrackId": "1731500476",
+        "releaseTitle": "Vengeance - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1e/62/05/1e620565-32e9-66c5-fb0c-88f5d16db0a1/mzaf_2888490783067624840.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-darkest-hour/1731500470?i=1731500473&uo=4",
+        "evidenceLabel": "Vengeance - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731500470",
+        "appleArtistId": "1293273031",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/murder-death-kill/1731500470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MAGNAVOLT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:27.930Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1e/62/05/1e620565-32e9-66c5-fb0c-88f5d16db0a1/mzaf_2888490783067624840.plus.aac.p.m4a",
+          "sha256": "66c88b63e7f0dbf9e230865154e6b0dd8b74b05bf8688600bf2490a62b6a3e32",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f555622d2ed36ad8f0c25eff0776dcfefc0e59afdc288c5ca23074d572edcac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1669605930056446,
+          "checkedAt": "2026-12-18T03:29:27.930Z",
+          "recordingId": "apple_music:1731500476",
+          "artist": "MAGNAVOLT",
+          "song": "Murder Death Kill",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1e/62/05/1e620565-32e9-66c5-fb0c-88f5d16db0a1/mzaf_2888490783067624840.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3fe57ed1228bff11788473190ff10427fe4662d592029faee98c9a7bcce4995e"
+        },
+        "metadataSha256": "b5ae3915042ee6e6c68f568742c75e4a4ce075da391770c2e75d39c9b820e786",
+        "anchorRecordingId": "apple_music:1731500473",
+        "anchorArtistName": "MAGNAVOLT",
+        "anchorTrackName": "The Darkest Hour"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Mega Drive",
+        "song": "Spirit Breaker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9c/92/c39c92da-a994-c14c-4cb2-33aa27b3e7c2/mzaf_17014380713161977244.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/b4/36/e1b43670-3fee-eeb9-2810-0841bc7bc148/859741982683_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-09-08",
+        "duration_sec": "225.065",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/degenerator/1759468079?i=1759468082&uo=4",
+        "source_url": "https://music.apple.com/gb/album/spirit-breaker/1759468079?i=1759468081&uo=4",
+        "recording_id": "apple_music:1759468081",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Mega Drive",
+        "song": "Spirit Breaker",
+        "recordingUrl": "https://music.apple.com/gb/album/spirit-breaker/1759468079?i=1759468081&uo=4",
+        "recordingId": "apple_music:1759468081",
+        "provider": "apple_music",
+        "appleTrackId": "1759468081",
+        "releaseTitle": "Sequencer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9c/92/c39c92da-a994-c14c-4cb2-33aa27b3e7c2/mzaf_17014380713161977244.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/degenerator/1759468079?i=1759468082&uo=4",
+        "evidenceLabel": "Sequencer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1759468079",
+        "appleArtistId": "636452647",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/spirit-breaker/1759468079",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mega Drive"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:12.380Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9c/92/c39c92da-a994-c14c-4cb2-33aa27b3e7c2/mzaf_17014380713161977244.plus.aac.p.m4a",
+          "sha256": "c419dd85477524a42fe7f3cf522af598ae75f72296a54f1751f4a2eddf38cc92",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdcd333771bf835e3f5840baa1f4d160a66139f44b5983ad03924cb02e0b99b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1508023943445687,
+          "checkedAt": "2026-12-18T03:29:12.380Z",
+          "recordingId": "apple_music:1759468081",
+          "artist": "Mega Drive",
+          "song": "Spirit Breaker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9c/92/c39c92da-a994-c14c-4cb2-33aa27b3e7c2/mzaf_17014380713161977244.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c756ac366d6d5a6b9e3c85815fbc0b967b6f385e06563f5afe7f6df428d3a28"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1759468082",
+        "anchorArtistName": "Mega Drive",
+        "anchorTrackName": "Degenerator"
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Mega Drive",
+        "song": "Blood Grip",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/11/5e/71115ec4-cda3-865e-fd9a-5c8a1eedfeee/mzaf_12974254858173579535.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/b4/36/e1b43670-3fee-eeb9-2810-0841bc7bc148/859741982683_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-09-08",
+        "duration_sec": "290.063",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/degenerator/1759468079?i=1759468082&uo=4",
+        "source_url": "https://music.apple.com/gb/album/blood-grip/1759468079?i=1759468083&uo=4",
+        "recording_id": "apple_music:1759468083",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Mega Drive",
+        "song": "Blood Grip",
+        "recordingUrl": "https://music.apple.com/gb/album/blood-grip/1759468079?i=1759468083&uo=4",
+        "recordingId": "apple_music:1759468083",
+        "provider": "apple_music",
+        "appleTrackId": "1759468083",
+        "releaseTitle": "Sequencer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/11/5e/71115ec4-cda3-865e-fd9a-5c8a1eedfeee/mzaf_12974254858173579535.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/degenerator/1759468079?i=1759468082&uo=4",
+        "evidenceLabel": "Sequencer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1759468079",
+        "appleArtistId": "636452647",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/blood-grip/1759468079",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mega Drive"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:23.664Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/11/5e/71115ec4-cda3-865e-fd9a-5c8a1eedfeee/mzaf_12974254858173579535.plus.aac.p.m4a",
+          "sha256": "ab20de631c2c0af264aab6eeca77618ce63fb78ef726907fe87fd0360b3941da",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdcd333771bf835e3f5840baa1f4d160a66139f44b5983ad03924cb02e0b99b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1664324233336765,
+          "checkedAt": "2026-12-18T03:29:23.664Z",
+          "recordingId": "apple_music:1759468083",
+          "artist": "Mega Drive",
+          "song": "Blood Grip",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/11/5e/71115ec4-cda3-865e-fd9a-5c8a1eedfeee/mzaf_12974254858173579535.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b1b53b80e254f1518d11769cf6a1d3da0cdc6342a9e5863eaccc92b47f01e11"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b",
+        "anchorRecordingId": "apple_music:1759468082",
+        "anchorArtistName": "Mega Drive",
+        "anchorTrackName": "Degenerator"
       }
     }
   ],

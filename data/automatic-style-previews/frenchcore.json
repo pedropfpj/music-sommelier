@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "frenchcore",
-  "checkedAt": "2026-12-10T19:50:25.097Z",
+  "checkedAt": "2026-12-18T03:30:27.274Z",
   "records": [
     {
       "row": {
@@ -1795,6 +1795,466 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Speed Freak",
+        "song": "The Solution",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/fd/bd/29fdbd06-b36f-0196-3f85-e87802148d98/mzaf_649512404259071338.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ea/12/3d/ea123d7b-e26e-c24f-d84b-c5c6e1cf7f14/0718750075024_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-11-15",
+        "duration_sec": "296.827",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/body-hammer/1444735533?i=1444735540&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-solution/1444735533?i=1444735534&uo=4",
+        "recording_id": "apple_music:1444735534",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Speed Freak",
+        "song": "The Solution",
+        "recordingUrl": "https://music.apple.com/gb/album/the-solution/1444735533?i=1444735534&uo=4",
+        "recordingId": "apple_music:1444735534",
+        "provider": "apple_music",
+        "appleTrackId": "1444735534",
+        "releaseTitle": "Destruction by Speed",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/fd/bd/29fdbd06-b36f-0196-3f85-e87802148d98/mzaf_649512404259071338.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/body-hammer/1444735533?i=1444735540&uo=4",
+        "evidenceLabel": "Destruction by Speed",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444735533",
+        "appleArtistId": "151794286",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/the-solution/1444735533",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Speed Freak"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:23.988Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/fd/bd/29fdbd06-b36f-0196-3f85-e87802148d98/mzaf_649512404259071338.plus.aac.p.m4a",
+          "sha256": "5ef96e467c8aadddb18e011d8b1a86f418d3f85bf41708d3a5d926cd7f01c5bb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7891a4da00a07af977cd7392a94b832e3a14df1e9eb78c24ce8cbf6650f17274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.103104404329197,
+          "checkedAt": "2026-12-18T03:30:23.988Z",
+          "recordingId": "apple_music:1444735534",
+          "artist": "The Speed Freak",
+          "song": "The Solution",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/fd/bd/29fdbd06-b36f-0196-3f85-e87802148d98/mzaf_649512404259071338.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d918e8f79dfa44f5f14af95430e27a2f3ea22163b22ec94795e8e77635d7718f"
+        },
+        "metadataSha256": "793099adb328cbcc91a8a5eb6c186e49de149e5622cd436588a21583b094b0f5",
+        "anchorRecordingId": "apple_music:1444735540",
+        "anchorArtistName": "The Speed Freak",
+        "anchorTrackName": "Body Hammer"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "JKLL",
+        "song": "In Da Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/04/83/600483c6-57a2-eac0-381a-dad8a899d0db/mzaf_17236026687263988309.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b3/9c/e7/b39ce7d6-15a1-750b-c105-0533795ea987/3665741001555.png/600x600bb.jpg",
+        "release_date": "2019-11-28",
+        "duration_sec": "285.0",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/surprise-motherfucker/1489317615?i=1489317627&uo=4",
+        "source_url": "https://music.apple.com/gb/album/in-da-party/1489317615?i=1489317616&uo=4",
+        "recording_id": "apple_music:1489317616",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "JKLL",
+        "song": "In Da Party",
+        "recordingUrl": "https://music.apple.com/gb/album/in-da-party/1489317615?i=1489317616&uo=4",
+        "recordingId": "apple_music:1489317616",
+        "provider": "apple_music",
+        "appleTrackId": "1489317616",
+        "releaseTitle": "Bastard Life",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/04/83/600483c6-57a2-eac0-381a-dad8a899d0db/mzaf_17236026687263988309.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/surprise-motherfucker/1489317615?i=1489317627&uo=4",
+        "evidenceLabel": "Bastard Life",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1489317615",
+        "appleArtistId": "1463175758",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/in-da-party/1489317615",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JKLL"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:27.274Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/04/83/600483c6-57a2-eac0-381a-dad8a899d0db/mzaf_17236026687263988309.plus.aac.p.m4a",
+          "sha256": "f86a9b16930f071b06c055ae631908e293b10a512973735c267f087c3e989e8e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed27ac66a1177cd918a34d186c95972a826bf03b93bfd6bceb036e8c2f7354f1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1628778096548347,
+          "checkedAt": "2026-12-18T03:30:27.274Z",
+          "recordingId": "apple_music:1489317616",
+          "artist": "JKLL",
+          "song": "In Da Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/04/83/600483c6-57a2-eac0-381a-dad8a899d0db/mzaf_17236026687263988309.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d6c389824eb6e309cb6ac062b8e4dfe0c008cedee988c63842a043bcf522da3"
+        },
+        "metadataSha256": "57808881e34d4bda034005163a2a534745397999005446318e58f1bd8e43f63d",
+        "anchorRecordingId": "apple_music:1489317627",
+        "anchorArtistName": "JKLL",
+        "anchorTrackName": "Surprise Motherfucker"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Adrenokrome",
+        "song": "I'm Not Human",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/51/a7/6b/51a76bc6-30b8-10eb-e554-7ae8e0193256/mzaf_3328253937198454833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/e6/fd/19e6fd08-4158-3f4e-6094-dba5054f3d70/3661585989936_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-05-11",
+        "duration_sec": "314.667",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/teen-spirit/1725302468?i=1725302474&uo=4",
+        "source_url": "https://music.apple.com/gb/album/im-not-human/1725302468?i=1725302469&uo=4",
+        "recording_id": "apple_music:1725302469",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Adrenokrome",
+        "song": "I'm Not Human",
+        "recordingUrl": "https://music.apple.com/gb/album/im-not-human/1725302468?i=1725302469&uo=4",
+        "recordingId": "apple_music:1725302469",
+        "provider": "apple_music",
+        "appleTrackId": "1725302469",
+        "releaseTitle": "Homicidal Gang 04 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/51/a7/6b/51a76bc6-30b8-10eb-e554-7ae8e0193256/mzaf_3328253937198454833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/teen-spirit/1725302468?i=1725302474&uo=4",
+        "evidenceLabel": "Homicidal Gang 04 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1725302468",
+        "appleArtistId": "415089150",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/im-not-human/1725302468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adrenokrome"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:24.146Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/51/a7/6b/51a76bc6-30b8-10eb-e554-7ae8e0193256/mzaf_3328253937198454833.plus.aac.p.m4a",
+          "sha256": "8f1438370a6870866384750755f406f2d59e595bf0b5dfea2e390c20779c62fb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016417,
+            "pcmBytes": 5298992
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f4f0aec229022493dc2e5d77775d3ea888879488f16007869394cbaa37d39cd7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1913690823342726,
+          "checkedAt": "2026-12-18T03:30:24.146Z",
+          "recordingId": "apple_music:1725302469",
+          "artist": "Adrenokrome",
+          "song": "I'm Not Human",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/51/a7/6b/51a76bc6-30b8-10eb-e554-7ae8e0193256/mzaf_3328253937198454833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bfa9d3c3ecb8a46efb700592f31ae4de83eb24227ca28588a1596d6ec39e2f05"
+        },
+        "metadataSha256": "a5fda4f3dfa379142ff35093207787087bfa62ca42ab01aa121e4fca852836fe",
+        "anchorRecordingId": "apple_music:1725302474",
+        "anchorArtistName": "Adrenokrome",
+        "anchorTrackName": "Teen Spirit"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "Alryk",
+        "song": "Nightmare",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/34/49/fe344903-9f61-6857-94e0-2f50d29d6031/mzaf_14573502724131103108.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/1e/ab/bb1eaba7-a53f-966d-b3c7-d5d7777ad964/3700735806942.png/600x600bb.jpg",
+        "release_date": "2015-07-03",
+        "duration_sec": "323.368",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alright/1768438718?i=1768438724&uo=4",
+        "source_url": "https://music.apple.com/us/album/nightmare/1768438718?i=1768438719&uo=4",
+        "recording_id": "apple_music:1768438719",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "Alryk",
+        "song": "Nightmare",
+        "recordingUrl": "https://music.apple.com/us/album/nightmare/1768438718?i=1768438719&uo=4",
+        "recordingId": "apple_music:1768438719",
+        "provider": "apple_music",
+        "appleTrackId": "1768438719",
+        "releaseTitle": "Nightmare",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/34/49/fe344903-9f61-6857-94e0-2f50d29d6031/mzaf_14573502724131103108.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alright/1768438718?i=1768438724&uo=4",
+        "evidenceLabel": "Nightmare",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1768438718",
+        "appleArtistId": "464820993",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nightmare/1768438718",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alryk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:26.841Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/34/49/fe344903-9f61-6857-94e0-2f50d29d6031/mzaf_14573502724131103108.plus.aac.p.m4a",
+          "sha256": "89a891007710826a2e56ce48a048bbfe37d79e0002cc879a0aeab29622654f4f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000635,
+            "pcmBytes": 5296208
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9e3e6f4ea42da67e16832e739b7123569877e0f79f0032987f430b07adae5458",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1866886529943907,
+          "checkedAt": "2026-12-18T03:30:26.841Z",
+          "recordingId": "apple_music:1768438719",
+          "artist": "Alryk",
+          "song": "Nightmare",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/34/49/fe344903-9f61-6857-94e0-2f50d29d6031/mzaf_14573502724131103108.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ff082f2b20272cf27843bab0d43cee84514ce7cde5cceaaede4b2ebdb95b005"
+        },
+        "metadataSha256": "1fe047a097564f2e69d517bb587027e3ec98fda5bb332eb6c6d8902fce871c1e",
+        "anchorRecordingId": "apple_music:1768438724",
+        "anchorArtistName": "Alryk",
+        "anchorTrackName": "Alright"
+      }
+    },
+    {
+      "row": {
+        "style": "frenchcore",
+        "artist": "The Braindrillerz",
+        "song": "The Train",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/c1/d4/dac1d428-e188-d603-4cc8-5a1a3ce1f971/mzaf_12929666913977920608.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/92/37/b0/9237b094-3fff-4ccb-9d80-646d189c9eb2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-02-25",
+        "duration_sec": "308.744",
+        "artist_genre": "frenchcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/forsaken-me/972795848?i=972795856&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-train/972795848?i=972795849&uo=4",
+        "recording_id": "apple_music:972795849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "frenchcore",
+        "artist": "The Braindrillerz",
+        "song": "The Train",
+        "recordingUrl": "https://music.apple.com/us/album/the-train/972795848?i=972795849&uo=4",
+        "recordingId": "apple_music:972795849",
+        "provider": "apple_music",
+        "appleTrackId": "972795849",
+        "releaseTitle": "The Train - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/c1/d4/dac1d428-e188-d603-4cc8-5a1a3ce1f971/mzaf_12929666913977920608.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/forsaken-me/972795848?i=972795856&uo=4",
+        "evidenceLabel": "The Train - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "972795848",
+        "appleArtistId": "427828481",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/the-train/972795848",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Braindrillerz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:26.856Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/c1/d4/dac1d428-e188-d603-4cc8-5a1a3ce1f971/mzaf_12929666913977920608.plus.aac.p.m4a",
+          "sha256": "80115f3540fffd7a694db85c392a39a7f3bf9c296d9b274d07fc0d022d4e227b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58faf8f80583771b2b72bec9901fd5b030f552e5f307432572592d9b8f08ba4c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1947362283419727,
+          "checkedAt": "2026-12-18T03:30:26.856Z",
+          "recordingId": "apple_music:972795849",
+          "artist": "The Braindrillerz",
+          "song": "The Train",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/c1/d4/dac1d428-e188-d603-4cc8-5a1a3ce1f971/mzaf_12929666913977920608.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7a29930c5ae716678f597b87613d6d625ef1aeec2cf126be890df078d08bc97"
+        },
+        "metadataSha256": "c7a621135a8909dd3bd212df2584f8c4e33d1ebc7551e4450e2064970943deb9",
+        "anchorRecordingId": "apple_music:972795856",
+        "anchorArtistName": "The Braindrillerz",
+        "anchorTrackName": "Forsaken Me"
       }
     }
   ],

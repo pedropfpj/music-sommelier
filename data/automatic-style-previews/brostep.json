@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brostep",
-  "checkedAt": "2026-12-17T20:09:21.044Z",
+  "checkedAt": "2026-12-18T03:27:30.214Z",
   "records": [
     {
       "row": {
@@ -1361,6 +1361,926 @@
           "extraPlayCalls": 0,
           "receiptSha256": "df2676ac42a328edd19d0eba307f98e52bca30646d0bf6484bd4f89c301b2cf2"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Hoedown",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/1b/04/571b0403-b9a3-3e02-41d2-30c3342fc23d/mzaf_11327824055776932610.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/af/a1/f9afa192-9d0b-bd7b-1a1b-3515d11e08e5/616086693168.png/600x600bb.jpg",
+        "release_date": "2012-09-03",
+        "duration_sec": "260.571",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hoedown/1373268486?i=1373268658&uo=4",
+        "recording_id": "apple_music:1373268658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Hoedown",
+        "recordingUrl": "https://music.apple.com/gb/album/hoedown/1373268486?i=1373268658&uo=4",
+        "recordingId": "apple_music:1373268658",
+        "provider": "apple_music",
+        "appleTrackId": "1373268658",
+        "releaseTitle": "The Dead Symphonic - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/1b/04/571b0403-b9a3-3e02-41d2-30c3342fc23d/mzaf_11327824055776932610.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nuclear-hands-up/1373268486?i=1373268657&uo=4",
+        "evidenceLabel": "The Dead Symphonic - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373268486",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/hoedown/1373268486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:01.972Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/1b/04/571b0403-b9a3-3e02-41d2-30c3342fc23d/mzaf_11327824055776932610.plus.aac.p.m4a",
+          "sha256": "63696cdbcebfaef81936832ba3b507e0e85f9dfb561f1bc201c02ef04a1f9cf5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4b74e1020c90260c2195c37cad8f61a361c2f34ffc0e0a5ce7781fe8637d4d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173951984991481,
+          "checkedAt": "2026-12-18T03:27:01.972Z",
+          "recordingId": "apple_music:1373268658",
+          "artist": "Zomboy",
+          "song": "Hoedown",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/1b/04/571b0403-b9a3-3e02-41d2-30c3342fc23d/mzaf_11327824055776932610.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b420a7c0a1a9207a50ae32a8d2036bc36535140a4c49be12362db94dc10674ca"
+        },
+        "metadataSha256": "7f0f6a05b61990112ca68b5d2686685a24cb066d75dd1e6e3ae2a9f1cfd23019",
+        "anchorRecordingId": "apple_music:1373268657",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Nuclear (Hands Up)"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Terror Squad",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/50/6b/1b506baf-5cb5-8c0c-6aff-7d0a748258f7/mzaf_10506653414773376922.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/25/cf/7225cfc4-4fcf-f776-d19c-1a58dd52c25f/616086693267.png/600x600bb.jpg",
+        "release_date": "2013-09-09",
+        "duration_sec": "257.143",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bad-intentions/1373365107?i=1373366774&uo=4",
+        "source_url": "https://music.apple.com/gb/album/terror-squad/1373365107?i=1373366410&uo=4",
+        "recording_id": "apple_music:1373366410",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zomboy",
+        "song": "Terror Squad",
+        "recordingUrl": "https://music.apple.com/gb/album/terror-squad/1373365107?i=1373366410&uo=4",
+        "recordingId": "apple_music:1373366410",
+        "provider": "apple_music",
+        "appleTrackId": "1373366410",
+        "releaseTitle": "Reanimated - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/50/6b/1b506baf-5cb5-8c0c-6aff-7d0a748258f7/mzaf_10506653414773376922.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bad-intentions/1373365107?i=1373366774&uo=4",
+        "evidenceLabel": "Reanimated - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1373365107",
+        "appleArtistId": "459440652",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/terror-squad/1373365107",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zomboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:57.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/50/6b/1b506baf-5cb5-8c0c-6aff-7d0a748258f7/mzaf_10506653414773376922.plus.aac.p.m4a",
+          "sha256": "f9b06b3dee8784f57ba106d62db511374a4a636699f9085cbab82d3e42d9e555",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "83bba8794200a183ef7ed3c1913162ba60e637b6a9181f2d3253922c6051ec7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.10859099132891,
+          "checkedAt": "2026-12-18T03:26:57.363Z",
+          "recordingId": "apple_music:1373366410",
+          "artist": "Zomboy",
+          "song": "Terror Squad",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/50/6b/1b506baf-5cb5-8c0c-6aff-7d0a748258f7/mzaf_10506653414773376922.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2ef7420ae8b1b73d5eb8741734d5b8e315e744730477da39275e2fdb2900b4e"
+        },
+        "metadataSha256": "7f0f6a05b61990112ca68b5d2686685a24cb066d75dd1e6e3ae2a9f1cfd23019",
+        "anchorRecordingId": "apple_music:1373366774",
+        "anchorArtistName": "Zomboy",
+        "anchorTrackName": "Bad Intentions"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "ANGEL CANNON",
+        "song": "Worth It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/a9/a1/cda9a13c-653b-e56a-c150-46c98e723eaa/mzaf_11917853964374301933.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/11/1a/62111a3b-cc12-4079-d3f1-754d4deddb9a/5060963262797.png/600x600bb.jpg",
+        "release_date": "2024-01-18",
+        "duration_sec": "264.8",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/outta-my-head/1770728569?i=1770728577&uo=4",
+        "source_url": "https://music.apple.com/us/album/worth-it/1770728569?i=1770728578&uo=4",
+        "recording_id": "apple_music:1770728578",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "ANGEL CANNON",
+        "song": "Worth It",
+        "recordingUrl": "https://music.apple.com/us/album/worth-it/1770728569?i=1770728578&uo=4",
+        "recordingId": "apple_music:1770728578",
+        "provider": "apple_music",
+        "appleTrackId": "1770728578",
+        "releaseTitle": "Brostep 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/a9/a1/cda9a13c-653b-e56a-c150-46c98e723eaa/mzaf_11917853964374301933.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/outta-my-head/1770728569?i=1770728577&uo=4",
+        "evidenceLabel": "Brostep 2 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1770728569",
+        "appleArtistId": "1566074165",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/worth-it/1770728569",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ANGEL CANNON"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:25.534Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/a9/a1/cda9a13c-653b-e56a-c150-46c98e723eaa/mzaf_11917853964374301933.plus.aac.p.m4a",
+          "sha256": "03f74785435c915e1699cb082871a72abd2c6d7f3a8f5e548494d373bb49f11f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015692,
+            "pcmBytes": 5298864
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8aad1230fbcaf7e82618bf5a5856b12208da76cecee6da4263f58922f85c6bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197320525671267,
+          "checkedAt": "2026-12-18T03:22:25.534Z",
+          "recordingId": "apple_music:1770728578",
+          "artist": "ANGEL CANNON",
+          "song": "Worth It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/a9/a1/cda9a13c-653b-e56a-c150-46c98e723eaa/mzaf_11917853964374301933.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b3683c7d7c7b82eaa61334e212a931229a3013d247f641883f6c7eaf3933c31"
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1770728577",
+        "anchorArtistName": "ANGEL CANNON",
+        "anchorTrackName": "Outta My Head"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "ANGEL CANNON",
+        "song": "Your Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/84/87/a3848710-1ce8-cbc0-df92-aa27dc6fd3ce/mzaf_6292448100027938937.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/11/1a/62111a3b-cc12-4079-d3f1-754d4deddb9a/5060963262797.png/600x600bb.jpg",
+        "release_date": "2024-01-18",
+        "duration_sec": "218.483",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/outta-my-head/1770728569?i=1770728577&uo=4",
+        "source_url": "https://music.apple.com/us/album/your-love/1770728569?i=1770728579&uo=4",
+        "recording_id": "apple_music:1770728579",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "ANGEL CANNON",
+        "song": "Your Love",
+        "recordingUrl": "https://music.apple.com/us/album/your-love/1770728569?i=1770728579&uo=4",
+        "recordingId": "apple_music:1770728579",
+        "provider": "apple_music",
+        "appleTrackId": "1770728579",
+        "releaseTitle": "Brostep 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/84/87/a3848710-1ce8-cbc0-df92-aa27dc6fd3ce/mzaf_6292448100027938937.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/outta-my-head/1770728569?i=1770728577&uo=4",
+        "evidenceLabel": "Brostep 2 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1770728569",
+        "appleArtistId": "1566074165",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/your-love/1770728569",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ANGEL CANNON"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:25.709Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/84/87/a3848710-1ce8-cbc0-df92-aa27dc6fd3ce/mzaf_6292448100027938937.plus.aac.p.m4a",
+          "sha256": "e1c132e1d07c3da8965660af4ae7da2a78219e61a6ef24ccb13377bca8bca13d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017415,
+            "pcmBytes": 5299168
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8aad1230fbcaf7e82618bf5a5856b12208da76cecee6da4263f58922f85c6bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154879586330567,
+          "checkedAt": "2026-12-18T03:22:25.709Z",
+          "recordingId": "apple_music:1770728579",
+          "artist": "ANGEL CANNON",
+          "song": "Your Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/84/87/a3848710-1ce8-cbc0-df92-aa27dc6fd3ce/mzaf_6292448100027938937.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1524d7ecaf816cd730c9c5af7170d0483083acdde6d318929f473e87ca556f01"
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1770728577",
+        "anchorArtistName": "ANGEL CANNON",
+        "anchorTrackName": "Outta My Head"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Kou!",
+        "song": "OU-ROGUELIKE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/f8/cf/e1f8cff6-a838-e152-c935-e61021e4bd31/mzaf_3095918679154097601.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/04/55/af0455e6-3d21-fe28-05a7-a1e684a21b91/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-07",
+        "duration_sec": "300.8",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/glass-cannon/1880935389?i=1880935392&uo=4",
+        "source_url": "https://music.apple.com/us/album/ou-roguelike/1880935389?i=1880935393&uo=4",
+        "recording_id": "apple_music:1880935393",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Kou!",
+        "song": "OU-ROGUELIKE",
+        "recordingUrl": "https://music.apple.com/us/album/ou-roguelike/1880935389?i=1880935393&uo=4",
+        "recordingId": "apple_music:1880935393",
+        "provider": "apple_music",
+        "appleTrackId": "1880935393",
+        "releaseTitle": "GLASS★CANNON EP - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/f8/cf/e1f8cff6-a838-e152-c935-e61021e4bd31/mzaf_3095918679154097601.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/glass-cannon/1880935389?i=1880935392&uo=4",
+        "evidenceLabel": "GLASS★CANNON EP - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1880935389",
+        "appleArtistId": "1526948601",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/ou-roguelike/1880935389",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kou!"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:09.880Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/f8/cf/e1f8cff6-a838-e152-c935-e61021e4bd31/mzaf_3095918679154097601.plus.aac.p.m4a",
+          "sha256": "0b72be5a79c4a56c64c0ae65b125ccb2a03e748c507ca25dfaa2bb98c7288c5a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008617,
+            "pcmBytes": 5297616
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6ff5e5ecb76c3c1179fa1fec365c5b5c8e1d76cc5c56a606f76773e56c28b45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14679212033034,
+          "checkedAt": "2026-12-18T03:27:09.880Z",
+          "recordingId": "apple_music:1880935393",
+          "artist": "Kou!",
+          "song": "OU-ROGUELIKE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/f8/cf/e1f8cff6-a838-e152-c935-e61021e4bd31/mzaf_3095918679154097601.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2bb6b702a02cb45f4acb54ff6080b7def88d4c79ba41f1a2a73594edda55c1e"
+        },
+        "metadataSha256": "60bbc03c007ba05511aa1f4f9ec001356b817ceea1c1b63a1cd4015d13edd40b",
+        "anchorRecordingId": "apple_music:1880935392",
+        "anchorArtistName": "Kou!",
+        "anchorTrackName": "GLASS★CANNON"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Kou!",
+        "song": "MOONBLAST C+",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/70/34/65703453-c2e8-a54a-d7fe-f1ca45122dd1/mzaf_4651283199925625363.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/04/55/af0455e6-3d21-fe28-05a7-a1e684a21b91/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-07",
+        "duration_sec": "291.097",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/glass-cannon/1880935389?i=1880935392&uo=4",
+        "source_url": "https://music.apple.com/us/album/moonblast-c/1880935389?i=1880935395&uo=4",
+        "recording_id": "apple_music:1880935395",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Kou!",
+        "song": "MOONBLAST C+",
+        "recordingUrl": "https://music.apple.com/us/album/moonblast-c/1880935389?i=1880935395&uo=4",
+        "recordingId": "apple_music:1880935395",
+        "provider": "apple_music",
+        "appleTrackId": "1880935395",
+        "releaseTitle": "GLASS★CANNON EP - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/70/34/65703453-c2e8-a54a-d7fe-f1ca45122dd1/mzaf_4651283199925625363.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/glass-cannon/1880935389?i=1880935392&uo=4",
+        "evidenceLabel": "GLASS★CANNON EP - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1880935389",
+        "appleArtistId": "1526948601",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/moonblast-c/1880935389",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kou!"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:23.723Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/70/34/65703453-c2e8-a54a-d7fe-f1ca45122dd1/mzaf_4651283199925625363.plus.aac.p.m4a",
+          "sha256": "1b9d1581f242d7caa8ffafa4d21331fedbe07432c48f45923e05875ef2166085",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006803,
+            "pcmBytes": 5297296
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6ff5e5ecb76c3c1179fa1fec365c5b5c8e1d76cc5c56a606f76773e56c28b45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.134266686998111,
+          "checkedAt": "2026-12-18T03:27:23.723Z",
+          "recordingId": "apple_music:1880935395",
+          "artist": "Kou!",
+          "song": "MOONBLAST C+",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/70/34/65703453-c2e8-a54a-d7fe-f1ca45122dd1/mzaf_4651283199925625363.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11895c4331bf97fcd81e16df3d48d3dc040054c3b1bd164a1a0e85a40dadc098"
+        },
+        "metadataSha256": "60bbc03c007ba05511aa1f4f9ec001356b817ceea1c1b63a1cd4015d13edd40b",
+        "anchorRecordingId": "apple_music:1880935392",
+        "anchorArtistName": "Kou!",
+        "anchorTrackName": "GLASS★CANNON"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "One Million",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/81/2f/c3812f95-37d0-bba8-dcda-187d408d3ac8/mzaf_3034534406052855219.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/e9/21/e9e9212b-d45b-ca6c-c57d-7a5f6b7666f8/823191295297_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-02",
+        "duration_sec": "145.508",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "source_url": "https://music.apple.com/us/album/one-million/1888760428?i=1888760429&uo=4",
+        "recording_id": "apple_music:1888760429",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "One Million",
+        "recordingUrl": "https://music.apple.com/us/album/one-million/1888760428?i=1888760429&uo=4",
+        "recordingId": "apple_music:1888760429",
+        "provider": "apple_music",
+        "appleTrackId": "1888760429",
+        "releaseTitle": "Brostep Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/81/2f/c3812f95-37d0-bba8-dcda-187d408d3ac8/mzaf_3034534406052855219.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "evidenceLabel": "Brostep Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888760428",
+        "appleArtistId": "1430185148",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/one-million/1888760428",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "God's Warrior"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:00.887Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/81/2f/c3812f95-37d0-bba8-dcda-187d408d3ac8/mzaf_3034534406052855219.plus.aac.p.m4a",
+          "sha256": "281cc755fee2b9a78579b2632f1e6d72024cc3cdeb65c43cdd287475bc0c7475",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f5ee7940379ac153838b6b9257f11f498a732b718171a64b628a145f8530eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1971597103232923,
+          "checkedAt": "2026-12-18T03:27:00.887Z",
+          "recordingId": "apple_music:1888760429",
+          "artist": "God's Warrior",
+          "song": "One Million",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/81/2f/c3812f95-37d0-bba8-dcda-187d408d3ac8/mzaf_3034534406052855219.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77426357cc1b104356f474579d978a2410bb61b5507b24732bc26a47c98f53be"
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1888760436",
+        "anchorArtistName": "God's Warrior",
+        "anchorTrackName": "Brostep Love"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Bring the 190",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/94/ca/e294ca94-cc4b-a681-0e21-49a48ca2baff/mzaf_10429308237137959794.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/e9/21/e9e9212b-d45b-ca6c-c57d-7a5f6b7666f8/823191295297_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-02",
+        "duration_sec": "248.662",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "source_url": "https://music.apple.com/us/album/bring-the-190/1888760428?i=1888760438&uo=4",
+        "recording_id": "apple_music:1888760438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Bring the 190",
+        "recordingUrl": "https://music.apple.com/us/album/bring-the-190/1888760428?i=1888760438&uo=4",
+        "recordingId": "apple_music:1888760438",
+        "provider": "apple_music",
+        "appleTrackId": "1888760438",
+        "releaseTitle": "Brostep Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/94/ca/e294ca94-cc4b-a681-0e21-49a48ca2baff/mzaf_10429308237137959794.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "evidenceLabel": "Brostep Love",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888760428",
+        "appleArtistId": "1430185148",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bring-the-190/1888760428",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "God's Warrior"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:25.783Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/94/ca/e294ca94-cc4b-a681-0e21-49a48ca2baff/mzaf_10429308237137959794.plus.aac.p.m4a",
+          "sha256": "a7a33764a060a23a51361743e36a98d8cf2614f211b26fd11b68704b4fb9f75a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f5ee7940379ac153838b6b9257f11f498a732b718171a64b628a145f8530eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1537134756701546,
+          "checkedAt": "2026-12-18T03:27:25.783Z",
+          "recordingId": "apple_music:1888760438",
+          "artist": "God's Warrior",
+          "song": "Bring the 190",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/94/ca/e294ca94-cc4b-a681-0e21-49a48ca2baff/mzaf_10429308237137959794.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4663ca8a25da8c65a06340483c823ab9d43105165de4177b9db7620e2bca8c6b"
+        },
+        "metadataSha256": "a54ce06d3351ad5ec8c8e74d8d7a6798eb71928c8aaca0fe36ccdd2e8fcdee61",
+        "anchorRecordingId": "apple_music:1888760436",
+        "anchorArtistName": "God's Warrior",
+        "anchorTrackName": "Brostep Love"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Excision",
+        "song": "Float Away",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/7d/73/ae7d73eb-8f39-3361-d9d9-714ee52725aa/mzaf_10835500537609129163.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/0c/bc/2e0cbc02-2770-eec3-072f-07a6923a0272/ROTD166.jpg/600x600bb.jpg",
+        "release_date": "2015-02-03",
+        "duration_sec": "242.49",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/codename-x/962279229?i=962279235&uo=4",
+        "source_url": "https://music.apple.com/gb/album/float-away/962279229?i=962279237&uo=4",
+        "recording_id": "apple_music:962279237",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Excision",
+        "song": "Float Away",
+        "recordingUrl": "https://music.apple.com/gb/album/float-away/962279229?i=962279237&uo=4",
+        "recordingId": "apple_music:962279237",
+        "provider": "apple_music",
+        "appleTrackId": "962279237",
+        "releaseTitle": "Codename X",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/7d/73/ae7d73eb-8f39-3361-d9d9-714ee52725aa/mzaf_10835500537609129163.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/codename-x/962279229?i=962279235&uo=4",
+        "evidenceLabel": "Codename X",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "962279229",
+        "appleArtistId": "287726822",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/float-away/962279229",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Excision"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:20.942Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/7d/73/ae7d73eb-8f39-3361-d9d9-714ee52725aa/mzaf_10835500537609129163.plus.aac.p.m4a",
+          "sha256": "b89f8803c8906bef08e3aaae70877bdb46e2cf049dce0a2d1a56a12d09ef31c0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008526,
+            "pcmBytes": 5297600
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "26a6676cee890e8b12d8248877e6edcfc53d4053623543f6649d0f26c068144c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2002660356776893,
+          "checkedAt": "2026-12-18T03:27:20.942Z",
+          "recordingId": "apple_music:962279237",
+          "artist": "Excision",
+          "song": "Float Away",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/7d/73/ae7d73eb-8f39-3361-d9d9-714ee52725aa/mzaf_10835500537609129163.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64abf7593787e6e3a3bb4c99e29c9711f596dd9bf0df9dc018f5c9f591eb7dac"
+        },
+        "metadataSha256": "063171c455a0f1233bcca6ce2faf443b8b09666fc387740201a399527688292a",
+        "anchorRecordingId": "apple_music:962279235",
+        "anchorArtistName": "Excision",
+        "anchorTrackName": "Codename X"
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Excision",
+        "song": "Shadowflame",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/82/b9/b982b994-2a94-8a97-69be-257ff0bf77ca/mzaf_10471412863821912321.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/0c/bc/2e0cbc02-2770-eec3-072f-07a6923a0272/ROTD166.jpg/600x600bb.jpg",
+        "release_date": "2015-02-03",
+        "duration_sec": "240.0",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/codename-x/962279229?i=962279235&uo=4",
+        "source_url": "https://music.apple.com/gb/album/shadowflame/962279229?i=962279240&uo=4",
+        "recording_id": "apple_music:962279240",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Excision",
+        "song": "Shadowflame",
+        "recordingUrl": "https://music.apple.com/gb/album/shadowflame/962279229?i=962279240&uo=4",
+        "recordingId": "apple_music:962279240",
+        "provider": "apple_music",
+        "appleTrackId": "962279240",
+        "releaseTitle": "Codename X",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/82/b9/b982b994-2a94-8a97-69be-257ff0bf77ca/mzaf_10471412863821912321.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/codename-x/962279229?i=962279235&uo=4",
+        "evidenceLabel": "Codename X",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "962279229",
+        "appleArtistId": "287726822",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/shadowflame/962279229",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Excision"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:30.214Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/82/b9/b982b994-2a94-8a97-69be-257ff0bf77ca/mzaf_10471412863821912321.plus.aac.p.m4a",
+          "sha256": "519d5dc80489973bd0bd6bd50956faa9f4bba2577641903699d315af3d4c2021",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008526,
+            "pcmBytes": 5297600
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "26a6676cee890e8b12d8248877e6edcfc53d4053623543f6649d0f26c068144c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1478423259992194,
+          "checkedAt": "2026-12-18T03:27:30.214Z",
+          "recordingId": "apple_music:962279240",
+          "artist": "Excision",
+          "song": "Shadowflame",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/82/b9/b982b994-2a94-8a97-69be-257ff0bf77ca/mzaf_10471412863821912321.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de67a32f1ee44deeaec843ef803807b1ecf82e456d41be8dfa9d3ea4a803b773"
+        },
+        "metadataSha256": "0fe465e3ee9511af79cdf29708d70848e4d6d7443e279f45f95cc77e112c08ef",
+        "anchorRecordingId": "apple_music:962279235",
+        "anchorArtistName": "Excision",
+        "anchorTrackName": "Codename X"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_dance",
-  "checkedAt": "2026-12-17T20:08:28.421Z",
+  "checkedAt": "2026-12-18T03:24:16.186Z",
   "records": [
     {
       "row": {
@@ -1267,6 +1267,813 @@
           "extraPlayCalls": 0,
           "receiptSha256": "405799238c22b3765ce1fa8c055195f0dbe100976a895ad17e44f0b8892d4b92"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "KELTEK",
+        "song": "Vortex",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/56/f7/8656f7d5-88d3-02b3-1102-123e12c02d6b/mzaf_14248296209804803021.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a7/70/67/a7706766-1a78-88fc-f06c-a1c4a5db51ec/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-03",
+        "duration_sec": "199.742",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/vortex/1733035269",
+        "source_url": "https://music.apple.com/gb/album/vortex/1733035269?i=1733036423&uo=4",
+        "recording_id": "apple_music:1733036423",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "KELTEK",
+        "song": "Vortex",
+        "recordingUrl": "https://music.apple.com/gb/album/vortex/1733035269?i=1733036423&uo=4",
+        "recordingId": "apple_music:1733036423",
+        "provider": "apple_music",
+        "appleTrackId": "1733036423",
+        "releaseTitle": "Hard Dance Festival Sounds 2024",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/56/f7/8656f7d5-88d3-02b3-1102-123e12c02d6b/mzaf_14248296209804803021.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/vortex/1733035269",
+        "evidenceLabel": "Apple Music · Hard Dance Festival Sounds 2024",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733035269",
+        "appleArtistId": "1233191487",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/vortex/1733035269",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KELTEK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:15.706Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/56/f7/8656f7d5-88d3-02b3-1102-123e12c02d6b/mzaf_14248296209804803021.plus.aac.p.m4a",
+          "sha256": "fd475fc316eb3f3549a2d14b29b17529e12fe9c3656f007862e77c83472bd344",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "429e0c354f8c0a33b4551a2ffb068418437170b67fdbd81083058583508ea6c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1896501186727737,
+          "checkedAt": "2026-12-18T03:18:15.706Z",
+          "recordingId": "apple_music:1733036423",
+          "artist": "KELTEK",
+          "song": "Vortex",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/56/f7/8656f7d5-88d3-02b3-1102-123e12c02d6b/mzaf_14248296209804803021.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0dab7b1817f7e618e67b2195ac9a88925171dbf7c136c2fade84e2ff6617c41f"
+        },
+        "metadataSha256": "41e6e4cee4f877676799dfcfe7790369f31b91038ba19e4235ea5a0c12727fd6"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "D-Sturb & Hard Driver",
+        "song": "Wide Awake",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/fa/c6/43fac683-9d20-14ee-108d-9b2e1302d20a/mzaf_9035834302233240848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/6a/43/f36a434e-89de-3746-a054-d35d9223d5db/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-04-19",
+        "duration_sec": "206.369",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/wide-awake/1764944957",
+        "source_url": "https://music.apple.com/gb/album/wide-awake/1764944957?i=1764945227&uo=4",
+        "recording_id": "apple_music:1764945227",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "D-Sturb & Hard Driver",
+        "song": "Wide Awake",
+        "recordingUrl": "https://music.apple.com/gb/album/wide-awake/1764944957?i=1764945227&uo=4",
+        "recordingId": "apple_music:1764945227",
+        "provider": "apple_music",
+        "appleTrackId": "1764945227",
+        "releaseTitle": "Hard Dance Festival Sounds 2024.2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/fa/c6/43fac683-9d20-14ee-108d-9b2e1302d20a/mzaf_9035834302233240848.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/wide-awake/1764944957",
+        "evidenceLabel": "Apple Music · Hard Dance Festival Sounds 2024.2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764944957",
+        "appleArtistId": "536658208",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/wide-awake/1764944957",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "D-Sturb & Hard Driver"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:20.846Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/fa/c6/43fac683-9d20-14ee-108d-9b2e1302d20a/mzaf_9035834302233240848.plus.aac.p.m4a",
+          "sha256": "023bb8af44c52ffe99aa1f16692ee0b714040faaee1f43c13aa42e3d5c121ccc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55f79cfc818ece2a1d8c9aaee6d1d35984ca9ad529669492fb323a5592203cc1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1959477256617124,
+          "checkedAt": "2026-12-18T03:18:20.846Z",
+          "recordingId": "apple_music:1764945227",
+          "artist": "D-Sturb & Hard Driver",
+          "song": "Wide Awake",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/fa/c6/43fac683-9d20-14ee-108d-9b2e1302d20a/mzaf_9035834302233240848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f9fa195f5026e1b1de01f9edebe5c1605176e4692707b09ee3542d6e04fe290"
+        },
+        "metadataSha256": "24c8ff148f66297685bd31e36a513c053e4dca9def770cd9a0c98ea7f87ebf78"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Sub Zero Project & D-Block & S-te-Fan",
+        "song": "Change to Follow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/38/34/34383464-80a0-c734-d154-406d3cc7bbd2/mzaf_5204347039449376906.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/9c/1c/309c1ccf-c295-43d3-7a4e-d8bdabeed626/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-07",
+        "duration_sec": "213.677",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/change-to-follow/1830279923",
+        "source_url": "https://music.apple.com/gb/album/change-to-follow/1830279923?i=1830279982&uo=4",
+        "recording_id": "apple_music:1830279982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Sub Zero Project & D-Block & S-te-Fan",
+        "song": "Change to Follow",
+        "recordingUrl": "https://music.apple.com/gb/album/change-to-follow/1830279923?i=1830279982&uo=4",
+        "recordingId": "apple_music:1830279982",
+        "provider": "apple_music",
+        "appleTrackId": "1830279982",
+        "releaseTitle": "Hard Dance Festival Sounds 2025",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/38/34/34383464-80a0-c734-d154-406d3cc7bbd2/mzaf_5204347039449376906.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/change-to-follow/1830279923",
+        "evidenceLabel": "Apple Music · Hard Dance Festival Sounds 2025",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1830279923",
+        "appleArtistId": "820597984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/change-to-follow/1830279923",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sub Zero Project & D-Block & S-te-Fan"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:19.917Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/38/34/34383464-80a0-c734-d154-406d3cc7bbd2/mzaf_5204347039449376906.plus.aac.p.m4a",
+          "sha256": "22143557587bc29b74bcb8958babfae596b21fb981254732ded440ebd2a11d6a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5afb860301bf43ac019c5233a2b9c711dc3ef7b0d4d0fa757130d7101cb93d4a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191877915673762,
+          "checkedAt": "2026-12-18T03:18:19.917Z",
+          "recordingId": "apple_music:1830279982",
+          "artist": "Sub Zero Project & D-Block & S-te-Fan",
+          "song": "Change to Follow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/38/34/34383464-80a0-c734-d154-406d3cc7bbd2/mzaf_5204347039449376906.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5838481a710beb0dcd2c1ff2f0ce27abbc10c8ddb0576b1106b9f5311951984"
+        },
+        "metadataSha256": "5f00d3ca73a12f0b9ac3ea2fddf34f7de097b9dba8c68e204a985823c95dd1c7"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "DJ Hörde",
+        "song": "NOW THAT’S WHAT I CALL TECHNO!!!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/bb/14/40bb14f4-551c-366f-fea6-709e141fa626/mzaf_6399532444338496212.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/cd/ee/cacdeed1-14dd-6181-d4b6-77ae4ceff0b3/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-23",
+        "duration_sec": "268.094",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/006/1860633443?i=1860633446&uo=4",
+        "source_url": "https://music.apple.com/us/album/now-thats-what-i-call-techno/1860633443?i=1860633447&uo=4",
+        "recording_id": "apple_music:1860633447",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "DJ Hörde",
+        "song": "NOW THAT’S WHAT I CALL TECHNO!!!",
+        "recordingUrl": "https://music.apple.com/us/album/now-thats-what-i-call-techno/1860633443?i=1860633447&uo=4",
+        "recordingId": "apple_music:1860633447",
+        "provider": "apple_music",
+        "appleTrackId": "1860633447",
+        "releaseTitle": "NOW THAT’S WHAT I CALL TECHNO!!! - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/bb/14/40bb14f4-551c-366f-fea6-709e141fa626/mzaf_6399532444338496212.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/006/1860633443?i=1860633446&uo=4",
+        "evidenceLabel": "NOW THAT’S WHAT I CALL TECHNO!!! - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1860633443",
+        "appleArtistId": "1672173066",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/now-thats-what-i-call-techno/1860633443",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Hörde"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:59.185Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/bb/14/40bb14f4-551c-366f-fea6-709e141fa626/mzaf_6399532444338496212.plus.aac.p.m4a",
+          "sha256": "08b2a940b0722713f6bbdb70b84857bb71e818c772f0815e22d6e3104f2fdea9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020771,
+            "pcmBytes": 5299760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "99c124c656f5e8ec25a9f95f09a83aa2656d432c151c671262f3387f3f2aade7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1449775509967814,
+          "checkedAt": "2026-12-18T03:23:59.185Z",
+          "recordingId": "apple_music:1860633447",
+          "artist": "DJ Hörde",
+          "song": "NOW THAT’S WHAT I CALL TECHNO!!!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/bb/14/40bb14f4-551c-366f-fea6-709e141fa626/mzaf_6399532444338496212.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8f3e2c6675ac4cca7a8926a4f88d007f9f27d5aac307489af47a017bec9351a7"
+        },
+        "metadataSha256": "1ba7c0ebaeec20e30fbf6e630d3c4db912748be7c618ed0347c3e43b46212fde",
+        "anchorRecordingId": "apple_music:1860633446",
+        "anchorArtistName": "DJ Hörde",
+        "anchorTrackName": "006"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "DJ Hörde",
+        "song": "RIP SCREW",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/d6/d3/f4d6d307-dd56-8d19-d97d-8cfac1da0236/mzaf_9792380340013171101.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/cd/ee/cacdeed1-14dd-6181-d4b6-77ae4ceff0b3/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-23",
+        "duration_sec": "283.063",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/006/1860633443?i=1860633446&uo=4",
+        "source_url": "https://music.apple.com/us/album/rip-screw/1860633443?i=1860633459&uo=4",
+        "recording_id": "apple_music:1860633459",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "DJ Hörde",
+        "song": "RIP SCREW",
+        "recordingUrl": "https://music.apple.com/us/album/rip-screw/1860633443?i=1860633459&uo=4",
+        "recordingId": "apple_music:1860633459",
+        "provider": "apple_music",
+        "appleTrackId": "1860633459",
+        "releaseTitle": "NOW THAT’S WHAT I CALL TECHNO!!! - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/d6/d3/f4d6d307-dd56-8d19-d97d-8cfac1da0236/mzaf_9792380340013171101.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/006/1860633443?i=1860633446&uo=4",
+        "evidenceLabel": "NOW THAT’S WHAT I CALL TECHNO!!! - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1860633443",
+        "appleArtistId": "1672173066",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/rip-screw/1860633443",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Hörde"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:16.186Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/d6/d3/f4d6d307-dd56-8d19-d97d-8cfac1da0236/mzaf_9792380340013171101.plus.aac.p.m4a",
+          "sha256": "cbd7b6f9a20630e5b27789895397d95671cabf8ba339f2319612568afdf0d294",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.021995,
+            "pcmBytes": 5299976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "99c124c656f5e8ec25a9f95f09a83aa2656d432c151c671262f3387f3f2aade7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1552675456755006,
+          "checkedAt": "2026-12-18T03:24:16.186Z",
+          "recordingId": "apple_music:1860633459",
+          "artist": "DJ Hörde",
+          "song": "RIP SCREW",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/d6/d3/f4d6d307-dd56-8d19-d97d-8cfac1da0236/mzaf_9792380340013171101.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d6284eca9231423dd2a5b50ce19d53fecf76976317b321e9fa4d55659108d74f"
+        },
+        "metadataSha256": "1ba7c0ebaeec20e30fbf6e630d3c4db912748be7c618ed0347c3e43b46212fde",
+        "anchorRecordingId": "apple_music:1860633446",
+        "anchorArtistName": "DJ Hörde",
+        "anchorTrackName": "006"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Wildstylez",
+        "song": "A Complex Situation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/61/f3/4761f315-8e0c-5421-a838-82278d12d2f9/mzaf_6846603113032988806.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a2/90/f3/a290f36d-9ab4-dd7d-4687-776e2607630c/8717591367536.png/600x600bb.jpg",
+        "release_date": "2010-06-25",
+        "duration_sec": "344.0",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/a-complex-situation/411671001",
+        "source_url": "https://music.apple.com/gb/album/a-complex-situation/411671001?i=411671098&uo=4",
+        "recording_id": "apple_music:411671098",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Wildstylez",
+        "song": "A Complex Situation",
+        "recordingUrl": "https://music.apple.com/gb/album/a-complex-situation/411671001?i=411671098&uo=4",
+        "recordingId": "apple_music:411671098",
+        "provider": "apple_music",
+        "appleTrackId": "411671098",
+        "releaseTitle": "Scantraxx - Hard Dance Awards Sampler 2011",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/61/f3/4761f315-8e0c-5421-a838-82278d12d2f9/mzaf_6846603113032988806.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/a-complex-situation/411671001",
+        "evidenceLabel": "Apple Music · Scantraxx - Hard Dance Awards Sampler 2011",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "411671001",
+        "appleArtistId": "411671099",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/a-complex-situation/411671001",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wildstylez"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:19.452Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/61/f3/4761f315-8e0c-5421-a838-82278d12d2f9/mzaf_6846603113032988806.plus.aac.p.m4a",
+          "sha256": "b432634be81e14c2f0cf544885474964c8dc8ab1dd392b78f724822a5a75585c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc5e4b4181b2f7df48ff9069b5ef13999751b8f5d3c1274b4fabbb11e1156f89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1418097380021623,
+          "checkedAt": "2026-12-18T03:18:19.452Z",
+          "recordingId": "apple_music:411671098",
+          "artist": "Wildstylez",
+          "song": "A Complex Situation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/61/f3/4761f315-8e0c-5421-a838-82278d12d2f9/mzaf_6846603113032988806.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c06ecadb58580ba0d6984f41b0461534a29ca07eccc825c57743d265c4b72d78"
+        },
+        "metadataSha256": "12b8391b9bf6a9d7162da025540ea8255b888c46e3530d153b47d715686a325a"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "The Prophet",
+        "song": "Counterfeit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/0a/5c/9e0a5ccf-96cb-fd36-fee7-72902562b494/mzaf_3635950846475984855.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a2/90/f3/a290f36d-9ab4-dd7d-4687-776e2607630c/8717591367536.png/600x600bb.jpg",
+        "release_date": "2010-04-19",
+        "duration_sec": "266.394",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/counterfeit/411671001",
+        "source_url": "https://music.apple.com/us/album/counterfeit/411671001?i=411671103&uo=4",
+        "recording_id": "apple_music:411671103",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "The Prophet",
+        "song": "Counterfeit",
+        "recordingUrl": "https://music.apple.com/us/album/counterfeit/411671001?i=411671103&uo=4",
+        "recordingId": "apple_music:411671103",
+        "provider": "apple_music",
+        "appleTrackId": "411671103",
+        "releaseTitle": "Scantraxx - Hard Dance Awards Sampler 2011",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/0a/5c/9e0a5ccf-96cb-fd36-fee7-72902562b494/mzaf_3635950846475984855.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/counterfeit/411671001",
+        "evidenceLabel": "Apple Music · Scantraxx - Hard Dance Awards Sampler 2011",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "411671001",
+        "appleArtistId": "411671104",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/counterfeit/411671001",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Prophet"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:15.813Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/0a/5c/9e0a5ccf-96cb-fd36-fee7-72902562b494/mzaf_3635950846475984855.plus.aac.p.m4a",
+          "sha256": "b04c369fa94bc9776c877c0a872c8434e6f1a9fe4bbda3a0f278edfca6753164",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc5e4b4181b2f7df48ff9069b5ef13999751b8f5d3c1274b4fabbb11e1156f89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1437762103411084,
+          "checkedAt": "2026-12-18T03:18:15.813Z",
+          "recordingId": "apple_music:411671103",
+          "artist": "The Prophet",
+          "song": "Counterfeit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/0a/5c/9e0a5ccf-96cb-fd36-fee7-72902562b494/mzaf_3635950846475984855.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "acff866b6a2cd8d552bb5d9ed70074f0cc9929376ddd050e11aeeddc7279e39f"
+        },
+        "metadataSha256": "652aa8b3087b69315daf9d2d35953d33867c9eabcf3ccb229914c5f4614d1f62"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Frontliner",
+        "song": "On the Rise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b9/5a/0b/b95a0bb2-8993-7d6f-9b8d-e2bf01fbdde3/mzaf_936292867300342459.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a2/90/f3/a290f36d-9ab4-dd7d-4687-776e2607630c/8717591367536.png/600x600bb.jpg",
+        "release_date": "2010-04-15",
+        "duration_sec": "257.607",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/on-the-rise/411671001",
+        "source_url": "https://music.apple.com/gb/album/on-the-rise/411671001?i=411671107&uo=4",
+        "recording_id": "apple_music:411671107",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Frontliner",
+        "song": "On the Rise",
+        "recordingUrl": "https://music.apple.com/gb/album/on-the-rise/411671001?i=411671107&uo=4",
+        "recordingId": "apple_music:411671107",
+        "provider": "apple_music",
+        "appleTrackId": "411671107",
+        "releaseTitle": "Scantraxx - Hard Dance Awards Sampler 2011",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b9/5a/0b/b95a0bb2-8993-7d6f-9b8d-e2bf01fbdde3/mzaf_936292867300342459.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/on-the-rise/411671001",
+        "evidenceLabel": "Apple Music · Scantraxx - Hard Dance Awards Sampler 2011",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "411671001",
+        "appleArtistId": "282296872",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/on-the-rise/411671001",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frontliner"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:16.117Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b9/5a/0b/b95a0bb2-8993-7d6f-9b8d-e2bf01fbdde3/mzaf_936292867300342459.plus.aac.p.m4a",
+          "sha256": "6b71ba44ab8b37ed6f9df3569c310b06f6089f235480c20650976d5060f31198",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc5e4b4181b2f7df48ff9069b5ef13999751b8f5d3c1274b4fabbb11e1156f89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1804066793369064,
+          "checkedAt": "2026-12-18T03:18:16.117Z",
+          "recordingId": "apple_music:411671107",
+          "artist": "Frontliner",
+          "song": "On the Rise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b9/5a/0b/b95a0bb2-8993-7d6f-9b8d-e2bf01fbdde3/mzaf_936292867300342459.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1bfd1897691b494627735b4f9724f7f624931af6caf5764abe3a8c2417095c74"
+        },
+        "metadataSha256": "41e6e4cee4f877676799dfcfe7790369f31b91038ba19e4235ea5a0c12727fd6"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Coone",
+        "song": "Colors of Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/f4/6f/e5f46fba-3fa3-a831-6078-6df1a8f7766f/mzaf_18429328484298863550.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7a/94/f3/7a94f364-4f47-7011-bbc5-5a3e25d5153d/STUDIGI158.jpg/600x600bb.jpg",
+        "release_date": "2009-07-12",
+        "duration_sec": "342.083",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/colors-of-life/740394807",
+        "source_url": "https://music.apple.com/gb/album/colors-of-life/740394807?i=740394917&uo=4",
+        "recording_id": "apple_music:740394917",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Coone",
+        "song": "Colors of Life",
+        "recordingUrl": "https://music.apple.com/gb/album/colors-of-life/740394807?i=740394917&uo=4",
+        "recordingId": "apple_music:740394917",
+        "provider": "apple_music",
+        "appleTrackId": "740394917",
+        "releaseTitle": "Straight Up Hard Dance!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/f4/6f/e5f46fba-3fa3-a831-6078-6df1a8f7766f/mzaf_18429328484298863550.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/colors-of-life/740394807",
+        "evidenceLabel": "Apple Music · Straight Up Hard Dance!",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "740394807",
+        "appleArtistId": "218861949",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/colors-of-life/740394807",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Coone"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:19.530Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/f4/6f/e5f46fba-3fa3-a831-6078-6df1a8f7766f/mzaf_18429328484298863550.plus.aac.p.m4a",
+          "sha256": "0b3158da779873f2e6c0db05aa36fd89b5f73608b51a4dbe9b389b9217494101",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21c957bcbc343e1ccb468d3ecf75e4004252130b81217d4be4c1cd58ea0e40ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.16327093300983,
+          "checkedAt": "2026-12-18T03:18:19.530Z",
+          "recordingId": "apple_music:740394917",
+          "artist": "Coone",
+          "song": "Colors of Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/f4/6f/e5f46fba-3fa3-a831-6078-6df1a8f7766f/mzaf_18429328484298863550.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "98ec1fe0a83e2ef5e110ae7823bbddff3a6e8080293c67c8d744dcba5373ee37"
+        },
+        "metadataSha256": "24c8ff148f66297685bd31e36a513c053e4dca9def770cd9a0c98ea7f87ebf78"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deep_house",
-  "checkedAt": "2026-12-10T19:29:25.974Z",
+  "checkedAt": "2026-12-18T03:30:57.977Z",
   "records": [
     {
       "row": {
@@ -1477,6 +1477,1110 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Like It or Not",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/44/1b/19441bf7-aa49-6114-7ddf-39235d6272e0/mzaf_4637794603175360185.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-09-18",
+        "duration_sec": "380.413",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/like-it-or-not/1007778700?i=1007778724&uo=4",
+        "recording_id": "apple_music:1007778724",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Like It or Not",
+        "recordingUrl": "https://music.apple.com/us/album/like-it-or-not/1007778700?i=1007778724&uo=4",
+        "recordingId": "apple_music:1007778724",
+        "provider": "apple_music",
+        "appleTrackId": "1007778724",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/44/1b/19441bf7-aa49-6114-7ddf-39235d6272e0/mzaf_4637794603175360185.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/like-it-or-not/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:36.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/44/1b/19441bf7-aa49-6114-7ddf-39235d6272e0/mzaf_4637794603175360185.plus.aac.p.m4a",
+          "sha256": "f06e98e8d839a9d67044c56ec230301de34df388e3d4ad436d55db766b23c1cb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1305198610014284,
+          "checkedAt": "2026-12-18T03:26:36.886Z",
+          "recordingId": "apple_music:1007778724",
+          "artist": "Bob Moses",
+          "song": "Like It or Not",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/44/1b/19441bf7-aa49-6114-7ddf-39235d6272e0/mzaf_4637794603175360185.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c8355a616bc237e66ea8948bc0b262f280add6847c7930175c9f6206702bea97"
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Talk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/71/a2/8971a208-4db1-440e-4fac-295c0dc59349/mzaf_3002908463888700332.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/03/18/4803183d-c3a1-9cf6-07a2-bda6bf1e0b89/887828034062.png/600x600bb.jpg",
+        "release_date": "2015-06-04",
+        "duration_sec": "409.0",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "source_url": "https://music.apple.com/us/album/talk/1007778700?i=1007778760&uo=4",
+        "recording_id": "apple_music:1007778760",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Bob Moses",
+        "song": "Talk",
+        "recordingUrl": "https://music.apple.com/us/album/talk/1007778700?i=1007778760&uo=4",
+        "recordingId": "apple_music:1007778760",
+        "provider": "apple_music",
+        "appleTrackId": "1007778760",
+        "releaseTitle": "Days Gone By",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/71/a2/8971a208-4db1-440e-4fac-295c0dc59349/mzaf_3002908463888700332.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tearing-me-up/1007778700?i=1007778765&uo=4",
+        "evidenceLabel": "Days Gone By",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1007778700",
+        "appleArtistId": "877845967",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/talk/1007778700",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bob Moses"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:43.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/71/a2/8971a208-4db1-440e-4fac-295c0dc59349/mzaf_3002908463888700332.plus.aac.p.m4a",
+          "sha256": "2a251927da12df110bc94599c7719f69a0ac99bd50b704e0251cea8e9103c588",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85105a45ab17f1d71a2b672581c0e6905a145a6713f4e455d9d87930d75069f9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.196687447670871,
+          "checkedAt": "2026-12-18T03:26:43.583Z",
+          "recordingId": "apple_music:1007778760",
+          "artist": "Bob Moses",
+          "song": "Talk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/71/a2/8971a208-4db1-440e-4fac-295c0dc59349/mzaf_3002908463888700332.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e68755cd9d6e13c9139da16e906bc1b2a723a3f3fcc9c96c593c8a9a19510da"
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:1007778765",
+        "anchorArtistName": "Bob Moses",
+        "anchorTrackName": "Tearing Me Up"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Hardrive",
+        "song": "No Cure",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/e8/6a/d8e86aa8-cc1e-feed-fdfd-4f4ec85b2672/mzaf_848575391451538711.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3b/03/10/3b03101d-6f11-2cce-30fb-c1451be2965f/0732183999863.jpg/600x600bb.jpg",
+        "release_date": "1993-06-30",
+        "duration_sec": "370.653",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-inside/1437599259?i=1437599260&uo=4",
+        "source_url": "https://music.apple.com/us/album/no-cure/1437599259?i=1437599561&uo=4",
+        "recording_id": "apple_music:1437599561",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Hardrive",
+        "song": "No Cure",
+        "recordingUrl": "https://music.apple.com/us/album/no-cure/1437599259?i=1437599561&uo=4",
+        "recordingId": "apple_music:1437599561",
+        "provider": "apple_music",
+        "appleTrackId": "1437599561",
+        "releaseTitle": "Deep Inside - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/e8/6a/d8e86aa8-cc1e-feed-fdfd-4f4ec85b2672/mzaf_848575391451538711.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-inside/1437599259?i=1437599260&uo=4",
+        "evidenceLabel": "Deep Inside - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437599259",
+        "appleArtistId": "201101414",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/no-cure/1437599259",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hardrive"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:20.362Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/e8/6a/d8e86aa8-cc1e-feed-fdfd-4f4ec85b2672/mzaf_848575391451538711.plus.aac.p.m4a",
+          "sha256": "54f44dfb5cc1b35d7deddc5ac06f82d9148f8c1989fa0cd55f49fa6070b1efc5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "683c2ae32c53bc89daa8a4489618c06263b71930b34d36162c464bcd1ac19ed3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193330024333115,
+          "checkedAt": "2026-12-18T03:22:20.362Z",
+          "recordingId": "apple_music:1437599561",
+          "artist": "Hardrive",
+          "song": "No Cure",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/e8/6a/d8e86aa8-cc1e-feed-fdfd-4f4ec85b2672/mzaf_848575391451538711.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ad86837640ccf5c0259991821a278cee75506867107301a4d49658e2273da3b"
+        },
+        "metadataSha256": "2ee278047b06c13701ed8535adf34e8b41cade4ca25357860b318e08757cdc7d",
+        "anchorRecordingId": "apple_music:1437599260",
+        "anchorArtistName": "Hardrive",
+        "anchorTrackName": "Deep Inside"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Hardrive",
+        "song": "Just Believe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/8d/1d/198d1d47-7ac5-4661-5fd6-c01b13d825ff/mzaf_10495125187185651557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3b/03/10/3b03101d-6f11-2cce-30fb-c1451be2965f/0732183999863.jpg/600x600bb.jpg",
+        "release_date": "1993-06-30",
+        "duration_sec": "357.187",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-inside/1437599259?i=1437599260&uo=4",
+        "source_url": "https://music.apple.com/us/album/just-believe/1437599259?i=1437599562&uo=4",
+        "recording_id": "apple_music:1437599562",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Hardrive",
+        "song": "Just Believe",
+        "recordingUrl": "https://music.apple.com/us/album/just-believe/1437599259?i=1437599562&uo=4",
+        "recordingId": "apple_music:1437599562",
+        "provider": "apple_music",
+        "appleTrackId": "1437599562",
+        "releaseTitle": "Deep Inside - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/8d/1d/198d1d47-7ac5-4661-5fd6-c01b13d825ff/mzaf_10495125187185651557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-inside/1437599259?i=1437599260&uo=4",
+        "evidenceLabel": "Deep Inside - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437599259",
+        "appleArtistId": "201101414",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/just-believe/1437599259",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hardrive"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:24.055Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/8d/1d/198d1d47-7ac5-4661-5fd6-c01b13d825ff/mzaf_10495125187185651557.plus.aac.p.m4a",
+          "sha256": "9f53ea94d0114821beeb4a79f43d09aa0250da7790cdf3d2a060b36f46542efd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "683c2ae32c53bc89daa8a4489618c06263b71930b34d36162c464bcd1ac19ed3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1303082023288247,
+          "checkedAt": "2026-12-18T03:22:24.055Z",
+          "recordingId": "apple_music:1437599562",
+          "artist": "Hardrive",
+          "song": "Just Believe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/8d/1d/198d1d47-7ac5-4661-5fd6-c01b13d825ff/mzaf_10495125187185651557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c3e7e90dc6d4286f33b5f0d2180e180954a3346a9fcb9a47bf1bcead5da7b8b"
+        },
+        "metadataSha256": "2ee278047b06c13701ed8535adf34e8b41cade4ca25357860b318e08757cdc7d",
+        "anchorRecordingId": "apple_music:1437599260",
+        "anchorArtistName": "Hardrive",
+        "anchorTrackName": "Deep Inside"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Harvesting",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/81/7b/95817bd5-d58c-a803-7444-faf8185d9efb/mzaf_10838557908310988870.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/17/c4/13/17c41345-392e-f554-4aa3-8fc69940103e/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-11-02",
+        "duration_sec": "224.5",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/polynesia/1438208974?i=1438208977&uo=4",
+        "source_url": "https://music.apple.com/us/album/harvesting/1438208974?i=1438208978&uo=4",
+        "recording_id": "apple_music:1438208978",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Harvesting",
+        "recordingUrl": "https://music.apple.com/us/album/harvesting/1438208974?i=1438208978&uo=4",
+        "recordingId": "apple_music:1438208978",
+        "provider": "apple_music",
+        "appleTrackId": "1438208978",
+        "releaseTitle": "Polynesia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/81/7b/95817bd5-d58c-a803-7444-faf8185d9efb/mzaf_10838557908310988870.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/polynesia/1438208974?i=1438208977&uo=4",
+        "evidenceLabel": "Polynesia",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1438208974",
+        "appleArtistId": "346313872",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/harvesting/1438208974",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nora En Pure"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:57.977Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/81/7b/95817bd5-d58c-a803-7444-faf8185d9efb/mzaf_10838557908310988870.plus.aac.p.m4a",
+          "sha256": "89f94cb063a6069eb058acce098458592fee87b19fdb3affd5aee02a876cecc2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3b0c3bd2ca93d5d274d06794b2480c9e8dc7b2033445ef69430e3a030911d5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1439088473297856,
+          "checkedAt": "2026-12-18T03:30:57.977Z",
+          "recordingId": "apple_music:1438208978",
+          "artist": "Nora En Pure",
+          "song": "Harvesting",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/81/7b/95817bd5-d58c-a803-7444-faf8185d9efb/mzaf_10838557908310988870.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "751444797f85968a0c311aa89310c19842a15f26807f070011f03e5fd1f69dca"
+        },
+        "metadataSha256": "399815107bd6370646f25255a6dd04c0396d82b586a86cd0d1d5548e8128b682",
+        "anchorRecordingId": "apple_music:1438208977",
+        "anchorArtistName": "Nora En Pure",
+        "anchorTrackName": "Polynesia"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Bartok",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/4d/7c/a54d7c2f-8de9-c587-5d22-a03e6b81082b/mzaf_8415369432333523486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f5/32/81/f5328108-9af3-fcac-b129-6678b64b1691/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-07-17",
+        "duration_sec": "228.387",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/delta/1518255315?i=1518255333&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bartok/1518255315?i=1518255334&uo=4",
+        "recording_id": "apple_music:1518255334",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Nora En Pure",
+        "song": "Bartok",
+        "recordingUrl": "https://music.apple.com/gb/album/bartok/1518255315?i=1518255334&uo=4",
+        "recordingId": "apple_music:1518255334",
+        "provider": "apple_music",
+        "appleTrackId": "1518255334",
+        "releaseTitle": "Delta / Bartok - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/4d/7c/a54d7c2f-8de9-c587-5d22-a03e6b81082b/mzaf_8415369432333523486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/delta/1518255315?i=1518255333&uo=4",
+        "evidenceLabel": "Delta / Bartok - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1518255315",
+        "appleArtistId": "346313872",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/bartok/1518255315",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nora En Pure"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:57.138Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/4d/7c/a54d7c2f-8de9-c587-5d22-a03e6b81082b/mzaf_8415369432333523486.plus.aac.p.m4a",
+          "sha256": "cd688ac71b786eea9a1a1aafeda6eb66792ce167ceef61cfd1d0ca370690b1fe",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2ccce1603d9756cbfa036fa0d25350ccfb128db0f0634eacbe6829f07db2fcd3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1605302380065052,
+          "checkedAt": "2026-12-18T03:30:57.138Z",
+          "recordingId": "apple_music:1518255334",
+          "artist": "Nora En Pure",
+          "song": "Bartok",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/4d/7c/a54d7c2f-8de9-c587-5d22-a03e6b81082b/mzaf_8415369432333523486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb7a5a532be2ffd5444ce7d52734e43af5419646df9c28a7d1a1423aeb1f5be2"
+        },
+        "metadataSha256": "0ce3b4ada09b6738abbc2a38d46510ab4a8bb76e935dad189363de4d42656f54",
+        "anchorRecordingId": "apple_music:1518255333",
+        "anchorArtistName": "Nora En Pure",
+        "anchorTrackName": "Delta"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Revivis",
+        "song": "Catharsis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c5/e1/25c5e150-6d80-230a-2d03-5584cfcae1e9/mzaf_10093117181852688770.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/32/12/b032121d-f486-cfdc-16c8-b7a11489dde1/5063916809933_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-27",
+        "duration_sec": "410.0",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/la-musika/1886941579?i=1886941904&uo=4",
+        "source_url": "https://music.apple.com/us/album/catharsis/1886941579?i=1886941890&uo=4",
+        "recording_id": "apple_music:1886941890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Revivis",
+        "song": "Catharsis",
+        "recordingUrl": "https://music.apple.com/us/album/catharsis/1886941579?i=1886941890&uo=4",
+        "recordingId": "apple_music:1886941890",
+        "provider": "apple_music",
+        "appleTrackId": "1886941890",
+        "releaseTitle": "Chatsworth Days - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c5/e1/25c5e150-6d80-230a-2d03-5584cfcae1e9/mzaf_10093117181852688770.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/la-musika/1886941579?i=1886941904&uo=4",
+        "evidenceLabel": "Chatsworth Days - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1886941579",
+        "appleArtistId": "916750987",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/catharsis/1886941579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Revivis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:37.609Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c5/e1/25c5e150-6d80-230a-2d03-5584cfcae1e9/mzaf_10093117181852688770.plus.aac.p.m4a",
+          "sha256": "ffacfb9123b02fa6ea46efaefee620a3b0041a33860b1247d3f5f63ecfbc4dcd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fda85ed6d90b4ae98a44345860a5305249a62da69e95da3271e350db94028f03",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15027951167258,
+          "checkedAt": "2026-12-18T03:26:37.609Z",
+          "recordingId": "apple_music:1886941890",
+          "artist": "Revivis",
+          "song": "Catharsis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c5/e1/25c5e150-6d80-230a-2d03-5584cfcae1e9/mzaf_10093117181852688770.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2218e9ceb0bbe0824dabff61683154987a88d5692f6eea05802155ef0e62d47"
+        },
+        "metadataSha256": "f33b9feae492166540f0f2f4e690522f22086d441fcd11d3f7c4e9ecacdff175",
+        "anchorRecordingId": "apple_music:1886941904",
+        "anchorArtistName": "Revivis",
+        "anchorTrackName": "La Musika"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Revivis",
+        "song": "Same Mistakes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/c2/05/fac205d5-9823-4a11-0df5-d8a1ec1b5d00/mzaf_4762013437363930107.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/32/12/b032121d-f486-cfdc-16c8-b7a11489dde1/5063916809933_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-27",
+        "duration_sec": "455.625",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/la-musika/1886941579?i=1886941904&uo=4",
+        "source_url": "https://music.apple.com/us/album/same-mistakes/1886941579?i=1886941892&uo=4",
+        "recording_id": "apple_music:1886941892",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Revivis",
+        "song": "Same Mistakes",
+        "recordingUrl": "https://music.apple.com/us/album/same-mistakes/1886941579?i=1886941892&uo=4",
+        "recordingId": "apple_music:1886941892",
+        "provider": "apple_music",
+        "appleTrackId": "1886941892",
+        "releaseTitle": "Chatsworth Days - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/c2/05/fac205d5-9823-4a11-0df5-d8a1ec1b5d00/mzaf_4762013437363930107.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/la-musika/1886941579?i=1886941904&uo=4",
+        "evidenceLabel": "Chatsworth Days - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1886941579",
+        "appleArtistId": "916750987",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/same-mistakes/1886941579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Revivis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:40.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/c2/05/fac205d5-9823-4a11-0df5-d8a1ec1b5d00/mzaf_4762013437363930107.plus.aac.p.m4a",
+          "sha256": "649945d019c2e0f21eacc49c6c5e9ea23e3f44e5c7098175df541397e4fb5f4f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fda85ed6d90b4ae98a44345860a5305249a62da69e95da3271e350db94028f03",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1420106626541995,
+          "checkedAt": "2026-12-18T03:26:40.610Z",
+          "recordingId": "apple_music:1886941892",
+          "artist": "Revivis",
+          "song": "Same Mistakes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/c2/05/fac205d5-9823-4a11-0df5-d8a1ec1b5d00/mzaf_4762013437363930107.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54a03f8cd67ed74f09d7a78726b6c6403a4647461be6e3f0a17ae19c24a61472"
+        },
+        "metadataSha256": "f33b9feae492166540f0f2f4e690522f22086d441fcd11d3f7c4e9ecacdff175",
+        "anchorRecordingId": "apple_music:1886941904",
+        "anchorArtistName": "Revivis",
+        "anchorTrackName": "La Musika"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Menta Sauce",
+        "song": "Fantasy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/33/2b/a3332b24-794b-0ed8-d9f1-25e80e0451ab/mzaf_2808667469460659313.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/41/86/504186be-6775-6a36-73a5-76d8676784fa/5064089471972_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-19",
+        "duration_sec": "361.0",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stress/6810674736?i=6810674740&uo=4",
+        "source_url": "https://music.apple.com/us/album/fantasy/6810674736?i=6810674743&uo=4",
+        "recording_id": "apple_music:6810674743",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Menta Sauce",
+        "song": "Fantasy",
+        "recordingUrl": "https://music.apple.com/us/album/fantasy/6810674736?i=6810674743&uo=4",
+        "recordingId": "apple_music:6810674743",
+        "provider": "apple_music",
+        "appleTrackId": "6810674743",
+        "releaseTitle": "Fantasy - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/33/2b/a3332b24-794b-0ed8-d9f1-25e80e0451ab/mzaf_2808667469460659313.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stress/6810674736?i=6810674740&uo=4",
+        "evidenceLabel": "Fantasy - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6810674736",
+        "appleArtistId": "6810594140",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fantasy/6810674736",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Menta Sauce"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:41.829Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/33/2b/a3332b24-794b-0ed8-d9f1-25e80e0451ab/mzaf_2808667469460659313.plus.aac.p.m4a",
+          "sha256": "39f118d53f3b878ddfbea79ccd9a4c40bb1d278ac1c9089d44fdb3e63f4ff04d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c0b31a7b25ffbedf2f02aaca5e32c3675d026165b56ef1d545939d34558191ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168269147659876,
+          "checkedAt": "2026-12-18T03:26:41.829Z",
+          "recordingId": "apple_music:6810674743",
+          "artist": "Menta Sauce",
+          "song": "Fantasy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/33/2b/a3332b24-794b-0ed8-d9f1-25e80e0451ab/mzaf_2808667469460659313.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e09144c27b28e2c9d94a34d624a16d4fc9fb09472f6f90de90c24b6dc70b8bd"
+        },
+        "metadataSha256": "c9aea506266290beb1e38fe64ff6241aed8e049dd372b16fe9edf279d6bd63a4",
+        "anchorRecordingId": "apple_music:6810674740",
+        "anchorArtistName": "Menta Sauce",
+        "anchorTrackName": "Stress"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Menta Sauce",
+        "song": "He Said",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/dc/1b/97dc1b5e-fc40-ef70-93e6-aa2fef884858/mzaf_2248899984493499301.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/41/86/504186be-6775-6a36-73a5-76d8676784fa/5064089471972_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-19",
+        "duration_sec": "360.0",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stress/6810674736?i=6810674740&uo=4",
+        "source_url": "https://music.apple.com/us/album/he-said/6810674736?i=6810674747&uo=4",
+        "recording_id": "apple_music:6810674747",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Menta Sauce",
+        "song": "He Said",
+        "recordingUrl": "https://music.apple.com/us/album/he-said/6810674736?i=6810674747&uo=4",
+        "recordingId": "apple_music:6810674747",
+        "provider": "apple_music",
+        "appleTrackId": "6810674747",
+        "releaseTitle": "Fantasy - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/dc/1b/97dc1b5e-fc40-ef70-93e6-aa2fef884858/mzaf_2248899984493499301.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stress/6810674736?i=6810674740&uo=4",
+        "evidenceLabel": "Fantasy - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6810674736",
+        "appleArtistId": "6810594140",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/he-said/6810674736",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Menta Sauce"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:50.022Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/dc/1b/97dc1b5e-fc40-ef70-93e6-aa2fef884858/mzaf_2248899984493499301.plus.aac.p.m4a",
+          "sha256": "f87303bfd36b90dfe30b4f8157af7ab4bf2b490cde16c4717d589b95f6b42b0a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c0b31a7b25ffbedf2f02aaca5e32c3675d026165b56ef1d545939d34558191ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1024598293393604,
+          "checkedAt": "2026-12-18T03:26:50.022Z",
+          "recordingId": "apple_music:6810674747",
+          "artist": "Menta Sauce",
+          "song": "He Said",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/dc/1b/97dc1b5e-fc40-ef70-93e6-aa2fef884858/mzaf_2248899984493499301.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7f725fe22a66d0d4242e4630aad7cbad33ed5273d683ce85e302275128a4497"
+        },
+        "metadataSha256": "c9aea506266290beb1e38fe64ff6241aed8e049dd372b16fe9edf279d6bd63a4",
+        "anchorRecordingId": "apple_music:6810674740",
+        "anchorArtistName": "Menta Sauce",
+        "anchorTrackName": "Stress"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Lady Of Power",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/ea/d5/2fead538-0759-e3c8-6bbc-7d59682ee0db/mzaf_3929491386467978508.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/46/50/0e465081-77f9-2d0d-c6af-8559875de6f0/ld013.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "361.46",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "source_url": "https://music.apple.com/us/album/lady-of-power/6833538675?i=6833538678&uo=4",
+        "recording_id": "apple_music:6833538678",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Lady Of Power",
+        "recordingUrl": "https://music.apple.com/us/album/lady-of-power/6833538675?i=6833538678&uo=4",
+        "recordingId": "apple_music:6833538678",
+        "provider": "apple_music",
+        "appleTrackId": "6833538678",
+        "releaseTitle": "Night Perfume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/ea/d5/2fead538-0759-e3c8-6bbc-7d59682ee0db/mzaf_3929491386467978508.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "evidenceLabel": "Night Perfume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6833538675",
+        "appleArtistId": "1520360605",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/lady-of-power/6833538675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pascal Moscheni"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:42.935Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/ea/d5/2fead538-0759-e3c8-6bbc-7d59682ee0db/mzaf_3929491386467978508.plus.aac.p.m4a",
+          "sha256": "d98f9d909ca22c606ad11f441ac2ce503dcce46eb00dd09145176f7eb791d752",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53447d2a205392312013a9c1488ba813ba1e8560861cee802e6a70ba49e13df2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137652984672282,
+          "checkedAt": "2026-12-18T03:26:42.935Z",
+          "recordingId": "apple_music:6833538678",
+          "artist": "Pascal Moscheni",
+          "song": "Lady Of Power",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/ea/d5/2fead538-0759-e3c8-6bbc-7d59682ee0db/mzaf_3929491386467978508.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66c6892fc9e8991d926532eb8bccacc7388d87ddc5eaf9f0b968b4b1b9e5a551"
+        },
+        "metadataSha256": "6cc17be5aea96676346bf5b532661cf32afcb09def1c2f816b1e6b1ae802c6f1",
+        "anchorRecordingId": "apple_music:6833538676",
+        "anchorArtistName": "Pascal Moscheni",
+        "anchorTrackName": "Violence & Perfume"
+      }
+    },
+    {
+      "row": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Love For Sale",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/6c/53/0b6c530a-68a2-982d-aa2a-64ec07e13b29/mzaf_7692316926660053490.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/46/50/0e465081-77f9-2d0d-c6af-8559875de6f0/ld013.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "395.009",
+        "artist_genre": "deep house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "source_url": "https://music.apple.com/us/album/love-for-sale/6833538675?i=6833538679&uo=4",
+        "recording_id": "apple_music:6833538679",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_house",
+        "artist": "Pascal Moscheni",
+        "song": "Love For Sale",
+        "recordingUrl": "https://music.apple.com/us/album/love-for-sale/6833538675?i=6833538679&uo=4",
+        "recordingId": "apple_music:6833538679",
+        "provider": "apple_music",
+        "appleTrackId": "6833538679",
+        "releaseTitle": "Night Perfume",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/6c/53/0b6c530a-68a2-982d-aa2a-64ec07e13b29/mzaf_7692316926660053490.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/violence-perfume/6833538675?i=6833538676&uo=4",
+        "evidenceLabel": "Night Perfume",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6833538675",
+        "appleArtistId": "1520360605",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/love-for-sale/6833538675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pascal Moscheni"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:48.489Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/6c/53/0b6c530a-68a2-982d-aa2a-64ec07e13b29/mzaf_7692316926660053490.plus.aac.p.m4a",
+          "sha256": "9118ca413d76f94c19087323942dd079e58a9cf59e082dcdb53b0b07809c4b4a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015964,
+            "pcmBytes": 5298912
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53447d2a205392312013a9c1488ba813ba1e8560861cee802e6a70ba49e13df2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191992748992298,
+          "checkedAt": "2026-12-18T03:26:48.489Z",
+          "recordingId": "apple_music:6833538679",
+          "artist": "Pascal Moscheni",
+          "song": "Love For Sale",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/6c/53/0b6c530a-68a2-982d-aa2a-64ec07e13b29/mzaf_7692316926660053490.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80b0edd7d234b0e2de12c21d37d56aee60b109f80b50f7a1546e48427597c7a2"
+        },
+        "metadataSha256": "6cc17be5aea96676346bf5b532661cf32afcb09def1c2f816b1e6b1ae802c6f1",
+        "anchorRecordingId": "apple_music:6833538676",
+        "anchorArtistName": "Pascal Moscheni",
+        "anchorTrackName": "Violence & Perfume"
       }
     }
   ],

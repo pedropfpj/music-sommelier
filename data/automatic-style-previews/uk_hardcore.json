@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_hardcore",
-  "checkedAt": "2026-12-17T20:06:49.380Z",
+  "checkedAt": "2026-12-18T03:26:33.827Z",
   "records": [
     {
       "row": {
@@ -1688,6 +1688,282 @@
           "extraPlayCalls": 0,
           "receiptSha256": "885659059d8b961acebf95ef65e1b6bb70bb1483ed3cc9088aa40c7f233a4eae"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Ancient Kingdom of Happy Hardcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/e3/d2/c9/e3d2c903-0a57-ee4b-0d67-208d7e65c3d6/mzaf_4633578835554846453.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/e2/bc/22e2bc3b-ae63-cab0-e24f-8254b36e7ae6/209d737c-f221-4833-a790-30d8a81f03a4.jpg/600x600bb.jpg",
+        "release_date": "2019-02-04",
+        "duration_sec": "375.417",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "source_url": "https://music.apple.com/us/album/ancient-kingdom-of-happy-hardcore/1451523142?i=1451523237&uo=4",
+        "recording_id": "apple_music:1451523237",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Ancient Kingdom of Happy Hardcore",
+        "recordingUrl": "https://music.apple.com/us/album/ancient-kingdom-of-happy-hardcore/1451523142?i=1451523237&uo=4",
+        "recordingId": "apple_music:1451523237",
+        "provider": "apple_music",
+        "appleTrackId": "1451523237",
+        "releaseTitle": "In UK Hardcore and Dance we Trust",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/e3/d2/c9/e3d2c903-0a57-ee4b-0d67-208d7e65c3d6/mzaf_4633578835554846453.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "evidenceLabel": "In UK Hardcore and Dance we Trust",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451523142",
+        "appleArtistId": "494255161",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ancient-kingdom-of-happy-hardcore/1451523142",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Omnimaga"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:33.827Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/e3/d2/c9/e3d2c903-0a57-ee4b-0d67-208d7e65c3d6/mzaf_4633578835554846453.plus.aac.p.m4a",
+          "sha256": "dced8e8bed78485b319294552248f0acd839237088c9b4ba591d4342ae177f25",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15af12efbbbf1efaec70a6f6a5a0960af62c062bc80b21a0ca6f088abcf85447",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153166236005291,
+          "checkedAt": "2026-12-18T03:26:33.827Z",
+          "recordingId": "apple_music:1451523237",
+          "artist": "DJ Omnimaga",
+          "song": "Ancient Kingdom of Happy Hardcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/e3/d2/c9/e3d2c903-0a57-ee4b-0d67-208d7e65c3d6/mzaf_4633578835554846453.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d4dc3a9c1193f0ce72c13e706aa27e8d1d68155fe7b601c928dcafb21a40886"
+        },
+        "metadataSha256": "b749bd0d800ec37934827e98591cbec8dff7855167195a3cde89267e5a1644a8",
+        "anchorRecordingId": "apple_music:1451523145",
+        "anchorArtistName": "DJ Omnimaga",
+        "anchorTrackName": "In UK Hardcore we Trust"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Massaji",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/b4/02/cc/b402cc35-6ac0-2620-efda-d2445978ae70/mzaf_3545074252592272978.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/e2/bc/22e2bc3b-ae63-cab0-e24f-8254b36e7ae6/209d737c-f221-4833-a790-30d8a81f03a4.jpg/600x600bb.jpg",
+        "release_date": "2019-02-04",
+        "duration_sec": "254.328",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "source_url": "https://music.apple.com/us/album/massaji/1451523142?i=1451523238&uo=4",
+        "recording_id": "apple_music:1451523238",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "DJ Omnimaga",
+        "song": "Massaji",
+        "recordingUrl": "https://music.apple.com/us/album/massaji/1451523142?i=1451523238&uo=4",
+        "recordingId": "apple_music:1451523238",
+        "provider": "apple_music",
+        "appleTrackId": "1451523238",
+        "releaseTitle": "In UK Hardcore and Dance we Trust",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/b4/02/cc/b402cc35-6ac0-2620-efda-d2445978ae70/mzaf_3545074252592272978.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-uk-hardcore-we-trust/1451523142?i=1451523145&uo=4",
+        "evidenceLabel": "In UK Hardcore and Dance we Trust",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451523142",
+        "appleArtistId": "494255161",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/massaji/1451523142",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Omnimaga"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:29.438Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/b4/02/cc/b402cc35-6ac0-2620-efda-d2445978ae70/mzaf_3545074252592272978.plus.aac.p.m4a",
+          "sha256": "4b211edfc287dca46eb7d62486128b59d80809012b7fe2e3e9d3a68c9da2b186",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15af12efbbbf1efaec70a6f6a5a0960af62c062bc80b21a0ca6f088abcf85447",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1527429050021096,
+          "checkedAt": "2026-12-18T03:26:29.438Z",
+          "recordingId": "apple_music:1451523238",
+          "artist": "DJ Omnimaga",
+          "song": "Massaji",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/b4/02/cc/b402cc35-6ac0-2620-efda-d2445978ae70/mzaf_3545074252592272978.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f48e8f21695ff93794aae8798f0659c6fa6c57a96620869852cafd14d6826c3"
+        },
+        "metadataSha256": "b749bd0d800ec37934827e98591cbec8dff7855167195a3cde89267e5a1644a8",
+        "anchorRecordingId": "apple_music:1451523145",
+        "anchorArtistName": "DJ Omnimaga",
+        "anchorTrackName": "In UK Hardcore we Trust"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Meram1n",
+        "song": "Where Did You Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/e4/bc/e0e4bc05-c5ec-c594-4ad7-753923b75b03/mzaf_13012552691017209267.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "231.39",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/time-to-change/1844787403?i=1844787566&uo=4",
+        "source_url": "https://music.apple.com/us/album/where-did-you-go/1844787403?i=1844787572&uo=4",
+        "recording_id": "apple_music:1844787572",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Meram1n",
+        "song": "Where Did You Go",
+        "recordingUrl": "https://music.apple.com/us/album/where-did-you-go/1844787403?i=1844787572&uo=4",
+        "recordingId": "apple_music:1844787572",
+        "provider": "apple_music",
+        "appleTrackId": "1844787572",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/e4/bc/e0e4bc05-c5ec-c594-4ad7-753923b75b03/mzaf_13012552691017209267.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/time-to-change/1844787403?i=1844787566&uo=4",
+        "evidenceLabel": "Alternative Uk Hardcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "1679932363",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/where-did-you-go/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Meram1n"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:31.661Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/e4/bc/e0e4bc05-c5ec-c594-4ad7-753923b75b03/mzaf_13012552691017209267.plus.aac.p.m4a",
+          "sha256": "03f659eb6583984990ce75f01a12071b51a481a6ee99f44b2ed4b8329bbdf801",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.165177619664963,
+          "checkedAt": "2026-12-18T03:26:31.661Z",
+          "recordingId": "apple_music:1844787572",
+          "artist": "Meram1n",
+          "song": "Where Did You Go",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/e4/bc/e0e4bc05-c5ec-c594-4ad7-753923b75b03/mzaf_13012552691017209267.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b35c57c6291e949e11d061b3001628e5adbf505ba09816629d39d9ae06458dab"
+        },
+        "metadataSha256": "b749bd0d800ec37934827e98591cbec8dff7855167195a3cde89267e5a1644a8",
+        "anchorRecordingId": "apple_music:1844787566",
+        "anchorArtistName": "Meram1n",
+        "anchorTrackName": "Time to Change"
       }
     }
   ],

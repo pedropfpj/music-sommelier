@@ -1437,12 +1437,196 @@
           "receiptSha256": "7e890d4114718271aa55b0870cb587c927c751c951b43d6f435af4dff93e57b9"
         }
       }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Kassian",
+        "song": "Shell Dub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/0b/a1/2f0ba11e-4985-a960-5a75-1517f19f82bc/mzaf_6919129801300870431.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/27/f6/dc27f6ec-4f9f-7cae-9d4b-382ca4d87f38/4062548139457.png/600x600bb.jpg",
+        "release_date": "2026-05-06",
+        "duration_sec": "246.655",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/grain/1884672602?i=1884672603&uo=4",
+        "source_url": "https://music.apple.com/us/album/shell-dub/1884672602?i=1884672604&uo=4",
+        "recording_id": "apple_music:1884672604",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Kassian",
+        "song": "Shell Dub",
+        "recordingUrl": "https://music.apple.com/us/album/shell-dub/1884672602?i=1884672604&uo=4",
+        "recordingId": "apple_music:1884672604",
+        "provider": "apple_music",
+        "appleTrackId": "1884672604",
+        "releaseTitle": "Grain / Shell Dub - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/0b/a1/2f0ba11e-4985-a960-5a75-1517f19f82bc/mzaf_6919129801300870431.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/grain/1884672602?i=1884672603&uo=4",
+        "evidenceLabel": "Grain / Shell Dub - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1884672602",
+        "appleArtistId": "1084416899",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/shell-dub/1884672602",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kassian"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:48.306Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/0b/a1/2f0ba11e-4985-a960-5a75-1517f19f82bc/mzaf_6919129801300870431.plus.aac.p.m4a",
+          "sha256": "a40a7c59e6946ebd9222b4e62c89278207c31c42b3f80268b9e707fb23267ecb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f9a2ea6aa94571ceb3a2d1de428d9d2bee6c40fbb78ffea9f76cca5283a3351",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.160852814003308,
+          "checkedAt": "2026-12-18T03:28:48.306Z",
+          "recordingId": "apple_music:1884672604",
+          "artist": "Kassian",
+          "song": "Shell Dub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/0b/a1/2f0ba11e-4985-a960-5a75-1517f19f82bc/mzaf_6919129801300870431.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2745b97b72bf70d07fedf9c4ac82ebca3879de09cfbd96752ebd65b61cbde714"
+        },
+        "metadataSha256": "895e9f374b36920130f6090a66c28bf4a379bafe91962bc1ec953193115172e4",
+        "anchorRecordingId": "apple_music:1884672603",
+        "anchorArtistName": "Kassian",
+        "anchorTrackName": "Grain"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Nitronoise",
+        "song": "Acid Train",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/0e/48/ca0e4855-2ac2-8dbf-f432-ff3e6caa0923/mzaf_9930035859835283135.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a5/e2/04/mzi.tujfackd.jpg/600x600bb.jpg",
+        "release_date": "2011-02-21",
+        "duration_sec": "509.793",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/acid-crumble/421958638?i=421958639&uo=4",
+        "source_url": "https://music.apple.com/gb/album/acid-train/421958638?i=421958649&uo=4",
+        "recording_id": "apple_music:421958649",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Nitronoise",
+        "song": "Acid Train",
+        "recordingUrl": "https://music.apple.com/gb/album/acid-train/421958638?i=421958649&uo=4",
+        "recordingId": "apple_music:421958649",
+        "provider": "apple_music",
+        "appleTrackId": "421958649",
+        "releaseTitle": "Acid Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/0e/48/ca0e4855-2ac2-8dbf-f432-ff3e6caa0923/mzaf_9930035859835283135.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/acid-crumble/421958638?i=421958639&uo=4",
+        "evidenceLabel": "Acid Techno",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "421958638",
+        "appleArtistId": "421958640",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/acid-train/421958638",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nitronoise"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:50.378Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/0e/48/ca0e4855-2ac2-8dbf-f432-ff3e6caa0923/mzaf_9930035859835283135.plus.aac.p.m4a",
+          "sha256": "d239dc06fdd290cdec3894f405641050170891d9e4d7b2f3be46617fd5c5c154",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f0dcad2bcd2c4758387a3502ebff97a41055c6cd6826986182ac1673683f8d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.10025291666872,
+          "checkedAt": "2026-12-18T03:28:50.378Z",
+          "recordingId": "apple_music:421958649",
+          "artist": "Nitronoise",
+          "song": "Acid Train",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/0e/48/ca0e4855-2ac2-8dbf-f432-ff3e6caa0923/mzaf_9930035859835283135.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25e1327738a244d0a54c2838b1b46d33eaf36fdff475da041af7236fa3df154b"
+        },
+        "metadataSha256": "7715e8cda7b12403f1f6afa7923ce1f9d7dc59429b82d3ef277aba3526f532e8",
+        "anchorRecordingId": "apple_music:421958639",
+        "anchorArtistName": "Nitronoise",
+        "anchorTrackName": "Acid Crumble"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:10:15.978Z",
+  "checkedAt": "2026-12-18T03:28:50.378Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1522456432",

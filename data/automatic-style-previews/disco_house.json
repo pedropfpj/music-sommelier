@@ -821,12 +821,463 @@
           "approvedInputRecordSha256": "b618a3a960016b54dc10400b9bbf6f229bc30eca2aa98bf59dc63b34c0f13ddc"
         }
       }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "I Don't Sleep at Night but I Wake up at 6am",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/1e/5e/d11e5e9a-94df-81a8-378c-5bdec14a00a2/mzaf_11291224055114106715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/d2/fd/f1d2fd34-553f-4047-5be3-8c7b89e079c1/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-15",
+        "duration_sec": "309.496",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "source_url": "https://music.apple.com/br/album/i-dont-sleep-at-night-but-i-wake-up-at-6am/1469880784?i=1469880794&uo=4",
+        "recording_id": "apple_music:1469880794",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "I Don't Sleep at Night but I Wake up at 6am",
+        "recordingUrl": "https://music.apple.com/br/album/i-dont-sleep-at-night-but-i-wake-up-at-6am/1469880784?i=1469880794&uo=4",
+        "recordingId": "apple_music:1469880794",
+        "provider": "apple_music",
+        "appleTrackId": "1469880794",
+        "releaseTitle": "Ordinary Drugs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/1e/5e/d11e5e9a-94df-81a8-378c-5bdec14a00a2/mzaf_11291224055114106715.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/these-are-just-places-to-me-now/1469880784?i=1469881138&uo=4",
+        "evidenceLabel": "Ordinary Drugs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469880784",
+        "appleArtistId": "945475884",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/i-dont-sleep-at-night-but-i-wake-up-at-6am/1469880784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folamour"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:25.562Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/1e/5e/d11e5e9a-94df-81a8-378c-5bdec14a00a2/mzaf_11291224055114106715.plus.aac.p.m4a",
+          "sha256": "bf6c808339530f787294141f623eb940ad4fac31e7cebc8082c0c51f2a03a7e9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c56b651d2c7ec1314cf3668f24360d91860c36ed1999561a0c08608f674991e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191664811336678,
+          "checkedAt": "2026-12-18T03:26:25.562Z",
+          "recordingId": "apple_music:1469880794",
+          "artist": "Folamour",
+          "song": "I Don't Sleep at Night but I Wake up at 6am",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/1e/5e/d11e5e9a-94df-81a8-378c-5bdec14a00a2/mzaf_11291224055114106715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6882e7373ed7243daff5fbf38141d54ca14de7ea621958fd1a9774095176b2a2"
+        },
+        "metadataSha256": "cccde43a63df00f47faaba0c2d0e1a737fb897d7d9ad199299f6f7bc95e2ba5d",
+        "anchorRecordingId": "apple_music:1469881138",
+        "anchorArtistName": "Folamour",
+        "anchorTrackName": "These Are Just Places To Me Now"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Last Morning",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/23/8d/fa238d1c-f44f-a289-5deb-e9f95b99d9b5/mzaf_11412030830366288804.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d7/a7/74/d7a77428-f5b8-c21c-7eb3-4d2bc5c0a997/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-10",
+        "duration_sec": "375.999",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nights-over-you/1529858157?i=1529858159&uo=4",
+        "source_url": "https://music.apple.com/br/album/last-morning/1529858157?i=1529858160&uo=4",
+        "recording_id": "apple_music:1529858160",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Folamour",
+        "song": "Last Morning",
+        "recordingUrl": "https://music.apple.com/br/album/last-morning/1529858157?i=1529858160&uo=4",
+        "recordingId": "apple_music:1529858160",
+        "provider": "apple_music",
+        "appleTrackId": "1529858160",
+        "releaseTitle": "Nights Over You - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/23/8d/fa238d1c-f44f-a289-5deb-e9f95b99d9b5/mzaf_11412030830366288804.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nights-over-you/1529858157?i=1529858159&uo=4",
+        "evidenceLabel": "Nights Over You - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1529858157",
+        "appleArtistId": "945475884",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/last-morning/1529858157",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Folamour"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:22.879Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/23/8d/fa238d1c-f44f-a289-5deb-e9f95b99d9b5/mzaf_11412030830366288804.plus.aac.p.m4a",
+          "sha256": "cc9c3872e87be3fd776a9ee37b892d314885be55bfec1fdaa43f577d11f9eae5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c3f12c2f6d56c157319f7a0e5f840fa8f88bcd393edf5b18c38a1eecaf37df54",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181587038679059,
+          "checkedAt": "2026-12-18T03:26:22.879Z",
+          "recordingId": "apple_music:1529858160",
+          "artist": "Folamour",
+          "song": "Last Morning",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/23/8d/fa238d1c-f44f-a289-5deb-e9f95b99d9b5/mzaf_11412030830366288804.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "249efc3ec4ccc4a7297a221a2a3f15e3f61dcfb538d1c2bd8626e5085897a28e"
+        },
+        "metadataSha256": "cccde43a63df00f47faaba0c2d0e1a737fb897d7d9ad199299f6f7bc95e2ba5d",
+        "anchorRecordingId": "apple_music:1529858159",
+        "anchorArtistName": "Folamour",
+        "anchorTrackName": "Nights over You"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Christian Cheval",
+        "song": "Hold On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/79/2d/83792d86-72ca-4bc0-4855-a98df408596e/mzaf_6975092861619112397.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/1e/46/461e46ad-4a27-0350-89f7-3de9c6b0ff75/84392.jpg/600x600bb.jpg",
+        "release_date": "2020-11-06",
+        "duration_sec": "315.968",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hold-on/1869166200",
+        "source_url": "https://music.apple.com/us/album/hold-on/1869166200?i=1869166202&uo=4",
+        "recording_id": "apple_music:1869166202",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Christian Cheval",
+        "song": "Hold On",
+        "recordingUrl": "https://music.apple.com/us/album/hold-on/1869166200?i=1869166202&uo=4",
+        "recordingId": "apple_music:1869166202",
+        "provider": "apple_music",
+        "appleTrackId": "1869166202",
+        "releaseTitle": "Disco House, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/79/2d/83792d86-72ca-4bc0-4855-a98df408596e/mzaf_6975092861619112397.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hold-on/1869166200",
+        "evidenceLabel": "Apple Music · Disco House, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1869166200",
+        "appleArtistId": "308893020",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/hold-on/1869166200",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christian Cheval"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:25.361Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/79/2d/83792d86-72ca-4bc0-4855-a98df408596e/mzaf_6975092861619112397.plus.aac.p.m4a",
+          "sha256": "609e9790d891c31f95cd49bac5ff826c51991e12a8b80c8ed296cf8ddf57b53e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de3ad3424a7250fabe7ade196a37f8870ad9aebcfd7fb905a10348db76a2a111",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1754013146640023,
+          "checkedAt": "2026-12-18T03:17:25.361Z",
+          "recordingId": "apple_music:1869166202",
+          "artist": "Christian Cheval",
+          "song": "Hold On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/79/2d/83792d86-72ca-4bc0-4855-a98df408596e/mzaf_6975092861619112397.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a3592ee4174903145b40672dc25d6155b5439fe04e4b4a171bb7226d5b8e16b"
+        },
+        "metadataSha256": "e3133c764902dd5053a74a22d5fb035fe78140657fd37187f52a811fbf5240c5"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Stanny Abram & Jerome Robins",
+        "song": "My Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/09/02/6c090224-07de-e0ca-c2e4-765a3be6c7e6/mzaf_13854431714037207280.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/1e/46/461e46ad-4a27-0350-89f7-3de9c6b0ff75/84392.jpg/600x600bb.jpg",
+        "release_date": "2020-08-21",
+        "duration_sec": "370.56",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-life/1869166200",
+        "source_url": "https://music.apple.com/us/album/my-life/1869166200?i=1869166204&uo=4",
+        "recording_id": "apple_music:1869166204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Stanny Abram & Jerome Robins",
+        "song": "My Life",
+        "recordingUrl": "https://music.apple.com/us/album/my-life/1869166200?i=1869166204&uo=4",
+        "recordingId": "apple_music:1869166204",
+        "provider": "apple_music",
+        "appleTrackId": "1869166204",
+        "releaseTitle": "Disco House, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/09/02/6c090224-07de-e0ca-c2e4-765a3be6c7e6/mzaf_13854431714037207280.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-life/1869166200",
+        "evidenceLabel": "Apple Music · Disco House, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1869166200",
+        "appleArtistId": "410312104",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/my-life/1869166200",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stanny Abram & Jerome Robins"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:25.375Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/09/02/6c090224-07de-e0ca-c2e4-765a3be6c7e6/mzaf_13854431714037207280.plus.aac.p.m4a",
+          "sha256": "4abe15b0bb0d28b174739283dc9e6932e820cd357e30f7266bea8fb1fa95ad3c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de3ad3424a7250fabe7ade196a37f8870ad9aebcfd7fb905a10348db76a2a111",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1396469866660905,
+          "checkedAt": "2026-12-18T03:17:25.375Z",
+          "recordingId": "apple_music:1869166204",
+          "artist": "Stanny Abram & Jerome Robins",
+          "song": "My Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/09/02/6c090224-07de-e0ca-c2e4-765a3be6c7e6/mzaf_13854431714037207280.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1f46b22086e20205b67e6accc380074a6e6df0f51f69ef5c6ec0785d4c9448b"
+        },
+        "metadataSha256": "e3133c764902dd5053a74a22d5fb035fe78140657fd37187f52a811fbf5240c5"
+      }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Phunk Rockerz",
+        "song": "Rock the Funky Beats",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/41/a8/84/41a88410-ee42-f4ff-5f71-2b4a6a0761fe/mzaf_7970878926427360936.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/a8/e8/9c/a8e89c40-e604-df44-1d8d-c0ca3ebc7315/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-01-01",
+        "duration_sec": "367.385",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rock-the-funky-beats/665616456",
+        "source_url": "https://music.apple.com/gb/album/rock-the-funky-beats/665616456?i=665616591&uo=4",
+        "recording_id": "apple_music:665616591",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Phunk Rockerz",
+        "song": "Rock the Funky Beats",
+        "recordingUrl": "https://music.apple.com/gb/album/rock-the-funky-beats/665616456?i=665616591&uo=4",
+        "recordingId": "apple_music:665616591",
+        "provider": "apple_music",
+        "appleTrackId": "665616591",
+        "releaseTitle": "Tasty Recordings Disco House Classics Volume One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/41/a8/84/41a88410-ee42-f4ff-5f71-2b4a6a0761fe/mzaf_7970878926427360936.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rock-the-funky-beats/665616456",
+        "evidenceLabel": "Apple Music · Tasty Recordings Disco House Classics Volume One",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "665616456",
+        "appleArtistId": "296401968",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/rock-the-funky-beats/665616456",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phunk Rockerz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:25.315Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/41/a8/84/41a88410-ee42-f4ff-5f71-2b4a6a0761fe/mzaf_7970878926427360936.plus.aac.p.m4a",
+          "sha256": "588cea64266ba0b982a57aa48aa6f471ab6280b93e60c2bf8ba8ab61ff7f01fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df6ce19a4dfaab5d2dfbe7a13ffabd82af6721515e58fe380c159718962aef75",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1538537426719904,
+          "checkedAt": "2026-12-18T03:17:25.315Z",
+          "recordingId": "apple_music:665616591",
+          "artist": "Phunk Rockerz",
+          "song": "Rock the Funky Beats",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/41/a8/84/41a88410-ee42-f4ff-5f71-2b4a6a0761fe/mzaf_7970878926427360936.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a6fac5420fa352dbfe4ad1f685c1d09802327f69be8f94f202525c2094b84152"
+        },
+        "metadataSha256": "01db8b4a960d4f823f49be906437e934cd37632a727399683e0b3b8326c61405"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:58:42.739Z",
+  "checkedAt": "2026-12-18T03:26:25.562Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1598128321",

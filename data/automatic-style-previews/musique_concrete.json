@@ -999,12 +999,288 @@
           "receiptSha256": "4fc6ce4230490e90bdba9c3bb786fe5ab509473ed014a3c4f271671227afe99f"
         }
       }
+    },
+    {
+      "row": {
+        "style": "musique_concrete",
+        "artist": "Luc Ferrari",
+        "song": "Tautologos 3 (Part 1)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/30/ec/6d30ecc4-f732-d90d-b110-08a51c45bf4f/mzaf_15289463197696481410.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/0e/1e/b50e1e7d-a1a4-11fe-19db-11cf77e54d00/781484700128.png/600x600bb.jpg",
+        "release_date": "1997-07-12",
+        "duration_sec": "302.333",
+        "artist_genre": "musique concrete",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/interrupteur-part-1/1527502442?i=1527502444&uo=4",
+        "source_url": "https://music.apple.com/us/album/tautologos-3-part-1/1527502442?i=1527502780&uo=4",
+        "recording_id": "apple_music:1527502780",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "musique_concrete",
+        "artist": "Luc Ferrari",
+        "song": "Tautologos 3 (Part 1)",
+        "recordingUrl": "https://music.apple.com/us/album/tautologos-3-part-1/1527502442?i=1527502780&uo=4",
+        "recordingId": "apple_music:1527502780",
+        "provider": "apple_music",
+        "appleTrackId": "1527502780",
+        "releaseTitle": "Interrupteur / Tautologos 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/30/ec/6d30ecc4-f732-d90d-b110-08a51c45bf4f/mzaf_15289463197696481410.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/interrupteur-part-1/1527502442?i=1527502444&uo=4",
+        "evidenceLabel": "Interrupteur / Tautologos 3",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1527502442",
+        "appleArtistId": "105580388",
+        "applePrimaryGenre": "Classical",
+        "metadataUrl": "https://music.apple.com/us/album/tautologos-3-part-1/1527502442",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luc Ferrari"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:51.917Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/30/ec/6d30ecc4-f732-d90d-b110-08a51c45bf4f/mzaf_15289463197696481410.plus.aac.p.m4a",
+          "sha256": "b67fb5200c1848529ddde0d822bc5cca4a7d19ae55ce1d662828386d7415e64c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ed18b39fc80a050c5a1040277ad7976c4c6899f27fc1ffa059621e7c5cb11ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1958368663437544,
+          "checkedAt": "2026-12-18T03:23:51.917Z",
+          "recordingId": "apple_music:1527502780",
+          "artist": "Luc Ferrari",
+          "song": "Tautologos 3 (Part 1)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6d/30/ec/6d30ecc4-f732-d90d-b110-08a51c45bf4f/mzaf_15289463197696481410.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a13981f299cea21fb1312774aad7a46d8a79590742895596aa399139d2f3de04"
+        },
+        "metadataSha256": "3e91f6a11cc30e4c531145765292b8d4a95d1edd4b8e65defa8dc44cf8af874a",
+        "anchorRecordingId": "apple_music:1527502444",
+        "anchorArtistName": "Luc Ferrari",
+        "anchorTrackName": "Interrupteur (Part 1)"
+      }
+    },
+    {
+      "row": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Classique: Bidule en ut",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6a/e3/50/6ae35013-47c3-9a43-860a-02c234e9e933/mzaf_10453754528652225282.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/e1/31/35e1315a-5908-639a-1ec2-84f107d366f5/5013929319639.jpg/600x600bb.jpg",
+        "release_date": "2010-10-04",
+        "duration_sec": "115.187",
+        "artist_genre": "musique concrete",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "source_url": "https://music.apple.com/us/album/classique-bidule-en-ut/1601285599?i=1601285607&uo=4",
+        "recording_id": "apple_music:1601285607",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Classique: Bidule en ut",
+        "recordingUrl": "https://music.apple.com/us/album/classique-bidule-en-ut/1601285599?i=1601285607&uo=4",
+        "recordingId": "apple_music:1601285607",
+        "provider": "apple_music",
+        "appleTrackId": "1601285607",
+        "releaseTitle": "Panorama de Musique Concréte",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6a/e3/50/6ae35013-47c3-9a43-860a-02c234e9e933/mzaf_10453754528652225282.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "evidenceLabel": "Panorama de Musique Concréte",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601285599",
+        "appleArtistId": "1102835825",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/classique-bidule-en-ut/1601285599",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pierre Schaeffer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:35.957Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6a/e3/50/6ae35013-47c3-9a43-860a-02c234e9e933/mzaf_10453754528652225282.plus.aac.p.m4a",
+          "sha256": "9ad6a406867fba0ca476511329629e03492c179c8d14b43aca18dacb05b1bb58",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4aede8683662420bccbaace40b5176d53c5a81aefbb3ea26553ceaa5e8a8e7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.130200451337743,
+          "checkedAt": "2026-12-18T03:23:35.957Z",
+          "recordingId": "apple_music:1601285607",
+          "artist": "Pierre Schaeffer",
+          "song": "Classique: Bidule en ut",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6a/e3/50/6ae35013-47c3-9a43-860a-02c234e9e933/mzaf_10453754528652225282.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5963d35c36c894408ebe6b8a5673bfaace194fa0c361db1a332623f2ca1c8182"
+        },
+        "metadataSha256": "3e5dedebf732d0b09179baf148096890c130a931c8b3965818e373a116afe92f",
+        "anchorRecordingId": "apple_music:1601285902",
+        "anchorArtistName": "Pierre Schaeffer",
+        "anchorTrackName": "Trois directions: Étude aux chemins de fer"
+      }
+    },
+    {
+      "row": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Trois directions: Étude pathétique",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e5/c9/43/e5c9437c-329a-d557-4e85-420364aa6e28/mzaf_14890713229476027325.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/e1/31/35e1315a-5908-639a-1ec2-84f107d366f5/5013929319639.jpg/600x600bb.jpg",
+        "release_date": "2010-10-04",
+        "duration_sec": "204.533",
+        "artist_genre": "musique concrete",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "source_url": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-path%C3%A9tique/1601285599?i=1601285905&uo=4",
+        "recording_id": "apple_music:1601285905",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "musique_concrete",
+        "artist": "Pierre Schaeffer",
+        "song": "Trois directions: Étude pathétique",
+        "recordingUrl": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-path%C3%A9tique/1601285599?i=1601285905&uo=4",
+        "recordingId": "apple_music:1601285905",
+        "provider": "apple_music",
+        "appleTrackId": "1601285905",
+        "releaseTitle": "Panorama de Musique Concréte",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e5/c9/43/e5c9437c-329a-d557-4e85-420364aa6e28/mzaf_14890713229476027325.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-aux-chemins-de-fer/1601285599?i=1601285902&uo=4",
+        "evidenceLabel": "Panorama de Musique Concréte",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601285599",
+        "appleArtistId": "1102835825",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/trois-directions-%C3%A9tude-path%C3%A9tique/1601285599",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pierre Schaeffer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:51.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e5/c9/43/e5c9437c-329a-d557-4e85-420364aa6e28/mzaf_14890713229476027325.plus.aac.p.m4a",
+          "sha256": "eadbf1e5275afa4a2cbd55c7bebd01806b9f03ddc0052f10bcd317eb6371b994",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4aede8683662420bccbaace40b5176d53c5a81aefbb3ea26553ceaa5e8a8e7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.105927025328751,
+          "checkedAt": "2026-12-18T03:23:51.982Z",
+          "recordingId": "apple_music:1601285905",
+          "artist": "Pierre Schaeffer",
+          "song": "Trois directions: Étude pathétique",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e5/c9/43/e5c9437c-329a-d557-4e85-420364aa6e28/mzaf_14890713229476027325.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d63054ccde3d4eae994d33120aabc901e8c4f98d8122b344936eb043749ea6c"
+        },
+        "metadataSha256": "3e5dedebf732d0b09179baf148096890c130a931c8b3965818e373a116afe92f",
+        "anchorRecordingId": "apple_music:1601285902",
+        "anchorArtistName": "Pierre Schaeffer",
+        "anchorTrackName": "Trois directions: Étude aux chemins de fer"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T22:05:28.988Z",
+  "checkedAt": "2026-12-18T03:23:51.982Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:622642586",

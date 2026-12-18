@@ -1255,12 +1255,288 @@
           "receiptSha256": "1544b35549302db6ed8baf128d6fae13666a34b80a48bf27e630ac476fdd5d7c"
         }
       }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "The Outside Agency",
+        "song": "Suffocate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/21/db/ec21db21-6bab-3011-c02e-33fa8b48f9d7/mzaf_8287197195778230149.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/c8/13/f7c813db-3112-5471-9ace-33b89608db33/8718522519055.png/600x600bb.jpg",
+        "release_date": "2009-04-02",
+        "duration_sec": "316.254",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-machinery-of-death/1775790014?i=1775790017&uo=4",
+        "source_url": "https://music.apple.com/gb/album/suffocate/1775790014?i=1775790015&uo=4",
+        "recording_id": "apple_music:1775790015",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "The Outside Agency",
+        "song": "Suffocate",
+        "recordingUrl": "https://music.apple.com/gb/album/suffocate/1775790014?i=1775790015&uo=4",
+        "recordingId": "apple_music:1775790015",
+        "provider": "apple_music",
+        "appleTrackId": "1775790015",
+        "releaseTitle": "Return to the Point of No Return - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/21/db/ec21db21-6bab-3011-c02e-33fa8b48f9d7/mzaf_8287197195778230149.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-machinery-of-death/1775790014?i=1775790017&uo=4",
+        "evidenceLabel": "Return to the Point of No Return - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1775790014",
+        "appleArtistId": "273038942",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/suffocate/1775790014",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Outside Agency"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:42.271Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/21/db/ec21db21-6bab-3011-c02e-33fa8b48f9d7/mzaf_8287197195778230149.plus.aac.p.m4a",
+          "sha256": "5688b5bdf1ba5554225c7b90c8f9a933d4c7e01dc45fdfa3109a9f7ee8ea44dc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d47cd07002c9c1c7b2b932f622fb761c120d875ce279108e7d4d842d52ab1638",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1008504333302858,
+          "checkedAt": "2026-12-18T03:28:42.271Z",
+          "recordingId": "apple_music:1775790015",
+          "artist": "The Outside Agency",
+          "song": "Suffocate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/21/db/ec21db21-6bab-3011-c02e-33fa8b48f9d7/mzaf_8287197195778230149.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd1ec1c4e3fc96d672f9cb571d9c6ebb551f01bd816c0fa426866473a5f58bd8"
+        },
+        "metadataSha256": "ceb6983ee372decd2e5b7c770e04761373594289b812ffc4d74a858f674388d7",
+        "anchorRecordingId": "apple_music:1775790017",
+        "anchorArtistName": "The Outside Agency",
+        "anchorTrackName": "The Machinery of Death"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "The Outside Agency",
+        "song": "Godspeed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/65/29/706529e4-8e30-8817-5244-750ebac36681/mzaf_13072293322737267414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/c3/04/35c3044d-9214-de74-f75c-75bad1ebcbee/8721215406808.png/600x600bb.jpg",
+        "release_date": "2012-11-10",
+        "duration_sec": "311.005",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/forest-children/1813219594?i=1813219599&uo=4",
+        "source_url": "https://music.apple.com/gb/album/godspeed/1813219594?i=1813219597&uo=4",
+        "recording_id": "apple_music:1813219597",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "The Outside Agency",
+        "song": "Godspeed",
+        "recordingUrl": "https://music.apple.com/gb/album/godspeed/1813219594?i=1813219597&uo=4",
+        "recordingId": "apple_music:1813219597",
+        "provider": "apple_music",
+        "appleTrackId": "1813219597",
+        "releaseTitle": "The Dogs Are Listening",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/65/29/706529e4-8e30-8817-5244-750ebac36681/mzaf_13072293322737267414.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/forest-children/1813219594?i=1813219599&uo=4",
+        "evidenceLabel": "The Dogs Are Listening",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1813219594",
+        "appleArtistId": "273038942",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/godspeed/1813219594",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Outside Agency"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:43.966Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/65/29/706529e4-8e30-8817-5244-750ebac36681/mzaf_13072293322737267414.plus.aac.p.m4a",
+          "sha256": "d01982a908fa49271f62aa053e159cced255a0e45e0185b5915dc7bb9b5c2308",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.018413,
+            "pcmBytes": 5299344
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58af992d0d2cecc9cee334cb4b2cc3d0cf4f46d91c4e2003d6344595bd4d58f3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173958673664742,
+          "checkedAt": "2026-12-18T03:28:43.966Z",
+          "recordingId": "apple_music:1813219597",
+          "artist": "The Outside Agency",
+          "song": "Godspeed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/65/29/706529e4-8e30-8817-5244-750ebac36681/mzaf_13072293322737267414.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af4fa3278dbd398a1d33634d2a184b16f11dde571edad885c298b2b799032d84"
+        },
+        "metadataSha256": "ceb6983ee372decd2e5b7c770e04761373594289b812ffc4d74a858f674388d7",
+        "anchorRecordingId": "apple_music:1813219599",
+        "anchorArtistName": "The Outside Agency",
+        "anchorTrackName": "Forest Children"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Cooh",
+        "song": "Contact",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/f7/3b/bbf73b28-6af9-95ed-d2d2-0789f8648775/mzaf_1944041338612002240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/bc/93/50/bc935047-3d7a-d5ed-7fb3-e3ace5d06841/879000142801.jpg/600x600bb.jpg",
+        "release_date": "2008-10-01",
+        "duration_sec": "366.063",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/smile/926765585?i=926765602&uo=4",
+        "source_url": "https://music.apple.com/us/album/contact/926765585?i=926765606&uo=4",
+        "recording_id": "apple_music:926765606",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Cooh",
+        "song": "Contact",
+        "recordingUrl": "https://music.apple.com/us/album/contact/926765585?i=926765606&uo=4",
+        "recordingId": "apple_music:926765606",
+        "provider": "apple_music",
+        "appleTrackId": "926765606",
+        "releaseTitle": "Moth Machine Ep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/f7/3b/bbf73b28-6af9-95ed-d2d2-0789f8648775/mzaf_1944041338612002240.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/smile/926765585?i=926765602&uo=4",
+        "evidenceLabel": "Moth Machine Ep",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "926765585",
+        "appleArtistId": "263595302",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/contact/926765585",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cooh"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:54.843Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/f7/3b/bbf73b28-6af9-95ed-d2d2-0789f8648775/mzaf_1944041338612002240.plus.aac.p.m4a",
+          "sha256": "af49eb3f17a1e5062b873c3c4ed6247ef95a5d0634480f2db04c2c726152e9a3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4222184bfa8e109bc00d39cc75d684e21473ad92bd04c29f8d4dac136ba37faf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.192345041320138,
+          "checkedAt": "2026-12-18T03:28:54.843Z",
+          "recordingId": "apple_music:926765606",
+          "artist": "Cooh",
+          "song": "Contact",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/f7/3b/bbf73b28-6af9-95ed-d2d2-0789f8648775/mzaf_1944041338612002240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "82aa06d70e0b902ac2165d4789e00c7d66aaf60970799bf6938fdc0b65ad5c41"
+        },
+        "metadataSha256": "8de24d14a4f80609503b0f2b69a0cce5c20d60516f653d52e3183423bb05f574",
+        "anchorRecordingId": "apple_music:926765602",
+        "anchorArtistName": "Cooh",
+        "anchorTrackName": "Smile"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:06:59.207Z",
+  "checkedAt": "2026-12-18T03:28:54.843Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1710777227",

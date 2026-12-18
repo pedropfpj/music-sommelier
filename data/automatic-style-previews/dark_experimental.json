@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_experimental",
-  "checkedAt": "2026-12-18T01:13:21.236Z",
+  "checkedAt": "2026-12-18T03:23:02.705Z",
   "records": [
     {
       "row": {
@@ -3238,6 +3238,466 @@
         "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Circle Is the Essence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/b1/5f/1cb15f69-cfec-616e-702d-0d66d3dbe90a/mzaf_1330665697930061465.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/29/99/45/299945a8-15f4-cd16-8fb3-73600cfb8386/artwork.jpg/600x600bb.jpg",
+        "release_date": "2019-03-20",
+        "duration_sec": "769.263",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sparks/1466156747?i=1466156755&uo=4",
+        "source_url": "https://music.apple.com/us/album/circle-is-the-essence/1466156747?i=1466156752&uo=4",
+        "recording_id": "apple_music:1466156752",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Circle Is the Essence",
+        "recordingUrl": "https://music.apple.com/us/album/circle-is-the-essence/1466156747?i=1466156752&uo=4",
+        "recordingId": "apple_music:1466156752",
+        "provider": "apple_music",
+        "appleTrackId": "1466156752",
+        "releaseTitle": "The Essence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/b1/5f/1cb15f69-cfec-616e-702d-0d66d3dbe90a/mzaf_1330665697930061465.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sparks/1466156747?i=1466156755&uo=4",
+        "evidenceLabel": "The Essence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1466156747",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/circle-is-the-essence/1466156747",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:54.422Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/b1/5f/1cb15f69-cfec-616e-702d-0d66d3dbe90a/mzaf_1330665697930061465.plus.aac.p.m4a",
+          "sha256": "596739059e07d5924af998ebfdae69b01631e064745dbdeb40cecb4f8f6e80f8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "082076696206125b3d8c60bbd919a71e44ab6b02f4500ae82b4a1ef0335999a0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152907226328997,
+          "checkedAt": "2026-12-18T03:22:54.422Z",
+          "recordingId": "apple_music:1466156752",
+          "artist": "Sectio Aurea",
+          "song": "Circle Is the Essence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/b1/5f/1cb15f69-cfec-616e-702d-0d66d3dbe90a/mzaf_1330665697930061465.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f6b04087aac06d2d9f0c8360ec358063d5f31c65ecc9cd3dfe02962cb70462c"
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1466156755",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "Sparks"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Diabolus in Musica",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/1f/29/481f290d-d68c-1448-38f2-f07a87a166ed/mzaf_8106195169407144109.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/88/b6/df/88b6dff9-6dec-8490-e392-1b377dced59e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2015-05-15",
+        "duration_sec": "793.263",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/aurora/1469028857?i=1469028859&uo=4",
+        "source_url": "https://music.apple.com/us/album/diabolus-in-musica/1469028857?i=1469028858&uo=4",
+        "recording_id": "apple_music:1469028858",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Sectio Aurea",
+        "song": "Diabolus in Musica",
+        "recordingUrl": "https://music.apple.com/us/album/diabolus-in-musica/1469028857?i=1469028858&uo=4",
+        "recordingId": "apple_music:1469028858",
+        "provider": "apple_music",
+        "appleTrackId": "1469028858",
+        "releaseTitle": "Tritono",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/1f/29/481f290d-d68c-1448-38f2-f07a87a166ed/mzaf_8106195169407144109.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/aurora/1469028857?i=1469028859&uo=4",
+        "evidenceLabel": "Tritono",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469028857",
+        "appleArtistId": "272370021",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/diabolus-in-musica/1469028857",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sectio Aurea"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:55.062Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/1f/29/481f290d-d68c-1448-38f2-f07a87a166ed/mzaf_8106195169407144109.plus.aac.p.m4a",
+          "sha256": "5fa9adb174e2d9c7c45c819e25031f5d251ed785feafddbc51b01b2615239340",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "61a6544247d15a6fd0a49ac834500bb8061db5cfaf32dc63b35f362b845c02ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.109915859657678,
+          "checkedAt": "2026-12-18T03:22:55.062Z",
+          "recordingId": "apple_music:1469028858",
+          "artist": "Sectio Aurea",
+          "song": "Diabolus in Musica",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/1f/29/481f290d-d68c-1448-38f2-f07a87a166ed/mzaf_8106195169407144109.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "075bed6ed96c6b0c33b8e0ee210a2e699bfc534c232ff7018524e9be73de7796"
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1469028859",
+        "anchorArtistName": "Sectio Aurea",
+        "anchorTrackName": "Aurora"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Para Halu",
+        "song": "Acoustic Exercise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/db/da/1ddbda12-3c81-f96f-bdaa-d4cdda89554a/mzaf_7542058340359510285.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/37/2d/e5372d38-f01c-541d-9380-9fe97665a9ba/198999256635.jpg/600x600bb.jpg",
+        "release_date": "2024-12-05",
+        "duration_sec": "487.747",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-a-jungle/1777944136?i=1777944469&uo=4",
+        "source_url": "https://music.apple.com/gb/album/acoustic-exercise/1777944136?i=1777944470&uo=4",
+        "recording_id": "apple_music:1777944470",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Para Halu",
+        "song": "Acoustic Exercise",
+        "recordingUrl": "https://music.apple.com/gb/album/acoustic-exercise/1777944136?i=1777944470&uo=4",
+        "recordingId": "apple_music:1777944470",
+        "provider": "apple_music",
+        "appleTrackId": "1777944470",
+        "releaseTitle": "Among the Teeth of Time",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/db/da/1ddbda12-3c81-f96f-bdaa-d4cdda89554a/mzaf_7542058340359510285.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-a-jungle/1777944136?i=1777944469&uo=4",
+        "evidenceLabel": "Among the Teeth of Time",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1777944136",
+        "appleArtistId": "258564997",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/acoustic-exercise/1777944136",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Para Halu"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:18.427Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/db/da/1ddbda12-3c81-f96f-bdaa-d4cdda89554a/mzaf_7542058340359510285.plus.aac.p.m4a",
+          "sha256": "fc87fe861bb322e59b87df12064b230294052d5eb305cd4364bc39e15ca56625",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a941a100d78012edf63c57fb911db8ea2c1a7d5a4c0e28aa55693ad0d6f92936",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2002579313301664,
+          "checkedAt": "2026-12-18T03:22:18.427Z",
+          "recordingId": "apple_music:1777944470",
+          "artist": "Para Halu",
+          "song": "Acoustic Exercise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/db/da/1ddbda12-3c81-f96f-bdaa-d4cdda89554a/mzaf_7542058340359510285.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "85937a2665441d2e054ffcfaf5334877b83769674e0788c6064a361735f13b02"
+        },
+        "metadataSha256": "93a475ebba704a9ecb8f3ca47d0d395f3d66161d4cf107605f2eb35a5429f5b7",
+        "anchorRecordingId": "apple_music:1777944469",
+        "anchorArtistName": "Para Halu",
+        "anchorTrackName": "In A Jungle"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "The Last Relapse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/f4/80/38f48075-e453-029b-e70d-b1fbb2d7a325/mzaf_3218932221734127382.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/2b/8b/432b8b3d-cc86-32e7-8a89-d3e01f62db0c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-11-08",
+        "duration_sec": "469.333",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-last-relapse/1852640067?i=1852640070&uo=4",
+        "recording_id": "apple_music:1852640070",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "The Last Relapse",
+        "recordingUrl": "https://music.apple.com/us/album/the-last-relapse/1852640067?i=1852640070&uo=4",
+        "recordingId": "apple_music:1852640070",
+        "provider": "apple_music",
+        "appleTrackId": "1852640070",
+        "releaseTitle": "There Is Nothing Left",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/f4/80/38f48075-e453-029b-e70d-b1fbb2d7a325/mzaf_3218932221734127382.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "evidenceLabel": "There Is Nothing Left",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1852640067",
+        "appleArtistId": "1779509336",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-last-relapse/1852640067",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hyperekplexia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:58.259Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/f4/80/38f48075-e453-029b-e70d-b1fbb2d7a325/mzaf_3218932221734127382.plus.aac.p.m4a",
+          "sha256": "af82060dcd3109604df7037ed1d073f081c74ec106a53719d516e66ee59bcbf4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc0ff785b67b542d0912e095088d7df83945871d7b7dcf085ae7a54d62486c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1095625106669,
+          "checkedAt": "2026-12-18T03:22:58.259Z",
+          "recordingId": "apple_music:1852640070",
+          "artist": "Hyperekplexia",
+          "song": "The Last Relapse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/f4/80/38f48075-e453-029b-e70d-b1fbb2d7a325/mzaf_3218932221734127382.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "07b4602648a8eb0191a87acfbfe905992fad38f5798dfd2d5f56d50c4999b4bf"
+        },
+        "metadataSha256": "09b54222189563a8acfdc1febabb9dcbe515aecb0c568ca76e0ee4407a841286",
+        "anchorRecordingId": "apple_music:1852640069",
+        "anchorArtistName": "Hyperekplexia",
+        "anchorTrackName": "The Past Will Haunt Us"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "There Is Nothing Left",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/61/26/e96126e4-c69d-daa2-4699-06caf770d1a6/mzaf_1701695907857501453.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/2b/8b/432b8b3d-cc86-32e7-8a89-d3e01f62db0c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-11-08",
+        "duration_sec": "455.593",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "source_url": "https://music.apple.com/us/album/there-is-nothing-left/1852640067?i=1852640071&uo=4",
+        "recording_id": "apple_music:1852640071",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Hyperekplexia",
+        "song": "There Is Nothing Left",
+        "recordingUrl": "https://music.apple.com/us/album/there-is-nothing-left/1852640067?i=1852640071&uo=4",
+        "recordingId": "apple_music:1852640071",
+        "provider": "apple_music",
+        "appleTrackId": "1852640071",
+        "releaseTitle": "There Is Nothing Left",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/61/26/e96126e4-c69d-daa2-4699-06caf770d1a6/mzaf_1701695907857501453.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-past-will-haunt-us/1852640067?i=1852640069&uo=4",
+        "evidenceLabel": "There Is Nothing Left",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1852640067",
+        "appleArtistId": "1779509336",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/there-is-nothing-left/1852640067",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hyperekplexia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:02.705Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/61/26/e96126e4-c69d-daa2-4699-06caf770d1a6/mzaf_1701695907857501453.plus.aac.p.m4a",
+          "sha256": "00e0000c08c5bf5fb13095a891fefd2ce0ccd9c96b8dee6a0559c6d78111cad4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc0ff785b67b542d0912e095088d7df83945871d7b7dcf085ae7a54d62486c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157203619335092,
+          "checkedAt": "2026-12-18T03:23:02.705Z",
+          "recordingId": "apple_music:1852640071",
+          "artist": "Hyperekplexia",
+          "song": "There Is Nothing Left",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/61/26/e96126e4-c69d-daa2-4699-06caf770d1a6/mzaf_1701695907857501453.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "069ef641639bf624432a90651474fc300cbe6bb43c655f4aa3e904911812675e"
+        },
+        "metadataSha256": "09b54222189563a8acfdc1febabb9dcbe515aecb0c568ca76e0ee4407a841286",
+        "anchorRecordingId": "apple_music:1852640069",
+        "anchorArtistName": "Hyperekplexia",
+        "anchorTrackName": "The Past Will Haunt Us"
       }
     }
   ],

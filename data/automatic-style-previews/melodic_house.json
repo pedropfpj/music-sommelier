@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "melodic_house",
-  "checkedAt": "2026-12-17T20:04:38.747Z",
+  "checkedAt": "2026-12-18T03:25:29.396Z",
   "records": [
     {
       "row": {
@@ -1213,6 +1213,374 @@
           "extraPlayCalls": 0,
           "receiptSha256": "61e949fa2bd610247fbe3a692107994354af7bd96c10a8db692fec7d7f01005f"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Lane 8",
+        "song": "Groundhog Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/1a/9f/5f1a9f0b-1d8c-479d-6b24-8f7fde1cb4b3/mzaf_9907983272311468446.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/9b/93/9c9b931a-bf4d-f51b-def4-7d7ea41bfa29/5039060434796.png/600x600bb.jpg",
+        "release_date": "2020-01-10",
+        "duration_sec": "224.262",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/road-feat-arctic-lake/1478435610?i=1478435612&uo=4",
+        "source_url": "https://music.apple.com/gb/album/groundhog-day/1478435610?i=1478435611&uo=4",
+        "recording_id": "apple_music:1478435611",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Lane 8",
+        "song": "Groundhog Day",
+        "recordingUrl": "https://music.apple.com/gb/album/groundhog-day/1478435610?i=1478435611&uo=4",
+        "recordingId": "apple_music:1478435611",
+        "provider": "apple_music",
+        "appleTrackId": "1478435611",
+        "releaseTitle": "Brightest Lights",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/1a/9f/5f1a9f0b-1d8c-479d-6b24-8f7fde1cb4b3/mzaf_9907983272311468446.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/road-feat-arctic-lake/1478435610?i=1478435612&uo=4",
+        "evidenceLabel": "Brightest Lights",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1478435610",
+        "appleArtistId": "634763116",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/groundhog-day/1478435610",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lane 8"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:57.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/1a/9f/5f1a9f0b-1d8c-479d-6b24-8f7fde1cb4b3/mzaf_9907983272311468446.plus.aac.p.m4a",
+          "sha256": "149c7e6c4d4260327b5b9ce2f5e7923835908783a84274f3a7d4f49e6281eb85",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53f5360648dcc43d42ebfc4c074fc4b469352fcb063107c6632c5baddda7366c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137234232006565,
+          "checkedAt": "2026-12-18T03:24:57.506Z",
+          "recordingId": "apple_music:1478435611",
+          "artist": "Lane 8",
+          "song": "Groundhog Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/1a/9f/5f1a9f0b-1d8c-479d-6b24-8f7fde1cb4b3/mzaf_9907983272311468446.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70a4e808e7d4b60b15f97d31611152246ad524f3d3d3776880bab5c07da2b57a"
+        },
+        "metadataSha256": "cb62f8cdcc11d849112ab032027b0f4cab559bea642606bd2768759b401eb46b",
+        "anchorRecordingId": "apple_music:1478435612",
+        "anchorArtistName": "Lane 8",
+        "anchorTrackName": "Road"
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Lane 8",
+        "song": "Daya",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/f4/25/35f425dd-076c-e0e1-0e6f-f4335329cf7e/mzaf_2017642594520349665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/d0/d1/13d0d1ef-27c3-c0cc-ba86-ee35a81f9961/5039060467091.png/600x600bb.jpg",
+        "release_date": "2017-12-21",
+        "duration_sec": "378.537",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/atlas/1495406432?i=1495406711&uo=4",
+        "source_url": "https://music.apple.com/gb/album/daya/1495406432?i=1495406434&uo=4",
+        "recording_id": "apple_music:1495406434",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Lane 8",
+        "song": "Daya",
+        "recordingUrl": "https://music.apple.com/gb/album/daya/1495406432?i=1495406434&uo=4",
+        "recordingId": "apple_music:1495406434",
+        "provider": "apple_music",
+        "appleTrackId": "1495406434",
+        "releaseTitle": "Little by Little",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/f4/25/35f425dd-076c-e0e1-0e6f-f4335329cf7e/mzaf_2017642594520349665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/atlas/1495406432?i=1495406711&uo=4",
+        "evidenceLabel": "Little by Little",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1495406432",
+        "appleArtistId": "634763116",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/daya/1495406432",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lane 8"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:59.105Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/f4/25/35f425dd-076c-e0e1-0e6f-f4335329cf7e/mzaf_2017642594520349665.plus.aac.p.m4a",
+          "sha256": "d5c400a5b9b142215a739b40082459ab22a227411c5c00bb1d9e942686cddbae",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "52b5785465fdf2da29bea39fd2bebea12511f7a36651e866369e1c2d8f6933bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1441903063274714,
+          "checkedAt": "2026-12-18T03:24:59.105Z",
+          "recordingId": "apple_music:1495406434",
+          "artist": "Lane 8",
+          "song": "Daya",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/f4/25/35f425dd-076c-e0e1-0e6f-f4335329cf7e/mzaf_2017642594520349665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6fa744672c5d8f1520b2523e568ea02523e548891a42c807b79032cc650f5dff"
+        },
+        "metadataSha256": "cb62f8cdcc11d849112ab032027b0f4cab559bea642606bd2768759b401eb46b",
+        "anchorRecordingId": "apple_music:1495406711",
+        "anchorArtistName": "Lane 8",
+        "anchorTrackName": "Atlas"
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Ben Böhmer",
+        "song": "Begin Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/97/30/bc973096-e24a-fd87-e87d-09b3b0c5ef3b/mzaf_15132120856974268723.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/1e/cb/851ecbdf-84e9-80ac-95c5-4cd8edbfc128/5039060664698.png/600x600bb.jpg",
+        "release_date": "2021-09-24",
+        "duration_sec": "161.76",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beyond-beliefs/1572311601?i=1572311603&uo=4",
+        "source_url": "https://music.apple.com/us/album/begin-again/1572311601?i=1572311602&uo=4",
+        "recording_id": "apple_music:1572311602",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Ben Böhmer",
+        "song": "Begin Again",
+        "recordingUrl": "https://music.apple.com/us/album/begin-again/1572311601?i=1572311602&uo=4",
+        "recordingId": "apple_music:1572311602",
+        "provider": "apple_music",
+        "appleTrackId": "1572311602",
+        "releaseTitle": "Begin Again",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/97/30/bc973096-e24a-fd87-e87d-09b3b0c5ef3b/mzaf_15132120856974268723.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beyond-beliefs/1572311601?i=1572311603&uo=4",
+        "evidenceLabel": "Begin Again",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1572311601",
+        "appleArtistId": "794108530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/begin-again/1572311601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ben Böhmer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:00.646Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/97/30/bc973096-e24a-fd87-e87d-09b3b0c5ef3b/mzaf_15132120856974268723.plus.aac.p.m4a",
+          "sha256": "af4a11278936842fe5f649427d6fb951b89c12d773e5d981b43c657bf14683a2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008435,
+            "pcmBytes": 5297584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58fcf0b2477fec3606db03c83886b4c92b87c4d3f6f486ff60b5312d03d7a478",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146726034005435,
+          "checkedAt": "2026-12-18T03:25:00.646Z",
+          "recordingId": "apple_music:1572311602",
+          "artist": "Ben Böhmer",
+          "song": "Begin Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/97/30/bc973096-e24a-fd87-e87d-09b3b0c5ef3b/mzaf_15132120856974268723.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d3f641d60d358874d555044976a6d91e1a79e02c44e3bfecdcfb286ddc362c9b"
+        },
+        "metadataSha256": "0d6eec50d3a60370a28f2490fa4cf8d41a338b8997082b8b9c7e6930c7cd9071",
+        "anchorRecordingId": "apple_music:1572311603",
+        "anchorArtistName": "Ben Böhmer",
+        "anchorTrackName": "Beyond Beliefs"
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Ben Böhmer",
+        "song": "Strangers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/b4/d2/c3b4d278-afc6-d6b7-a93c-4363928267d7/mzaf_4434335399476121191.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/1e/cb/851ecbdf-84e9-80ac-95c5-4cd8edbfc128/5039060664698.png/600x600bb.jpg",
+        "release_date": "2021-09-24",
+        "duration_sec": "271.771",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beyond-beliefs/1572311601?i=1572311603&uo=4",
+        "source_url": "https://music.apple.com/gb/album/strangers/1572311601?i=1572311606&uo=4",
+        "recording_id": "apple_music:1572311606",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Ben Böhmer",
+        "song": "Strangers",
+        "recordingUrl": "https://music.apple.com/gb/album/strangers/1572311601?i=1572311606&uo=4",
+        "recordingId": "apple_music:1572311606",
+        "provider": "apple_music",
+        "appleTrackId": "1572311606",
+        "releaseTitle": "Begin Again",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/b4/d2/c3b4d278-afc6-d6b7-a93c-4363928267d7/mzaf_4434335399476121191.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beyond-beliefs/1572311601?i=1572311603&uo=4",
+        "evidenceLabel": "Begin Again",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1572311601",
+        "appleArtistId": "794108530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/strangers/1572311601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ben Böhmer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:29.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/b4/d2/c3b4d278-afc6-d6b7-a93c-4363928267d7/mzaf_4434335399476121191.plus.aac.p.m4a",
+          "sha256": "448a162d0c541dc1c526fc7d2741381b6d85d0296cec8d750afc2d0abfff216d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016599,
+            "pcmBytes": 5299024
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58fcf0b2477fec3606db03c83886b4c92b87c4d3f6f486ff60b5312d03d7a478",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18367456033131,
+          "checkedAt": "2026-12-18T03:25:29.396Z",
+          "recordingId": "apple_music:1572311606",
+          "artist": "Ben Böhmer",
+          "song": "Strangers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/b4/d2/c3b4d278-afc6-d6b7-a93c-4363928267d7/mzaf_4434335399476121191.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb870f313beed56ef4fdc52fc8e1460eb776c2b7c8b2cca73260735af11393fb"
+        },
+        "metadataSha256": "85c963599a9ee76abd9a099f4f516004cfd91cb57c455c2820f125c30487bbe4",
+        "anchorRecordingId": "apple_music:1572311603",
+        "anchorArtistName": "Ben Böhmer",
+        "anchorTrackName": "Beyond Beliefs"
       }
     }
   ],

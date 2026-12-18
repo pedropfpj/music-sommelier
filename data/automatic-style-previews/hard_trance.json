@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_trance",
-  "checkedAt": "2026-12-17T20:06:00.302Z",
+  "checkedAt": "2026-12-18T03:24:31.155Z",
   "records": [
     {
       "row": {
@@ -1925,6 +1925,282 @@
           "extraPlayCalls": 0,
           "receiptSha256": "b492adfa6a9f8ae0a8b6d0e03f2e7b15bb6cd1a5b89907e429cfadafc87d8063"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Funk Tribu",
+        "song": "What Trance Feels Like",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/01/7f/81017f35-f180-8ab8-6399-4079a9425630/mzaf_15638445674679093217.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/00/aa/b6/00aab6c0-3e0a-2d32-e75b-ccb0a353a214/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-10-21",
+        "duration_sec": "395.278",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phonky-tribu/1671014855?i=1671015353&uo=4",
+        "source_url": "https://music.apple.com/us/album/what-trance-feels-like/1671014855?i=1671015373&uo=4",
+        "recording_id": "apple_music:1671015373",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Funk Tribu",
+        "song": "What Trance Feels Like",
+        "recordingUrl": "https://music.apple.com/us/album/what-trance-feels-like/1671014855?i=1671015373&uo=4",
+        "recordingId": "apple_music:1671015373",
+        "provider": "apple_music",
+        "appleTrackId": "1671015373",
+        "releaseTitle": "The Midnight Club GT - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/01/7f/81017f35-f180-8ab8-6399-4079a9425630/mzaf_15638445674679093217.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phonky-tribu/1671014855?i=1671015353&uo=4",
+        "evidenceLabel": "The Midnight Club GT - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1671014855",
+        "appleArtistId": "1454604311",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/what-trance-feels-like/1671014855",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Funk Tribu"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:31.155Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/01/7f/81017f35-f180-8ab8-6399-4079a9425630/mzaf_15638445674679093217.plus.aac.p.m4a",
+          "sha256": "01063a5ab5c3796882006e93d9c05ebd775b618f0fc9f0f232ad4f2763747f36",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7afd65087f1a42fc6e98f9a78d6a34f87fc1f8b85ca1a220c923b179f0dbcaec",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1782599933416646,
+          "checkedAt": "2026-12-18T03:24:31.155Z",
+          "recordingId": "apple_music:1671015373",
+          "artist": "Funk Tribu",
+          "song": "What Trance Feels Like",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/01/7f/81017f35-f180-8ab8-6399-4079a9425630/mzaf_15638445674679093217.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b69085f3ae30e1483ef2ab070e1152c5913773a239d71a201bffc3f9c3e2735"
+        },
+        "metadataSha256": "60bbc03c007ba05511aa1f4f9ec001356b817ceea1c1b63a1cd4015d13edd40b",
+        "anchorRecordingId": "apple_music:1671015353",
+        "anchorArtistName": "Funk Tribu",
+        "anchorTrackName": "Phonky Tribu"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Destiny's Path",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/b3/a7/d9b3a7fb-64a2-79d5-2ab8-2205b5e2427e/mzaf_10309669359732330560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/f9/df/c9f9df6c-8248-2d10-d4a2-270743cb704e/mzi.cozesvdo.jpg/600x600bb.jpg",
+        "release_date": "1999-09-27",
+        "duration_sec": "243.066",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "source_url": "https://music.apple.com/us/album/destinys-path/438738762?i=438738782&uo=4",
+        "recording_id": "apple_music:438738782",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Destiny's Path",
+        "recordingUrl": "https://music.apple.com/us/album/destinys-path/438738762?i=438738782&uo=4",
+        "recordingId": "apple_music:438738782",
+        "provider": "apple_music",
+        "appleTrackId": "438738782",
+        "releaseTitle": "Trance & Acid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/b3/a7/d9b3a7fb-64a2-79d5-2ab8-2205b5e2427e/mzaf_10309669359732330560.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "evidenceLabel": "Trance & Acid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438738762",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/destinys-path/438738762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:48.824Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/b3/a7/d9b3a7fb-64a2-79d5-2ab8-2205b5e2427e/mzaf_10309669359732330560.plus.aac.p.m4a",
+          "sha256": "af407b01f5c4b50cea6edaa3024bded28957556c2a5e6c1d30ae3c41df4ff0fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020998,
+            "pcmBytes": 5299800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229d475858e55e4f83a9e6c203210b644640fd40efe91dcd8da2bb3808a0b3b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1781740039933375,
+          "checkedAt": "2026-12-18T03:19:48.824Z",
+          "recordingId": "apple_music:438738782",
+          "artist": "Kai Tracid",
+          "song": "Destiny's Path",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/b3/a7/d9b3a7fb-64a2-79d5-2ab8-2205b5e2427e/mzaf_10309669359732330560.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "733d445208ecbe84cb0e49e3aca3168908abb6be752bc88f884bc0bd149fc899"
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438738791",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Too Many Times"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Message Without Words",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/9a/f5/4e9af56a-b46f-0b6a-99b0-3ae19ebf0116/mzaf_12681122379223300268.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/f9/df/c9f9df6c-8248-2d10-d4a2-270743cb704e/mzi.cozesvdo.jpg/600x600bb.jpg",
+        "release_date": "2001-01-28",
+        "duration_sec": "248.366",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "source_url": "https://music.apple.com/us/album/message-without-words/438738762?i=438738788&uo=4",
+        "recording_id": "apple_music:438738788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Kai Tracid",
+        "song": "Message Without Words",
+        "recordingUrl": "https://music.apple.com/us/album/message-without-words/438738762?i=438738788&uo=4",
+        "recordingId": "apple_music:438738788",
+        "provider": "apple_music",
+        "appleTrackId": "438738788",
+        "releaseTitle": "Trance & Acid",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/9a/f5/4e9af56a-b46f-0b6a-99b0-3ae19ebf0116/mzaf_12681122379223300268.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/too-many-times/438738762?i=438738791&uo=4",
+        "evidenceLabel": "Trance & Acid",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438738762",
+        "appleArtistId": "17503195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/message-without-words/438738762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kai Tracid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:53.709Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/9a/f5/4e9af56a-b46f-0b6a-99b0-3ae19ebf0116/mzaf_12681122379223300268.plus.aac.p.m4a",
+          "sha256": "3a09a7ff345a9f1917f000b29024fa67f10e927424886f0eb6d9e05701078f99",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.0039,
+            "pcmBytes": 5296784
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229d475858e55e4f83a9e6c203210b644640fd40efe91dcd8da2bb3808a0b3b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1972807723242314,
+          "checkedAt": "2026-12-18T03:19:53.709Z",
+          "recordingId": "apple_music:438738788",
+          "artist": "Kai Tracid",
+          "song": "Message Without Words",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/9a/f5/4e9af56a-b46f-0b6a-99b0-3ae19ebf0116/mzaf_12681122379223300268.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49c30a072726e381a7d79b07c69f62c21d61c630d400aeefe4164a33c9532e51"
+        },
+        "metadataSha256": "92662a993cf893efd4a1cfaff6ff164187bec730b95e164641c9878a689dddf1",
+        "anchorRecordingId": "apple_music:438738791",
+        "anchorArtistName": "Kai Tracid",
+        "anchorTrackName": "Too Many Times"
       }
     }
   ],

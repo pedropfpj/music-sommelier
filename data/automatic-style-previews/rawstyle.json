@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "rawstyle",
-  "checkedAt": "2026-12-17T20:08:21.660Z",
+  "checkedAt": "2026-12-18T03:30:02.793Z",
   "records": [
     {
       "row": {
@@ -1178,6 +1178,374 @@
           "extraPlayCalls": 0,
           "receiptSha256": "7b157a0eb2fcd08cf9546ee2fa49820b01535c922023f692d32a6c881a92462c"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "In the Dark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/0d/77/1d0d779d-9904-c741-a65f-42496b80d355/mzaf_3966972333784274741.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/a3/58/c9a358b4-3b89-50b1-545e-b93cbf3b31c8/8720174728884.png/600x600bb.jpg",
+        "release_date": "2021-10-29",
+        "duration_sec": "246.0",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "source_url": "https://music.apple.com/br/album/in-the-dark/1591931194?i=1591931319&uo=4",
+        "recording_id": "apple_music:1591931319",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "In the Dark",
+        "recordingUrl": "https://music.apple.com/br/album/in-the-dark/1591931194?i=1591931319&uo=4",
+        "recordingId": "apple_music:1591931319",
+        "provider": "apple_music",
+        "appleTrackId": "1591931319",
+        "releaseTitle": "Forgotten Future",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/0d/77/1d0d779d-9904-c741-a65f-42496b80d355/mzaf_3966972333784274741.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "evidenceLabel": "Forgotten Future",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1591931194",
+        "appleArtistId": "9625391",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/in-the-dark/1591931194",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Warface"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:01.204Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/0d/77/1d0d779d-9904-c741-a65f-42496b80d355/mzaf_3966972333784274741.plus.aac.p.m4a",
+          "sha256": "2ae78bdaceef5a41d2d75a92d5929caf6715e28fc4557961363f569e9cfd520d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008526,
+            "pcmBytes": 5297600
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c96d6ba4d6d1db50392b0deadff19dcde0e62f2dbfb98e6e3931c6a23848078f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1432896766666483,
+          "checkedAt": "2026-12-18T03:30:01.204Z",
+          "recordingId": "apple_music:1591931319",
+          "artist": "Warface",
+          "song": "In the Dark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/0d/77/1d0d779d-9904-c741-a65f-42496b80d355/mzaf_3966972333784274741.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "32bb621f89d3f5ec6ff1257a1df914d9c5b1e2cd6a5b68500add9f68767544af"
+        },
+        "metadataSha256": "0ff910ec143fec0da88874a9047221694d28f3a9fd141ddddbd72f9ce0955de2",
+        "anchorRecordingId": "apple_music:1591931340",
+        "anchorArtistName": "Warface",
+        "anchorTrackName": "I Need You"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "No Paradise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/a9/5d/2ca95dd1-ec68-d4f4-35f0-365f3e5557b0/mzaf_16015501216627141594.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/a3/58/c9a358b4-3b89-50b1-545e-b93cbf3b31c8/8720174728884.png/600x600bb.jpg",
+        "release_date": "2020-05-18",
+        "duration_sec": "241.548",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "source_url": "https://music.apple.com/br/album/no-paradise/1591931194?i=1591931335&uo=4",
+        "recording_id": "apple_music:1591931335",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Warface",
+        "song": "No Paradise",
+        "recordingUrl": "https://music.apple.com/br/album/no-paradise/1591931194?i=1591931335&uo=4",
+        "recordingId": "apple_music:1591931335",
+        "provider": "apple_music",
+        "appleTrackId": "1591931335",
+        "releaseTitle": "Forgotten Future",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/a9/5d/2ca95dd1-ec68-d4f4-35f0-365f3e5557b0/mzaf_16015501216627141594.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/i-need-you/1591931194?i=1591931340&uo=4",
+        "evidenceLabel": "Forgotten Future",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1591931194",
+        "appleArtistId": "9625391",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/no-paradise/1591931194",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Warface"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:02.793Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/a9/5d/2ca95dd1-ec68-d4f4-35f0-365f3e5557b0/mzaf_16015501216627141594.plus.aac.p.m4a",
+          "sha256": "a851cc3df1b5ba5d54d809d2a701edd274389937317cfb28d572deaae8ae9e08",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c96d6ba4d6d1db50392b0deadff19dcde0e62f2dbfb98e6e3931c6a23848078f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.195840743328908,
+          "checkedAt": "2026-12-18T03:30:02.793Z",
+          "recordingId": "apple_music:1591931335",
+          "artist": "Warface",
+          "song": "No Paradise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/a9/5d/2ca95dd1-ec68-d4f4-35f0-365f3e5557b0/mzaf_16015501216627141594.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "858e1ddd45bb88bfd598e54a7062dab21e0b1343a6c19b7fc82f91a4a1aa02f0"
+        },
+        "metadataSha256": "0ff910ec143fec0da88874a9047221694d28f3a9fd141ddddbd72f9ce0955de2",
+        "anchorRecordingId": "apple_music:1591931340",
+        "anchorArtistName": "Warface",
+        "anchorTrackName": "I Need You"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Hold On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/94/0f/7b940f97-e253-6fb3-f001-5fd29a23fe2d/mzaf_13113227420959464395.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-04",
+        "duration_sec": "273.0",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/hold-on/1817174453?i=1817174875&uo=4",
+        "recording_id": "apple_music:1817174875",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Hold On",
+        "recordingUrl": "https://music.apple.com/us/album/hold-on/1817174453?i=1817174875&uo=4",
+        "recordingId": "apple_music:1817174875",
+        "provider": "apple_music",
+        "appleTrackId": "1817174875",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/94/0f/7b940f97-e253-6fb3-f001-5fd29a23fe2d/mzaf_13113227420959464395.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hold-on/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:01.936Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/94/0f/7b940f97-e253-6fb3-f001-5fd29a23fe2d/mzaf_13113227420959464395.plus.aac.p.m4a",
+          "sha256": "5567364547fd61d9cc42ad3546e33fb87402094799b5d2f291f645249848dd30",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1076952943311045,
+          "checkedAt": "2026-12-18T03:30:01.936Z",
+          "recordingId": "apple_music:1817174875",
+          "artist": "Ducal",
+          "song": "Hold On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/94/0f/7b940f97-e253-6fb3-f001-5fd29a23fe2d/mzaf_13113227420959464395.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4705d66f0c48efc4ff5d97029d254356ff65916752c534fe82a7b201965ca950"
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Here To Stay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/5a/5e/6c5a5ec4-6b47-7d81-c7ab-d8202484a88f/mzaf_15885779775935788956.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-21",
+        "duration_sec": "215.226",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "source_url": "https://music.apple.com/us/album/here-to-stay/1817174453?i=1817174879&uo=4",
+        "recording_id": "apple_music:1817174879",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Here To Stay",
+        "recordingUrl": "https://music.apple.com/us/album/here-to-stay/1817174453?i=1817174879&uo=4",
+        "recordingId": "apple_music:1817174879",
+        "provider": "apple_music",
+        "appleTrackId": "1817174879",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/5a/5e/6c5a5ec4-6b47-7d81-c7ab-d8202484a88f/mzaf_15885779775935788956.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "evidenceLabel": "Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/here-to-stay/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:01.125Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/5a/5e/6c5a5ec4-6b47-7d81-c7ab-d8202484a88f/mzaf_15885779775935788956.plus.aac.p.m4a",
+          "sha256": "7566228acf86fc4170961336b9fcef959d5b5117c80c3224bb177122b04de7ae",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d1b3170410fa70671e9f1e8d0189f25fdebc92a509236a6ebb2fe7ed6d55b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1477095636748347,
+          "checkedAt": "2026-12-18T03:30:01.125Z",
+          "recordingId": "apple_music:1817174879",
+          "artist": "Ducal",
+          "song": "Here To Stay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/5a/5e/6c5a5ec4-6b47-7d81-c7ab-d8202484a88f/mzaf_15885779775935788956.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4fd719782e2b477a1efa8477beabfa329bce5ec7b3ae6080d1b657992872ee88"
+        },
+        "metadataSha256": "ad6edf9ea8db86b48b9f2adfc809a5ec9997312e93f3fb8fda3b9f9d428a7375",
+        "anchorRecordingId": "apple_music:1817174874",
+        "anchorArtistName": "Ducal",
+        "anchorTrackName": "Metamorphosis"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_nrg",
-  "checkedAt": "2026-12-15T01:00:57.737Z",
+  "checkedAt": "2026-12-18T03:21:01.590Z",
   "records": [
     {
       "row": {
@@ -995,6 +995,813 @@
           "receiptSha256": "d823d9596e5ecf2d23ce4eeebb67ff4c325b4cea2b6e2f406e3e44f5a04e3a59",
           "approvedInputRecordSha256": "2f3901c806b94c44ade54d89283b0d7703990bd640d75f2e8d699789b519a0c6"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Down, Down, Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/fc/cb/dbfccbe3-4870-0d83-57cc-ae16cc1f3184/mzaf_14581525029391498393.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "317.6",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/gb/album/down-down-down/1444143449?i=1444143458&uo=4",
+        "recording_id": "apple_music:1444143458",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Down, Down, Down",
+        "recordingUrl": "https://music.apple.com/gb/album/down-down-down/1444143449?i=1444143458&uo=4",
+        "recordingId": "apple_music:1444143458",
+        "provider": "apple_music",
+        "appleTrackId": "1444143458",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/fc/cb/dbfccbe3-4870-0d83-57cc-ae16cc1f3184/mzaf_14581525029391498393.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/down-down-down/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:01.590Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/fc/cb/dbfccbe3-4870-0d83-57cc-ae16cc1f3184/mzaf_14581525029391498393.plus.aac.p.m4a",
+          "sha256": "817dc4d22b99923d070c85f5c2c5680fc59875cdd90e280a4776210a47926d91",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133330853342361,
+          "checkedAt": "2026-12-18T03:21:01.590Z",
+          "recordingId": "apple_music:1444143458",
+          "artist": "Sylvester",
+          "song": "Down, Down, Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/fc/cb/dbfccbe3-4870-0d83-57cc-ae16cc1f3184/mzaf_14581525029391498393.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7009203580215ca872c737f0a63dfae6af9694c6dcfc082226a7b88f11b78079"
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Stars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/e2/af/f5e2af57-45c1-e413-046a-1116ed997e91/mzaf_18414778288398459287.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/cd/2f/8acd2f29-bf0f-13b0-5bf1-4b186888ba2f/00025218771023.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "627.533",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "source_url": "https://music.apple.com/us/album/stars/1444143449?i=1444143460&uo=4",
+        "recording_id": "apple_music:1444143460",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Sylvester",
+        "song": "Stars",
+        "recordingUrl": "https://music.apple.com/us/album/stars/1444143449?i=1444143460&uo=4",
+        "recordingId": "apple_music:1444143460",
+        "provider": "apple_music",
+        "appleTrackId": "1444143460",
+        "releaseTitle": "The Original Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/e2/af/f5e2af57-45c1-e413-046a-1116ed997e91/mzaf_18414778288398459287.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-make-me-feel-mighty-real/1444143449?i=1444143456&uo=4",
+        "evidenceLabel": "The Original Hits",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444143449",
+        "appleArtistId": "266221530",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/stars/1444143449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvester"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:58.693Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/e2/af/f5e2af57-45c1-e413-046a-1116ed997e91/mzaf_18414778288398459287.plus.aac.p.m4a",
+          "sha256": "dd74153b6898bab46f3ca6d99bca791a08ed0e1895cab54307c1cbc885765514",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6f4edd4392041ef1bf27fca65e6b7d0409323aa247ca9428b38d4148054edef9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1387338199922383,
+          "checkedAt": "2026-12-18T03:20:58.693Z",
+          "recordingId": "apple_music:1444143460",
+          "artist": "Sylvester",
+          "song": "Stars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/e2/af/f5e2af57-45c1-e413-046a-1116ed997e91/mzaf_18414778288398459287.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3efc1736cafa54b73ad0d1e9442b7412f53ebc64bfbed9f67dee28888a7a54ef"
+        },
+        "metadataSha256": "467fc1cfd2efd36c58f0abb8f03c5afb92888ad5345e7145c5a9e89c9410990f",
+        "anchorRecordingId": "apple_music:1444143456",
+        "anchorArtistName": "Sylvester",
+        "anchorTrackName": "You Make Me Feel (Mighty Real)"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Waterfront Home",
+        "song": "TAKE A CHANCE ON ME",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/6c/f9/dc6cf96b-d276-623f-611c-66e01176a9e4/mzaf_6445551905430494510.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bf/69/02/bf6902e8-62f4-370b-1109-84a5d7e69c36/ANTCD-A0000001010.jpg/600x600bb.jpg",
+        "release_date": "1997-04-23",
+        "duration_sec": "321.8",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/take-a-chance-on-me/1496311788",
+        "source_url": "https://music.apple.com/us/album/take-a-chance-on-me/1496311788?i=1496311789&uo=4",
+        "recording_id": "apple_music:1496311789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Waterfront Home",
+        "song": "TAKE A CHANCE ON ME",
+        "recordingUrl": "https://music.apple.com/us/album/take-a-chance-on-me/1496311788?i=1496311789&uo=4",
+        "recordingId": "apple_music:1496311789",
+        "provider": "apple_music",
+        "appleTrackId": "1496311789",
+        "releaseTitle": "Hi-NRG '80s Presents Bobby O Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/6c/f9/dc6cf96b-d276-623f-611c-66e01176a9e4/mzaf_6445551905430494510.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/take-a-chance-on-me/1496311788",
+        "evidenceLabel": "Apple Music · Hi-NRG '80s Presents Bobby O Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496311788",
+        "appleArtistId": "415300312",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/take-a-chance-on-me/1496311788",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Waterfront Home"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:34.116Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/6c/f9/dc6cf96b-d276-623f-611c-66e01176a9e4/mzaf_6445551905430494510.plus.aac.p.m4a",
+          "sha256": "25ba3b9a348a5ed63aed2459e75ab31e8f46898b3cd4341cdfc3f93ed6598394",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "313596d38ec5ae3fbd8362104ec74c086454e5128beff1cb1452a7c52e33eba1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1610964099990015,
+          "checkedAt": "2026-12-18T03:17:34.116Z",
+          "recordingId": "apple_music:1496311789",
+          "artist": "Waterfront Home",
+          "song": "TAKE A CHANCE ON ME",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/6c/f9/dc6cf96b-d276-623f-611c-66e01176a9e4/mzaf_6445551905430494510.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6343892fb2e2751f8c157e5570ee3da4b890dff42dc805d0e1e5f485e714fa38"
+        },
+        "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Bobby O",
+        "song": "SHE HAS A WAY",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/5a/24/385a24b0-5dbc-dd85-5dae-aaa4dcb2a976/mzaf_6276559133521007311.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bf/69/02/bf6902e8-62f4-370b-1109-84a5d7e69c36/ANTCD-A0000001010.jpg/600x600bb.jpg",
+        "release_date": "1997-04-23",
+        "duration_sec": "334.9",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/she-has-a-way/1496311788",
+        "source_url": "https://music.apple.com/us/album/she-has-a-way/1496311788?i=1496311802&uo=4",
+        "recording_id": "apple_music:1496311802",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Bobby O",
+        "song": "SHE HAS A WAY",
+        "recordingUrl": "https://music.apple.com/us/album/she-has-a-way/1496311788?i=1496311802&uo=4",
+        "recordingId": "apple_music:1496311802",
+        "provider": "apple_music",
+        "appleTrackId": "1496311802",
+        "releaseTitle": "Hi-NRG '80s Presents Bobby O Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/5a/24/385a24b0-5dbc-dd85-5dae-aaa4dcb2a976/mzaf_6276559133521007311.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/she-has-a-way/1496311788",
+        "evidenceLabel": "Apple Music · Hi-NRG '80s Presents Bobby O Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496311788",
+        "appleArtistId": "55159589",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/she-has-a-way/1496311788",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bobby O"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:32.595Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/5a/24/385a24b0-5dbc-dd85-5dae-aaa4dcb2a976/mzaf_6276559133521007311.plus.aac.p.m4a",
+          "sha256": "5d0f6f234727a32cb0b171b2d29b1567872060bfcb13cd1d59de290bdfb7de96",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "313596d38ec5ae3fbd8362104ec74c086454e5128beff1cb1452a7c52e33eba1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1917715946651506,
+          "checkedAt": "2026-12-18T03:17:32.595Z",
+          "recordingId": "apple_music:1496311802",
+          "artist": "Bobby O",
+          "song": "SHE HAS A WAY",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/5a/24/385a24b0-5dbc-dd85-5dae-aaa4dcb2a976/mzaf_6276559133521007311.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf8533a8261b0fddaf7d303b85fdff729b7c44f6d81b9a26a3232e810bdfacc3"
+        },
+        "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Teen-Rock",
+        "song": "MAKE UP YOUR MIND",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/14/5b/99145bf0-53a9-ee77-eac5-e0d20b39b5f5/mzaf_15971992574701808176.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bf/69/02/bf6902e8-62f4-370b-1109-84a5d7e69c36/ANTCD-A0000001010.jpg/600x600bb.jpg",
+        "release_date": "1997-04-23",
+        "duration_sec": "233.067",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/make-up-your-mind/1496311788",
+        "source_url": "https://music.apple.com/us/album/make-up-your-mind/1496311788?i=1496311836&uo=4",
+        "recording_id": "apple_music:1496311836",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Teen-Rock",
+        "song": "MAKE UP YOUR MIND",
+        "recordingUrl": "https://music.apple.com/us/album/make-up-your-mind/1496311788?i=1496311836&uo=4",
+        "recordingId": "apple_music:1496311836",
+        "provider": "apple_music",
+        "appleTrackId": "1496311836",
+        "releaseTitle": "Hi-NRG '80s Presents Bobby O Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/14/5b/99145bf0-53a9-ee77-eac5-e0d20b39b5f5/mzaf_15971992574701808176.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/make-up-your-mind/1496311788",
+        "evidenceLabel": "Apple Music · Hi-NRG '80s Presents Bobby O Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496311788",
+        "appleArtistId": "989433985",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/make-up-your-mind/1496311788",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Teen-Rock"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:34.287Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/14/5b/99145bf0-53a9-ee77-eac5-e0d20b39b5f5/mzaf_15971992574701808176.plus.aac.p.m4a",
+          "sha256": "d64574e6f30ccd0e6f9b0727092723041a9573a0855ba8eab3d2adb7e8051134",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "313596d38ec5ae3fbd8362104ec74c086454e5128beff1cb1452a7c52e33eba1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.178778404662401,
+          "checkedAt": "2026-12-18T03:17:34.287Z",
+          "recordingId": "apple_music:1496311836",
+          "artist": "Teen-Rock",
+          "song": "MAKE UP YOUR MIND",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/14/5b/99145bf0-53a9-ee77-eac5-e0d20b39b5f5/mzaf_15971992574701808176.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "daeb825364ddcf4c43315c0ba4cc51c4df0e8f6d8381222038ce96f833dd71f4"
+        },
+        "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Tony Caso",
+        "song": "RUN TO ME",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/35/6f/c0356fc8-5e53-ced0-ffe5-3071f1d2b0ae/mzaf_11843173502647270780.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bf/69/02/bf6902e8-62f4-370b-1109-84a5d7e69c36/ANTCD-A0000001010.jpg/600x600bb.jpg",
+        "release_date": "1997-04-23",
+        "duration_sec": "301.033",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/run-to-me/1496311788",
+        "source_url": "https://music.apple.com/us/album/run-to-me/1496311788?i=1496311842&uo=4",
+        "recording_id": "apple_music:1496311842",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Tony Caso",
+        "song": "RUN TO ME",
+        "recordingUrl": "https://music.apple.com/us/album/run-to-me/1496311788?i=1496311842&uo=4",
+        "recordingId": "apple_music:1496311842",
+        "provider": "apple_music",
+        "appleTrackId": "1496311842",
+        "releaseTitle": "Hi-NRG '80s Presents Bobby O Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/35/6f/c0356fc8-5e53-ced0-ffe5-3071f1d2b0ae/mzaf_11843173502647270780.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/run-to-me/1496311788",
+        "evidenceLabel": "Apple Music · Hi-NRG '80s Presents Bobby O Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496311788",
+        "appleArtistId": "989434758",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/run-to-me/1496311788",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tony Caso"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:32.588Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/35/6f/c0356fc8-5e53-ced0-ffe5-3071f1d2b0ae/mzaf_11843173502647270780.plus.aac.p.m4a",
+          "sha256": "c82df59a068f3ec30f7efbbbdedc19156cd28b298dac2f3c6c5f355b7959391a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "313596d38ec5ae3fbd8362104ec74c086454e5128beff1cb1452a7c52e33eba1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171580322999594,
+          "checkedAt": "2026-12-18T03:17:32.588Z",
+          "recordingId": "apple_music:1496311842",
+          "artist": "Tony Caso",
+          "song": "RUN TO ME",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/35/6f/c0356fc8-5e53-ced0-ffe5-3071f1d2b0ae/mzaf_11843173502647270780.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e15812cc63a31861dd732609c887b75901f0de114506bb1d96a85da9c26d1842"
+        },
+        "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Oh! Romeo",
+        "song": "ONE MORE SHOT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/24/bb/b124bb88-3725-2a06-4806-b21888a1cb38/mzaf_16091832308680738947.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bf/69/02/bf6902e8-62f4-370b-1109-84a5d7e69c36/ANTCD-A0000001010.jpg/600x600bb.jpg",
+        "release_date": "1997-04-23",
+        "duration_sec": "302.467",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/one-more-shot/1496311788",
+        "source_url": "https://music.apple.com/us/album/one-more-shot/1496311788?i=1496311843&uo=4",
+        "recording_id": "apple_music:1496311843",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Oh! Romeo",
+        "song": "ONE MORE SHOT",
+        "recordingUrl": "https://music.apple.com/us/album/one-more-shot/1496311788?i=1496311843&uo=4",
+        "recordingId": "apple_music:1496311843",
+        "provider": "apple_music",
+        "appleTrackId": "1496311843",
+        "releaseTitle": "Hi-NRG '80s Presents Bobby O Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/24/bb/b124bb88-3725-2a06-4806-b21888a1cb38/mzaf_16091832308680738947.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/one-more-shot/1496311788",
+        "evidenceLabel": "Apple Music · Hi-NRG '80s Presents Bobby O Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496311788",
+        "appleArtistId": "1606228738",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/one-more-shot/1496311788",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oh! Romeo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:37.495Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/24/bb/b124bb88-3725-2a06-4806-b21888a1cb38/mzaf_16091832308680738947.plus.aac.p.m4a",
+          "sha256": "956b0e0e33a380de3e2ca993b75c614610ec5e5b63ef4e597a8de5594d55beb2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "313596d38ec5ae3fbd8362104ec74c086454e5128beff1cb1452a7c52e33eba1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.107365923332312,
+          "checkedAt": "2026-12-18T03:17:37.495Z",
+          "recordingId": "apple_music:1496311843",
+          "artist": "Oh! Romeo",
+          "song": "ONE MORE SHOT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/24/bb/b124bb88-3725-2a06-4806-b21888a1cb38/mzaf_16091832308680738947.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb70b87426b8326fb2d735efc2713712452fdcd64161920e62f9f78652326d5e"
+        },
+        "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Astaire",
+        "song": "American Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/65/f4/64/65f4643f-4d9a-69ea-1e54-97a68a8fbc8b/mzaf_2811846483551761230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3f/6f/8b/3f6f8bf4-55b6-319e-4834-79147c21a39c/888002639301.jpg/600x600bb.jpg",
+        "release_date": "2009-08-24",
+        "duration_sec": "450.493",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/american-love/662811361",
+        "source_url": "https://music.apple.com/us/album/american-love/662811361?i=662811364&uo=4",
+        "recording_id": "apple_music:662811364",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Astaire",
+        "song": "American Love",
+        "recordingUrl": "https://music.apple.com/us/album/american-love/662811361?i=662811364&uo=4",
+        "recordingId": "apple_music:662811364",
+        "provider": "apple_music",
+        "appleTrackId": "662811364",
+        "releaseTitle": "Definitive Hi-Nrg: 80's Passion Classics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/65/f4/64/65f4643f-4d9a-69ea-1e54-97a68a8fbc8b/mzaf_2811846483551761230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/american-love/662811361",
+        "evidenceLabel": "Apple Music · Definitive Hi-Nrg: 80's Passion Classics",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "662811361",
+        "appleArtistId": "28647763",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/american-love/662811361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astaire"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:30.210Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/65/f4/64/65f4643f-4d9a-69ea-1e54-97a68a8fbc8b/mzaf_2811846483551761230.plus.aac.p.m4a",
+          "sha256": "75a3ff36fccb19bb72abb74f206ee409c44e9199cfeeb5d8974ff6652c802e85",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7c0e1251b2182b4f35f0be39aad39a3668829e433bc5cfd3faed1944380fac5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2031132443340566,
+          "checkedAt": "2026-12-18T03:17:30.210Z",
+          "recordingId": "apple_music:662811364",
+          "artist": "Astaire",
+          "song": "American Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/65/f4/64/65f4643f-4d9a-69ea-1e54-97a68a8fbc8b/mzaf_2811846483551761230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "75c4adeaae6df7ace7ede544ee345dfa5617364ce7ad3c630362d35c2c438a4c"
+        },
+        "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Angie Gold",
+        "song": "Eat You Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b7/f7/f6b7f718-ff52-1818-2356-0ba3cdd7cd7b/mzaf_16491982558273727577.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3f/6f/8b/3f6f8bf4-55b6-319e-4834-79147c21a39c/888002639301.jpg/600x600bb.jpg",
+        "release_date": "2009-08-24",
+        "duration_sec": "401.493",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/eat-you-up/662811361",
+        "source_url": "https://music.apple.com/us/album/eat-you-up/662811361?i=662811516&uo=4",
+        "recording_id": "apple_music:662811516",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Angie Gold",
+        "song": "Eat You Up",
+        "recordingUrl": "https://music.apple.com/us/album/eat-you-up/662811361?i=662811516&uo=4",
+        "recordingId": "apple_music:662811516",
+        "provider": "apple_music",
+        "appleTrackId": "662811516",
+        "releaseTitle": "Definitive Hi-Nrg: 80's Passion Classics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b7/f7/f6b7f718-ff52-1818-2356-0ba3cdd7cd7b/mzaf_16491982558273727577.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/eat-you-up/662811361",
+        "evidenceLabel": "Apple Music · Definitive Hi-Nrg: 80's Passion Classics",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "662811361",
+        "appleArtistId": "126339814",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/eat-you-up/662811361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Angie Gold"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:30.185Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b7/f7/f6b7f718-ff52-1818-2356-0ba3cdd7cd7b/mzaf_16491982558273727577.plus.aac.p.m4a",
+          "sha256": "252eedee8b947aabfbd03a087d10533f5a77f9557168052338419f28a5580b7d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7c0e1251b2182b4f35f0be39aad39a3668829e433bc5cfd3faed1944380fac5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1179077140077234,
+          "checkedAt": "2026-12-18T03:17:30.185Z",
+          "recordingId": "apple_music:662811516",
+          "artist": "Angie Gold",
+          "song": "Eat You Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b7/f7/f6b7f718-ff52-1818-2356-0ba3cdd7cd7b/mzaf_16491982558273727577.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0db82c01b4221f7b8db7a39df94702e1d1c0f1452cd2cf6f754d198ef10a6de0"
+        },
+        "metadataSha256": "ac366bb026b2c4317045c8903c7faf811ef21d55500dfef5de046aa69c9f4342"
       }
     }
   ],

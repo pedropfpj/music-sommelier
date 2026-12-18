@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chicago_house",
-  "checkedAt": "2026-12-17T20:09:00.676Z",
+  "checkedAt": "2026-12-18T03:23:46.605Z",
   "records": [
     {
       "row": {
@@ -528,6 +528,3618 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "c976ba97d54bd1922f7c0cd770006f84f08b9cb36e20817d8db9d2b2dfc769ee"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Hieroglyphic Being",
+        "song": "Sepulchral Offerings",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/00/38/e1003831-99c7-9df3-79d6-0d31cb730688/mzaf_823354959847622302.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/61/b3/dc/61b3dcd5-7571-0c49-732b-bc841ddd89cd/5054429004991.png/600x600bb.jpg",
+        "release_date": "2016-08-05",
+        "duration_sec": "295.869",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/sepulchral-offerings/1126049210?i=1126049620&uo=4",
+        "recording_id": "apple_music:1126049620",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Hieroglyphic Being",
+        "song": "Sepulchral Offerings",
+        "recordingUrl": "https://music.apple.com/us/album/sepulchral-offerings/1126049210?i=1126049620&uo=4",
+        "recordingId": "apple_music:1126049620",
+        "provider": "apple_music",
+        "appleTrackId": "1126049620",
+        "releaseTitle": "The Disco's of Imhotep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/00/38/e1003831-99c7-9df3-79d6-0d31cb730688/mzaf_823354959847622302.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Sepulchral Offerings",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1126049210",
+        "appleArtistId": "73111707",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sepulchral-offerings/1126049210",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hieroglyphic Being"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:35.350Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/00/38/e1003831-99c7-9df3-79d6-0d31cb730688/mzaf_823354959847622302.plus.aac.p.m4a",
+          "sha256": "968a21d8bd1a9b6bbbd1eefa90baf777e935fee2824d41cfce39f84fc35789a9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c46760ea49a8a2ca806eb6b8901ad849597969e1da5a3b7200b6740842b904e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147911773330946,
+          "checkedAt": "2026-12-18T03:23:35.350Z",
+          "recordingId": "apple_music:1126049620",
+          "artist": "Hieroglyphic Being",
+          "song": "Sepulchral Offerings",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/00/38/e1003831-99c7-9df3-79d6-0d31cb730688/mzaf_823354959847622302.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ccd1d6be5dd0cbbd34d958ab34115b7dd2e0777fac4c2a7b35c60f21db2d8ef9"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 58,
+          "url": "https://music.apple.com/us/song/sepulchral-offerings/1126049620",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Johnny Fiasco",
+        "song": "Elementary 101",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b7/33/83b733c0-1177-2029-6d31-2e026947a080/mzaf_17873342243732689073.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/30/80/9c/30809c77-a447-d9c4-b006-9b9ea78d8206/kfd002.jpg/600x600bb.jpg",
+        "release_date": "2008-05-16",
+        "duration_sec": "427.562",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/elementary-101/1201394398?i=1201394490&uo=4",
+        "recording_id": "apple_music:1201394490",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Johnny Fiasco",
+        "song": "Elementary 101",
+        "recordingUrl": "https://music.apple.com/us/album/elementary-101/1201394398?i=1201394490&uo=4",
+        "recordingId": "apple_music:1201394490",
+        "provider": "apple_music",
+        "appleTrackId": "1201394490",
+        "releaseTitle": "Elementary 101 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b7/33/83b733c0-1177-2029-6d31-2e026947a080/mzaf_17873342243732689073.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Elementary 101",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1201394398",
+        "appleArtistId": "2826716",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/elementary-101/1201394398",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Johnny Fiasco"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:32.060Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b7/33/83b733c0-1177-2029-6d31-2e026947a080/mzaf_17873342243732689073.plus.aac.p.m4a",
+          "sha256": "0d010fe2552b42d23f8098ec3b3c6f372cde682680f1f718733c85d378b1b3b9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "25753357f1dde0dfb3d6ff3f768c8f7cdecc12720aeb0bec5fb442eaa7ff4032",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1924747013290387,
+          "checkedAt": "2026-12-18T03:23:32.060Z",
+          "recordingId": "apple_music:1201394490",
+          "artist": "Johnny Fiasco",
+          "song": "Elementary 101",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b7/33/83b733c0-1177-2029-6d31-2e026947a080/mzaf_17873342243732689073.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cc6e0cde90bd550b2521a38f25c6d80ac2177ae2768bbe4d2daa04e8f3f31b7"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/elementary-101/1201394490",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Sterling Void",
+        "song": "I Don't Wanna Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/b4/81/19b481b4-2d09-3cd2-1c03-4cc5a6126a42/mzaf_6504328565532176928.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e8/77/1d/e8771d4a-0940-9605-0046-486122ffd647/cover.jpg/600x600bb.jpg",
+        "release_date": "1991-02-15",
+        "duration_sec": "320.758",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/i-dont-wanna-go/1268495180?i=1268495181&uo=4",
+        "recording_id": "apple_music:1268495181",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Sterling Void",
+        "song": "I Don't Wanna Go",
+        "recordingUrl": "https://music.apple.com/us/album/i-dont-wanna-go/1268495180?i=1268495181&uo=4",
+        "recordingId": "apple_music:1268495181",
+        "provider": "apple_music",
+        "appleTrackId": "1268495181",
+        "releaseTitle": "I Don't Wanna Go - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/b4/81/19b481b4-2d09-3cd2-1c03-4cc5a6126a42/mzaf_6504328565532176928.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · I Don't Wanna Go",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1268495180",
+        "appleArtistId": "131641111",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/i-dont-wanna-go/1268495180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sterling Void"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:30.134Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/b4/81/19b481b4-2d09-3cd2-1c03-4cc5a6126a42/mzaf_6504328565532176928.plus.aac.p.m4a",
+          "sha256": "308d72f739a2448107fa06e494a901abc17189f1f37c9346fec4393f419ba3f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3134fc3a86b29ba696f3144cc0d9427f57154c5db6378f85d08fa0c0c659e4f8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142710875334362,
+          "checkedAt": "2026-12-18T03:23:30.134Z",
+          "recordingId": "apple_music:1268495181",
+          "artist": "Sterling Void",
+          "song": "I Don't Wanna Go",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/b4/81/19b481b4-2d09-3cd2-1c03-4cc5a6126a42/mzaf_6504328565532176928.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0d2e49dff95a9fbcfaaaaa73e55cceb87e3f72b93596bea7280238a99e0dbac"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 24,
+          "url": "https://music.apple.com/us/song/i-dont-wanna-go/1268495181",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Glenn Underground",
+        "song": "C.V.O. Trance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c2/e5/07/c2e5076f-f787-4a5a-910b-7164912f2f8c/mzaf_8340355680647893308.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1e/18/93/1e1893e5-0fe0-b3a9-fa6e-5e3bf2eaf165/cover.jpg/600x600bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "483.558",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/c-v-o-trance/1313138139?i=1313138140&uo=4",
+        "recording_id": "apple_music:1313138140",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Glenn Underground",
+        "song": "C.V.O. Trance",
+        "recordingUrl": "https://music.apple.com/us/album/c-v-o-trance/1313138139?i=1313138140&uo=4",
+        "recordingId": "apple_music:1313138140",
+        "provider": "apple_music",
+        "appleTrackId": "1313138140",
+        "releaseTitle": "C.V.O. Trance - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c2/e5/07/c2e5076f-f787-4a5a-910b-7164912f2f8c/mzaf_8340355680647893308.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · C.V.O. Trance",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1313138139",
+        "appleArtistId": "2866151",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/c-v-o-trance/1313138139",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glenn Underground"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:29.030Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c2/e5/07/c2e5076f-f787-4a5a-910b-7164912f2f8c/mzaf_8340355680647893308.plus.aac.p.m4a",
+          "sha256": "2831cce7ea3c7d49f167a73a71c1e33c38f1f7aa69f561c31f408b573ddcd545",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "56b841c87b329339a799044d4d18eae26ef4f0e5c8708a16b0ae435f39131e4d",
+          "width": 597,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148285159992422,
+          "checkedAt": "2026-12-18T03:23:29.030Z",
+          "recordingId": "apple_music:1313138140",
+          "artist": "Glenn Underground",
+          "song": "C.V.O. Trance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c2/e5/07/c2e5076f-f787-4a5a-910b-7164912f2f8c/mzaf_8340355680647893308.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c60ee6d40b78bd1fdb865b732bb8209f628e607d67dc661dda7b23cf88919a1"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/c-v-o-trance/1313138140",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Virgo",
+        "song": "In a Vision",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/d8/92/fad8927f-18c8-9395-b5cc-388670c71f6c/mzaf_17572818371400393150.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6c/56/30/6c56305e-e31a-486c-3bf3-1fe8b7a001a0/889845526629.jpg/600x600bb.jpg",
+        "release_date": "1989-06-01",
+        "duration_sec": "287.667",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/in-a-vision/1421489180?i=1421489185&uo=4",
+        "recording_id": "apple_music:1421489185",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Virgo",
+        "song": "In a Vision",
+        "recordingUrl": "https://music.apple.com/us/album/in-a-vision/1421489180?i=1421489185&uo=4",
+        "recordingId": "apple_music:1421489185",
+        "provider": "apple_music",
+        "appleTrackId": "1421489185",
+        "releaseTitle": "Virgo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/d8/92/fad8927f-18c8-9395-b5cc-388670c71f6c/mzaf_17572818371400393150.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · In a Vision",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1421489180",
+        "appleArtistId": "361072606",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/in-a-vision/1421489180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Virgo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:28.455Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/d8/92/fad8927f-18c8-9395-b5cc-388670c71f6c/mzaf_17572818371400393150.plus.aac.p.m4a",
+          "sha256": "e2c35897d2f2b5fce101a9285fc62f2c75c1758d6136c0f2e468312874270525",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4b30e9f7a5215fdc649d30cfe48f09c56bb51635e6fed81f880acf1a10d008d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.162046723666792,
+          "checkedAt": "2026-12-18T03:23:28.455Z",
+          "recordingId": "apple_music:1421489185",
+          "artist": "Virgo",
+          "song": "In a Vision",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/d8/92/fad8927f-18c8-9395-b5cc-388670c71f6c/mzaf_17572818371400393150.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee05e3d24ff8d103461e165aa0e4718fa82ca0cf46b3e50ef9e461037b69cae6"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 23,
+          "url": "https://music.apple.com/us/song/in-a-vision/1421489185",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Joe Smooth",
+        "song": "I'll Be There",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/b7/21/e8b721b2-a69c-999f-f23c-348eee3f4e7b/mzaf_11506248284818175793.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/68/c7/1e68c7cd-a293-a8cb-3e97-a3eb41838d79/8718522234446.png/600x600bb.jpg",
+        "release_date": "1988-11-12",
+        "duration_sec": "330.653",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/ill-be-there/1451147212?i=1451147338&uo=4",
+        "recording_id": "apple_music:1451147338",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Joe Smooth",
+        "song": "I'll Be There",
+        "recordingUrl": "https://music.apple.com/us/album/ill-be-there/1451147212?i=1451147338&uo=4",
+        "recordingId": "apple_music:1451147338",
+        "provider": "apple_music",
+        "appleTrackId": "1451147338",
+        "releaseTitle": "Promised Land",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/b7/21/e8b721b2-a69c-999f-f23c-348eee3f4e7b/mzaf_11506248284818175793.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · I'll Be There",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451147212",
+        "appleArtistId": "156864656",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/ill-be-there/1451147212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joe Smooth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:26.310Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/b7/21/e8b721b2-a69c-999f-f23c-348eee3f4e7b/mzaf_11506248284818175793.plus.aac.p.m4a",
+          "sha256": "2b74153d4a54d1e7eada3e91097a11e149edcfb2046db18523a5760c39ab8a80",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014694,
+            "pcmBytes": 5298688
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c196b2015fba5dd3dcd4feaccc43165a558d9a4857727a5914a18baa5ab733e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1564443576766155,
+          "checkedAt": "2026-12-18T03:23:26.310Z",
+          "recordingId": "apple_music:1451147338",
+          "artist": "Joe Smooth",
+          "song": "I'll Be There",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/b7/21/e8b721b2-a69c-999f-f23c-348eee3f4e7b/mzaf_11506248284818175793.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "453e1559dbc7c604872d9ce182659df123dc9ae14f6d93cf55d143206e2e392d"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/ill-be-there/1451147338",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Loftis III",
+        "song": "Don't Want to Be Right",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/5f/4a/025f4ad3-fb56-cd88-bdc1-834f31f2f618/mzaf_9476520862972731007.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/f9/28/c2f92827-dace-918c-c9c4-504ba9222b3e/8718522239557.png/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "344.059",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/dont-want-to-be-right/1453198906?i=1453198907&uo=4",
+        "recording_id": "apple_music:1453198907",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Loftis III",
+        "song": "Don't Want to Be Right",
+        "recordingUrl": "https://music.apple.com/us/album/dont-want-to-be-right/1453198906?i=1453198907&uo=4",
+        "recordingId": "apple_music:1453198907",
+        "provider": "apple_music",
+        "appleTrackId": "1453198907",
+        "releaseTitle": "Don't Want to Be Right - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/5f/4a/025f4ad3-fb56-cd88-bdc1-834f31f2f618/mzaf_9476520862972731007.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Don't Want to Be Right",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1453198906",
+        "appleArtistId": "259697806",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/dont-want-to-be-right/1453198906",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Loftis III"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:27.483Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/5f/4a/025f4ad3-fb56-cd88-bdc1-834f31f2f618/mzaf_9476520862972731007.plus.aac.p.m4a",
+          "sha256": "bfad95b19cd3c84cbb4c7a5e6dc1b604d1df99cc28bf98de283d5133eb176923",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d7699600cff842d41496661ca0d254f120bd5673046bc947b47fc67b3921121",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1334857603311463,
+          "checkedAt": "2026-12-18T03:23:27.483Z",
+          "recordingId": "apple_music:1453198907",
+          "artist": "Loftis III",
+          "song": "Don't Want to Be Right",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/5f/4a/025f4ad3-fb56-cd88-bdc1-834f31f2f618/mzaf_9476520862972731007.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "952b7a79131947f36ab0484957a751335e09ff5c809419a64875ceb2b0550780"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 22,
+          "url": "https://music.apple.com/us/song/dont-want-to-be-right/1453198907",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Ramos",
+        "song": "Jacking National Anthem",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1a/23/d7/1a23d7e2-8a32-1c08-79ce-47f3a42159dc/mzaf_13444859751188360559.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/d8/a9/c4d8a9c3-d428-25a1-2094-8b90b1257f42/196626150837.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "242.547",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/jacking-national-anthem/1601915034?i=1601915041&uo=4",
+        "recording_id": "apple_music:1601915041",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Ramos",
+        "song": "Jacking National Anthem",
+        "recordingUrl": "https://music.apple.com/us/album/jacking-national-anthem/1601915034?i=1601915041&uo=4",
+        "recordingId": "apple_music:1601915041",
+        "provider": "apple_music",
+        "appleTrackId": "1601915041",
+        "releaseTitle": "Jacking National Anthem - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1a/23/d7/1a23d7e2-8a32-1c08-79ce-47f3a42159dc/mzaf_13444859751188360559.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Jacking National Anthem",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915034",
+        "appleArtistId": "110840258",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/jacking-national-anthem/1601915034",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ramos"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:36.997Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1a/23/d7/1a23d7e2-8a32-1c08-79ce-47f3a42159dc/mzaf_13444859751188360559.plus.aac.p.m4a",
+          "sha256": "28e8493cd1f9e6704bb167829ac8ceffe9e3f96c89bd4c8687d6a3a84c2c8a7c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "feccf913d651c35cccbe6c4be66223f0af4eb467d45562fc1fc66aaefb5bd205",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163005530005723,
+          "checkedAt": "2026-12-18T03:23:36.997Z",
+          "recordingId": "apple_music:1601915041",
+          "artist": "Ramos",
+          "song": "Jacking National Anthem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1a/23/d7/1a23d7e2-8a32-1c08-79ce-47f3a42159dc/mzaf_13444859751188360559.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e80df8ecad0cbbe9706df000fec95d7cd1f0397047b9d2ce408455646d29ec8d"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 69,
+          "url": "https://music.apple.com/us/song/jacking-national-anthem/1601915041",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Ron Hardy",
+        "song": "Sensation (Long Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/b9/17/30b9176f-409b-7dd1-2603-1b7a9edb268d/mzaf_13350190772676151160.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/e0/f5/45e0f5db-609e-25ca-afaf-cd3254ee13ff/196626111289.jpg/600x600bb.jpg",
+        "release_date": "1986-01-01",
+        "duration_sec": "398.36",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/sensation-long-version/1601915218?i=1601915222&uo=4",
+        "recording_id": "apple_music:1601915222",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Ron Hardy",
+        "song": "Sensation (Long Version)",
+        "recordingUrl": "https://music.apple.com/us/album/sensation-long-version/1601915218?i=1601915222&uo=4",
+        "recordingId": "apple_music:1601915222",
+        "provider": "apple_music",
+        "appleTrackId": "1601915222",
+        "releaseTitle": "Sensation - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/b9/17/30b9176f-409b-7dd1-2603-1b7a9edb268d/mzaf_13350190772676151160.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Sensation (Long Version)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915218",
+        "appleArtistId": "56377913",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sensation-long-version/1601915218",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ron Hardy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:27.022Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/b9/17/30b9176f-409b-7dd1-2603-1b7a9edb268d/mzaf_13350190772676151160.plus.aac.p.m4a",
+          "sha256": "a284ce373d5bc6ab0e17b78ded7a4cf1de6899c9aad63c465f5141e67bc0908a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ba6b739b0b512f5eebc2f955b0df72b1dfc66a9dcad7adf265af3033ee8653d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1878637703246393,
+          "checkedAt": "2026-12-18T03:23:27.022Z",
+          "recordingId": "apple_music:1601915222",
+          "artist": "Ron Hardy",
+          "song": "Sensation (Long Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/b9/17/30b9176f-409b-7dd1-2603-1b7a9edb268d/mzaf_13350190772676151160.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cf2b88c2d07b38169269c07f79a7738f2a2390bf0761485393fc286d9f21d8d"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/sensation-long-version/1601915222",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "The Housemaster Boyz & The Rude Boy of House",
+        "song": "House Nation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/1c/39/4b1c3952-db3f-66e9-e0b1-0335e4a38a2a/mzaf_5693478517117630996.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/6e/28/be6e2888-8e84-e62b-d7d5-320bd24dd8ed/196626205056.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "492.187",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/house-nation/1601915320?i=1601915324&uo=4",
+        "recording_id": "apple_music:1601915324",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "The Housemaster Boyz & The Rude Boy of House",
+        "song": "House Nation",
+        "recordingUrl": "https://music.apple.com/us/album/house-nation/1601915320?i=1601915324&uo=4",
+        "recordingId": "apple_music:1601915324",
+        "provider": "apple_music",
+        "appleTrackId": "1601915324",
+        "releaseTitle": "House Nation - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/1c/39/4b1c3952-db3f-66e9-e0b1-0335e4a38a2a/mzaf_5693478517117630996.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · House Nation",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915320",
+        "appleArtistId": "272716098",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/house-nation/1601915320",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Housemaster Boyz & The Rude Boy of House"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:43.041Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/1c/39/4b1c3952-db3f-66e9-e0b1-0335e4a38a2a/mzaf_5693478517117630996.plus.aac.p.m4a",
+          "sha256": "f3541f19eb348cc87d2dea289fedadf129122fd1fe9da4fb56970c19cfdb371b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "92ec352a35c8b61baef07a40c10f6a5c66c5523b25043e53ebc617c64b5e9fc6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146237016656968,
+          "checkedAt": "2026-12-18T03:23:43.041Z",
+          "recordingId": "apple_music:1601915324",
+          "artist": "The Housemaster Boyz & The Rude Boy of House",
+          "song": "House Nation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/1c/39/4b1c3952-db3f-66e9-e0b1-0335e4a38a2a/mzaf_5693478517117630996.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e240fa4b22c5847591eb39335b0b6048ae17c6886f5da472d026afe3dee9888"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/house-nation/1601915324",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Sleezy D.",
+        "song": "I've Lost Control",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/18/64/291864d6-6519-935d-f858-cac0c80243cb/mzaf_16465812847026692460.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e7/0d/07/e70d0762-dee5-78a6-5c2d-6a5b2fbaaa5e/196626199706.jpg/600x600bb.jpg",
+        "release_date": "1986-01-01",
+        "duration_sec": "585.28",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/ive-lost-control/1601915395?i=1601915402&uo=4",
+        "recording_id": "apple_music:1601915402",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Sleezy D.",
+        "song": "I've Lost Control",
+        "recordingUrl": "https://music.apple.com/us/album/ive-lost-control/1601915395?i=1601915402&uo=4",
+        "recordingId": "apple_music:1601915402",
+        "provider": "apple_music",
+        "appleTrackId": "1601915402",
+        "releaseTitle": "I've Lost Control - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/18/64/291864d6-6519-935d-f858-cac0c80243cb/mzaf_16465812847026692460.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · I've Lost Control",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915395",
+        "appleArtistId": "322242447",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ive-lost-control/1601915395",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sleezy D."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:41.032Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/18/64/291864d6-6519-935d-f858-cac0c80243cb/mzaf_16465812847026692460.plus.aac.p.m4a",
+          "sha256": "70bd577af4490f3add3381f4b4b9f5fe4bfe9ebd1206a2f5e9fe7dc09c0e6527",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "070a886c0dcdccf4ef02fefb22ecb8917a6522258cc9e63267f105f196f0663c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185746837993164,
+          "checkedAt": "2026-12-18T03:23:41.032Z",
+          "recordingId": "apple_music:1601915402",
+          "artist": "Sleezy D.",
+          "song": "I've Lost Control",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/18/64/291864d6-6519-935d-f858-cac0c80243cb/mzaf_16465812847026692460.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f9e281efc255b72d4a14a13de1795bf5a9637e330711cbc2ac048f9a6c478ea"
+        },
+        "metadataSha256": "14c7208e9beeb7d0cd9a048a50ba5ae7e8b639759f94b31f35a9ffb4b12a9cce",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 86,
+          "url": "https://music.apple.com/us/song/ive-lost-control/1601915402",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "The Nightwriters",
+        "song": "Let the Music Use You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/99/e6/2199e68e-837a-8f77-9704-c755a1e71c0e/mzaf_8118873642207084942.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/b9/db/1fb9db01-804f-6f37-7e66-ce50016e9473/196626085405.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "477.333",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/let-the-music-use-you/1601915653?i=1601915656&uo=4",
+        "recording_id": "apple_music:1601915656",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "The Nightwriters",
+        "song": "Let the Music Use You",
+        "recordingUrl": "https://music.apple.com/us/album/let-the-music-use-you/1601915653?i=1601915656&uo=4",
+        "recordingId": "apple_music:1601915656",
+        "provider": "apple_music",
+        "appleTrackId": "1601915656",
+        "releaseTitle": "Frankie Knuckles Presents: His Greatest Hits from Trax Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/99/e6/2199e68e-837a-8f77-9704-c755a1e71c0e/mzaf_8118873642207084942.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Let the Music Use You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915653",
+        "appleArtistId": "56379427",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/let-the-music-use-you/1601915653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Nightwriters"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:33.349Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/99/e6/2199e68e-837a-8f77-9704-c755a1e71c0e/mzaf_8118873642207084942.plus.aac.p.m4a",
+          "sha256": "2eb7797e6ec18ae62405c5b84a709948e029247a8e500455e4d54e9a8d62ebdf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aadf8996273a34154a07dd4c2c502e5489e276e625fbe03bae42b23b3677e914",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.103582139332117,
+          "checkedAt": "2026-12-18T03:23:33.349Z",
+          "recordingId": "apple_music:1601915656",
+          "artist": "The Nightwriters",
+          "song": "Let the Music Use You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/99/e6/2199e68e-837a-8f77-9704-c755a1e71c0e/mzaf_8118873642207084942.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7da921c33806c258affc2bb7ce0b85c46620bd5d977cfced1f1bc23cf6a74a5"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 55,
+          "url": "https://music.apple.com/us/song/let-the-music-use-you/1601915656",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Jamie Principle",
+        "song": "Waiting On My Angel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4d/f1/874df116-5e28-8cb2-67bc-97cdbf91163c/mzaf_16302148601269763174.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/b9/db/1fb9db01-804f-6f37-7e66-ce50016e9473/196626085405.jpg/600x600bb.jpg",
+        "release_date": "1985-01-01",
+        "duration_sec": "243.173",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/waiting-on-my-angel/1601915653?i=1601915658&uo=4",
+        "recording_id": "apple_music:1601915658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Jamie Principle",
+        "song": "Waiting On My Angel",
+        "recordingUrl": "https://music.apple.com/us/album/waiting-on-my-angel/1601915653?i=1601915658&uo=4",
+        "recordingId": "apple_music:1601915658",
+        "provider": "apple_music",
+        "appleTrackId": "1601915658",
+        "releaseTitle": "Frankie Knuckles Presents: His Greatest Hits from Trax Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4d/f1/874df116-5e28-8cb2-67bc-97cdbf91163c/mzaf_16302148601269763174.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Waiting On My Angel",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915653",
+        "appleArtistId": "79351173",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/waiting-on-my-angel/1601915653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jamie Principle"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:33.204Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4d/f1/874df116-5e28-8cb2-67bc-97cdbf91163c/mzaf_16302148601269763174.plus.aac.p.m4a",
+          "sha256": "52b50c7dd99cd5ff21bdb3f43623aabe1409f9f4e73191f86bc6b38cff3029ba",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aadf8996273a34154a07dd4c2c502e5489e276e625fbe03bae42b23b3677e914",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1400582406694384,
+          "checkedAt": "2026-12-18T03:23:33.204Z",
+          "recordingId": "apple_music:1601915658",
+          "artist": "Jamie Principle",
+          "song": "Waiting On My Angel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/4d/f1/874df116-5e28-8cb2-67bc-97cdbf91163c/mzaf_16302148601269763174.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d5a6cf9b9ca214c94c7c036662d5b17800f7a5695e5a3e2fcf4226223e8260cc"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/waiting-on-my-angel/1601915658",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Kevin Irving",
+        "song": "Children of the Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/6c/d2/9f6cd293-d4b9-efac-281e-d5916465b2fa/mzaf_15858081764827528035.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/b9/db/1fb9db01-804f-6f37-7e66-ce50016e9473/196626085405.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "235.52",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/children-of-the-night/1601915653?i=1601915660&uo=4",
+        "recording_id": "apple_music:1601915660",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Kevin Irving",
+        "song": "Children of the Night",
+        "recordingUrl": "https://music.apple.com/us/album/children-of-the-night/1601915653?i=1601915660&uo=4",
+        "recordingId": "apple_music:1601915660",
+        "provider": "apple_music",
+        "appleTrackId": "1601915660",
+        "releaseTitle": "Frankie Knuckles Presents: His Greatest Hits from Trax Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/6c/d2/9f6cd293-d4b9-efac-281e-d5916465b2fa/mzaf_15858081764827528035.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Children of the Night",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601915653",
+        "appleArtistId": "56378464",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/children-of-the-night/1601915653",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kevin Irving"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:35.268Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/6c/d2/9f6cd293-d4b9-efac-281e-d5916465b2fa/mzaf_15858081764827528035.plus.aac.p.m4a",
+          "sha256": "3432d67a7209ecd230249376736c3a5574185063dbd71b8d80358f555c101f58",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aadf8996273a34154a07dd4c2c502e5489e276e625fbe03bae42b23b3677e914",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1504523673317992,
+          "checkedAt": "2026-12-18T03:23:35.268Z",
+          "recordingId": "apple_music:1601915660",
+          "artist": "Kevin Irving",
+          "song": "Children of the Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/6c/d2/9f6cd293-d4b9-efac-281e-d5916465b2fa/mzaf_15858081764827528035.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "681a18e04e066a86f0b964204ed272c211bc4486611992a41dc5792270854674"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 62,
+          "url": "https://music.apple.com/us/song/children-of-the-night/1601915660",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Love Can't Turn Around",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/a4/d3/11a4d3e4-b9f6-5c5e-2514-40614260e5a2/mzaf_13225951787129657420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/ac/8a/8bac8a52-7e0e-5884-8cf3-e350d5246d67/196626184863.jpg/600x600bb.jpg",
+        "release_date": "2005-03-08",
+        "duration_sec": "251.027",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "source_url": "https://music.apple.com/us/album/love-cant-turn-around/1601916237?i=1601916241&uo=4",
+        "recording_id": "apple_music:1601916241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Love Can't Turn Around",
+        "recordingUrl": "https://music.apple.com/us/album/love-cant-turn-around/1601916237?i=1601916241&uo=4",
+        "recordingId": "apple_music:1601916241",
+        "provider": "apple_music",
+        "appleTrackId": "1601916241",
+        "releaseTitle": "Farley \"Jackmaster\" Funk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/a4/d3/11a4d3e4-b9f6-5c5e-2514-40614260e5a2/mzaf_13225951787129657420.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "evidenceLabel": "Farley \"Jackmaster\" Funk",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601916237",
+        "appleArtistId": "56377814",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/love-cant-turn-around/1601916237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farley \"Jackmaster\" Funk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:11.141Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/a4/d3/11a4d3e4-b9f6-5c5e-2514-40614260e5a2/mzaf_13225951787129657420.plus.aac.p.m4a",
+          "sha256": "aba329236ed469687cf2abfe8ac86a77a3bea91726b933e2ed7d41987b34c3d6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "095c629499f6297831f52ba338c3b9933e743e362f866cbf55fc11264860b4e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1399096946731864,
+          "checkedAt": "2026-12-18T03:20:11.141Z",
+          "recordingId": "apple_music:1601916241",
+          "artist": "Farley \"Jackmaster\" Funk",
+          "song": "Love Can't Turn Around",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/a4/d3/11a4d3e4-b9f6-5c5e-2514-40614260e5a2/mzaf_13225951787129657420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8cf28ce1811d8180d075b2c0e2c6732f5997a88f564dbd104a7ddd261f44d972"
+        },
+        "metadataSha256": "808bafafb4599b2c1a4d56fc66a7b02c889642bac78f35b142d1bb42df3f46ee",
+        "anchorRecordingId": "apple_music:1601916464",
+        "anchorArtistName": "Farley \"Jackmaster\" Funk",
+        "anchorTrackName": "Give Yourself to Me"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Farley Knows House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/bf/d7/4cbfd715-d8bb-3a7a-2254-c4daa74072c3/mzaf_1515805541581070277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/ac/8a/8bac8a52-7e0e-5884-8cf3-e350d5246d67/196626184863.jpg/600x600bb.jpg",
+        "release_date": "2005-01-01",
+        "duration_sec": "268.04",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "source_url": "https://music.apple.com/us/album/farley-knows-house/1601916237?i=1601916467&uo=4",
+        "recording_id": "apple_music:1601916467",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Farley \"Jackmaster\" Funk",
+        "song": "Farley Knows House",
+        "recordingUrl": "https://music.apple.com/us/album/farley-knows-house/1601916237?i=1601916467&uo=4",
+        "recordingId": "apple_music:1601916467",
+        "provider": "apple_music",
+        "appleTrackId": "1601916467",
+        "releaseTitle": "Farley \"Jackmaster\" Funk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/bf/d7/4cbfd715-d8bb-3a7a-2254-c4daa74072c3/mzaf_1515805541581070277.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/give-yourself-to-me/1601916237?i=1601916464&uo=4",
+        "evidenceLabel": "Farley \"Jackmaster\" Funk",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601916237",
+        "appleArtistId": "56377814",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/farley-knows-house/1601916237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farley \"Jackmaster\" Funk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:11.310Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/bf/d7/4cbfd715-d8bb-3a7a-2254-c4daa74072c3/mzaf_1515805541581070277.plus.aac.p.m4a",
+          "sha256": "6f51a7f79b3a4246614b38c7a0d8e3f5727e09ee8a1db64bfe08b0424b37cf8e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "095c629499f6297831f52ba338c3b9933e743e362f866cbf55fc11264860b4e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1372214996638506,
+          "checkedAt": "2026-12-18T03:20:11.310Z",
+          "recordingId": "apple_music:1601916467",
+          "artist": "Farley \"Jackmaster\" Funk",
+          "song": "Farley Knows House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/bf/d7/4cbfd715-d8bb-3a7a-2254-c4daa74072c3/mzaf_1515805541581070277.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4b445df04c9256e12a6d8932eba4e14b7a2c8493cd75a46d5bcbd4b3dea5152"
+        },
+        "metadataSha256": "808bafafb4599b2c1a4d56fc66a7b02c889642bac78f35b142d1bb42df3f46ee",
+        "anchorRecordingId": "apple_music:1601916464",
+        "anchorArtistName": "Farley \"Jackmaster\" Funk",
+        "anchorTrackName": "Give Yourself to Me"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "DJ Pierre",
+        "song": "Box Energy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/70/e4/bb70e4ec-a5e8-6348-f01c-438a7e5de899/mzaf_6885484602662816623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/34/e2/7a34e2c7-748c-0dc1-9026-c84202e29eab/196626128379.jpg/600x600bb.jpg",
+        "release_date": "2005-01-01",
+        "duration_sec": "370.28",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/box-energy/1601919409?i=1601920055&uo=4",
+        "recording_id": "apple_music:1601920055",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "DJ Pierre",
+        "song": "Box Energy",
+        "recordingUrl": "https://music.apple.com/us/album/box-energy/1601919409?i=1601920055&uo=4",
+        "recordingId": "apple_music:1601920055",
+        "provider": "apple_music",
+        "appleTrackId": "1601920055",
+        "releaseTitle": "Phuture and Other Classics from DJ Pierre",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/70/e4/bb70e4ec-a5e8-6348-f01c-438a7e5de899/mzaf_6885484602662816623.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Box Energy",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1601919409",
+        "appleArtistId": "42286807",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/box-energy/1601919409",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Pierre"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:33.810Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/70/e4/bb70e4ec-a5e8-6348-f01c-438a7e5de899/mzaf_6885484602662816623.plus.aac.p.m4a",
+          "sha256": "992bce07368aab161e8d0f3e184b9f2a2627aece62bfd6247a468482935fcd0a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5a1a5eaca76510920d45e38cc6990c6c515f71240a7e2b1e2491425dfe9c6bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144584921672474,
+          "checkedAt": "2026-12-18T03:23:33.810Z",
+          "recordingId": "apple_music:1601920055",
+          "artist": "DJ Pierre",
+          "song": "Box Energy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/70/e4/bb70e4ec-a5e8-6348-f01c-438a7e5de899/mzaf_6885484602662816623.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7897e82c24ad7101e3ac3ee54286eab03590aa934320e9127d06abe1d0e1dfa2"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/box-energy/1601920055",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Gene Farris",
+        "song": "Welcome to Chicago",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/df/f6/dedff683-a0a7-d3cc-a58f-305b32be17d7/mzaf_3611290211885821190.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/8f/7b/428f7b9b-9dcc-6647-888a-12505facd7c9/826194013691.png/600x600bb.jpg",
+        "release_date": "1999-12-07",
+        "duration_sec": "377.267",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/welcome-to-chicago/1783951080?i=1783951084&uo=4",
+        "recording_id": "apple_music:1783951084",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Gene Farris",
+        "song": "Welcome to Chicago",
+        "recordingUrl": "https://music.apple.com/us/album/welcome-to-chicago/1783951080?i=1783951084&uo=4",
+        "recordingId": "apple_music:1783951084",
+        "provider": "apple_music",
+        "appleTrackId": "1783951084",
+        "releaseTitle": "Welcome to Chicago Ep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/df/f6/dedff683-a0a7-d3cc-a58f-305b32be17d7/mzaf_3611290211885821190.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Welcome to Chicago",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783951080",
+        "appleArtistId": "7032126",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/welcome-to-chicago/1783951080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gene Farris"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:37.677Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/df/f6/dedff683-a0a7-d3cc-a58f-305b32be17d7/mzaf_3611290211885821190.plus.aac.p.m4a",
+          "sha256": "bc9f731a8ceb144bc3275fa4d673ee2233547287b2531b3d712b365fd7de1797",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0ede74e4e983016440f874fe5daeb1d0a41da7d5cb2431029447a7e19560ad39",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.16935280099867,
+          "checkedAt": "2026-12-18T03:23:37.677Z",
+          "recordingId": "apple_music:1783951084",
+          "artist": "Gene Farris",
+          "song": "Welcome to Chicago",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/df/f6/dedff683-a0a7-d3cc-a58f-305b32be17d7/mzaf_3611290211885821190.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "50e5a33c34ce2198a006f720c6dc55692ef708a848dc45239201c0cbeb32df8b"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 80,
+          "url": "https://music.apple.com/us/song/welcome-to-chicago/1783951084",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Clovis Chilwell",
+        "song": "Silent Yearning",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/90/7d/74907d46-2237-16c5-44a2-c9dedfe9dd06/mzaf_14053652626549783554.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/72/7c/5c727c6a-c589-a0ee-e600-6d70096f530b/3617392052523.jpg/600x600bb.jpg",
+        "release_date": "2025-04-11",
+        "duration_sec": "291.429",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dont-let-the-night-end/1832159237?i=1832159238&uo=4",
+        "source_url": "https://music.apple.com/us/album/silent-yearning/1832159237?i=1832159239&uo=4",
+        "recording_id": "apple_music:1832159239",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Clovis Chilwell",
+        "song": "Silent Yearning",
+        "recordingUrl": "https://music.apple.com/us/album/silent-yearning/1832159237?i=1832159239&uo=4",
+        "recordingId": "apple_music:1832159239",
+        "provider": "apple_music",
+        "appleTrackId": "1832159239",
+        "releaseTitle": "Helium - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/90/7d/74907d46-2237-16c5-44a2-c9dedfe9dd06/mzaf_14053652626549783554.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dont-let-the-night-end/1832159237?i=1832159238&uo=4",
+        "evidenceLabel": "Helium - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1832159237",
+        "appleArtistId": "1802613930",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/silent-yearning/1832159237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clovis Chilwell"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:46.575Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/90/7d/74907d46-2237-16c5-44a2-c9dedfe9dd06/mzaf_14053652626549783554.plus.aac.p.m4a",
+          "sha256": "29f75de984928d6fcf21d53487462e797f8d4f23ab1b0876037a7708934b5e56",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008526,
+            "pcmBytes": 5297600
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8593f318c30f5e287a7eda608e47dcd52be4a9d4d00dc65cd2a9da038a57b671",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1531739243378,
+          "checkedAt": "2026-12-18T03:23:46.575Z",
+          "recordingId": "apple_music:1832159239",
+          "artist": "Clovis Chilwell",
+          "song": "Silent Yearning",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/90/7d/74907d46-2237-16c5-44a2-c9dedfe9dd06/mzaf_14053652626549783554.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "559f9b43d6eb80a0f7fe826724ad599feb07183c5e4c1d8a35759559f8f91046"
+        },
+        "metadataSha256": "8707572a034da874ed1802cddadc7a1638417e814a6459b902657d7dc0018772",
+        "anchorRecordingId": "apple_music:1832159238",
+        "anchorArtistName": "Clovis Chilwell",
+        "anchorTrackName": "Don't Let The Night End"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Clovis Chilwell",
+        "song": "Buzz Pilot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/8b/55/168b5501-d1bf-a55e-d716-13ae3706b6af/mzaf_7237184306188613506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/72/7c/5c727c6a-c589-a0ee-e600-6d70096f530b/3617392052523.jpg/600x600bb.jpg",
+        "release_date": "2025-04-11",
+        "duration_sec": "278.095",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dont-let-the-night-end/1832159237?i=1832159238&uo=4",
+        "source_url": "https://music.apple.com/us/album/buzz-pilot/1832159237?i=1832159240&uo=4",
+        "recording_id": "apple_music:1832159240",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Clovis Chilwell",
+        "song": "Buzz Pilot",
+        "recordingUrl": "https://music.apple.com/us/album/buzz-pilot/1832159237?i=1832159240&uo=4",
+        "recordingId": "apple_music:1832159240",
+        "provider": "apple_music",
+        "appleTrackId": "1832159240",
+        "releaseTitle": "Helium - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/8b/55/168b5501-d1bf-a55e-d716-13ae3706b6af/mzaf_7237184306188613506.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dont-let-the-night-end/1832159237?i=1832159238&uo=4",
+        "evidenceLabel": "Helium - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1832159237",
+        "appleArtistId": "1802613930",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/buzz-pilot/1832159237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clovis Chilwell"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:46.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/8b/55/168b5501-d1bf-a55e-d716-13ae3706b6af/mzaf_7237184306188613506.plus.aac.p.m4a",
+          "sha256": "e5c06db558f41dba519a19701904bbe5f99cd21122e97fc0c42d3a365158d4ed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006531,
+            "pcmBytes": 5297248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8593f318c30f5e287a7eda608e47dcd52be4a9d4d00dc65cd2a9da038a57b671",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1058159413316155,
+          "checkedAt": "2026-12-18T03:23:46.605Z",
+          "recordingId": "apple_music:1832159240",
+          "artist": "Clovis Chilwell",
+          "song": "Buzz Pilot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/8b/55/168b5501-d1bf-a55e-d716-13ae3706b6af/mzaf_7237184306188613506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03aea694d2770833c7a3515d516961000512db665a97cb84532a4ea9be25fe56"
+        },
+        "metadataSha256": "8707572a034da874ed1802cddadc7a1638417e814a6459b902657d7dc0018772",
+        "anchorRecordingId": "apple_music:1832159238",
+        "anchorArtistName": "Clovis Chilwell",
+        "anchorTrackName": "Don't Let The Night End"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "E.S.P.",
+        "song": "It's You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b1/3b/c1b13b1e-fc9b-35c1-d5ee-a7fa677a9c96/mzaf_492743003652198516.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/2e/ae/032eaed3-94b5-4454-a91d-32d78483189e/198704707582_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-09-05",
+        "duration_sec": "255.602",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/its-you/1837117881?i=1837117883&uo=4",
+        "recording_id": "apple_music:1837117883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "E.S.P.",
+        "song": "It's You",
+        "recordingUrl": "https://music.apple.com/us/album/its-you/1837117881?i=1837117883&uo=4",
+        "recordingId": "apple_music:1837117883",
+        "provider": "apple_music",
+        "appleTrackId": "1837117883",
+        "releaseTitle": "It's You / Let's Move - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b1/3b/c1b13b1e-fc9b-35c1-d5ee-a7fa677a9c96/mzaf_492743003652198516.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · It's You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1837117881",
+        "appleArtistId": "159230704",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/its-you/1837117881",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "E.S.P."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:25.861Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b1/3b/c1b13b1e-fc9b-35c1-d5ee-a7fa677a9c96/mzaf_492743003652198516.plus.aac.p.m4a",
+          "sha256": "cfee6304ee3eeedf707ec273690f319d934761960d0311889ff20ec75cfdf1b6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9d1466e748395c64be1f2ff18b5d525130e7f762f6bfe637d563e8db24236a7a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1317695320061056,
+          "checkedAt": "2026-12-18T03:23:25.861Z",
+          "recordingId": "apple_music:1837117883",
+          "artist": "E.S.P.",
+          "song": "It's You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b1/3b/c1b13b1e-fc9b-35c1-d5ee-a7fa677a9c96/mzaf_492743003652198516.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f41f9c4cf0b0c51b3d4322d97b0a15fbfe33a9db6a506cd4e0d506e1338d07b8"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 8,
+          "url": "https://music.apple.com/us/song/its-you/1837117883",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Fast Eddie",
+        "song": "Hip House (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/32/b0/be32b094-09da-6a5c-d71f-b72fb6fc1a20/mzaf_14211839112923935806.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/df/a9/40dfa966-452f-33e7-9260-648247437351/8718525377300.png/600x600bb.jpg",
+        "release_date": "1988-01-01",
+        "duration_sec": "270.791",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/hip-house-original/1844559749?i=1844559750&uo=4",
+        "recording_id": "apple_music:1844559750",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Fast Eddie",
+        "song": "Hip House (Original)",
+        "recordingUrl": "https://music.apple.com/us/album/hip-house-original/1844559749?i=1844559750&uo=4",
+        "recordingId": "apple_music:1844559750",
+        "provider": "apple_music",
+        "appleTrackId": "1844559750",
+        "releaseTitle": "Hip House - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/32/b0/be32b094-09da-6a5c-d71f-b72fb6fc1a20/mzaf_14211839112923935806.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Hip House (Original)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844559749",
+        "appleArtistId": "29552363",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hip-house-original/1844559749",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fast Eddie"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:40.937Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/32/b0/be32b094-09da-6a5c-d71f-b72fb6fc1a20/mzaf_14211839112923935806.plus.aac.p.m4a",
+          "sha256": "28d71d79c0a133a3f4639ab109b770f5e9f7a4b686cbf824709d7b64e5b09496",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015873,
+            "pcmBytes": 5298896
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5a61b34366ed65438cae6fdddca6f5ee1fe4d48653c888839960352d0cbd6fb7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1675183596577132,
+          "checkedAt": "2026-12-18T03:23:40.937Z",
+          "recordingId": "apple_music:1844559750",
+          "artist": "Fast Eddie",
+          "song": "Hip House (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/32/b0/be32b094-09da-6a5c-d71f-b72fb6fc1a20/mzaf_14211839112923935806.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b3f5dbf0253cce5bd1259546f1275993d539b7e35d872d9346c13ada99e7e57"
+        },
+        "metadataSha256": "14c7208e9beeb7d0cd9a048a50ba5ae7e8b639759f94b31f35a9ffb4b12a9cce",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 83,
+          "url": "https://music.apple.com/us/song/hip-house-original/1844559750",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "The Wild",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/6e/d2/eb6ed2a7-2ff0-a0db-ff7f-0ae274440f4e/mzaf_2957759662783564945.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/a1/d8/46a1d8d5-5ce4-9c78-cde5-230d26b36b4c/199806759042.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "324.58",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-wild/1862544888?i=1862545044&uo=4",
+        "recording_id": "apple_music:1862545044",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "The Wild",
+        "recordingUrl": "https://music.apple.com/us/album/the-wild/1862544888?i=1862545044&uo=4",
+        "recordingId": "apple_music:1862545044",
+        "provider": "apple_music",
+        "appleTrackId": "1862545044",
+        "releaseTitle": "Your Thingz EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/6e/d2/eb6ed2a7-2ff0-a0db-ff7f-0ae274440f4e/mzaf_2957759662783564945.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "evidenceLabel": "Your Thingz EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1862544888",
+        "appleArtistId": "1694711252",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-wild/1862544888",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Split"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:37.888Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/6e/d2/eb6ed2a7-2ff0-a0db-ff7f-0ae274440f4e/mzaf_2957759662783564945.plus.aac.p.m4a",
+          "sha256": "df90c145c9e1ae608a76cce9fa11d69a4d2287ce3410793f57781c8256e6940b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c79a47e6fe6cf9eed925be8f0dcfda6575bd0d2e4a3f3bfefbbcc3c414999639",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1757779216739936,
+          "checkedAt": "2026-12-18T03:23:37.888Z",
+          "recordingId": "apple_music:1862545044",
+          "artist": "Dj Split",
+          "song": "The Wild",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/6e/d2/eb6ed2a7-2ff0-a0db-ff7f-0ae274440f4e/mzaf_2957759662783564945.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15ead30b98e35a5bd755355a12d3c42b665a278f37adcdcf24fae4657f682c53"
+        },
+        "metadataSha256": "de38cb822d956ab93b98be76722443c3243d61608f2b496a41e661404ca1fb1e",
+        "anchorRecordingId": "apple_music:1862545314",
+        "anchorArtistName": "Dj Split",
+        "anchorTrackName": "De Freak"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Put Your Thingz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/aa/17/fcaa1720-6731-e558-2526-5df56272c199/mzaf_8984500951634085060.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/a1/d8/46a1d8d5-5ce4-9c78-cde5-230d26b36b4c/199806759042.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "355.438",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "source_url": "https://music.apple.com/us/album/put-your-thingz/1862544888?i=1862545051&uo=4",
+        "recording_id": "apple_music:1862545051",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Dj Split",
+        "song": "Put Your Thingz",
+        "recordingUrl": "https://music.apple.com/us/album/put-your-thingz/1862544888?i=1862545051&uo=4",
+        "recordingId": "apple_music:1862545051",
+        "provider": "apple_music",
+        "appleTrackId": "1862545051",
+        "releaseTitle": "Your Thingz EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/aa/17/fcaa1720-6731-e558-2526-5df56272c199/mzaf_8984500951634085060.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/de-freak/1862544888?i=1862545314&uo=4",
+        "evidenceLabel": "Your Thingz EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1862544888",
+        "appleArtistId": "1694711252",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/put-your-thingz/1862544888",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Split"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:43.553Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/aa/17/fcaa1720-6731-e558-2526-5df56272c199/mzaf_8984500951634085060.plus.aac.p.m4a",
+          "sha256": "303b1a99d38a639df996b7cd5191f88ca9512b8f1a5c5e8b8572182343934f1a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c79a47e6fe6cf9eed925be8f0dcfda6575bd0d2e4a3f3bfefbbcc3c414999639",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132523451671795,
+          "checkedAt": "2026-12-18T03:23:43.553Z",
+          "recordingId": "apple_music:1862545051",
+          "artist": "Dj Split",
+          "song": "Put Your Thingz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/aa/17/fcaa1720-6731-e558-2526-5df56272c199/mzaf_8984500951634085060.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d666cbf7bac5ebcd79be60babbf23c2795ac53619f475a1b6c7a62ca9e5b796"
+        },
+        "metadataSha256": "de38cb822d956ab93b98be76722443c3243d61608f2b496a41e661404ca1fb1e",
+        "anchorRecordingId": "apple_music:1862545314",
+        "anchorArtistName": "Dj Split",
+        "anchorTrackName": "De Freak"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "DJ Hyperactive",
+        "song": "Bearcrawl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/a0/30/39a03081-ddff-7681-22f3-967f24de72d8/mzaf_17812006503167764889.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/40/92/ed/mzi.raklehau.jpg/600x600bb.jpg",
+        "release_date": "1996-11-18",
+        "duration_sec": "414.26",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/bearcrawl/303644039?i=303644042&uo=4",
+        "recording_id": "apple_music:303644042",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "DJ Hyperactive",
+        "song": "Bearcrawl",
+        "recordingUrl": "https://music.apple.com/us/album/bearcrawl/303644039?i=303644042&uo=4",
+        "recordingId": "apple_music:303644042",
+        "provider": "apple_music",
+        "appleTrackId": "303644042",
+        "releaseTitle": "I'm Only Buggin'",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/a0/30/39a03081-ddff-7681-22f3-967f24de72d8/mzaf_17812006503167764889.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Bearcrawl",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303644039",
+        "appleArtistId": "152600237",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bearcrawl/303644039",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Hyperactive"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:26.753Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/a0/30/39a03081-ddff-7681-22f3-967f24de72d8/mzaf_17812006503167764889.plus.aac.p.m4a",
+          "sha256": "414b71b98a6bf7c5ca189c5a4d6797b1494d8fcd4264a5527f2dd6d19010244e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009796,
+            "pcmBytes": 5297824
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e8420267c1e529fff188c3518282d61551ff724c5f226b0dc0e7c7fad8de7c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175124595662843,
+          "checkedAt": "2026-12-18T03:23:26.753Z",
+          "recordingId": "apple_music:303644042",
+          "artist": "DJ Hyperactive",
+          "song": "Bearcrawl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/a0/30/39a03081-ddff-7681-22f3-967f24de72d8/mzaf_17812006503167764889.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27a43578f794204866220d28f9ebf9284a0e1bdd654dacc39f9bcafb75ed1ae2"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/bearcrawl/303644042",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "J.M. Silk",
+        "song": "Music Is the Key",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/78/fc/de78fc5e-0ebf-78f1-ce70-8d22e40a9070/mzaf_14310991779652194913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/17/db/d2/mzi.nesqnsom.jpg/600x600bb.jpg",
+        "release_date": "1985-01-01",
+        "duration_sec": "446.38",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/music-is-the-key/354661748?i=354662023&uo=4",
+        "recording_id": "apple_music:354662023",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "J.M. Silk",
+        "song": "Music Is the Key",
+        "recordingUrl": "https://music.apple.com/us/album/music-is-the-key/354661748?i=354662023&uo=4",
+        "recordingId": "apple_music:354662023",
+        "provider": "apple_music",
+        "appleTrackId": "354662023",
+        "releaseTitle": "Shadows of Your Love - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/78/fc/de78fc5e-0ebf-78f1-ce70-8d22e40a9070/mzaf_14310991779652194913.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Music Is the Key",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "354661748",
+        "appleArtistId": "258362957",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/music-is-the-key/354661748",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "J.M. Silk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:38.493Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/78/fc/de78fc5e-0ebf-78f1-ce70-8d22e40a9070/mzaf_14310991779652194913.plus.aac.p.m4a",
+          "sha256": "f76890d7dd091d67a9d0c906c2429f55140df200654599acbffd2bef9c910afd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f4180953d5dcd2386ad10b3544c803279db70180ccbd8f8beebef46019aca2a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1392346736632035,
+          "checkedAt": "2026-12-18T03:23:38.493Z",
+          "recordingId": "apple_music:354662023",
+          "artist": "J.M. Silk",
+          "song": "Music Is the Key",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/78/fc/de78fc5e-0ebf-78f1-ce70-8d22e40a9070/mzaf_14310991779652194913.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b7dd6e4ab1b2d6244f51d70f4c99527deacf9c0279c313010eb947c652892f5"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 75,
+          "url": "https://music.apple.com/us/song/music-is-the-key/354662023",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Boo Williams",
+        "song": "Mortal Trance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/2d/63/bc2d6313-759e-adf6-41b8-ddb3351cae93/mzaf_17337988678244872810.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ee/ba/7d/mzi.zftbgjps.jpg/600x600bb.jpg",
+        "release_date": "2013-05-27",
+        "duration_sec": "363.455",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/mortal-trance/364261064?i=364261220&uo=4",
+        "recording_id": "apple_music:364261220",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Boo Williams",
+        "song": "Mortal Trance",
+        "recordingUrl": "https://music.apple.com/us/album/mortal-trance/364261064?i=364261220&uo=4",
+        "recordingId": "apple_music:364261220",
+        "provider": "apple_music",
+        "appleTrackId": "364261220",
+        "releaseTitle": "Residual - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/2d/63/bc2d6313-759e-adf6-41b8-ddb3351cae93/mzaf_17337988678244872810.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Mortal Trance",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "364261064",
+        "appleArtistId": "91634069",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mortal-trance/364261064",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boo Williams"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:38.037Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/2d/63/bc2d6313-759e-adf6-41b8-ddb3351cae93/mzaf_17337988678244872810.plus.aac.p.m4a",
+          "sha256": "5a318a0fcced011e3f084eff40699cf166cb55b306cb046b7a1f009f03992c7e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "23d4377ec2adbc7a9a652e95252dc6c427dd4063e4bdef61d5e665b596885f2f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1944842826719393,
+          "checkedAt": "2026-12-18T03:23:38.037Z",
+          "recordingId": "apple_music:364261220",
+          "artist": "Boo Williams",
+          "song": "Mortal Trance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/2d/63/bc2d6313-759e-adf6-41b8-ddb3351cae93/mzaf_17337988678244872810.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dddc50f23fe882f9ab410057c108b4c7a33e94f9a9fe1b3e18036f15254752b7"
+        },
+        "metadataSha256": "14c7208e9beeb7d0cd9a048a50ba5ae7e8b639759f94b31f35a9ffb4b12a9cce",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 82,
+          "url": "https://music.apple.com/us/song/mortal-trance/364261220",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Mike Dunn",
+        "song": "So Let It Be House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/61/d7/2961d746-b76e-a945-70c8-382b26e19742/mzaf_11016248494096632297.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/91/55/ff/mzi.onjvdroo.jpg/600x600bb.jpg",
+        "release_date": "1988-05-01",
+        "duration_sec": "403.16",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/so-let-it-be-house/394324902?i=394325043&uo=4",
+        "recording_id": "apple_music:394325043",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Mike Dunn",
+        "song": "So Let It Be House",
+        "recordingUrl": "https://music.apple.com/us/album/so-let-it-be-house/394324902?i=394325043&uo=4",
+        "recordingId": "apple_music:394325043",
+        "provider": "apple_music",
+        "appleTrackId": "394325043",
+        "releaseTitle": "Clone Classic Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/61/d7/2961d746-b76e-a945-70c8-382b26e19742/mzaf_11016248494096632297.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · So Let It Be House",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "394324902",
+        "appleArtistId": "259119",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/so-let-it-be-house/394324902",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike Dunn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:30.039Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/61/d7/2961d746-b76e-a945-70c8-382b26e19742/mzaf_11016248494096632297.plus.aac.p.m4a",
+          "sha256": "7b96bdbb1128d5faaa6cc1982a12f44115354324fee73819c1cb722d4a5201f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2cbee784fa868e32b937386d20aae5b14ac73252161808e9f27031dfadab6691",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1335011103289094,
+          "checkedAt": "2026-12-18T03:23:30.039Z",
+          "recordingId": "apple_music:394325043",
+          "artist": "Mike Dunn",
+          "song": "So Let It Be House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/61/d7/2961d746-b76e-a945-70c8-382b26e19742/mzaf_11016248494096632297.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "793b0203374cf3035e4cce184e9f9723ae0508e0ab790df11d3e11f0c8d08196"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/so-let-it-be-house/394325043",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Parris Mitchell",
+        "song": "Ghetto Booty",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/e2/59/5ae259e4-0cc8-8406-e1d7-0cc3412162d9/mzaf_3776100532810459289.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/90/23/9d9023b3-1d82-d39d-3364-b7765a6618cb/cover.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "338.053",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/ghetto-booty/584624819?i=584625085&uo=4",
+        "recording_id": "apple_music:584625085",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Parris Mitchell",
+        "song": "Ghetto Booty",
+        "recordingUrl": "https://music.apple.com/us/album/ghetto-booty/584624819?i=584625085&uo=4",
+        "recordingId": "apple_music:584625085",
+        "provider": "apple_music",
+        "appleTrackId": "584625085",
+        "releaseTitle": "Life In the Underground",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/e2/59/5ae259e4-0cc8-8406-e1d7-0cc3412162d9/mzaf_3776100532810459289.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Ghetto Booty",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "584624819",
+        "appleArtistId": "584625033",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ghetto-booty/584624819",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Parris Mitchell"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:41.739Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/e2/59/5ae259e4-0cc8-8406-e1d7-0cc3412162d9/mzaf_3776100532810459289.plus.aac.p.m4a",
+          "sha256": "b7b92d93b68c32e5ad0e82f2126e33b1022b8d101a78900eb2538d92227d946c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41ae904e6edc414148509c8654177a2a02c6cc434849ac934e43bd0b9d333261",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139916543333141,
+          "checkedAt": "2026-12-18T03:23:41.739Z",
+          "recordingId": "apple_music:584625085",
+          "artist": "Parris Mitchell",
+          "song": "Ghetto Booty",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/e2/59/5ae259e4-0cc8-8406-e1d7-0cc3412162d9/mzaf_3776100532810459289.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "164c9e4c9da3387532ac5a8583a7ac2f2c5ac0d7e8ea64879d2c3ec4a4f7e408"
+        },
+        "metadataSha256": "14c7208e9beeb7d0cd9a048a50ba5ae7e8b639759f94b31f35a9ffb4b12a9cce",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 89,
+          "url": "https://music.apple.com/us/song/ghetto-booty/584625085",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Screamin' Rachael",
+        "song": "La Vie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/16/3a/1b163a5b-d898-bd77-f93b-b2eb36069662/mzaf_15734964281702567272.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/21/4d/81/214d8126-cbe6-55b7-ea5e-4acc4ec0c018/888002000682.jpg/600x600bb.jpg",
+        "release_date": "2013-08-20",
+        "duration_sec": "235.642",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/la-vie/667374473?i=667374517&uo=4",
+        "recording_id": "apple_music:667374517",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Screamin' Rachael",
+        "song": "La Vie",
+        "recordingUrl": "https://music.apple.com/us/album/la-vie/667374473?i=667374517&uo=4",
+        "recordingId": "apple_music:667374517",
+        "provider": "apple_music",
+        "appleTrackId": "667374517",
+        "releaseTitle": "Queen of House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/16/3a/1b163a5b-d898-bd77-f93b-b2eb36069662/mzaf_15734964281702567272.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · La Vie",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "667374473",
+        "appleArtistId": "56378166",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/la-vie/667374473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Screamin' Rachael"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:31.659Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/16/3a/1b163a5b-d898-bd77-f93b-b2eb36069662/mzaf_15734964281702567272.plus.aac.p.m4a",
+          "sha256": "3a95eec2d21b6e4c6044ef7cb8890a29c5d27c2d20820791694d85e5d8e651f4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b9fd2cd813665fcca1a10a2671a157618c65d6da869f7de03c108e2680024181",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.130096031335162,
+          "checkedAt": "2026-12-18T03:23:31.659Z",
+          "recordingId": "apple_music:667374517",
+          "artist": "Screamin' Rachael",
+          "song": "La Vie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/16/3a/1b163a5b-d898-bd77-f93b-b2eb36069662/mzaf_15734964281702567272.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "322e4099a1f21c633a0ce58c0c597ca1ce38c948353c566dfcd4180106c2b0ff"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 35,
+          "url": "https://music.apple.com/us/song/la-vie/667374517",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Icaro Mana",
+        "song": "Move Your Body",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b7/97/d0b797a7-a05e-857e-f51a-c1de993a409a/mzaf_10683026947429333033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/c2/0b/4ec20b41-2185-637e-3510-ef00791f2622/080327348818.png/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "205.0",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/how-can-i-feel-extended-mix/6823745437?i=6823745440&uo=4",
+        "source_url": "https://music.apple.com/us/album/move-your-body/6823745437?i=6823745439&uo=4",
+        "recording_id": "apple_music:6823745439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Icaro Mana",
+        "song": "Move Your Body",
+        "recordingUrl": "https://music.apple.com/us/album/move-your-body/6823745437?i=6823745439&uo=4",
+        "recordingId": "apple_music:6823745439",
+        "provider": "apple_music",
+        "appleTrackId": "6823745439",
+        "releaseTitle": "How Can I Feel? - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b7/97/d0b797a7-a05e-857e-f51a-c1de993a409a/mzaf_10683026947429333033.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/how-can-i-feel-extended-mix/6823745437?i=6823745440&uo=4",
+        "evidenceLabel": "How Can I Feel? - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823745437",
+        "appleArtistId": "1670306041",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/move-your-body/6823745437",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Icaro Mana"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:44.051Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b7/97/d0b797a7-a05e-857e-f51a-c1de993a409a/mzaf_10683026947429333033.plus.aac.p.m4a",
+          "sha256": "4079aa6da15663b1bdf48e6ffd7f565696f41f57fdb34f0cf92e20dc2ed1776d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "036493417a89c340c33af5e9c6952e93a6a8a662da19b76074e1f5088f713d09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106784071011102,
+          "checkedAt": "2026-12-18T03:23:44.051Z",
+          "recordingId": "apple_music:6823745439",
+          "artist": "Icaro Mana",
+          "song": "Move Your Body",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b7/97/d0b797a7-a05e-857e-f51a-c1de993a409a/mzaf_10683026947429333033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6765abc09573892e0c01c8ca346278becb0c94ec8973dc7d848df30a00c0c4c0"
+        },
+        "metadataSha256": "5401b3404382374a486a580f395ebbb57e0aaf3b4d3e9c2738ae906fff8ca4da",
+        "anchorRecordingId": "apple_music:6823745440",
+        "anchorArtistName": "Icaro Mana",
+        "anchorTrackName": "How Can I Feel? (Extended Mix)"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Paul Johnson",
+        "song": "Get Get Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/b0/10/f5b010aa-d0db-68f5-900e-e60da18157ce/mzaf_3331292878136980053.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/50/5c/9d505c9d-0f3c-a936-c082-6c3fc5773517/811868314891_cover.jpg/600x600bb.jpg",
+        "release_date": "1999-09-13",
+        "duration_sec": "367.786",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/get-get-down/689395627?i=689395832&uo=4",
+        "recording_id": "apple_music:689395832",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Paul Johnson",
+        "song": "Get Get Down",
+        "recordingUrl": "https://music.apple.com/us/album/get-get-down/689395627?i=689395832&uo=4",
+        "recordingId": "apple_music:689395832",
+        "provider": "apple_music",
+        "appleTrackId": "689395832",
+        "releaseTitle": "Get Get Down - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/b0/10/f5b010aa-d0db-68f5-900e-e60da18157ce/mzaf_3331292878136980053.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Get Get Down",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "689395627",
+        "appleArtistId": "3642357",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/get-get-down/689395627",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Johnson"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:43.532Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/b0/10/f5b010aa-d0db-68f5-900e-e60da18157ce/mzaf_3331292878136980053.plus.aac.p.m4a",
+          "sha256": "bf70cf863d6c00fe54ebe260c04a153df64d458ded2c833a999713c526dae759",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e2c8194d7bdc2b601f211e73d9cf7189fc06710ba9576af185532c95bae7cf93",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14129269299639,
+          "checkedAt": "2026-12-18T03:23:43.532Z",
+          "recordingId": "apple_music:689395832",
+          "artist": "Paul Johnson",
+          "song": "Get Get Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/b0/10/f5b010aa-d0db-68f5-900e-e60da18157ce/mzaf_3331292878136980053.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e534b5c5b7252aed95ae33e00cae5e81b3bafb644a09db69188e4c766719a4fd"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 81,
+          "url": "https://music.apple.com/us/song/get-get-down/689395832",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Godfather",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/15/68/1a1568f7-b09d-7088-3da7-045a622d217c/mzaf_11155051688865410134.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "253.933",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/godfather/713019783?i=713019926&uo=4",
+        "recording_id": "apple_music:713019926",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Godfather",
+        "recordingUrl": "https://music.apple.com/gb/album/godfather/713019783?i=713019926&uo=4",
+        "recordingId": "apple_music:713019926",
+        "provider": "apple_music",
+        "appleTrackId": "713019926",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/15/68/1a1568f7-b09d-7088-3da7-045a622d217c/mzaf_11155051688865410134.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/godfather/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:00.110Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/15/68/1a1568f7-b09d-7088-3da7-045a622d217c/mzaf_11155051688865410134.plus.aac.p.m4a",
+          "sha256": "9bda5957503eba9570b8e5f785468e403d6fa1b880a4d09397c1e6305f67ffed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1033872646641814,
+          "checkedAt": "2026-12-18T03:21:00.110Z",
+          "recordingId": "apple_music:713019926",
+          "artist": "Frankie Knuckles",
+          "song": "Godfather",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/15/68/1a1568f7-b09d-7088-3da7-045a622d217c/mzaf_11155051688865410134.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9a401ef198bdf9c1e83c730e6c30084201fc0b3140e4b17e2d8e998c5f5113a"
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Rain Falls",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/51/3d/96513d9b-d9af-d944-7b2d-e77750dac5e5/mzaf_8877556848169130072.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9d/65/21/9d6521c3-fc50-8d5a-6ddc-7628ff7d307f/05099909472952.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "362.6",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "source_url": "https://music.apple.com/gb/album/rain-falls/713019783?i=713019928&uo=4",
+        "recording_id": "apple_music:713019928",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Frankie Knuckles",
+        "song": "Rain Falls",
+        "recordingUrl": "https://music.apple.com/gb/album/rain-falls/713019783?i=713019928&uo=4",
+        "recordingId": "apple_music:713019928",
+        "provider": "apple_music",
+        "appleTrackId": "713019928",
+        "releaseTitle": "Beyond the Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/51/3d/96513d9b-d9af-d944-7b2d-e77750dac5e5/mzaf_8877556848169130072.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-whistle-song/713019783?i=713019930&uo=4",
+        "evidenceLabel": "Beyond the Mix",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713019783",
+        "appleArtistId": "4325666",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/rain-falls/713019783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frankie Knuckles"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:56.932Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/51/3d/96513d9b-d9af-d944-7b2d-e77750dac5e5/mzaf_8877556848169130072.plus.aac.p.m4a",
+          "sha256": "28386ababe0399cfea439f2899e3649b8d4ca0304b5516a05110867023c99d12",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f0b9b977500bc7dde726a46f92c61477b34d8d554257cb95488d85db73a0187",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1680587113428595,
+          "checkedAt": "2026-12-18T03:20:56.932Z",
+          "recordingId": "apple_music:713019928",
+          "artist": "Frankie Knuckles",
+          "song": "Rain Falls",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/51/3d/96513d9b-d9af-d944-7b2d-e77750dac5e5/mzaf_8877556848169130072.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b4ca7370c873660cba308df6d96879b62353ca8ffd7d9926dda7ec46b20a028"
+        },
+        "metadataSha256": "135bc265016309060076a28c915c961c5330f3012eab55caed30ad12e5ccb356",
+        "anchorRecordingId": "apple_music:713019930",
+        "anchorArtistName": "Frankie Knuckles",
+        "anchorTrackName": "The Whistle Song"
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Hercules",
+        "song": "7 Ways (Vocal)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/d3/4c/6cd34c0c-a1ad-2124-2736-ae340c223441/mzaf_4076982248983818543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/8c/07/128c07f9-8d9f-0ae9-7bde-f47415612699/0730003311420.png/600x600bb.jpg",
+        "release_date": "2001-10-22",
+        "duration_sec": "409.427",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/7-ways-vocal/781392894?i=781392917&uo=4",
+        "recording_id": "apple_music:781392917",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Hercules",
+        "song": "7 Ways (Vocal)",
+        "recordingUrl": "https://music.apple.com/us/album/7-ways-vocal/781392894?i=781392917&uo=4",
+        "recordingId": "apple_music:781392917",
+        "provider": "apple_music",
+        "appleTrackId": "781392917",
+        "releaseTitle": "Hardcore Traxx: Dance Mania Records 1986-1995",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/d3/4c/6cd34c0c-a1ad-2124-2736-ae340c223441/mzaf_4076982248983818543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · 7 Ways (Vocal)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "781392894",
+        "appleArtistId": "6923760",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/7-ways-vocal/781392894",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hercules"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:41.388Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/d3/4c/6cd34c0c-a1ad-2124-2736-ae340c223441/mzaf_4076982248983818543.plus.aac.p.m4a",
+          "sha256": "9f96acd8ba85a39d1e4bffbae0724dd4250a03f080e225fcff3d1597028ab104",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "12afb466e87f48fe87f1292f18fc2475c3e935b8d933e5567a2d2bd2b8c1076d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1304475893415313,
+          "checkedAt": "2026-12-18T03:23:41.388Z",
+          "recordingId": "apple_music:781392917",
+          "artist": "Hercules",
+          "song": "7 Ways (Vocal)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/d3/4c/6cd34c0c-a1ad-2124-2736-ae340c223441/mzaf_4076982248983818543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da06bfd45f58fea546342ba2afcd3c05b1b5525d67d3a093768ba46a8359a05f"
+        },
+        "metadataSha256": "14c7208e9beeb7d0cd9a048a50ba5ae7e8b639759f94b31f35a9ffb4b12a9cce",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 90,
+          "url": "https://music.apple.com/us/song/7-ways-vocal/781392917",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Vincent Floyd",
+        "song": "I Dream You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/db/9a/dadb9ad7-e240-0737-11ec-055ef45f90f2/mzaf_17287036686329802946.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/8c/07/128c07f9-8d9f-0ae9-7bde-f47415612699/0730003311420.png/600x600bb.jpg",
+        "release_date": "2014-02-10",
+        "duration_sec": "320.884",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/i-dream-you/781392894?i=781392941&uo=4",
+        "recording_id": "apple_music:781392941",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Vincent Floyd",
+        "song": "I Dream You",
+        "recordingUrl": "https://music.apple.com/us/album/i-dream-you/781392894?i=781392941&uo=4",
+        "recordingId": "apple_music:781392941",
+        "provider": "apple_music",
+        "appleTrackId": "781392941",
+        "releaseTitle": "Hardcore Traxx: Dance Mania Records 1986-1995",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/db/9a/dadb9ad7-e240-0737-11ec-055ef45f90f2/mzaf_17287036686329802946.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · I Dream You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "781392894",
+        "appleArtistId": "157758148",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/i-dream-you/781392894",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vincent Floyd"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:36.538Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/db/9a/dadb9ad7-e240-0737-11ec-055ef45f90f2/mzaf_17287036686329802946.plus.aac.p.m4a",
+          "sha256": "c9718e7d3f85d5c737520facc4a431d86a775f9bc0bdee6d546434580fee851e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "12afb466e87f48fe87f1292f18fc2475c3e935b8d933e5567a2d2bd2b8c1076d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145435186333944,
+          "checkedAt": "2026-12-18T03:23:36.538Z",
+          "recordingId": "apple_music:781392941",
+          "artist": "Vincent Floyd",
+          "song": "I Dream You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/db/9a/dadb9ad7-e240-0737-11ec-055ef45f90f2/mzaf_17287036686329802946.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "811062ff408b0c681b4554a8da4988eced212b9c2154caf8065ea820af983343"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 72,
+          "url": "https://music.apple.com/us/song/i-dream-you/781392941",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Mr. Lee",
+        "song": "I Can't Forget (Vocal)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/ac/6b/96ac6b66-bf10-817d-af04-233501eac94c/mzaf_11165941878793167008.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/74/c1/1b/74c11b7d-83ff-e88c-5880-fdd8c01a9693/888831940364.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "282.613",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/i-cant-forget-vocal/923718091?i=923718104&uo=4",
+        "recording_id": "apple_music:923718104",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Mr. Lee",
+        "song": "I Can't Forget (Vocal)",
+        "recordingUrl": "https://music.apple.com/us/album/i-cant-forget-vocal/923718091?i=923718104&uo=4",
+        "recordingId": "apple_music:923718104",
+        "provider": "apple_music",
+        "appleTrackId": "923718104",
+        "releaseTitle": "I Can't Forget - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/ac/6b/96ac6b66-bf10-817d-af04-233501eac94c/mzaf_11165941878793167008.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · I Can't Forget (Vocal)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "923718091",
+        "appleArtistId": "2148418",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-cant-forget-vocal/923718091",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mr. Lee"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:34.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/ac/6b/96ac6b66-bf10-817d-af04-233501eac94c/mzaf_11165941878793167008.plus.aac.p.m4a",
+          "sha256": "c897f34853b5b9673bd6666d444ca6b67f62c763f07a0ceea9e803545639d956",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dea4f6c2258837b30e89cb376f6cc0594b3a8ca206390e404930adb6bd793a4f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1011010033392266,
+          "checkedAt": "2026-12-18T03:23:34.878Z",
+          "recordingId": "apple_music:923718104",
+          "artist": "Mr. Lee",
+          "song": "I Can't Forget (Vocal)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/ac/6b/96ac6b66-bf10-817d-af04-233501eac94c/mzaf_11165941878793167008.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e98c987aa65e433eaac406dce716b2e8c156c2e6fb810fa053d5ca0310d5d88a"
+        },
+        "metadataSha256": "629f9d1b0ced4f454f0873c330dd22e76b28817b7b518da3e98d75dbe906fae3",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 50,
+          "url": "https://music.apple.com/us/song/i-cant-forget-vocal/923718104",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "Steve Poindexter",
+        "song": "Computer Madness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/87/95/84879553-5c84-b0e1-b734-662749dfbfd8/mzaf_16199537014376682351.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/72/29/327229cb-905a-d6d9-a202-42bcfbb3830a/0730003312038.png/600x600bb.jpg",
+        "release_date": "2014-11-27",
+        "duration_sec": "256.413",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "source_url": "https://music.apple.com/us/album/computer-madness/953528423?i=953528446&uo=4",
+        "recording_id": "apple_music:953528446",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "Steve Poindexter",
+        "song": "Computer Madness",
+        "recordingUrl": "https://music.apple.com/us/album/computer-madness/953528423?i=953528446&uo=4",
+        "recordingId": "apple_music:953528446",
+        "provider": "apple_music",
+        "appleTrackId": "953528446",
+        "releaseTitle": "Dance Mania: Ghetto Madness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/87/95/84879553-5c84-b0e1-b734-662749dfbfd8/mzaf_16199537014376682351.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/chicago-house-essentials/pl.0025a6b9791247d98c8a61a00f8c3ab4",
+        "evidenceLabel": "Apple Music Dance · Chicago House Essentials · Computer Madness",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "953528423",
+        "appleArtistId": "258155393",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/computer-madness/953528423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Poindexter"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:42.685Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/87/95/84879553-5c84-b0e1-b734-662749dfbfd8/mzaf_16199537014376682351.plus.aac.p.m4a",
+          "sha256": "f11efd0d4de76deb9f981a976c0eeb18101bc3d9e99dced7e0de624dbe18269c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aa5a95d89d4e467e6eb48e8eaa9b4f71319cb5a5212ed7081cd52321e19109e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141616011664609,
+          "checkedAt": "2026-12-18T03:23:42.685Z",
+          "recordingId": "apple_music:953528446",
+          "artist": "Steve Poindexter",
+          "song": "Computer Madness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/87/95/84879553-5c84-b0e1-b734-662749dfbfd8/mzaf_16199537014376682351.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab8dba6989c0b3d298d7daec9cc0da098d2904b59a94b67c3c4b1af312116887"
+        },
+        "metadataSha256": "14c7208e9beeb7d0cd9a048a50ba5ae7e8b639759f94b31f35a9ffb4b12a9cce",
+        "playlist": {
+          "name": "Chicago House Essentials",
+          "position": 93,
+          "url": "https://music.apple.com/us/song/computer-madness/953528446",
+          "observedAt": "2026-12-18T03:19:00.085Z",
+          "sha256": "556c0d7e51dac23de99a16f9f352911e84c3f9af834a1002b27f67c2120d81d2"
         }
       }
     }

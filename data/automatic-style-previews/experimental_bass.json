@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "experimental_bass",
-  "checkedAt": "2026-12-10T20:11:48.170Z",
+  "checkedAt": "2026-12-18T03:30:03.507Z",
   "records": [
     {
       "row": {
@@ -1789,6 +1789,1662 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Honey Badger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/9c/ac/fc9cac2f-5e8b-50e4-0f44-73458fb523ce/mzaf_3198893526111943289.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/f2/ea/f3f2ea77-a481-fdfb-a7c7-62b60c553297/5055300354686.png/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "312.863",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "source_url": "https://music.apple.com/us/album/honey-badger/1059101289?i=1059101501&uo=4",
+        "recording_id": "apple_music:1059101501",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Honey Badger",
+        "recordingUrl": "https://music.apple.com/us/album/honey-badger/1059101289?i=1059101501&uo=4",
+        "recordingId": "apple_music:1059101501",
+        "provider": "apple_music",
+        "appleTrackId": "1059101501",
+        "releaseTitle": "Metahuman",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/9c/ac/fc9cac2f-5e8b-50e4-0f44-73458fb523ce/mzaf_3198893526111943289.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "evidenceLabel": "Metahuman",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1059101289",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/honey-badger/1059101289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:30.973Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/9c/ac/fc9cac2f-5e8b-50e4-0f44-73458fb523ce/mzaf_3198893526111943289.plus.aac.p.m4a",
+          "sha256": "6c1f5c019216a4e4182e697b9524c2fdbfcd43bdc66fc124ec31fbdff4cb0627",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd340df9424231d328d7a2b066de2cbf228c6f817af91adbb4b774b734532545",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1604217193454858,
+          "checkedAt": "2026-12-18T03:19:30.973Z",
+          "recordingId": "apple_music:1059101501",
+          "artist": "Eprom",
+          "song": "Honey Badger",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/9c/ac/fc9cac2f-5e8b-50e4-0f44-73458fb523ce/mzaf_3198893526111943289.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c92b57230840f5743c2cae51d9a73bb7a8160876fb74e6a9b2bbf25b3b803449"
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1059101503",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Metahuman"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Regis Chillbin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/30/e0/6830e0b8-568d-58bd-9a91-3d919789c9af/mzaf_16349968588074562330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/f2/ea/f3f2ea77-a481-fdfb-a7c7-62b60c553297/5055300354686.png/600x600bb.jpg",
+        "release_date": "2012-05-21",
+        "duration_sec": "188.405",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "source_url": "https://music.apple.com/us/album/regis-chillbin/1059101289?i=1059101502&uo=4",
+        "recording_id": "apple_music:1059101502",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Eprom",
+        "song": "Regis Chillbin",
+        "recordingUrl": "https://music.apple.com/us/album/regis-chillbin/1059101289?i=1059101502&uo=4",
+        "recordingId": "apple_music:1059101502",
+        "provider": "apple_music",
+        "appleTrackId": "1059101502",
+        "releaseTitle": "Metahuman",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/30/e0/6830e0b8-568d-58bd-9a91-3d919789c9af/mzaf_16349968588074562330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/metahuman/1059101289?i=1059101503&uo=4",
+        "evidenceLabel": "Metahuman",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1059101289",
+        "appleArtistId": "269399600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/regis-chillbin/1059101289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eprom"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:29.504Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/30/e0/6830e0b8-568d-58bd-9a91-3d919789c9af/mzaf_16349968588074562330.plus.aac.p.m4a",
+          "sha256": "b4bac1135a81514f757a173cb016a9b621b10ef66379402b0d6bd815407e5c37",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cd340df9424231d328d7a2b066de2cbf228c6f817af91adbb4b774b734532545",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1197192239916207,
+          "checkedAt": "2026-12-18T03:19:29.504Z",
+          "recordingId": "apple_music:1059101502",
+          "artist": "Eprom",
+          "song": "Regis Chillbin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/30/e0/6830e0b8-568d-58bd-9a91-3d919789c9af/mzaf_16349968588074562330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64b6ef2fb3501f9ece743da8b764935f6b9ed4fb96dbba2dd16506ae4bbea637"
+        },
+        "metadataSha256": "33743c6345d261e6225ceb82ea1976936a5372a6250117687260efa2c3608bd8",
+        "anchorRecordingId": "apple_music:1059101503",
+        "anchorArtistName": "Eprom",
+        "anchorTrackName": "Metahuman"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "abu AMA",
+        "song": "Strinx Fast",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f0/d4/7c/f0d47cc2-77c8-01f7-58ff-5c0a9b0ae0eb/mzaf_4105703364688457086.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/90/c5/88/90c5882b-fa30-824c-5759-4bb6e83aa786/44111.jpg/600x600bb.jpg",
+        "release_date": "2018-05-03",
+        "duration_sec": "189.09",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/still-in-love/1377273154?i=1377273747&uo=4",
+        "source_url": "https://music.apple.com/us/album/strinx-fast/1377273154?i=1377273748&uo=4",
+        "recording_id": "apple_music:1377273748",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "abu AMA",
+        "song": "Strinx Fast",
+        "recordingUrl": "https://music.apple.com/us/album/strinx-fast/1377273154?i=1377273748&uo=4",
+        "recordingId": "apple_music:1377273748",
+        "provider": "apple_music",
+        "appleTrackId": "1377273748",
+        "releaseTitle": "Sketches of the Lake - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f0/d4/7c/f0d47cc2-77c8-01f7-58ff-5c0a9b0ae0eb/mzaf_4105703364688457086.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/still-in-love/1377273154?i=1377273747&uo=4",
+        "evidenceLabel": "Sketches of the Lake - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1377273154",
+        "appleArtistId": "1044272440",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/strinx-fast/1377273154",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "abu AMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:54.513Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f0/d4/7c/f0d47cc2-77c8-01f7-58ff-5c0a9b0ae0eb/mzaf_4105703364688457086.plus.aac.p.m4a",
+          "sha256": "1ef03a4037978e5d4cd8a4ce17452a725864d61190e6216ccf2a35db92fb54ff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "588b96c509baaa34885204c441f860fd55489aadd3fb2c192f01001cef33199e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1934077856662135,
+          "checkedAt": "2026-12-18T03:29:54.513Z",
+          "recordingId": "apple_music:1377273748",
+          "artist": "abu AMA",
+          "song": "Strinx Fast",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/f0/d4/7c/f0d47cc2-77c8-01f7-58ff-5c0a9b0ae0eb/mzaf_4105703364688457086.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b6202cb2332588cb2f360e31625bc9ee4d30fbd0003a1947516f1474e3aa7c6"
+        },
+        "metadataSha256": "dc31b792275c266754bf0338a3e49340bd35c321ef039f53c238b6feede49971",
+        "anchorRecordingId": "apple_music:1377273747",
+        "anchorArtistName": "abu AMA",
+        "anchorTrackName": "Still in Love"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "abu AMA",
+        "song": "Sadu Vision",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/d7/ce/73d7ce52-db03-e859-db50-7924ffee289b/mzaf_5495491025359324069.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/90/c5/88/90c5882b-fa30-824c-5759-4bb6e83aa786/44111.jpg/600x600bb.jpg",
+        "release_date": "2018-05-03",
+        "duration_sec": "395.388",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/still-in-love/1377273154?i=1377273747&uo=4",
+        "source_url": "https://music.apple.com/us/album/sadu-vision/1377273154?i=1377273749&uo=4",
+        "recording_id": "apple_music:1377273749",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "abu AMA",
+        "song": "Sadu Vision",
+        "recordingUrl": "https://music.apple.com/us/album/sadu-vision/1377273154?i=1377273749&uo=4",
+        "recordingId": "apple_music:1377273749",
+        "provider": "apple_music",
+        "appleTrackId": "1377273749",
+        "releaseTitle": "Sketches of the Lake - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/d7/ce/73d7ce52-db03-e859-db50-7924ffee289b/mzaf_5495491025359324069.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/still-in-love/1377273154?i=1377273747&uo=4",
+        "evidenceLabel": "Sketches of the Lake - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1377273154",
+        "appleArtistId": "1044272440",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/sadu-vision/1377273154",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "abu AMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:59.925Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/d7/ce/73d7ce52-db03-e859-db50-7924ffee289b/mzaf_5495491025359324069.plus.aac.p.m4a",
+          "sha256": "0fdec09ef00bc7d62791bedd56825c9fb12d49ea45d2f9008b30417752e9815e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "588b96c509baaa34885204c441f860fd55489aadd3fb2c192f01001cef33199e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143249194324042,
+          "checkedAt": "2026-12-18T03:29:59.925Z",
+          "recordingId": "apple_music:1377273749",
+          "artist": "abu AMA",
+          "song": "Sadu Vision",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/d7/ce/73d7ce52-db03-e859-db50-7924ffee289b/mzaf_5495491025359324069.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2942e9cab41214ae03d06dee25a48bb66c93bea0194f2c8f9a32ec036197b6bf"
+        },
+        "metadataSha256": "dc31b792275c266754bf0338a3e49340bd35c321ef039f53c238b6feede49971",
+        "anchorRecordingId": "apple_music:1377273747",
+        "anchorArtistName": "abu AMA",
+        "anchorTrackName": "Still in Love"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "222 / Unknowable",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/0f/5bfc0f6b-fc2e-cdea-8a10-ec4801bd8312/mzaf_3728867880503625533.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/fd/74/d4fd74f6-adc4-2b9e-3005-6aa694760238/192641202209_.jpg/600x600bb.jpg",
+        "release_date": "2018-10-26",
+        "duration_sec": "158.413",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "source_url": "https://music.apple.com/us/album/222-unknowable/1728721306?i=1728721637&uo=4",
+        "recording_id": "apple_music:1728721637",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "222 / Unknowable",
+        "recordingUrl": "https://music.apple.com/us/album/222-unknowable/1728721306?i=1728721637&uo=4",
+        "recordingId": "apple_music:1728721637",
+        "provider": "apple_music",
+        "appleTrackId": "1728721637",
+        "releaseTitle": "The Ineffable Truth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/0f/5bfc0f6b-fc2e-cdea-8a10-ec4801bd8312/mzaf_3728867880503625533.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "evidenceLabel": "The Ineffable Truth",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728721306",
+        "appleArtistId": "526152",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/222-unknowable/1728721306",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "G Jones"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:51.695Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/0f/5bfc0f6b-fc2e-cdea-8a10-ec4801bd8312/mzaf_3728867880503625533.plus.aac.p.m4a",
+          "sha256": "cc23655ce9b54bbc3903dbb40bee18bbba06b69eefe74adb42ea9569e6efa94e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fb2dc9ddc693193b51bb897cb7dd16fda0dc2fb40f943eed7895554fa29aa4fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191127858666722,
+          "checkedAt": "2026-12-18T03:29:51.695Z",
+          "recordingId": "apple_music:1728721637",
+          "artist": "G Jones",
+          "song": "222 / Unknowable",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/fc/0f/5bfc0f6b-fc2e-cdea-8a10-ec4801bd8312/mzaf_3728867880503625533.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7e29345dab639b1bf8b2dec55e24b78c61051402f51cffbbe00b695ddcb7ec4"
+        },
+        "metadataSha256": "2e8913b1a494cf47675683c9df59fa55df5e3bb97e2ebbe5a0bb536eb89ae149",
+        "anchorRecordingId": "apple_music:1728721639",
+        "anchorArtistName": "G Jones",
+        "anchorTrackName": "Arbiter's Theme"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Different Sound",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f9/52/aaf952b3-26cc-4b18-4d90-c56e57bdc8b0/mzaf_3855068776918556782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/fd/74/d4fd74f6-adc4-2b9e-3005-6aa694760238/192641202209_.jpg/600x600bb.jpg",
+        "release_date": "2018-10-26",
+        "duration_sec": "122.107",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "source_url": "https://music.apple.com/us/album/different-sound/1728721306?i=1728721638&uo=4",
+        "recording_id": "apple_music:1728721638",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "G Jones",
+        "song": "Different Sound",
+        "recordingUrl": "https://music.apple.com/us/album/different-sound/1728721306?i=1728721638&uo=4",
+        "recordingId": "apple_music:1728721638",
+        "provider": "apple_music",
+        "appleTrackId": "1728721638",
+        "releaseTitle": "The Ineffable Truth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f9/52/aaf952b3-26cc-4b18-4d90-c56e57bdc8b0/mzaf_3855068776918556782.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arbiters-theme/1728721306?i=1728721639&uo=4",
+        "evidenceLabel": "The Ineffable Truth",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728721306",
+        "appleArtistId": "526152",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/different-sound/1728721306",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "G Jones"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:56.026Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f9/52/aaf952b3-26cc-4b18-4d90-c56e57bdc8b0/mzaf_3855068776918556782.plus.aac.p.m4a",
+          "sha256": "64c64a34dbb6571288b89e591f0898bb2de71668cbc669fdff772fca3beeffb4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fb2dc9ddc693193b51bb897cb7dd16fda0dc2fb40f943eed7895554fa29aa4fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1699601403344992,
+          "checkedAt": "2026-12-18T03:29:56.026Z",
+          "recordingId": "apple_music:1728721638",
+          "artist": "G Jones",
+          "song": "Different Sound",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f9/52/aaf952b3-26cc-4b18-4d90-c56e57bdc8b0/mzaf_3855068776918556782.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc8c234b062a8587e8c27954f9c19d63157d38f59803965dccacb17f736beb2d"
+        },
+        "metadataSha256": "2e8913b1a494cf47675683c9df59fa55df5e3bb97e2ebbe5a0bb536eb89ae149",
+        "anchorRecordingId": "apple_music:1728721639",
+        "anchorArtistName": "G Jones",
+        "anchorTrackName": "Arbiter's Theme"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Phrva",
+        "song": "Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/96/f1/9f96f166-072a-2381-b122-c727f8c88aa7/mzaf_9419286167175819854.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/e8/ca/2be8ca32-fcdd-4f77-3835-cc68cf344ec8/198622739153_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-10-23",
+        "duration_sec": "151.714",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/is-it-all/1770286232?i=1770286234&uo=4",
+        "source_url": "https://music.apple.com/us/album/mind/1770286232?i=1770286235&uo=4",
+        "recording_id": "apple_music:1770286235",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Phrva",
+        "song": "Mind",
+        "recordingUrl": "https://music.apple.com/us/album/mind/1770286232?i=1770286235&uo=4",
+        "recordingId": "apple_music:1770286235",
+        "provider": "apple_music",
+        "appleTrackId": "1770286235",
+        "releaseTitle": "Crave - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/96/f1/9f96f166-072a-2381-b122-c727f8c88aa7/mzaf_9419286167175819854.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/is-it-all/1770286232?i=1770286234&uo=4",
+        "evidenceLabel": "Crave - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1770286232",
+        "appleArtistId": "1742286359",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/mind/1770286232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phrva"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:56.598Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/96/f1/9f96f166-072a-2381-b122-c727f8c88aa7/mzaf_9419286167175819854.plus.aac.p.m4a",
+          "sha256": "275e1ed7cc66c5297dd9c669e8215d1cfa95a0fb0b93805c1e3ccd55aed6395f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74f33b23205fae88be30b68729d1ea4759176efb73364ca13adb3b0aff721b0c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1456241716685147,
+          "checkedAt": "2026-12-18T03:29:56.598Z",
+          "recordingId": "apple_music:1770286235",
+          "artist": "Phrva",
+          "song": "Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/96/f1/9f96f166-072a-2381-b122-c727f8c88aa7/mzaf_9419286167175819854.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0bb28b2a8073c472832e7c4731609ae325597caaf444a715f1963b1f3a207af3"
+        },
+        "metadataSha256": "0050164e850222c8bda3a3679d4291a90e9dc318502918877dcdcc3448480b19",
+        "anchorRecordingId": "apple_music:1770286234",
+        "anchorArtistName": "Phrva",
+        "anchorTrackName": "Is It All"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Ooga",
+        "song": "Brain Legs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/93/b6/fa93b6b3-7a5c-39ad-d084-295f4144eeaf/mzaf_1927547145164860694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/79/31/577931e0-f702-6ec3-74f0-7324863bef37/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-11-15",
+        "duration_sec": "196.364",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bloodstone/1777659533?i=1777659534&uo=4",
+        "source_url": "https://music.apple.com/us/album/brain-legs/1777659533?i=1777659535&uo=4",
+        "recording_id": "apple_music:1777659535",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Ooga",
+        "song": "Brain Legs",
+        "recordingUrl": "https://music.apple.com/us/album/brain-legs/1777659533?i=1777659535&uo=4",
+        "recordingId": "apple_music:1777659535",
+        "provider": "apple_music",
+        "appleTrackId": "1777659535",
+        "releaseTitle": "Brain Legs - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/93/b6/fa93b6b3-7a5c-39ad-d084-295f4144eeaf/mzaf_1927547145164860694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bloodstone/1777659533?i=1777659534&uo=4",
+        "evidenceLabel": "Brain Legs - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1777659533",
+        "appleArtistId": "1530299236",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/brain-legs/1777659533",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ooga"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:50.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/93/b6/fa93b6b3-7a5c-39ad-d084-295f4144eeaf/mzaf_1927547145164860694.plus.aac.p.m4a",
+          "sha256": "897fd1cef9736a6311f5cbf23199df7a27cf6299a5bd1408bc22476c74623466",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015782,
+            "pcmBytes": 5298880
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a3633feecd4a78688ac843ea273abb67a4cedd662eef3611c059adbb36b701df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176440549002523,
+          "checkedAt": "2026-12-18T03:29:50.059Z",
+          "recordingId": "apple_music:1777659535",
+          "artist": "Ooga",
+          "song": "Brain Legs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/93/b6/fa93b6b3-7a5c-39ad-d084-295f4144eeaf/mzaf_1927547145164860694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "93001c62da39ce2114cee841edff2a24243f97211ac032580619ca970a746e86"
+        },
+        "metadataSha256": "1aab0f8d8aa840e10f922507eb88752fb87f1878ff297427d4ebc8faecbc92bc",
+        "anchorRecordingId": "apple_music:1777659534",
+        "anchorArtistName": "Ooga",
+        "anchorTrackName": "Bloodstone"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Ooga",
+        "song": "Goin' Dumb",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/d4/8b/56d48b1a-5ed8-abef-661c-fa33a7977066/mzaf_1531998805586359685.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/79/31/577931e0-f702-6ec3-74f0-7324863bef37/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-11-15",
+        "duration_sec": "192.0",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bloodstone/1777659533?i=1777659534&uo=4",
+        "source_url": "https://music.apple.com/us/album/goin-dumb/1777659533?i=1777659536&uo=4",
+        "recording_id": "apple_music:1777659536",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Ooga",
+        "song": "Goin' Dumb",
+        "recordingUrl": "https://music.apple.com/us/album/goin-dumb/1777659533?i=1777659536&uo=4",
+        "recordingId": "apple_music:1777659536",
+        "provider": "apple_music",
+        "appleTrackId": "1777659536",
+        "releaseTitle": "Brain Legs - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/d4/8b/56d48b1a-5ed8-abef-661c-fa33a7977066/mzaf_1531998805586359685.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bloodstone/1777659533?i=1777659534&uo=4",
+        "evidenceLabel": "Brain Legs - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1777659533",
+        "appleArtistId": "1530299236",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/goin-dumb/1777659533",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ooga"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:57.882Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/d4/8b/56d48b1a-5ed8-abef-661c-fa33a7977066/mzaf_1531998805586359685.plus.aac.p.m4a",
+          "sha256": "0e9ed8247b3de654c888f8eeaec4c725a36a5c43a315450245ba94205978117b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020499,
+            "pcmBytes": 5299712
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a3633feecd4a78688ac843ea273abb67a4cedd662eef3611c059adbb36b701df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145740154326135,
+          "checkedAt": "2026-12-18T03:29:57.882Z",
+          "recordingId": "apple_music:1777659536",
+          "artist": "Ooga",
+          "song": "Goin' Dumb",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/d4/8b/56d48b1a-5ed8-abef-661c-fa33a7977066/mzaf_1531998805586359685.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25eb088cca6cdfd2c53ce24cf75f934edc4140364af3262092637299d980d704"
+        },
+        "metadataSha256": "1aab0f8d8aa840e10f922507eb88752fb87f1878ff297427d4ebc8faecbc92bc",
+        "anchorRecordingId": "apple_music:1777659534",
+        "anchorArtistName": "Ooga",
+        "anchorTrackName": "Bloodstone"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Fake Two Piece",
+        "song": "Gen Bee",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/98/0a/b4980a75-f69c-781a-95ac-c4dd678f8e75/mzaf_17304718412292287086.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/ea/cc/b0eacc69-7835-05ef-d029-1bb79760b2a0/820200505583.jpg/600x600bb.jpg",
+        "release_date": "2026-04-03",
+        "duration_sec": "233.143",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/machinist/1882516918?i=1882516923&uo=4",
+        "source_url": "https://music.apple.com/us/album/gen-bee/1882516918?i=1882516921&uo=4",
+        "recording_id": "apple_music:1882516921",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Fake Two Piece",
+        "song": "Gen Bee",
+        "recordingUrl": "https://music.apple.com/us/album/gen-bee/1882516918?i=1882516921&uo=4",
+        "recordingId": "apple_music:1882516921",
+        "provider": "apple_music",
+        "appleTrackId": "1882516921",
+        "releaseTitle": "Gen Bee / Machinist - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/98/0a/b4980a75-f69c-781a-95ac-c4dd678f8e75/mzaf_17304718412292287086.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/machinist/1882516918?i=1882516923&uo=4",
+        "evidenceLabel": "Gen Bee / Machinist - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1882516918",
+        "appleArtistId": "1667377835",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/gen-bee/1882516918",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fake Two Piece"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:49.093Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/98/0a/b4980a75-f69c-781a-95ac-c4dd678f8e75/mzaf_17304718412292287086.plus.aac.p.m4a",
+          "sha256": "021c6202508bf9f99f5cf8966eb2c4665fc410d01ebf4d12674e3673a95f5243",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009615,
+            "pcmBytes": 5297792
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f73bd3033fc58291d150f89ea7f57746684250fb30e2e46e06aa187c6c871ff4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148998985334708,
+          "checkedAt": "2026-12-18T03:29:49.093Z",
+          "recordingId": "apple_music:1882516921",
+          "artist": "Fake Two Piece",
+          "song": "Gen Bee",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/98/0a/b4980a75-f69c-781a-95ac-c4dd678f8e75/mzaf_17304718412292287086.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b17db665bcdcfaaf74c1e5f3dfa21fe5bcc68eaa1e4083c301e3aeb99b6f98d"
+        },
+        "metadataSha256": "36d0c1d5af68477cc05281abb0f1770a8fdcc536ad65917daf302d22c4c5027d",
+        "anchorRecordingId": "apple_music:1882516923",
+        "anchorArtistName": "Fake Two Piece",
+        "anchorTrackName": "Machinist"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "FURTHA",
+        "song": "Get Started",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/d9/4b/6ad94b1c-a3da-876a-5c19-70fd7310e43b/mzaf_17828916156585710832.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/7e/a8/1b7ea87c-0f5b-7295-cb64-c263d88c6df4/824296110195_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-14",
+        "duration_sec": "164.571",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/out-of-sight/1888251384?i=1888251687&uo=4",
+        "source_url": "https://music.apple.com/us/album/get-started/1888251384?i=1888251386&uo=4",
+        "recording_id": "apple_music:1888251386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "FURTHA",
+        "song": "Get Started",
+        "recordingUrl": "https://music.apple.com/us/album/get-started/1888251384?i=1888251386&uo=4",
+        "recordingId": "apple_music:1888251386",
+        "provider": "apple_music",
+        "appleTrackId": "1888251386",
+        "releaseTitle": "Midnight Club - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/d9/4b/6ad94b1c-a3da-876a-5c19-70fd7310e43b/mzaf_17828916156585710832.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/out-of-sight/1888251384?i=1888251687&uo=4",
+        "evidenceLabel": "Midnight Club - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888251384",
+        "appleArtistId": "1715230678",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/get-started/1888251384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FURTHA"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:49.900Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/d9/4b/6ad94b1c-a3da-876a-5c19-70fd7310e43b/mzaf_17828916156585710832.plus.aac.p.m4a",
+          "sha256": "f3813951c9bb09c9fd0503ee0ee89794d6f983971d66d428cd2c0ba1fc0fa946",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "431fa3b3932f52fd36dbe086ff4efe61a7bf0ddba6d1fb1f778381d2b5d72308",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188542019338066,
+          "checkedAt": "2026-12-18T03:29:49.900Z",
+          "recordingId": "apple_music:1888251386",
+          "artist": "FURTHA",
+          "song": "Get Started",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/d9/4b/6ad94b1c-a3da-876a-5c19-70fd7310e43b/mzaf_17828916156585710832.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cae90af3cb239400a3faf14391654b4a36291490159651de4107a08983a244b"
+        },
+        "metadataSha256": "ed434fae3ec1e625fc958d3698c9d14a3920e70e264b52201ae68aea4671e4bb",
+        "anchorRecordingId": "apple_music:1888251687",
+        "anchorArtistName": "FURTHA",
+        "anchorTrackName": "Out of Sight"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Ippei Nakamura",
+        "song": "Nabiki",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/36/c9/e236c9b8-1d06-3f67-252d-261fd68f377a/mzaf_544407316596965535.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/72/03/c9720371-c2de-615f-2643-cf97b81162fb/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-17",
+        "duration_sec": "298.209",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/genya/6778106286?i=6778106440&uo=4",
+        "source_url": "https://music.apple.com/us/album/nabiki/6778106286?i=6778106445&uo=4",
+        "recording_id": "apple_music:6778106445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Ippei Nakamura",
+        "song": "Nabiki",
+        "recordingUrl": "https://music.apple.com/us/album/nabiki/6778106286?i=6778106445&uo=4",
+        "recordingId": "apple_music:6778106445",
+        "provider": "apple_music",
+        "appleTrackId": "6778106445",
+        "releaseTitle": "Hyou - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/36/c9/e236c9b8-1d06-3f67-252d-261fd68f377a/mzaf_544407316596965535.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/genya/6778106286?i=6778106440&uo=4",
+        "evidenceLabel": "Hyou - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6778106286",
+        "appleArtistId": "6778106439",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/nabiki/6778106286",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ippei Nakamura"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:53.914Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/36/c9/e236c9b8-1d06-3f67-252d-261fd68f377a/mzaf_544407316596965535.plus.aac.p.m4a",
+          "sha256": "007703601020bcc7276397621a30321d05e2104ded60671b086c470238c06399",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82fd38f8582a447da6b66ad79a7f6d2d71b949e3707ee95bc5ece564ff6825ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.192140499005261,
+          "checkedAt": "2026-12-18T03:29:53.914Z",
+          "recordingId": "apple_music:6778106445",
+          "artist": "Ippei Nakamura",
+          "song": "Nabiki",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/36/c9/e236c9b8-1d06-3f67-252d-261fd68f377a/mzaf_544407316596965535.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9285f5ddb3b61b1e3f4fffae2e3ebd132d8e6a845de10b36f0b6a0a08c42a7ad"
+        },
+        "metadataSha256": "33409c41ce0185e3255d71f5cecec54e8ebb00d6b27131a6a07ce9c40fa9eccc",
+        "anchorRecordingId": "apple_music:6778106440",
+        "anchorArtistName": "Ippei Nakamura",
+        "anchorTrackName": "Genya"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Ippei Nakamura",
+        "song": "Setsugen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/0e/b1/220eb10b-3a05-beb9-4c9c-619957d6807b/mzaf_5703709956109166859.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/72/03/c9720371-c2de-615f-2643-cf97b81162fb/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-17",
+        "duration_sec": "290.722",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/genya/6778106286?i=6778106440&uo=4",
+        "source_url": "https://music.apple.com/us/album/setsugen/6778106286?i=6778106448&uo=4",
+        "recording_id": "apple_music:6778106448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Ippei Nakamura",
+        "song": "Setsugen",
+        "recordingUrl": "https://music.apple.com/us/album/setsugen/6778106286?i=6778106448&uo=4",
+        "recordingId": "apple_music:6778106448",
+        "provider": "apple_music",
+        "appleTrackId": "6778106448",
+        "releaseTitle": "Hyou - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/0e/b1/220eb10b-3a05-beb9-4c9c-619957d6807b/mzaf_5703709956109166859.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/genya/6778106286?i=6778106440&uo=4",
+        "evidenceLabel": "Hyou - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6778106286",
+        "appleArtistId": "6778106439",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/setsugen/6778106286",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ippei Nakamura"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:58.136Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/0e/b1/220eb10b-3a05-beb9-4c9c-619957d6807b/mzaf_5703709956109166859.plus.aac.p.m4a",
+          "sha256": "6856749d828807766298f5e8bd651f13b286f516e8bd6b0a9620619cd1daac67",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82fd38f8582a447da6b66ad79a7f6d2d71b949e3707ee95bc5ece564ff6825ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1461041593317396,
+          "checkedAt": "2026-12-18T03:29:58.136Z",
+          "recordingId": "apple_music:6778106448",
+          "artist": "Ippei Nakamura",
+          "song": "Setsugen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/0e/b1/220eb10b-3a05-beb9-4c9c-619957d6807b/mzaf_5703709956109166859.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2bd62d1f54d0e5eb7587b4ee57314334c8d73d083269752d875a9ef59c30aec1"
+        },
+        "metadataSha256": "33409c41ce0185e3255d71f5cecec54e8ebb00d6b27131a6a07ce9c40fa9eccc",
+        "anchorRecordingId": "apple_music:6778106440",
+        "anchorArtistName": "Ippei Nakamura",
+        "anchorTrackName": "Genya"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Nyquist",
+        "song": "Polarities",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/f0/05/4df005f1-90a2-6cad-830f-73949b74eb01/mzaf_6192888373777705031.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/58/ed/1b58ed95-34e7-ab89-5762-92dd6e67e0ce/885975997179_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-24",
+        "duration_sec": "225.542",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/forest-of-the-arcadian/6789568137?i=6789568139&uo=4",
+        "source_url": "https://music.apple.com/us/album/polarities/6789568137?i=6789568141&uo=4",
+        "recording_id": "apple_music:6789568141",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Nyquist",
+        "song": "Polarities",
+        "recordingUrl": "https://music.apple.com/us/album/polarities/6789568137?i=6789568141&uo=4",
+        "recordingId": "apple_music:6789568141",
+        "provider": "apple_music",
+        "appleTrackId": "6789568141",
+        "releaseTitle": "Forest of the Arcadian - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/f0/05/4df005f1-90a2-6cad-830f-73949b74eb01/mzaf_6192888373777705031.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/forest-of-the-arcadian/6789568137?i=6789568139&uo=4",
+        "evidenceLabel": "Forest of the Arcadian - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6789568137",
+        "appleArtistId": "1507266930",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/polarities/6789568137",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nyquist"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:52.671Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/f0/05/4df005f1-90a2-6cad-830f-73949b74eb01/mzaf_6192888373777705031.plus.aac.p.m4a",
+          "sha256": "bd7930bcce2ec1389e5a46bdd882332e09e4190a8059c9f19f799d8659e08fec",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.013991,
+            "pcmBytes": 5298564
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "158f604bd57dbdfa462ca6663c56ea73e992b1035b17dcce2729b0c19d394691",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143627972657132,
+          "checkedAt": "2026-12-18T03:29:52.671Z",
+          "recordingId": "apple_music:6789568141",
+          "artist": "Nyquist",
+          "song": "Polarities",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/f0/05/4df005f1-90a2-6cad-830f-73949b74eb01/mzaf_6192888373777705031.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3782e3b54932b0ac9f28e908819f5e10548aef6f844a86bac57b276f0cbbf1b9"
+        },
+        "metadataSha256": "45e8651e7f6eb5fa3e9a0036766bea12763c3c60b10485b060f682b02286a933",
+        "anchorRecordingId": "apple_music:6789568139",
+        "anchorArtistName": "Nyquist",
+        "anchorTrackName": "Forest of the Arcadian"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Nyquist",
+        "song": "Want You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/24/9b/7d249bf2-0ce1-d9c4-b8d3-e7f7afadec98/mzaf_17651794973883375369.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/58/ed/1b58ed95-34e7-ab89-5762-92dd6e67e0ce/885975997179_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-24",
+        "duration_sec": "170.0",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/forest-of-the-arcadian/6789568137?i=6789568139&uo=4",
+        "source_url": "https://music.apple.com/us/album/want-you/6789568137?i=6789568142&uo=4",
+        "recording_id": "apple_music:6789568142",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Nyquist",
+        "song": "Want You",
+        "recordingUrl": "https://music.apple.com/us/album/want-you/6789568137?i=6789568142&uo=4",
+        "recordingId": "apple_music:6789568142",
+        "provider": "apple_music",
+        "appleTrackId": "6789568142",
+        "releaseTitle": "Forest of the Arcadian - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/24/9b/7d249bf2-0ce1-d9c4-b8d3-e7f7afadec98/mzaf_17651794973883375369.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/forest-of-the-arcadian/6789568137?i=6789568139&uo=4",
+        "evidenceLabel": "Forest of the Arcadian - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6789568137",
+        "appleArtistId": "1507266930",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/want-you/6789568137",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nyquist"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:58.780Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/24/9b/7d249bf2-0ce1-d9c4-b8d3-e7f7afadec98/mzaf_17651794973883375369.plus.aac.p.m4a",
+          "sha256": "4988fab0d81e0bc611ed9fa5a8cbb61de1bff6dd07fa98d7b4ccf5e81d9a4fd7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003447,
+            "pcmBytes": 5296704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "158f604bd57dbdfa462ca6663c56ea73e992b1035b17dcce2729b0c19d394691",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1071708193334477,
+          "checkedAt": "2026-12-18T03:29:58.780Z",
+          "recordingId": "apple_music:6789568142",
+          "artist": "Nyquist",
+          "song": "Want You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/24/9b/7d249bf2-0ce1-d9c4-b8d3-e7f7afadec98/mzaf_17651794973883375369.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a3cd2a9ecc958deac386758720af319003b83a934f63755b00cd341844580ab"
+        },
+        "metadataSha256": "45e8651e7f6eb5fa3e9a0036766bea12763c3c60b10485b060f682b02286a933",
+        "anchorRecordingId": "apple_music:6789568139",
+        "anchorArtistName": "Nyquist",
+        "anchorTrackName": "Forest of the Arcadian"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "DEADPAN",
+        "song": "MISSED CALL",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/11/2d/17112d28-a5d0-cd3d-ab64-6f8c473a0c65/mzaf_8833778750878839985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/94/7a/5f947a96-7bf4-0359-b39d-ee22a9ad70d2/881453462184_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-08-12",
+        "duration_sec": "178.286",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sludge/6796735654?i=6796735655&uo=4",
+        "source_url": "https://music.apple.com/us/album/missed-call/6796735654?i=6796735656&uo=4",
+        "recording_id": "apple_music:6796735656",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "DEADPAN",
+        "song": "MISSED CALL",
+        "recordingUrl": "https://music.apple.com/us/album/missed-call/6796735654?i=6796735656&uo=4",
+        "recordingId": "apple_music:6796735656",
+        "provider": "apple_music",
+        "appleTrackId": "6796735656",
+        "releaseTitle": "MISSED CALL - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/11/2d/17112d28-a5d0-cd3d-ab64-6f8c473a0c65/mzaf_8833778750878839985.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sludge/6796735654?i=6796735655&uo=4",
+        "evidenceLabel": "MISSED CALL - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6796735654",
+        "appleArtistId": "1854964423",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/missed-call/6796735654",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DEADPAN"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:53.003Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/11/2d/17112d28-a5d0-cd3d-ab64-6f8c473a0c65/mzaf_8833778750878839985.plus.aac.p.m4a",
+          "sha256": "0e4698ae6eb53e04f2753ffa3621b05cb403f7b2115a4699333196dd097ea8f2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9f5620d1d53a635ff96ea94569157dd533434e95f6ba9d74efffbb4e2900b0be",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13419218333375,
+          "checkedAt": "2026-12-18T03:29:53.003Z",
+          "recordingId": "apple_music:6796735656",
+          "artist": "DEADPAN",
+          "song": "MISSED CALL",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/11/2d/17112d28-a5d0-cd3d-ab64-6f8c473a0c65/mzaf_8833778750878839985.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee928dc2148a787c1b2baec7bf94cd3ed41b5003abee7651836d72cd11f88683"
+        },
+        "metadataSha256": "06f1f7a08356843f6cf7bc0be96fa634d841d2f42265427b86a6316c7c1a8fd6",
+        "anchorRecordingId": "apple_music:6796735655",
+        "anchorArtistName": "DEADPAN",
+        "anchorTrackName": "SLUDGE"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Blurrd Vzn",
+        "song": "FEEL THE RHYTHM",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/7e/12/397e1265-6c3a-a13f-dbc5-0b5946fcd647/mzaf_8751723688320577164.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/51/3f/89513f83-7a58-8bd8-253f-9e1c1eda265e/881453849831_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-23",
+        "duration_sec": "185.143",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/palace/6808294223?i=6808294224&uo=4",
+        "source_url": "https://music.apple.com/us/album/feel-the-rhythm/6808294223?i=6808294225&uo=4",
+        "recording_id": "apple_music:6808294225",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Blurrd Vzn",
+        "song": "FEEL THE RHYTHM",
+        "recordingUrl": "https://music.apple.com/us/album/feel-the-rhythm/6808294223?i=6808294225&uo=4",
+        "recordingId": "apple_music:6808294225",
+        "provider": "apple_music",
+        "appleTrackId": "6808294225",
+        "releaseTitle": "PALACE - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/7e/12/397e1265-6c3a-a13f-dbc5-0b5946fcd647/mzaf_8751723688320577164.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/palace/6808294223?i=6808294224&uo=4",
+        "evidenceLabel": "PALACE - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6808294223",
+        "appleArtistId": "1494320034",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/feel-the-rhythm/6808294223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blurrd Vzn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:55.659Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/7e/12/397e1265-6c3a-a13f-dbc5-0b5946fcd647/mzaf_8751723688320577164.plus.aac.p.m4a",
+          "sha256": "2869c880478420586a3afe15777fbbdc4d9dca354b541d13e549fdde81781b85",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba3adbe2351ec2c2a49f1bbf0dbd5d9ab59031304b9465ba985302c0006dc97b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144977839342076,
+          "checkedAt": "2026-12-18T03:29:55.659Z",
+          "recordingId": "apple_music:6808294225",
+          "artist": "Blurrd Vzn",
+          "song": "FEEL THE RHYTHM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/7e/12/397e1265-6c3a-a13f-dbc5-0b5946fcd647/mzaf_8751723688320577164.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c50071a3285cf619f2c6db829eafbb561c5bc9a9759bf5ba4c134d68375eb8d6"
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:6808294224",
+        "anchorArtistName": "Blurrd Vzn",
+        "anchorTrackName": "PALACE"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Blurrd Vzn",
+        "song": "LOSING MY MIND",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/10/e8/6c10e861-dffe-15a0-26d0-bbcd09e13daa/mzaf_10512683715845294263.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/51/3f/89513f83-7a58-8bd8-253f-9e1c1eda265e/881453849831_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-23",
+        "duration_sec": "233.143",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/palace/6808294223?i=6808294224&uo=4",
+        "source_url": "https://music.apple.com/us/album/losing-my-mind/6808294223?i=6808294226&uo=4",
+        "recording_id": "apple_music:6808294226",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Blurrd Vzn",
+        "song": "LOSING MY MIND",
+        "recordingUrl": "https://music.apple.com/us/album/losing-my-mind/6808294223?i=6808294226&uo=4",
+        "recordingId": "apple_music:6808294226",
+        "provider": "apple_music",
+        "appleTrackId": "6808294226",
+        "releaseTitle": "PALACE - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/10/e8/6c10e861-dffe-15a0-26d0-bbcd09e13daa/mzaf_10512683715845294263.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/palace/6808294223?i=6808294224&uo=4",
+        "evidenceLabel": "PALACE - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6808294223",
+        "appleArtistId": "1494320034",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/losing-my-mind/6808294223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blurrd Vzn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:03.507Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/10/e8/6c10e861-dffe-15a0-26d0-bbcd09e13daa/mzaf_10512683715845294263.plus.aac.p.m4a",
+          "sha256": "e476473172651387b19cc90ba6e6e3e0de352591b66a50b0a05e4fcbbab4acd7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba3adbe2351ec2c2a49f1bbf0dbd5d9ab59031304b9465ba985302c0006dc97b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142498674344046,
+          "checkedAt": "2026-12-18T03:30:03.507Z",
+          "recordingId": "apple_music:6808294226",
+          "artist": "Blurrd Vzn",
+          "song": "LOSING MY MIND",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/10/e8/6c10e861-dffe-15a0-26d0-bbcd09e13daa/mzaf_10512683715845294263.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ed0d60e2bda1663f3fdbddc14979ceac4a0a2765b0104717d96fe4d87e1b64d"
+        },
+        "metadataSha256": "b86cd6f39098991c8b1a188c26cdbe888f457cf9d170ad100f99802325564030",
+        "anchorRecordingId": "apple_music:6808294224",
+        "anchorArtistName": "Blurrd Vzn",
+        "anchorTrackName": "PALACE"
       }
     }
   ],

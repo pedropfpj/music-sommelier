@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "microsound",
-  "checkedAt": "2026-12-15T01:01:40.541Z",
+  "checkedAt": "2026-12-18T03:30:49.440Z",
   "records": [
     {
       "row": {
@@ -988,6 +988,742 @@
           "receiptSha256": "69d8406fce41d140976f90617aa2be110c5d1ad4d6578371c71ccfe7acda6594",
           "approvedInputRecordSha256": "366930bc27afe2d845d4e830717bde07ac67c272f7d7c89b1185ccd0f23414fc"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Alva Noto",
+        "song": "Uni Mia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/35/32/1335324f-4281-2a36-fca4-52db51a6a875/mzaf_1521889252486571762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c3/f4/87/c3f487d5-6193-7601-bafc-7299f099d2ef/5056163017923_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-16",
+        "duration_sec": "352.36",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/uni-sub/1509735342?i=1509735356&uo=4",
+        "source_url": "https://music.apple.com/de/album/uni-mia/1509735342?i=1509735362&uo=4",
+        "recording_id": "apple_music:1509735362",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Alva Noto",
+        "song": "Uni Mia",
+        "recordingUrl": "https://music.apple.com/de/album/uni-mia/1509735342?i=1509735362&uo=4",
+        "recordingId": "apple_music:1509735362",
+        "provider": "apple_music",
+        "appleTrackId": "1509735362",
+        "releaseTitle": "Unieqav",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/35/32/1335324f-4281-2a36-fca4-52db51a6a875/mzaf_1521889252486571762.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/uni-sub/1509735342?i=1509735356&uo=4",
+        "evidenceLabel": "Unieqav",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1509735342",
+        "appleArtistId": "27060192",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/uni-mia/1509735342",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alva Noto"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:43.136Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/35/32/1335324f-4281-2a36-fca4-52db51a6a875/mzaf_1521889252486571762.plus.aac.p.m4a",
+          "sha256": "9a6cab0f18669b3dee819a8173bc95649ea287994ab01e89ce48d60551c5348d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f78a8f63f1b0f2ab863b52eebc18ecf8e9a1994d29944b992b2cbaa850273fdc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1542169460032157,
+          "checkedAt": "2026-12-18T03:30:43.136Z",
+          "recordingId": "apple_music:1509735362",
+          "artist": "Alva Noto",
+          "song": "Uni Mia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/35/32/1335324f-4281-2a36-fca4-52db51a6a875/mzaf_1521889252486571762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "41270c5c10b70e2535429b2b0d06d346285e6db8281155fb0df48528015e21e4"
+        },
+        "metadataSha256": "d93cb194ecca4637a2953de7ddcc60d7c8d1429c19e63fb22fdfd414c1ac89ff",
+        "anchorRecordingId": "apple_music:1509735356",
+        "anchorArtistName": "Alva Noto",
+        "anchorTrackName": "Uni Sub"
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Vladislav Delay",
+        "song": "Isovitutus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/50/52/81/505281a6-7b5f-4c1e-a8f3-11f525ef5536/mzaf_10561758744945843102.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/00/82/ea/0082eaf3-a01f-7eac-897f-29cd6da4fc72/12635.jpg/600x600bb.jpg",
+        "release_date": "2022-07-15",
+        "duration_sec": "131.0",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/isosusi/1621417867?i=1621417872&uo=4",
+        "source_url": "https://music.apple.com/us/album/isovitutus/1621417867?i=1621417868&uo=4",
+        "recording_id": "apple_music:1621417868",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Vladislav Delay",
+        "song": "Isovitutus",
+        "recordingUrl": "https://music.apple.com/us/album/isovitutus/1621417867?i=1621417868&uo=4",
+        "recordingId": "apple_music:1621417868",
+        "provider": "apple_music",
+        "appleTrackId": "1621417868",
+        "releaseTitle": "Isoviha",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/50/52/81/505281a6-7b5f-4c1e-a8f3-11f525ef5536/mzaf_10561758744945843102.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/isosusi/1621417867?i=1621417872&uo=4",
+        "evidenceLabel": "Isoviha",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1621417867",
+        "appleArtistId": "14822359",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/isovitutus/1621417867",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vladislav Delay"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:42.448Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/50/52/81/505281a6-7b5f-4c1e-a8f3-11f525ef5536/mzaf_10561758744945843102.plus.aac.p.m4a",
+          "sha256": "0868a9d2c449651bb1d95b7ffb947ec07aaf0887f9f3ec81933796ca010932a9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3aba9e27afebd8d409103bd5c1e22f8dc126ca24aa258eb2a47e903be72dfd57",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144673387666743,
+          "checkedAt": "2026-12-18T03:30:42.448Z",
+          "recordingId": "apple_music:1621417868",
+          "artist": "Vladislav Delay",
+          "song": "Isovitutus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/50/52/81/505281a6-7b5f-4c1e-a8f3-11f525ef5536/mzaf_10561758744945843102.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac4937a46b9ace07592a21726d0f3349735933daef7803c3d87e4b1701af866a"
+        },
+        "metadataSha256": "0114e1f4fca43b933bc706623776edef9c6b41f65b7e54653db3a4f00f968c4b",
+        "anchorRecordingId": "apple_music:1621417872",
+        "anchorArtistName": "Vladislav Delay",
+        "anchorTrackName": "Isosusi"
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Vladislav Delay",
+        "song": "Isonuha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/8d/70/808d70c9-c563-0163-7c55-f3b4b207674d/mzaf_7479035967209574896.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/00/82/ea/0082eaf3-a01f-7eac-897f-29cd6da4fc72/12635.jpg/600x600bb.jpg",
+        "release_date": "2022-07-15",
+        "duration_sec": "170.0",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/isosusi/1621417867?i=1621417872&uo=4",
+        "source_url": "https://music.apple.com/us/album/isonuha/1621417867?i=1621417874&uo=4",
+        "recording_id": "apple_music:1621417874",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Vladislav Delay",
+        "song": "Isonuha",
+        "recordingUrl": "https://music.apple.com/us/album/isonuha/1621417867?i=1621417874&uo=4",
+        "recordingId": "apple_music:1621417874",
+        "provider": "apple_music",
+        "appleTrackId": "1621417874",
+        "releaseTitle": "Isoviha",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/8d/70/808d70c9-c563-0163-7c55-f3b4b207674d/mzaf_7479035967209574896.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/isosusi/1621417867?i=1621417872&uo=4",
+        "evidenceLabel": "Isoviha",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1621417867",
+        "appleArtistId": "14822359",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/isonuha/1621417867",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vladislav Delay"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:49.440Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/8d/70/808d70c9-c563-0163-7c55-f3b4b207674d/mzaf_7479035967209574896.plus.aac.p.m4a",
+          "sha256": "986e5adef5c0c556a2e582ea3349b7bcebcf6af300698239c2968d3777d8b5c9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3aba9e27afebd8d409103bd5c1e22f8dc126ca24aa258eb2a47e903be72dfd57",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141151482664577,
+          "checkedAt": "2026-12-18T03:30:49.440Z",
+          "recordingId": "apple_music:1621417874",
+          "artist": "Vladislav Delay",
+          "song": "Isonuha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/80/8d/70/808d70c9-c563-0163-7c55-f3b4b207674d/mzaf_7479035967209574896.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "75e03ab302c39c14131bcf32f90a57ef26fddf00978d17103fa95f0f3346f5f3"
+        },
+        "metadataSha256": "0114e1f4fca43b933bc706623776edef9c6b41f65b7e54653db3a4f00f968c4b",
+        "anchorRecordingId": "apple_music:1621417872",
+        "anchorArtistName": "Vladislav Delay",
+        "anchorTrackName": "Isosusi"
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Ryoji Ikeda",
+        "song": "data.superhelix",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/f2/7c/6ef27cf2-b6d7-3f1f-9762-04487cef2f6e/mzaf_3160492919047093410.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/5b/37/6c5b37ab-d80e-8f21-57fd-dd5c8850f181/4260115990689.jpg/600x600bb.jpg",
+        "release_date": "2005-12-01",
+        "duration_sec": "148.463",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/data-microhelix/1687772116?i=1687772388&uo=4",
+        "source_url": "https://music.apple.com/gb/album/data-superhelix/1687772116?i=1687772393&uo=4",
+        "recording_id": "apple_music:1687772393",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Ryoji Ikeda",
+        "song": "data.superhelix",
+        "recordingUrl": "https://music.apple.com/gb/album/data-superhelix/1687772116?i=1687772393&uo=4",
+        "recordingId": "apple_music:1687772393",
+        "provider": "apple_music",
+        "appleTrackId": "1687772393",
+        "releaseTitle": "dataplex",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/f2/7c/6ef27cf2-b6d7-3f1f-9762-04487cef2f6e/mzaf_3160492919047093410.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/data-microhelix/1687772116?i=1687772388&uo=4",
+        "evidenceLabel": "dataplex",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687772116",
+        "appleArtistId": "29366802",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/data-superhelix/1687772116",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ryoji Ikeda"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:12.963Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/f2/7c/6ef27cf2-b6d7-3f1f-9762-04487cef2f6e/mzaf_3160492919047093410.plus.aac.p.m4a",
+          "sha256": "18b4b24c555d5c892dfca7bc817f9d4c437a1aa807bf2de97baae130de6049aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aebd8e5fc73b88d70b0a412def57c253c2808a3e629b6991a1838e0b0d9146e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1680225353386398,
+          "checkedAt": "2026-12-18T03:20:12.963Z",
+          "recordingId": "apple_music:1687772393",
+          "artist": "Ryoji Ikeda",
+          "song": "data.superhelix",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/f2/7c/6ef27cf2-b6d7-3f1f-9762-04487cef2f6e/mzaf_3160492919047093410.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3eb5a2bbe344aa169b41b09af3a6432ce983cf4cd76c482782bddac960642f0d"
+        },
+        "metadataSha256": "fb15f2b074fea2a3a1ba33f4d8294ffb06ef4e634517ba7b1713e48afde305f0",
+        "anchorRecordingId": "apple_music:1687772388",
+        "anchorArtistName": "Ryoji Ikeda",
+        "anchorTrackName": "data.microhelix"
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Ryoji Ikeda",
+        "song": "data.minimax",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/30/d2/4430d2ce-daaa-bd14-0e4d-3b8729e45821/mzaf_18358505447645963384.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/5b/37/6c5b37ab-d80e-8f21-57fd-dd5c8850f181/4260115990689.jpg/600x600bb.jpg",
+        "release_date": "2005-12-10",
+        "duration_sec": "188.511",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/data-microhelix/1687772116?i=1687772388&uo=4",
+        "source_url": "https://music.apple.com/us/album/data-minimax/1687772116?i=1687772394&uo=4",
+        "recording_id": "apple_music:1687772394",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Ryoji Ikeda",
+        "song": "data.minimax",
+        "recordingUrl": "https://music.apple.com/us/album/data-minimax/1687772116?i=1687772394&uo=4",
+        "recordingId": "apple_music:1687772394",
+        "provider": "apple_music",
+        "appleTrackId": "1687772394",
+        "releaseTitle": "dataplex",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/30/d2/4430d2ce-daaa-bd14-0e4d-3b8729e45821/mzaf_18358505447645963384.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/data-microhelix/1687772116?i=1687772388&uo=4",
+        "evidenceLabel": "dataplex",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687772116",
+        "appleArtistId": "29366802",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/data-minimax/1687772116",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ryoji Ikeda"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:14.900Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/30/d2/4430d2ce-daaa-bd14-0e4d-3b8729e45821/mzaf_18358505447645963384.plus.aac.p.m4a",
+          "sha256": "22b281b034693d70aaf64b8be02059e652fa8aaf2fe113bfb4fe2fab22974c47",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aebd8e5fc73b88d70b0a412def57c253c2808a3e629b6991a1838e0b0d9146e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141471845338762,
+          "checkedAt": "2026-12-18T03:20:14.900Z",
+          "recordingId": "apple_music:1687772394",
+          "artist": "Ryoji Ikeda",
+          "song": "data.minimax",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/30/d2/4430d2ce-daaa-bd14-0e4d-3b8729e45821/mzaf_18358505447645963384.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d790d8a7351db652761ab14e6b87b1243e8198631aacbda75536531bf7f5acd5"
+        },
+        "metadataSha256": "3e91f6a11cc30e4c531145765292b8d4a95d1edd4b8e65defa8dc44cf8af874a",
+        "anchorRecordingId": "apple_music:1687772388",
+        "anchorArtistName": "Ryoji Ikeda",
+        "anchorTrackName": "data.microhelix"
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Alva Noto",
+        "song": "HYbr:ID Noh Talk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/5c/68/a15c680d-524a-40c0-7045-4f99a7ee73ff/mzaf_4458533737988885874.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/50/43/49504305-7aff-ac32-3781-7c0b5915f5f9/3663729319180_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-07-05",
+        "duration_sec": "391.755",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hybr-id-rehuman/1747974424?i=1747976022&uo=4",
+        "source_url": "https://music.apple.com/us/album/hybr-id-noh-talk/1747974424?i=1747974429&uo=4",
+        "recording_id": "apple_music:1747974429",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Alva Noto",
+        "song": "HYbr:ID Noh Talk",
+        "recordingUrl": "https://music.apple.com/us/album/hybr-id-noh-talk/1747974424?i=1747974429&uo=4",
+        "recordingId": "apple_music:1747974429",
+        "provider": "apple_music",
+        "appleTrackId": "1747974429",
+        "releaseTitle": "HYbr:ID III",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/5c/68/a15c680d-524a-40c0-7045-4f99a7ee73ff/mzaf_4458533737988885874.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hybr-id-rehuman/1747974424?i=1747976022&uo=4",
+        "evidenceLabel": "HYbr:ID III",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1747974424",
+        "appleArtistId": "27060192",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/hybr-id-noh-talk/1747974424",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alva Noto"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:40.615Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/5c/68/a15c680d-524a-40c0-7045-4f99a7ee73ff/mzaf_4458533737988885874.plus.aac.p.m4a",
+          "sha256": "0db75a377ef2e58d3805bf888f34f7890766912e89da23f15c0bd3de9327ca98",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "da63cddf80abb48d0f860057c882aa6b8b7a0a083b33be4e4113a15f8ce92b67",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1054525333237235,
+          "checkedAt": "2026-12-18T03:30:40.615Z",
+          "recordingId": "apple_music:1747974429",
+          "artist": "Alva Noto",
+          "song": "HYbr:ID Noh Talk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/5c/68/a15c680d-524a-40c0-7045-4f99a7ee73ff/mzaf_4458533737988885874.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57ed6c1a0d63b81b9ef6925df2616a185cb7830f109aaaf70dad692a7f6bac32"
+        },
+        "metadataSha256": "879f74e67277d7df878ce36f549284b866544bc3d6af9ce6e69918875ff95cb6",
+        "anchorRecordingId": "apple_music:1747976022",
+        "anchorArtistName": "Alva Noto",
+        "anchorTrackName": "HYbr:ID Rehuman"
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Fennesz",
+        "song": "Love and the Framed Insects",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/64/1b/33641bab-9e79-08cf-41b4-250b749b7700/mzaf_16170184631771963228.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/7e/00/fc7e008a-c8cc-0e68-8fb3-40e3c27c613f/5050580830158.png/600x600bb.jpg",
+        "release_date": "2024-12-04",
+        "duration_sec": "354.307",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heliconia/1773986979?i=1773986980&uo=4",
+        "source_url": "https://music.apple.com/us/album/love-and-the-framed-insects/1773986979?i=1773986981&uo=4",
+        "recording_id": "apple_music:1773986981",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Fennesz",
+        "song": "Love and the Framed Insects",
+        "recordingUrl": "https://music.apple.com/us/album/love-and-the-framed-insects/1773986979?i=1773986981&uo=4",
+        "recordingId": "apple_music:1773986981",
+        "provider": "apple_music",
+        "appleTrackId": "1773986981",
+        "releaseTitle": "Mosaic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/64/1b/33641bab-9e79-08cf-41b4-250b749b7700/mzaf_16170184631771963228.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heliconia/1773986979?i=1773986980&uo=4",
+        "evidenceLabel": "Mosaic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1773986979",
+        "appleArtistId": "250082101",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/love-and-the-framed-insects/1773986979",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fennesz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:46.512Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/64/1b/33641bab-9e79-08cf-41b4-250b749b7700/mzaf_16170184631771963228.plus.aac.p.m4a",
+          "sha256": "17f1d1dfd5dbed37bf1d4967984d1188c36d1e5a867b263f1841a0682bed0fbd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8020190df135946b9a5986ebec2d1a5b020f8dca49b4e01431a5187fe27d7b25",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.201245205664918,
+          "checkedAt": "2026-12-18T03:30:46.512Z",
+          "recordingId": "apple_music:1773986981",
+          "artist": "Fennesz",
+          "song": "Love and the Framed Insects",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/64/1b/33641bab-9e79-08cf-41b4-250b749b7700/mzaf_16170184631771963228.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce6f70e9f7215a47b18cfabb19ef6c39c776b01f9cbf7dc311d1f12cdd5c80a6"
+        },
+        "metadataSha256": "a0de5571c80e5b806ad79e77b102030304ed8639708bd0adc02d0eb2d62b6d18",
+        "anchorRecordingId": "apple_music:1773986980",
+        "anchorArtistName": "Fennesz",
+        "anchorTrackName": "Heliconia"
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Fennesz",
+        "song": "Patterning Heart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/15/8a/c5158a4f-72d1-44d3-a4ad-3369d980cabb/mzaf_1506515715420512684.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/7e/00/fc7e008a-c8cc-0e68-8fb3-40e3c27c613f/5050580830158.png/600x600bb.jpg",
+        "release_date": "2024-12-04",
+        "duration_sec": "451.987",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heliconia/1773986979?i=1773986980&uo=4",
+        "source_url": "https://music.apple.com/us/album/patterning-heart/1773986979?i=1773986984&uo=4",
+        "recording_id": "apple_music:1773986984",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Fennesz",
+        "song": "Patterning Heart",
+        "recordingUrl": "https://music.apple.com/us/album/patterning-heart/1773986979?i=1773986984&uo=4",
+        "recordingId": "apple_music:1773986984",
+        "provider": "apple_music",
+        "appleTrackId": "1773986984",
+        "releaseTitle": "Mosaic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/15/8a/c5158a4f-72d1-44d3-a4ad-3369d980cabb/mzaf_1506515715420512684.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heliconia/1773986979?i=1773986980&uo=4",
+        "evidenceLabel": "Mosaic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1773986979",
+        "appleArtistId": "250082101",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/patterning-heart/1773986979",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fennesz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:46.769Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/15/8a/c5158a4f-72d1-44d3-a4ad-3369d980cabb/mzaf_1506515715420512684.plus.aac.p.m4a",
+          "sha256": "8cd61d5e1889ebff04cdbbd250254188ecaa62b702b6ba1f698ec25177927bdd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8020190df135946b9a5986ebec2d1a5b020f8dca49b4e01431a5187fe27d7b25",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200314725327665,
+          "checkedAt": "2026-12-18T03:30:46.769Z",
+          "recordingId": "apple_music:1773986984",
+          "artist": "Fennesz",
+          "song": "Patterning Heart",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/15/8a/c5158a4f-72d1-44d3-a4ad-3369d980cabb/mzaf_1506515715420512684.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3aaf09b3fdcd191c2cda80bd57b7eca6339d33ac4d4f002cf58f18f1402d6d98"
+        },
+        "metadataSha256": "a0de5571c80e5b806ad79e77b102030304ed8639708bd0adc02d0eb2d62b6d18",
+        "anchorRecordingId": "apple_music:1773986980",
+        "anchorArtistName": "Fennesz",
+        "anchorTrackName": "Heliconia"
       }
     }
   ],

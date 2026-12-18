@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "alternative_rock",
-  "checkedAt": "2026-12-07T17:01:28.649Z",
+  "checkedAt": "2026-12-18T03:15:12.035Z",
   "records": [
     {
       "row": {
@@ -609,6 +609,1230 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-07T17:01:28.649Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Modest Mouse",
+        "song": "Float On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/d2/e6/6ad2e6b3-89e8-00b4-eb27-188b045ebd9d/mzaf_17149316111005193085.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/02/da/f902dad6-7a7e-203a-5648-78e67d42b515/mzi.fcuuybmm.jpg/600x600bb.jpg",
+        "release_date": "2004-03-08",
+        "duration_sec": "208",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/float-on/201257412?i=201257515",
+        "recording_id": "apple_music:201257515",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Modest Mouse",
+        "song": "Float On",
+        "recordingUrl": "https://music.apple.com/us/album/float-on/201257412?i=201257515",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:201257515",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/d2/e6/6ad2e6b3-89e8-00b4-eb27-188b045ebd9d/mzaf_17149316111005193085.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "201257515",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:40.701Z",
+        "appleArtistId": "467112",
+        "appleCollectionId": "201257412",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 18,
+          "url": "https://music.apple.com/us/song/float-on/201257515",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "843a2cb9b1068f4bfbbe44ece83d9880a52a48898648ff43b20517383ed4f766",
+          "durationSec": 30.003447,
+          "method": "afconvert",
+          "pcmBytes": 5296704
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7459d9288453451b59af8551717f71454f5fa9b2d157bd869e55007aaa152fa0",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/02/da/f902dad6-7a7e-203a-5648-78e67d42b515/mzi.fcuuybmm.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1792966156572326
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "The Hives",
+        "song": "Hate to Say I Told You So",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/4c/dd/fe4cdd17-7927-1dc2-8d11-e700a067b89d/mzaf_12011764236677112600.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f5/6a/1b/f56a1bfb-2ec1-d1b7-0798-5820e26096d8/mzi.znivpvqb.jpg/600x600bb.jpg",
+        "release_date": "2000-04-10",
+        "duration_sec": "200",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/hate-to-say-i-told-you-so/279691845?i=279692022",
+        "recording_id": "apple_music:279692022",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "The Hives",
+        "song": "Hate to Say I Told You So",
+        "recordingUrl": "https://music.apple.com/us/album/hate-to-say-i-told-you-so/279691845?i=279692022",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:279692022",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/4c/dd/fe4cdd17-7927-1dc2-8d11-e700a067b89d/mzaf_12011764236677112600.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "279692022",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:43.264Z",
+        "appleArtistId": "994708",
+        "appleCollectionId": "279691845",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/hate-to-say-i-told-you-so/279692022",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "e6014cce1fe074c0238a389f795ce1fe2cd04c5ebd85f511993d72138deb97b7",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e5186297df9e658909bd12041c18df2471e00cb20775019e59b090b220a92926",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f5/6a/1b/f56a1bfb-2ec1-d1b7-0798-5820e26096d8/mzi.znivpvqb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.181380265989516
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Thursday",
+        "song": "War All the Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/7c/f5/807cf51e-8725-b6c2-40d2-b95404d3b8ba/mzaf_2245780906530685826.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/ed/62/7fed6270-bb13-2899-e1d7-9ee94fab682c/06UMGIM10366.rgb.jpg/600x600bb.jpg",
+        "release_date": "2003-09-15",
+        "duration_sec": "272",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/war-all-the-time/1440667932?i=1440667948",
+        "recording_id": "apple_music:1440667948",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Thursday",
+        "song": "War All the Time",
+        "recordingUrl": "https://music.apple.com/us/album/war-all-the-time/1440667932?i=1440667948",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:1440667948",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/7c/f5/807cf51e-8725-b6c2-40d2-b95404d3b8ba/mzaf_2245780906530685826.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440667948",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:43.278Z",
+        "appleArtistId": "1731570",
+        "appleCollectionId": "1440667932",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 21,
+          "url": "https://music.apple.com/us/song/war-all-the-time/1440667948",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "78bac5112ff6bc7750fc2e03601786fe760e293294d82e02a81dd3dfe32619ea",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "70b22045ecf326182939b0b1d326f409fe11ad59da1ceb55409eab7eebb62523",
+          "width": 600,
+          "height": 542,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/ed/62/7fed6270-bb13-2899-e1d7-9ee94fab682c/06UMGIM10366.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.170679680655197
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Metric",
+        "song": "Help I'm Alive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/a4/ee/4ba4eeb5-825c-d88f-cddd-a6db84c8f2bb/mzaf_12642078476074923843.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/cf/11/b4cf11ec-26c7-02a0-0b70-d36a87a36a6c/00875918001964.rgb.jpg/600x600bb.jpg",
+        "release_date": "2008-12-23",
+        "duration_sec": "286",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/help-im-alive/1440945965?i=1440945967",
+        "recording_id": "apple_music:1440945967",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Metric",
+        "song": "Help I'm Alive",
+        "recordingUrl": "https://music.apple.com/us/album/help-im-alive/1440945965?i=1440945967",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:1440945967",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/a4/ee/4ba4eeb5-825c-d88f-cddd-a6db84c8f2bb/mzaf_12642078476074923843.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440945967",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:49.858Z",
+        "appleArtistId": "4125821",
+        "appleCollectionId": "1440945965",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 22,
+          "url": "https://music.apple.com/us/song/help-im-alive/1440945967",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b33919dcc2a74832442993b8fee72ac6d65f90ca6cec565910e5a37499137bbf",
+          "durationSec": 30.009524,
+          "method": "afconvert",
+          "pcmBytes": 5297776
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "75731d581fad3c97a5ccead0402c62845836d566fdd8ecde5e1872a72450c223",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/cf/11/b4cf11ec-26c7-02a0-0b70-d36a87a36a6c/00875918001964.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1591921523284987
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "At the Drive-In",
+        "song": "One Armed Scissor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/e6/39/55e63944-254d-1a21-e61b-c5609accbf14/mzaf_306826350751436631.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/cf/e0/f9cfe0be-f6dd-28f6-4ad2-3c6f0672671c/dj.bccbiggj.jpg/600x600bb.jpg",
+        "release_date": "2000-08-07",
+        "duration_sec": "260",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/one-armed-scissor/516380108?i=516380117",
+        "recording_id": "apple_music:516380117",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "At the Drive-In",
+        "song": "One Armed Scissor",
+        "recordingUrl": "https://music.apple.com/us/album/one-armed-scissor/516380108?i=516380117",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:516380117",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/e6/39/55e63944-254d-1a21-e61b-c5609accbf14/mzaf_306826350751436631.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "516380117",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:49.624Z",
+        "appleArtistId": "41990355",
+        "appleCollectionId": "516380108",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 23,
+          "url": "https://music.apple.com/us/song/one-armed-scissor/516380117",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "2a2fe468f093dc04e70646a43ace9be312969bf240610b5588372e551c301a34",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7b8d3093dc756e24edd0ce01118a36994b439285eb4544cac9d4de5bba010848",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/cf/e0/f9cfe0be-f6dd-28f6-4ad2-3c6f0672671c/dj.bccbiggj.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.172446931673909
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Rilo Kiley",
+        "song": "Silver Lining",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/74/26/1a7426ca-e422-1892-f189-b28232c49176/mzaf_3920328372411180130.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/55/04/a855048c-af40-c2a9-ff2b-2f66ba94f450/mzi.iuwoxipn.jpg/600x600bb.jpg",
+        "release_date": "2007-08-20",
+        "duration_sec": "218",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/silver-lining/261661212?i=261661231",
+        "recording_id": "apple_music:261661231",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Rilo Kiley",
+        "song": "Silver Lining",
+        "recordingUrl": "https://music.apple.com/us/album/silver-lining/261661212?i=261661231",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:261661231",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/74/26/1a7426ca-e422-1892-f189-b28232c49176/mzaf_3920328372411180130.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "261661231",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:50.355Z",
+        "appleArtistId": "5602901",
+        "appleCollectionId": "261661212",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 24,
+          "url": "https://music.apple.com/us/song/silver-lining/261661231",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5c706e7e4016e41551109215a35883b2955eab68344dbb934bed57a4fcf5d056",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "1170dd151089811cd97619880b165af4bd3577bf45fbbd4d4a828169f9e60a16",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/55/04/a855048c-af40-c2a9-ff2b-2f66ba94f450/mzi.iuwoxipn.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.18824046333568
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Vampire Weekend",
+        "song": "A-Punk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/0a/bd/f30abde0-5c89-7ee8-e08e-640acd639de8/mzaf_9840506936884085964.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ba/01/17/ba01176d-e46f-aac5-e1be-4256c26c173e/634904831868.png/600x600bb.jpg",
+        "release_date": "2008-01-29",
+        "duration_sec": "138",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/a-punk/270425072?i=270425151",
+        "recording_id": "apple_music:270425151",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Vampire Weekend",
+        "song": "A-Punk",
+        "recordingUrl": "https://music.apple.com/us/album/a-punk/270425072?i=270425151",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:270425151",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/0a/bd/f30abde0-5c89-7ee8-e08e-640acd639de8/mzaf_9840506936884085964.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "270425151",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:49.988Z",
+        "appleArtistId": "259437105",
+        "appleCollectionId": "270425072",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/a-punk/270425151",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "421faa5c14f6634e1fb87d491c97fb8bba0a9c209ceec98767aa47e19b6848c1",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d9092e930bd2153a39b4ee9b483649f85a7e8d1c0a024f6ea49580089398de78",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ba/01/17/ba01176d-e46f-aac5-e1be-4256c26c173e/634904831868.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1710580119966574
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Arctic Monkeys",
+        "song": "I Bet You Look Good on the Dancefloor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/1e/04/fe1e0418-bb71-7d68-d54b-1cb7a65eb89b/mzaf_17247549451194532748.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/cf/9b/96/cf9b9637-f619-eceb-5382-e9b4d44e74fb/dj.npwkgmai.jpg/600x600bb.jpg",
+        "release_date": "2005-10-17",
+        "duration_sec": "174",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/i-bet-you-look-good-on-the-dancefloor/111153953?i=111153391",
+        "recording_id": "apple_music:111153391",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Arctic Monkeys",
+        "song": "I Bet You Look Good on the Dancefloor",
+        "recordingUrl": "https://music.apple.com/us/album/i-bet-you-look-good-on-the-dancefloor/111153953?i=111153391",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:111153391",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/1e/04/fe1e0418-bb71-7d68-d54b-1cb7a65eb89b/mzaf_17247549451194532748.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "111153391",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:50.561Z",
+        "appleArtistId": "62820413",
+        "appleCollectionId": "111153953",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 29,
+          "url": "https://music.apple.com/us/song/i-bet-you-look-good-on-the-dancefloor/111153391",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "77611caecc7062f61c11bd6a4119d87391a83cdfcae5f6b64711c16b08e4ae43",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9a688d72ae3b2644123faca611ef4171a098a31ce6722b5d1872d0ab0bb6f3cd",
+          "width": 591,
+          "height": 591,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/cf/9b/96/cf9b9637-f619-eceb-5382-e9b4d44e74fb/dj.npwkgmai.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.12642834300705
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Bloc Party",
+        "song": "Banquet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/f8/73/aef8732d-cd86-fafc-a93d-b6e91015db80/mzaf_4000305891865550760.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m03/d14/h21/s06.kpabadxl.jpg/600x600bb.jpg",
+        "release_date": "2005-02-02",
+        "duration_sec": "201",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/banquet/50232347?i=50232355",
+        "recording_id": "apple_music:50232355",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Bloc Party",
+        "song": "Banquet",
+        "recordingUrl": "https://music.apple.com/us/album/banquet/50232347?i=50232355",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:50232355",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/f8/73/aef8732d-cd86-fafc-a93d-b6e91015db80/mzaf_4000305891865550760.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "50232355",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:14:50.429Z",
+        "appleArtistId": "27944896",
+        "appleCollectionId": "50232347",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/banquet/50232355",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5fe09beb81f1f67bfc2169b254eee2492dda853f9351acae36b9006a588ab207",
+          "durationSec": 30.001995,
+          "method": "afconvert",
+          "pcmBytes": 5296448
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "59295b7570cad71d5685fdc2f2df9e56fee90951d55faf820b78ad55729ca8c0",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m03/d14/h21/s06.kpabadxl.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1952466063280514
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Kings of Leon",
+        "song": "Sex On Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/e7/52/9fe75225-7a58-47d3-d570-22ae95bb160d/mzaf_1409968636503833590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/74/25/4c/74254c8b-e03d-44e8-304d-4cde508b8cfb/dj.swemfdrr.jpg/600x600bb.jpg",
+        "release_date": "2008-09-04",
+        "duration_sec": "203",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/sex-on-fire/290302885?i=290303003",
+        "recording_id": "apple_music:290303003",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Kings of Leon",
+        "song": "Sex On Fire",
+        "recordingUrl": "https://music.apple.com/us/album/sex-on-fire/290302885?i=290303003",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:290303003",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/e7/52/9fe75225-7a58-47d3-d570-22ae95bb160d/mzaf_1409968636503833590.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "290303003",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:01.752Z",
+        "appleArtistId": "1883403",
+        "appleCollectionId": "290302885",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 35,
+          "url": "https://music.apple.com/us/song/sex-on-fire/290303003",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "539b74c8cab00371f58b64525dcac8b183f97eae9cf80a5aa75406a28a585495",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c6b73584736da941d9f361aa2b50a8140a6b49171274e9d8277513169e866d08",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/74/25/4c/74254c8b-e03d-44e8-304d-4cde508b8cfb/dj.swemfdrr.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1694351646613046
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Beck",
+        "song": "Lost Cause",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/11/80/1a118009-9e3a-3ee2-6840-1d8571b2208d/mzaf_6037609225070753906.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b7/39/f5/b739f599-a321-9ddf-9691-6f888bd46f97/00602527874692.rgb.jpg/600x600bb.jpg",
+        "release_date": "2002-09-24",
+        "duration_sec": "227",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/lost-cause/1440733298?i=1440733627",
+        "recording_id": "apple_music:1440733627",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Beck",
+        "song": "Lost Cause",
+        "recordingUrl": "https://music.apple.com/us/album/lost-cause/1440733298?i=1440733627",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:1440733627",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/11/80/1a118009-9e3a-3ee2-6840-1d8571b2208d/mzaf_6037609225070753906.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440733627",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:02.063Z",
+        "appleArtistId": "312095",
+        "appleCollectionId": "1440733298",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/lost-cause/1440733627",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "4ddafb2dca95c403fa5e1c314cdcb6d0276bfc974f8a4b349c15e72ae39834db",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7cca33b1822c6ba3d61c20fefa80da97afcf5e95e265358a307b26a96e4890b8",
+          "width": 600,
+          "height": 591,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b7/39/f5/b739f599-a321-9ddf-9691-6f888bd46f97/00602527874692.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1811591033430235
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Death Cab for Cutie",
+        "song": "Crooked Teeth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/e2/a7/22e2a71e-1735-4840-0853-6c595c8ada4c/mzaf_7730157229107592065.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/0d/0c/030d0c02-4186-a22a-ada6-a13348069d8d/075679930491.jpg/600x600bb.jpg",
+        "release_date": "2005-08-30",
+        "duration_sec": "204",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/crooked-teeth/966379289?i=966379423",
+        "recording_id": "apple_music:966379423",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Death Cab for Cutie",
+        "song": "Crooked Teeth",
+        "recordingUrl": "https://music.apple.com/us/album/crooked-teeth/966379289?i=966379423",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:966379423",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/e2/a7/22e2a71e-1735-4840-0853-6c595c8ada4c/mzaf_7730157229107592065.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "966379423",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:02.222Z",
+        "appleArtistId": "5448636",
+        "appleCollectionId": "966379289",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/crooked-teeth/966379423",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "101ad913824e9fcf7730315060f6f27341b7c8e2c5f08fb2d067371b0532ccda",
+          "durationSec": 30.012789,
+          "method": "afconvert",
+          "pcmBytes": 5298352
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9f5ff46689e209f260cdfa599f03d02026ac611b53d2b05c0db86924cb7a00c1",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/0d/0c/030d0c02-4186-a22a-ada6-a13348069d8d/075679930491.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1981410676778
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Brand New",
+        "song": "The Quiet Things That No One Ever Knows",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/03/7b/2c037b3d-15e5-043c-ae77-48af620f586d/mzaf_18335003125563880756.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/66/86/5566866b-0c84-3f85-136f-16d2f402f5be/16CRGIM00067.rgb.jpg/600x600bb.jpg",
+        "release_date": "2003-06-17",
+        "duration_sec": "242",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/the-quiet-things-that-no-one-ever-knows/1440928946?i=1440929115",
+        "recording_id": "apple_music:1440929115",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Brand New",
+        "song": "The Quiet Things That No One Ever Knows",
+        "recordingUrl": "https://music.apple.com/us/album/the-quiet-things-that-no-one-ever-knows/1440928946?i=1440929115",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:1440929115",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/03/7b/2c037b3d-15e5-043c-ae77-48af620f586d/mzaf_18335003125563880756.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440929115",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:02.107Z",
+        "appleArtistId": "3630732",
+        "appleCollectionId": "1440928946",
+        "metadataSha256": "d7ed80986da81339f8d5c98f114e1df3606556e057516f594d60516dd63f1102",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/the-quiet-things-that-no-one-ever-knows/1440929115",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "6638b39894076100402a5dc07945d1116def9dd22f05ea97acb90130b954440c",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "16779e4bc5a55d8d89797e4991df5e1d9285b3bacec8657306bb22a2302b86ff",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/66/86/5566866b-0c84-3f85-136f-16d2f402f5be/16CRGIM00067.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1772879673333434
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "The Darkness",
+        "song": "I Believe in a Thing Called Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/bc/d7/33bcd7a3-226d-7934-74c5-69a2194396de/mzaf_2813611785016804703.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/91/27/2d912790-7afb-df39-4e7f-4f94ef109f07/s02.tbxlhqhj.jpg/600x600bb.jpg",
+        "release_date": "2003-07-07",
+        "duration_sec": "216",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/i-believe-in-a-thing-called-love/6433580?i=6433514",
+        "recording_id": "apple_music:6433514",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "The Darkness",
+        "song": "I Believe in a Thing Called Love",
+        "recordingUrl": "https://music.apple.com/us/album/i-believe-in-a-thing-called-love/6433580?i=6433514",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:6433514",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/bc/d7/33bcd7a3-226d-7934-74c5-69a2194396de/mzaf_2813611785016804703.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6433514",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:02.086Z",
+        "appleArtistId": "2417388",
+        "appleCollectionId": "6433580",
+        "metadataSha256": "16894fa17639ea878241ec68ba15f5340ca3838d4cb74e4235bb1b7666cff259",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 75,
+          "url": "https://music.apple.com/us/song/i-believe-in-a-thing-called-love/6433514",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "839004375f739e35e2fa2875e1d7103725fbfbb9a32876d8c7825958ffe1265f",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d690482024050474cc12974b8298842a5c94a865b0bc6168a4d3d6201725abaf",
+          "width": 600,
+          "height": 594,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/91/27/2d912790-7afb-df39-4e7f-4f94ef109f07/s02.tbxlhqhj.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1541819613190456
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Against Me!",
+        "song": "Thrash Unreal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/9b/9f/479b9f1f-3961-d9e7-2251-a2189e4f5fa3/mzaf_1702718238051510380.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/bc/75/49bc759a-add8-0c5b-de1e-92a366ff7468/dj.wirvkacr.jpg/600x600bb.jpg",
+        "release_date": "2007-07-10",
+        "duration_sec": "254",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/thrash-unreal/258931818?i=258931958",
+        "recording_id": "apple_music:258931958",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Against Me!",
+        "song": "Thrash Unreal",
+        "recordingUrl": "https://music.apple.com/us/album/thrash-unreal/258931818?i=258931958",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:258931958",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/9b/9f/479b9f1f-3961-d9e7-2251-a2189e4f5fa3/mzaf_1702718238051510380.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "258931958",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:02.270Z",
+        "appleArtistId": "6946251",
+        "appleCollectionId": "258931818",
+        "metadataSha256": "16894fa17639ea878241ec68ba15f5340ca3838d4cb74e4235bb1b7666cff259",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 79,
+          "url": "https://music.apple.com/us/song/thrash-unreal/258931958",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "4f31a6ad1d8141d229186b7f9a031caa2d006ac42ea47a5e1f8694506a4a4fb7",
+          "durationSec": 30.009705,
+          "method": "afconvert",
+          "pcmBytes": 5297808
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e3e3f1c797c22bd8c217092be9022c06bdc160a033a6753437b7724fb825db35",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/bc/75/49bc759a-add8-0c5b-de1e-92a366ff7468/dj.wirvkacr.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.128485386664904
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "The Raconteurs",
+        "song": "Steady, As She Goes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/6a/11/696a111c-f50f-71c3-967e-d5ff05982828/mzaf_8098092002621504236.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/19/5b/0b195b52-8699-5d8f-b615-21e152999c3b/196874954003.jpg/600x600bb.jpg",
+        "release_date": "2006-04-24",
+        "duration_sec": "215",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/steady-as-she-goes/6829051525?i=6829051527",
+        "recording_id": "apple_music:6829051527",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "The Raconteurs",
+        "song": "Steady, As She Goes",
+        "recordingUrl": "https://music.apple.com/us/album/steady-as-she-goes/6829051525?i=6829051527",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:6829051527",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/6a/11/696a111c-f50f-71c3-967e-d5ff05982828/mzaf_8098092002621504236.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6829051527",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:02.250Z",
+        "appleArtistId": "129477464",
+        "appleCollectionId": "6829051525",
+        "metadataSha256": "16894fa17639ea878241ec68ba15f5340ca3838d4cb74e4235bb1b7666cff259",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 86,
+          "url": "https://music.apple.com/us/song/steady-as-she-goes/6829051527",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "818d46021f59e451b619235f2db4dd9715aeed3876f471f80883bebb0fa73e79",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "860346d13a807b4ff48845e1020204a18da12d1da1a8fd959672f050d5c4ad70",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/19/5b/0b195b52-8699-5d8f-b615-21e152999c3b/196874954003.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.10892127332862
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Death from Above 1979",
+        "song": "Romantic Rights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/a0/99/04a0997c-f333-ad7f-d26b-34fe4ef94154/mzaf_4379445786488807538.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/af/75/4faf7572-5faf-08fa-0036-66c966247930/s06.jyftvoux.jpg/600x600bb.jpg",
+        "release_date": "2004-10-26",
+        "duration_sec": "195",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/romantic-rights/36510627?i=36510640",
+        "recording_id": "apple_music:36510640",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Death from Above 1979",
+        "song": "Romantic Rights",
+        "recordingUrl": "https://music.apple.com/us/album/romantic-rights/36510627?i=36510640",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:36510640",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/a0/99/04a0997c-f333-ad7f-d26b-34fe4ef94154/mzaf_4379445786488807538.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "36510640",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:06.749Z",
+        "appleArtistId": "31683901",
+        "appleCollectionId": "36510627",
+        "metadataSha256": "16894fa17639ea878241ec68ba15f5340ca3838d4cb74e4235bb1b7666cff259",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 98,
+          "url": "https://music.apple.com/us/song/romantic-rights/36510640",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "21c9e77316f5002e6aad0b5b7ba0e4a1ee0e6d821276b68dc271b602f97ab55e",
+          "durationSec": 30.003991,
+          "method": "afconvert",
+          "pcmBytes": 5296800
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c8524178e531b769864d57c7fbe3bd1811074b09987d1f009f49101e16e509cb",
+          "width": 600,
+          "height": 532,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/af/75/4faf7572-5faf-08fa-0036-66c966247930/s06.jyftvoux.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2053287436653015
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "alternative_rock",
+        "artist": "Klaxons",
+        "song": "Golden Skans",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/64/8a/9c648a23-e9f8-6fdd-e6a9-54a6f825e632/mzaf_3976559455380786359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/d8/44/a3d84461-c712-1115-e38f-2d994200429b/00602517206526.rgb.jpg/600x600bb.jpg",
+        "release_date": "2006-01-22",
+        "duration_sec": "165",
+        "artist_genre": "alternative_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "source_url": "https://music.apple.com/us/album/golden-skans/1442989631?i=1442989941",
+        "recording_id": "apple_music:1442989941",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "alternative_rock",
+        "artist": "Klaxons",
+        "song": "Golden Skans",
+        "recordingUrl": "https://music.apple.com/us/album/golden-skans/1442989631?i=1442989941",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c",
+        "recordingId": "apple_music:1442989941",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2000s Alternative Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/64/8a/9c648a23-e9f8-6fdd-e6a9-54a6f825e632/mzaf_3976559455380786359.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1442989941",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:12.035Z",
+        "appleArtistId": "156248050",
+        "appleCollectionId": "1442989631",
+        "metadataSha256": "16894fa17639ea878241ec68ba15f5340ca3838d4cb74e4235bb1b7666cff259",
+        "playlist": {
+          "name": "2000s Alternative Essentials",
+          "position": 99,
+          "url": "https://music.apple.com/us/song/golden-skans/1442989941",
+          "sha256": "fa07a75efe5060bddeb8ddf6c2e99ecee4ff9939d13977e22013e4849db0fa09",
+          "observedAt": "2026-12-18T03:09:11.879Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "695c21a6c981b2b3ab94bc75e409cd6b857fd50ae94220d08df884d7d3c0d2b1",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "a77690abed768273fd7fde486a9e9c4356d57f556614cc2b7c759cf805d0ff12",
+          "width": 600,
+          "height": 595,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/d8/44/a3d84461-c712-1115-e38f-2d994200429b/00602517206526.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1318761936708106
+        }
       }
     }
   ],

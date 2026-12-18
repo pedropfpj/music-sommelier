@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "coldwave",
-  "checkedAt": "2026-12-17T20:07:36.518Z",
+  "checkedAt": "2026-12-18T03:28:44.195Z",
   "records": [
     {
       "row": {
@@ -1114,6 +1114,736 @@
           "extraPlayCalls": 0,
           "receiptSha256": "2aabdea2b052d452e5f907a6053019941091e630323a84d4d5477419da366868"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Keluar",
+        "song": "Cleo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b6/00/cdb600fd-0e3f-f85e-0a38-764894d5ec8c/mzaf_2714176139991100421.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1d/b4/68/1db46837-788c-5820-1c29-9fb10eac8dfa/192650993396_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-06-23",
+        "duration_sec": "274.286",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vitreum/1444895390?i=1444895401&uo=4",
+        "source_url": "https://music.apple.com/us/album/cleo/1444895390?i=1444895392&uo=4",
+        "recording_id": "apple_music:1444895392",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Keluar",
+        "song": "Cleo",
+        "recordingUrl": "https://music.apple.com/us/album/cleo/1444895390?i=1444895392&uo=4",
+        "recordingId": "apple_music:1444895392",
+        "provider": "apple_music",
+        "appleTrackId": "1444895392",
+        "releaseTitle": "Keluar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b6/00/cdb600fd-0e3f-f85e-0a38-764894d5ec8c/mzaf_2714176139991100421.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vitreum/1444895390?i=1444895401&uo=4",
+        "evidenceLabel": "Keluar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444895390",
+        "appleArtistId": "890438883",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cleo/1444895390",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keluar"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:21.738Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b6/00/cdb600fd-0e3f-f85e-0a38-764894d5ec8c/mzaf_2714176139991100421.plus.aac.p.m4a",
+          "sha256": "8e6220055e3838aedae38abc9074d4580addae6e56147f19da0e7d1eadc61125",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c55df292b245145eb5fa0df71f56fe394b76883041de95d8902420de8fc83b28",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1547125983342066,
+          "checkedAt": "2026-12-18T03:20:21.738Z",
+          "recordingId": "apple_music:1444895392",
+          "artist": "Keluar",
+          "song": "Cleo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b6/00/cdb600fd-0e3f-f85e-0a38-764894d5ec8c/mzaf_2714176139991100421.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "53ad55f2ff3bea54f8bc4bbd5f415c0b8c180a096a4164b149be493fa738e8e1"
+        },
+        "metadataSha256": "fd9f9c20a4ce9cf97b157f3dcd321681de62798408456efc750d66ca2762127d",
+        "anchorRecordingId": "apple_music:1444895401",
+        "anchorArtistName": "Keluar",
+        "anchorTrackName": "Vitreum"
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Keluar",
+        "song": "Surface",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/dd/a4/dddda489-c5d7-55a0-c59d-4ce0cae3ef4c/mzaf_14023946900042408187.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1d/b4/68/1db46837-788c-5820-1c29-9fb10eac8dfa/192650993396_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-06-23",
+        "duration_sec": "200.385",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vitreum/1444895390?i=1444895401&uo=4",
+        "source_url": "https://music.apple.com/us/album/surface/1444895390?i=1444895393&uo=4",
+        "recording_id": "apple_music:1444895393",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Keluar",
+        "song": "Surface",
+        "recordingUrl": "https://music.apple.com/us/album/surface/1444895390?i=1444895393&uo=4",
+        "recordingId": "apple_music:1444895393",
+        "provider": "apple_music",
+        "appleTrackId": "1444895393",
+        "releaseTitle": "Keluar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/dd/a4/dddda489-c5d7-55a0-c59d-4ce0cae3ef4c/mzaf_14023946900042408187.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vitreum/1444895390?i=1444895401&uo=4",
+        "evidenceLabel": "Keluar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444895390",
+        "appleArtistId": "890438883",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/surface/1444895390",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keluar"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:23.289Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/dd/a4/dddda489-c5d7-55a0-c59d-4ce0cae3ef4c/mzaf_14023946900042408187.plus.aac.p.m4a",
+          "sha256": "6eec4df09a3310d10d886f51c4b0528b617c101e7f7a579540c53aad78e2201c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c55df292b245145eb5fa0df71f56fe394b76883041de95d8902420de8fc83b28",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1483753583286207,
+          "checkedAt": "2026-12-18T03:20:23.289Z",
+          "recordingId": "apple_music:1444895393",
+          "artist": "Keluar",
+          "song": "Surface",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/dd/a4/dddda489-c5d7-55a0-c59d-4ce0cae3ef4c/mzaf_14023946900042408187.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c23de3504052a9f6570603b0e0f269c39e61fe6d0892c33fc88d1fa17f87bd3d"
+        },
+        "metadataSha256": "fd9f9c20a4ce9cf97b157f3dcd321681de62798408456efc750d66ca2762127d",
+        "anchorRecordingId": "apple_music:1444895401",
+        "anchorArtistName": "Keluar",
+        "anchorTrackName": "Vitreum"
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Day Disguise",
+        "song": "Julia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a8/83/01/a883017c-d283-2a17-1635-c013b1fe946d/mzaf_17994563412236068697.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/34/d7/9134d71d-2515-3551-e297-5ac419d274cb/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-09-22",
+        "duration_sec": "254.64",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/julia/1533392712",
+        "source_url": "https://music.apple.com/us/album/julia/1533392712?i=1533392713&uo=4",
+        "recording_id": "apple_music:1533392713",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Day Disguise",
+        "song": "Julia",
+        "recordingUrl": "https://music.apple.com/us/album/julia/1533392712?i=1533392713&uo=4",
+        "recordingId": "apple_music:1533392713",
+        "provider": "apple_music",
+        "appleTrackId": "1533392713",
+        "releaseTitle": "Coldwave in Quarantine - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a8/83/01/a883017c-d283-2a17-1635-c013b1fe946d/mzaf_17994563412236068697.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/julia/1533392712",
+        "evidenceLabel": "Apple Music · Coldwave in Quarantine - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533392712",
+        "appleArtistId": "1489409044",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/julia/1533392712",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Day Disguise"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:47.659Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a8/83/01/a883017c-d283-2a17-1635-c013b1fe946d/mzaf_17994563412236068697.plus.aac.p.m4a",
+          "sha256": "d8b03f09c47bc35ea1ed74923ad2b76a3e72545092d02a0bf394a06a151a0a7c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d509ad6c6ea6c17e844ee2ce924e0f967d95713770e951924432996c64fd6841",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1485278873335956,
+          "checkedAt": "2026-12-18T03:17:47.659Z",
+          "recordingId": "apple_music:1533392713",
+          "artist": "Day Disguise",
+          "song": "Julia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a8/83/01/a883017c-d283-2a17-1635-c013b1fe946d/mzaf_17994563412236068697.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "984ac5ef5b73bd424fd04cb255811981ca560084edbda7c133c33bdbc53542fd"
+        },
+        "metadataSha256": "86eb25f17129b7c9afd6e43548e1f3f9b411f4068c3caf308023082dac2200f4"
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "ACTORS",
+        "song": "Love U More",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/cb/95/87cb9543-8d8e-f11a-191b-c6734dbd5ab0/mzaf_8583601640512931745.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/b8/3f/27b83f36-9469-d7ef-33da-19316caaafbb/628070638291.jpg/600x600bb.jpg",
+        "release_date": "2020-10-30",
+        "duration_sec": "240.5",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/like-suicide/1577993350?i=1577993539&uo=4",
+        "source_url": "https://music.apple.com/us/album/love-u-more/1577993350?i=1577993369&uo=4",
+        "recording_id": "apple_music:1577993369",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "ACTORS",
+        "song": "Love U More",
+        "recordingUrl": "https://music.apple.com/us/album/love-u-more/1577993350?i=1577993369&uo=4",
+        "recordingId": "apple_music:1577993369",
+        "provider": "apple_music",
+        "appleTrackId": "1577993369",
+        "releaseTitle": "Acts of Worship",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/cb/95/87cb9543-8d8e-f11a-191b-c6734dbd5ab0/mzaf_8583601640512931745.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/like-suicide/1577993350?i=1577993539&uo=4",
+        "evidenceLabel": "Acts of Worship",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1577993350",
+        "appleArtistId": "514998571",
+        "applePrimaryGenre": "Punk",
+        "metadataUrl": "https://music.apple.com/us/album/love-u-more/1577993350",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ACTORS"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:22.261Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/cb/95/87cb9543-8d8e-f11a-191b-c6734dbd5ab0/mzaf_8583601640512931745.plus.aac.p.m4a",
+          "sha256": "d4a57c546e9252cb65f7f72f5b8b049478a4de0dd4251b924e6bd86a12408110",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "573b9bfa90f50cc0abb4840228fad9e17089f1b05ed861d224612e35c9d0e4f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1664944766650476,
+          "checkedAt": "2026-12-18T03:20:22.261Z",
+          "recordingId": "apple_music:1577993369",
+          "artist": "ACTORS",
+          "song": "Love U More",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/cb/95/87cb9543-8d8e-f11a-191b-c6734dbd5ab0/mzaf_8583601640512931745.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "093b4482600e27d90be34848b15f5c727546640c51e902d981f00da7eb0070ba"
+        },
+        "metadataSha256": "0d8474b652595791f1669f9ef46a4d9f4ec2bb0d75be4c6abad28a038856e5fd",
+        "anchorRecordingId": "apple_music:1577993539",
+        "anchorArtistName": "ACTORS",
+        "anchorTrackName": "Like Suicide"
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "ACTORS",
+        "song": "Cold Eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/2b/d9/4c2bd9ab-503b-1d6b-356f-e75866c246a0/mzaf_12512143695067921741.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/b8/3f/27b83f36-9469-d7ef-33da-19316caaafbb/628070638291.jpg/600x600bb.jpg",
+        "release_date": "2021-09-17",
+        "duration_sec": "204.133",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/like-suicide/1577993350?i=1577993539&uo=4",
+        "source_url": "https://music.apple.com/us/album/cold-eyes/1577993350?i=1577993547&uo=4",
+        "recording_id": "apple_music:1577993547",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "ACTORS",
+        "song": "Cold Eyes",
+        "recordingUrl": "https://music.apple.com/us/album/cold-eyes/1577993350?i=1577993547&uo=4",
+        "recordingId": "apple_music:1577993547",
+        "provider": "apple_music",
+        "appleTrackId": "1577993547",
+        "releaseTitle": "Acts of Worship",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/2b/d9/4c2bd9ab-503b-1d6b-356f-e75866c246a0/mzaf_12512143695067921741.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/like-suicide/1577993350?i=1577993539&uo=4",
+        "evidenceLabel": "Acts of Worship",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1577993350",
+        "appleArtistId": "514998571",
+        "applePrimaryGenre": "Punk",
+        "metadataUrl": "https://music.apple.com/us/album/cold-eyes/1577993350",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ACTORS"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:22.661Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/2b/d9/4c2bd9ab-503b-1d6b-356f-e75866c246a0/mzaf_12512143695067921741.plus.aac.p.m4a",
+          "sha256": "f8464a224ed3e0b6a065c4301faffc7749d1951cf4962c28b72089e0500f89ab",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "573b9bfa90f50cc0abb4840228fad9e17089f1b05ed861d224612e35c9d0e4f4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1392027530131883,
+          "checkedAt": "2026-12-18T03:20:22.661Z",
+          "recordingId": "apple_music:1577993547",
+          "artist": "ACTORS",
+          "song": "Cold Eyes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/2b/d9/4c2bd9ab-503b-1d6b-356f-e75866c246a0/mzaf_12512143695067921741.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "16418642476487146207fc18c5329ebb220d3a4a2bf0ebb77d4b91485662d23f"
+        },
+        "metadataSha256": "0d8474b652595791f1669f9ef46a4d9f4ec2bb0d75be4c6abad28a038856e5fd",
+        "anchorRecordingId": "apple_music:1577993539",
+        "anchorArtistName": "ACTORS",
+        "anchorTrackName": "Like Suicide"
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Parade Ground",
+        "song": "Moans",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/af/99/ecaf9944-76b0-7a55-1bbf-503b269bcd6c/mzaf_8120855337629235059.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/15/27/df152713-4e79-d411-6cee-9a45a19a9735/5021732173621.jpg/600x600bb.jpg",
+        "release_date": "2024-05-31",
+        "duration_sec": "238.813",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/moans/1747975657",
+        "source_url": "https://music.apple.com/us/album/moans/1747975657?i=1747976335&uo=4",
+        "recording_id": "apple_music:1747976335",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Parade Ground",
+        "song": "Moans",
+        "recordingUrl": "https://music.apple.com/us/album/moans/1747975657?i=1747976335&uo=4",
+        "recordingId": "apple_music:1747976335",
+        "provider": "apple_music",
+        "appleTrackId": "1747976335",
+        "releaseTitle": "No Songs Tomorrow: Darkwave, Ethereal Rock And Coldwave 1981-1990",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/af/99/ecaf9944-76b0-7a55-1bbf-503b269bcd6c/mzaf_8120855337629235059.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/moans/1747975657",
+        "evidenceLabel": "Apple Music · No Songs Tomorrow: Darkwave, Ethereal Rock And Coldwave 1981-1990",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1747975657",
+        "appleArtistId": "57330052",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/moans/1747975657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Parade Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:48.402Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/af/99/ecaf9944-76b0-7a55-1bbf-503b269bcd6c/mzaf_8120855337629235059.plus.aac.p.m4a",
+          "sha256": "e866744a38149a07a38da84dba0deec0ff3b0767b8ceca8aa67169a1bc1fd900",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "356a192bcde8dadc1639efe5a29f42f336fa763b8fb139ef4ba4f8604a0da5b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197390389995484,
+          "checkedAt": "2026-12-18T03:17:48.402Z",
+          "recordingId": "apple_music:1747976335",
+          "artist": "Parade Ground",
+          "song": "Moans",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/af/99/ecaf9944-76b0-7a55-1bbf-503b269bcd6c/mzaf_8120855337629235059.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "528c61e2e6f85a9044344c7d82fc613b9dcb6b25bfd2e375e4b21eb88cfd16e4"
+        },
+        "metadataSha256": "86eb25f17129b7c9afd6e43548e1f3f9b411f4068c3caf308023082dac2200f4"
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Absolute Body Control",
+        "song": "I Wasn´t There (V2)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/20/07/9e20078c-58a9-e424-0edd-36b500939266/mzaf_13287639136756371138.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/0f/ac/6b/0fac6b0d-2120-6025-a204-a91efaa1ab54/001651008668.jpg/600x600bb.jpg",
+        "release_date": "2007-04-06",
+        "duration_sec": "244.8",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/figures-v2/932421782?i=932421796&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-wasn-t-there-v2/932421782?i=932421797&uo=4",
+        "recording_id": "apple_music:932421797",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Absolute Body Control",
+        "song": "I Wasn´t There (V2)",
+        "recordingUrl": "https://music.apple.com/us/album/i-wasn-t-there-v2/932421782?i=932421797&uo=4",
+        "recordingId": "apple_music:932421797",
+        "provider": "apple_music",
+        "appleTrackId": "932421797",
+        "releaseTitle": "Wind[Re]Wind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/20/07/9e20078c-58a9-e424-0edd-36b500939266/mzaf_13287639136756371138.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/figures-v2/932421782?i=932421796&uo=4",
+        "evidenceLabel": "Wind[Re]Wind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "932421782",
+        "appleArtistId": "276630141",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/i-wasn-t-there-v2/932421782",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Absolute Body Control"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:40.372Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/20/07/9e20078c-58a9-e424-0edd-36b500939266/mzaf_13287639136756371138.plus.aac.p.m4a",
+          "sha256": "3c0a0190fa6f53adf1c69b0c622226e5adb4b937f225c43c2d7ea55294bf29a9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b178aa543f76a2dc60739d2f8216b160a42ed97b9aa3ab83a1a0f1fe76bd405",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163576465324517,
+          "checkedAt": "2026-12-18T03:28:40.372Z",
+          "recordingId": "apple_music:932421797",
+          "artist": "Absolute Body Control",
+          "song": "I Wasn´t There (V2)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/20/07/9e20078c-58a9-e424-0edd-36b500939266/mzaf_13287639136756371138.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25b0c9087539f3855f9f518780401f8a7021ec6e07fd1735930d56a7116ce5ef"
+        },
+        "metadataSha256": "f3edc0ec2849c4e33f3e13880bccf45bacefb6a987e7615ca2ec0e4d1314a8f8",
+        "anchorRecordingId": "apple_music:932421796",
+        "anchorArtistName": "Absolute Body Control",
+        "anchorTrackName": "Figures (V2)"
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Absolute Body Control",
+        "song": "Give Me Your Hands (V2)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/15/f0/5715f0e3-a6b3-b1e4-9fde-8de1563765f2/mzaf_8259220332644304567.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/0f/ac/6b/0fac6b0d-2120-6025-a204-a91efaa1ab54/001651008668.jpg/600x600bb.jpg",
+        "release_date": "2007-04-06",
+        "duration_sec": "233.6",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/figures-v2/932421782?i=932421796&uo=4",
+        "source_url": "https://music.apple.com/us/album/give-me-your-hands-v2/932421782?i=932421798&uo=4",
+        "recording_id": "apple_music:932421798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Absolute Body Control",
+        "song": "Give Me Your Hands (V2)",
+        "recordingUrl": "https://music.apple.com/us/album/give-me-your-hands-v2/932421782?i=932421798&uo=4",
+        "recordingId": "apple_music:932421798",
+        "provider": "apple_music",
+        "appleTrackId": "932421798",
+        "releaseTitle": "Wind[Re]Wind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/15/f0/5715f0e3-a6b3-b1e4-9fde-8de1563765f2/mzaf_8259220332644304567.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/figures-v2/932421782?i=932421796&uo=4",
+        "evidenceLabel": "Wind[Re]Wind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "932421782",
+        "appleArtistId": "276630141",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/give-me-your-hands-v2/932421782",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Absolute Body Control"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:44.195Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/15/f0/5715f0e3-a6b3-b1e4-9fde-8de1563765f2/mzaf_8259220332644304567.plus.aac.p.m4a",
+          "sha256": "0c976d3bcca77262414a10af3e4005fd7b3eeeaa87102dbd1813773bfe34b57c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b178aa543f76a2dc60739d2f8216b160a42ed97b9aa3ab83a1a0f1fe76bd405",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147245940679052,
+          "checkedAt": "2026-12-18T03:28:44.195Z",
+          "recordingId": "apple_music:932421798",
+          "artist": "Absolute Body Control",
+          "song": "Give Me Your Hands (V2)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/15/f0/5715f0e3-a6b3-b1e4-9fde-8de1563765f2/mzaf_8259220332644304567.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c1e61905fe65ab0698678a1b3d0498264e3ec4dd729a88065dea8ef126bc007f"
+        },
+        "metadataSha256": "f3edc0ec2849c4e33f3e13880bccf45bacefb6a987e7615ca2ec0e4d1314a8f8",
+        "anchorRecordingId": "apple_music:932421796",
+        "anchorArtistName": "Absolute Body Control",
+        "anchorTrackName": "Figures (V2)"
       }
     }
   ],

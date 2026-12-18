@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "complextro",
-  "checkedAt": "2026-12-17T20:09:40.941Z",
+  "checkedAt": "2026-12-18T03:24:36.877Z",
   "records": [
     {
       "row": {
@@ -543,6 +543,926 @@
           "extraPlayCalls": 0,
           "receiptSha256": "84b4489de8c68000c445c6092bc2d7a45f7ea9792b414941b9d83b1468d93bb7"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Sunrise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/24/7f/3e247fdf-1803-4794-0288-e1609be5e8d1/mzaf_15654153220181164423.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/8b/aa/708baa16-4481-fd87-b3c9-4cfc2376059c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-10-05",
+        "duration_sec": "116.029",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "source_url": "https://music.apple.com/us/album/sunrise/1434632720?i=1434632721&uo=4",
+        "recording_id": "apple_music:1434632721",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Sunrise",
+        "recordingUrl": "https://music.apple.com/us/album/sunrise/1434632720?i=1434632721&uo=4",
+        "recordingId": "apple_music:1434632721",
+        "provider": "apple_music",
+        "appleTrackId": "1434632721",
+        "releaseTitle": "Diamonds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/24/7f/3e247fdf-1803-4794-0288-e1609be5e8d1/mzaf_15654153220181164423.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "evidenceLabel": "Diamonds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434632720",
+        "appleArtistId": "426559393",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sunrise/1434632720",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mord Fustang"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:23.013Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/24/7f/3e247fdf-1803-4794-0288-e1609be5e8d1/mzaf_15654153220181164423.plus.aac.p.m4a",
+          "sha256": "a4764faf88a307be923c5eb1660d7008d1bc9fe7560d1a548e51707a3b889237",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "493ca06483b34e93c23b86a9c9a4b1cf164869df3c14b3185390dd017c89f0b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.167544476341974,
+          "checkedAt": "2026-12-18T03:24:23.013Z",
+          "recordingId": "apple_music:1434632721",
+          "artist": "Mord Fustang",
+          "song": "Sunrise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/24/7f/3e247fdf-1803-4794-0288-e1609be5e8d1/mzaf_15654153220181164423.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0ae0965bdf0ce8b5515fea8e29c170488900671e4e3ac76146c5dee47e3ce59"
+        },
+        "metadataSha256": "2a7444498096f7712723bdd690d806cbd721abcf6133c91d21734b4f674702f9",
+        "anchorRecordingId": "apple_music:1434632724",
+        "anchorArtistName": "Mord Fustang",
+        "anchorTrackName": "Diamonds"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Fabricated",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/07/76/bb07769a-b422-a20c-e00f-fefe012ad3ee/mzaf_13692268363575194091.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/8b/aa/708baa16-4481-fd87-b3c9-4cfc2376059c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-07-13",
+        "duration_sec": "186.715",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "source_url": "https://music.apple.com/us/album/fabricated/1434632720?i=1434632722&uo=4",
+        "recording_id": "apple_music:1434632722",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Mord Fustang",
+        "song": "Fabricated",
+        "recordingUrl": "https://music.apple.com/us/album/fabricated/1434632720?i=1434632722&uo=4",
+        "recordingId": "apple_music:1434632722",
+        "provider": "apple_music",
+        "appleTrackId": "1434632722",
+        "releaseTitle": "Diamonds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/07/76/bb07769a-b422-a20c-e00f-fefe012ad3ee/mzaf_13692268363575194091.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diamonds/1434632720?i=1434632724&uo=4",
+        "evidenceLabel": "Diamonds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434632720",
+        "appleArtistId": "426559393",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fabricated/1434632720",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mord Fustang"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:29.357Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/07/76/bb07769a-b422-a20c-e00f-fefe012ad3ee/mzaf_13692268363575194091.plus.aac.p.m4a",
+          "sha256": "6909fa989a7708af47cf24936912dcaf841aba39374736e77d62fbf1df43769b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "493ca06483b34e93c23b86a9c9a4b1cf164869df3c14b3185390dd017c89f0b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191620854331664,
+          "checkedAt": "2026-12-18T03:24:29.357Z",
+          "recordingId": "apple_music:1434632722",
+          "artist": "Mord Fustang",
+          "song": "Fabricated",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/07/76/bb07769a-b422-a20c-e00f-fefe012ad3ee/mzaf_13692268363575194091.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e6fadd20f3d244612c035b1bb668ae48686c2368fcd83510920890b0fb9a3438"
+        },
+        "metadataSha256": "2a7444498096f7712723bdd690d806cbd721abcf6133c91d21734b4f674702f9",
+        "anchorRecordingId": "apple_music:1434632724",
+        "anchorArtistName": "Mord Fustang",
+        "anchorTrackName": "Diamonds"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "Ménage à trois",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d1/c1/40d1c173-84f0-1005-22ab-9f5014e3e1ae/mzaf_17969130054290871865.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/05/41/5f05414e-ec4e-8622-6de1-e5c0074c15e4/0617465300257.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "307.759",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "source_url": "https://music.apple.com/de/album/m%C3%A9nage-%C3%A0-trois/1713785601?i=1713785625&uo=4",
+        "recording_id": "apple_music:1713785625",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "Ménage à trois",
+        "recordingUrl": "https://music.apple.com/de/album/m%C3%A9nage-%C3%A0-trois/1713785601?i=1713785625&uo=4",
+        "recordingId": "apple_music:1713785625",
+        "provider": "apple_music",
+        "appleTrackId": "1713785625",
+        "releaseTitle": "Weekend In America",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d1/c1/40d1c173-84f0-1005-22ab-9f5014e3e1ae/mzaf_17969130054290871865.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "evidenceLabel": "Weekend In America",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713785601",
+        "appleArtistId": "269315952",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/m%C3%A9nage-%C3%A0-trois/1713785601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wolfgang Gartner"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:30.695Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d1/c1/40d1c173-84f0-1005-22ab-9f5014e3e1ae/mzaf_17969130054290871865.plus.aac.p.m4a",
+          "sha256": "dfb2d770ad8c3bd689ddfb8179a48e65e5cb149a0d8ad0e036189f428eebc55c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de33d6f2e7f27db82f6048e5718282a46af297641cdc80136c47022f79ce73bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1466507963350194,
+          "checkedAt": "2026-12-18T03:24:30.695Z",
+          "recordingId": "apple_music:1713785625",
+          "artist": "Wolfgang Gartner",
+          "song": "Ménage à trois",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d1/c1/40d1c173-84f0-1005-22ab-9f5014e3e1ae/mzaf_17969130054290871865.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "41d710faab569b8e11e2f7aaadeb1c0c89802cc48ad90a9df976c11633832248"
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1713786291",
+        "anchorArtistName": "Wolfgang Gartner",
+        "anchorTrackName": "Illmerica"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "818",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/b9/d4/1db9d47e-8c4e-92dd-5c10-a34a8650cea9/mzaf_16294809855163155210.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/05/41/5f05414e-ec4e-8622-6de1-e5c0074c15e4/0617465300257.jpg/600x600bb.jpg",
+        "release_date": "2011-01-01",
+        "duration_sec": "251.45",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "source_url": "https://music.apple.com/de/album/818/1713785601?i=1713786014&uo=4",
+        "recording_id": "apple_music:1713786014",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Wolfgang Gartner",
+        "song": "818",
+        "recordingUrl": "https://music.apple.com/de/album/818/1713785601?i=1713786014&uo=4",
+        "recordingId": "apple_music:1713786014",
+        "provider": "apple_music",
+        "appleTrackId": "1713786014",
+        "releaseTitle": "Weekend In America",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/b9/d4/1db9d47e-8c4e-92dd-5c10-a34a8650cea9/mzaf_16294809855163155210.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/illmerica/1713785601?i=1713786291&uo=4",
+        "evidenceLabel": "Weekend In America",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713785601",
+        "appleArtistId": "269315952",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/818/1713785601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wolfgang Gartner"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:36.707Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/b9/d4/1db9d47e-8c4e-92dd-5c10-a34a8650cea9/mzaf_16294809855163155210.plus.aac.p.m4a",
+          "sha256": "9ce4124c3405bbafd41dccdb2fc39a2cd3ecb14c11ae47b64fbb3227688d1a9d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de33d6f2e7f27db82f6048e5718282a46af297641cdc80136c47022f79ce73bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1781702846625355,
+          "checkedAt": "2026-12-18T03:24:36.707Z",
+          "recordingId": "apple_music:1713786014",
+          "artist": "Wolfgang Gartner",
+          "song": "818",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/b9/d4/1db9d47e-8c4e-92dd-5c10-a34a8650cea9/mzaf_16294809855163155210.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d09a829e4f6ad84241fdd63ccc4f51900a015ec3d207100bbce6ad7ece25119"
+        },
+        "metadataSha256": "76cdd56c9d6594b5c37a87e2216083c129aef0331126c3400cd80ea7f2d6f6af",
+        "anchorRecordingId": "apple_music:1713786291",
+        "anchorArtistName": "Wolfgang Gartner",
+        "anchorTrackName": "Illmerica"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "midlight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/b8/05/0fb805d4-27aa-bec3-fd7d-d5b06fc2e364/mzaf_3141523224788539667.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/2e/d6/a92ed63e-5b1d-0981-f581-05eedcd3253a/199800746802.jpg/600x600bb.jpg",
+        "release_date": "2025-10-12",
+        "duration_sec": "208.594",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "source_url": "https://music.apple.com/us/album/midlight/1845400841?i=1845400843&uo=4",
+        "recording_id": "apple_music:1845400843",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "midlight",
+        "recordingUrl": "https://music.apple.com/us/album/midlight/1845400841?i=1845400843&uo=4",
+        "recordingId": "apple_music:1845400843",
+        "provider": "apple_music",
+        "appleTrackId": "1845400843",
+        "releaseTitle": "No Rights Reserved",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/b8/05/0fb805d4-27aa-bec3-fd7d-d5b06fc2e364/mzaf_3141523224788539667.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "evidenceLabel": "No Rights Reserved",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845400841",
+        "appleArtistId": "1726138843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/midlight/1845400841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glitch Cat"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:29.573Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/b8/05/0fb805d4-27aa-bec3-fd7d-d5b06fc2e364/mzaf_3141523224788539667.plus.aac.p.m4a",
+          "sha256": "5d50d11be024bdaf2c9a5f03f440e194abec98e9053322d97bf6320ea6d5d25b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89049abc07b7133ec803da8d9ea68460e69d46a3eebf2c39a13f77d67bec418d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1899808209895597,
+          "checkedAt": "2026-12-18T03:24:29.573Z",
+          "recordingId": "apple_music:1845400843",
+          "artist": "Glitch Cat",
+          "song": "midlight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/b8/05/0fb805d4-27aa-bec3-fd7d-d5b06fc2e364/mzaf_3141523224788539667.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "488b29e884733948f8b46080fc9dc09433f05a8fb164de8263fa9698b82f272c"
+        },
+        "metadataSha256": "ae9a6ae433cb32c27c309d0168e33d8511c45a213ee789b1d4cb48928e02d813",
+        "anchorRecordingId": "apple_music:1845400842",
+        "anchorArtistName": "Glitch Cat",
+        "anchorTrackName": "PHANTOM-LOCK"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "idk anywayy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/98/2b/ff982b56-05e3-a56c-2cdb-6de3040bc618/mzaf_17063533056726075622.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/2e/d6/a92ed63e-5b1d-0981-f581-05eedcd3253a/199800746802.jpg/600x600bb.jpg",
+        "release_date": "2025-10-12",
+        "duration_sec": "148.357",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "source_url": "https://music.apple.com/us/album/idk-anywayy/1845400841?i=1845400844&uo=4",
+        "recording_id": "apple_music:1845400844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Glitch Cat",
+        "song": "idk anywayy",
+        "recordingUrl": "https://music.apple.com/us/album/idk-anywayy/1845400841?i=1845400844&uo=4",
+        "recordingId": "apple_music:1845400844",
+        "provider": "apple_music",
+        "appleTrackId": "1845400844",
+        "releaseTitle": "No Rights Reserved",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/98/2b/ff982b56-05e3-a56c-2cdb-6de3040bc618/mzaf_17063533056726075622.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phantom-lock/1845400841?i=1845400842&uo=4",
+        "evidenceLabel": "No Rights Reserved",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845400841",
+        "appleArtistId": "1726138843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/idk-anywayy/1845400841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glitch Cat"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:33.269Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/98/2b/ff982b56-05e3-a56c-2cdb-6de3040bc618/mzaf_17063533056726075622.plus.aac.p.m4a",
+          "sha256": "d080d4fbcde7bc734bb0a553de37f5e8b35fd6c8495d906532e889472e0ad1d7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89049abc07b7133ec803da8d9ea68460e69d46a3eebf2c39a13f77d67bec418d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1650746139897907,
+          "checkedAt": "2026-12-18T03:24:33.269Z",
+          "recordingId": "apple_music:1845400844",
+          "artist": "Glitch Cat",
+          "song": "idk anywayy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/98/2b/ff982b56-05e3-a56c-2cdb-6de3040bc618/mzaf_17063533056726075622.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b9414e7d2de6b6abb3e31f03a59fbf86b9e31593946748e7a45f7798cb71828"
+        },
+        "metadataSha256": "ae9a6ae433cb32c27c309d0168e33d8511c45a213ee789b1d4cb48928e02d813",
+        "anchorRecordingId": "apple_music:1845400842",
+        "anchorArtistName": "Glitch Cat",
+        "anchorTrackName": "PHANTOM-LOCK"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Nitro Fun",
+        "song": "MONACO",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/fe/3e/7ffe3e1f-fa75-ad51-bac4-25b467f5aed1/mzaf_7425018877360114413.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/3b/09/eb3b09d2-b514-ad22-cd6b-51e493492111/859740648108_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-01",
+        "duration_sec": "121.992",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rave4evar/6781416559?i=6781416561&uo=4",
+        "source_url": "https://music.apple.com/us/album/monaco/6781416559?i=6781416562&uo=4",
+        "recording_id": "apple_music:6781416562",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Nitro Fun",
+        "song": "MONACO",
+        "recordingUrl": "https://music.apple.com/us/album/monaco/6781416559?i=6781416562&uo=4",
+        "recordingId": "apple_music:6781416562",
+        "provider": "apple_music",
+        "appleTrackId": "6781416562",
+        "releaseTitle": "rave workz, vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/fe/3e/7ffe3e1f-fa75-ad51-bac4-25b467f5aed1/mzaf_7425018877360114413.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rave4evar/6781416559?i=6781416561&uo=4",
+        "evidenceLabel": "rave workz, vol. 1 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6781416559",
+        "appleArtistId": "569469518",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/monaco/6781416559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nitro Fun"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:28.024Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/fe/3e/7ffe3e1f-fa75-ad51-bac4-25b467f5aed1/mzaf_7425018877360114413.plus.aac.p.m4a",
+          "sha256": "99bdab9419056628e0b3cf28a42e2e5d547c167c83d306da2e8ed4c2b2f98739",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef10b50bfe4389d8013d490dd66d709d3507306f5960170723f3847a90844d7e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1466658699976633,
+          "checkedAt": "2026-12-18T03:24:28.024Z",
+          "recordingId": "apple_music:6781416562",
+          "artist": "Nitro Fun",
+          "song": "MONACO",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/fe/3e/7ffe3e1f-fa75-ad51-bac4-25b467f5aed1/mzaf_7425018877360114413.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f0078e3627fc3df2fe295d716f40a72d7f25482cd28294dbba93c1c99f92a4f"
+        },
+        "metadataSha256": "276cb85b2164f7b9f6fd6243043e0e495227bce7cbcd7365ebea5463ee4c1df2",
+        "anchorRecordingId": "apple_music:6781416561",
+        "anchorArtistName": "Nitro Fun",
+        "anchorTrackName": "RAVE4EVAR"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Nitro Fun",
+        "song": "EUFORIA3000",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d7/9e9dd7df-bb7f-6f50-5074-c070025acec9/mzaf_742820422538471161.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/3b/09/eb3b09d2-b514-ad22-cd6b-51e493492111/859740648108_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-12",
+        "duration_sec": "128.8",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rave4evar/6781416559?i=6781416561&uo=4",
+        "source_url": "https://music.apple.com/us/album/euforia3000/6781416559?i=6781416894&uo=4",
+        "recording_id": "apple_music:6781416894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Nitro Fun",
+        "song": "EUFORIA3000",
+        "recordingUrl": "https://music.apple.com/us/album/euforia3000/6781416559?i=6781416894&uo=4",
+        "recordingId": "apple_music:6781416894",
+        "provider": "apple_music",
+        "appleTrackId": "6781416894",
+        "releaseTitle": "rave workz, vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d7/9e9dd7df-bb7f-6f50-5074-c070025acec9/mzaf_742820422538471161.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rave4evar/6781416559?i=6781416561&uo=4",
+        "evidenceLabel": "rave workz, vol. 1 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6781416559",
+        "appleArtistId": "569469518",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/euforia3000/6781416559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nitro Fun"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:33.356Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d7/9e9dd7df-bb7f-6f50-5074-c070025acec9/mzaf_742820422538471161.plus.aac.p.m4a",
+          "sha256": "ce2f4cf25769f7afaadbc23611aba6059dadbfe41a323f4958bd955ffa9eee1e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef10b50bfe4389d8013d490dd66d709d3507306f5960170723f3847a90844d7e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182685184992785,
+          "checkedAt": "2026-12-18T03:24:33.356Z",
+          "recordingId": "apple_music:6781416894",
+          "artist": "Nitro Fun",
+          "song": "EUFORIA3000",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/9d/d7/9e9dd7df-bb7f-6f50-5074-c070025acec9/mzaf_742820422538471161.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91cf5648923ffa022ec6f8051479fa207e641e5d9b4912acf6d50ef294d4f1a6"
+        },
+        "metadataSha256": "276cb85b2164f7b9f6fd6243043e0e495227bce7cbcd7365ebea5463ee4c1df2",
+        "anchorRecordingId": "apple_music:6781416561",
+        "anchorArtistName": "Nitro Fun",
+        "anchorTrackName": "RAVE4EVAR"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "ode to self",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/11/74/141174eb-a984-684b-5a2e-9a7b0a5b3462/mzaf_5088674877292151204.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "284.245",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/ode-to-self/6817138382?i=6817138392&uo=4",
+        "recording_id": "apple_music:6817138392",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "ode to self",
+        "recordingUrl": "https://music.apple.com/us/album/ode-to-self/6817138382?i=6817138392&uo=4",
+        "recordingId": "apple_music:6817138392",
+        "provider": "apple_music",
+        "appleTrackId": "6817138392",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/11/74/141174eb-a984-684b-5a2e-9a7b0a5b3462/mzaf_5088674877292151204.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ode-to-self/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:31.926Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/11/74/141174eb-a984-684b-5a2e-9a7b0a5b3462/mzaf_5088674877292151204.plus.aac.p.m4a",
+          "sha256": "5e213fb1f16a6618af6804a9c0aff24fc0fbcaac17067a192d64adf967474f56",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1660009263240187,
+          "checkedAt": "2026-12-18T03:24:31.926Z",
+          "recordingId": "apple_music:6817138392",
+          "artist": "clwdy",
+          "song": "ode to self",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/11/74/141174eb-a984-684b-5a2e-9a7b0a5b3462/mzaf_5088674877292151204.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3312a05ca2210b4652b0303abc7c5aaeb6fdf21c5da036f788a6c70a2d4b897d"
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "counting sheep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/02/5d/3b025d00-6397-f60b-72ff-9501df26f87d/mzaf_15569276676172050432.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/5c/ec3d5c2b-eee2-acae-b155-4d3124949d1e/612891269437.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "264.343",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "source_url": "https://music.apple.com/us/album/counting-sheep/6817138382?i=6817138396&uo=4",
+        "recording_id": "apple_music:6817138396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "clwdy",
+        "song": "counting sheep",
+        "recordingUrl": "https://music.apple.com/us/album/counting-sheep/6817138382?i=6817138396&uo=4",
+        "recordingId": "apple_music:6817138396",
+        "provider": "apple_music",
+        "appleTrackId": "6817138396",
+        "releaseTitle": "wake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/02/5d/3b025d00-6397-f60b-72ff-9501df26f87d/mzaf_15569276676172050432.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamer/6817138382?i=6817138383&uo=4",
+        "evidenceLabel": "wake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817138382",
+        "appleArtistId": "1607531817",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/counting-sheep/6817138382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "clwdy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:36.877Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/02/5d/3b025d00-6397-f60b-72ff-9501df26f87d/mzaf_15569276676172050432.plus.aac.p.m4a",
+          "sha256": "c5af06c8aee31ab6fe1e4d83bd5fe046a59ba969934ff2956f81909e9e8c968b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "814f1beeac2444d6595eb8b83ddaacfc1bf32f3e6f8240d442f5debed1450884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199120622991922,
+          "checkedAt": "2026-12-18T03:24:36.877Z",
+          "recordingId": "apple_music:6817138396",
+          "artist": "clwdy",
+          "song": "counting sheep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/02/5d/3b025d00-6397-f60b-72ff-9501df26f87d/mzaf_15569276676172050432.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ad5251c22fd7dd99ad3d23361b09ea8bd201ea485aa04e8d996df52d0f03b3c"
+        },
+        "metadataSha256": "3ceae6614200229e64ff402be3a8918e7abe02702ae71ac182a736026f76e755",
+        "anchorRecordingId": "apple_music:6817138383",
+        "anchorArtistName": "clwdy",
+        "anchorTrackName": "dreamer"
       }
     }
   ],

@@ -997,12 +997,549 @@
           "receiptSha256": "c4a4f0cf015adabef74a2b2c90505567945f9a637ac4c5322a939e1c81de2965"
         }
       }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "Johnny Stayer",
+        "song": "Guataqui",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/0c/d7/750cd7a0-f5f2-e0a4-45cf-021bcc5f0b0d/mzaf_5074139174066479572.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/cb/45/46cb4531-b085-7dee-89ca-c77108f2d40e/5063544486490_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-08-12",
+        "duration_sec": "378.397",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/guataqui/1797522687",
+        "source_url": "https://music.apple.com/us/album/guataqui/1797522687?i=1797522690&uo=4",
+        "recording_id": "apple_music:1797522690",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "Johnny Stayer",
+        "song": "Guataqui",
+        "recordingUrl": "https://music.apple.com/us/album/guataqui/1797522687?i=1797522690&uo=4",
+        "recordingId": "apple_music:1797522690",
+        "provider": "apple_music",
+        "appleTrackId": "1797522690",
+        "releaseTitle": "Latin House - Latin House Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/0c/d7/750cd7a0-f5f2-e0a4-45cf-021bcc5f0b0d/mzaf_5074139174066479572.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/guataqui/1797522687",
+        "evidenceLabel": "Apple Music · Latin House - Latin House Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1797522687",
+        "appleArtistId": "1567624050",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/guataqui/1797522687",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Johnny Stayer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:02.754Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/0c/d7/750cd7a0-f5f2-e0a4-45cf-021bcc5f0b0d/mzaf_5074139174066479572.plus.aac.p.m4a",
+          "sha256": "d4e4673cb779f95f2755b52fa054ecb5cfe26ab464ecb13d1edfa20cf91f8f62",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4961f545e7a411eecbed872a969619f2361a140e0081fd25f9cb93806b2ca971",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1757571366766926,
+          "checkedAt": "2026-12-18T03:18:02.754Z",
+          "recordingId": "apple_music:1797522690",
+          "artist": "Johnny Stayer",
+          "song": "Guataqui",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/0c/d7/750cd7a0-f5f2-e0a4-45cf-021bcc5f0b0d/mzaf_5074139174066479572.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3ab8d9a28fd482a418894987db5eeda9c0ae6331fd931caa724be13d44d0bd5f"
+        },
+        "metadataSha256": "92a51c7a318484c4b7ac40225c11f2ad3da5f05f34dd55d1455634a84f204b9c"
+      }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "Crazibiza",
+        "song": "Manana",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ff/11/2aff118f-0624-f77d-0ca7-857f6e1fb40d/mzaf_10181989349205683278.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/cb/45/46cb4531-b085-7dee-89ca-c77108f2d40e/5063544486490_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-05-24",
+        "duration_sec": "209.524",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/manana/1797522687",
+        "source_url": "https://music.apple.com/us/album/manana/1797522687?i=1797522694&uo=4",
+        "recording_id": "apple_music:1797522694",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "Crazibiza",
+        "song": "Manana",
+        "recordingUrl": "https://music.apple.com/us/album/manana/1797522687?i=1797522694&uo=4",
+        "recordingId": "apple_music:1797522694",
+        "provider": "apple_music",
+        "appleTrackId": "1797522694",
+        "releaseTitle": "Latin House - Latin House Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ff/11/2aff118f-0624-f77d-0ca7-857f6e1fb40d/mzaf_10181989349205683278.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/manana/1797522687",
+        "evidenceLabel": "Apple Music · Latin House - Latin House Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1797522687",
+        "appleArtistId": "334608361",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/manana/1797522687",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crazibiza"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:02.630Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ff/11/2aff118f-0624-f77d-0ca7-857f6e1fb40d/mzaf_10181989349205683278.plus.aac.p.m4a",
+          "sha256": "82614e7adf026b4a8a5bc5f97b34087c2f86fcea34731480693890f615139c49",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4961f545e7a411eecbed872a969619f2361a140e0081fd25f9cb93806b2ca971",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146627701667087,
+          "checkedAt": "2026-12-18T03:18:02.630Z",
+          "recordingId": "apple_music:1797522694",
+          "artist": "Crazibiza",
+          "song": "Manana",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ff/11/2aff118f-0624-f77d-0ca7-857f6e1fb40d/mzaf_10181989349205683278.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d8110cb4fcfa92675f6b988cfe92f6529baf0ca0d371277060554b4a8c9c6f81"
+        },
+        "metadataSha256": "92a51c7a318484c4b7ac40225c11f2ad3da5f05f34dd55d1455634a84f204b9c"
+      }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "Mike Newman",
+        "song": "Ahora",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/08/5b/8b085b51-f743-d4a1-9e3b-65bcbad419d5/mzaf_10028998826090928651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/cb/45/46cb4531-b085-7dee-89ca-c77108f2d40e/5063544486490_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-07-12",
+        "duration_sec": "345.6",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ahora/1797522687",
+        "source_url": "https://music.apple.com/us/album/ahora/1797522687?i=1797522699&uo=4",
+        "recording_id": "apple_music:1797522699",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "Mike Newman",
+        "song": "Ahora",
+        "recordingUrl": "https://music.apple.com/us/album/ahora/1797522687?i=1797522699&uo=4",
+        "recordingId": "apple_music:1797522699",
+        "provider": "apple_music",
+        "appleTrackId": "1797522699",
+        "releaseTitle": "Latin House - Latin House Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/08/5b/8b085b51-f743-d4a1-9e3b-65bcbad419d5/mzaf_10028998826090928651.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ahora/1797522687",
+        "evidenceLabel": "Apple Music · Latin House - Latin House Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1797522687",
+        "appleArtistId": "268820764",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/ahora/1797522687",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike Newman"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:00.500Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/08/5b/8b085b51-f743-d4a1-9e3b-65bcbad419d5/mzaf_10028998826090928651.plus.aac.p.m4a",
+          "sha256": "021d125883e40633dfd5e07689a37cea0b20f32c3d521557e2990c77c1806d82",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008798,
+            "pcmBytes": 5297648
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4961f545e7a411eecbed872a969619f2361a140e0081fd25f9cb93806b2ca971",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1689092763428977,
+          "checkedAt": "2026-12-18T03:18:00.500Z",
+          "recordingId": "apple_music:1797522699",
+          "artist": "Mike Newman",
+          "song": "Ahora",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/08/5b/8b085b51-f743-d4a1-9e3b-65bcbad419d5/mzaf_10028998826090928651.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "884a3b95ba5e1a7cd16ab1df560bf74eb2f43c5af406ad60b18b41174373795f"
+        },
+        "metadataSha256": "92a51c7a318484c4b7ac40225c11f2ad3da5f05f34dd55d1455634a84f204b9c"
+      }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "Simon Fava",
+        "song": "El Encanto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/89/63/d0896347-127b-4c0e-f872-33805eb46268/mzaf_12718721434870092739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/cb/45/46cb4531-b085-7dee-89ca-c77108f2d40e/5063544486490_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-25",
+        "duration_sec": "349.949",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/el-encanto/1797522687",
+        "source_url": "https://music.apple.com/us/album/el-encanto/1797522687?i=1797522705&uo=4",
+        "recording_id": "apple_music:1797522705",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "Simon Fava",
+        "song": "El Encanto",
+        "recordingUrl": "https://music.apple.com/us/album/el-encanto/1797522687?i=1797522705&uo=4",
+        "recordingId": "apple_music:1797522705",
+        "provider": "apple_music",
+        "appleTrackId": "1797522705",
+        "releaseTitle": "Latin House - Latin House Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/89/63/d0896347-127b-4c0e-f872-33805eb46268/mzaf_12718721434870092739.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/el-encanto/1797522687",
+        "evidenceLabel": "Apple Music · Latin House - Latin House Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1797522687",
+        "appleArtistId": "580517834",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/el-encanto/1797522687",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Simon Fava"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:04.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/89/63/d0896347-127b-4c0e-f872-33805eb46268/mzaf_12718721434870092739.plus.aac.p.m4a",
+          "sha256": "444e7b6368bf902faeb826bba64e32e55d3d5fcf909ad33ea2d5955d48a925ee",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4961f545e7a411eecbed872a969619f2361a140e0081fd25f9cb93806b2ca971",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185775775003296,
+          "checkedAt": "2026-12-18T03:18:04.931Z",
+          "recordingId": "apple_music:1797522705",
+          "artist": "Simon Fava",
+          "song": "El Encanto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/89/63/d0896347-127b-4c0e-f872-33805eb46268/mzaf_12718721434870092739.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e1f7bcd1d0db8ac8e9336323ef96f5ce45469e64d0c462bfcf00794d9c66609"
+        },
+        "metadataSha256": "92a51c7a318484c4b7ac40225c11f2ad3da5f05f34dd55d1455634a84f204b9c"
+      }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "Tom Braun",
+        "song": "Este Samba",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/84/08/a6840874-346e-6624-01ae-730374db7851/mzaf_6280327903635056616.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/cb/45/46cb4531-b085-7dee-89ca-c77108f2d40e/5063544486490_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-10-25",
+        "duration_sec": "269.698",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/este-samba/1797522687",
+        "source_url": "https://music.apple.com/us/album/este-samba/1797522687?i=1797522706&uo=4",
+        "recording_id": "apple_music:1797522706",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "Tom Braun",
+        "song": "Este Samba",
+        "recordingUrl": "https://music.apple.com/us/album/este-samba/1797522687?i=1797522706&uo=4",
+        "recordingId": "apple_music:1797522706",
+        "provider": "apple_music",
+        "appleTrackId": "1797522706",
+        "releaseTitle": "Latin House - Latin House Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/84/08/a6840874-346e-6624-01ae-730374db7851/mzaf_6280327903635056616.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/este-samba/1797522687",
+        "evidenceLabel": "Apple Music · Latin House - Latin House Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1797522687",
+        "appleArtistId": "322935346",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/este-samba/1797522687",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tom Braun"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:02.651Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/84/08/a6840874-346e-6624-01ae-730374db7851/mzaf_6280327903635056616.plus.aac.p.m4a",
+          "sha256": "0d0a9e271b00f2ba9b59be71bb1c9fef50e6b2a6fbbb1a3f792b4fde99f87339",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4961f545e7a411eecbed872a969619f2361a140e0081fd25f9cb93806b2ca971",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1444803890021578,
+          "checkedAt": "2026-12-18T03:18:02.651Z",
+          "recordingId": "apple_music:1797522706",
+          "artist": "Tom Braun",
+          "song": "Este Samba",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/84/08/a6840874-346e-6624-01ae-730374db7851/mzaf_6280327903635056616.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a4c006453cc82d61e2d1c58a67eebe7703fb2a5f519ffeb857c01d55de76de2"
+        },
+        "metadataSha256": "92a51c7a318484c4b7ac40225c11f2ad3da5f05f34dd55d1455634a84f204b9c"
+      }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "Olav Basoski",
+        "song": "Indian Summer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/f3/98/96f398ff-faa6-6361-4a8e-6720f1757ffa/mzaf_4550441486553607315.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/cc/34/6e/mzi.caevetep.jpg/600x600bb.jpg",
+        "release_date": "2007-04-09",
+        "duration_sec": "373.067",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rubato/261639283?i=261640134&uo=4",
+        "source_url": "https://music.apple.com/us/album/indian-summer/261639283?i=261641037&uo=4",
+        "recording_id": "apple_music:261641037",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "Olav Basoski",
+        "song": "Indian Summer",
+        "recordingUrl": "https://music.apple.com/us/album/indian-summer/261639283?i=261641037&uo=4",
+        "recordingId": "apple_music:261641037",
+        "provider": "apple_music",
+        "appleTrackId": "261641037",
+        "releaseTitle": "Latin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/f3/98/96f398ff-faa6-6361-4a8e-6720f1757ffa/mzaf_4550441486553607315.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rubato/261639283?i=261640134&uo=4",
+        "evidenceLabel": "Latin House",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "261639283",
+        "appleArtistId": "57919315",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/indian-summer/261639283",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Olav Basoski"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:18.625Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/f3/98/96f398ff-faa6-6361-4a8e-6720f1757ffa/mzaf_4550441486553607315.plus.aac.p.m4a",
+          "sha256": "6d827fba19243dfe627a26e422d8dbca2c3c437bc8d8624d780705138beb9050",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab26ebf3b935a4af807e2eeaf99e7268482e3ed0891bc79d4fc0be942f73a653",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1247541023404817,
+          "checkedAt": "2026-12-18T03:24:18.625Z",
+          "recordingId": "apple_music:261641037",
+          "artist": "Olav Basoski",
+          "song": "Indian Summer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/f3/98/96f398ff-faa6-6361-4a8e-6720f1757ffa/mzaf_4550441486553607315.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3ccc041458e50e4fed6e494c69cd2d7d60a1106b137901f5b2f0a727eb519265"
+        },
+        "metadataSha256": "92a51c7a318484c4b7ac40225c11f2ad3da5f05f34dd55d1455634a84f204b9c",
+        "anchorRecordingId": "apple_music:261640134",
+        "anchorArtistName": "Olav Basoski",
+        "anchorTrackName": "Rubato"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:08:08.004Z",
+  "checkedAt": "2026-12-18T03:24:18.625Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:261639290",

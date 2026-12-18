@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "goa_trance",
-  "checkedAt": "2026-12-13T22:17:27.042Z",
+  "checkedAt": "2026-12-18T03:19:57.777Z",
   "records": [
     {
       "row": {
@@ -411,6 +411,466 @@
           "receiptSha256": "520df7ccf269b2495dbcc2f13e738d7f220e0d4e0d3bd23233a259cc2cb30543",
           "approvedInputRecordSha256": "464d94a2b50174a39935c2fe5663e728bc6a47feea02dbb832a73a0049e0b4c0"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Astral Projection",
+        "song": "Techno Terror",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/2e/34/f42e34b8-aebb-6360-2d66-a49d62b37339/mzaf_13757557624695220197.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7b/c7/ff/mzi.nkamehya.jpg/600x600bb.jpg",
+        "release_date": "1998-10-20",
+        "duration_sec": "377.507",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/reaching-out/123069103?i=123069354&uo=4",
+        "source_url": "https://music.apple.com/gb/album/techno-terror/123069103?i=123069124&uo=4",
+        "recording_id": "apple_music:123069124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Astral Projection",
+        "song": "Techno Terror",
+        "recordingUrl": "https://music.apple.com/gb/album/techno-terror/123069103?i=123069124&uo=4",
+        "recordingId": "apple_music:123069124",
+        "provider": "apple_music",
+        "appleTrackId": "123069124",
+        "releaseTitle": "SFX: The Unreleased Tracks 89-94",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/2e/34/f42e34b8-aebb-6360-2d66-a49d62b37339/mzaf_13757557624695220197.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/reaching-out/123069103?i=123069354&uo=4",
+        "evidenceLabel": "SFX: The Unreleased Tracks 89-94",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "123069103",
+        "appleArtistId": "135692863",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/techno-terror/123069103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astral Projection"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:56.298Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/2e/34/f42e34b8-aebb-6360-2d66-a49d62b37339/mzaf_13757557624695220197.plus.aac.p.m4a",
+          "sha256": "273ad921b9147b1503d3c6cc83a1dccc6ed8b1c4ee6aca9c649df60c3728cf3a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e05ff0a72b4242879a9a7d9408f14608a3c52c13b8d596965cc47c6acbbffc37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1415923509923194,
+          "checkedAt": "2026-12-18T03:19:56.298Z",
+          "recordingId": "apple_music:123069124",
+          "artist": "Astral Projection",
+          "song": "Techno Terror",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f4/2e/34/f42e34b8-aebb-6360-2d66-a49d62b37339/mzaf_13757557624695220197.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62928dbb8fe2268cc2a2a43c7565e882988ec789239ab978e84679eaab7df6ec"
+        },
+        "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
+        "anchorRecordingId": "apple_music:123069354",
+        "anchorArtistName": "Astral Projection",
+        "anchorTrackName": "Reaching Out"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Astral Projection",
+        "song": "Different Atmosphere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/20/8e/cc208e3d-d0bd-b805-1b57-6f162749dc3e/mzaf_5473262049569155503.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7b/c7/ff/mzi.nkamehya.jpg/600x600bb.jpg",
+        "release_date": "1998-10-20",
+        "duration_sec": "440.4",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/reaching-out/123069103?i=123069354&uo=4",
+        "source_url": "https://music.apple.com/gb/album/different-atmosphere/123069103?i=123069159&uo=4",
+        "recording_id": "apple_music:123069159",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Astral Projection",
+        "song": "Different Atmosphere",
+        "recordingUrl": "https://music.apple.com/gb/album/different-atmosphere/123069103?i=123069159&uo=4",
+        "recordingId": "apple_music:123069159",
+        "provider": "apple_music",
+        "appleTrackId": "123069159",
+        "releaseTitle": "SFX: The Unreleased Tracks 89-94",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/20/8e/cc208e3d-d0bd-b805-1b57-6f162749dc3e/mzaf_5473262049569155503.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/reaching-out/123069103?i=123069354&uo=4",
+        "evidenceLabel": "SFX: The Unreleased Tracks 89-94",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "123069103",
+        "appleArtistId": "135692863",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/different-atmosphere/123069103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Astral Projection"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:57.777Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/20/8e/cc208e3d-d0bd-b805-1b57-6f162749dc3e/mzaf_5473262049569155503.plus.aac.p.m4a",
+          "sha256": "c9339e778100aadc8d8fa6afe94b603b10b626d955d0b3e27b148834094da2e0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e05ff0a72b4242879a9a7d9408f14608a3c52c13b8d596965cc47c6acbbffc37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172182569336139,
+          "checkedAt": "2026-12-18T03:19:57.777Z",
+          "recordingId": "apple_music:123069159",
+          "artist": "Astral Projection",
+          "song": "Different Atmosphere",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/20/8e/cc208e3d-d0bd-b805-1b57-6f162749dc3e/mzaf_5473262049569155503.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e93e13e557f28cfbe2a722438462c80017380e33a1a70bc98ae54e054cdd1888"
+        },
+        "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
+        "anchorRecordingId": "apple_music:123069354",
+        "anchorArtistName": "Astral Projection",
+        "anchorTrackName": "Reaching Out"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "Dimension 5",
+        "song": "Iron Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/59/80/80598099-94e6-a312-6f7e-c0951b089ae0/mzaf_1048226458751330218.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/97/ae/b7/97aeb75b-ccbf-8003-2dbb-bc278e7ee001/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-06-02",
+        "duration_sec": "537.267",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/deep-space-5d/1427679840?i=1427680756&uo=4",
+        "source_url": "https://music.apple.com/gb/album/iron-sun/1427679840?i=1427680752&uo=4",
+        "recording_id": "apple_music:1427680752",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "Dimension 5",
+        "song": "Iron Sun",
+        "recordingUrl": "https://music.apple.com/gb/album/iron-sun/1427679840?i=1427680752&uo=4",
+        "recordingId": "apple_music:1427680752",
+        "provider": "apple_music",
+        "appleTrackId": "1427680752",
+        "releaseTitle": "Transdimensional",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/59/80/80598099-94e6-a312-6f7e-c0951b089ae0/mzaf_1048226458751330218.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/deep-space-5d/1427679840?i=1427680756&uo=4",
+        "evidenceLabel": "Transdimensional",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1427679840",
+        "appleArtistId": "80417999",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/iron-sun/1427679840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dimension 5"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:55.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/59/80/80598099-94e6-a312-6f7e-c0951b089ae0/mzaf_1048226458751330218.plus.aac.p.m4a",
+          "sha256": "5bb03bc0c0b7c63375c4bcb232bec7cf57ccab38b714d9c46cbea5f671759f86",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17e52a088f2aaa59dcad4738e872a7d8faed4b5db433947125bf4470fae8f586",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163419094331473,
+          "checkedAt": "2026-12-18T03:19:55.552Z",
+          "recordingId": "apple_music:1427680752",
+          "artist": "Dimension 5",
+          "song": "Iron Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/59/80/80598099-94e6-a312-6f7e-c0951b089ae0/mzaf_1048226458751330218.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "daff4527abcd83d6660469c7445a7a079d30b60b63262a642beaf86ad5bb23ac"
+        },
+        "metadataSha256": "ac18e73d687e1538e8e7d13dd0e1dc19eb233239112d9407d7da35ed2e0ff104",
+        "anchorRecordingId": "apple_music:1427680756",
+        "anchorArtistName": "Dimension 5",
+        "anchorTrackName": "Deep Space 5D"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "California Sunshine",
+        "song": "Caterpillar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/31/1d/74/311d7411-bbf9-1043-dc3b-d254e47b4e86/mzaf_16692220606232877806.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/99/94/9c/99949c31-04c2-b75e-9cb9-9064386d7cf9/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-04-05",
+        "duration_sec": "451.345",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spirala/1733242596?i=1733242597&uo=4",
+        "source_url": "https://music.apple.com/gb/album/caterpillar/1733242596?i=1733242601&uo=4",
+        "recording_id": "apple_music:1733242601",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "California Sunshine",
+        "song": "Caterpillar",
+        "recordingUrl": "https://music.apple.com/gb/album/caterpillar/1733242596?i=1733242601&uo=4",
+        "recordingId": "apple_music:1733242601",
+        "provider": "apple_music",
+        "appleTrackId": "1733242601",
+        "releaseTitle": "I Am Time",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/31/1d/74/311d7411-bbf9-1043-dc3b-d254e47b4e86/mzaf_16692220606232877806.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spirala/1733242596?i=1733242597&uo=4",
+        "evidenceLabel": "I Am Time",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733242596",
+        "appleArtistId": "319656973",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/caterpillar/1733242596",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "California Sunshine"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:43.415Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/31/1d/74/311d7411-bbf9-1043-dc3b-d254e47b4e86/mzaf_16692220606232877806.plus.aac.p.m4a",
+          "sha256": "c9016c4872fd83ddf9beece9d4e4a7c836fb27af1360207a490c85ae23c2575c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022948,
+            "pcmBytes": 5300144
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "13fd4d3a0f7966ca06286bb5a6f49a2dd25f5b6a1b8ef659cbf409427756270a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1464507480038146,
+          "checkedAt": "2026-12-18T03:19:43.415Z",
+          "recordingId": "apple_music:1733242601",
+          "artist": "California Sunshine",
+          "song": "Caterpillar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/31/1d/74/311d7411-bbf9-1043-dc3b-d254e47b4e86/mzaf_16692220606232877806.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34473783be6f7917bf611d194a2767f3cfb7bc5aeab129a9c4c281760a90ed9e"
+        },
+        "metadataSha256": "45cf6f3def63539e7279e9945a89c2d87a797aabc7a79a1d0ffe8419647d9110",
+        "anchorRecordingId": "apple_music:1733242597",
+        "anchorArtistName": "California Sunshine",
+        "anchorTrackName": "Spirala"
+      }
+    },
+    {
+      "row": {
+        "style": "goa_trance",
+        "artist": "California Sunshine",
+        "song": "The Mexican",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/1a/a4/ba/1aa4ba2d-d8fb-5d2a-0dcf-5568a8ec6a5e/mzaf_12862984274191095076.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/99/94/9c/99949c31-04c2-b75e-9cb9-9064386d7cf9/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-04-05",
+        "duration_sec": "424.138",
+        "artist_genre": "goa trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spirala/1733242596?i=1733242597&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-mexican/1733242596?i=1733242602&uo=4",
+        "recording_id": "apple_music:1733242602",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "goa_trance",
+        "artist": "California Sunshine",
+        "song": "The Mexican",
+        "recordingUrl": "https://music.apple.com/us/album/the-mexican/1733242596?i=1733242602&uo=4",
+        "recordingId": "apple_music:1733242602",
+        "provider": "apple_music",
+        "appleTrackId": "1733242602",
+        "releaseTitle": "I Am Time",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/1a/a4/ba/1aa4ba2d-d8fb-5d2a-0dcf-5568a8ec6a5e/mzaf_12862984274191095076.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spirala/1733242596?i=1733242597&uo=4",
+        "evidenceLabel": "I Am Time",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733242596",
+        "appleArtistId": "319656973",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-mexican/1733242596",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "California Sunshine"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:42.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/1a/a4/ba/1aa4ba2d-d8fb-5d2a-0dcf-5568a8ec6a5e/mzaf_12862984274191095076.plus.aac.p.m4a",
+          "sha256": "66e05b326ce24266e66dbae4cc59145344169926286c8100190dc28454325f29",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020998,
+            "pcmBytes": 5299800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "13fd4d3a0f7966ca06286bb5a6f49a2dd25f5b6a1b8ef659cbf409427756270a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140205262996551,
+          "checkedAt": "2026-12-18T03:19:42.640Z",
+          "recordingId": "apple_music:1733242602",
+          "artist": "California Sunshine",
+          "song": "The Mexican",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/1a/a4/ba/1aa4ba2d-d8fb-5d2a-0dcf-5568a8ec6a5e/mzaf_12862984274191095076.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "db021582ada5ea46b52374ee0de41b0b9d8b7e08aeb316e50de4f508f85d9ffc"
+        },
+        "metadataSha256": "329c5dc05e44f8cb13e83a9a2c9052804c8c2bad5a1096d82ed648be237d82c6",
+        "anchorRecordingId": "apple_music:1733242597",
+        "anchorArtistName": "California Sunshine",
+        "anchorTrackName": "Spirala"
       }
     }
   ],

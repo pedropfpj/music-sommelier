@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "tech_house",
-  "checkedAt": "2026-12-18T01:14:03.831Z",
+  "checkedAt": "2026-12-18T03:30:23.246Z",
   "records": [
     {
       "row": {
@@ -835,6 +835,466 @@
         "metadataSha256": "540c40d9274425fe381deafab9aa1b4fb1254b26b6a27ba25a18628be6bb833e",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "Latmun",
+        "song": "Everybody's Dancin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/c2/70/e4c27002-af1c-54b8-aabc-551c8358b1ca/mzaf_5436126842443436936.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e0/da/93/e0da9375-dcd0-053a-83dc-94c192180ecc/RR2098FN.jpg/600x600bb.jpg",
+        "release_date": "2017-03-22",
+        "duration_sec": "421.451",
+        "artist_genre": "tech house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/thats-good/1218408283?i=1218408299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/everybodys-dancin/1218408283?i=1218408293&uo=4",
+        "recording_id": "apple_music:1218408293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "Latmun",
+        "song": "Everybody's Dancin'",
+        "recordingUrl": "https://music.apple.com/gb/album/everybodys-dancin/1218408283?i=1218408293&uo=4",
+        "recordingId": "apple_music:1218408293",
+        "provider": "apple_music",
+        "appleTrackId": "1218408293",
+        "releaseTitle": "Everybody's Dancin' - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/c2/70/e4c27002-af1c-54b8-aabc-551c8358b1ca/mzaf_5436126842443436936.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/thats-good/1218408283?i=1218408299&uo=4",
+        "evidenceLabel": "Everybody's Dancin' - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1218408283",
+        "appleArtistId": "944559211",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/everybodys-dancin/1218408283",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Latmun"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:21.722Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/c2/70/e4c27002-af1c-54b8-aabc-551c8358b1ca/mzaf_5436126842443436936.plus.aac.p.m4a",
+          "sha256": "d769656b1ba04d111db06c78d05daa8a7fd5426a242b7735ad7537748de3b6aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ec93bd0f02a90d574e9ce001a8a9a0db6871478531a84e46e44e62ea7284e9f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1514870653330322,
+          "checkedAt": "2026-12-18T03:30:21.722Z",
+          "recordingId": "apple_music:1218408293",
+          "artist": "Latmun",
+          "song": "Everybody's Dancin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/c2/70/e4c27002-af1c-54b8-aabc-551c8358b1ca/mzaf_5436126842443436936.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b77e57b7703bfbf4f0518ee3accc4736c47e17f7c00bc237c284d834f1a5dbd8"
+        },
+        "metadataSha256": "6615e1089ebc6b64992427c93a964001f9a56ae1046bac0297c43330aaf2d958",
+        "anchorRecordingId": "apple_music:1218408299",
+        "anchorArtistName": "Latmun",
+        "anchorTrackName": "That's Good"
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "wAFF",
+        "song": "Hanzz Sup",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/4f/b8/e84fb8b6-a00b-27a4-91aa-20e280fa31c7/mzaf_12184022199381346301.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/32/ac/b4/32acb48c-e21b-9941-24fe-b7f82d7f79c9/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-02",
+        "duration_sec": "555.0",
+        "artist_genre": "tech house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/inception/1233350928?i=1233351278&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hanzz-sup/1233350928?i=1233351275&uo=4",
+        "recording_id": "apple_music:1233351275",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "wAFF",
+        "song": "Hanzz Sup",
+        "recordingUrl": "https://music.apple.com/gb/album/hanzz-sup/1233350928?i=1233351275&uo=4",
+        "recordingId": "apple_music:1233351275",
+        "provider": "apple_music",
+        "appleTrackId": "1233351275",
+        "releaseTitle": "Hanzz Sup - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/4f/b8/e84fb8b6-a00b-27a4-91aa-20e280fa31c7/mzaf_12184022199381346301.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/inception/1233350928?i=1233351278&uo=4",
+        "evidenceLabel": "Hanzz Sup - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1233350928",
+        "appleArtistId": "413558865",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/hanzz-sup/1233350928",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "wAFF"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:19.459Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/4f/b8/e84fb8b6-a00b-27a4-91aa-20e280fa31c7/mzaf_12184022199381346301.plus.aac.p.m4a",
+          "sha256": "348acf47b76eecec5a73ced20127f84109c2d3f8662c98482711e272eb1f49de",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1701d2af63f6fb56db646966bc8032426e531be0e9925f51caade4595c9e3b85",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1350203803256784,
+          "checkedAt": "2026-12-18T03:30:19.459Z",
+          "recordingId": "apple_music:1233351275",
+          "artist": "wAFF",
+          "song": "Hanzz Sup",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/4f/b8/e84fb8b6-a00b-27a4-91aa-20e280fa31c7/mzaf_12184022199381346301.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce63755405954ebfa8a2ccabacbf6f9c619583216b8a1b469eebdcefbe2c18b7"
+        },
+        "metadataSha256": "540c40d9274425fe381deafab9aa1b4fb1254b26b6a27ba25a18628be6bb833e",
+        "anchorRecordingId": "apple_music:1233351278",
+        "anchorArtistName": "wAFF",
+        "anchorTrackName": "Inception"
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "wAFF",
+        "song": "Karimba",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/ca/29/d5ca29b9-62aa-c0d5-c14c-26a2cbd29bf9/mzaf_10107191955880626208.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/32/ac/b4/32acb48c-e21b-9941-24fe-b7f82d7f79c9/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-02",
+        "duration_sec": "524.16",
+        "artist_genre": "tech house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/inception/1233350928?i=1233351278&uo=4",
+        "source_url": "https://music.apple.com/gb/album/karimba/1233350928?i=1233351276&uo=4",
+        "recording_id": "apple_music:1233351276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "wAFF",
+        "song": "Karimba",
+        "recordingUrl": "https://music.apple.com/gb/album/karimba/1233350928?i=1233351276&uo=4",
+        "recordingId": "apple_music:1233351276",
+        "provider": "apple_music",
+        "appleTrackId": "1233351276",
+        "releaseTitle": "Hanzz Sup - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/ca/29/d5ca29b9-62aa-c0d5-c14c-26a2cbd29bf9/mzaf_10107191955880626208.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/inception/1233350928?i=1233351278&uo=4",
+        "evidenceLabel": "Hanzz Sup - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1233350928",
+        "appleArtistId": "413558865",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/karimba/1233350928",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "wAFF"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:21.157Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/ca/29/d5ca29b9-62aa-c0d5-c14c-26a2cbd29bf9/mzaf_10107191955880626208.plus.aac.p.m4a",
+          "sha256": "c436263934de2bcb1da9e28712f0e6438d62b25751f2442a9edc54cc15fd6d4f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1701d2af63f6fb56db646966bc8032426e531be0e9925f51caade4595c9e3b85",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1892362639923726,
+          "checkedAt": "2026-12-18T03:30:21.157Z",
+          "recordingId": "apple_music:1233351276",
+          "artist": "wAFF",
+          "song": "Karimba",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/ca/29/d5ca29b9-62aa-c0d5-c14c-26a2cbd29bf9/mzaf_10107191955880626208.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91e47dc8d68a40f409c638580a97b74d3c9024277f44f6ac793069ac8bbdf154"
+        },
+        "metadataSha256": "540c40d9274425fe381deafab9aa1b4fb1254b26b6a27ba25a18628be6bb833e",
+        "anchorRecordingId": "apple_music:1233351278",
+        "anchorArtistName": "wAFF",
+        "anchorTrackName": "Inception"
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "Claude VonStroke",
+        "song": "Wrong Number",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/4f/9e/524f9ed5-d316-5077-7aae-79470de24c36/mzaf_5928947432085729990.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/04/ba/9004ba3b-38cc-acf1-1f15-6ef39ebd7fd4/199891974245_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-22",
+        "duration_sec": "231.532",
+        "artist_genre": "tech house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/beaubien/1884686734?i=1884686741&uo=4",
+        "source_url": "https://music.apple.com/gb/album/wrong-number/1884686734?i=1884686736&uo=4",
+        "recording_id": "apple_music:1884686736",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "Claude VonStroke",
+        "song": "Wrong Number",
+        "recordingUrl": "https://music.apple.com/gb/album/wrong-number/1884686734?i=1884686736&uo=4",
+        "recordingId": "apple_music:1884686736",
+        "provider": "apple_music",
+        "appleTrackId": "1884686736",
+        "releaseTitle": "Wrong Number",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/4f/9e/524f9ed5-d316-5077-7aae-79470de24c36/mzaf_5928947432085729990.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/beaubien/1884686734?i=1884686741&uo=4",
+        "evidenceLabel": "Wrong Number",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1884686734",
+        "appleArtistId": "74706784",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/wrong-number/1884686734",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Claude VonStroke"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:20.870Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/4f/9e/524f9ed5-d316-5077-7aae-79470de24c36/mzaf_5928947432085729990.plus.aac.p.m4a",
+          "sha256": "b5d554c20fbb64533b46abdf5b520e7fea9f8aedbc7faee4947a03039b6e35e4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a389327b4b1368968e4a074d518887ca2867411fed1f93131c5df6ed583f5b4b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150121529343299,
+          "checkedAt": "2026-12-18T03:30:20.870Z",
+          "recordingId": "apple_music:1884686736",
+          "artist": "Claude VonStroke",
+          "song": "Wrong Number",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/4f/9e/524f9ed5-d316-5077-7aae-79470de24c36/mzaf_5928947432085729990.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e3808f82eb4ed88f67d9eb6d3f02adaf2e7480486402377b9cd0b62db029dd18"
+        },
+        "metadataSha256": "fdc345eea49fd5d4a7c87ae713f08d32c9eaabc2e4965e9abf93c636c187d890",
+        "anchorRecordingId": "apple_music:1884686741",
+        "anchorArtistName": "Claude VonStroke",
+        "anchorTrackName": "Beaubien"
+      }
+    },
+    {
+      "row": {
+        "style": "tech_house",
+        "artist": "Detlef",
+        "song": "Under Control",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/d7/09/edd7099e-4c91-bc2b-72c3-433f61e45fc8/mzaf_7324470166683361411.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/45/7b/d5457bc7-5f9f-7856-320b-ee58f8074eba/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-08",
+        "duration_sec": "274.961",
+        "artist_genre": "tech house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/faded/1892444373?i=1892444375&uo=4",
+        "source_url": "https://music.apple.com/us/album/under-control/1892444373?i=1892444376&uo=4",
+        "recording_id": "apple_music:1892444376",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_house",
+        "artist": "Detlef",
+        "song": "Under Control",
+        "recordingUrl": "https://music.apple.com/us/album/under-control/1892444373?i=1892444376&uo=4",
+        "recordingId": "apple_music:1892444376",
+        "provider": "apple_music",
+        "appleTrackId": "1892444376",
+        "releaseTitle": "FADED - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/d7/09/edd7099e-4c91-bc2b-72c3-433f61e45fc8/mzaf_7324470166683361411.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/faded/1892444373?i=1892444375&uo=4",
+        "evidenceLabel": "FADED - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1892444373",
+        "appleArtistId": "214240761",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/under-control/1892444373",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Detlef"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:23.246Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/d7/09/edd7099e-4c91-bc2b-72c3-433f61e45fc8/mzaf_7324470166683361411.plus.aac.p.m4a",
+          "sha256": "654ba6307b8464ded238f0ad847533dca5bbabf722e282433b542b4da0de8095",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f2748fe22140bd1a10d8aed03cbf5d807b35aea6f7ccffff3adb1826015f473",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1402690143300322,
+          "checkedAt": "2026-12-18T03:30:23.246Z",
+          "recordingId": "apple_music:1892444376",
+          "artist": "Detlef",
+          "song": "Under Control",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/d7/09/edd7099e-4c91-bc2b-72c3-433f61e45fc8/mzaf_7324470166683361411.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd15729b597d125cf1285013b20cab40c9f2f6d40c381e046f06ed6c002cc022"
+        },
+        "metadataSha256": "55992caaffa72696eb5e9b98262de4c1c357d2a20c16c624cdef2ac6b648bff2",
+        "anchorRecordingId": "apple_music:1892444375",
+        "anchorArtistName": "Detlef",
+        "anchorTrackName": "FADED"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hypnotic_techno",
-  "checkedAt": "2026-12-18T01:14:09.059Z",
+  "checkedAt": "2026-12-18T03:31:10.965Z",
   "records": [
     {
       "row": {
@@ -5722,6 +5722,2030 @@
         "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Donato Dozzy",
+        "song": "Aa Side",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/c7/ac/cec7ac2b-3e85-39b9-4f3b-343295507973/mzaf_14948172444604084640.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/ae/7b/cd/ae7bcd16-556d-5e9f-43c0-a696a24b3a5b/8790001176706.png/600x600bb.jpg",
+        "release_date": "2015-05-20",
+        "duration_sec": "156.09",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cassandra/1040515062?i=1040515076&uo=4",
+        "source_url": "https://music.apple.com/gb/album/aa-side/1040515062?i=1040515077&uo=4",
+        "recording_id": "apple_music:1040515077",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Donato Dozzy",
+        "song": "Aa Side",
+        "recordingUrl": "https://music.apple.com/gb/album/aa-side/1040515062?i=1040515077&uo=4",
+        "recordingId": "apple_music:1040515077",
+        "provider": "apple_music",
+        "appleTrackId": "1040515077",
+        "releaseTitle": "Cassandra - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/c7/ac/cec7ac2b-3e85-39b9-4f3b-343295507973/mzaf_14948172444604084640.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cassandra/1040515062?i=1040515076&uo=4",
+        "evidenceLabel": "Cassandra - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1040515062",
+        "appleArtistId": "183046146",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/aa-side/1040515062",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Donato Dozzy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:45.179Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/c7/ac/cec7ac2b-3e85-39b9-4f3b-343295507973/mzaf_14948172444604084640.plus.aac.p.m4a",
+          "sha256": "369346ccb49e339196d6cbf1518fb612d9ecc43586bf327fd95855b8b63c557e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0b30bb737fd178c2ae8e7bb11cef6fa3f6ea594afec20b1e17304356d25eb09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1929276300044016,
+          "checkedAt": "2026-12-18T03:28:45.179Z",
+          "recordingId": "apple_music:1040515077",
+          "artist": "Donato Dozzy",
+          "song": "Aa Side",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/c7/ac/cec7ac2b-3e85-39b9-4f3b-343295507973/mzaf_14948172444604084640.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8f50066db711b4147d939bfe8fc41f64406555e3bf72bbcbd133a34fa7fb759d"
+        },
+        "metadataSha256": "3d04fac2785317be4fa96e3d0143b4129352ff080eabc2d2af3d7036150a4bc5",
+        "anchorRecordingId": "apple_music:1040515076",
+        "anchorArtistName": "Donato Dozzy",
+        "anchorTrackName": "Cassandra"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Rrose",
+        "song": "Shepherd's Brine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/d4/89/08d48928-f327-bc93-9a33-402af72233b9/mzaf_2323615133500984442.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f4/e9/2d/f4e92d46-def2-e471-607a-64a119694e57/887845309594.png/600x600bb.jpg",
+        "release_date": "2011-11-25",
+        "duration_sec": "420.858",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/waterfall/1319334670?i=1319334796&uo=4",
+        "source_url": "https://music.apple.com/us/album/shepherds-brine/1319334670?i=1319334797&uo=4",
+        "recording_id": "apple_music:1319334797",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Rrose",
+        "song": "Shepherd's Brine",
+        "recordingUrl": "https://music.apple.com/us/album/shepherds-brine/1319334670?i=1319334797&uo=4",
+        "recordingId": "apple_music:1319334797",
+        "provider": "apple_music",
+        "appleTrackId": "1319334797",
+        "releaseTitle": "Merchant of Salt - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/d4/89/08d48928-f327-bc93-9a33-402af72233b9/mzaf_2323615133500984442.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/waterfall/1319334670?i=1319334796&uo=4",
+        "evidenceLabel": "Merchant of Salt - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1319334670",
+        "appleArtistId": "319709062",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/shepherds-brine/1319334670",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rrose"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:10.965Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/d4/89/08d48928-f327-bc93-9a33-402af72233b9/mzaf_2323615133500984442.plus.aac.p.m4a",
+          "sha256": "3e5904d07f58bdbc18757736b5e295c170673cce25485d6bd99a61975da9b4bd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3eca38953053ee023cf3b62244a5d49d4656966d7c04a567ca1993049b8864a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144884452335825,
+          "checkedAt": "2026-12-18T03:31:10.965Z",
+          "recordingId": "apple_music:1319334797",
+          "artist": "Rrose",
+          "song": "Shepherd's Brine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/d4/89/08d48928-f327-bc93-9a33-402af72233b9/mzaf_2323615133500984442.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05b4e1dd74303b738c72659141fc47073a71f98cafa4c94f6793e003a0194f03"
+        },
+        "metadataSha256": "64ee226c4e90144b8cdd42f3090be1ea17279c135ae2d3c7f966f46629903196",
+        "anchorRecordingId": "apple_music:1319334796",
+        "anchorArtistName": "Rrose",
+        "anchorTrackName": "Waterfall"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Skymn",
+        "song": "Biker Scene",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/77/36/cc77365a-ede7-d4f2-6dd7-48541fdca4bf/mzaf_13745305719175917367.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d6/62/d5/d662d5f8-d883-64ce-1c0c-7210aea88b81/8790001225664.png/600x600bb.jpg",
+        "release_date": "2018-01-08",
+        "duration_sec": "401.101",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/red-road/1331720934?i=1331720935&uo=4",
+        "source_url": "https://music.apple.com/us/album/biker-scene/1331720934?i=1331720937&uo=4",
+        "recording_id": "apple_music:1331720937",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Skymn",
+        "song": "Biker Scene",
+        "recordingUrl": "https://music.apple.com/us/album/biker-scene/1331720934?i=1331720937&uo=4",
+        "recordingId": "apple_music:1331720937",
+        "provider": "apple_music",
+        "appleTrackId": "1331720937",
+        "releaseTitle": "Biker Scene - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/77/36/cc77365a-ede7-d4f2-6dd7-48541fdca4bf/mzaf_13745305719175917367.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/red-road/1331720934?i=1331720935&uo=4",
+        "evidenceLabel": "Biker Scene - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1331720934",
+        "appleArtistId": "1130394684",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/biker-scene/1331720934",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skymn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:42.990Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/77/36/cc77365a-ede7-d4f2-6dd7-48541fdca4bf/mzaf_13745305719175917367.plus.aac.p.m4a",
+          "sha256": "35060d4a319a692c7f79fcd556465c4c77ba215a36b1a0dd3de8a40681af2016",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "805f4d02dc70b5c05bec56cd5302682df82fd7d46d7aa02d9a2f279edfad02ae",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136990564339328,
+          "checkedAt": "2026-12-18T03:20:42.990Z",
+          "recordingId": "apple_music:1331720937",
+          "artist": "Skymn",
+          "song": "Biker Scene",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/77/36/cc77365a-ede7-d4f2-6dd7-48541fdca4bf/mzaf_13745305719175917367.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc0b18797dc0d787a0cf66a5cf0475cc8ce4e519aa75341e93d83d18d73ee860"
+        },
+        "metadataSha256": "6800b3288941ff697929263dcf786696f5cc1613fecb5c5401e34de015b7de0b",
+        "anchorRecordingId": "apple_music:1331720935",
+        "anchorArtistName": "Skymn",
+        "anchorTrackName": "Red Road"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Skymn",
+        "song": "Tunnel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/cb/c1/85/cbc185c4-4b06-e4a4-882e-118fc7f03c88/mzaf_1167426993827432240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d6/62/d5/d662d5f8-d883-64ce-1c0c-7210aea88b81/8790001225664.png/600x600bb.jpg",
+        "release_date": "2018-01-08",
+        "duration_sec": "360.821",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/red-road/1331720934?i=1331720935&uo=4",
+        "source_url": "https://music.apple.com/us/album/tunnel/1331720934?i=1331720938&uo=4",
+        "recording_id": "apple_music:1331720938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Skymn",
+        "song": "Tunnel",
+        "recordingUrl": "https://music.apple.com/us/album/tunnel/1331720934?i=1331720938&uo=4",
+        "recordingId": "apple_music:1331720938",
+        "provider": "apple_music",
+        "appleTrackId": "1331720938",
+        "releaseTitle": "Biker Scene - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/cb/c1/85/cbc185c4-4b06-e4a4-882e-118fc7f03c88/mzaf_1167426993827432240.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/red-road/1331720934?i=1331720935&uo=4",
+        "evidenceLabel": "Biker Scene - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1331720934",
+        "appleArtistId": "1130394684",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/tunnel/1331720934",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skymn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:45.903Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/cb/c1/85/cbc185c4-4b06-e4a4-882e-118fc7f03c88/mzaf_1167426993827432240.plus.aac.p.m4a",
+          "sha256": "e97228b4dd0c04176d137d17c7fcdb4315c6e507a0aec3a2acefd8cbb84fa22d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "805f4d02dc70b5c05bec56cd5302682df82fd7d46d7aa02d9a2f279edfad02ae",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1487172166623485,
+          "checkedAt": "2026-12-18T03:20:45.903Z",
+          "recordingId": "apple_music:1331720938",
+          "artist": "Skymn",
+          "song": "Tunnel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/cb/c1/85/cbc185c4-4b06-e4a4-882e-118fc7f03c88/mzaf_1167426993827432240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f3f3cb337751e443ca1cd3559c56a8122bd94094c784f0a3243d859264366d76"
+        },
+        "metadataSha256": "6800b3288941ff697929263dcf786696f5cc1613fecb5c5401e34de015b7de0b",
+        "anchorRecordingId": "apple_music:1331720935",
+        "anchorArtistName": "Skymn",
+        "anchorTrackName": "Red Road"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Wata Igarashi",
+        "song": "Outburst",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/54/a6/33/54a633d3-bf22-e81f-f6de-2a6804a19ffa/mzaf_2814163588893487540.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c5/a2/80/c5a280f4-f4e5-083b-151a-09c0effc373f/4050486132760.jpg/600x600bb.jpg",
+        "release_date": "2018-04-20",
+        "duration_sec": "403.748",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/question-and-answer/1363112160?i=1363112293&uo=4",
+        "source_url": "https://music.apple.com/us/album/outburst/1363112160?i=1363112170&uo=4",
+        "recording_id": "apple_music:1363112170",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Wata Igarashi",
+        "song": "Outburst",
+        "recordingUrl": "https://music.apple.com/us/album/outburst/1363112160?i=1363112170&uo=4",
+        "recordingId": "apple_music:1363112170",
+        "provider": "apple_music",
+        "appleTrackId": "1363112170",
+        "releaseTitle": "Question and Answer - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/54/a6/33/54a633d3-bf22-e81f-f6de-2a6804a19ffa/mzaf_2814163588893487540.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/question-and-answer/1363112160?i=1363112293&uo=4",
+        "evidenceLabel": "Question and Answer - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1363112160",
+        "appleArtistId": "269348766",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/outburst/1363112160",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wata Igarashi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:46.609Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/54/a6/33/54a633d3-bf22-e81f-f6de-2a6804a19ffa/mzaf_2814163588893487540.plus.aac.p.m4a",
+          "sha256": "f1a873ad5f024425383180b19076dd387d0b675909071633f3569b749f08cc82",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "96bbcabe6031f9a18a22c897c4cb1bf33c865edc55655d079dd0cb4bcca85c10",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1700446683384635,
+          "checkedAt": "2026-12-18T03:28:46.609Z",
+          "recordingId": "apple_music:1363112170",
+          "artist": "Wata Igarashi",
+          "song": "Outburst",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/54/a6/33/54a633d3-bf22-e81f-f6de-2a6804a19ffa/mzaf_2814163588893487540.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "330648ab7ed5fba086f6498165a8d33ed7215376bf3714ffb04ad006e56df915"
+        },
+        "metadataSha256": "ec228493835fedd262c809bd828b54be00fb1a5a437b4c12a0eab5eb7aa96698",
+        "anchorRecordingId": "apple_music:1363112293",
+        "anchorArtistName": "Wata Igarashi",
+        "anchorTrackName": "Question and Answer"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Wata Igarashi",
+        "song": "Train of Thought",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c3/73/65/c37365f7-96e8-6bc2-7479-5d300e2abde8/mzaf_17465861183694371084.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c5/a2/80/c5a280f4-f4e5-083b-151a-09c0effc373f/4050486132760.jpg/600x600bb.jpg",
+        "release_date": "2018-04-20",
+        "duration_sec": "393.73",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/question-and-answer/1363112160?i=1363112293&uo=4",
+        "source_url": "https://music.apple.com/us/album/train-of-thought/1363112160?i=1363112292&uo=4",
+        "recording_id": "apple_music:1363112292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Wata Igarashi",
+        "song": "Train of Thought",
+        "recordingUrl": "https://music.apple.com/us/album/train-of-thought/1363112160?i=1363112292&uo=4",
+        "recordingId": "apple_music:1363112292",
+        "provider": "apple_music",
+        "appleTrackId": "1363112292",
+        "releaseTitle": "Question and Answer - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c3/73/65/c37365f7-96e8-6bc2-7479-5d300e2abde8/mzaf_17465861183694371084.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/question-and-answer/1363112160?i=1363112293&uo=4",
+        "evidenceLabel": "Question and Answer - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1363112160",
+        "appleArtistId": "269348766",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/train-of-thought/1363112160",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wata Igarashi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:48.713Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c3/73/65/c37365f7-96e8-6bc2-7479-5d300e2abde8/mzaf_17465861183694371084.plus.aac.p.m4a",
+          "sha256": "1eb22d10be30974171c9e9d8248ff93714720ff3a09da084741d913fd41836d8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "96bbcabe6031f9a18a22c897c4cb1bf33c865edc55655d079dd0cb4bcca85c10",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141757101672263,
+          "checkedAt": "2026-12-18T03:28:48.713Z",
+          "recordingId": "apple_music:1363112292",
+          "artist": "Wata Igarashi",
+          "song": "Train of Thought",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c3/73/65/c37365f7-96e8-6bc2-7479-5d300e2abde8/mzaf_17465861183694371084.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10c92df3bbe0913e3f383b7f9501650fc0ded98ef5aecf73a801661099e6d730"
+        },
+        "metadataSha256": "ec228493835fedd262c809bd828b54be00fb1a5a437b4c12a0eab5eb7aa96698",
+        "anchorRecordingId": "apple_music:1363112293",
+        "anchorArtistName": "Wata Igarashi",
+        "anchorTrackName": "Question and Answer"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Scalameriya",
+        "song": "Forsaken",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/79/a9/b1/79a9b12d-7874-8587-4f9f-7ef2129e074e/mzaf_1537831058196095222.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/50/8e/94/508e94a7-e2d9-1123-cbd3-e67ae52a9550/3663729078698.png/600x600bb.jpg",
+        "release_date": "2019-03-29",
+        "duration_sec": "287.463",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/proxy/1482252108?i=1482252109&uo=4",
+        "source_url": "https://music.apple.com/us/album/forsaken/1482252108?i=1482252110&uo=4",
+        "recording_id": "apple_music:1482252110",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Scalameriya",
+        "song": "Forsaken",
+        "recordingUrl": "https://music.apple.com/us/album/forsaken/1482252108?i=1482252110&uo=4",
+        "recordingId": "apple_music:1482252110",
+        "provider": "apple_music",
+        "appleTrackId": "1482252110",
+        "releaseTitle": "Forsaken - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/79/a9/b1/79a9b12d-7874-8587-4f9f-7ef2129e074e/mzaf_1537831058196095222.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/proxy/1482252108?i=1482252109&uo=4",
+        "evidenceLabel": "Forsaken - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482252108",
+        "appleArtistId": "306397642",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/forsaken/1482252108",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scalameriya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:08.466Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/79/a9/b1/79a9b12d-7874-8587-4f9f-7ef2129e074e/mzaf_1537831058196095222.plus.aac.p.m4a",
+          "sha256": "8849912329cbcb275b2ed0b7da031d997879de19ead2acbbbc52d0cf47980e21",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1e579dad6ec835a15a2ee25207b0ce866812e2b1068b6e8873893c7bfb7544d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1414742566740284,
+          "checkedAt": "2026-12-18T03:31:08.466Z",
+          "recordingId": "apple_music:1482252110",
+          "artist": "Scalameriya",
+          "song": "Forsaken",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/79/a9/b1/79a9b12d-7874-8587-4f9f-7ef2129e074e/mzaf_1537831058196095222.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7be9328c99fc7b1a0b9707d9969595f838d74713e41699cde63bd1d1c0406b29"
+        },
+        "metadataSha256": "c0e431a86da2a6313393100275a6c0306632b6a15174c12651a7f513f50d0613",
+        "anchorRecordingId": "apple_music:1482252109",
+        "anchorArtistName": "Scalameriya",
+        "anchorTrackName": "Proxy"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Primal Code",
+        "song": "Nanotecna",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c4/e9/fe/c4e9fe05-8430-ba7a-e1be-5c4d45eddd42/mzaf_17410217081909798318.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/51/bd/e951bdb4-9a17-6234-c268-1c6fea05a15f/8790001343580.png/600x600bb.jpg",
+        "release_date": "2021-11-19",
+        "duration_sec": "410.401",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/infected-biome/1594217601?i=1594217603&uo=4",
+        "source_url": "https://music.apple.com/us/album/nanotecna/1594217601?i=1594217604&uo=4",
+        "recording_id": "apple_music:1594217604",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Primal Code",
+        "song": "Nanotecna",
+        "recordingUrl": "https://music.apple.com/us/album/nanotecna/1594217601?i=1594217604&uo=4",
+        "recordingId": "apple_music:1594217604",
+        "provider": "apple_music",
+        "appleTrackId": "1594217604",
+        "releaseTitle": "2099 Saga - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c4/e9/fe/c4e9fe05-8430-ba7a-e1be-5c4d45eddd42/mzaf_17410217081909798318.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/infected-biome/1594217601?i=1594217603&uo=4",
+        "evidenceLabel": "2099 Saga - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1594217601",
+        "appleArtistId": "1299843842",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nanotecna/1594217601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Primal Code"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:48.140Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c4/e9/fe/c4e9fe05-8430-ba7a-e1be-5c4d45eddd42/mzaf_17410217081909798318.plus.aac.p.m4a",
+          "sha256": "4a7411e7f563293fa86e2d8492b06feb3c845606c9bf3d23d830fe413343637e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf99b4031f4b8000d2f812001e1e56d595da85e762b908381eed3ef2b17f0dba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1622828706765063,
+          "checkedAt": "2026-12-18T03:28:48.140Z",
+          "recordingId": "apple_music:1594217604",
+          "artist": "Primal Code",
+          "song": "Nanotecna",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c4/e9/fe/c4e9fe05-8430-ba7a-e1be-5c4d45eddd42/mzaf_17410217081909798318.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46c24ab1ab74956e5b505721e0385abd3d41215d251da28682089e37023d6073"
+        },
+        "metadataSha256": "e212e239cba4231313f9b713a8bdf87b9e44437f23de09b892f72df91db51067",
+        "anchorRecordingId": "apple_music:1594217603",
+        "anchorArtistName": "Primal Code",
+        "anchorTrackName": "Infected Biome"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Pianeti Sintetici",
+        "song": "Reptile",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/e3/67/2ce3678e-6755-ee69-6e60-359097aef62b/mzaf_1332591658663670896.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/ff/3f/3bff3f6a-9f02-d769-89ec-5b04c9390254/8790001410718.png/600x600bb.jpg",
+        "release_date": "2023-06-04",
+        "duration_sec": "368.965",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/satellite/1686895872?i=1686895873&uo=4",
+        "source_url": "https://music.apple.com/us/album/reptile/1686895872?i=1686895875&uo=4",
+        "recording_id": "apple_music:1686895875",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Pianeti Sintetici",
+        "song": "Reptile",
+        "recordingUrl": "https://music.apple.com/us/album/reptile/1686895872?i=1686895875&uo=4",
+        "recordingId": "apple_music:1686895875",
+        "provider": "apple_music",
+        "appleTrackId": "1686895875",
+        "releaseTitle": "Esplora II - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/e3/67/2ce3678e-6755-ee69-6e60-359097aef62b/mzaf_1332591658663670896.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/satellite/1686895872?i=1686895873&uo=4",
+        "evidenceLabel": "Esplora II - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1686895872",
+        "appleArtistId": "1658813929",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/reptile/1686895872",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pianeti Sintetici"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:43.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/e3/67/2ce3678e-6755-ee69-6e60-359097aef62b/mzaf_1332591658663670896.plus.aac.p.m4a",
+          "sha256": "b1b1fdf9e4cc4d0d6b04091b9b372dd9c1b4abb9a4d71d417f1d9e2d5270986f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c09ef531feb37441ea575cded8d53d5dcec14f37fd5676800ffa2a4e61cbd0ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139013384340859,
+          "checkedAt": "2026-12-18T03:20:43.077Z",
+          "recordingId": "apple_music:1686895875",
+          "artist": "Pianeti Sintetici",
+          "song": "Reptile",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/e3/67/2ce3678e-6755-ee69-6e60-359097aef62b/mzaf_1332591658663670896.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cf67300bfee418b0fdef2f14dc7598e5ad248e3c1cda9cdedd10d6c6fd0bd756"
+        },
+        "metadataSha256": "9296ef3410d308d7e1959548c9bb27a82deccaf742e1cd31deb53b4cce0f963d",
+        "anchorRecordingId": "apple_music:1686895873",
+        "anchorArtistName": "Pianeti Sintetici",
+        "anchorTrackName": "Satellite"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Pianeti Sintetici",
+        "song": "Georitmo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/af/3e/a5af3e45-0737-34da-5d8a-8815dcaba06c/mzaf_631256713758016857.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/ff/3f/3bff3f6a-9f02-d769-89ec-5b04c9390254/8790001410718.png/600x600bb.jpg",
+        "release_date": "2023-06-04",
+        "duration_sec": "325.921",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/satellite/1686895872?i=1686895873&uo=4",
+        "source_url": "https://music.apple.com/us/album/georitmo/1686895872?i=1686896056&uo=4",
+        "recording_id": "apple_music:1686896056",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Pianeti Sintetici",
+        "song": "Georitmo",
+        "recordingUrl": "https://music.apple.com/us/album/georitmo/1686895872?i=1686896056&uo=4",
+        "recordingId": "apple_music:1686896056",
+        "provider": "apple_music",
+        "appleTrackId": "1686896056",
+        "releaseTitle": "Esplora II - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/af/3e/a5af3e45-0737-34da-5d8a-8815dcaba06c/mzaf_631256713758016857.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/satellite/1686895872?i=1686895873&uo=4",
+        "evidenceLabel": "Esplora II - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1686895872",
+        "appleArtistId": "1658813929",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/georitmo/1686895872",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pianeti Sintetici"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:49.236Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/af/3e/a5af3e45-0737-34da-5d8a-8815dcaba06c/mzaf_631256713758016857.plus.aac.p.m4a",
+          "sha256": "b14647dbb5bf1026927d24bd4ac5863a0a460605446a316fb624dafb4de05b03",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c09ef531feb37441ea575cded8d53d5dcec14f37fd5676800ffa2a4e61cbd0ee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150330095669392,
+          "checkedAt": "2026-12-18T03:20:49.236Z",
+          "recordingId": "apple_music:1686896056",
+          "artist": "Pianeti Sintetici",
+          "song": "Georitmo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/af/3e/a5af3e45-0737-34da-5d8a-8815dcaba06c/mzaf_631256713758016857.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dba5e54656c71a7832eb316914297f325bc57cdc1a0c90cba0e4abc4f8e7a0ce"
+        },
+        "metadataSha256": "9296ef3410d308d7e1959548c9bb27a82deccaf742e1cd31deb53b4cce0f963d",
+        "anchorRecordingId": "apple_music:1686895873",
+        "anchorArtistName": "Pianeti Sintetici",
+        "anchorTrackName": "Satellite"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Uterus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/85/6d/8e856d57-6fe4-227a-8ba3-35b64716861c/mzaf_4551796642942492678.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/ff/7e/42ff7ed9-18c9-aac3-723c-ab90b3cc3709/8721253338260.png/600x600bb.jpg",
+        "release_date": "2025-01-13",
+        "duration_sec": "400.057",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/amphibia/1781785922?i=1781785925&uo=4",
+        "source_url": "https://music.apple.com/us/album/uterus/1781785922?i=1781785926&uo=4",
+        "recording_id": "apple_music:1781785926",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Uterus",
+        "recordingUrl": "https://music.apple.com/us/album/uterus/1781785922?i=1781785926&uo=4",
+        "recordingId": "apple_music:1781785926",
+        "provider": "apple_music",
+        "appleTrackId": "1781785926",
+        "releaseTitle": "Sentient - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/85/6d/8e856d57-6fe4-227a-8ba3-35b64716861c/mzaf_4551796642942492678.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/amphibia/1781785922?i=1781785925&uo=4",
+        "evidenceLabel": "Sentient - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1781785922",
+        "appleArtistId": "904632498",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/uterus/1781785922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luigi Tozzi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:30.695Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/85/6d/8e856d57-6fe4-227a-8ba3-35b64716861c/mzaf_4551796642942492678.plus.aac.p.m4a",
+          "sha256": "4c93338cf5dfad965b877c47b4129ac3646ca660253706dafbd22bab5bd2ae43",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c1525ace1a185da8cf9ce1671fdec1193cf3c1b12db21b48794146a0fea436b2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138660975337011,
+          "checkedAt": "2026-12-18T03:21:30.695Z",
+          "recordingId": "apple_music:1781785926",
+          "artist": "Luigi Tozzi",
+          "song": "Uterus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/85/6d/8e856d57-6fe4-227a-8ba3-35b64716861c/mzaf_4551796642942492678.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87de4a199292ff5ae30c558a21be5060dab6d1ee5b1e9afe2094cb635f6bd09b"
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1781785925",
+        "anchorArtistName": "Luigi Tozzi",
+        "anchorTrackName": "Amphibia"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Reptilian",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d0/b2/5dd0b2ab-7d25-7ed2-0c32-2d2035039cdd/mzaf_16644123651308258891.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/ff/7e/42ff7ed9-18c9-aac3-723c-ab90b3cc3709/8721253338260.png/600x600bb.jpg",
+        "release_date": "2025-01-13",
+        "duration_sec": "424.054",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/amphibia/1781785922?i=1781785925&uo=4",
+        "source_url": "https://music.apple.com/us/album/reptilian/1781785922?i=1781785927&uo=4",
+        "recording_id": "apple_music:1781785927",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Luigi Tozzi",
+        "song": "Reptilian",
+        "recordingUrl": "https://music.apple.com/us/album/reptilian/1781785922?i=1781785927&uo=4",
+        "recordingId": "apple_music:1781785927",
+        "provider": "apple_music",
+        "appleTrackId": "1781785927",
+        "releaseTitle": "Sentient - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d0/b2/5dd0b2ab-7d25-7ed2-0c32-2d2035039cdd/mzaf_16644123651308258891.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/amphibia/1781785922?i=1781785925&uo=4",
+        "evidenceLabel": "Sentient - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1781785922",
+        "appleArtistId": "904632498",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/reptilian/1781785922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luigi Tozzi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:31.298Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d0/b2/5dd0b2ab-7d25-7ed2-0c32-2d2035039cdd/mzaf_16644123651308258891.plus.aac.p.m4a",
+          "sha256": "37d24a69bdeddcefcb01fc417c3f657c957c69d0b12a3cfab52278920b823990",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c1525ace1a185da8cf9ce1671fdec1193cf3c1b12db21b48794146a0fea436b2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1431061643267495,
+          "checkedAt": "2026-12-18T03:21:31.298Z",
+          "recordingId": "apple_music:1781785927",
+          "artist": "Luigi Tozzi",
+          "song": "Reptilian",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/d0/b2/5dd0b2ab-7d25-7ed2-0c32-2d2035039cdd/mzaf_16644123651308258891.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b23183160f9b5c62f2748dffba35d9d9c7d67096d6be4624445cf476326e5401"
+        },
+        "metadataSha256": "82770ebae5065c4edf34dfed8dc7995400d6c5a42de848630b6516e59733648a",
+        "anchorRecordingId": "apple_music:1781785925",
+        "anchorArtistName": "Luigi Tozzi",
+        "anchorTrackName": "Amphibia"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Scalameriya",
+        "song": "Grimoire X",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/eb/72/98eb723e-c4e9-d6fa-5447-8c6797fbf6df/mzaf_9351725701791137761.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/61/55/d16155ea-cd1c-189b-493f-df97c9d1468d/4099496209284.jpg/600x600bb.jpg",
+        "release_date": "2025-01-24",
+        "duration_sec": "286.567",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/incorruptible-essence/1782309042?i=1782309044&uo=4",
+        "source_url": "https://music.apple.com/gb/album/grimoire-x/1782309042?i=1782309045&uo=4",
+        "recording_id": "apple_music:1782309045",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Scalameriya",
+        "song": "Grimoire X",
+        "recordingUrl": "https://music.apple.com/gb/album/grimoire-x/1782309042?i=1782309045&uo=4",
+        "recordingId": "apple_music:1782309045",
+        "provider": "apple_music",
+        "appleTrackId": "1782309045",
+        "releaseTitle": "Incorruptible Essence - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/eb/72/98eb723e-c4e9-d6fa-5447-8c6797fbf6df/mzaf_9351725701791137761.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/incorruptible-essence/1782309042?i=1782309044&uo=4",
+        "evidenceLabel": "Incorruptible Essence - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1782309042",
+        "appleArtistId": "306397642",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/grimoire-x/1782309042",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scalameriya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:09.616Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/eb/72/98eb723e-c4e9-d6fa-5447-8c6797fbf6df/mzaf_9351725701791137761.plus.aac.p.m4a",
+          "sha256": "9955d6c0c8ba350c73e1f43f689bdb0898e3a8d2d9739bbb392f98dd3ce9ac6b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "96a2e67fd73b338706af2981388f9f9ab3c4985c4650e3abf269b7ac2efc0837",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1804673663400664,
+          "checkedAt": "2026-12-18T03:31:09.616Z",
+          "recordingId": "apple_music:1782309045",
+          "artist": "Scalameriya",
+          "song": "Grimoire X",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/eb/72/98eb723e-c4e9-d6fa-5447-8c6797fbf6df/mzaf_9351725701791137761.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f4295c6f9f346c1210590b25ec995b8979c804d6d2a1eeb8bfbc30b3bc7e671"
+        },
+        "metadataSha256": "6280630334f6ca23561317010437ce53be36a1dd1b52e48ff5ee279811ef0c27",
+        "anchorRecordingId": "apple_music:1782309044",
+        "anchorArtistName": "Scalameriya",
+        "anchorTrackName": "Incorruptible Essence"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Rene Wise",
+        "song": "Cave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/e3/7f/6de37fd9-85f2-b199-1e2a-df324ad1fa6c/mzaf_3189021740934656648.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/5d/a5/175da5cf-8ffa-0ac4-0543-e4db8f4dd0e8/8721253887980.png/600x600bb.jpg",
+        "release_date": "2025-04-11",
+        "duration_sec": "361.986",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/relax/1801788468?i=1801788469&uo=4",
+        "source_url": "https://music.apple.com/us/album/cave/1801788468?i=1801788801&uo=4",
+        "recording_id": "apple_music:1801788801",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Rene Wise",
+        "song": "Cave",
+        "recordingUrl": "https://music.apple.com/us/album/cave/1801788468?i=1801788801&uo=4",
+        "recordingId": "apple_music:1801788801",
+        "provider": "apple_music",
+        "appleTrackId": "1801788801",
+        "releaseTitle": "Moving Pressure 03 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/e3/7f/6de37fd9-85f2-b199-1e2a-df324ad1fa6c/mzaf_3189021740934656648.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/relax/1801788468?i=1801788469&uo=4",
+        "evidenceLabel": "Moving Pressure 03 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1801788468",
+        "appleArtistId": "1123575268",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cave/1801788468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rene Wise"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:41.731Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/e3/7f/6de37fd9-85f2-b199-1e2a-df324ad1fa6c/mzaf_3189021740934656648.plus.aac.p.m4a",
+          "sha256": "a5530f3234ef75f5a16d5976d93e8a2997d88846683cf1a8c831df57ba89ade4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46cd9454a090861c70f3aa50f0aa9dc9ccd8824cdbcbe18cde1f48045e76a18b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1586815493312534,
+          "checkedAt": "2026-12-18T03:20:41.731Z",
+          "recordingId": "apple_music:1801788801",
+          "artist": "Rene Wise",
+          "song": "Cave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/e3/7f/6de37fd9-85f2-b199-1e2a-df324ad1fa6c/mzaf_3189021740934656648.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4398ed350cfb00adcda3cdd7325e24266caac504c6dc8985db3536ff6429cf42"
+        },
+        "metadataSha256": "cf70dd6e9c476a6c94d68eff4aef958eadd9c6df8c7a0ad88a23d31c2f016d45",
+        "anchorRecordingId": "apple_music:1801788469",
+        "anchorArtistName": "Rene Wise",
+        "anchorTrackName": "Relax"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Rene Wise",
+        "song": "Deep Under",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/03/cb/2403cb38-2eb9-3b93-bf3e-42f305b23df6/mzaf_9542602171548750336.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/5d/a5/175da5cf-8ffa-0ac4-0543-e4db8f4dd0e8/8721253887980.png/600x600bb.jpg",
+        "release_date": "2025-04-11",
+        "duration_sec": "407.919",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/relax/1801788468?i=1801788469&uo=4",
+        "source_url": "https://music.apple.com/us/album/deep-under/1801788468?i=1801788802&uo=4",
+        "recording_id": "apple_music:1801788802",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Rene Wise",
+        "song": "Deep Under",
+        "recordingUrl": "https://music.apple.com/us/album/deep-under/1801788468?i=1801788802&uo=4",
+        "recordingId": "apple_music:1801788802",
+        "provider": "apple_music",
+        "appleTrackId": "1801788802",
+        "releaseTitle": "Moving Pressure 03 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/03/cb/2403cb38-2eb9-3b93-bf3e-42f305b23df6/mzaf_9542602171548750336.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/relax/1801788468?i=1801788469&uo=4",
+        "evidenceLabel": "Moving Pressure 03 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1801788468",
+        "appleArtistId": "1123575268",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/deep-under/1801788468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rene Wise"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:47.314Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/03/cb/2403cb38-2eb9-3b93-bf3e-42f305b23df6/mzaf_9542602171548750336.plus.aac.p.m4a",
+          "sha256": "2cedbb368826158bcab05dd4d35584b4dfedbde6e80c30f32f03a0cb924e3e45",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46cd9454a090861c70f3aa50f0aa9dc9ccd8824cdbcbe18cde1f48045e76a18b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1945030246711448,
+          "checkedAt": "2026-12-18T03:20:47.314Z",
+          "recordingId": "apple_music:1801788802",
+          "artist": "Rene Wise",
+          "song": "Deep Under",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/03/cb/2403cb38-2eb9-3b93-bf3e-42f305b23df6/mzaf_9542602171548750336.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a2e557f521f313a1d1139287d08293b76adcc3fcace0dc9ea045381e44d03e3"
+        },
+        "metadataSha256": "7bf1b394a37c7946ab057190ec924e1726c8a9eaad4bd7de73cacec8781bdf54",
+        "anchorRecordingId": "apple_music:1801788469",
+        "anchorArtistName": "Rene Wise",
+        "anchorTrackName": "Relax"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "BLNDR",
+        "song": "Idiacanthus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/86/08/ea860886-7d85-1e6d-4e6e-c2a6f0db2ae4/mzaf_1209875054340599199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/ad/99/92ad99ef-6193-301d-4ecb-4e9bac507a8f/8721554023681.png/600x600bb.jpg",
+        "release_date": "2026-07-29",
+        "duration_sec": "354.162",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chauliodus/6795936199?i=6795936341&uo=4",
+        "source_url": "https://music.apple.com/us/album/idiacanthus/6795936199?i=6795936343&uo=4",
+        "recording_id": "apple_music:6795936343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "BLNDR",
+        "song": "Idiacanthus",
+        "recordingUrl": "https://music.apple.com/us/album/idiacanthus/6795936199?i=6795936343&uo=4",
+        "recordingId": "apple_music:6795936343",
+        "provider": "apple_music",
+        "appleTrackId": "6795936343",
+        "releaseTitle": "Stomiidae - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/86/08/ea860886-7d85-1e6d-4e6e-c2a6f0db2ae4/mzaf_1209875054340599199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chauliodus/6795936199?i=6795936341&uo=4",
+        "evidenceLabel": "Stomiidae - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6795936199",
+        "appleArtistId": "878903184",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/idiacanthus/6795936199",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BLNDR"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:52.019Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/86/08/ea860886-7d85-1e6d-4e6e-c2a6f0db2ae4/mzaf_1209875054340599199.plus.aac.p.m4a",
+          "sha256": "f05076318f881f30da6426451251c0d2ffa2692e928d0f951c42efb48e729cf2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "878141278eeba93f65c52b0fe4e7cbd55d5c3c87c0728f3fb294e45b5ce5c3e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.203562469338071,
+          "checkedAt": "2026-12-18T03:20:52.019Z",
+          "recordingId": "apple_music:6795936343",
+          "artist": "BLNDR",
+          "song": "Idiacanthus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/86/08/ea860886-7d85-1e6d-4e6e-c2a6f0db2ae4/mzaf_1209875054340599199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cd6a380d5fbe0e105620b387e2869c0c1d9db3de1879299206589ab2792ba12"
+        },
+        "metadataSha256": "ae589a37a840bbb53e3608fdb6a0cc9e65f3ad67ae1bc844bc56a408a5aebf73",
+        "anchorRecordingId": "apple_music:6795936341",
+        "anchorArtistName": "BLNDR",
+        "anchorTrackName": "Chauliodus"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "BLNDR",
+        "song": "Stomias",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/6e/ecf36e87-52a6-5bfa-6e1d-dc36bfa357c2/mzaf_4335675782561415930.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/ad/99/92ad99ef-6193-301d-4ecb-4e9bac507a8f/8721554023681.png/600x600bb.jpg",
+        "release_date": "2026-07-29",
+        "duration_sec": "331.503",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chauliodus/6795936199?i=6795936341&uo=4",
+        "source_url": "https://music.apple.com/us/album/stomias/6795936199?i=6795936344&uo=4",
+        "recording_id": "apple_music:6795936344",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "BLNDR",
+        "song": "Stomias",
+        "recordingUrl": "https://music.apple.com/us/album/stomias/6795936199?i=6795936344&uo=4",
+        "recordingId": "apple_music:6795936344",
+        "provider": "apple_music",
+        "appleTrackId": "6795936344",
+        "releaseTitle": "Stomiidae - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/6e/ecf36e87-52a6-5bfa-6e1d-dc36bfa357c2/mzaf_4335675782561415930.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chauliodus/6795936199?i=6795936341&uo=4",
+        "evidenceLabel": "Stomiidae - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6795936199",
+        "appleArtistId": "878903184",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/stomias/6795936199",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BLNDR"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:44.464Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/6e/ecf36e87-52a6-5bfa-6e1d-dc36bfa357c2/mzaf_4335675782561415930.plus.aac.p.m4a",
+          "sha256": "abe082bee15a02008f034c3701d8e3ee1b1b58b1996bc46846cf580016c8f771",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "878141278eeba93f65c52b0fe4e7cbd55d5c3c87c0728f3fb294e45b5ce5c3e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1585690363343044,
+          "checkedAt": "2026-12-18T03:20:44.464Z",
+          "recordingId": "apple_music:6795936344",
+          "artist": "BLNDR",
+          "song": "Stomias",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f3/6e/ecf36e87-52a6-5bfa-6e1d-dc36bfa357c2/mzaf_4335675782561415930.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c030db367f0003074abfd73aa9bf9869bdc3fecae97ca9b33f10f0be3902bf21"
+        },
+        "metadataSha256": "ae589a37a840bbb53e3608fdb6a0cc9e65f3ad67ae1bc844bc56a408a5aebf73",
+        "anchorRecordingId": "apple_music:6795936341",
+        "anchorArtistName": "BLNDR",
+        "anchorTrackName": "Chauliodus"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "KOBOSIL",
+        "song": "Ein",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/6f/aa/396faaa0-7de2-770c-af1e-d39515ddb75c/mzaf_14224603500258375076.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c6/3d/da/c63ddac4-f61c-8b23-63b2-2d8055525ead/4044693001001_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-03-07",
+        "duration_sec": "225.148",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/asle/835382135?i=835382336&uo=4",
+        "source_url": "https://music.apple.com/gb/album/ein/835382135?i=835382333&uo=4",
+        "recording_id": "apple_music:835382333",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "KOBOSIL",
+        "song": "Ein",
+        "recordingUrl": "https://music.apple.com/gb/album/ein/835382135?i=835382333&uo=4",
+        "recordingId": "apple_music:835382333",
+        "provider": "apple_music",
+        "appleTrackId": "835382333",
+        "releaseTitle": "Mdr 10 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/6f/aa/396faaa0-7de2-770c-af1e-d39515ddb75c/mzaf_14224603500258375076.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/asle/835382135?i=835382336&uo=4",
+        "evidenceLabel": "Mdr 10 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "835382135",
+        "appleArtistId": "690031931",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/ein/835382135",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KOBOSIL"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:29.096Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/6f/aa/396faaa0-7de2-770c-af1e-d39515ddb75c/mzaf_14224603500258375076.plus.aac.p.m4a",
+          "sha256": "b6610677f076fb8c5f5df9a19714c728a3b84aa80a06f2fc2c41008b5e1c2913",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08997f738c33181a91468fd7c14579cadc21238547eb652e2f5f7419da0cc126",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1611237093214384,
+          "checkedAt": "2026-12-18T03:21:29.096Z",
+          "recordingId": "apple_music:835382333",
+          "artist": "KOBOSIL",
+          "song": "Ein",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/6f/aa/396faaa0-7de2-770c-af1e-d39515ddb75c/mzaf_14224603500258375076.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8ec49935a03e037a98cdbae014130da35012a553ae3c9fb8d5e13cba1ab2f3a"
+        },
+        "metadataSha256": "6280630334f6ca23561317010437ce53be36a1dd1b52e48ff5ee279811ef0c27",
+        "anchorRecordingId": "apple_music:835382336",
+        "anchorArtistName": "KOBOSIL",
+        "anchorTrackName": "Asle"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "KOBOSIL",
+        "song": "V762 Cas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/fa/c0/ecfac006-195f-5694-deb4-dd2a3ff38e37/mzaf_14216530732824635754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c6/3d/da/c63ddac4-f61c-8b23-63b2-2d8055525ead/4044693001001_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-03-07",
+        "duration_sec": "314.483",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/asle/835382135?i=835382336&uo=4",
+        "source_url": "https://music.apple.com/gb/album/v762-cas/835382135?i=835382362&uo=4",
+        "recording_id": "apple_music:835382362",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "KOBOSIL",
+        "song": "V762 Cas",
+        "recordingUrl": "https://music.apple.com/gb/album/v762-cas/835382135?i=835382362&uo=4",
+        "recordingId": "apple_music:835382362",
+        "provider": "apple_music",
+        "appleTrackId": "835382362",
+        "releaseTitle": "Mdr 10 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/fa/c0/ecfac006-195f-5694-deb4-dd2a3ff38e37/mzaf_14216530732824635754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/asle/835382135?i=835382336&uo=4",
+        "evidenceLabel": "Mdr 10 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "835382135",
+        "appleArtistId": "690031931",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/v762-cas/835382135",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KOBOSIL"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:29.825Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/fa/c0/ecfac006-195f-5694-deb4-dd2a3ff38e37/mzaf_14216530732824635754.plus.aac.p.m4a",
+          "sha256": "fffd67e2f1a56d9b111cedc06dcb3154d63fddbaf9370050bc86b37e02743489",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08997f738c33181a91468fd7c14579cadc21238547eb652e2f5f7419da0cc126",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.120797697341268,
+          "checkedAt": "2026-12-18T03:21:29.825Z",
+          "recordingId": "apple_music:835382362",
+          "artist": "KOBOSIL",
+          "song": "V762 Cas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/fa/c0/ecfac006-195f-5694-deb4-dd2a3ff38e37/mzaf_14216530732824635754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8df9cdee662bfe5d6dd66775a99059739eea8223f3bdc4ddac1866be481410a"
+        },
+        "metadataSha256": "6280630334f6ca23561317010437ce53be36a1dd1b52e48ff5ee279811ef0c27",
+        "anchorRecordingId": "apple_music:835382336",
+        "anchorArtistName": "KOBOSIL",
+        "anchorTrackName": "Asle"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Jana Sleep",
+        "song": "Eco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/30/1a/c0301a4c-19ff-8b21-98da-3addc139700b/mzaf_8263632128972743911.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/6f/86/746f8690-d8d2-27ca-10a5-ecebdebe59be/879000133663.png/600x600bb.jpg",
+        "release_date": "2014-05-12",
+        "duration_sec": "409.756",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/aching/867462868?i=867467048&uo=4",
+        "source_url": "https://music.apple.com/us/album/eco/867462868?i=867467050&uo=4",
+        "recording_id": "apple_music:867467050",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Jana Sleep",
+        "song": "Eco",
+        "recordingUrl": "https://music.apple.com/us/album/eco/867462868?i=867467050&uo=4",
+        "recordingId": "apple_music:867467050",
+        "provider": "apple_music",
+        "appleTrackId": "867467050",
+        "releaseTitle": "Eco - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/30/1a/c0301a4c-19ff-8b21-98da-3addc139700b/mzaf_8263632128972743911.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/aching/867462868?i=867467048&uo=4",
+        "evidenceLabel": "Eco - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "867462868",
+        "appleArtistId": "714976048",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/eco/867462868",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jana Sleep"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:45.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/30/1a/c0301a4c-19ff-8b21-98da-3addc139700b/mzaf_8263632128972743911.plus.aac.p.m4a",
+          "sha256": "5b3fdf2f235c5177609c34f2dc34390c95310849dff1aba0bd1753fa7c123cb5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36ec0e100cc97ff48975a0a43c58d3c5db2c06b8d656023ac316120bd102cbae",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1373444570114226,
+          "checkedAt": "2026-12-18T03:20:45.552Z",
+          "recordingId": "apple_music:867467050",
+          "artist": "Jana Sleep",
+          "song": "Eco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/30/1a/c0301a4c-19ff-8b21-98da-3addc139700b/mzaf_8263632128972743911.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29bb3fe80e3c1078699a6505ec4e104553e190cc5ce897dedc646c3177f00f6e"
+        },
+        "metadataSha256": "fe642eb805834f2f57985805ab5f2ddeb8b18cdf2bd935bd1591eaef24a62ea2",
+        "anchorRecordingId": "apple_music:867467048",
+        "anchorArtistName": "Jana Sleep",
+        "anchorTrackName": "Aching"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Korridor",
+        "song": "Vacuum Decay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cd/69/94/cd699446-8c4a-1ad4-8693-7023a3524bf1/mzaf_3866263936979581299.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/10/5b/88/105b888c-8184-f2a8-33f9-f5c207c29b74/879000134370.png/600x600bb.jpg",
+        "release_date": "2014-06-02",
+        "duration_sec": "616.211",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dyson-sphere/877615909?i=877615911&uo=4",
+        "source_url": "https://music.apple.com/us/album/vacuum-decay/877615909?i=877615910&uo=4",
+        "recording_id": "apple_music:877615910",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Korridor",
+        "song": "Vacuum Decay",
+        "recordingUrl": "https://music.apple.com/us/album/vacuum-decay/877615909?i=877615910&uo=4",
+        "recordingId": "apple_music:877615910",
+        "provider": "apple_music",
+        "appleTrackId": "877615910",
+        "releaseTitle": "Dyson Sector Ngc 224",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cd/69/94/cd699446-8c4a-1ad4-8693-7023a3524bf1/mzaf_3866263936979581299.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dyson-sphere/877615909?i=877615911&uo=4",
+        "evidenceLabel": "Dyson Sector Ngc 224",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "877615909",
+        "appleArtistId": "525790997",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/vacuum-decay/877615909",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korridor"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:27.637Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cd/69/94/cd699446-8c4a-1ad4-8693-7023a3524bf1/mzaf_3866263936979581299.plus.aac.p.m4a",
+          "sha256": "1d28cf56ef681257fb470b95f2c41f5b269737ef221ca756e6fc2f173b8ec605",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d9ff7c20e374d75b3c36ab1ae2f7628c2a2799f20af8c786f922131364c3ac45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168076231004865,
+          "checkedAt": "2026-12-18T03:22:27.637Z",
+          "recordingId": "apple_music:877615910",
+          "artist": "Korridor",
+          "song": "Vacuum Decay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cd/69/94/cd699446-8c4a-1ad4-8693-7023a3524bf1/mzaf_3866263936979581299.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "95bd2b9808157ccee8c085cfe2ae7784c9bf63b80dd97522c103b520a3e82abc"
+        },
+        "metadataSha256": "8eb4e2f88f61ec196b72822f3bcd94b0416974c16fae05ac7fed85c853d56e93",
+        "anchorRecordingId": "apple_music:877615911",
+        "anchorArtistName": "Korridor",
+        "anchorTrackName": "Dyson Sphere"
+      }
+    },
+    {
+      "row": {
+        "style": "hypnotic_techno",
+        "artist": "Korridor",
+        "song": "Binocular Observer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/1e/6f/fa1e6ffb-b02b-94e3-a70b-7245bf9dd404/mzaf_16626937123643257024.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/10/5b/88/105b888c-8184-f2a8-33f9-f5c207c29b74/879000134370.png/600x600bb.jpg",
+        "release_date": "2014-06-02",
+        "duration_sec": "619.09",
+        "artist_genre": "hypnotic techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dyson-sphere/877615909?i=877615911&uo=4",
+        "source_url": "https://music.apple.com/us/album/binocular-observer/877615909?i=877615912&uo=4",
+        "recording_id": "apple_music:877615912",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hypnotic_techno",
+        "artist": "Korridor",
+        "song": "Binocular Observer",
+        "recordingUrl": "https://music.apple.com/us/album/binocular-observer/877615909?i=877615912&uo=4",
+        "recordingId": "apple_music:877615912",
+        "provider": "apple_music",
+        "appleTrackId": "877615912",
+        "releaseTitle": "Dyson Sector Ngc 224",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/1e/6f/fa1e6ffb-b02b-94e3-a70b-7245bf9dd404/mzaf_16626937123643257024.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dyson-sphere/877615909?i=877615911&uo=4",
+        "evidenceLabel": "Dyson Sector Ngc 224",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "877615909",
+        "appleArtistId": "525790997",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/binocular-observer/877615909",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Korridor"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:28.618Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/1e/6f/fa1e6ffb-b02b-94e3-a70b-7245bf9dd404/mzaf_16626937123643257024.plus.aac.p.m4a",
+          "sha256": "d233488cd2459523add9fa318822bb02e29ddb474f4558b38cd23a371a8f2b39",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d9ff7c20e374d75b3c36ab1ae2f7628c2a2799f20af8c786f922131364c3ac45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1494801723299037,
+          "checkedAt": "2026-12-18T03:22:28.618Z",
+          "recordingId": "apple_music:877615912",
+          "artist": "Korridor",
+          "song": "Binocular Observer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/1e/6f/fa1e6ffb-b02b-94e3-a70b-7245bf9dd404/mzaf_16626937123643257024.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "003f39631939fadc8f9c96bd9aa7e2135b24a73ea45562678c50d738a9dbd756"
+        },
+        "metadataSha256": "8eb4e2f88f61ec196b72822f3bcd94b0416974c16fae05ac7fed85c853d56e93",
+        "anchorRecordingId": "apple_music:877615911",
+        "anchorArtistName": "Korridor",
+        "anchorTrackName": "Dyson Sphere"
       }
     }
   ],

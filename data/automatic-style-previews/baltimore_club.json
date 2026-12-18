@@ -1175,6 +1175,742 @@
           "receiptSha256": "21c58617388fead6844236179f4804ed3a8424c30954b1f424cca619eda5b85c"
         }
       }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Ron Rico",
+        "song": "Miss a song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/39/aa/2139aa56-464c-5285-745f-d9893b1fbe69/mzaf_7729749648719943537.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/45/6d/03/456d036e-bf70-77c0-3e7e-ffa87558f6e7/191079083466_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-10-07",
+        "duration_sec": "206.64",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-feel-like/1157080365?i=1157080426&uo=4",
+        "source_url": "https://music.apple.com/us/album/miss-a-song/1157080365?i=1157080428&uo=4",
+        "recording_id": "apple_music:1157080428",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Ron Rico",
+        "song": "Miss a song",
+        "recordingUrl": "https://music.apple.com/us/album/miss-a-song/1157080365?i=1157080428&uo=4",
+        "recordingId": "apple_music:1157080428",
+        "provider": "apple_music",
+        "appleTrackId": "1157080428",
+        "releaseTitle": "Released & Unreleased Baltimore Club Traxx",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/39/aa/2139aa56-464c-5285-745f-d9893b1fbe69/mzaf_7729749648719943537.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-feel-like/1157080365?i=1157080426&uo=4",
+        "evidenceLabel": "Released & Unreleased Baltimore Club Traxx",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1157080365",
+        "appleArtistId": "41369358",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/miss-a-song/1157080365",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ron Rico"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:10.850Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/39/aa/2139aa56-464c-5285-745f-d9893b1fbe69/mzaf_7729749648719943537.plus.aac.p.m4a",
+          "sha256": "cde25ace771547f3c82e6988d4900c48fa3ca0fb08aa080b890dd1ef0023078e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e28911003a35b669ac54057a6612d3b7fe89d4276b85a63ce8c0d2cf0be48eb1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1873890779999776,
+          "checkedAt": "2026-12-18T03:26:10.850Z",
+          "recordingId": "apple_music:1157080428",
+          "artist": "Ron Rico",
+          "song": "Miss a song",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/39/aa/2139aa56-464c-5285-745f-d9893b1fbe69/mzaf_7729749648719943537.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8845736d40d4d938aa963e68e2fadaf99d05a9796f201ef7fa28a982e29c12ff"
+        },
+        "metadataSha256": "2ba29a3adaed25a89f7d46164a82f22429c17f943a11e8ae24ac2b7c50eb17af",
+        "anchorRecordingId": "apple_music:1157080426",
+        "anchorArtistName": "Ron Rico",
+        "anchorTrackName": "I Feel Like"
+      }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Ron Rico",
+        "song": "Do a Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7a/d4/6c/7ad46c4d-2472-8c04-e0ef-9c358c43a38a/mzaf_4897722122687772450.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/45/6d/03/456d036e-bf70-77c0-3e7e-ffa87558f6e7/191079083466_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-10-07",
+        "duration_sec": "197.303",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-feel-like/1157080365?i=1157080426&uo=4",
+        "source_url": "https://music.apple.com/us/album/do-a-song/1157080365?i=1157080432&uo=4",
+        "recording_id": "apple_music:1157080432",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Ron Rico",
+        "song": "Do a Song",
+        "recordingUrl": "https://music.apple.com/us/album/do-a-song/1157080365?i=1157080432&uo=4",
+        "recordingId": "apple_music:1157080432",
+        "provider": "apple_music",
+        "appleTrackId": "1157080432",
+        "releaseTitle": "Released & Unreleased Baltimore Club Traxx",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7a/d4/6c/7ad46c4d-2472-8c04-e0ef-9c358c43a38a/mzaf_4897722122687772450.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-feel-like/1157080365?i=1157080426&uo=4",
+        "evidenceLabel": "Released & Unreleased Baltimore Club Traxx",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1157080365",
+        "appleArtistId": "41369358",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/do-a-song/1157080365",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ron Rico"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:13.174Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7a/d4/6c/7ad46c4d-2472-8c04-e0ef-9c358c43a38a/mzaf_4897722122687772450.plus.aac.p.m4a",
+          "sha256": "db0b397dde82d09781006faa8836d011fe9f7af0b5032ed7fa81383ae6c89231",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e28911003a35b669ac54057a6612d3b7fe89d4276b85a63ce8c0d2cf0be48eb1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188561451666925,
+          "checkedAt": "2026-12-18T03:26:13.174Z",
+          "recordingId": "apple_music:1157080432",
+          "artist": "Ron Rico",
+          "song": "Do a Song",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7a/d4/6c/7ad46c4d-2472-8c04-e0ef-9c358c43a38a/mzaf_4897722122687772450.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "396a260a9415529175640687a9e09e8947e026b7a97cbd43ca1c54b2f90140c2"
+        },
+        "metadataSha256": "2ba29a3adaed25a89f7d46164a82f22429c17f943a11e8ae24ac2b7c50eb17af",
+        "anchorRecordingId": "apple_music:1157080426",
+        "anchorArtistName": "Ron Rico",
+        "anchorTrackName": "I Feel Like"
+      }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Rod Lee",
+        "song": "Come On Baby (RMX)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/25/92/9f/25929f9f-5e4f-6e29-22ab-4cafbb8c5ac5/mzaf_7675772219654154893.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fd/5b/88/fd5b88fb-964f-0408-cafe-48ad9b4e073f/803680056356.jpg/600x600bb.jpg",
+        "release_date": "2005-01-01",
+        "duration_sec": "129.333",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rump/1698277515?i=1698277715&uo=4",
+        "source_url": "https://music.apple.com/gb/album/come-on-baby-rmx/1698277515?i=1698277701&uo=4",
+        "recording_id": "apple_music:1698277701",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Rod Lee",
+        "song": "Come On Baby (RMX)",
+        "recordingUrl": "https://music.apple.com/gb/album/come-on-baby-rmx/1698277515?i=1698277701&uo=4",
+        "recordingId": "apple_music:1698277701",
+        "provider": "apple_music",
+        "appleTrackId": "1698277701",
+        "releaseTitle": "Vol. 1: Operation Startup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/25/92/9f/25929f9f-5e4f-6e29-22ab-4cafbb8c5ac5/mzaf_7675772219654154893.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rump/1698277515?i=1698277715&uo=4",
+        "evidenceLabel": "Vol. 1: Operation Startup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1698277515",
+        "appleArtistId": "41369321",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/come-on-baby-rmx/1698277515",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rod Lee"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:16.670Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/25/92/9f/25929f9f-5e4f-6e29-22ab-4cafbb8c5ac5/mzaf_7675772219654154893.plus.aac.p.m4a",
+          "sha256": "55e4ccaad7c8b9694da41a89d9d4efe3297df5139a7af70db938ed5d48abdad7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ad2514af83efda5dfe5f3e430e8043788753eb2d56d7b3f3169ddd9074e8333",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1059164826703847,
+          "checkedAt": "2026-12-18T03:21:16.670Z",
+          "recordingId": "apple_music:1698277701",
+          "artist": "Rod Lee",
+          "song": "Come On Baby (RMX)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/25/92/9f/25929f9f-5e4f-6e29-22ab-4cafbb8c5ac5/mzaf_7675772219654154893.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "308938327cd2f7dac79ac178967d5eaa235b02d99d1b30aab06ca5cb01a5d823"
+        },
+        "metadataSha256": "fb15f2b074fea2a3a1ba33f4d8294ffb06ef4e634517ba7b1713e48afde305f0",
+        "anchorRecordingId": "apple_music:1698277715",
+        "anchorArtistName": "Rod Lee",
+        "anchorTrackName": "Rump"
+      }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Rod Lee",
+        "song": "Mind Ya Business",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/25/46/712546f1-dc91-4f52-0645-2d3d50e5281d/mzaf_4344312472452934972.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fd/5b/88/fd5b88fb-964f-0408-cafe-48ad9b4e073f/803680056356.jpg/600x600bb.jpg",
+        "release_date": "2005-01-01",
+        "duration_sec": "149.467",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rump/1698277515?i=1698277715&uo=4",
+        "source_url": "https://music.apple.com/us/album/mind-ya-business/1698277515?i=1698277704&uo=4",
+        "recording_id": "apple_music:1698277704",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Rod Lee",
+        "song": "Mind Ya Business",
+        "recordingUrl": "https://music.apple.com/us/album/mind-ya-business/1698277515?i=1698277704&uo=4",
+        "recordingId": "apple_music:1698277704",
+        "provider": "apple_music",
+        "appleTrackId": "1698277704",
+        "releaseTitle": "Vol. 1: Operation Startup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/25/46/712546f1-dc91-4f52-0645-2d3d50e5281d/mzaf_4344312472452934972.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rump/1698277515?i=1698277715&uo=4",
+        "evidenceLabel": "Vol. 1: Operation Startup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1698277515",
+        "appleArtistId": "41369321",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mind-ya-business/1698277515",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rod Lee"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:14.530Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/25/46/712546f1-dc91-4f52-0645-2d3d50e5281d/mzaf_4344312472452934972.plus.aac.p.m4a",
+          "sha256": "c007155f77a78d6b68faa59dd5f536dc4dddd3fc1beaf1198bb9ef151d13afee",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ad2514af83efda5dfe5f3e430e8043788753eb2d56d7b3f3169ddd9074e8333",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1814910703258237,
+          "checkedAt": "2026-12-18T03:21:14.530Z",
+          "recordingId": "apple_music:1698277704",
+          "artist": "Rod Lee",
+          "song": "Mind Ya Business",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/25/46/712546f1-dc91-4f52-0645-2d3d50e5281d/mzaf_4344312472452934972.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff7c4d29a4ee4daf736ac95b227c190a665947e7834b51c734f501014bb6e676"
+        },
+        "metadataSha256": "162dbf4940e191f72e3c4e539d4f88c3622a4a608b2f51da882ca6f7f665b103",
+        "anchorRecordingId": "apple_music:1698277715",
+        "anchorArtistName": "Rod Lee",
+        "anchorTrackName": "Rump"
+      }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Diamond K",
+        "song": "Hit It from the Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/df/51/e0df5118-853c-69d1-54d1-55b83da5a543/mzaf_9769562617992316649.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/e4/7b/36e47bcf-fdc1-62c6-bc86-b61501f0801d/mzi.rfuakomt.tif/600x600bb.jpg",
+        "release_date": "2008-03-31",
+        "duration_sec": "220.627",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tear-the-club-up-pt-2/278020919?i=278021069&uo=4",
+        "source_url": "https://music.apple.com/us/album/hit-it-from-the-back/278020919?i=278021130&uo=4",
+        "recording_id": "apple_music:278021130",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Diamond K",
+        "song": "Hit It from the Back",
+        "recordingUrl": "https://music.apple.com/us/album/hit-it-from-the-back/278020919?i=278021130&uo=4",
+        "recordingId": "apple_music:278021130",
+        "provider": "apple_music",
+        "appleTrackId": "278021130",
+        "releaseTitle": "Baltimore Club Music Unleashed",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/df/51/e0df5118-853c-69d1-54d1-55b83da5a543/mzaf_9769562617992316649.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tear-the-club-up-pt-2/278020919?i=278021069&uo=4",
+        "evidenceLabel": "Baltimore Club Music Unleashed",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "278020919",
+        "appleArtistId": "216063128",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hit-it-from-the-back/278020919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Diamond K"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:14.903Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/df/51/e0df5118-853c-69d1-54d1-55b83da5a543/mzaf_9769562617992316649.plus.aac.p.m4a",
+          "sha256": "10ba8d69e9ceef1ce81f9e8a4e88b50b77d7a3865712f73d42b08a21c49c2c9c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d7ded7cac379135b34c0eaf20466130b4acdebbf6734793d2444e104212524a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20227019933724,
+          "checkedAt": "2026-12-18T03:26:14.903Z",
+          "recordingId": "apple_music:278021130",
+          "artist": "Diamond K",
+          "song": "Hit It from the Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/df/51/e0df5118-853c-69d1-54d1-55b83da5a543/mzaf_9769562617992316649.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "16c6a7990d647ac2a7126176f294128884758b9f549968190a4f6a474950007f"
+        },
+        "metadataSha256": "2ba29a3adaed25a89f7d46164a82f22429c17f943a11e8ae24ac2b7c50eb17af",
+        "anchorRecordingId": "apple_music:278021069",
+        "anchorArtistName": "Diamond K",
+        "anchorTrackName": "Tear the Club Up Pt 2"
+      }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Diamond K",
+        "song": "Go Down Baby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/a8/aa/8ea8aada-edb8-1e25-3eb7-bfe284ec8c63/mzaf_12472283819015351543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/e4/7b/36e47bcf-fdc1-62c6-bc86-b61501f0801d/mzi.rfuakomt.tif/600x600bb.jpg",
+        "release_date": "2008-03-31",
+        "duration_sec": "227.24",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tear-the-club-up-pt-2/278020919?i=278021069&uo=4",
+        "source_url": "https://music.apple.com/us/album/go-down-baby/278020919?i=278021141&uo=4",
+        "recording_id": "apple_music:278021141",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Diamond K",
+        "song": "Go Down Baby",
+        "recordingUrl": "https://music.apple.com/us/album/go-down-baby/278020919?i=278021141&uo=4",
+        "recordingId": "apple_music:278021141",
+        "provider": "apple_music",
+        "appleTrackId": "278021141",
+        "releaseTitle": "Baltimore Club Music Unleashed",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/a8/aa/8ea8aada-edb8-1e25-3eb7-bfe284ec8c63/mzaf_12472283819015351543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tear-the-club-up-pt-2/278020919?i=278021069&uo=4",
+        "evidenceLabel": "Baltimore Club Music Unleashed",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "278020919",
+        "appleArtistId": "216063128",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/go-down-baby/278020919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Diamond K"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:16.312Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/a8/aa/8ea8aada-edb8-1e25-3eb7-bfe284ec8c63/mzaf_12472283819015351543.plus.aac.p.m4a",
+          "sha256": "96d74c9ed4c55a4ca2c68e9cf4c12a50f233f21fb8265cec9be3af46c437f85b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d7ded7cac379135b34c0eaf20466130b4acdebbf6734793d2444e104212524a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1877440109922763,
+          "checkedAt": "2026-12-18T03:26:16.312Z",
+          "recordingId": "apple_music:278021141",
+          "artist": "Diamond K",
+          "song": "Go Down Baby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/a8/aa/8ea8aada-edb8-1e25-3eb7-bfe284ec8c63/mzaf_12472283819015351543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb91e37dbee5073f7ca3c2cc505587b771181162f4775614395f4d7062305eea"
+        },
+        "metadataSha256": "2ba29a3adaed25a89f7d46164a82f22429c17f943a11e8ae24ac2b7c50eb17af",
+        "anchorRecordingId": "apple_music:278021069",
+        "anchorArtistName": "Diamond K",
+        "anchorTrackName": "Tear the Club Up Pt 2"
+      }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Miss Tony aka Big Tony",
+        "song": "Pull Ya Gunz Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/00/e0/ca00e011-1b92-9732-6a4a-03bfdf6e5554/mzaf_14259059052799518854.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/f0/0e/4cf00e8c-069a-b67f-f44d-1b60ef35ab23/mzi.ffovxiyc.tif/600x600bb.jpg",
+        "release_date": "2008-07-07",
+        "duration_sec": "332.64",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tonys-back/287220422?i=287220435&uo=4",
+        "source_url": "https://music.apple.com/us/album/pull-ya-gunz-out/287220422?i=287220438&uo=4",
+        "recording_id": "apple_music:287220438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Miss Tony aka Big Tony",
+        "song": "Pull Ya Gunz Out",
+        "recordingUrl": "https://music.apple.com/us/album/pull-ya-gunz-out/287220422?i=287220438&uo=4",
+        "recordingId": "apple_music:287220438",
+        "provider": "apple_music",
+        "appleTrackId": "287220438",
+        "releaseTitle": "Baltimore Club Music Master of Ceremonies",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/00/e0/ca00e011-1b92-9732-6a4a-03bfdf6e5554/mzaf_14259059052799518854.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tonys-back/287220422?i=287220435&uo=4",
+        "evidenceLabel": "Baltimore Club Music Master of Ceremonies",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287220422",
+        "appleArtistId": "287220430",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pull-ya-gunz-out/287220422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miss Tony aka Big Tony"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:08.595Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/00/e0/ca00e011-1b92-9732-6a4a-03bfdf6e5554/mzaf_14259059052799518854.plus.aac.p.m4a",
+          "sha256": "5b38031d3c4b2cae8d82e880dec917653b16695984cf80243e8ce861ddc79288",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c950d5eec865ae2df63fd500180c73d04c0fe8c693698c06eb1032c382b9d22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1462246836635424,
+          "checkedAt": "2026-12-18T03:26:08.595Z",
+          "recordingId": "apple_music:287220438",
+          "artist": "Miss Tony aka Big Tony",
+          "song": "Pull Ya Gunz Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/00/e0/ca00e011-1b92-9732-6a4a-03bfdf6e5554/mzaf_14259059052799518854.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ee4fadaa4ecc5c0ef8d1b39ecc698b83f43ec0f154efc58743e3711b77b5462"
+        },
+        "metadataSha256": "2ba29a3adaed25a89f7d46164a82f22429c17f943a11e8ae24ac2b7c50eb17af",
+        "anchorRecordingId": "apple_music:287220435",
+        "anchorArtistName": "Miss Tony aka Big Tony",
+        "anchorTrackName": "Tony's Back"
+      }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Miss Tony aka Big Tony",
+        "song": "Living In the Alley",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/a1/08/38a108cb-5e62-124e-c02a-402fd68578a4/mzaf_9937076657193578665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/f0/0e/4cf00e8c-069a-b67f-f44d-1b60ef35ab23/mzi.ffovxiyc.tif/600x600bb.jpg",
+        "release_date": "2008-05-22",
+        "duration_sec": "216.64",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tonys-back/287220422?i=287220435&uo=4",
+        "source_url": "https://music.apple.com/us/album/living-in-the-alley/287220422?i=287220444&uo=4",
+        "recording_id": "apple_music:287220444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Miss Tony aka Big Tony",
+        "song": "Living In the Alley",
+        "recordingUrl": "https://music.apple.com/us/album/living-in-the-alley/287220422?i=287220444&uo=4",
+        "recordingId": "apple_music:287220444",
+        "provider": "apple_music",
+        "appleTrackId": "287220444",
+        "releaseTitle": "Baltimore Club Music Master of Ceremonies",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/a1/08/38a108cb-5e62-124e-c02a-402fd68578a4/mzaf_9937076657193578665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tonys-back/287220422?i=287220435&uo=4",
+        "evidenceLabel": "Baltimore Club Music Master of Ceremonies",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287220422",
+        "appleArtistId": "287220430",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/living-in-the-alley/287220422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miss Tony aka Big Tony"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:13.398Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/a1/08/38a108cb-5e62-124e-c02a-402fd68578a4/mzaf_9937076657193578665.plus.aac.p.m4a",
+          "sha256": "6706af3ee57a8b4efe84a116381531bf24dc21ab1e0dedd628de5f8c39b2e419",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c950d5eec865ae2df63fd500180c73d04c0fe8c693698c06eb1032c382b9d22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174445311998807,
+          "checkedAt": "2026-12-18T03:26:13.398Z",
+          "recordingId": "apple_music:287220444",
+          "artist": "Miss Tony aka Big Tony",
+          "song": "Living In the Alley",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/a1/08/38a108cb-5e62-124e-c02a-402fd68578a4/mzaf_9937076657193578665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0def6c2fc48d0ce1c32d7f16a47f67eaf588f7e36ff33536af000b83356772be"
+        },
+        "metadataSha256": "2ba29a3adaed25a89f7d46164a82f22429c17f943a11e8ae24ac2b7c50eb17af",
+        "anchorRecordingId": "apple_music:287220435",
+        "anchorArtistName": "Miss Tony aka Big Tony",
+        "anchorTrackName": "Tony's Back"
+      }
     }
   ],
   "identityAliases": [],
@@ -1189,7 +1925,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-17T22:05:51.144Z",
+  "checkedAt": "2026-12-18T03:26:16.312Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:447624520",

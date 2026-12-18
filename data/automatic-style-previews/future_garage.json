@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "future_garage",
-  "checkedAt": "2026-12-13T22:28:29.049Z",
+  "checkedAt": "2026-12-18T03:20:29.173Z",
   "records": [
     {
       "row": {
@@ -469,6 +469,279 @@
           "receiptSha256": "c09e601833efa6e1f676dc9ef861fdcfcf5c3355742b0023ef42a361d4b0ce2e",
           "approvedInputRecordSha256": "54e0efca51cdf71b9497c02728d5a3b297bfdccbc68e04bd3a5b85d8e4d9dd7d"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Sibewest",
+        "song": "Train to Nowhere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/11/f0/7511f063-80c3-0517-8e01-bec43b6e9e26/mzaf_18201554096614642284.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4e/fc/8b/4efc8bf3-df97-ef73-f7a5-7eb13e0c718c/5057272539849_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-01",
+        "duration_sec": "262.404",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/train-to-nowhere/1730504555",
+        "source_url": "https://music.apple.com/gb/album/train-to-nowhere/1730504555?i=1730504558&uo=4",
+        "recording_id": "apple_music:1730504558",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Sibewest",
+        "song": "Train to Nowhere",
+        "recordingUrl": "https://music.apple.com/gb/album/train-to-nowhere/1730504555?i=1730504558&uo=4",
+        "recordingId": "apple_music:1730504558",
+        "provider": "apple_music",
+        "appleTrackId": "1730504558",
+        "releaseTitle": "Best of the Year in the Style of Future Garage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/11/f0/7511f063-80c3-0517-8e01-bec43b6e9e26/mzaf_18201554096614642284.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/train-to-nowhere/1730504555",
+        "evidenceLabel": "Apple Music · Best of the Year in the Style of Future Garage",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730504555",
+        "appleArtistId": "1229463268",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/train-to-nowhere/1730504555",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sibewest"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:51.220Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/11/f0/7511f063-80c3-0517-8e01-bec43b6e9e26/mzaf_18201554096614642284.plus.aac.p.m4a",
+          "sha256": "b7546cfcd1a84dd4f7cc7ee1d0fa216a383e2fff12f9c3d089a24b43b1e7bca1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fd1e79856ac3bbd9ba0b88f325ca1d399f4421b73af7b21f54586c1dc3967433",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2122407530010144,
+          "checkedAt": "2026-12-18T03:18:51.220Z",
+          "recordingId": "apple_music:1730504558",
+          "artist": "Sibewest",
+          "song": "Train to Nowhere",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/75/11/f0/7511f063-80c3-0517-8e01-bec43b6e9e26/mzaf_18201554096614642284.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03de904bc8be7ff91dca08a0eacc428b74cc9a39f1cfb57283f93a2e72124cb5"
+        },
+        "metadataSha256": "312ceb425f7f1f452b8795db4979d14d59675617b3c3982b07929fe80969f31b"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Embryo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/19/74/ce19745f-c51b-2831-1aa4-ba5921e6902f/mzaf_8748231004655773375.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/00/7e/mzi.qesclmyl.jpg/600x600bb.jpg",
+        "release_date": "2009-06-22",
+        "duration_sec": "440.373",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "source_url": "https://music.apple.com/us/album/embryo/459012837?i=459012839&uo=4",
+        "recording_id": "apple_music:459012839",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "Embryo",
+        "recordingUrl": "https://music.apple.com/us/album/embryo/459012837?i=459012839&uo=4",
+        "recordingId": "apple_music:459012839",
+        "provider": "apple_music",
+        "appleTrackId": "459012839",
+        "releaseTitle": "Clubroot",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/19/74/ce19745f-c51b-2831-1aa4-ba5921e6902f/mzaf_8748231004655773375.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "evidenceLabel": "Clubroot",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "459012837",
+        "appleArtistId": "322664472",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/embryo/459012837",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clubroot"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:28.405Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/19/74/ce19745f-c51b-2831-1aa4-ba5921e6902f/mzaf_8748231004655773375.plus.aac.p.m4a",
+          "sha256": "7e78c620724759568ee9a18821c5416737f9d406fc9f3e4df935ce848f72dd3f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "863427ebd6b16eedd6a4f0a35289cfaf2d08d241d8d51f131d4d85e0a5e7fb06",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1423273556609916,
+          "checkedAt": "2026-12-18T03:20:28.405Z",
+          "recordingId": "apple_music:459012839",
+          "artist": "Clubroot",
+          "song": "Embryo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/19/74/ce19745f-c51b-2831-1aa4-ba5921e6902f/mzaf_8748231004655773375.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "60a5b0373442986b532e99a7d0cf2cd4a704c5757b98d288e54d1da9c8b74f34"
+        },
+        "metadataSha256": "c6be66ab81d3318b8e2c9f1d1af65843ab9dbfd5a88fd2c873a44bad950797ae",
+        "anchorRecordingId": "apple_music:459012844",
+        "anchorArtistName": "Clubroot",
+        "anchorTrackName": "Lucid Dream"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "High Strung",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/37/c6/7d37c650-6813-077b-6df1-cfd76d4303f2/mzaf_9391170911373882360.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/00/7e/mzi.qesclmyl.jpg/600x600bb.jpg",
+        "release_date": "2009-06-22",
+        "duration_sec": "250.973",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "source_url": "https://music.apple.com/us/album/high-strung/459012837?i=459012840&uo=4",
+        "recording_id": "apple_music:459012840",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Clubroot",
+        "song": "High Strung",
+        "recordingUrl": "https://music.apple.com/us/album/high-strung/459012837?i=459012840&uo=4",
+        "recordingId": "apple_music:459012840",
+        "provider": "apple_music",
+        "appleTrackId": "459012840",
+        "releaseTitle": "Clubroot",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/37/c6/7d37c650-6813-077b-6df1-cfd76d4303f2/mzaf_9391170911373882360.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lucid-dream/459012837?i=459012844&uo=4",
+        "evidenceLabel": "Clubroot",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "459012837",
+        "appleArtistId": "322664472",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/high-strung/459012837",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clubroot"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:29.173Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/37/c6/7d37c650-6813-077b-6df1-cfd76d4303f2/mzaf_9391170911373882360.plus.aac.p.m4a",
+          "sha256": "635a25d691ba9224c3b5311c8cbbd9078b24750e7a0780fbfed9a854c833e745",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "863427ebd6b16eedd6a4f0a35289cfaf2d08d241d8d51f131d4d85e0a5e7fb06",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1443785549941783,
+          "checkedAt": "2026-12-18T03:20:29.173Z",
+          "recordingId": "apple_music:459012840",
+          "artist": "Clubroot",
+          "song": "High Strung",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/37/c6/7d37c650-6813-077b-6df1-cfd76d4303f2/mzaf_9391170911373882360.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e5b0d5f1efc7888be5faf72dc09ad5b8962f8184e780b711b28b65b2b4516744"
+        },
+        "metadataSha256": "c6be66ab81d3318b8e2c9f1d1af65843ab9dbfd5a88fd2c873a44bad950797ae",
+        "anchorRecordingId": "apple_music:459012844",
+        "anchorArtistName": "Clubroot",
+        "anchorTrackName": "Lucid Dream"
       }
     }
   ],

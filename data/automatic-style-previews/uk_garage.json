@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_garage",
-  "checkedAt": "2026-12-17T20:08:22.819Z",
+  "checkedAt": "2026-12-18T03:26:51.749Z",
   "records": [
     {
       "row": {
@@ -808,6 +808,3618 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "74bd5b79f62a2323256a45023845064690c1948651099db1abcc651110d751af"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Mind Of A Dragon",
+        "song": "Too Much",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/bc/f6/dfbcf6b2-6528-48ea-f790-79ec95611d23/mzaf_17662240500435807549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/ea/1c/86/ea1c865c-2d86-f67e-9d6a-56085185eeb8/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-11",
+        "duration_sec": "415.856",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/too-much/1124182550?i=1124182759&uo=4",
+        "recording_id": "apple_music:1124182759",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Mind Of A Dragon",
+        "song": "Too Much",
+        "recordingUrl": "https://music.apple.com/us/album/too-much/1124182550?i=1124182759&uo=4",
+        "recordingId": "apple_music:1124182759",
+        "provider": "apple_music",
+        "appleTrackId": "1124182759",
+        "releaseTitle": "Too Much - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/bc/f6/dfbcf6b2-6528-48ea-f790-79ec95611d23/mzaf_17662240500435807549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Too Much",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1124182550",
+        "appleArtistId": "1019783378",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/us/album/too-much/1124182550",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mind Of A Dragon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:22.413Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/bc/f6/dfbcf6b2-6528-48ea-f790-79ec95611d23/mzaf_17662240500435807549.plus.aac.p.m4a",
+          "sha256": "630463e11a37d15a7a52cb9227d3a157012797dd30446b12ddea464b17da256f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e66564ea82e1eb1e73cc7dee891bafeca9a6b4955ec052e0672ddf023ca80efc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.180367589335464,
+          "checkedAt": "2026-12-18T03:25:22.413Z",
+          "recordingId": "apple_music:1124182759",
+          "artist": "Mind Of A Dragon",
+          "song": "Too Much",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/bc/f6/dfbcf6b2-6528-48ea-f790-79ec95611d23/mzaf_17662240500435807549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7575f1202415b8ed9ec392b69f3ae3117b33a17651734832ad921fd773e5b2c9"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 52,
+          "url": "https://music.apple.com/us/song/too-much/1124182759",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Groove Chronicles (Noodles)",
+        "song": "Hold On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/1b/e9/321be951-0bcd-70a1-e948-f791ab7d7b4f/mzaf_17001923849970527099.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/79/01/6e7901cf-cb95-09e0-88dc-acf1c0607959/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "313.032",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/hold-on/1151500268?i=1151500594&uo=4",
+        "recording_id": "apple_music:1151500594",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Groove Chronicles (Noodles)",
+        "song": "Hold On",
+        "recordingUrl": "https://music.apple.com/us/album/hold-on/1151500268?i=1151500594&uo=4",
+        "recordingId": "apple_music:1151500594",
+        "provider": "apple_music",
+        "appleTrackId": "1151500594",
+        "releaseTitle": "Stonecold / Hold On - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/1b/e9/321be951-0bcd-70a1-e948-f791ab7d7b4f/mzaf_17001923849970527099.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Hold On",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1151500268",
+        "appleArtistId": "1371619283",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/us/album/hold-on/1151500268",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Groove Chronicles (Noodles)"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:14.291Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/1b/e9/321be951-0bcd-70a1-e948-f791ab7d7b4f/mzaf_17001923849970527099.plus.aac.p.m4a",
+          "sha256": "c4bf7b35aaaa698cd7f3f54345d3988a7e7a9618e8bb409ef378e4993e1db6aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1041bd50cfe72d2923c13aa6372b5b42c725e7844007cce374c72a1dc7190ac7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1937502353345204,
+          "checkedAt": "2026-12-18T03:25:14.291Z",
+          "recordingId": "apple_music:1151500594",
+          "artist": "Groove Chronicles (Noodles)",
+          "song": "Hold On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/1b/e9/321be951-0bcd-70a1-e948-f791ab7d7b4f/mzaf_17001923849970527099.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a4f3a4b1d51bb7b2ce02f26e594dfbdbd9e98b56c404c9fcf668c9b66cc29da"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/hold-on/1151500594",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "TQD",
+        "song": "A Letter To EZ",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/b1/55/1bb15552-2282-7e54-b611-e0cef622d8d0/mzaf_181251254557222577.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d4/d7/e0/d4d7e0e0-a4f1-6d8f-aa59-ae64a06c6a2f/5055199517933.png/600x600bb.jpg",
+        "release_date": "2017-03-17",
+        "duration_sec": "266.051",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/only-one/1202507302?i=1202507449&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-letter-to-ez/1202507302?i=1202507423&uo=4",
+        "recording_id": "apple_music:1202507423",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "TQD",
+        "song": "A Letter To EZ",
+        "recordingUrl": "https://music.apple.com/us/album/a-letter-to-ez/1202507302?i=1202507423&uo=4",
+        "recordingId": "apple_music:1202507423",
+        "provider": "apple_music",
+        "appleTrackId": "1202507423",
+        "releaseTitle": "UKG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/b1/55/1bb15552-2282-7e54-b611-e0cef622d8d0/mzaf_181251254557222577.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/only-one/1202507302?i=1202507449&uo=4",
+        "evidenceLabel": "UKG",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202507302",
+        "appleArtistId": "1023368591",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/a-letter-to-ez/1202507302",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TQD"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:51.749Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/b1/55/1bb15552-2282-7e54-b611-e0cef622d8d0/mzaf_181251254557222577.plus.aac.p.m4a",
+          "sha256": "e54a38f0b04a475b7e53057d9775e909b479095d2d1441fa66aba463601ab681",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "726f76f09e2631df3d4cefffa5a40de26e7f7387f6db2fa2814a0fdfc9af4d16",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1279372733245636,
+          "checkedAt": "2026-12-18T03:26:51.749Z",
+          "recordingId": "apple_music:1202507423",
+          "artist": "TQD",
+          "song": "A Letter To EZ",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/b1/55/1bb15552-2282-7e54-b611-e0cef622d8d0/mzaf_181251254557222577.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2549f3d8c97f5f65934324b907b380dad641da43fd56abe1425df9e6d6aa2f4d"
+        },
+        "metadataSha256": "ad94672660cfe974e843f9613d8d92752745e6b62844339eed7dc6624c1ffc32",
+        "anchorRecordingId": "apple_music:1202507449",
+        "anchorArtistName": "TQD",
+        "anchorTrackName": "Only One"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Genius Cru",
+        "song": "Boom Selection",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/3d/d5/a93dd54d-9288-241d-f449-d947da9abf20/mzaf_13603470926271208719.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a4/63/ab/a463ab1f-cba1-00e5-512d-cc3b97b28a0e/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "264.093",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/boom-selection/1208665956?i=1208666811&uo=4",
+        "recording_id": "apple_music:1208666811",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Genius Cru",
+        "song": "Boom Selection",
+        "recordingUrl": "https://music.apple.com/us/album/boom-selection/1208665956?i=1208666811&uo=4",
+        "recordingId": "apple_music:1208666811",
+        "provider": "apple_music",
+        "appleTrackId": "1208666811",
+        "releaseTitle": "Boom Selection - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/3d/d5/a93dd54d-9288-241d-f449-d947da9abf20/mzaf_13603470926271208719.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Boom Selection",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208665956",
+        "appleArtistId": "269556524",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/boom-selection/1208665956",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Genius Cru"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:19.221Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/3d/d5/a93dd54d-9288-241d-f449-d947da9abf20/mzaf_13603470926271208719.plus.aac.p.m4a",
+          "sha256": "13153828a10aef8baad5cdbc885308f7492abb806b3f5d1be5cd9c864f483f72",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "341356bb75a26a2608031b58891777bd8d4871c0809b0bdc0ea9e89b4aae79ca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151623098334809,
+          "checkedAt": "2026-12-18T03:25:19.221Z",
+          "recordingId": "apple_music:1208666811",
+          "artist": "Genius Cru",
+          "song": "Boom Selection",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/3d/d5/a93dd54d-9288-241d-f449-d947da9abf20/mzaf_13603470926271208719.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "add490635851155a960264b75579539eea9afe19d83c87bf2fe2dc1e58e054b5"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/boom-selection/1208666811",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Wookie",
+        "song": "What Going On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/a0/63/28a0632f-1dd8-1623-c399-5805076f366d/mzaf_7088239678573144876.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f3/7b/9c/f37b9c39-510e-6603-2405-7abed485b0c4/191773639624.jpg/600x600bb.jpg",
+        "release_date": "2000-04-03",
+        "duration_sec": "306.25",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/what-going-on/1278990047?i=1278990998&uo=4",
+        "recording_id": "apple_music:1278990998",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Wookie",
+        "song": "What Going On",
+        "recordingUrl": "https://music.apple.com/us/album/what-going-on/1278990047?i=1278990998&uo=4",
+        "recordingId": "apple_music:1278990998",
+        "provider": "apple_music",
+        "appleTrackId": "1278990998",
+        "releaseTitle": "Wookie (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/a0/63/28a0632f-1dd8-1623-c399-5805076f366d/mzaf_7088239678573144876.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · What Going On",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278990047",
+        "appleArtistId": "188479263",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/what-going-on/1278990047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wookie"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:28.647Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/a0/63/28a0632f-1dd8-1623-c399-5805076f366d/mzaf_7088239678573144876.plus.aac.p.m4a",
+          "sha256": "79efb85422a727e0fe70122f9c4bd1ca7f1411e3ec2d0b5375655c876415bdd1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "851784ec5a163d284249b881126e19d8b8e6961c866a993ab324a09431a7dfab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1390938840001863,
+          "checkedAt": "2026-12-18T03:25:28.647Z",
+          "recordingId": "apple_music:1278990998",
+          "artist": "Wookie",
+          "song": "What Going On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/a0/63/28a0632f-1dd8-1623-c399-5805076f366d/mzaf_7088239678573144876.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1c5d2b29482b31145c75347fd59162a3befee68f992eb6997198ecedb687c3a3"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 92,
+          "url": "https://music.apple.com/us/song/what-going-on/1278990998",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "DJ Luck & MC Neat",
+        "song": "A Little Bit of Luck",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/c2/4e/dec24e20-ecd1-f1be-3ded-6d62282b8204/mzaf_16046028153451022086.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/32/8d/47328dee-0392-6c1b-5d84-f0b113bfe090/dj.ikyhnjvv.png/600x600bb.jpg",
+        "release_date": "1999-12-01",
+        "duration_sec": "349.96",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/a-little-bit-of-luck/1325154217?i=1325154863&uo=4",
+        "recording_id": "apple_music:1325154863",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "DJ Luck & MC Neat",
+        "song": "A Little Bit of Luck",
+        "recordingUrl": "https://music.apple.com/us/album/a-little-bit-of-luck/1325154217?i=1325154863&uo=4",
+        "recordingId": "apple_music:1325154863",
+        "provider": "apple_music",
+        "appleTrackId": "1325154863",
+        "releaseTitle": "A Little Bit of Luck - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/c2/4e/dec24e20-ecd1-f1be-3ded-6d62282b8204/mzaf_16046028153451022086.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · A Little Bit of Luck",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325154217",
+        "appleArtistId": "14927260",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/a-little-bit-of-luck/1325154217",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Luck & MC Neat"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:28.652Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/c2/4e/dec24e20-ecd1-f1be-3ded-6d62282b8204/mzaf_16046028153451022086.plus.aac.p.m4a",
+          "sha256": "1dc89cebbc2401b452ce88ac0374cd162ce7666b54068cc34673179c8cc96b66",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c24200e678459c829572e98ea93e693641d0f8b0e66264167e4cc920fabaee48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1836649616571164,
+          "checkedAt": "2026-12-18T03:25:28.652Z",
+          "recordingId": "apple_music:1325154863",
+          "artist": "DJ Luck & MC Neat",
+          "song": "A Little Bit of Luck",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/c2/4e/dec24e20-ecd1-f1be-3ded-6d62282b8204/mzaf_16046028153451022086.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d9e802ea4fea4274373a572655cc867b12bdf2e9c66d551627c287e7d4bcf06"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/a-little-bit-of-luck/1325154863",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Conducta",
+        "song": "Only U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/f2/23/52f22305-c796-882b-8a0c-7d34bc82793e/mzaf_12578965934439097080.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ba/10/e7/ba10e745-b2de-4d24-f56a-5149caf0c924/190295672546.jpg/600x600bb.jpg",
+        "release_date": "2018-02-16",
+        "duration_sec": "160.787",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/only-u/1343823587?i=1343823593&uo=4",
+        "recording_id": "apple_music:1343823593",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Conducta",
+        "song": "Only U",
+        "recordingUrl": "https://music.apple.com/us/album/only-u/1343823587?i=1343823593&uo=4",
+        "recordingId": "apple_music:1343823593",
+        "provider": "apple_music",
+        "appleTrackId": "1343823593",
+        "releaseTitle": "Only U - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/f2/23/52f22305-c796-882b-8a0c-7d34bc82793e/mzaf_12578965934439097080.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Only U",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1343823587",
+        "appleArtistId": "553802005",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/only-u/1343823587",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Conducta"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:27.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/f2/23/52f22305-c796-882b-8a0c-7d34bc82793e/mzaf_12578965934439097080.plus.aac.p.m4a",
+          "sha256": "3a3952a16ce7c6432abb58a6e4495a58f6ce9b4d3c419f55a0366af0f7c3c1f1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef75771369c17ff797d05e21601b12a5d0fab1d05d8b7a04f46ba816e84a91f5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145757349011662,
+          "checkedAt": "2026-12-18T03:25:27.407Z",
+          "recordingId": "apple_music:1343823593",
+          "artist": "Conducta",
+          "song": "Only U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/f2/23/52f22305-c796-882b-8a0c-7d34bc82793e/mzaf_12578965934439097080.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df496f739cdef41134c69b1fb7bf0efabf51985a9c8ce52bcee7321e32e7cb87"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 93,
+          "url": "https://music.apple.com/us/song/only-u/1343823593",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Kastle",
+        "song": "4 Real",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/a7/1b/34a71bd1-26c7-533b-4890-0ac8d7844dbc/mzaf_367598308245770281.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/ce/0e/03ce0ec6-b30c-1780-a6fa-1c78a3a98d5c/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-07-27",
+        "duration_sec": "240.0",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/4-real/1405894079?i=1405894089&uo=4",
+        "recording_id": "apple_music:1405894089",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Kastle",
+        "song": "4 Real",
+        "recordingUrl": "https://music.apple.com/us/album/4-real/1405894079?i=1405894089&uo=4",
+        "recordingId": "apple_music:1405894089",
+        "provider": "apple_music",
+        "appleTrackId": "1405894089",
+        "releaseTitle": "R U 4 Real - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/a7/1b/34a71bd1-26c7-533b-4890-0ac8d7844dbc/mzaf_367598308245770281.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · 4 Real",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405894079",
+        "appleArtistId": "370183677",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/4-real/1405894079",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kastle"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:20.598Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/a7/1b/34a71bd1-26c7-533b-4890-0ac8d7844dbc/mzaf_367598308245770281.plus.aac.p.m4a",
+          "sha256": "9ccd73bdb157d7115399a1e9d65dc4d4192ce3a5c9af9f112decf85c93b62257",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c20d6598312a889fb670b6b034b111de18350619882d949bf81cf32fa7d7d05b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1619697793327117,
+          "checkedAt": "2026-12-18T03:25:20.598Z",
+          "recordingId": "apple_music:1405894089",
+          "artist": "Kastle",
+          "song": "4 Real",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/a7/1b/34a71bd1-26c7-533b-4890-0ac8d7844dbc/mzaf_367598308245770281.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26771fc646ba54b12a7e78640072167c12f71112ce23853caecc8e5f95c93aee"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/4-real/1405894089",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Disclosure",
+        "song": "Boss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/aa/dd/a6aadd51-def0-1e7d-0117-92a1f91992fd/mzaf_15714010510028325742.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/87/99/31/87993170-f95f-a50f-cf1c-ab5e44df4e72/00602557002980.rgb.jpg/600x600bb.jpg",
+        "release_date": "2016-06-15",
+        "duration_sec": "399.293",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/feel-like-i-do/1440844523?i=1440844752&uo=4",
+        "source_url": "https://music.apple.com/de/album/boss/1440844523?i=1440844539&uo=4",
+        "recording_id": "apple_music:1440844539",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Disclosure",
+        "song": "Boss",
+        "recordingUrl": "https://music.apple.com/de/album/boss/1440844523?i=1440844539&uo=4",
+        "recordingId": "apple_music:1440844539",
+        "provider": "apple_music",
+        "appleTrackId": "1440844539",
+        "releaseTitle": "Moog for Love - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/aa/dd/a6aadd51-def0-1e7d-0117-92a1f91992fd/mzaf_15714010510028325742.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/feel-like-i-do/1440844523?i=1440844752&uo=4",
+        "evidenceLabel": "Moog for Love - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440844523",
+        "appleArtistId": "520848228",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/boss/1440844523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Disclosure"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:34.273Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/aa/dd/a6aadd51-def0-1e7d-0117-92a1f91992fd/mzaf_15714010510028325742.plus.aac.p.m4a",
+          "sha256": "a7293d23e20e5dedad6acaba7d48cb6ce05c9e4ea4fe00c33a6e7da61096d786",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f4afed5cfab253e9079647bb4b5abd7362e106e72dd14ffe3960dfdddeb47b4d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1433183763212558,
+          "checkedAt": "2026-12-18T03:26:34.273Z",
+          "recordingId": "apple_music:1440844539",
+          "artist": "Disclosure",
+          "song": "Boss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/aa/dd/a6aadd51-def0-1e7d-0117-92a1f91992fd/mzaf_15714010510028325742.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "699d4292e1c9e05699576a0ef230480098c5ff7cd023e5e4baf1c24f6bbd8d15"
+        },
+        "metadataSha256": "c90b9eba0138922ed61e54a1974488abdd8561c762ba2b7373b0dad74e661fcf",
+        "anchorRecordingId": "apple_music:1440844752",
+        "anchorArtistName": "Disclosure",
+        "anchorTrackName": "Feel Like I Do"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Walton",
+        "song": "Rolla",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/4d/fd/a84dfdb8-1449-29fc-e3c0-b773095e5771/mzaf_11728199195246089901.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/25/94/30/25943025-4065-9d32-5ec2-86b78de7dfff/4044693816865.jpg/600x600bb.jpg",
+        "release_date": "2019-09-27",
+        "duration_sec": "332.213",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/rolla/1481245370?i=1481245567&uo=4",
+        "recording_id": "apple_music:1481245567",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Walton",
+        "song": "Rolla",
+        "recordingUrl": "https://music.apple.com/us/album/rolla/1481245370?i=1481245567&uo=4",
+        "recordingId": "apple_music:1481245567",
+        "provider": "apple_music",
+        "appleTrackId": "1481245567",
+        "releaseTitle": "Depth Charge - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/4d/fd/a84dfdb8-1449-29fc-e3c0-b773095e5771/mzaf_11728199195246089901.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Rolla",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1481245370",
+        "appleArtistId": "2857710",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rolla/1481245370",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Walton"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:27.764Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/4d/fd/a84dfdb8-1449-29fc-e3c0-b773095e5771/mzaf_11728199195246089901.plus.aac.p.m4a",
+          "sha256": "17b62687292692b0cd70c9dc06911175c7662f1465b4f333aae9c6c9d204fdc2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64886fc438510eaac1aebfeb5af62829dbf8ed73f43b542a2578ad39f29ed81",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1618817853389722,
+          "checkedAt": "2026-12-18T03:25:27.764Z",
+          "recordingId": "apple_music:1481245567",
+          "artist": "Walton",
+          "song": "Rolla",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/4d/fd/a84dfdb8-1449-29fc-e3c0-b773095e5771/mzaf_11728199195246089901.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d1c3da9abc56cda30a854df914f330e10a7a1fee0dae4e98ac4d0958cf7866fa"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 85,
+          "url": "https://music.apple.com/us/song/rolla/1481245567",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "SP:MC",
+        "song": "Slugfest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/5f/d0/ac5fd0c3-87fd-f9f0-c3e5-e8e08eccb2bd/mzaf_13295019931383016791.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f7/e6/eb/f7e6eb4e-b266-d794-25a1-5c99d4a4f298/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-08-09",
+        "duration_sec": "344.779",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/slugfest/1483082406?i=1483082408&uo=4",
+        "recording_id": "apple_music:1483082408",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "SP:MC",
+        "song": "Slugfest",
+        "recordingUrl": "https://music.apple.com/us/album/slugfest/1483082406?i=1483082408&uo=4",
+        "recordingId": "apple_music:1483082408",
+        "provider": "apple_music",
+        "appleTrackId": "1483082408",
+        "releaseTitle": "Vintage / Slugfest - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/5f/d0/ac5fd0c3-87fd-f9f0-c3e5-e8e08eccb2bd/mzaf_13295019931383016791.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Slugfest",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1483082406",
+        "appleArtistId": "274013500",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/slugfest/1483082406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SP:MC"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:19.397Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/5f/d0/ac5fd0c3-87fd-f9f0-c3e5-e8e08eccb2bd/mzaf_13295019931383016791.plus.aac.p.m4a",
+          "sha256": "5b44e3050395b734c96d4114b655ff0d567b48fc46df60af66f06c9f221cc8dd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "afdfdb88f09b7eef3571f1eae4aad81347fe20fb655a180367dcf36168b96198",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157540413674482,
+          "checkedAt": "2026-12-18T03:25:19.397Z",
+          "recordingId": "apple_music:1483082408",
+          "artist": "SP:MC",
+          "song": "Slugfest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/5f/d0/ac5fd0c3-87fd-f9f0-c3e5-e8e08eccb2bd/mzaf_13295019931383016791.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00d581976de3575395bc6362aa3676663b7fd27ea2a5268fd6db99bfac1c695b"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/slugfest/1483082408",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Sharda & Bassboy",
+        "song": "Drifting",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/e1/0f/8ee10fae-bf57-9d99-110c-86b3adc68345/mzaf_10786741410771331727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3e/02/2b/3e022b67-cbcb-d3b4-6ecd-8a651f806fc7/3615934388284.png/600x600bb.jpg",
+        "release_date": "2018-09-21",
+        "duration_sec": "247.0",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/drifting/1488374551?i=1488374553&uo=4",
+        "recording_id": "apple_music:1488374553",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Sharda & Bassboy",
+        "song": "Drifting",
+        "recordingUrl": "https://music.apple.com/us/album/drifting/1488374551?i=1488374553&uo=4",
+        "recordingId": "apple_music:1488374553",
+        "provider": "apple_music",
+        "appleTrackId": "1488374553",
+        "releaseTitle": "Drifting - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/e1/0f/8ee10fae-bf57-9d99-110c-86b3adc68345/mzaf_10786741410771331727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Drifting",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488374551",
+        "appleArtistId": "1373830703",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/drifting/1488374551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sharda & Bassboy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:32.428Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/e1/0f/8ee10fae-bf57-9d99-110c-86b3adc68345/mzaf_10786741410771331727.plus.aac.p.m4a",
+          "sha256": "57bacdeb7235d3b2bffef0bea766b2f22dc6d4544e23491bbc1d127ca0b6c1b8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3860076559d79324171cee54320f7f5df4d6160b2620adada249d59e59cb0d39",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.11675805099137,
+          "checkedAt": "2026-12-18T03:25:32.428Z",
+          "recordingId": "apple_music:1488374553",
+          "artist": "Sharda & Bassboy",
+          "song": "Drifting",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/e1/0f/8ee10fae-bf57-9d99-110c-86b3adc68345/mzaf_10786741410771331727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71d6aa25e652fbcfc9ba50055e2a394e4f4c8d2f9dab149e971c20aa7b8823e2"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 58,
+          "url": "https://music.apple.com/us/song/drifting/1488374553",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Sumo",
+        "song": "Pitti",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/8c/d9/368cd9ab-3d28-2323-ab17-52c47753a517/mzaf_4857037694069266422.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cf/75/2a/cf752a8a-b4d7-e6ad-e692-c58727805d2f/0821730212002_3000.jpg/600x600bb.jpg",
+        "release_date": "2020-01-15",
+        "duration_sec": "229.915",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/pitti/1489452407?i=1489452408&uo=4",
+        "recording_id": "apple_music:1489452408",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Sumo",
+        "song": "Pitti",
+        "recordingUrl": "https://music.apple.com/us/album/pitti/1489452407?i=1489452408&uo=4",
+        "recordingId": "apple_music:1489452408",
+        "provider": "apple_music",
+        "appleTrackId": "1489452408",
+        "releaseTitle": "Pitti - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/8c/d9/368cd9ab-3d28-2323-ab17-52c47753a517/mzaf_4857037694069266422.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Pitti",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1489452407",
+        "appleArtistId": "1467981751",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/pitti/1489452407",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sumo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:21.439Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/8c/d9/368cd9ab-3d28-2323-ab17-52c47753a517/mzaf_4857037694069266422.plus.aac.p.m4a",
+          "sha256": "2c0a4af8cc340aa319fced69f54f828fe1a9b479753ccf74c20b74df80033cf2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f69ba653c3c36111b1d022348f23ebb3cf99427ea45a3a56f57b1b39d90c4b27",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146583261008015,
+          "checkedAt": "2026-12-18T03:25:21.439Z",
+          "recordingId": "apple_music:1489452408",
+          "artist": "Sumo",
+          "song": "Pitti",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/8c/d9/368cd9ab-3d28-2323-ab17-52c47753a517/mzaf_4857037694069266422.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1017cabbea4ffc9aa42a1d2e6785c581cb944501e8883e9b2269701b3949ca04"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 48,
+          "url": "https://music.apple.com/us/song/pitti/1489452408",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Tuff Culture",
+        "song": "Been Too Long",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/74/4c/4f744c99-c985-5546-7619-0a0f2a568afb/mzaf_9155589065467372799.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/25/27/6c/25276ce3-66f0-6493-678e-3e742302d9c6/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-01-31",
+        "duration_sec": "267.939",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/been-too-long/1496150075?i=1496150499&uo=4",
+        "recording_id": "apple_music:1496150499",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Tuff Culture",
+        "song": "Been Too Long",
+        "recordingUrl": "https://music.apple.com/us/album/been-too-long/1496150075?i=1496150499&uo=4",
+        "recordingId": "apple_music:1496150499",
+        "provider": "apple_music",
+        "appleTrackId": "1496150499",
+        "releaseTitle": "Roots - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/74/4c/4f744c99-c985-5546-7619-0a0f2a568afb/mzaf_9155589065467372799.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Been Too Long",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496150075",
+        "appleArtistId": "583660725",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/us/album/been-too-long/1496150075",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tuff Culture"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:26.236Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/74/4c/4f744c99-c985-5546-7619-0a0f2a568afb/mzaf_9155589065467372799.plus.aac.p.m4a",
+          "sha256": "5b805292568ac1b1ae6b839e36fb2f58d48f7cff603c7b4d1cdbb8c317a34ac5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85c0683b61f9c4f86bc5afa8e3b4afe0c4ea4077e6138514c1695bdab342cfd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1707850369940656,
+          "checkedAt": "2026-12-18T03:25:26.236Z",
+          "recordingId": "apple_music:1496150499",
+          "artist": "Tuff Culture",
+          "song": "Been Too Long",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/74/4c/4f744c99-c985-5546-7619-0a0f2a568afb/mzaf_9155589065467372799.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae756f6cbd944b66ee4cd77dd7e4a838fa944b5b35018cd9602aee2a91ed6524"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 80,
+          "url": "https://music.apple.com/us/song/been-too-long/1496150499",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Zed Bias",
+        "song": "Spare Ribz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/a5/0d/dba50d98-ad41-48c7-4401-ff955e2098bd/mzaf_15836033130325637439.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/92/dc/df/92dcdff9-c507-210f-0747-08a4002dbf4f/5050580738461.png/600x600bb.jpg",
+        "release_date": "2020-05-08",
+        "duration_sec": "348.0",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/spare-ribz/1510803726?i=1510803732&uo=4",
+        "recording_id": "apple_music:1510803732",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Zed Bias",
+        "song": "Spare Ribz",
+        "recordingUrl": "https://music.apple.com/us/album/spare-ribz/1510803726?i=1510803732&uo=4",
+        "recordingId": "apple_music:1510803732",
+        "provider": "apple_music",
+        "appleTrackId": "1510803732",
+        "releaseTitle": "From the Vaults: Rare UKG 1998 - 2002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/a5/0d/dba50d98-ad41-48c7-4401-ff955e2098bd/mzaf_15836033130325637439.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Spare Ribz",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1510803726",
+        "appleArtistId": "7059061",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/us/album/spare-ribz/1510803726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zed Bias"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:23.147Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/a5/0d/dba50d98-ad41-48c7-4401-ff955e2098bd/mzaf_15836033130325637439.plus.aac.p.m4a",
+          "sha256": "b3aa0f34dfaa444cb2beb2bf1710d5a3837ee8ca1d5af9e56dab70eeb57e057e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7b03e4fe32a89cecdfe253439ac233ed1b2b456000e99e1b0cb70599536f722",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1532071313418024,
+          "checkedAt": "2026-12-18T03:25:23.147Z",
+          "recordingId": "apple_music:1510803732",
+          "artist": "Zed Bias",
+          "song": "Spare Ribz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/a5/0d/dba50d98-ad41-48c7-4401-ff955e2098bd/mzaf_15836033130325637439.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "849a6ae9d77e43dc54fe2a0053074f863eb0fd9ebae8e8bde323ddb16f61840b"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 61,
+          "url": "https://music.apple.com/us/song/spare-ribz/1510803732",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "FaltyDL & Benny Ill",
+        "song": "Ill Bent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/55/b6/1655b602-340c-23a9-7365-068c005649c0/mzaf_3771819433146206277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/4c/93/4c4c9376-64c1-3dcc-7590-74252ae638ba/5050580739192.jpg/600x600bb.jpg",
+        "release_date": "2019-03-29",
+        "duration_sec": "338.327",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/ill-bent/1528154717?i=1528154718&uo=4",
+        "recording_id": "apple_music:1528154718",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "FaltyDL & Benny Ill",
+        "song": "Ill Bent",
+        "recordingUrl": "https://music.apple.com/us/album/ill-bent/1528154717?i=1528154718&uo=4",
+        "recordingId": "apple_music:1528154718",
+        "provider": "apple_music",
+        "appleTrackId": "1528154718",
+        "releaseTitle": "FaltyDL X Benny Ill - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/55/b6/1655b602-340c-23a9-7365-068c005649c0/mzaf_3771819433146206277.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Ill Bent",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1528154717",
+        "appleArtistId": "264118511",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ill-bent/1528154717",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FaltyDL & Benny Ill"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:34.165Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/55/b6/1655b602-340c-23a9-7365-068c005649c0/mzaf_3771819433146206277.plus.aac.p.m4a",
+          "sha256": "087fb1ce74e114bebf403d133816c4f0eac4e34b0acce4d18ef58d512b503923",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "075f69737e783385b507af17ac7e545ab04b52a12cd4a17c15588223150f85cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139061451330173,
+          "checkedAt": "2026-12-18T03:25:34.165Z",
+          "recordingId": "apple_music:1528154718",
+          "artist": "FaltyDL & Benny Ill",
+          "song": "Ill Bent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/55/b6/1655b602-340c-23a9-7365-068c005649c0/mzaf_3771819433146206277.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b41f7afbad71d4e8b0b7eb381e213ad5ecf15b52740a4077f33f6ac256a113d6"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 78,
+          "url": "https://music.apple.com/us/song/ill-bent/1528154718",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "DJ Q",
+        "song": "All That I Could",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2c/c8/8d/2cc88dd2-45b5-8766-a38b-ea29f92d856a/mzaf_2488503176940161062.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/04/8d/0a048dbd-ef7b-8169-6210-7a51dd1c9626/3663729135612_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-21",
+        "duration_sec": "226.0",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/all-that-i-could/1535048712?i=1535048724&uo=4",
+        "recording_id": "apple_music:1535048724",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "DJ Q",
+        "song": "All That I Could",
+        "recordingUrl": "https://music.apple.com/us/album/all-that-i-could/1535048712?i=1535048724&uo=4",
+        "recordingId": "apple_music:1535048724",
+        "provider": "apple_music",
+        "appleTrackId": "1535048724",
+        "releaseTitle": "All That I Could / It's You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2c/c8/8d/2cc88dd2-45b5-8766-a38b-ea29f92d856a/mzaf_2488503176940161062.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · All That I Could",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1535048712",
+        "appleArtistId": "854606175",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/all-that-i-could/1535048712",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Q"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:31.086Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2c/c8/8d/2cc88dd2-45b5-8766-a38b-ea29f92d856a/mzaf_2488503176940161062.plus.aac.p.m4a",
+          "sha256": "e31c62fbd9a7253e6fd7cf5e87192d4785c2d8f7921e80afc76516edd0d83ecb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfea1daf396ed449be9255ba19f7326e4cbdf886dc9b922b828a7b1887937c4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.155191140659967,
+          "checkedAt": "2026-12-18T03:25:31.086Z",
+          "recordingId": "apple_music:1535048724",
+          "artist": "DJ Q",
+          "song": "All That I Could",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2c/c8/8d/2cc88dd2-45b5-8766-a38b-ea29f92d856a/mzaf_2488503176940161062.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d07f1943bb81388771ac2eccfbedec2559fcdea163d5c143719372f0a59159fb"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/all-that-i-could/1535048724",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Suburban Lick",
+        "song": "You're Mine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8c/31/068c31b5-7f87-0161-a008-50e725a49d3b/mzaf_16123491353319865249.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/75/c0/1c75c03f-012e-77a7-99c7-2ff610f7bcdc/192562327654.jpg/600x600bb.jpg",
+        "release_date": "1999-11-22",
+        "duration_sec": "333.624",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/youre-mine/1555324228?i=1555324503&uo=4",
+        "recording_id": "apple_music:1555324503",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Suburban Lick",
+        "song": "You're Mine",
+        "recordingUrl": "https://music.apple.com/us/album/youre-mine/1555324228?i=1555324503&uo=4",
+        "recordingId": "apple_music:1555324503",
+        "provider": "apple_music",
+        "appleTrackId": "1555324503",
+        "releaseTitle": "You're Mine - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8c/31/068c31b5-7f87-0161-a008-50e725a49d3b/mzaf_16123491353319865249.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · You're Mine",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555324228",
+        "appleArtistId": "176281982",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/youre-mine/1555324228",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suburban Lick"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:23.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8c/31/068c31b5-7f87-0161-a008-50e725a49d3b/mzaf_16123491353319865249.plus.aac.p.m4a",
+          "sha256": "c7578c9ac6d7793ec89312d49cb1a8a4eca64ec1cb17d7f381662ab4476d19a8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "22f13580c7f68fdebc2c015b50e6a6e4a35ee3ee3ba956c3aa7e2a31f2772d1b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13610781866671,
+          "checkedAt": "2026-12-18T03:25:23.561Z",
+          "recordingId": "apple_music:1555324503",
+          "artist": "Suburban Lick",
+          "song": "You're Mine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/8c/31/068c31b5-7f87-0161-a008-50e725a49d3b/mzaf_16123491353319865249.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ee56d9f3944c63e1e5008fe85ff35e2ce0a421b7110fc25165a9f6d2b12c3a8"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 63,
+          "url": "https://music.apple.com/us/song/youre-mine/1555324503",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Same People",
+        "song": "Dangerous",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/5e/53/49/5e534996-b094-fc2b-8291-3368e0939089/mzaf_8156616084391476649.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/dd/d1/88ddd1ef-fb2f-fcee-b3eb-a3c86ede5eef/192562349656.jpg/600x600bb.jpg",
+        "release_date": "1998-09-19",
+        "duration_sec": "443.501",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/dangerous/1555326036?i=1555326037&uo=4",
+        "recording_id": "apple_music:1555326037",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Same People",
+        "song": "Dangerous",
+        "recordingUrl": "https://music.apple.com/us/album/dangerous/1555326036?i=1555326037&uo=4",
+        "recordingId": "apple_music:1555326037",
+        "provider": "apple_music",
+        "appleTrackId": "1555326037",
+        "releaseTitle": "Dangerous - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/5e/53/49/5e534996-b094-fc2b-8291-3368e0939089/mzaf_8156616084391476649.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Dangerous",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555326036",
+        "appleArtistId": "489658114",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dangerous/1555326036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Same People"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:20.885Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/5e/53/49/5e534996-b094-fc2b-8291-3368e0939089/mzaf_8156616084391476649.plus.aac.p.m4a",
+          "sha256": "bae3a9a4035f2cca7126187f3265afb52a41ae5dc947f7c6d44a094e0a9e7357",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8e02996f799bc7f1bf39d7dcc92b9b92e6d4a7f1a98748b177304e57a812dac8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1011145263297886,
+          "checkedAt": "2026-12-18T03:25:20.885Z",
+          "recordingId": "apple_music:1555326037",
+          "artist": "Same People",
+          "song": "Dangerous",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/5e/53/49/5e534996-b094-fc2b-8291-3368e0939089/mzaf_8156616084391476649.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e372265f32f73c784ac3d1feb4c2e8cc34ab21815beeee7af620c1b91ff1d146"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 50,
+          "url": "https://music.apple.com/us/song/dangerous/1555326037",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "The Wideboys",
+        "song": "Something's Got Me Started (Wideboys Vocal)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/57/cb/6d/57cb6dfa-c468-f9de-39a7-4532e2b78b9d/mzaf_9954156678892367555.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/10/2b/fb/102bfbb5-0973-05e4-ef0a-716f396aa5ab/192562372722.jpg/600x600bb.jpg",
+        "release_date": "2000-01-20",
+        "duration_sec": "356.493",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/somethings-got-me-started-wideboys-vocal/1555326698?i=1555326717&uo=4",
+        "recording_id": "apple_music:1555326717",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "The Wideboys",
+        "song": "Something's Got Me Started (Wideboys Vocal)",
+        "recordingUrl": "https://music.apple.com/us/album/somethings-got-me-started-wideboys-vocal/1555326698?i=1555326717&uo=4",
+        "recordingId": "apple_music:1555326717",
+        "provider": "apple_music",
+        "appleTrackId": "1555326717",
+        "releaseTitle": "Something's Got Me Started - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/57/cb/6d/57cb6dfa-c468-f9de-39a7-4532e2b78b9d/mzaf_9954156678892367555.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Something's Got Me Started (Wideboys Vocal)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555326698",
+        "appleArtistId": "259772424",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/somethings-got-me-started-wideboys-vocal/1555326698",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Wideboys"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:16.949Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/57/cb/6d/57cb6dfa-c468-f9de-39a7-4532e2b78b9d/mzaf_9954156678892367555.plus.aac.p.m4a",
+          "sha256": "c3b350bdfb053c07b10a0cb95c733942ca41bbf850d2eaf272ffa11ad3149819",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "817b2d0570d37738666725555846d3d5e1667685717817ea98e7b696acee968f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1826027606662963,
+          "checkedAt": "2026-12-18T03:25:16.949Z",
+          "recordingId": "apple_music:1555326717",
+          "artist": "The Wideboys",
+          "song": "Something's Got Me Started (Wideboys Vocal)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/57/cb/6d/57cb6dfa-c468-f9de-39a7-4532e2b78b9d/mzaf_9954156678892367555.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e696d5e5f2f08df18f18769702e707e56243aaf6bf056d724c1992c04f1db54e"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/somethings-got-me-started-wideboys-vocal/1555326717",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "KMA",
+        "song": "Klean Kards",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/07/d6/ed07d62c-4bda-98ee-07a0-59ab67783846/mzaf_14868625367263748959.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/62/f4/4862f4df-5a9d-8d4b-a9e7-3b364c7cdd2b/192562349793.jpg/600x600bb.jpg",
+        "release_date": "1998-04-01",
+        "duration_sec": "360.861",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/klean-kards/1555327887?i=1555328383&uo=4",
+        "recording_id": "apple_music:1555328383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "KMA",
+        "song": "Klean Kards",
+        "recordingUrl": "https://music.apple.com/us/album/klean-kards/1555327887?i=1555328383&uo=4",
+        "recordingId": "apple_music:1555328383",
+        "provider": "apple_music",
+        "appleTrackId": "1555328383",
+        "releaseTitle": "Re-con Mission - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/07/d6/ed07d62c-4bda-98ee-07a0-59ab67783846/mzaf_14868625367263748959.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Klean Kards",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555327887",
+        "appleArtistId": "196351452",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/klean-kards/1555327887",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KMA"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:17.842Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/07/d6/ed07d62c-4bda-98ee-07a0-59ab67783846/mzaf_14868625367263748959.plus.aac.p.m4a",
+          "sha256": "245f174eef206be68e37b069eba08e8089cf0d8e7ce4e1b140f996e9f85ad70b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "211d6ab1a3eb566d931a3dd48ce88c0e83692fbcedde8e1c8a62185b848d3b1a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1383556096644356,
+          "checkedAt": "2026-12-18T03:25:17.842Z",
+          "recordingId": "apple_music:1555328383",
+          "artist": "KMA",
+          "song": "Klean Kards",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/ed/07/d6/ed07d62c-4bda-98ee-07a0-59ab67783846/mzaf_14868625367263748959.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b5e721b9169cfabe85b8a75956b677275e76db89a4feb098cc3ee33949c694a"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/klean-kards/1555328383",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Antonio",
+        "song": "Bad Funk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/d6/41/a4d641a1-a8b6-5a07-13ef-a84037bba660/mzaf_6257677243924192958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/fa/1b/20fa1b6a-3e13-605d-0e58-ddac3c7bde82/192562349465.jpg/600x600bb.jpg",
+        "release_date": "1999-01-01",
+        "duration_sec": "316.592",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/bad-funk/1555355029?i=1555355040&uo=4",
+        "recording_id": "apple_music:1555355040",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Antonio",
+        "song": "Bad Funk",
+        "recordingUrl": "https://music.apple.com/us/album/bad-funk/1555355029?i=1555355040&uo=4",
+        "recordingId": "apple_music:1555355040",
+        "provider": "apple_music",
+        "appleTrackId": "1555355040",
+        "releaseTitle": "Bad Funk - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/d6/41/a4d641a1-a8b6-5a07-13ef-a84037bba660/mzaf_6257677243924192958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Bad Funk",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555355029",
+        "appleArtistId": "1450392921",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bad-funk/1555355029",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Antonio"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:17.337Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/d6/41/a4d641a1-a8b6-5a07-13ef-a84037bba660/mzaf_6257677243924192958.plus.aac.p.m4a",
+          "sha256": "e11f544dc47759a64f2782a2dd588c7c06adee30df8df69e8585c496b865a76b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1abd6cb5381d82145131ead94537c4785ffcc5a92916dc6e7b72a0d33fde4165",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1454243169992075,
+          "checkedAt": "2026-12-18T03:25:17.337Z",
+          "recordingId": "apple_music:1555355040",
+          "artist": "Antonio",
+          "song": "Bad Funk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/d6/41/a4d641a1-a8b6-5a07-13ef-a84037bba660/mzaf_6257677243924192958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "724998a40ccddd0f5f326d06f5243516cd330891203c0f26857404cb510ebf28"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/bad-funk/1555355040",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Brotherz In Law",
+        "song": "Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/af/5d/50/af5d5098-4540-1a34-9ee1-9a3414565985/mzaf_18205750467879084894.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/c3/fc/c7c3fca7-96c7-166e-c678-0f4c99f4a5a9/192562348895.jpg/600x600bb.jpg",
+        "release_date": "2000-11-13",
+        "duration_sec": "310.59",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/underground/1555492113?i=1555492114&uo=4",
+        "recording_id": "apple_music:1555492114",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Brotherz In Law",
+        "song": "Underground",
+        "recordingUrl": "https://music.apple.com/us/album/underground/1555492113?i=1555492114&uo=4",
+        "recordingId": "apple_music:1555492114",
+        "provider": "apple_music",
+        "appleTrackId": "1555492114",
+        "releaseTitle": "Underground - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/af/5d/50/af5d5098-4540-1a34-9ee1-9a3414565985/mzaf_18205750467879084894.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Underground",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555492113",
+        "appleArtistId": "176282606",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/underground/1555492113",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Brotherz In Law"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:21.607Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/af/5d/50/af5d5098-4540-1a34-9ee1-9a3414565985/mzaf_18205750467879084894.plus.aac.p.m4a",
+          "sha256": "61ce7d06bc8aef916227f4624da3ecb7b5b1b08573622fc55b0b8a5460e95c02",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cec589b0a53d857c018c43120a740a2ac3c38edc4dbfb2cdface31376ab0c35a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150399037010566,
+          "checkedAt": "2026-12-18T03:25:21.607Z",
+          "recordingId": "apple_music:1555492114",
+          "artist": "Brotherz In Law",
+          "song": "Underground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/af/5d/50/af5d5098-4540-1a34-9ee1-9a3414565985/mzaf_18205750467879084894.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8383b4517896faf9c7238f273aa12ad171fa15e6aea6ee3e5a6d4d25e15dee4"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 56,
+          "url": "https://music.apple.com/us/song/underground/1555492114",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "E.S. Dubs",
+        "song": "Urban Myth (P Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/62/18/96621898-ce4f-c9c7-8359-a34fd89a2cad/mzaf_2222133893259945176.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/4b/9c/754b9c88-45b3-9e12-a082-ede110b0a2aa/192562372777.jpg/600x600bb.jpg",
+        "release_date": "2001-01-20",
+        "duration_sec": "338.292",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/urban-myth-p-version/1555492687?i=1555492707&uo=4",
+        "recording_id": "apple_music:1555492707",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "E.S. Dubs",
+        "song": "Urban Myth (P Version)",
+        "recordingUrl": "https://music.apple.com/us/album/urban-myth-p-version/1555492687?i=1555492707&uo=4",
+        "recordingId": "apple_music:1555492707",
+        "provider": "apple_music",
+        "appleTrackId": "1555492707",
+        "releaseTitle": "Urban Myth - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/62/18/96621898-ce4f-c9c7-8359-a34fd89a2cad/mzaf_2222133893259945176.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Urban Myth (P Version)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555492687",
+        "appleArtistId": "823706844",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/urban-myth-p-version/1555492687",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "E.S. Dubs"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:28.089Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/62/18/96621898-ce4f-c9c7-8359-a34fd89a2cad/mzaf_2222133893259945176.plus.aac.p.m4a",
+          "sha256": "47a7afdb4d0b9d6123e04eaf3dcdf578ee001c63e7592400efea8ac5168f4389",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7fb0f5670b8e92eaa99160c5d4d607e4e82709f08a8f1b437176e1c918aec5b3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1377343883363684,
+          "checkedAt": "2026-12-18T03:25:28.089Z",
+          "recordingId": "apple_music:1555492707",
+          "artist": "E.S. Dubs",
+          "song": "Urban Myth (P Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/96/62/18/96621898-ce4f-c9c7-8359-a34fd89a2cad/mzaf_2222133893259945176.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81d2e4d575b85e5e234a72b28ef4a937fea1b4c9396e6af2e45b2cc43d23c5d0"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 96,
+          "url": "https://music.apple.com/us/song/urban-myth-p-version/1555492707",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Phuturistix",
+        "song": "Frequencies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/f3/51/82f3519e-04ad-c7da-56d6-e2d97a321d27/mzaf_16653656128111367078.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/b8/03/0cb8036c-0daa-a021-1955-ce28a0e820b1/192562372807.jpg/600x600bb.jpg",
+        "release_date": "2001-03-12",
+        "duration_sec": "363.299",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/frequencies/1555492605?i=1555492995&uo=4",
+        "recording_id": "apple_music:1555492995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Phuturistix",
+        "song": "Frequencies",
+        "recordingUrl": "https://music.apple.com/us/album/frequencies/1555492605?i=1555492995&uo=4",
+        "recordingId": "apple_music:1555492995",
+        "provider": "apple_music",
+        "appleTrackId": "1555492995",
+        "releaseTitle": "Deepdown - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/f3/51/82f3519e-04ad-c7da-56d6-e2d97a321d27/mzaf_16653656128111367078.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Frequencies",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555492605",
+        "appleArtistId": "15578321",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/frequencies/1555492605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phuturistix"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:16.810Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/f3/51/82f3519e-04ad-c7da-56d6-e2d97a321d27/mzaf_16653656128111367078.plus.aac.p.m4a",
+          "sha256": "d93630560a88a8f34f2fe41ca0dd0fb4c919534007e9c512a760199463632657",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "121c745d2f347da45608caa836d60a346b356bcb373fc156b572705d2e14da97",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149566751992487,
+          "checkedAt": "2026-12-18T03:25:16.810Z",
+          "recordingId": "apple_music:1555492995",
+          "artist": "Phuturistix",
+          "song": "Frequencies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/f3/51/82f3519e-04ad-c7da-56d6-e2d97a321d27/mzaf_16653656128111367078.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "95d21b47ce33de6f490b8fd3eb26ed7770862f3502fdacf0b626df85c6c71670"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 22,
+          "url": "https://music.apple.com/us/song/frequencies/1555492995",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Main Phase",
+        "song": "Choral",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/9d/11/779d1152-52d7-edc8-b689-7cbbb012c019/mzaf_16566358620563872787.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/8b/70/8a8b70e0-8025-81b1-77e4-a063e85abb2b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-12-03",
+        "duration_sec": "373.993",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hear-them/1593910590?i=1593910591&uo=4",
+        "source_url": "https://music.apple.com/us/album/choral/1593910590?i=1593910592&uo=4",
+        "recording_id": "apple_music:1593910592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Main Phase",
+        "song": "Choral",
+        "recordingUrl": "https://music.apple.com/us/album/choral/1593910590?i=1593910592&uo=4",
+        "recordingId": "apple_music:1593910592",
+        "provider": "apple_music",
+        "appleTrackId": "1593910592",
+        "releaseTitle": "Lost City Archives, Vol. 5 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/9d/11/779d1152-52d7-edc8-b689-7cbbb012c019/mzaf_16566358620563872787.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hear-them/1593910590?i=1593910591&uo=4",
+        "evidenceLabel": "Lost City Archives, Vol. 5 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1593910590",
+        "appleArtistId": "1496175421",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/choral/1593910590",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Main Phase"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:40.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/9d/11/779d1152-52d7-edc8-b689-7cbbb012c019/mzaf_16566358620563872787.plus.aac.p.m4a",
+          "sha256": "331e165d1f6438476fb84b840a0546c6c3cd906e8ca4e71899c163aff4462e63",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.013424,
+            "pcmBytes": 5298464
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c901ef8b2d81c935f86e631370c5d6e61b15a8979d3665f1f9d1fb4e49d5d68",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191220676992608,
+          "checkedAt": "2026-12-18T03:26:40.396Z",
+          "recordingId": "apple_music:1593910592",
+          "artist": "Main Phase",
+          "song": "Choral",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/9d/11/779d1152-52d7-edc8-b689-7cbbb012c019/mzaf_16566358620563872787.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8333e6ac2bd1d3875deccdbb1757201b89f02e3e6f4fab7bcf490da390527f1e"
+        },
+        "metadataSha256": "8b05533beb0e04b2b46955b2f4caea33c486de8adf118e3a0ac2148315294848",
+        "anchorRecordingId": "apple_music:1593910591",
+        "anchorArtistName": "Main Phase",
+        "anchorTrackName": "Hear Them"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Interplanetary Criminal",
+        "song": "Beat Work",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/53/3d/21533d9a-38e0-b56d-725e-1c3d27cd1f5f/mzaf_3941079013611056678.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/10/17/a5/1017a546-ba2b-6279-21ea-6caabe30d97d/5056467331602_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-11-25",
+        "duration_sec": "263.188",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/gangster-time-feat-killa-p/1630760509?i=1630760510&uo=4",
+        "source_url": "https://music.apple.com/gb/album/beat-work/1630760509?i=1630760512&uo=4",
+        "recording_id": "apple_music:1630760512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Interplanetary Criminal",
+        "song": "Beat Work",
+        "recordingUrl": "https://music.apple.com/gb/album/beat-work/1630760509?i=1630760512&uo=4",
+        "recordingId": "apple_music:1630760512",
+        "provider": "apple_music",
+        "appleTrackId": "1630760512",
+        "releaseTitle": "Coming On Strong - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/53/3d/21533d9a-38e0-b56d-725e-1c3d27cd1f5f/mzaf_3941079013611056678.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/gangster-time-feat-killa-p/1630760509?i=1630760510&uo=4",
+        "evidenceLabel": "Coming On Strong - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630760509",
+        "appleArtistId": "1136192992",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/beat-work/1630760509",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Interplanetary Criminal"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:46.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/53/3d/21533d9a-38e0-b56d-725e-1c3d27cd1f5f/mzaf_3941079013611056678.plus.aac.p.m4a",
+          "sha256": "5c4bf2593fc2368ec95113bab9f7f1d439f1b34fa7609d364d6e956f85cab07b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10b33f245e9869e1201c221283115ee4507226c3fea651e6b8055338e353d24f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1992367879968184,
+          "checkedAt": "2026-12-18T03:26:46.872Z",
+          "recordingId": "apple_music:1630760512",
+          "artist": "Interplanetary Criminal",
+          "song": "Beat Work",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/53/3d/21533d9a-38e0-b56d-725e-1c3d27cd1f5f/mzaf_3941079013611056678.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ed4c71346caa2d958740e472846f1cd93de336a650401f70310ed5d0c09c57e"
+        },
+        "metadataSha256": "12b8391b9bf6a9d7162da025540ea8255b888c46e3530d153b47d715686a325a",
+        "anchorRecordingId": "apple_music:1630760510",
+        "anchorArtistName": "Interplanetary Criminal",
+        "anchorTrackName": "Gangster Time"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Interplanetary Criminal",
+        "song": "Coming On Strong",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/cb/55/69cb55ab-35f1-3f0c-b7d9-6461142529c2/mzaf_6508068403196407262.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/10/17/a5/1017a546-ba2b-6279-21ea-6caabe30d97d/5056467331602_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-09",
+        "duration_sec": "362.1",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/gangster-time-feat-killa-p/1630760509?i=1630760510&uo=4",
+        "source_url": "https://music.apple.com/gb/album/coming-on-strong/1630760509?i=1630760513&uo=4",
+        "recording_id": "apple_music:1630760513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Interplanetary Criminal",
+        "song": "Coming On Strong",
+        "recordingUrl": "https://music.apple.com/gb/album/coming-on-strong/1630760509?i=1630760513&uo=4",
+        "recordingId": "apple_music:1630760513",
+        "provider": "apple_music",
+        "appleTrackId": "1630760513",
+        "releaseTitle": "Coming On Strong - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/cb/55/69cb55ab-35f1-3f0c-b7d9-6461142529c2/mzaf_6508068403196407262.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/gangster-time-feat-killa-p/1630760509?i=1630760510&uo=4",
+        "evidenceLabel": "Coming On Strong - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630760509",
+        "appleArtistId": "1136192992",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/coming-on-strong/1630760509",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Interplanetary Criminal"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:50.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/cb/55/69cb55ab-35f1-3f0c-b7d9-6461142529c2/mzaf_6508068403196407262.plus.aac.p.m4a",
+          "sha256": "749136c98b17e48a682da95f1b7aaea0aee8b80890c3f5890c940cd832dde1b9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10b33f245e9869e1201c221283115ee4507226c3fea651e6b8055338e353d24f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132858269997712,
+          "checkedAt": "2026-12-18T03:26:50.561Z",
+          "recordingId": "apple_music:1630760513",
+          "artist": "Interplanetary Criminal",
+          "song": "Coming On Strong",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/cb/55/69cb55ab-35f1-3f0c-b7d9-6461142529c2/mzaf_6508068403196407262.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e95a9331565ebe574ff12dcfe9a8facac572482a148a2c15450bfb36a71db41"
+        },
+        "metadataSha256": "12b8391b9bf6a9d7162da025540ea8255b888c46e3530d153b47d715686a325a",
+        "anchorRecordingId": "apple_music:1630760510",
+        "anchorArtistName": "Interplanetary Criminal",
+        "anchorTrackName": "Gangster Time"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Flava D",
+        "song": "In the Dance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/61/9b/05/619b0562-c2e1-0f15-00e0-0eaff38d97f0/mzaf_611081281271842800.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/42/7b/44/427b447d-cb7e-a423-45f7-dc049f5dab12/5056321677129.png/600x600bb.jpg",
+        "release_date": "2014-05-19",
+        "duration_sec": "269.538",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/in-the-dance/1631144357?i=1631144358&uo=4",
+        "recording_id": "apple_music:1631144358",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Flava D",
+        "song": "In the Dance",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-dance/1631144357?i=1631144358&uo=4",
+        "recordingId": "apple_music:1631144358",
+        "provider": "apple_music",
+        "appleTrackId": "1631144358",
+        "releaseTitle": "In the Dance - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/61/9b/05/619b0562-c2e1-0f15-00e0-0eaff38d97f0/mzaf_611081281271842800.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · In the Dance",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1631144357",
+        "appleArtistId": "369902446",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/in-the-dance/1631144357",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flava D"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:32.440Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/61/9b/05/619b0562-c2e1-0f15-00e0-0eaff38d97f0/mzaf_611081281271842800.plus.aac.p.m4a",
+          "sha256": "2f271eb620f0e713e0c1edc82c6b5205b55aee4b50c94518ec20b2ae519dcf41",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51d30c77ffc48ae64dd180e4f5be2d5e3243b0960e34bea6b9abe41fa5b059cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2044816770087645,
+          "checkedAt": "2026-12-18T03:25:32.440Z",
+          "recordingId": "apple_music:1631144358",
+          "artist": "Flava D",
+          "song": "In the Dance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/61/9b/05/619b0562-c2e1-0f15-00e0-0eaff38d97f0/mzaf_611081281271842800.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a57efd1d443252d6ee76fb1d9e89748a4116c1d28a67670de1f5ecf4cd22e369"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/in-the-dance/1631144358",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "MPH",
+        "song": "Ghost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/76/e6/be76e6c5-acfb-bdf1-3023-101c99e746b5/mzaf_48206758873195613.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/54/17/315417f4-c533-21f9-7257-ed65f29c16ad/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-02-03",
+        "duration_sec": "160.0",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/doubt/1691425431?i=1691425442&uo=4",
+        "source_url": "https://music.apple.com/us/album/ghost/1691425431?i=1691425445&uo=4",
+        "recording_id": "apple_music:1691425445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "MPH",
+        "song": "Ghost",
+        "recordingUrl": "https://music.apple.com/us/album/ghost/1691425431?i=1691425445&uo=4",
+        "recordingId": "apple_music:1691425445",
+        "provider": "apple_music",
+        "appleTrackId": "1691425445",
+        "releaseTitle": "132.00Fm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/76/e6/be76e6c5-acfb-bdf1-3023-101c99e746b5/mzaf_48206758873195613.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/doubt/1691425431?i=1691425442&uo=4",
+        "evidenceLabel": "132.00Fm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691425431",
+        "appleArtistId": "465495678",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ghost/1691425431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MPH"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:50.408Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/76/e6/be76e6c5-acfb-bdf1-3023-101c99e746b5/mzaf_48206758873195613.plus.aac.p.m4a",
+          "sha256": "089392e2daa48fd04617d3a0fa2f4ae0e488cae7cb0530e1511ac93f18878e0a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ea090b95316b6172dc1682b74e8321e0f782fd137666e47c7ab12a41990af6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1510670816581015,
+          "checkedAt": "2026-12-18T03:26:50.408Z",
+          "recordingId": "apple_music:1691425445",
+          "artist": "MPH",
+          "song": "Ghost",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/76/e6/be76e6c5-acfb-bdf1-3023-101c99e746b5/mzaf_48206758873195613.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14e0a33427d6975d58c4011825ebd99d4b01451546dcfd628d6bce305d6fd75e"
+        },
+        "metadataSha256": "8430e72a79b74063f1a13978b82d12a9d02d046a13474014d80ce8f935c012f8",
+        "anchorRecordingId": "apple_music:1691425442",
+        "anchorArtistName": "MPH",
+        "anchorTrackName": "Doubt"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "MPH",
+        "song": "-Sunrise-",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/70/4e/dc704e59-5c2d-2f6e-2ba5-719bfbfc0a8f/mzaf_6309810129161368117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/54/17/315417f4-c533-21f9-7257-ed65f29c16ad/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-02-03",
+        "duration_sec": "122.955",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/doubt/1691425431?i=1691425442&uo=4",
+        "source_url": "https://music.apple.com/us/album/sunrise/1691425431?i=1691425553&uo=4",
+        "recording_id": "apple_music:1691425553",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "MPH",
+        "song": "-Sunrise-",
+        "recordingUrl": "https://music.apple.com/us/album/sunrise/1691425431?i=1691425553&uo=4",
+        "recordingId": "apple_music:1691425553",
+        "provider": "apple_music",
+        "appleTrackId": "1691425553",
+        "releaseTitle": "132.00Fm",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/70/4e/dc704e59-5c2d-2f6e-2ba5-719bfbfc0a8f/mzaf_6309810129161368117.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/doubt/1691425431?i=1691425442&uo=4",
+        "evidenceLabel": "132.00Fm",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691425431",
+        "appleArtistId": "465495678",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sunrise/1691425431",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MPH"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:51.054Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/70/4e/dc704e59-5c2d-2f6e-2ba5-719bfbfc0a8f/mzaf_6309810129161368117.plus.aac.p.m4a",
+          "sha256": "a07ccb18c2ebe0aff8f2449de0948915b100a66c08f22371046369189a44ceb7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ea090b95316b6172dc1682b74e8321e0f782fd137666e47c7ab12a41990af6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1935655336588056,
+          "checkedAt": "2026-12-18T03:26:51.054Z",
+          "recordingId": "apple_music:1691425553",
+          "artist": "MPH",
+          "song": "-Sunrise-",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/70/4e/dc704e59-5c2d-2f6e-2ba5-719bfbfc0a8f/mzaf_6309810129161368117.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cd91346d19f8bfe5f3aab974936904fa13fea2a0241f52cca17375eee7f9792"
+        },
+        "metadataSha256": "8430e72a79b74063f1a13978b82d12a9d02d046a13474014d80ce8f935c012f8",
+        "anchorRecordingId": "apple_music:1691425442",
+        "anchorArtistName": "MPH",
+        "anchorTrackName": "Doubt"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Y U QT",
+        "song": "One More Time (I Need U)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/3a/1a/493a1ac7-cbc4-71d4-33dc-2305e15abc0c/mzaf_15194733648134245925.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/82/0b/53820b01-4f97-f0fb-fea8-a9e75174f957/196872814361.jpg/600x600bb.jpg",
+        "release_date": "2025-02-28",
+        "duration_sec": "202.443",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-know-what-i-want/1790684337?i=1790684348&uo=4",
+        "source_url": "https://music.apple.com/us/album/one-more-time-i-need-u/1790684337?i=1790684338&uo=4",
+        "recording_id": "apple_music:1790684338",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Y U QT",
+        "song": "One More Time (I Need U)",
+        "recordingUrl": "https://music.apple.com/us/album/one-more-time-i-need-u/1790684337?i=1790684338&uo=4",
+        "recordingId": "apple_music:1790684338",
+        "provider": "apple_music",
+        "appleTrackId": "1790684338",
+        "releaseTitle": "For Real Super Life - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/3a/1a/493a1ac7-cbc4-71d4-33dc-2305e15abc0c/mzaf_15194733648134245925.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-know-what-i-want/1790684337?i=1790684348&uo=4",
+        "evidenceLabel": "For Real Super Life - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1790684337",
+        "appleArtistId": "1483334013",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/one-more-time-i-need-u/1790684337",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Y U QT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:37.547Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/3a/1a/493a1ac7-cbc4-71d4-33dc-2305e15abc0c/mzaf_15194733648134245925.plus.aac.p.m4a",
+          "sha256": "8a5fff3c339148b369bb6f7cec838c338194de99114daa697eda57cab9328d12",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b6e7ca15d50296dfcd5311c651d5967e89da5ed834ba786ddc2a1cadd2ba130",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169659368334811,
+          "checkedAt": "2026-12-18T03:26:37.547Z",
+          "recordingId": "apple_music:1790684338",
+          "artist": "Y U QT",
+          "song": "One More Time (I Need U)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/3a/1a/493a1ac7-cbc4-71d4-33dc-2305e15abc0c/mzaf_15194733648134245925.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d95d2d25a233b87ac0342ecdfc028b6fdd055c61928056890a23d5fab2629848"
+        },
+        "metadataSha256": "0f4a80fd098210294a7e77d3815e92fcde05c76ddaac97139dd37533a1ff885a",
+        "anchorRecordingId": "apple_music:1790684348",
+        "anchorArtistName": "Y U QT",
+        "anchorTrackName": "You Know What I Want"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Y U QT",
+        "song": "Whine & Clutch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/fc/79/f9fc799d-14f1-8885-ecec-3039954a8f4d/mzaf_13894300485972058422.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/82/0b/53820b01-4f97-f0fb-fea8-a9e75174f957/196872814361.jpg/600x600bb.jpg",
+        "release_date": "2025-02-28",
+        "duration_sec": "211.448",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-know-what-i-want/1790684337?i=1790684348&uo=4",
+        "source_url": "https://music.apple.com/us/album/whine-clutch/1790684337?i=1790684343&uo=4",
+        "recording_id": "apple_music:1790684343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Y U QT",
+        "song": "Whine & Clutch",
+        "recordingUrl": "https://music.apple.com/us/album/whine-clutch/1790684337?i=1790684343&uo=4",
+        "recordingId": "apple_music:1790684343",
+        "provider": "apple_music",
+        "appleTrackId": "1790684343",
+        "releaseTitle": "For Real Super Life - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/fc/79/f9fc799d-14f1-8885-ecec-3039954a8f4d/mzaf_13894300485972058422.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-know-what-i-want/1790684337?i=1790684348&uo=4",
+        "evidenceLabel": "For Real Super Life - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1790684337",
+        "appleArtistId": "1483334013",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/whine-clutch/1790684337",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Y U QT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:41.406Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/fc/79/f9fc799d-14f1-8885-ecec-3039954a8f4d/mzaf_13894300485972058422.plus.aac.p.m4a",
+          "sha256": "dff3f165059c56a12ccb9b4a3b36f96e57c3240e1bfe35471e23e5d40550ef15",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b6e7ca15d50296dfcd5311c651d5967e89da5ed834ba786ddc2a1cadd2ba130",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1934046720009843,
+          "checkedAt": "2026-12-18T03:26:41.406Z",
+          "recordingId": "apple_music:1790684343",
+          "artist": "Y U QT",
+          "song": "Whine & Clutch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/fc/79/f9fc799d-14f1-8885-ecec-3039954a8f4d/mzaf_13894300485972058422.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1be3be4877fd088c5f2cfcc2c0ee398470d658f70a27f2ffb8cdc0fb592227ea"
+        },
+        "metadataSha256": "0f4a80fd098210294a7e77d3815e92fcde05c76ddaac97139dd37533a1ff885a",
+        "anchorRecordingId": "apple_music:1790684348",
+        "anchorArtistName": "Y U QT",
+        "anchorTrackName": "You Know What I Want"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Bushbaby",
+        "song": "Woman's Touch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/f2/56/5cf256e1-63c3-84ea-7559-ef34d173436a/mzaf_14349028627309639145.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/4a/75/8a4a7514-b84d-2473-94a6-e8370fab3450/192641792014_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-14",
+        "duration_sec": "284.953",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/womans-touch/1802087248?i=1802087520&uo=4",
+        "recording_id": "apple_music:1802087520",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Bushbaby",
+        "song": "Woman's Touch",
+        "recordingUrl": "https://music.apple.com/us/album/womans-touch/1802087248?i=1802087520&uo=4",
+        "recordingId": "apple_music:1802087520",
+        "provider": "apple_music",
+        "appleTrackId": "1802087520",
+        "releaseTitle": "In Two Worlds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/f2/56/5cf256e1-63c3-84ea-7559-ef34d173436a/mzaf_14349028627309639145.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Woman's Touch",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1802087248",
+        "appleArtistId": "329716831",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/womans-touch/1802087248",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bushbaby"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:26.045Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/f2/56/5cf256e1-63c3-84ea-7559-ef34d173436a/mzaf_14349028627309639145.plus.aac.p.m4a",
+          "sha256": "e461bd5ed4a829518c24de9e572ee8efb0a23866ebe1269b05cbdc7c830ab7b3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e0c93a0f6f9d2343d396dcca1d8a6b7fe384b77fb0e4575fdd882981e330f7ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144529904662121,
+          "checkedAt": "2026-12-18T03:25:26.045Z",
+          "recordingId": "apple_music:1802087520",
+          "artist": "Bushbaby",
+          "song": "Woman's Touch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/f2/56/5cf256e1-63c3-84ea-7559-ef34d173436a/mzaf_14349028627309639145.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "159b64291aeb47ddc98069aec7f93f162462bda517d611dc4af81def387ebcc2"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 76,
+          "url": "https://music.apple.com/us/song/womans-touch/1802087520",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Artful Dodger & Romina Johnson",
+        "song": "Movin' Too Fast",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/07/6a/77076a5e-e9b9-6961-730b-4adc13a1c828/mzaf_16201036043026280262.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/b5/19/25b51901-a879-9c73-fec8-978daa0b8150/mzi.fojqrywc.tif/600x600bb.jpg",
+        "release_date": "1999-07-01",
+        "duration_sec": "240.747",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/movin-too-fast/280183561?i=280183603&uo=4",
+        "recording_id": "apple_music:280183603",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Artful Dodger & Romina Johnson",
+        "song": "Movin' Too Fast",
+        "recordingUrl": "https://music.apple.com/us/album/movin-too-fast/280183561?i=280183603&uo=4",
+        "recordingId": "apple_music:280183603",
+        "provider": "apple_music",
+        "appleTrackId": "280183603",
+        "releaseTitle": "Movin' Too Fast (All Mixes Special Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/07/6a/77076a5e-e9b9-6961-730b-4adc13a1c828/mzaf_16201036043026280262.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Movin' Too Fast",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280183561",
+        "appleArtistId": "44974879",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/movin-too-fast/280183561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Artful Dodger & Romina Johnson"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:33.469Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/07/6a/77076a5e-e9b9-6961-730b-4adc13a1c828/mzaf_16201036043026280262.plus.aac.p.m4a",
+          "sha256": "57ae9f7a7cd4c474a1b5338cfc2c63ed99f871e04984fd185e60937a603b0a3e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6a697e7d53750811c8b5ef323c81993af5d63c1aa01d13002cf39862ab46bedd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142006722996677,
+          "checkedAt": "2026-12-18T03:25:33.469Z",
+          "recordingId": "apple_music:280183603",
+          "artist": "Artful Dodger & Romina Johnson",
+          "song": "Movin' Too Fast",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/07/6a/77076a5e-e9b9-6961-730b-4adc13a1c828/mzaf_16201036043026280262.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "162528a041518791bb848b05fc98fb80f9d34ec23e0e37ffd3b0d1663c93baf0"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/movin-too-fast/280183603",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "R.I.P Productions",
+        "song": "Oh Baby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/8a/41/688a4151-2359-1151-6cc0-fa44c45b10ed/mzaf_16676827161218120033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8f/53/d3/mzi.eqttdxbu.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "343.223",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/oh-baby/480112826?i=480112828&uo=4",
+        "recording_id": "apple_music:480112828",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "R.I.P Productions",
+        "song": "Oh Baby",
+        "recordingUrl": "https://music.apple.com/us/album/oh-baby/480112826?i=480112828&uo=4",
+        "recordingId": "apple_music:480112828",
+        "provider": "apple_music",
+        "appleTrackId": "480112828",
+        "releaseTitle": "4X4, Vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/8a/41/688a4151-2359-1151-6cc0-fa44c45b10ed/mzaf_16676827161218120033.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Oh Baby",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "480112826",
+        "appleArtistId": "472314072",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/oh-baby/480112826",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "R.I.P Productions"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:27.365Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/8a/41/688a4151-2359-1151-6cc0-fa44c45b10ed/mzaf_16676827161218120033.plus.aac.p.m4a",
+          "sha256": "d74ae6c5a39e53a0a35a17c4bee870f23eeba5df43d2755fc2d4bd7fbcd3a085",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9bb6313e426aebc7e963930e22cbf621fa9afd0bd6de32c384d12fd2dd91f58e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1820953370041702,
+          "checkedAt": "2026-12-18T03:25:27.365Z",
+          "recordingId": "apple_music:480112828",
+          "artist": "R.I.P Productions",
+          "song": "Oh Baby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/8a/41/688a4151-2359-1151-6cc0-fa44c45b10ed/mzaf_16676827161218120033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18ae345231391a6582d9bb7ade976ae83d703ee05704d80e08ff8880e69b1e62"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 87,
+          "url": "https://music.apple.com/us/song/oh-baby/480112828",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Double 99",
+        "song": "Ripgroove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/d6/46/b6d64686-5007-f0b2-0178-32d9585a36ae/mzaf_3023261634325072840.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/e2/71/0ee271b8-7d53-740a-46d9-d8052089a57b/cover.jpg/600x600bb.jpg",
+        "release_date": "2005-06-22",
+        "duration_sec": "367.031",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/ripgroove/805604451?i=805604513&uo=4",
+        "recording_id": "apple_music:805604513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Double 99",
+        "song": "Ripgroove",
+        "recordingUrl": "https://music.apple.com/us/album/ripgroove/805604451?i=805604513&uo=4",
+        "recordingId": "apple_music:805604513",
+        "provider": "apple_music",
+        "appleTrackId": "805604513",
+        "releaseTitle": "Ripgroove - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/d6/46/b6d64686-5007-f0b2-0178-32d9585a36ae/mzaf_3023261634325072840.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Ripgroove",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "805604451",
+        "appleArtistId": "13677660",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/us/album/ripgroove/805604451",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Double 99"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:15.532Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/d6/46/b6d64686-5007-f0b2-0178-32d9585a36ae/mzaf_3023261634325072840.plus.aac.p.m4a",
+          "sha256": "16fc53442b8c95d8b94d6ce317d30aae96a5bc5ab99091af1d2d3dcf3a23685c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a06df9a4ea0db692a049983fa0ba79e6ce2c8507aded7ab5af7f1864c1993a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149387524343,
+          "checkedAt": "2026-12-18T03:25:15.532Z",
+          "recordingId": "apple_music:805604513",
+          "artist": "Double 99",
+          "song": "Ripgroove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/d6/46/b6d64686-5007-f0b2-0178-32d9585a36ae/mzaf_3023261634325072840.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8970f8d29d321680b673399df4e71dcf1906f0e68d52b9704b99ee5db6da878b"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 17,
+          "url": "https://music.apple.com/us/song/ripgroove/805604513",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Deadbeat UK",
+        "song": "Clear My Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e1/b9/55/e1b955f3-0379-22dc-09d6-70e1516ccf3b/mzaf_1134901268344831679.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/b0/bf/19b0bf73-0b65-6d05-8a2d-466372eaf858/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-06-03",
+        "duration_sec": "317.735",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/clear-my-mind/874997947?i=874998050&uo=4",
+        "recording_id": "apple_music:874998050",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Deadbeat UK",
+        "song": "Clear My Mind",
+        "recordingUrl": "https://music.apple.com/us/album/clear-my-mind/874997947?i=874998050&uo=4",
+        "recordingId": "apple_music:874998050",
+        "provider": "apple_music",
+        "appleTrackId": "874998050",
+        "releaseTitle": "Good 2 Me - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e1/b9/55/e1b955f3-0379-22dc-09d6-70e1516ccf3b/mzaf_1134901268344831679.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials · Clear My Mind",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "874997947",
+        "appleArtistId": "874997996",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/clear-my-mind/874997947",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deadbeat UK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:23.816Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e1/b9/55/e1b955f3-0379-22dc-09d6-70e1516ccf3b/mzaf_1134901268344831679.plus.aac.p.m4a",
+          "sha256": "e151ad05451127f8ddfd6034cbda05b568abef2b5e3872674c3a0ea6383604a4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "940ad824f5660bad43e595e59caed511590a701fbf40dc22ed5163fce5407e9c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.195009985327246,
+          "checkedAt": "2026-12-18T03:25:23.816Z",
+          "recordingId": "apple_music:874998050",
+          "artist": "Deadbeat UK",
+          "song": "Clear My Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e1/b9/55/e1b955f3-0379-22dc-09d6-70e1516ccf3b/mzaf_1134901268344831679.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6f621eb1f58e654b7076a7c8fa2898f9af7658089c71e061a7fb34160934509"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "UK Garage Essentials",
+          "position": 66,
+          "url": "https://music.apple.com/us/song/clear-my-mind/874998050",
+          "observedAt": "2026-12-18T03:19:01.547Z",
+          "sha256": "db96f7151001e36cbba06fb8822c794f94e2002678f86c34588d525c31b1fb4f"
         }
       }
     }

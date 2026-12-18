@@ -1262,12 +1262,564 @@
           "receiptSha256": "e942dae32d44549be986fcd4d20a2512798496cc63fbbaa7ebfe25a66c5f1c8c"
         }
       }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "Atrium Carceri",
+        "song": "Pathway to Nothing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/b6/ea/fbb6eadf-aa66-9e63-3a0f-d74c537e1a54/mzaf_12166212187547217913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/35/cf/6435cf41-25f3-1060-ddd6-9a4c3525754f/5902693146971.jpg/600x600bb.jpg",
+        "release_date": "2023-11-14",
+        "duration_sec": "282.667",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/revelation-from-the-book-of-the-flesh/1692438661?i=1692438664&uo=4",
+        "source_url": "https://music.apple.com/us/album/pathway-to-nothing/1692438661?i=1692438662&uo=4",
+        "recording_id": "apple_music:1692438662",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "Atrium Carceri",
+        "song": "Pathway to Nothing",
+        "recordingUrl": "https://music.apple.com/us/album/pathway-to-nothing/1692438661?i=1692438662&uo=4",
+        "recordingId": "apple_music:1692438662",
+        "provider": "apple_music",
+        "appleTrackId": "1692438662",
+        "releaseTitle": "Forgotten Gods",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/b6/ea/fbb6eadf-aa66-9e63-3a0f-d74c537e1a54/mzaf_12166212187547217913.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/revelation-from-the-book-of-the-flesh/1692438661?i=1692438664&uo=4",
+        "evidenceLabel": "Forgotten Gods",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1692438661",
+        "appleArtistId": "210886448",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pathway-to-nothing/1692438661",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atrium Carceri"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:58.702Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/b6/ea/fbb6eadf-aa66-9e63-3a0f-d74c537e1a54/mzaf_12166212187547217913.plus.aac.p.m4a",
+          "sha256": "d1554105255c17173acb2ed3993b9865d97668ff2cd8b843ad5482696cca7e5b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37f25849683b4f7968f0bf736a005b20a979795283027d776a365a54130acfc4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1644015559947203,
+          "checkedAt": "2026-12-18T03:26:58.702Z",
+          "recordingId": "apple_music:1692438662",
+          "artist": "Atrium Carceri",
+          "song": "Pathway to Nothing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/b6/ea/fbb6eadf-aa66-9e63-3a0f-d74c537e1a54/mzaf_12166212187547217913.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6cf9710b123ecbd1a9bd9485a6c3120c5ab7779659f1d1d5f9fb4e5d9f8decc1"
+        },
+        "metadataSha256": "90e85c885a8dd3de4a0fb5415386a091fb1f9a84256d7c63a1b17cd1806d3a67",
+        "anchorRecordingId": "apple_music:1692438664",
+        "anchorArtistName": "Atrium Carceri",
+        "anchorTrackName": "Revelation from the Book of the Flesh"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "Atrium Carceri",
+        "song": "Subterrestial Threshold",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/ec/a7/57eca7f7-7d7e-35f8-9039-5370f642278b/mzaf_12985366633184880686.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/35/cf/6435cf41-25f3-1060-ddd6-9a4c3525754f/5902693146971.jpg/600x600bb.jpg",
+        "release_date": "2023-11-14",
+        "duration_sec": "122.791",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/revelation-from-the-book-of-the-flesh/1692438661?i=1692438664&uo=4",
+        "source_url": "https://music.apple.com/us/album/subterrestial-threshold/1692438661?i=1692438663&uo=4",
+        "recording_id": "apple_music:1692438663",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "Atrium Carceri",
+        "song": "Subterrestial Threshold",
+        "recordingUrl": "https://music.apple.com/us/album/subterrestial-threshold/1692438661?i=1692438663&uo=4",
+        "recordingId": "apple_music:1692438663",
+        "provider": "apple_music",
+        "appleTrackId": "1692438663",
+        "releaseTitle": "Forgotten Gods",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/ec/a7/57eca7f7-7d7e-35f8-9039-5370f642278b/mzaf_12985366633184880686.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/revelation-from-the-book-of-the-flesh/1692438661?i=1692438664&uo=4",
+        "evidenceLabel": "Forgotten Gods",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1692438661",
+        "appleArtistId": "210886448",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/subterrestial-threshold/1692438661",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atrium Carceri"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:08.003Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/ec/a7/57eca7f7-7d7e-35f8-9039-5370f642278b/mzaf_12985366633184880686.plus.aac.p.m4a",
+          "sha256": "aaa327a461785f6ac5e2c9de1e5526a81094073f058f767f6014ac49283f433e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37f25849683b4f7968f0bf736a005b20a979795283027d776a365a54130acfc4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1442579290014976,
+          "checkedAt": "2026-12-18T03:27:08.003Z",
+          "recordingId": "apple_music:1692438663",
+          "artist": "Atrium Carceri",
+          "song": "Subterrestial Threshold",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/ec/a7/57eca7f7-7d7e-35f8-9039-5370f642278b/mzaf_12985366633184880686.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "052fed87c213b89ea1d9c8b65115ec251e37a2343587373821b2b80ba26bfe9d"
+        },
+        "metadataSha256": "90e85c885a8dd3de4a0fb5415386a091fb1f9a84256d7c63a1b17cd1806d3a67",
+        "anchorRecordingId": "apple_music:1692438664",
+        "anchorArtistName": "Atrium Carceri",
+        "anchorTrackName": "Revelation from the Book of the Flesh"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "Shin Shin",
+        "song": "Sound of Falling Snow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/99/9d/23999d24-1a98-61f9-a910-c214f861d546/mzaf_9120646895137356354.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/89/9d/6e899d06-9d02-3035-3785-c9d754122b12/208167.jpg/600x600bb.jpg",
+        "release_date": "2024-04-03",
+        "duration_sec": "127.385",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lunar/1738881447?i=1738881451&uo=4",
+        "source_url": "https://music.apple.com/us/album/sound-of-falling-snow/1738881447?i=1738881456&uo=4",
+        "recording_id": "apple_music:1738881456",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "Shin Shin",
+        "song": "Sound of Falling Snow",
+        "recordingUrl": "https://music.apple.com/us/album/sound-of-falling-snow/1738881447?i=1738881456&uo=4",
+        "recordingId": "apple_music:1738881456",
+        "provider": "apple_music",
+        "appleTrackId": "1738881456",
+        "releaseTitle": "Dark Ambient",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/99/9d/23999d24-1a98-61f9-a910-c214f861d546/mzaf_9120646895137356354.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lunar/1738881447?i=1738881451&uo=4",
+        "evidenceLabel": "Dark Ambient",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738881447",
+        "appleArtistId": "942459047",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/sound-of-falling-snow/1738881447",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shin Shin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:15.970Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/99/9d/23999d24-1a98-61f9-a910-c214f861d546/mzaf_9120646895137356354.plus.aac.p.m4a",
+          "sha256": "f10da1230c83ab2ffc1fbf4ade5c35f1e72ce4a18940d8c3bc750201eba0a823",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3de3e1ae573d0d9fcef547605c2c7d6e9984190a84fe6c727ba5db916880ecd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1726789546700243,
+          "checkedAt": "2026-12-18T03:27:15.970Z",
+          "recordingId": "apple_music:1738881456",
+          "artist": "Shin Shin",
+          "song": "Sound of Falling Snow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/99/9d/23999d24-1a98-61f9-a910-c214f861d546/mzaf_9120646895137356354.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6830839c4c97f6e01ee584bcfd9a77de5d73cdb51cba3ac8e7469e98284784c8"
+        },
+        "metadataSha256": "f4def884e04b5b34d1c988b046ecf3479f424808f1642ac448fd89bdaa00a339",
+        "anchorRecordingId": "apple_music:1738881451",
+        "anchorArtistName": "Shin Shin",
+        "anchorTrackName": "Lunar"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "Shin Shin",
+        "song": "Murmur",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b2/ba/d0b2ba71-115a-1e7f-30e5-d47808f80bce/mzaf_2768818707862259727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/89/9d/6e899d06-9d02-3035-3785-c9d754122b12/208167.jpg/600x600bb.jpg",
+        "release_date": "2024-04-03",
+        "duration_sec": "133.125",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lunar/1738881447?i=1738881451&uo=4",
+        "source_url": "https://music.apple.com/us/album/murmur/1738881447?i=1738881460&uo=4",
+        "recording_id": "apple_music:1738881460",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "Shin Shin",
+        "song": "Murmur",
+        "recordingUrl": "https://music.apple.com/us/album/murmur/1738881447?i=1738881460&uo=4",
+        "recordingId": "apple_music:1738881460",
+        "provider": "apple_music",
+        "appleTrackId": "1738881460",
+        "releaseTitle": "Dark Ambient",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b2/ba/d0b2ba71-115a-1e7f-30e5-d47808f80bce/mzaf_2768818707862259727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lunar/1738881447?i=1738881451&uo=4",
+        "evidenceLabel": "Dark Ambient",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738881447",
+        "appleArtistId": "942459047",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/murmur/1738881447",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shin Shin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:28.899Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b2/ba/d0b2ba71-115a-1e7f-30e5-d47808f80bce/mzaf_2768818707862259727.plus.aac.p.m4a",
+          "sha256": "396b84958e430362b9de687d1b09cb2b5d7d14fdd526886aa6be51c05163ded3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3de3e1ae573d0d9fcef547605c2c7d6e9984190a84fe6c727ba5db916880ecd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19905315200029,
+          "checkedAt": "2026-12-18T03:27:28.899Z",
+          "recordingId": "apple_music:1738881460",
+          "artist": "Shin Shin",
+          "song": "Murmur",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b2/ba/d0b2ba71-115a-1e7f-30e5-d47808f80bce/mzaf_2768818707862259727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e689068e60c350a40a7ad2d0eea92297db1b157bf77a820a4bc64794054b6381"
+        },
+        "metadataSha256": "f4def884e04b5b34d1c988b046ecf3479f424808f1642ac448fd89bdaa00a339",
+        "anchorRecordingId": "apple_music:1738881451",
+        "anchorArtistName": "Shin Shin",
+        "anchorTrackName": "Lunar"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "Raison d'Être",
+        "song": "The Awakening",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/8c/e5/598ce568-949e-fe85-349b-92bbdbf7ae6c/mzaf_535095987265637073.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e0/bb/90/mzi.mqbkmxnf.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "490.16",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sophrosyne/260642740?i=260643629&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-awakening/260642740?i=260642767&uo=4",
+        "recording_id": "apple_music:260642767",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "Raison d'Être",
+        "song": "The Awakening",
+        "recordingUrl": "https://music.apple.com/us/album/the-awakening/260642740?i=260642767&uo=4",
+        "recordingId": "apple_music:260642767",
+        "provider": "apple_music",
+        "appleTrackId": "260642767",
+        "releaseTitle": "Enthraled By the Wind of Lonelienes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/8c/e5/598ce568-949e-fe85-349b-92bbdbf7ae6c/mzaf_535095987265637073.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sophrosyne/260642740?i=260643629&uo=4",
+        "evidenceLabel": "Enthraled By the Wind of Lonelienes",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260642740",
+        "appleArtistId": "206426892",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/the-awakening/260642740",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Raison d'Être"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:54.590Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/8c/e5/598ce568-949e-fe85-349b-92bbdbf7ae6c/mzaf_535095987265637073.plus.aac.p.m4a",
+          "sha256": "6e2eed92a96fe586bbe4c8a2bbc8bf9e5226338fb6579712d148f57cb2c1286a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d21532b32a460ec123dc8891efd0bc4800258920748639cc0bb5d282e850be61",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150673571001589,
+          "checkedAt": "2026-12-18T03:26:54.590Z",
+          "recordingId": "apple_music:260642767",
+          "artist": "Raison d'Être",
+          "song": "The Awakening",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/8c/e5/598ce568-949e-fe85-349b-92bbdbf7ae6c/mzaf_535095987265637073.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f3a8118af4cf7e388a9b9c0461782491c71f837b4d1bdf41e5efbac1d9116d5"
+        },
+        "metadataSha256": "ced6d7bec3bfbe2f8d49d82c8bcd398cc487fa96c4f7de62f2178ab21c5ccede",
+        "anchorRecordingId": "apple_music:260643629",
+        "anchorArtistName": "Raison d'Être",
+        "anchorTrackName": "Sophrosyne"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "Raison d'Être",
+        "song": "The Slow Ascent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/04/69/d80469a2-496f-01ef-ce02-dc5048378b2b/mzaf_17749306728386022431.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/82/23/mzi.wuzqqfsh.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "340.453",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-wasteland/260642805?i=260643398&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-slow-ascent/260642805?i=260642852&uo=4",
+        "recording_id": "apple_music:260642852",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "Raison d'Être",
+        "song": "The Slow Ascent",
+        "recordingUrl": "https://music.apple.com/us/album/the-slow-ascent/260642805?i=260642852&uo=4",
+        "recordingId": "apple_music:260642852",
+        "provider": "apple_music",
+        "appleTrackId": "260642852",
+        "releaseTitle": "The Empty Hollow Unfolds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/04/69/d80469a2-496f-01ef-ce02-dc5048378b2b/mzaf_17749306728386022431.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-wasteland/260642805?i=260643398&uo=4",
+        "evidenceLabel": "The Empty Hollow Unfolds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260642805",
+        "appleArtistId": "206426892",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/the-slow-ascent/260642805",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Raison d'Être"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:55.898Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/04/69/d80469a2-496f-01ef-ce02-dc5048378b2b/mzaf_17749306728386022431.plus.aac.p.m4a",
+          "sha256": "7e341253e7c64eec89f880b8a01c9838b5b422496fe2021df4b0166e6ac19bf9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3a30a19bde38097c87e1744df5a26c43d7ef0b105a31d4271941661aa9ff5c83",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1790121726618725,
+          "checkedAt": "2026-12-18T03:26:55.898Z",
+          "recordingId": "apple_music:260642852",
+          "artist": "Raison d'Être",
+          "song": "The Slow Ascent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/04/69/d80469a2-496f-01ef-ce02-dc5048378b2b/mzaf_17749306728386022431.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0da848d01e74d0031511aaabf2982485599eaec81ec8fc3c45dbbaa1bda4688"
+        },
+        "metadataSha256": "ced6d7bec3bfbe2f8d49d82c8bcd398cc487fa96c4f7de62f2178ab21c5ccede",
+        "anchorRecordingId": "apple_music:260643398",
+        "anchorArtistName": "Raison d'Être",
+        "anchorTrackName": "The Wasteland"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T22:05:53.258Z",
+  "checkedAt": "2026-12-18T03:27:28.899Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1180663371",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "progressive_trance",
-  "checkedAt": "2026-12-14T20:06:19.415Z",
+  "checkedAt": "2026-12-18T03:25:26.129Z",
   "records": [
     {
       "row": {
@@ -3877,6 +3877,374 @@
           "receiptSha256": "38163351516ac52b25a6e8a6a7b67bbaf3c2cba9b87d71e24bedea7a75860446",
           "approvedInputRecordSha256": "09da19948dc7410844da5f805a25026bc7061d8ff05107e773c24a75315d1781"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Paul van Dyk",
+        "song": "Another Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/62/1d/29621d15-f2dd-fb5b-d5ad-c045008350d6/mzaf_14979906290240394096.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/50/d1/9350d11f-7774-c20a-cde2-e7d9a86e8d58/cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "324.243",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/avenue/1038006778?i=1038007242&uo=4",
+        "source_url": "https://music.apple.com/gb/album/another-way/1038006778?i=1038007126&uo=4",
+        "recording_id": "apple_music:1038007126",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Paul van Dyk",
+        "song": "Another Way",
+        "recordingUrl": "https://music.apple.com/gb/album/another-way/1038006778?i=1038007126&uo=4",
+        "recordingId": "apple_music:1038007126",
+        "provider": "apple_music",
+        "appleTrackId": "1038007126",
+        "releaseTitle": "Out There and Back",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/62/1d/29621d15-f2dd-fb5b-d5ad-c045008350d6/mzaf_14979906290240394096.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/avenue/1038006778?i=1038007242&uo=4",
+        "evidenceLabel": "Out There and Back",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1038006778",
+        "appleArtistId": "6505474",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/another-way/1038006778",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul van Dyk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:16.703Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/62/1d/29621d15-f2dd-fb5b-d5ad-c045008350d6/mzaf_14979906290240394096.plus.aac.p.m4a",
+          "sha256": "30826dc592abd80630f9e5bd028a82734689123805a989973d65cd6002976e75",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "76f381eaf823289770773e55d40d806d2729fd193bd891c88c56450f07c43dca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1535787023293533,
+          "checkedAt": "2026-12-18T03:25:16.703Z",
+          "recordingId": "apple_music:1038007126",
+          "artist": "Paul van Dyk",
+          "song": "Another Way",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/62/1d/29621d15-f2dd-fb5b-d5ad-c045008350d6/mzaf_14979906290240394096.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9630e8910fdbe9c16ea240512e39a7309a8ebbd3ec779f787835087a10d88245"
+        },
+        "metadataSha256": "1f197cda5fbc327bb230b177706fca9abcc6806241fdcdc8de17ce3061ecf909",
+        "anchorRecordingId": "apple_music:1038007242",
+        "anchorArtistName": "Paul van Dyk",
+        "anchorTrackName": "Avenue"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "Paul van Dyk",
+        "song": "Connected",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/11/75/811175c6-9b5f-42b6-fdf7-53df76bde7da/mzaf_12895296771224003602.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/e0/a7/3d/e0a73ddc-96dd-b91e-0627-7f5955149dc0/cover.jpg/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "395.577",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/time-of-our-lives-feat-vega4/1038007415?i=1038007418&uo=4",
+        "source_url": "https://music.apple.com/gb/album/connected/1038007415?i=1038007433&uo=4",
+        "recording_id": "apple_music:1038007433",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "Paul van Dyk",
+        "song": "Connected",
+        "recordingUrl": "https://music.apple.com/gb/album/connected/1038007415?i=1038007433&uo=4",
+        "recordingId": "apple_music:1038007433",
+        "provider": "apple_music",
+        "appleTrackId": "1038007433",
+        "releaseTitle": "Reflections",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/11/75/811175c6-9b5f-42b6-fdf7-53df76bde7da/mzaf_12895296771224003602.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/time-of-our-lives-feat-vega4/1038007415?i=1038007418&uo=4",
+        "evidenceLabel": "Reflections",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1038007415",
+        "appleArtistId": "6505474",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/connected/1038007415",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul van Dyk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:15.865Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/11/75/811175c6-9b5f-42b6-fdf7-53df76bde7da/mzaf_12895296771224003602.plus.aac.p.m4a",
+          "sha256": "af92e0a2bb5ee356f8ae76aab500d148d368d9b3a7c6c1c17f5a43e06b48f7c7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2fc48d8c0eabfba2f69f5c9e23a8078accd0060ff5e1cfa57048011597ef3259",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.155523712323368,
+          "checkedAt": "2026-12-18T03:21:15.865Z",
+          "recordingId": "apple_music:1038007433",
+          "artist": "Paul van Dyk",
+          "song": "Connected",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/11/75/811175c6-9b5f-42b6-fdf7-53df76bde7da/mzaf_12895296771224003602.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9378101b18dd40f5866b9383c562f95ce44a8ab670224b27adad1e06471f6fc"
+        },
+        "metadataSha256": "1f197cda5fbc327bb230b177706fca9abcc6806241fdcdc8de17ce3061ecf909",
+        "anchorRecordingId": "apple_music:1038007418",
+        "anchorArtistName": "Paul van Dyk",
+        "anchorTrackName": "Time of Our Lives"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "John 00 Fleming",
+        "song": "Psychedelia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/96/f3/0d96f3ab-9898-0c4f-a439-016ce9a512f8/mzaf_16725872072743061086.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/42/03/914203b7-45bf-c5fa-583b-1a6d1aed3e74/363.jpg/600x600bb.jpg",
+        "release_date": "2022-03-18",
+        "duration_sec": "222.0",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-dark-destroyer/1836313659?i=1836313661&uo=4",
+        "source_url": "https://music.apple.com/us/album/psychedelia/1836313659?i=1836313663&uo=4",
+        "recording_id": "apple_music:1836313663",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "John 00 Fleming",
+        "song": "Psychedelia",
+        "recordingUrl": "https://music.apple.com/us/album/psychedelia/1836313659?i=1836313663&uo=4",
+        "recordingId": "apple_music:1836313663",
+        "provider": "apple_music",
+        "appleTrackId": "1836313663",
+        "releaseTitle": "Transcendent Voyage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/96/f3/0d96f3ab-9898-0c4f-a439-016ce9a512f8/mzaf_16725872072743061086.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-dark-destroyer/1836313659?i=1836313661&uo=4",
+        "evidenceLabel": "Transcendent Voyage",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1836313659",
+        "appleArtistId": "63341121",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/psychedelia/1836313659",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "John 00 Fleming"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:23.093Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/96/f3/0d96f3ab-9898-0c4f-a439-016ce9a512f8/mzaf_16725872072743061086.plus.aac.p.m4a",
+          "sha256": "accffe34481d95b74b9dff92dbed22e2ded1e9ff805099bc7493f2bee0f89dd0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac7cce6bee27db2022b1a934a470c71c56edc7127cec23f3b3df596155ff1c95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1457380656635796,
+          "checkedAt": "2026-12-18T03:25:23.093Z",
+          "recordingId": "apple_music:1836313663",
+          "artist": "John 00 Fleming",
+          "song": "Psychedelia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/96/f3/0d96f3ab-9898-0c4f-a439-016ce9a512f8/mzaf_16725872072743061086.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "165fcd8fd09a3640845732a588cc2a3fd0639eaede85726aa1a0845216a524a4"
+        },
+        "metadataSha256": "02d663d3d9523dbba71882ffd38a51004c6676aac62e1e1601449ff8e4226ab7",
+        "anchorRecordingId": "apple_music:1836313661",
+        "anchorArtistName": "John 00 Fleming",
+        "anchorTrackName": "The Dark Destroyer"
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_trance",
+        "artist": "John 00 Fleming",
+        "song": "Transcendent Voyage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/41/8c/ef418cd1-4da1-01df-f7e0-03338d7e27c8/mzaf_1796844800379580254.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/42/03/914203b7-45bf-c5fa-583b-1a6d1aed3e74/363.jpg/600x600bb.jpg",
+        "release_date": "2022-03-18",
+        "duration_sec": "287.0",
+        "artist_genre": "progressive trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-dark-destroyer/1836313659?i=1836313661&uo=4",
+        "source_url": "https://music.apple.com/gb/album/transcendent-voyage/1836313659?i=1836313665&uo=4",
+        "recording_id": "apple_music:1836313665",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_trance",
+        "artist": "John 00 Fleming",
+        "song": "Transcendent Voyage",
+        "recordingUrl": "https://music.apple.com/gb/album/transcendent-voyage/1836313659?i=1836313665&uo=4",
+        "recordingId": "apple_music:1836313665",
+        "provider": "apple_music",
+        "appleTrackId": "1836313665",
+        "releaseTitle": "Transcendent Voyage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/41/8c/ef418cd1-4da1-01df-f7e0-03338d7e27c8/mzaf_1796844800379580254.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-dark-destroyer/1836313659?i=1836313661&uo=4",
+        "evidenceLabel": "Transcendent Voyage",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1836313659",
+        "appleArtistId": "63341121",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/transcendent-voyage/1836313659",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "John 00 Fleming"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:26.129Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/41/8c/ef418cd1-4da1-01df-f7e0-03338d7e27c8/mzaf_1796844800379580254.plus.aac.p.m4a",
+          "sha256": "146d808b7423009368ebbc82e6d14bebcdde63edf329031791c5e17dc92c983e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac7cce6bee27db2022b1a934a470c71c56edc7127cec23f3b3df596155ff1c95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199721288337494,
+          "checkedAt": "2026-12-18T03:25:26.129Z",
+          "recordingId": "apple_music:1836313665",
+          "artist": "John 00 Fleming",
+          "song": "Transcendent Voyage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/41/8c/ef418cd1-4da1-01df-f7e0-03338d7e27c8/mzaf_1796844800379580254.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e52cbfa2f9de6aa48ab0b6a091dd6e58da485e8a0be49075b2e42e892a3bdff4"
+        },
+        "metadataSha256": "cb62f8cdcc11d849112ab032027b0f4cab559bea642606bd2768759b401eb46b",
+        "anchorRecordingId": "apple_music:1836313661",
+        "anchorArtistName": "John 00 Fleming",
+        "anchorTrackName": "The Dark Destroyer"
       }
     }
   ],

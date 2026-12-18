@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_bass",
-  "checkedAt": "2026-12-17T20:08:08.188Z",
+  "checkedAt": "2026-12-18T03:27:19.701Z",
   "records": [
     {
       "row": {
@@ -1781,6 +1781,374 @@
           "extraPlayCalls": 0,
           "receiptSha256": "b1fa2097cdb19afb297f38bbc9e2ad33c8139fc3c55b6a9de30d0ab92ac718b0"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Pearson Sound",
+        "song": "Cobwebs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/2c/cf/c82ccfbf-0e4b-3c4b-735b-0c97cd151b1b/mzaf_7869584899240370256.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/65/ea/7465ea81-5824-adbf-b3d9-bf1b88e3b243/5050580741522.jpg/600x600bb.jpg",
+        "release_date": "2020-07-10",
+        "duration_sec": "241.982",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/everything-is-inside-out/1521569405?i=1521569621&uo=4",
+        "source_url": "https://music.apple.com/br/album/cobwebs/1521569405?i=1521569618&uo=4",
+        "recording_id": "apple_music:1521569618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Pearson Sound",
+        "song": "Cobwebs",
+        "recordingUrl": "https://music.apple.com/br/album/cobwebs/1521569405?i=1521569618&uo=4",
+        "recordingId": "apple_music:1521569618",
+        "provider": "apple_music",
+        "appleTrackId": "1521569618",
+        "releaseTitle": "Alien Mode - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/2c/cf/c82ccfbf-0e4b-3c4b-735b-0c97cd151b1b/mzaf_7869584899240370256.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/everything-is-inside-out/1521569405?i=1521569621&uo=4",
+        "evidenceLabel": "Alien Mode - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1521569405",
+        "appleArtistId": "324306080",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/br/album/cobwebs/1521569405",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pearson Sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:14.032Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/2c/cf/c82ccfbf-0e4b-3c4b-735b-0c97cd151b1b/mzaf_7869584899240370256.plus.aac.p.m4a",
+          "sha256": "08b9fe39b58b74e943cf9a6d68f61401817a45809f9ad236e57bc65c49c17c85",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ce61333813f0ab5eccf14d2a4278cd0cd925b945400730e892492aabd4cf05d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1428547653278884,
+          "checkedAt": "2026-12-18T03:22:14.032Z",
+          "recordingId": "apple_music:1521569618",
+          "artist": "Pearson Sound",
+          "song": "Cobwebs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/2c/cf/c82ccfbf-0e4b-3c4b-735b-0c97cd151b1b/mzaf_7869584899240370256.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a923126a87558e17b24178cd2a2d4c4acc069b9a354bf3332df7b2a40a7fd13c"
+        },
+        "metadataSha256": "54d831a735baa332f2294c54619cf16994f8390b92e174637aac67b5d719266f",
+        "anchorRecordingId": "apple_music:1521569621",
+        "anchorArtistName": "Pearson Sound",
+        "anchorTrackName": "Everything Is Inside Out"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Horsepower Productions",
+        "song": "Hdn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e4/7e/57e47e5c-9a55-9ae6-c316-cc7bf31deadf/mzaf_6275404405799172291.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/09/57/f50957b6-6e98-6c04-74bf-3c34cd6f067b/800071005993.jpg/600x600bb.jpg",
+        "release_date": "2003-03-10",
+        "duration_sec": "346.56",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fist-of-fury/1790763647?i=1790764015&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hdn/1790763647?i=1790764016&uo=4",
+        "recording_id": "apple_music:1790764016",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Horsepower Productions",
+        "song": "Hdn",
+        "recordingUrl": "https://music.apple.com/gb/album/hdn/1790763647?i=1790764016&uo=4",
+        "recordingId": "apple_music:1790764016",
+        "provider": "apple_music",
+        "appleTrackId": "1790764016",
+        "releaseTitle": "In Fine Style",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e4/7e/57e47e5c-9a55-9ae6-c316-cc7bf31deadf/mzaf_6275404405799172291.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fist-of-fury/1790763647?i=1790764015&uo=4",
+        "evidenceLabel": "In Fine Style",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1790763647",
+        "appleArtistId": "299878051",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/hdn/1790763647",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Horsepower Productions"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:03.485Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e4/7e/57e47e5c-9a55-9ae6-c316-cc7bf31deadf/mzaf_6275404405799172291.plus.aac.p.m4a",
+          "sha256": "74bf527fe75b8f8f3e267926497006691b7571064b0af61c6f17b3e4286fdc7d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "183616990a7524d24f9880bb2498856dc4ca46ea862ba76b86debd5d079c038b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149444805008844,
+          "checkedAt": "2026-12-18T03:27:03.485Z",
+          "recordingId": "apple_music:1790764016",
+          "artist": "Horsepower Productions",
+          "song": "Hdn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e4/7e/57e47e5c-9a55-9ae6-c316-cc7bf31deadf/mzaf_6275404405799172291.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00568b1464365229933ef82bde4ee4eef6e916a3b3a91e951a594b06c0a8d6d3"
+        },
+        "metadataSha256": "ea4610b7c251ccbba07cf20dacce8c4bba0c64600d6eb81ac58fab4fa177bdce",
+        "anchorRecordingId": "apple_music:1790764015",
+        "anchorArtistName": "Horsepower Productions",
+        "anchorTrackName": "Fist of Fury"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Horsepower Productions",
+        "song": "Gorgon Sound",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/c9/29/39c929d7-2366-f92c-3d52-ffb90804178a/mzaf_2196552044446620092.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/09/57/f50957b6-6e98-6c04-74bf-3c34cd6f067b/800071005993.jpg/600x600bb.jpg",
+        "release_date": "2003-03-10",
+        "duration_sec": "253.147",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fist-of-fury/1790763647?i=1790764015&uo=4",
+        "source_url": "https://music.apple.com/gb/album/gorgon-sound/1790763647?i=1790764029&uo=4",
+        "recording_id": "apple_music:1790764029",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Horsepower Productions",
+        "song": "Gorgon Sound",
+        "recordingUrl": "https://music.apple.com/gb/album/gorgon-sound/1790763647?i=1790764029&uo=4",
+        "recordingId": "apple_music:1790764029",
+        "provider": "apple_music",
+        "appleTrackId": "1790764029",
+        "releaseTitle": "In Fine Style",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/c9/29/39c929d7-2366-f92c-3d52-ffb90804178a/mzaf_2196552044446620092.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fist-of-fury/1790763647?i=1790764015&uo=4",
+        "evidenceLabel": "In Fine Style",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1790763647",
+        "appleArtistId": "299878051",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/gorgon-sound/1790763647",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Horsepower Productions"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:19.701Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/c9/29/39c929d7-2366-f92c-3d52-ffb90804178a/mzaf_2196552044446620092.plus.aac.p.m4a",
+          "sha256": "48d9d97419372fbd869c3ff536e8f868a18f676ed22bee6a4a40c4f94bd0f090",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "183616990a7524d24f9880bb2498856dc4ca46ea862ba76b86debd5d079c038b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153672839669242,
+          "checkedAt": "2026-12-18T03:27:19.701Z",
+          "recordingId": "apple_music:1790764029",
+          "artist": "Horsepower Productions",
+          "song": "Gorgon Sound",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/c9/29/39c929d7-2366-f92c-3d52-ffb90804178a/mzaf_2196552044446620092.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "816c03a2622b8d4fc18e3928ed23d2ef647028483e4cfdc1e2e9811d5c7551f0"
+        },
+        "metadataSha256": "ea4610b7c251ccbba07cf20dacce8c4bba0c64600d6eb81ac58fab4fa177bdce",
+        "anchorRecordingId": "apple_music:1790764015",
+        "anchorArtistName": "Horsepower Productions",
+        "anchorTrackName": "Fist of Fury"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Actress",
+        "song": "Senorita",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/72/d1/b172d15b-571e-7958-47bc-0c86d7198ecc/mzaf_1831337811693457832.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8a/d3/33/mzi.skwgfiaa.jpg/600x600bb.jpg",
+        "release_date": "2010-05-28",
+        "duration_sec": "130.303",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lost/369316614?i=369316738&uo=4",
+        "source_url": "https://music.apple.com/us/album/senorita/369316614?i=369316876&uo=4",
+        "recording_id": "apple_music:369316876",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Actress",
+        "song": "Senorita",
+        "recordingUrl": "https://music.apple.com/us/album/senorita/369316614?i=369316876&uo=4",
+        "recordingId": "apple_music:369316876",
+        "provider": "apple_music",
+        "appleTrackId": "369316876",
+        "releaseTitle": "Splazsh",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/72/d1/b172d15b-571e-7958-47bc-0c86d7198ecc/mzaf_1831337811693457832.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lost/369316614?i=369316738&uo=4",
+        "evidenceLabel": "Splazsh",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "369316614",
+        "appleArtistId": "274498441",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/senorita/369316614",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Actress"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:26.524Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/72/d1/b172d15b-571e-7958-47bc-0c86d7198ecc/mzaf_1831337811693457832.plus.aac.p.m4a",
+          "sha256": "d800c8e5be9629c2d3239d9c4435ef2a8a05e4eeee47868dcbd8f5b3c21f14ff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f2110dc53308ba201806173f08e48f494259aac8c9b39871a7ed9f5310705f8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1994497063353045,
+          "checkedAt": "2026-12-18T03:22:26.524Z",
+          "recordingId": "apple_music:369316876",
+          "artist": "Actress",
+          "song": "Senorita",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/72/d1/b172d15b-571e-7958-47bc-0c86d7198ecc/mzaf_1831337811693457832.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "408d54ead92b99f19e20246f565cc1265bc8f2f18114433d89cf2d899001f276"
+        },
+        "metadataSha256": "fb3657fbf8973fb87c221b092f3fb0e591f8fa1e912dad4c8470064506280ee3",
+        "anchorRecordingId": "apple_music:369316738",
+        "anchorArtistName": "Actress",
+        "anchorTrackName": "Lost"
       }
     }
   ],

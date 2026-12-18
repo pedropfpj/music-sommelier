@@ -41,6 +41,27 @@ const bindings = (await readFile(new URL('../data/web-apple-swipe-repairs-v1.jso
   .trim().split('\n').map(line => JSON.parse(line));
 const key = t => JSON.stringify([t.style, t.artist, t.song]);
 const expected = new Map(bindings.map(r => [key(r), r]));
+// Preserve the audit trail, but never serve these provider mismatches.
+// Each positive control is a separate, valid recording by that artist.
+const quarantined = new Map([
+  ['apple_music:1855797196', ['future_garage', 'apple_music:1355139432']],
+  ['apple_music:1536772490', ['dub_techno', 'apple_music:441899264']],
+  ['apple_music:1275771963', ['downtempo', 'apple_music:1218673798']],
+  ['apple_music:1726496796', ['downtempo', 'apple_music:1218673798']],
+  ['apple_music:1726496957', ['downtempo', 'apple_music:1218673798']],
+  ['apple_music:1798838463', ['psycore', 'apple_music:1375234362']],
+  ['apple_music:1798838314', ['psycore', 'apple_music:1375234362']],
+  ['apple_music:282955202', ['psycore', 'apple_music:1375234362']],
+  ['apple_music:1480229069', ['psytrance', 'apple_music:1781829030']],
+  ['apple_music:83428268', ['psytrance', 'apple_music:1781829030']],
+  ['apple_music:1746984514', ['freeform', 'apple_music:1777818123']],
+  ['apple_music:1782523377', ['freeform', 'apple_music:1777818123']]
+]);
+for (const [id, [style]] of quarantined) {
+  const binding = bindings.find(row => row.style === style && 'apple_music:' + row.id === id);
+  assert.ok(binding && expected.delete(key(binding)), id);
+  assert.ok(app.trackBlockedForStyle(style, { recording_id: id }));
+}
 const all = [];
 for (const style of styles) {
   const ready = app.styleScopedEligibleTracks({ style, bpm: '' }).filter(app.trackHasAutomaticDiscoveryPreview);
@@ -49,6 +70,7 @@ for (const style of styles) {
   for (const track of ready) {
     assert.equal(track.style, style);
     const id = app.catalogTrackRecordingIds(track)[0];
+    assert.notEqual(quarantined.get(id)?.[0], style, id);
     assert.ok(id && !ids.has(id), 'Duplicate or missing recording ID in ' + style);
     ids.add(id);
     assert.ok(!urls.has(track.previewUrl), 'Duplicate audio in ' + style);
@@ -72,10 +94,14 @@ for (const style of styles) {
     all.push(track);
   }
 }
+for (const [style, control] of quarantined.values()) {
+  const controlStyle = style === 'psytrance' ? 'full_on_night' : style;
+  assert.ok(all.some(t => t.style === controlStyle && app.catalogTrackRecordingIds(t).includes(control)), control);
+}
 assert.equal(styles.length, manifest.catalogSummary.styleCount);
 assert.equal(expected.size, 0, 'Unreachable verified bindings: ' + [...expected.keys()].slice(0, 8).join(', '));
 console.log(JSON.stringify({
-  styles: styles.length, memberships: all.length, verifiedBindings: bindings.length,
+  styles: styles.length, memberships: all.length, verifiedBindings: bindings.length - quarantined.size, quarantined: quarantined.size,
   artistCredits: new Set(all.map(track => app.artistMatchKey(track.artist))).size,
   artistAndTitle: new Set(all.map(track => app.recommendationTrackKey(track))).size,
   scope: 'automatic playback eligibility across all loaded styles, no media requests'

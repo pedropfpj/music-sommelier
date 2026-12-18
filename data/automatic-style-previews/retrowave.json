@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "retrowave",
-  "checkedAt": "2026-12-17T20:04:25.726Z",
+  "checkedAt": "2026-12-18T03:30:51.265Z",
   "records": [
     {
       "row": {
@@ -1565,6 +1565,558 @@
           "extraPlayCalls": 0,
           "receiptSha256": "38da073facb22b263c3ad02a5d17c1373bc44079809d2f52aae5332ade352bbe"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "The Midnight",
+        "song": "Shadowverse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/31/83/02318380-3f1a-5aa0-6095-48f75ce698d5/mzaf_8185945460249283598.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/f7/e2/e6f7e2d4-9e97-1784-06f1-580fb22ff58f/196873309996.jpg/600x600bb.jpg",
+        "release_date": "2025-08-01",
+        "duration_sec": "296.533",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/long-island/1828485047?i=1828485430&uo=4",
+        "source_url": "https://music.apple.com/gb/album/shadowverse/1828485047?i=1828485411&uo=4",
+        "recording_id": "apple_music:1828485411",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "The Midnight",
+        "song": "Shadowverse",
+        "recordingUrl": "https://music.apple.com/gb/album/shadowverse/1828485047?i=1828485411&uo=4",
+        "recordingId": "apple_music:1828485411",
+        "provider": "apple_music",
+        "appleTrackId": "1828485411",
+        "releaseTitle": "Syndicate",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/31/83/02318380-3f1a-5aa0-6095-48f75ce698d5/mzaf_8185945460249283598.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/long-island/1828485047?i=1828485430&uo=4",
+        "evidenceLabel": "Syndicate",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1828485047",
+        "appleArtistId": "925515043",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/shadowverse/1828485047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Midnight"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:49.783Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/31/83/02318380-3f1a-5aa0-6095-48f75ce698d5/mzaf_8185945460249283598.plus.aac.p.m4a",
+          "sha256": "a013e71ddb6083d20f5d08c4c61f501a629f3c2760252d47cf54d466eea27192",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3280ceb783b135b3490b353749e29ebd4997b08a398fd3ca6a4f728164bc3ea6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1453725230079796,
+          "checkedAt": "2026-12-18T03:30:49.783Z",
+          "recordingId": "apple_music:1828485411",
+          "artist": "The Midnight",
+          "song": "Shadowverse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/31/83/02318380-3f1a-5aa0-6095-48f75ce698d5/mzaf_8185945460249283598.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "124fde5727a869a62e44e2d157eb609075ec93ef62b529d078a9a96da341f7cc"
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:1828485430",
+        "anchorArtistName": "The Midnight",
+        "anchorTrackName": "Long Island"
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "The Midnight",
+        "song": "Friction",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/e8/51/5ae85151-f65f-926b-d2fd-21c4fe5ca7e8/mzaf_6050253130239226078.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/f7/e2/e6f7e2d4-9e97-1784-06f1-580fb22ff58f/196873309996.jpg/600x600bb.jpg",
+        "release_date": "2025-10-03",
+        "duration_sec": "236.008",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/long-island/1828485047?i=1828485430&uo=4",
+        "source_url": "https://music.apple.com/gb/album/friction/1828485047?i=1828485416&uo=4",
+        "recording_id": "apple_music:1828485416",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "The Midnight",
+        "song": "Friction",
+        "recordingUrl": "https://music.apple.com/gb/album/friction/1828485047?i=1828485416&uo=4",
+        "recordingId": "apple_music:1828485416",
+        "provider": "apple_music",
+        "appleTrackId": "1828485416",
+        "releaseTitle": "Syndicate",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/e8/51/5ae85151-f65f-926b-d2fd-21c4fe5ca7e8/mzaf_6050253130239226078.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/long-island/1828485047?i=1828485430&uo=4",
+        "evidenceLabel": "Syndicate",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1828485047",
+        "appleArtistId": "925515043",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/friction/1828485047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Midnight"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:51.265Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/e8/51/5ae85151-f65f-926b-d2fd-21c4fe5ca7e8/mzaf_6050253130239226078.plus.aac.p.m4a",
+          "sha256": "65a09271d427c2e2dcd404400974613738cc17116f907a09cb62e0f725cd2054",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3280ceb783b135b3490b353749e29ebd4997b08a398fd3ca6a4f728164bc3ea6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1700777746718067,
+          "checkedAt": "2026-12-18T03:30:51.265Z",
+          "recordingId": "apple_music:1828485416",
+          "artist": "The Midnight",
+          "song": "Friction",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/e8/51/5ae85151-f65f-926b-d2fd-21c4fe5ca7e8/mzaf_6050253130239226078.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c5b05ea3a81c1c27aff949f3db664d20f9082c1ac09ba7a06386acb23492689"
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:1828485430",
+        "anchorArtistName": "The Midnight",
+        "anchorTrackName": "Long Island"
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "College",
+        "song": "When You Smile",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ff/27/b5/ff27b5d2-f11f-15bb-8336-ed0d604632e2/mzaf_4286217849484785647.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/df/96/fc/df96fce3-25f3-a68c-68f1-d951d8d67fb0/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-11-26",
+        "duration_sec": "193.307",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fantasy-park/294718392?i=294718419&uo=4",
+        "source_url": "https://music.apple.com/gb/album/when-you-smile/294718392?i=294718399&uo=4",
+        "recording_id": "apple_music:294718399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "College",
+        "song": "When You Smile",
+        "recordingUrl": "https://music.apple.com/gb/album/when-you-smile/294718392?i=294718399&uo=4",
+        "recordingId": "apple_music:294718399",
+        "provider": "apple_music",
+        "appleTrackId": "294718399",
+        "releaseTitle": "Secret Diary",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ff/27/b5/ff27b5d2-f11f-15bb-8336-ed0d604632e2/mzaf_4286217849484785647.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fantasy-park/294718392?i=294718419&uo=4",
+        "evidenceLabel": "Secret Diary",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "294718392",
+        "appleArtistId": "1503337577",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/when-you-smile/294718392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "College"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:10.871Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ff/27/b5/ff27b5d2-f11f-15bb-8336-ed0d604632e2/mzaf_4286217849484785647.plus.aac.p.m4a",
+          "sha256": "efcb92b52a1c611d85664f5b73a01c3407b43141aee19785734d79728c96cf6c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7a61102369c81efe3dcb3dffdbd17cebf28687a8c741a38d3277d9b8c9ee243",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168498472325121,
+          "checkedAt": "2026-12-18T03:22:10.871Z",
+          "recordingId": "apple_music:294718399",
+          "artist": "College",
+          "song": "When You Smile",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ff/27/b5/ff27b5d2-f11f-15bb-8336-ed0d604632e2/mzaf_4286217849484785647.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a89cfae466eeeef66a411fc81a70de432a955d83b7e2d4df6df9ac3d0480bb2f"
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:294718419",
+        "anchorArtistName": "College",
+        "anchorTrackName": "Fantasy park"
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "College",
+        "song": "Secret Diary",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3b/83/a3/3b83a32e-e35c-6b3b-9442-085812276ce0/mzaf_12189789281745872729.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/df/96/fc/df96fce3-25f3-a68c-68f1-d951d8d67fb0/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-11-26",
+        "duration_sec": "142.36",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fantasy-park/294718392?i=294718419&uo=4",
+        "source_url": "https://music.apple.com/gb/album/secret-diary/294718392?i=294718400&uo=4",
+        "recording_id": "apple_music:294718400",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "College",
+        "song": "Secret Diary",
+        "recordingUrl": "https://music.apple.com/gb/album/secret-diary/294718392?i=294718400&uo=4",
+        "recordingId": "apple_music:294718400",
+        "provider": "apple_music",
+        "appleTrackId": "294718400",
+        "releaseTitle": "Secret Diary",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3b/83/a3/3b83a32e-e35c-6b3b-9442-085812276ce0/mzaf_12189789281745872729.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fantasy-park/294718392?i=294718419&uo=4",
+        "evidenceLabel": "Secret Diary",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "294718392",
+        "appleArtistId": "1503337577",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/secret-diary/294718392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "College"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:09.707Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3b/83/a3/3b83a32e-e35c-6b3b-9442-085812276ce0/mzaf_12189789281745872729.plus.aac.p.m4a",
+          "sha256": "1d25158bd2f9805e165c9710ff2ede8d7e09bacf10d86488bd2f56a723a5c6c5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c7a61102369c81efe3dcb3dffdbd17cebf28687a8c741a38d3277d9b8c9ee243",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1058561893317544,
+          "checkedAt": "2026-12-18T03:22:09.707Z",
+          "recordingId": "apple_music:294718400",
+          "artist": "College",
+          "song": "Secret Diary",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3b/83/a3/3b83a32e-e35c-6b3b-9442-085812276ce0/mzaf_12189789281745872729.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f987e463866ea2a8a351a198e252c6ff3dfe0efda0525fc43898ac0a7bf9d1a"
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57",
+        "anchorRecordingId": "apple_music:294718419",
+        "anchorArtistName": "College",
+        "anchorTrackName": "Fantasy park"
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Com Truise",
+        "song": "Open",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/f8/e6/04f8e627-26b5-8770-dfeb-f1b04caf2bd5/mzaf_5612101016296080510.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/8a/59/698a591f-db6e-39e6-517c-39c8fdc3cb3e/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-16",
+        "duration_sec": "252.0",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/klymaxx/679252017?i=679252438&uo=4",
+        "source_url": "https://music.apple.com/us/album/open/679252017?i=679252352&uo=4",
+        "recording_id": "apple_music:679252352",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Com Truise",
+        "song": "Open",
+        "recordingUrl": "https://music.apple.com/us/album/open/679252017?i=679252352&uo=4",
+        "recordingId": "apple_music:679252352",
+        "provider": "apple_music",
+        "appleTrackId": "679252352",
+        "releaseTitle": "In Decay",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/f8/e6/04f8e627-26b5-8770-dfeb-f1b04caf2bd5/mzaf_5612101016296080510.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/klymaxx/679252017?i=679252438&uo=4",
+        "evidenceLabel": "In Decay",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "679252017",
+        "appleArtistId": "407016659",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/open/679252017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Com Truise"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:49.528Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/f8/e6/04f8e627-26b5-8770-dfeb-f1b04caf2bd5/mzaf_5612101016296080510.plus.aac.p.m4a",
+          "sha256": "34300ca37db72bb0d65cbc4df5e37e609000daf80d8d006e7b784aa2723299aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bdac590cd9f609186db945a79680abe0d9a59def8701a5b4b9ac13f858cd5335",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145511850996453,
+          "checkedAt": "2026-12-18T03:30:49.528Z",
+          "recordingId": "apple_music:679252352",
+          "artist": "Com Truise",
+          "song": "Open",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/f8/e6/04f8e627-26b5-8770-dfeb-f1b04caf2bd5/mzaf_5612101016296080510.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d7cea06b7fbe8f5e47ea50d133f8ae255d28a4bbcc0a4cd2b4887227e04bacd"
+        },
+        "metadataSha256": "3b6af235cf3715a8ec92efa804d4a9f66a3765c84bdba6ff5c7539f86a5cca27",
+        "anchorRecordingId": "apple_music:679252438",
+        "anchorArtistName": "Com Truise",
+        "anchorTrackName": "Klymaxx"
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Com Truise",
+        "song": "84' Dreamin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/5e/03/ff5e03c7-211c-ab73-20bf-b79b20c91756/mzaf_7705924768841271744.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/8a/59/698a591f-db6e-39e6-517c-39c8fdc3cb3e/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-16",
+        "duration_sec": "220.0",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/klymaxx/679252017?i=679252438&uo=4",
+        "source_url": "https://music.apple.com/us/album/84-dreamin/679252017?i=679252355&uo=4",
+        "recording_id": "apple_music:679252355",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Com Truise",
+        "song": "84' Dreamin",
+        "recordingUrl": "https://music.apple.com/us/album/84-dreamin/679252017?i=679252355&uo=4",
+        "recordingId": "apple_music:679252355",
+        "provider": "apple_music",
+        "appleTrackId": "679252355",
+        "releaseTitle": "In Decay",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/5e/03/ff5e03c7-211c-ab73-20bf-b79b20c91756/mzaf_7705924768841271744.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/klymaxx/679252017?i=679252438&uo=4",
+        "evidenceLabel": "In Decay",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "679252017",
+        "appleArtistId": "407016659",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/84-dreamin/679252017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Com Truise"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:50.849Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/5e/03/ff5e03c7-211c-ab73-20bf-b79b20c91756/mzaf_7705924768841271744.plus.aac.p.m4a",
+          "sha256": "353b474fa2b30a42611270198d1e0f2e80a9d33d6ec17aa282fcd18bdde2126b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bdac590cd9f609186db945a79680abe0d9a59def8701a5b4b9ac13f858cd5335",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.100543491340805,
+          "checkedAt": "2026-12-18T03:30:50.849Z",
+          "recordingId": "apple_music:679252355",
+          "artist": "Com Truise",
+          "song": "84' Dreamin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/5e/03/ff5e03c7-211c-ab73-20bf-b79b20c91756/mzaf_7705924768841271744.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "543b3516d62b804ddb0b49067960508255c17ecbb4bdd28c32da976fd5376b93"
+        },
+        "metadataSha256": "3b6af235cf3715a8ec92efa804d4a9f66a3765c84bdba6ff5c7539f86a5cca27",
+        "anchorRecordingId": "apple_music:679252438",
+        "anchorArtistName": "Com Truise",
+        "anchorTrackName": "Klymaxx"
       }
     }
   ],

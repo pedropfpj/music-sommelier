@@ -906,12 +906,656 @@
         },
         "corroborationUrl": "https://www.beatport.com/release/30-must-played-festival-trap-tracks-2015-by-trap-planet/1589337"
       }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Samurai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1c/d3/291cd3a3-7fdf-28f6-f61b-015d14ea6027/mzaf_5523019674572741781.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/a0/2b/0fa02b76-c592-451b-f79e-2bcc46d08a1d/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-01-25",
+        "duration_sec": "157.151",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "source_url": "https://music.apple.com/us/album/samurai/1724386882?i=1724386889&uo=4",
+        "recording_id": "apple_music:1724386889",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Samurai",
+        "recordingUrl": "https://music.apple.com/us/album/samurai/1724386882?i=1724386889&uo=4",
+        "recordingId": "apple_music:1724386889",
+        "provider": "apple_music",
+        "appleTrackId": "1724386889",
+        "releaseTitle": "Festival Trap - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1c/d3/291cd3a3-7fdf-28f6-f61b-015d14ea6027/mzaf_5523019674572741781.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "evidenceLabel": "Festival Trap - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724386882",
+        "appleArtistId": "328562335",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/samurai/1724386882",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Darkness Before Dawn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:14.582Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1c/d3/291cd3a3-7fdf-28f6-f61b-015d14ea6027/mzaf_5523019674572741781.plus.aac.p.m4a",
+          "sha256": "b7b00f50d997fa6960397fb8f804193d5e018316ea1f484ac6aca8d23ae52cb0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60014787d43e68191b6be6ea990dc962b29c5200890e124490c193f1bd5beea1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173272167328461,
+          "checkedAt": "2026-12-18T03:25:14.582Z",
+          "recordingId": "apple_music:1724386889",
+          "artist": "Darkness Before Dawn",
+          "song": "Samurai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1c/d3/291cd3a3-7fdf-28f6-f61b-015d14ea6027/mzaf_5523019674572741781.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81270b5f963220eb293cf7d48fdcf0cf61b3646bd26666e663bdf4213c6bc45d"
+        },
+        "metadataSha256": "50495a747eb1d2429e403f88dbce65edf4d93146b697badaacfa59d2207ffe4a",
+        "anchorRecordingId": "apple_music:1724386885",
+        "anchorArtistName": "Darkness Before Dawn",
+        "anchorTrackName": "Our Solitude"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Dark Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7e/8d/3f/7e8d3f18-766a-451d-3497-921be43861cc/mzaf_13043952316689304161.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/a0/2b/0fa02b76-c592-451b-f79e-2bcc46d08a1d/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-01-25",
+        "duration_sec": "166.4",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "source_url": "https://music.apple.com/us/album/dark-light/1724386882?i=1724387095&uo=4",
+        "recording_id": "apple_music:1724387095",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Darkness Before Dawn",
+        "song": "Dark Light",
+        "recordingUrl": "https://music.apple.com/us/album/dark-light/1724386882?i=1724387095&uo=4",
+        "recordingId": "apple_music:1724387095",
+        "provider": "apple_music",
+        "appleTrackId": "1724387095",
+        "releaseTitle": "Festival Trap - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7e/8d/3f/7e8d3f18-766a-451d-3497-921be43861cc/mzaf_13043952316689304161.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/our-solitude/1724386882?i=1724386885&uo=4",
+        "evidenceLabel": "Festival Trap - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1724386882",
+        "appleArtistId": "328562335",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dark-light/1724386882",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Darkness Before Dawn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:20.607Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7e/8d/3f/7e8d3f18-766a-451d-3497-921be43861cc/mzaf_13043952316689304161.plus.aac.p.m4a",
+          "sha256": "8cbd99ce7833c7e0c10c2979cd7de37c3b240c04771ca37dd794d1c3011e37c9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60014787d43e68191b6be6ea990dc962b29c5200890e124490c193f1bd5beea1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1400579013341527,
+          "checkedAt": "2026-12-18T03:25:20.607Z",
+          "recordingId": "apple_music:1724387095",
+          "artist": "Darkness Before Dawn",
+          "song": "Dark Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7e/8d/3f/7e8d3f18-766a-451d-3497-921be43861cc/mzaf_13043952316689304161.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "beff8fa187544d4ca263ff9bbb9b869d2500e54f4d52b30dac0a4be3f0b67daf"
+        },
+        "metadataSha256": "50495a747eb1d2429e403f88dbce65edf4d93146b697badaacfa59d2207ffe4a",
+        "anchorRecordingId": "apple_music:1724386885",
+        "anchorArtistName": "Darkness Before Dawn",
+        "anchorTrackName": "Our Solitude"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "BVNDITs",
+        "song": "Festival Trap 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/1c/f5/211cf509-f701-b927-2b5a-640e618cd290/mzaf_7317549253229681358.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/96/10/b3/9610b324-4d61-0ba1-5e43-938f51337a78/PRM271.jpg/600x600bb.jpg",
+        "release_date": "2013-11-25",
+        "duration_sec": "297.8",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/festival-trap-1/731824123?i=731824188&uo=4",
+        "source_url": "https://music.apple.com/us/album/festival-trap-2/731824123?i=731824189&uo=4",
+        "recording_id": "apple_music:731824189",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "BVNDITs",
+        "song": "Festival Trap 2",
+        "recordingUrl": "https://music.apple.com/us/album/festival-trap-2/731824123?i=731824189&uo=4",
+        "recordingId": "apple_music:731824189",
+        "provider": "apple_music",
+        "appleTrackId": "731824189",
+        "releaseTitle": "Festival Trap EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/1c/f5/211cf509-f701-b927-2b5a-640e618cd290/mzaf_7317549253229681358.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/festival-trap-1/731824123?i=731824188&uo=4",
+        "evidenceLabel": "Festival Trap EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "731824123",
+        "appleArtistId": "731824185",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/festival-trap-2/731824123",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BVNDITs"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:12.214Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/1c/f5/211cf509-f701-b927-2b5a-640e618cd290/mzaf_7317549253229681358.plus.aac.p.m4a",
+          "sha256": "fbe085c081623ad38f2f6472c6b0705d9f06ce0f665d1c23c87cc646151f6ac4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b0d57d53c32ff32c195bcb7043e98a43f0a4aab9dd1e7e7286bbf910158d0a0e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1928892596581053,
+          "checkedAt": "2026-12-18T03:25:12.214Z",
+          "recordingId": "apple_music:731824189",
+          "artist": "BVNDITs",
+          "song": "Festival Trap 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/21/1c/f5/211cf509-f701-b927-2b5a-640e618cd290/mzaf_7317549253229681358.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "44629cb709b8285ce9e1f5308192ffd6d06cbcafcdc050c18c131ee41c47d742"
+        },
+        "metadataSha256": "50495a747eb1d2429e403f88dbce65edf4d93146b697badaacfa59d2207ffe4a",
+        "anchorRecordingId": "apple_music:731824188",
+        "anchorArtistName": "BVNDITs",
+        "anchorTrackName": "Festival Trap 1"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Yellow Claw",
+        "song": "W.O.L.F.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/df/2c/1bdf2cc8-c32e-2f11-3edf-9bf6247e059e/mzaf_8703303669548882216.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/39/3b/cd393bcb-6313-207f-a6c1-dbc08f8ea967/303.jpg/600x600bb.jpg",
+        "release_date": "2013-04-23",
+        "duration_sec": "182.4",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kaolo/741670978?i=741674317&uo=4",
+        "source_url": "https://music.apple.com/us/album/w-o-l-f/741670978?i=741674352&uo=4",
+        "recording_id": "apple_music:741674352",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Yellow Claw",
+        "song": "W.O.L.F.",
+        "recordingUrl": "https://music.apple.com/us/album/w-o-l-f/741670978?i=741674352&uo=4",
+        "recordingId": "apple_music:741674352",
+        "provider": "apple_music",
+        "appleTrackId": "741674352",
+        "releaseTitle": "Amsterdam Trap Music - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/df/2c/1bdf2cc8-c32e-2f11-3edf-9bf6247e059e/mzaf_8703303669548882216.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kaolo/741670978?i=741674317&uo=4",
+        "evidenceLabel": "Amsterdam Trap Music - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "741670978",
+        "appleArtistId": "503862382",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/w-o-l-f/741670978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yellow Claw"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:06.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/df/2c/1bdf2cc8-c32e-2f11-3edf-9bf6247e059e/mzaf_8703303669548882216.plus.aac.p.m4a",
+          "sha256": "c3c08757341a8f290ba20ff8ee1b4bf69a278930c59d9964c66a5cd118a7a3ba",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015782,
+            "pcmBytes": 5298880
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75fb03fce0102d1f222202bdae31757276069ffc5c7eb94d52ded75f6aa4eaef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1958623393325487,
+          "checkedAt": "2026-12-18T03:25:06.927Z",
+          "recordingId": "apple_music:741674352",
+          "artist": "Yellow Claw",
+          "song": "W.O.L.F.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/df/2c/1bdf2cc8-c32e-2f11-3edf-9bf6247e059e/mzaf_8703303669548882216.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae8203ab9a2a4de1321731a1f3e7bf8b928526ea3ce0c927fe12eaa5fc231ff8"
+        },
+        "metadataSha256": "edc8d456f9af775f7ce394a1cb449256580b523b28bf4175cc401d1e07c1e305",
+        "anchorRecordingId": "apple_music:741674317",
+        "anchorArtistName": "Yellow Claw",
+        "anchorTrackName": "Kaolo"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Yellow Claw",
+        "song": "21 Bad Bitches",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/44/90/c244903e-2d6e-a2b4-6293-28e5878bd46f/mzaf_16017484318479226070.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/39/3b/cd393bcb-6313-207f-a6c1-dbc08f8ea967/303.jpg/600x600bb.jpg",
+        "release_date": "2013-11-11",
+        "duration_sec": "224.053",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kaolo/741670978?i=741674317&uo=4",
+        "source_url": "https://music.apple.com/us/album/21-bad-bitches/741670978?i=741674397&uo=4",
+        "recording_id": "apple_music:741674397",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Yellow Claw",
+        "song": "21 Bad Bitches",
+        "recordingUrl": "https://music.apple.com/us/album/21-bad-bitches/741670978?i=741674397&uo=4",
+        "recordingId": "apple_music:741674397",
+        "provider": "apple_music",
+        "appleTrackId": "741674397",
+        "releaseTitle": "Amsterdam Trap Music - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/44/90/c244903e-2d6e-a2b4-6293-28e5878bd46f/mzaf_16017484318479226070.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kaolo/741670978?i=741674317&uo=4",
+        "evidenceLabel": "Amsterdam Trap Music - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "741670978",
+        "appleArtistId": "503862382",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/21-bad-bitches/741670978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yellow Claw"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:19.419Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/44/90/c244903e-2d6e-a2b4-6293-28e5878bd46f/mzaf_16017484318479226070.plus.aac.p.m4a",
+          "sha256": "167e672133b72a970d041386cfde5967ea1ec786765023d83a11c2882862bd70",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.002993,
+            "pcmBytes": 5296624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75fb03fce0102d1f222202bdae31757276069ffc5c7eb94d52ded75f6aa4eaef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1465217953257083,
+          "checkedAt": "2026-12-18T03:25:19.419Z",
+          "recordingId": "apple_music:741674397",
+          "artist": "Yellow Claw",
+          "song": "21 Bad Bitches",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/44/90/c244903e-2d6e-a2b4-6293-28e5878bd46f/mzaf_16017484318479226070.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "21b63145f06f7c641228b47d4b61c7654b276df5e58334d141b9194f6a111a75"
+        },
+        "metadataSha256": "edc8d456f9af775f7ce394a1cb449256580b523b28bf4175cc401d1e07c1e305",
+        "anchorRecordingId": "apple_music:741674317",
+        "anchorArtistName": "Yellow Claw",
+        "anchorTrackName": "Kaolo"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Baauer",
+        "song": "Floreana",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/2f/d6/cb2fd6e0-2c69-5055-bd6c-4cbb65bd1f24/mzaf_12180933767415750499.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/cb/bb/e8cbbbdd-8321-c45f-54e4-0d62f5cc3b51/iTunes_2400_-_BAAUER_EP.jpg/600x600bb.jpg",
+        "release_date": "2014-10-27",
+        "duration_sec": "208.0",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/one-touch-feat-alunageorge-and-rae-sremmurd/929688083?i=929688127&uo=4",
+        "source_url": "https://music.apple.com/br/album/floreana/929688083?i=929688130&uo=4",
+        "recording_id": "apple_music:929688130",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Baauer",
+        "song": "Floreana",
+        "recordingUrl": "https://music.apple.com/br/album/floreana/929688083?i=929688130&uo=4",
+        "recordingId": "apple_music:929688130",
+        "provider": "apple_music",
+        "appleTrackId": "929688130",
+        "releaseTitle": "ß - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/2f/d6/cb2fd6e0-2c69-5055-bd6c-4cbb65bd1f24/mzaf_12180933767415750499.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/one-touch-feat-alunageorge-and-rae-sremmurd/929688083?i=929688127&uo=4",
+        "evidenceLabel": "ß - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "929688083",
+        "appleArtistId": "526199085",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/floreana/929688083",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baauer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:44.580Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/2f/d6/cb2fd6e0-2c69-5055-bd6c-4cbb65bd1f24/mzaf_12180933767415750499.plus.aac.p.m4a",
+          "sha256": "daf9930ee8967eaae0ef11b4455bff095da022c15e45374959c583f079454139",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1b92efe87ea11729c91361cc05d1f93f88738aeec843fd0e6afdc1f4986f647a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143742349676159,
+          "checkedAt": "2026-12-18T03:30:44.580Z",
+          "recordingId": "apple_music:929688130",
+          "artist": "Baauer",
+          "song": "Floreana",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/2f/d6/cb2fd6e0-2c69-5055-bd6c-4cbb65bd1f24/mzaf_12180933767415750499.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c399bd0bef69f19ab99f1361505ec0a3ffad7440463ebc59fd2a5429012b6271"
+        },
+        "metadataSha256": "d74a194ddfcdb7a81367ce8e17da60d9d20c429a9bb17cd93726e45f14be1b03",
+        "anchorRecordingId": "apple_music:929688127",
+        "anchorArtistName": "Baauer",
+        "anchorTrackName": "One Touch (feat. AlunaGeorge and Rae Sremmurd)"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Baauer",
+        "song": "Boog",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/e2/3f/aae23fbe-5003-7c2e-f115-9996f6538ceb/mzaf_2427700894779510909.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/cb/bb/e8cbbbdd-8321-c45f-54e4-0d62f5cc3b51/iTunes_2400_-_BAAUER_EP.jpg/600x600bb.jpg",
+        "release_date": "2014-10-27",
+        "duration_sec": "207.411",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/one-touch-feat-alunageorge-and-rae-sremmurd/929688083?i=929688127&uo=4",
+        "source_url": "https://music.apple.com/us/album/boog/929688083?i=929688132&uo=4",
+        "recording_id": "apple_music:929688132",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Baauer",
+        "song": "Boog",
+        "recordingUrl": "https://music.apple.com/us/album/boog/929688083?i=929688132&uo=4",
+        "recordingId": "apple_music:929688132",
+        "provider": "apple_music",
+        "appleTrackId": "929688132",
+        "releaseTitle": "ß - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/e2/3f/aae23fbe-5003-7c2e-f115-9996f6538ceb/mzaf_2427700894779510909.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/one-touch-feat-alunageorge-and-rae-sremmurd/929688083?i=929688127&uo=4",
+        "evidenceLabel": "ß - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "929688083",
+        "appleArtistId": "526199085",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/boog/929688083",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baauer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:46.206Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/e2/3f/aae23fbe-5003-7c2e-f115-9996f6538ceb/mzaf_2427700894779510909.plus.aac.p.m4a",
+          "sha256": "237d045999ea5e10c8a84289f958181eba75038aa293b18bec9d7f08fba6e2e9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1b92efe87ea11729c91361cc05d1f93f88738aeec843fd0e6afdc1f4986f647a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148837795340486,
+          "checkedAt": "2026-12-18T03:30:46.206Z",
+          "recordingId": "apple_music:929688132",
+          "artist": "Baauer",
+          "song": "Boog",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/e2/3f/aae23fbe-5003-7c2e-f115-9996f6538ceb/mzaf_2427700894779510909.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59bbd2faaa007c22a513739dd9023f6d62de45caddbeeca09080ac283b04ebfa"
+        },
+        "metadataSha256": "4c64df497e290080955ae2dbf9333fa82fdebf725f5ccf730fa285e83821302b",
+        "anchorRecordingId": "apple_music:929688127",
+        "anchorArtistName": "Baauer",
+        "anchorTrackName": "One Touch (feat. AlunaGeorge and Rae Sremmurd)"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:08:00.622Z",
+  "checkedAt": "2026-12-18T03:30:46.206Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:731824188",

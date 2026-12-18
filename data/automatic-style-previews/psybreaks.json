@@ -1497,6 +1497,834 @@
           "receiptSha256": "f08c9f7670432425a530178cf94b3bc979a079d2e7311a3b24c52b224fa7be29"
         }
       }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Hedflux",
+        "song": "Music Is My Weapon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/f9/14/1ff91466-4a03-17aa-8edf-5a2b506788b3/mzaf_14275163078335227962.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/21/18/73211875-aeb8-7d0a-17c8-690ea2a359d1/cover.jpg/600x600bb.jpg",
+        "release_date": "2008-01-10",
+        "duration_sec": "478.76",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/white-nights/1036746569?i=1036747187&uo=4",
+        "source_url": "https://music.apple.com/gb/album/music-is-my-weapon/1036746569?i=1036746574&uo=4",
+        "recording_id": "apple_music:1036746574",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Hedflux",
+        "song": "Music Is My Weapon",
+        "recordingUrl": "https://music.apple.com/gb/album/music-is-my-weapon/1036746569?i=1036746574&uo=4",
+        "recordingId": "apple_music:1036746574",
+        "provider": "apple_music",
+        "appleTrackId": "1036746574",
+        "releaseTitle": "In Retrospect (Selected Works from 2007-2014)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/f9/14/1ff91466-4a03-17aa-8edf-5a2b506788b3/mzaf_14275163078335227962.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/white-nights/1036746569?i=1036747187&uo=4",
+        "evidenceLabel": "In Retrospect (Selected Works from 2007-2014)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1036746569",
+        "appleArtistId": "293621048",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/music-is-my-weapon/1036746569",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hedflux"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:18.963Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/f9/14/1ff91466-4a03-17aa-8edf-5a2b506788b3/mzaf_14275163078335227962.plus.aac.p.m4a",
+          "sha256": "676074f94658ef22d737abf9f7a845fd2d8b2bbbee07543f25cfd6f5ae8ac7e4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2589b0e7b49373daeb4678fbb591c4bccdca06217334520de29d82862ae06b99",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1289615553452044,
+          "checkedAt": "2026-12-18T03:24:18.963Z",
+          "recordingId": "apple_music:1036746574",
+          "artist": "Hedflux",
+          "song": "Music Is My Weapon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/f9/14/1ff91466-4a03-17aa-8edf-5a2b506788b3/mzaf_14275163078335227962.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "78ff774f462aaf1677e42deb78222c507567fa6d590b99474264f2d7bb00aaaa"
+        },
+        "metadataSha256": "12b8391b9bf6a9d7162da025540ea8255b888c46e3530d153b47d715686a325a",
+        "anchorRecordingId": "apple_music:1036747187",
+        "anchorArtistName": "Hedflux",
+        "anchorTrackName": "White Nights"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Hedflux",
+        "song": "Nonstop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/d0/f7/d1d0f7c0-3c42-c03e-f20f-feacce978bd9/mzaf_7358354889305027165.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/21/18/73211875-aeb8-7d0a-17c8-690ea2a359d1/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-09-09",
+        "duration_sec": "473.284",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/white-nights/1036746569?i=1036747187&uo=4",
+        "source_url": "https://music.apple.com/gb/album/nonstop/1036746569?i=1036747176&uo=4",
+        "recording_id": "apple_music:1036747176",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Hedflux",
+        "song": "Nonstop",
+        "recordingUrl": "https://music.apple.com/gb/album/nonstop/1036746569?i=1036747176&uo=4",
+        "recordingId": "apple_music:1036747176",
+        "provider": "apple_music",
+        "appleTrackId": "1036747176",
+        "releaseTitle": "In Retrospect (Selected Works from 2007-2014)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/d0/f7/d1d0f7c0-3c42-c03e-f20f-feacce978bd9/mzaf_7358354889305027165.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/white-nights/1036746569?i=1036747187&uo=4",
+        "evidenceLabel": "In Retrospect (Selected Works from 2007-2014)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1036746569",
+        "appleArtistId": "293621048",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/nonstop/1036746569",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hedflux"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:24.119Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/d0/f7/d1d0f7c0-3c42-c03e-f20f-feacce978bd9/mzaf_7358354889305027165.plus.aac.p.m4a",
+          "sha256": "0aaa0a9f6b2e788e174f1a8b6f20db1b6720b218c68e462960b968f278d6ea2d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2589b0e7b49373daeb4678fbb591c4bccdca06217334520de29d82862ae06b99",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1659193870074254,
+          "checkedAt": "2026-12-18T03:24:24.119Z",
+          "recordingId": "apple_music:1036747176",
+          "artist": "Hedflux",
+          "song": "Nonstop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/d0/f7/d1d0f7c0-3c42-c03e-f20f-feacce978bd9/mzaf_7358354889305027165.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2a400422350e21b943cf09d7b08ca2f63404626193cbd93465c1d975a8dca79"
+        },
+        "metadataSha256": "12b8391b9bf6a9d7162da025540ea8255b888c46e3530d153b47d715686a325a",
+        "anchorRecordingId": "apple_music:1036747187",
+        "anchorArtistName": "Hedflux",
+        "anchorTrackName": "White Nights"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Psyyps",
+        "song": "Festival Among the Frogs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/87/aa/dd/87aaddc0-7d60-f162-e52c-d52d98a62b22/mzaf_11419727926187694641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/26/3e/ce/263ece65-f289-48c3-3d23-4d8fc170c24f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-03-13",
+        "duration_sec": "240.0",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cycle-of-bass/1513287525?i=1513287528&uo=4",
+        "source_url": "https://music.apple.com/us/album/festival-among-the-frogs/1513287525?i=1513287526&uo=4",
+        "recording_id": "apple_music:1513287526",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Psyyps",
+        "song": "Festival Among the Frogs",
+        "recordingUrl": "https://music.apple.com/us/album/festival-among-the-frogs/1513287525?i=1513287526&uo=4",
+        "recordingId": "apple_music:1513287526",
+        "provider": "apple_music",
+        "appleTrackId": "1513287526",
+        "releaseTitle": "Digital Artefact 3 Psybreaks - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/87/aa/dd/87aaddc0-7d60-f162-e52c-d52d98a62b22/mzaf_11419727926187694641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cycle-of-bass/1513287525?i=1513287528&uo=4",
+        "evidenceLabel": "Digital Artefact 3 Psybreaks - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1513287525",
+        "appleArtistId": "1512453591",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/festival-among-the-frogs/1513287525",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psyyps"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:26.688Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/87/aa/dd/87aaddc0-7d60-f162-e52c-d52d98a62b22/mzaf_11419727926187694641.plus.aac.p.m4a",
+          "sha256": "5fee531e04fd8307183fbd56662bde714fab762f5b664a9ddb35da432a874c78",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2bda2be3ec35f52482290cc4733c97eb7ab5d5d596629d8dd24742469e6cc229",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175610915332359,
+          "checkedAt": "2026-12-18T03:24:26.688Z",
+          "recordingId": "apple_music:1513287526",
+          "artist": "Psyyps",
+          "song": "Festival Among the Frogs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/87/aa/dd/87aaddc0-7d60-f162-e52c-d52d98a62b22/mzaf_11419727926187694641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3db14e453963a4e16b46a4c8fd55e6e3329fcc094070fdfe799193ce0174f284"
+        },
+        "metadataSha256": "37a1d3206f5c53dc26c2fe76ce59902096a815cabb48d9776a7b890c32e15770",
+        "anchorRecordingId": "apple_music:1513287528",
+        "anchorArtistName": "Psyyps",
+        "anchorTrackName": "Cycle of Bass"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Psyyps",
+        "song": "Xfx Symbiosis in Cymbals",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2b/37/f7/2b37f7da-d596-a96c-17a9-ecd276122774/mzaf_6770289852677512761.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/26/3e/ce/263ece65-f289-48c3-3d23-4d8fc170c24f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-03-13",
+        "duration_sec": "371.831",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cycle-of-bass/1513287525?i=1513287528&uo=4",
+        "source_url": "https://music.apple.com/us/album/xfx-symbiosis-in-cymbals/1513287525?i=1513287527&uo=4",
+        "recording_id": "apple_music:1513287527",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Psyyps",
+        "song": "Xfx Symbiosis in Cymbals",
+        "recordingUrl": "https://music.apple.com/us/album/xfx-symbiosis-in-cymbals/1513287525?i=1513287527&uo=4",
+        "recordingId": "apple_music:1513287527",
+        "provider": "apple_music",
+        "appleTrackId": "1513287527",
+        "releaseTitle": "Digital Artefact 3 Psybreaks - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2b/37/f7/2b37f7da-d596-a96c-17a9-ecd276122774/mzaf_6770289852677512761.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cycle-of-bass/1513287525?i=1513287528&uo=4",
+        "evidenceLabel": "Digital Artefact 3 Psybreaks - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1513287525",
+        "appleArtistId": "1512453591",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/xfx-symbiosis-in-cymbals/1513287525",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psyyps"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:31.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2b/37/f7/2b37f7da-d596-a96c-17a9-ecd276122774/mzaf_6770289852677512761.plus.aac.p.m4a",
+          "sha256": "690ae1d7e855fae97081e55dddc8695c7c89e0e7663a8228ea34c52dbdf3ab81",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2bda2be3ec35f52482290cc4733c97eb7ab5d5d596629d8dd24742469e6cc229",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148571775673328,
+          "checkedAt": "2026-12-18T03:24:31.704Z",
+          "recordingId": "apple_music:1513287527",
+          "artist": "Psyyps",
+          "song": "Xfx Symbiosis in Cymbals",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2b/37/f7/2b37f7da-d596-a96c-17a9-ecd276122774/mzaf_6770289852677512761.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "406e64c8143af341685ff9017262fdb09f2bd1bb26f3035d15fd9ef6f592ecfc"
+        },
+        "metadataSha256": "37a1d3206f5c53dc26c2fe76ce59902096a815cabb48d9776a7b890c32e15770",
+        "anchorRecordingId": "apple_music:1513287528",
+        "anchorArtistName": "Psyyps",
+        "anchorTrackName": "Cycle of Bass"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Toxic Scientist",
+        "song": "Mothership Is Going Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/9b/25/629b2522-7405-a3eb-a27b-d54174739e24/mzaf_13627650940299574589.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/27/33/6c2733e4-c540-9e33-20f9-0ee3795217a5/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-07-18",
+        "duration_sec": "427.442",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lab-lunacy/1695576294?i=1695576296&uo=4",
+        "source_url": "https://music.apple.com/us/album/mothership-is-going-down/1695576294?i=1695576295&uo=4",
+        "recording_id": "apple_music:1695576295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Toxic Scientist",
+        "song": "Mothership Is Going Down",
+        "recordingUrl": "https://music.apple.com/us/album/mothership-is-going-down/1695576294?i=1695576295&uo=4",
+        "recordingId": "apple_music:1695576295",
+        "provider": "apple_music",
+        "appleTrackId": "1695576295",
+        "releaseTitle": "Psybreaks Lab Shenanigans - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/9b/25/629b2522-7405-a3eb-a27b-d54174739e24/mzaf_13627650940299574589.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lab-lunacy/1695576294?i=1695576296&uo=4",
+        "evidenceLabel": "Psybreaks Lab Shenanigans - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1695576294",
+        "appleArtistId": "1435084980",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/mothership-is-going-down/1695576294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Toxic Scientist"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:25.299Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/9b/25/629b2522-7405-a3eb-a27b-d54174739e24/mzaf_13627650940299574589.plus.aac.p.m4a",
+          "sha256": "6416f90a17bcfaf5f75ea826189ee6b3e6d30f711f76613f2ed7a8541d624c2b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017982,
+            "pcmBytes": 5299268
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "71216ee4e33e5e9536d442fcc652fd2dc13a12f05431f090754686a285d0e990",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151941522336263,
+          "checkedAt": "2026-12-18T03:24:25.299Z",
+          "recordingId": "apple_music:1695576295",
+          "artist": "Toxic Scientist",
+          "song": "Mothership Is Going Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/9b/25/629b2522-7405-a3eb-a27b-d54174739e24/mzaf_13627650940299574589.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70fb464cfa411162b6eb994c5651c901d83bbec3a9ba4b46ebcde32b5ec5dc21"
+        },
+        "metadataSha256": "37a1d3206f5c53dc26c2fe76ce59902096a815cabb48d9776a7b890c32e15770",
+        "anchorRecordingId": "apple_music:1695576296",
+        "anchorArtistName": "Toxic Scientist",
+        "anchorTrackName": "Lab Lunacy"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Abe Sibiya",
+        "song": "Proximate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/f3/d4/13f3d4d1-15db-d37b-ecde-5f7591b8f264/mzaf_3533128292877148660.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/cd/be/8acdbeca-1cbe-f201-aa20-89dcecf0f8ff/199066916520.jpg/600x600bb.jpg",
+        "release_date": "2025-06-13",
+        "duration_sec": "120.32",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/psyche/1804645688?i=1804645692&uo=4",
+        "source_url": "https://music.apple.com/us/album/proximate/1804645688?i=1804645693&uo=4",
+        "recording_id": "apple_music:1804645693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Abe Sibiya",
+        "song": "Proximate",
+        "recordingUrl": "https://music.apple.com/us/album/proximate/1804645688?i=1804645693&uo=4",
+        "recordingId": "apple_music:1804645693",
+        "provider": "apple_music",
+        "appleTrackId": "1804645693",
+        "releaseTitle": "Psy Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/f3/d4/13f3d4d1-15db-d37b-ecde-5f7591b8f264/mzaf_3533128292877148660.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/psyche/1804645688?i=1804645692&uo=4",
+        "evidenceLabel": "Psy Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1804645688",
+        "appleArtistId": "334306040",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/proximate/1804645688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Abe Sibiya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:30.671Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/f3/d4/13f3d4d1-15db-d37b-ecde-5f7591b8f264/mzaf_3533128292877148660.plus.aac.p.m4a",
+          "sha256": "9a8637a02d3da7e8cc1cca7a9e46f5968dcb72a730ce990391f9960d8485a855",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46cc02b49b0ebda2df1dc4290703e2410ae522c799cfd34d97515073e5cb742a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1429659513303108,
+          "checkedAt": "2026-12-18T03:24:30.671Z",
+          "recordingId": "apple_music:1804645693",
+          "artist": "Abe Sibiya",
+          "song": "Proximate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/f3/d4/13f3d4d1-15db-d37b-ecde-5f7591b8f264/mzaf_3533128292877148660.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bb3cd8921f7597898476f027ea785e40d3c0e8b11fa84f9684d1a31c0c0e119"
+        },
+        "metadataSha256": "37a1d3206f5c53dc26c2fe76ce59902096a815cabb48d9776a7b890c32e15770",
+        "anchorRecordingId": "apple_music:1804645692",
+        "anchorArtistName": "Abe Sibiya",
+        "anchorTrackName": "Psyche"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Abe Sibiya",
+        "song": "Adjacent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/e6/20/ece6208b-c11e-dfb7-5316-25aea78eb73d/mzaf_11613636488751061696.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/cd/be/8acdbeca-1cbe-f201-aa20-89dcecf0f8ff/199066916520.jpg/600x600bb.jpg",
+        "release_date": "2025-06-13",
+        "duration_sec": "121.809",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/psyche/1804645688?i=1804645692&uo=4",
+        "source_url": "https://music.apple.com/us/album/adjacent/1804645688?i=1804645697&uo=4",
+        "recording_id": "apple_music:1804645697",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Abe Sibiya",
+        "song": "Adjacent",
+        "recordingUrl": "https://music.apple.com/us/album/adjacent/1804645688?i=1804645697&uo=4",
+        "recordingId": "apple_music:1804645697",
+        "provider": "apple_music",
+        "appleTrackId": "1804645697",
+        "releaseTitle": "Psy Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/e6/20/ece6208b-c11e-dfb7-5316-25aea78eb73d/mzaf_11613636488751061696.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/psyche/1804645688?i=1804645692&uo=4",
+        "evidenceLabel": "Psy Breaks",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1804645688",
+        "appleArtistId": "334306040",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/adjacent/1804645688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Abe Sibiya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:34.411Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/e6/20/ece6208b-c11e-dfb7-5316-25aea78eb73d/mzaf_11613636488751061696.plus.aac.p.m4a",
+          "sha256": "a4f62b9a1e26738674c047ff7f211993d77c3651ee9dd7ba19f124d65985632c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46cc02b49b0ebda2df1dc4290703e2410ae522c799cfd34d97515073e5cb742a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1300887773307857,
+          "checkedAt": "2026-12-18T03:24:34.411Z",
+          "recordingId": "apple_music:1804645697",
+          "artist": "Abe Sibiya",
+          "song": "Adjacent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/e6/20/ece6208b-c11e-dfb7-5316-25aea78eb73d/mzaf_11613636488751061696.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ef2f24a7c80e48095da0975749713c460e0d4542a8c713d5f7d12cb5d294391"
+        },
+        "metadataSha256": "37a1d3206f5c53dc26c2fe76ce59902096a815cabb48d9776a7b890c32e15770",
+        "anchorRecordingId": "apple_music:1804645692",
+        "anchorArtistName": "Abe Sibiya",
+        "anchorTrackName": "Psyche"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Bad Tango",
+        "song": "Interphase",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/cd/81/f6cd81fa-c461-d239-c1a0-f42c3a54dab1/mzaf_3854559039826854304.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/98/b4/73/98b473cc-f1af-6085-6cf7-974fe75b8703/811868287959_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-06-17",
+        "duration_sec": "445.523",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/spin-cycle/649890925?i=649890954&uo=4",
+        "source_url": "https://music.apple.com/gb/album/interphase/649890925?i=649890955&uo=4",
+        "recording_id": "apple_music:649890955",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Bad Tango",
+        "song": "Interphase",
+        "recordingUrl": "https://music.apple.com/gb/album/interphase/649890925?i=649890955&uo=4",
+        "recordingId": "apple_music:649890955",
+        "provider": "apple_music",
+        "appleTrackId": "649890955",
+        "releaseTitle": "Spin Cycle / Interphase - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/cd/81/f6cd81fa-c461-d239-c1a0-f42c3a54dab1/mzaf_3854559039826854304.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/spin-cycle/649890925?i=649890954&uo=4",
+        "evidenceLabel": "Spin Cycle / Interphase - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "649890925",
+        "appleArtistId": "468707008",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/interphase/649890925",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bad Tango"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:27.971Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/cd/81/f6cd81fa-c461-d239-c1a0-f42c3a54dab1/mzaf_3854559039826854304.plus.aac.p.m4a",
+          "sha256": "50a147fa04f6697d098ad159ea00d46d3a8429ae3d53562fe01d3ea5454dbd92",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "12e452e2cae5698f4962f544f22a5b607598823d6c3a81685348f7fe80d93a87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173047074666494,
+          "checkedAt": "2026-12-18T03:24:27.971Z",
+          "recordingId": "apple_music:649890955",
+          "artist": "Bad Tango",
+          "song": "Interphase",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/cd/81/f6cd81fa-c461-d239-c1a0-f42c3a54dab1/mzaf_3854559039826854304.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9b9089d4114681cf8f68d8f571299eeecc238b4fedaae30e3fbf42df63211a7"
+        },
+        "metadataSha256": "a8618807e97c15e12a5c584c301f9290941802113a49ca044ad6085f8a5b5193",
+        "anchorRecordingId": "apple_music:649890954",
+        "anchorArtistName": "Bad Tango",
+        "anchorTrackName": "Spin Cycle"
+      }
+    },
+    {
+      "row": {
+        "style": "psybreaks",
+        "artist": "Unsconscious Mind(s)",
+        "song": "FD Psybreaks",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/cd/5e/72/cd5e7240-b784-34b2-2ab1-250b9e0e150f/mzaf_9043267202763638311.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4d/3f/61/4d3f6180-a495-ead0-355d-f1ed02a6c724/AYRA018.jpg/600x600bb.jpg",
+        "release_date": "2013-03-23",
+        "duration_sec": "434.91",
+        "artist_genre": "psybreaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/damnation/713912203?i=713912214&uo=4",
+        "source_url": "https://music.apple.com/us/album/fd-psybreaks/713912203?i=713912210&uo=4",
+        "recording_id": "apple_music:713912210",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psybreaks",
+        "artist": "Unsconscious Mind(s)",
+        "song": "FD Psybreaks",
+        "recordingUrl": "https://music.apple.com/us/album/fd-psybreaks/713912203?i=713912210&uo=4",
+        "recordingId": "apple_music:713912210",
+        "provider": "apple_music",
+        "appleTrackId": "713912210",
+        "releaseTitle": "FD Psybreaks / Damnation - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/cd/5e/72/cd5e7240-b784-34b2-2ab1-250b9e0e150f/mzaf_9043267202763638311.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/damnation/713912203?i=713912214&uo=4",
+        "evidenceLabel": "FD Psybreaks / Damnation - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "713912203",
+        "appleArtistId": "713912211",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fd-psybreaks/713912203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Unsconscious Mind(s)"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:23.337Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/cd/5e/72/cd5e7240-b784-34b2-2ab1-250b9e0e150f/mzaf_9043267202763638311.plus.aac.p.m4a",
+          "sha256": "6ea8d2aeca5979a45cad55bf01fe4dffdcf9ca1fcbb1ee34aa38cfc00b002f80",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a45715fb1a2f0b9068e7c050ea9c70879f571df57b9173962ce6c5db25c09306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1508017363457754,
+          "checkedAt": "2026-12-18T03:24:23.337Z",
+          "recordingId": "apple_music:713912210",
+          "artist": "Unsconscious Mind(s)",
+          "song": "FD Psybreaks",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/cd/5e/72/cd5e7240-b784-34b2-2ab1-250b9e0e150f/mzaf_9043267202763638311.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "edaa20304cc3154ca6194a02bb86c1291f28da301ad0af01d3922444c5970ff3"
+        },
+        "metadataSha256": "37a1d3206f5c53dc26c2fe76ce59902096a815cabb48d9776a7b890c32e15770",
+        "anchorRecordingId": "apple_music:713912214",
+        "anchorArtistName": "Unsconscious Mind(s)",
+        "anchorTrackName": "Damnation"
+      }
     }
   ],
   "identityAliases": [],
@@ -1548,7 +2376,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-17T20:10:09.699Z",
+  "checkedAt": "2026-12-18T03:24:34.411Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1277150855",

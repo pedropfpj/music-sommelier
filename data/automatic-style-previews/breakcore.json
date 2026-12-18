@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "breakcore",
-  "checkedAt": "2026-12-10T20:10:26.542Z",
+  "checkedAt": "2026-12-18T03:20:27.249Z",
   "records": [
     {
       "row": {
@@ -1543,6 +1543,466 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Botch Up and Die",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/53/19/68531902-0697-f074-788e-5b81ea67e144/mzaf_10925736607015661706.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/43/08/244308a4-2ec1-1601-bcf5-5ac41984b269/711209126728-copy-33eab814.png/600x600bb.jpg",
+        "release_date": "2006-07-17",
+        "duration_sec": "241.813",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pig-destroyer-destroyer/6823879856?i=6823879859&uo=4",
+        "source_url": "https://music.apple.com/us/album/botch-up-and-die/6823879856?i=6823879857&uo=4",
+        "recording_id": "apple_music:6823879857",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Botch Up and Die",
+        "recordingUrl": "https://music.apple.com/us/album/botch-up-and-die/6823879856?i=6823879857&uo=4",
+        "recordingId": "apple_music:6823879857",
+        "provider": "apple_music",
+        "appleTrackId": "6823879857",
+        "releaseTitle": "Grist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/53/19/68531902-0697-f074-788e-5b81ea67e144/mzaf_10925736607015661706.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pig-destroyer-destroyer/6823879856?i=6823879859&uo=4",
+        "evidenceLabel": "Grist",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6823879856",
+        "appleArtistId": "253774824",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/botch-up-and-die/6823879856",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drumcorps"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:27.249Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/53/19/68531902-0697-f074-788e-5b81ea67e144/mzaf_10925736607015661706.plus.aac.p.m4a",
+          "sha256": "5cbc89091b6506dccddb329c1e4c9d999918b32bc6e3f0d0b5b76b02e18ee790",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.002993,
+            "pcmBytes": 5296624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "011754a81e0c3413abc6a3d04cef6ab69eabe3af9dba140240ae5a41323e2db4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.183568208336628,
+          "checkedAt": "2026-12-18T03:20:27.249Z",
+          "recordingId": "apple_music:6823879857",
+          "artist": "Drumcorps",
+          "song": "Botch Up and Die",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/53/19/68531902-0697-f074-788e-5b81ea67e144/mzaf_10925736607015661706.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aae7046c325206f9d0489aac744970fe3fdcecaccbac5c28b29058c0b17938d5"
+        },
+        "metadataSha256": "aebb735542d65f9b1913c2cb5a104fc2180568a0d2253e690d4866d57a5a72c8",
+        "anchorRecordingId": "apple_music:6823879859",
+        "anchorArtistName": "Drumcorps",
+        "anchorTrackName": "Pig Destroyer Destroyer"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Breakfast Time for Baboons",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/8c/16/e38c16a4-12b1-670b-08c5-0e380c88101d/mzaf_15816688813227229087.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/7a/dd/cb7addcf-891b-b7df-1f00-1cca35179106/8273.jpg/600x600bb.jpg",
+        "release_date": "2001-04-30",
+        "duration_sec": "204.827",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chinaski/724389495?i=724389771&uo=4",
+        "source_url": "https://music.apple.com/us/album/breakfast-time-for-baboons/724389495?i=724389956&uo=4",
+        "recording_id": "apple_music:724389956",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Breakfast Time for Baboons",
+        "recordingUrl": "https://music.apple.com/us/album/breakfast-time-for-baboons/724389495?i=724389956&uo=4",
+        "recordingId": "apple_music:724389956",
+        "provider": "apple_music",
+        "appleTrackId": "724389956",
+        "releaseTitle": "Songs About My Cats",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/8c/16/e38c16a4-12b1-670b-08c5-0e380c88101d/mzaf_15816688813227229087.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chinaski/724389495?i=724389771&uo=4",
+        "evidenceLabel": "Songs About My Cats",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724389495",
+        "appleArtistId": "27156818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/breakfast-time-for-baboons/724389495",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Venetian Snares"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:33.450Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/8c/16/e38c16a4-12b1-670b-08c5-0e380c88101d/mzaf_15816688813227229087.plus.aac.p.m4a",
+          "sha256": "c3170dbec4a1f4919a2286e2d9c0476df897718b81b9ea434c1d4bdfc6456d41",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a114f47e94fcb523c98f65973ccaa7bbe37afebb3de0fcc71af07eee2d6821d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153253943328194,
+          "checkedAt": "2026-12-18T03:19:33.450Z",
+          "recordingId": "apple_music:724389956",
+          "artist": "Venetian Snares",
+          "song": "Breakfast Time for Baboons",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/8c/16/e38c16a4-12b1-670b-08c5-0e380c88101d/mzaf_15816688813227229087.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81470ce0dc7c2511fd42b94052bf878e107dcf2875bdd970802cf559a84a72c2"
+        },
+        "metadataSha256": "23ef711f3c075c4bc13010277f11b49ad334050389ffbdd0069ad0052ffd9ab6",
+        "anchorRecordingId": "apple_music:724389771",
+        "anchorArtistName": "Venetian Snares",
+        "anchorTrackName": "Chinaski"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Kakenrooken Stivlobits",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/95/2d/70952d1a-9f29-3b45-bd71-ddba5e9c6c8c/mzaf_2941432390857611321.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/7a/dd/cb7addcf-891b-b7df-1f00-1cca35179106/8273.jpg/600x600bb.jpg",
+        "release_date": "2001-04-30",
+        "duration_sec": "283.013",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chinaski/724389495?i=724389771&uo=4",
+        "source_url": "https://music.apple.com/us/album/kakenrooken-stivlobits/724389495?i=724390120&uo=4",
+        "recording_id": "apple_music:724390120",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "Kakenrooken Stivlobits",
+        "recordingUrl": "https://music.apple.com/us/album/kakenrooken-stivlobits/724389495?i=724390120&uo=4",
+        "recordingId": "apple_music:724390120",
+        "provider": "apple_music",
+        "appleTrackId": "724390120",
+        "releaseTitle": "Songs About My Cats",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/95/2d/70952d1a-9f29-3b45-bd71-ddba5e9c6c8c/mzaf_2941432390857611321.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chinaski/724389495?i=724389771&uo=4",
+        "evidenceLabel": "Songs About My Cats",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724389495",
+        "appleArtistId": "27156818",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/kakenrooken-stivlobits/724389495",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Venetian Snares"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:32.869Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/95/2d/70952d1a-9f29-3b45-bd71-ddba5e9c6c8c/mzaf_2941432390857611321.plus.aac.p.m4a",
+          "sha256": "0db7f72f685dba9010ad1450421285f144abbec8e8ebe8a856db673e79dd4997",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a114f47e94fcb523c98f65973ccaa7bbe37afebb3de0fcc71af07eee2d6821d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1822972253380644,
+          "checkedAt": "2026-12-18T03:19:32.869Z",
+          "recordingId": "apple_music:724390120",
+          "artist": "Venetian Snares",
+          "song": "Kakenrooken Stivlobits",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/95/2d/70952d1a-9f29-3b45-bd71-ddba5e9c6c8c/mzaf_2941432390857611321.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2c1bd8ba6c6206ee3b496e8d5a9083fee8ffff2482a2a462ae965406d7512eb3"
+        },
+        "metadataSha256": "23ef711f3c075c4bc13010277f11b49ad334050389ffbdd0069ad0052ffd9ab6",
+        "anchorRecordingId": "apple_music:724389771",
+        "anchorArtistName": "Venetian Snares",
+        "anchorTrackName": "Chinaski"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Brilliance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/28/de/4028de30-351f-6018-3b95-bfa14ea42067/mzaf_11097531755175128540.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/cd/c8/8dcdc87f-6ddb-2454-72ce-a118e2e381b4/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-09-15",
+        "duration_sec": "430.84",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "source_url": "https://music.apple.com/us/album/brilliance/909059218?i=909059239&uo=4",
+        "recording_id": "apple_music:909059239",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Brilliance",
+        "recordingUrl": "https://music.apple.com/us/album/brilliance/909059218?i=909059239&uo=4",
+        "recordingId": "apple_music:909059239",
+        "provider": "apple_music",
+        "appleTrackId": "909059239",
+        "releaseTitle": "If You're Into It I'm Out of It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/28/de/4028de30-351f-6018-3b95-bfa14ea42067/mzaf_11097531755175128540.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "evidenceLabel": "If You're Into It I'm Out of It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909059218",
+        "appleArtistId": "75000329",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brilliance/909059218",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christoph De Babalon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:54.207Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/28/de/4028de30-351f-6018-3b95-bfa14ea42067/mzaf_11097531755175128540.plus.aac.p.m4a",
+          "sha256": "e5dcb050bb67d50fa3af57f5dc02fd8bd1a9d66797f2a526dc4cc9f37c98f9a9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58d35f4aeeef770311d206cd95ef434a55fd2f90e7b7b05953cde79ea8468572",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186461071342363,
+          "checkedAt": "2026-12-18T03:19:54.207Z",
+          "recordingId": "apple_music:909059239",
+          "artist": "Christoph De Babalon",
+          "song": "Brilliance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/28/de/4028de30-351f-6018-3b95-bfa14ea42067/mzaf_11097531755175128540.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3431fd1af08eeb42c69815d7a200efcefb74492305b973a7a4ad266f3f83bda4"
+        },
+        "metadataSha256": "7b17483b1942d0cbdfd94bba056bcf9558519b53e687c0916d970789d6e2c93d",
+        "anchorRecordingId": "apple_music:909059235",
+        "anchorArtistName": "Christoph De Babalon",
+        "anchorTrackName": "Nostep"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Dead (Too)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/3e/da/313eda4f-9256-1f66-fe83-b8bea8da111e/mzaf_9849416387367534284.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/cd/c8/8dcdc87f-6ddb-2454-72ce-a118e2e381b4/cover.jpg/600x600bb.jpg",
+        "release_date": "1997-09-15",
+        "duration_sec": "370.6",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "source_url": "https://music.apple.com/us/album/dead-too/909059218?i=909059245&uo=4",
+        "recording_id": "apple_music:909059245",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Christoph De Babalon",
+        "song": "Dead (Too)",
+        "recordingUrl": "https://music.apple.com/us/album/dead-too/909059218?i=909059245&uo=4",
+        "recordingId": "apple_music:909059245",
+        "provider": "apple_music",
+        "appleTrackId": "909059245",
+        "releaseTitle": "If You're Into It I'm Out of It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/3e/da/313eda4f-9256-1f66-fe83-b8bea8da111e/mzaf_9849416387367534284.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nostep/909059218?i=909059235&uo=4",
+        "evidenceLabel": "If You're Into It I'm Out of It",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "909059218",
+        "appleArtistId": "75000329",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dead-too/909059218",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christoph De Babalon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:53.578Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/3e/da/313eda4f-9256-1f66-fe83-b8bea8da111e/mzaf_9849416387367534284.plus.aac.p.m4a",
+          "sha256": "c4536645a70b6d986902a60dababef668e257eab6c7d648ebb04ca0ca54d7965",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "58d35f4aeeef770311d206cd95ef434a55fd2f90e7b7b05953cde79ea8468572",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1545909356764588,
+          "checkedAt": "2026-12-18T03:19:53.578Z",
+          "recordingId": "apple_music:909059245",
+          "artist": "Christoph De Babalon",
+          "song": "Dead (Too)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/3e/da/313eda4f-9256-1f66-fe83-b8bea8da111e/mzaf_9849416387367534284.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff6321f1809cde3dff04b0d3d24409075f6b30b105b3f493b9ae1cd5b235708d"
+        },
+        "metadataSha256": "7b17483b1942d0cbdfd94bba056bcf9558519b53e687c0916d970789d6e2c93d",
+        "anchorRecordingId": "apple_music:909059235",
+        "anchorArtistName": "Christoph De Babalon",
+        "anchorTrackName": "Nostep"
       }
     }
   ],

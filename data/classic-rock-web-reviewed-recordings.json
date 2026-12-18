@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "classic_rock",
-  "checkedAt": "2026-12-07T17:01:30.088Z",
+  "checkedAt": "2026-12-18T03:16:51.195Z",
   "records": [
     {
       "row": {
@@ -609,6 +609,2250 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-07T17:01:30.088Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Boston",
+        "song": "Something About You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/55/99/73559982-b5a1-f88e-a389-ff5f0ac40248/mzaf_17217781017880981898.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/08/9a/e3089ac9-a820-5ee9-64be-39500ad8a5e2/886444824972.jpg/600x600bb.jpg",
+        "release_date": "1976-08-25",
+        "duration_sec": "228",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/something-about-you/913902091?i=913902465",
+        "recording_id": "apple_music:913902465",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Boston",
+        "song": "Something About You",
+        "recordingUrl": "https://music.apple.com/us/album/something-about-you/913902091?i=913902465",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:913902465",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/55/99/73559982-b5a1-f88e-a389-ff5f0ac40248/mzaf_17217781017880981898.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "913902465",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:36.965Z",
+        "appleArtistId": "60960",
+        "appleCollectionId": "913902091",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/something-about-you/913902465",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "7dfd8ecee4cb78979c5d996526243a423e9f97be1473b19d958eda2e482889ba",
+          "durationSec": 30.02068,
+          "method": "afconvert",
+          "pcmBytes": 5299744
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "226f6c616df3a4f93c696eedf2998d2c45e92964e3d7e13506882b78476723f1",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/08/9a/e3089ac9-a820-5ee9-64be-39500ad8a5e2/886444824972.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1990564836648976
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Jethro Tull",
+        "song": "Cross-Eyed Mary",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/cb/aa/57cbaa6e-935d-bb0e-8246-dc00a225bd22/mzaf_15041809849178829396.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/a0/6f/0aa06f12-dcc9-1096-77cd-783af1bc393f/dj.kzxxwyvz.jpg/600x600bb.jpg",
+        "release_date": "1971-03-19",
+        "duration_sec": "250",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/cross-eyed-mary/726371044?i=726371530",
+        "recording_id": "apple_music:726371530",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Jethro Tull",
+        "song": "Cross-Eyed Mary",
+        "recordingUrl": "https://music.apple.com/us/album/cross-eyed-mary/726371044?i=726371530",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:726371530",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/cb/aa/57cbaa6e-935d-bb0e-8246-dc00a225bd22/mzaf_15041809849178829396.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "726371530",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:38.210Z",
+        "appleArtistId": "44596725",
+        "appleCollectionId": "726371044",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 22,
+          "url": "https://music.apple.com/us/song/cross-eyed-mary/726371530",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "394d45228bce36f406cb04bdb5bf2b2c4a6521efaf9857186f117085006168ff",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "dca8831aa4caef4c796c611788e480d7f61a3586ec3836df8fa888fbed01191b",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/a0/6f/0aa06f12-dcc9-1096-77cd-783af1bc393f/dj.kzxxwyvz.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.179504400009888
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Queen",
+        "song": "Seven Seas Of Rhye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/0d/83/ee0d834c-8f05-e28a-95ae-3bb13ca65234/mzaf_1283949408531742628.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/1d/b0/ef1db09a-b7fd-4b62-27a1-a66fc6469705/602527642499.jpg/600x600bb.jpg",
+        "release_date": "1973-01-01",
+        "duration_sec": "167",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/seven-seas-of-rhye/6781078975?i=6781079342",
+        "recording_id": "apple_music:6781079342",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Queen",
+        "song": "Seven Seas Of Rhye",
+        "recordingUrl": "https://music.apple.com/us/album/seven-seas-of-rhye/6781078975?i=6781079342",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:6781079342",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/0d/83/ee0d834c-8f05-e28a-95ae-3bb13ca65234/mzaf_1283949408531742628.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6781079342",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:58.510Z",
+        "appleArtistId": "3296287",
+        "appleCollectionId": "6781078975",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 24,
+          "url": "https://music.apple.com/us/song/seven-seas-of-rhye/6781079342",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b406077594aabeff1fa00064e18f4b1a9a4fd073bf17458bc0dbbe5a20a74af3",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "29efcf7bfe98d06813763358364212a5a6094f0c12d48b875ba3dd6bd48b34f6",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/1d/b0/ef1db09a-b7fd-4b62-27a1-a66fc6469705/602527642499.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1606987230076267
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Steely Dan",
+        "song": "Don't Take Me Alive (2025 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/a9/3b/bda93bb8-56f2-4fe3-8907-6f72f94738e7/mzaf_18065463901271852542.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/82/f1/8982f1c5-a729-40da-146c-92bd8cb1e3f4/25UMGIM68675.rgb.jpg/600x600bb.jpg",
+        "release_date": "1976-05-31",
+        "duration_sec": "254",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/dont-take-me-alive-2025-remaster/1814734764?i=1814734767",
+        "recording_id": "apple_music:1814734767",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Steely Dan",
+        "song": "Don't Take Me Alive (2025 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/dont-take-me-alive-2025-remaster/1814734764?i=1814734767",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1814734767",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/a9/3b/bda93bb8-56f2-4fe3-8907-6f72f94738e7/mzaf_18065463901271852542.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1814734767",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:59.849Z",
+        "appleArtistId": "59606",
+        "appleCollectionId": "1814734764",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/dont-take-me-alive-2025-remaster/1814734767",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "a10a889115bd35e5f27edbf2a1c92294adad33e3f2b053017e2356c883f148d0",
+          "durationSec": 30.000635,
+          "method": "afconvert",
+          "pcmBytes": 5296208
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "20be97d5c6fa18700b471025fda47fa32127233e375d445264bdeaceb23a484d",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/82/f1/8982f1c5-a729-40da-146c-92bd8cb1e3f4/25UMGIM68675.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2271910709953304
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "John Lennon",
+        "song": "I Found Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b3/35/d2b335a7-747d-e670-d0cb-820284c24801/mzaf_927210810103902093.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/ba/ad/f1baadd5-df47-406e-f4be-603eff9d9e3c/13UABIM11969.rgb.jpg/600x600bb.jpg",
+        "release_date": "1970-12-11",
+        "duration_sec": "218",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/i-found-out/1440858209?i=1440858383",
+        "recording_id": "apple_music:1440858383",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "John Lennon",
+        "song": "I Found Out",
+        "recordingUrl": "https://music.apple.com/us/album/i-found-out/1440858209?i=1440858383",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440858383",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b3/35/d2b335a7-747d-e670-d0cb-820284c24801/mzaf_927210810103902093.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440858383",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:59.519Z",
+        "appleArtistId": "4416594",
+        "appleCollectionId": "1440858209",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/i-found-out/1440858383",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ba7c0997b069a3f79fafbbcb1539e9cfa10d022a7c442eea4c83181f9e57c44e",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "56190081d48dd79f695ddfa25c68c698cbdd9e3b0a07a2e8855128315694e557",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/ba/ad/f1baadd5-df47-406e-f4be-603eff9d9e3c/13UABIM11969.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.15510450067339
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Mott the Hoople",
+        "song": "All the Way from Memphis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/9d/41/dd9d415c-c94e-87cf-ab29-c0f96ed15005/mzaf_7139287437531917913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a4/79/73/mzi.ixfhoojt.jpg/600x600bb.jpg",
+        "release_date": "1974-01-01",
+        "duration_sec": "298",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/all-the-way-from-memphis/202211015?i=202211797",
+        "recording_id": "apple_music:202211797",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Mott the Hoople",
+        "song": "All the Way from Memphis",
+        "recordingUrl": "https://music.apple.com/us/album/all-the-way-from-memphis/202211015?i=202211797",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:202211797",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/9d/41/dd9d415c-c94e-87cf-ab29-c0f96ed15005/mzaf_7139287437531917913.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "202211797",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:57.931Z",
+        "appleArtistId": "496660",
+        "appleCollectionId": "202211015",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/all-the-way-from-memphis/202211797",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "cb4879db500458794d818260c5dded65fe750c65f62c63b90326090830820768",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b4666e45a2ad23b6debf40354e4e3a0f0b67a39fd42ce6e63dc6d57c99bd4002",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a4/79/73/mzi.ixfhoojt.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.233734985999661
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Bruce Springsteen",
+        "song": "Jackson Cage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/81/84/8e81848d-e7af-21a9-fede-1f4246f0c803/mzaf_7496827161958378809.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/29/8f/ac298fbd-fa23-e8de-09d7-dec9c977f912/074643685429.jpg/600x600bb.jpg",
+        "release_date": "1980-10-17",
+        "duration_sec": "184",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/jackson-cage/186064796?i=186065007",
+        "recording_id": "apple_music:186065007",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Bruce Springsteen",
+        "song": "Jackson Cage",
+        "recordingUrl": "https://music.apple.com/us/album/jackson-cage/186064796?i=186065007",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:186065007",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/81/84/8e81848d-e7af-21a9-fede-1f4246f0c803/mzaf_7496827161958378809.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "186065007",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:58.836Z",
+        "appleArtistId": "178834",
+        "appleCollectionId": "186064796",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 32,
+          "url": "https://music.apple.com/us/song/jackson-cage/186065007",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "95a1fcf9f857dff462ca50879377e81b39d26ac1f5b7e85c069d189775056722",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "1a94537a2ac4606f073e2a2a60002ac9b3da9f6a458dc109e961820aa7638e07",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/29/8f/ac298fbd-fa23-e8de-09d7-dec9c977f912/074643685429.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2352596716744006
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Steve Miller Band",
+        "song": "Living In the U.S.A.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/7c/93/d77c9302-c462-73e7-9229-84aae4aa7f6a/mzaf_19132618475148279.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/b4/66/b6b466a3-6b0f-c101-de57-53ed32db0b7a/13UMGIM24743.rgb.jpg/600x600bb.jpg",
+        "release_date": "1968-10-01",
+        "duration_sec": "244",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/living-in-the-u-s-a/1443112905?i=1443113355",
+        "recording_id": "apple_music:1443113355",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Steve Miller Band",
+        "song": "Living In the U.S.A.",
+        "recordingUrl": "https://music.apple.com/us/album/living-in-the-u-s-a/1443112905?i=1443113355",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1443113355",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/7c/93/d77c9302-c462-73e7-9229-84aae4aa7f6a/mzaf_19132618475148279.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443113355",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:59.123Z",
+        "appleArtistId": "488933",
+        "appleCollectionId": "1443112905",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/living-in-the-u-s-a/1443113355",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "3c9b7e07b24b78a66c4cf51c0ce7b0b1cd57e61e1b8d5e52098e8c84eac26428",
+          "durationSec": 30.003628,
+          "method": "afconvert",
+          "pcmBytes": 5296736
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "ea7bbc35a5ef71f5f7fdadcc2ff210e15f81812ada491aa0373f462334788f45",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/b4/66/b6b466a3-6b0f-c101-de57-53ed32db0b7a/13UMGIM24743.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1700890966641535
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "The Cars",
+        "song": "I'm Not the One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/3b/a5/8f3ba56f-547e-978d-e613-7e2c9499a81d/mzaf_14742991044948549856.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/36/c1/7b36c1c8-f473-7e1e-ec3d-28f01032e031/603497879052.jpg/600x600bb.jpg",
+        "release_date": "1981-11-06",
+        "duration_sec": "250",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/im-not-the-one/1088529905?i=1088529926",
+        "recording_id": "apple_music:1088529926",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "The Cars",
+        "song": "I'm Not the One",
+        "recordingUrl": "https://music.apple.com/us/album/im-not-the-one/1088529905?i=1088529926",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1088529926",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/3b/a5/8f3ba56f-547e-978d-e613-7e2c9499a81d/mzaf_14742991044948549856.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1088529926",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:59.522Z",
+        "appleArtistId": "5132457",
+        "appleCollectionId": "1088529905",
+        "metadataSha256": "c48093f401aa4ebfb49acaedb5ba9f5fff426ee2f5086fe4fc24771576d3b55d",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/im-not-the-one/1088529926",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "4ce8fc75049c312d0f45f82f2c9187b5b90292da2c80c167ca45b9c9023cbccb",
+          "durationSec": 30.010794,
+          "method": "afconvert",
+          "pcmBytes": 5298000
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "80b3d32870b39d87531d4e49a34e6a9f539526dc51be95e5b9813898c61b0024",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/36/c1/7b36c1c8-f473-7e1e-ec3d-28f01032e031/603497879052.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.158490220321481
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Journey",
+        "song": "Stone In Love (2022 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/76/c1/8b76c1b9-bd74-4a6d-09f5-564b6da88493/mzaf_12791098136042603191.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/47/d6/fe/47d6fe2f-b14c-d8a7-597c-8a40e094364e/886449932795.jpg/600x600bb.jpg",
+        "release_date": "1981-07-17",
+        "duration_sec": "265",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/stone-in-love-2022-remaster/1640102583?i=1640102588",
+        "recording_id": "apple_music:1640102588",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Journey",
+        "song": "Stone In Love (2022 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/stone-in-love-2022-remaster/1640102583?i=1640102588",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1640102588",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/76/c1/8b76c1b9-bd74-4a6d-09f5-564b6da88493/mzaf_12791098136042603191.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1640102588",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:15:58.834Z",
+        "appleArtistId": "486597",
+        "appleCollectionId": "1640102583",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 43,
+          "url": "https://music.apple.com/us/song/stone-in-love-2022-remaster/1640102588",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "9e0a90d89ae7dc7a2e7e700249d6f09e0a098cbc2561aebfe39a8f5297325ad9",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "5f7a048ad39890eb8eca9441eda18d5f349fc40fd4b9239ee6952ac41ff37640",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/47/d6/fe/47d6fe2f-b14c-d8a7-597c-8a40e094364e/886449932795.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1258464770043726
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Styx",
+        "song": "Miss America",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/f5/37/d6f53714-0947-bbfa-c1f8-a2b3ffed5afb/mzaf_1304807902116521917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/32/78/8c327836-f69c-a8aa-79f1-2fa65f1fa9ab/06UMGIM01288.rgb.jpg/600x600bb.jpg",
+        "release_date": "1977-07-07",
+        "duration_sec": "302",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/miss-america/1440713335?i=1440713348",
+        "recording_id": "apple_music:1440713348",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Styx",
+        "song": "Miss America",
+        "recordingUrl": "https://music.apple.com/us/album/miss-america/1440713335?i=1440713348",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440713348",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/f5/37/d6f53714-0947-bbfa-c1f8-a2b3ffed5afb/mzaf_1304807902116521917.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440713348",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:19.495Z",
+        "appleArtistId": "132659",
+        "appleCollectionId": "1440713335",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/miss-america/1440713348",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "c0ed57c5751a943ed31aa9607aaf47fe72d70130e545958f2149e6d461653636",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "26e81e639e7a846dadeb114aceb9c5e68e9e98492dd8860c47e0e418942cfab6",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/32/78/8c327836-f69c-a8aa-79f1-2fa65f1fa9ab/06UMGIM01288.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2082258693347208
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "The J. Geils Band",
+        "song": "Sanctuary",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/97/24/a9972413-584a-c72e-bb29-7788b5197af7/mzaf_11371614713840368745.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6d/83/95/6d8395f0-80b2-2201-53ca-202237601d6d/13ULAIM56510.rgb.jpg/600x600bb.jpg",
+        "release_date": "2006-04-04",
+        "duration_sec": "229",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/sanctuary/715734940?i=715735269",
+        "recording_id": "apple_music:715735269",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "The J. Geils Band",
+        "song": "Sanctuary",
+        "recordingUrl": "https://music.apple.com/us/album/sanctuary/715734940?i=715735269",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:715735269",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/97/24/a9972413-584a-c72e-bb29-7788b5197af7/mzaf_11371614713840368745.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "715735269",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:19.509Z",
+        "appleArtistId": "149940",
+        "appleCollectionId": "715734940",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/sanctuary/715735269",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "a73dcf6c495dc6f0daa60473a4c397f5c743a26c2c8ad17b7bfb94ea2c4ae521",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e56f99420e78fc6aeffbbf1ea6975f579a80a1e54336e2b651b90e3f8934c4f5",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6d/83/95/6d8395f0-80b2-2201-53ca-202237601d6d/13ULAIM56510.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.132361256990994
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Lynyrd Skynyrd",
+        "song": "Saturday Night Special",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/c0/38/dfc03880-d470-e5a8-9e49-4a31879d9701/mzaf_12061903049511056672.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/91/5e/dc915e0c-447b-a0e5-b051-426a3303a8f2/14UMGIM00871.rgb.jpg/600x600bb.jpg",
+        "release_date": "1975-03-24",
+        "duration_sec": "310",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/saturday-night-special/1440843794?i=1440843795",
+        "recording_id": "apple_music:1440843795",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Lynyrd Skynyrd",
+        "song": "Saturday Night Special",
+        "recordingUrl": "https://music.apple.com/us/album/saturday-night-special/1440843794?i=1440843795",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440843795",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/c0/38/dfc03880-d470-e5a8-9e49-4a31879d9701/mzaf_12061903049511056672.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440843795",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:19.502Z",
+        "appleArtistId": "97262",
+        "appleCollectionId": "1440843794",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 48,
+          "url": "https://music.apple.com/us/song/saturday-night-special/1440843795",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "1d171af89f01dd2c23ccde95aa1c3206bf9d2ae6d756ca442827b72911e18dfb",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "ab11a0053d9e58492e6ddc14578b0bb4215596c3ca2161f5dc0bd28f696230f5",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/91/5e/dc915e0c-447b-a0e5-b051-426a3303a8f2/14UMGIM00871.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2051695526539286
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "REO Speedwagon",
+        "song": "Ridin' the Storm Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/30/a0/6630a0f8-a422-80c4-9494-9937fc74b3b1/mzaf_16978715255974499798.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/18/74/51/1874517b-e4ff-f05a-5bd7-10fc4b90aac6/dj.dmocenro.jpg/600x600bb.jpg",
+        "release_date": "1973-11-09",
+        "duration_sec": "252",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/ridin-the-storm-out/201870285?i=201870289",
+        "recording_id": "apple_music:201870289",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "REO Speedwagon",
+        "song": "Ridin' the Storm Out",
+        "recordingUrl": "https://music.apple.com/us/album/ridin-the-storm-out/201870285?i=201870289",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:201870289",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/30/a0/6630a0f8-a422-80c4-9494-9937fc74b3b1/mzaf_16978715255974499798.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "201870289",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:19.197Z",
+        "appleArtistId": "575609",
+        "appleCollectionId": "201870285",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/ridin-the-storm-out/201870289",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "02089e074872686fba2edc3cd9cb36d18e337e7816f6050e06fdf52ba56d898e",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b78af59819ca4d5311d992b654ccbb620f77de0ca7730e20fdcf49791e6dbe18",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/18/74/51/1874517b-e4ff-f05a-5bd7-10fc4b90aac6/dj.dmocenro.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1333134466689727
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Sweet",
+        "song": "Action",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/85/ab/1885ab9d-5b89-f80b-a7e9-a2e64506be2f/mzaf_1419848203841288983.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/48/f5/2e48f5b8-34b5-b0b8-999f-c7b821f8f44f/00077778032458.rgb.jpg/600x600bb.jpg",
+        "release_date": "1975-01-01",
+        "duration_sec": "200",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/action/724700541?i=724701111",
+        "recording_id": "apple_music:724701111",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Sweet",
+        "song": "Action",
+        "recordingUrl": "https://music.apple.com/us/album/action/724700541?i=724701111",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:724701111",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/85/ab/1885ab9d-5b89-f80b-a7e9-a2e64506be2f/mzaf_1419848203841288983.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "724701111",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:19.618Z",
+        "appleArtistId": "492548",
+        "appleCollectionId": "724700541",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 50,
+          "url": "https://music.apple.com/us/song/action/724701111",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "781968802cc4530066237f467497c566cee32bcf172bef27a9da81915cace069",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "24d83fa091416a3fd5c1c90cf856299c31f90d4e2f0fe30fd029547060a8df30",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/48/f5/2e48f5b8-34b5-b0b8-999f-c7b821f8f44f/00077778032458.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.124691953010211
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "The Beach Boys",
+        "song": "Surf's Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/64/86/e6648645-7761-703f-8dc8-5e8602eaee23/mzaf_10609310375909498749.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/be/cb/72becb72-01c0-fc68-a42a-4d203feca5b6/13UABIM03516.rgb.jpg/600x600bb.jpg",
+        "release_date": "1971-08-31",
+        "duration_sec": "256",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/surfs-up/1440873813?i=1440874288",
+        "recording_id": "apple_music:1440874288",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "The Beach Boys",
+        "song": "Surf's Up",
+        "recordingUrl": "https://music.apple.com/us/album/surfs-up/1440873813?i=1440874288",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440874288",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/64/86/e6648645-7761-703f-8dc8-5e8602eaee23/mzaf_10609310375909498749.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440874288",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:21.272Z",
+        "appleArtistId": "562555",
+        "appleCollectionId": "1440873813",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 56,
+          "url": "https://music.apple.com/us/song/surfs-up/1440874288",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "074c11b5e9f0b20cd6a60f4d6e4dc0b354860fd830fe1c3c29fbfde0eb68c83d",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d337d7a39445900983cf4ae41b5d1a01bc5b0ff8073a32322b4b2e7fff51e052",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/be/cb/72becb72-01c0-fc68-a42a-4d203feca5b6/13UABIM03516.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1425506820066507
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Eric Clapton",
+        "song": "Rita Mae",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/2e/81/7d2e8175-1dde-f1ac-6c99-6f3e8a743903/mzaf_6137178624203999377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/3f/cf/c93fcf68-539f-21c8-0536-5592bfc0dfd8/00602537803279.rgb.jpg/600x600bb.jpg",
+        "release_date": "1981-02-17",
+        "duration_sec": "305",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/rita-mae/1442858664?i=1442859107",
+        "recording_id": "apple_music:1442859107",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Eric Clapton",
+        "song": "Rita Mae",
+        "recordingUrl": "https://music.apple.com/us/album/rita-mae/1442858664?i=1442859107",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1442859107",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/2e/81/7d2e8175-1dde-f1ac-6c99-6f3e8a743903/mzaf_6137178624203999377.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1442859107",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:21.430Z",
+        "appleArtistId": "123853",
+        "appleCollectionId": "1442858664",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 57,
+          "url": "https://music.apple.com/us/song/rita-mae/1442859107",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "81b6f35190906029c4c8ced4380d62b68152f9fa0ee78e82ff408780bd614786",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e23722f3bc436b450ee7842fc9c7049c018f9071a1c1d00ab47402243e737ea0",
+          "width": 600,
+          "height": 595,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/3f/cf/c93fcf68-539f-21c8-0536-5592bfc0dfd8/00602537803279.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1723830583355905
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Jeff Beck",
+        "song": "Going Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/83/fe/7283fe6f-c94f-4167-e50b-191a7ed105ae/mzaf_7456643026036223482.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/59/ef/2b59ef9f-1941-4d8c-aba4-efcf9721f123/dj.cmqhpafz.jpg/600x600bb.jpg",
+        "release_date": "1972-05-01",
+        "duration_sec": "413",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/going-down/157466685?i=157466785",
+        "recording_id": "apple_music:157466785",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Jeff Beck",
+        "song": "Going Down",
+        "recordingUrl": "https://music.apple.com/us/album/going-down/157466685?i=157466785",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:157466785",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/83/fe/7283fe6f-c94f-4167-e50b-191a7ed105ae/mzaf_7456643026036223482.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "157466785",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:19.684Z",
+        "appleArtistId": "476310",
+        "appleCollectionId": "157466685",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 58,
+          "url": "https://music.apple.com/us/song/going-down/157466785",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "def629295e4e55208a235650142f12b9a9e661dd5ce1b9bcd3bbe97a8598a867",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "a0602d51778ff7cfbef359d9c011dfe267ecb56167883d470c499eee5206441f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/59/ef/2b59ef9f-1941-4d8c-aba4-efcf9721f123/dj.cmqhpafz.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.128427919000692
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Peter Frampton",
+        "song": "Lines On My Face",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/08/08/b308085c-484f-252b-08cd-eff29793a9c5/mzaf_12325835654243976631.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/4f/5d/164f5de8-1059-1eea-74d6-5fbc7de2e2a3/06UMGIM06425.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "288",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/lines-on-my-face/1440932212?i=1440932226",
+        "recording_id": "apple_music:1440932226",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Peter Frampton",
+        "song": "Lines On My Face",
+        "recordingUrl": "https://music.apple.com/us/album/lines-on-my-face/1440932212?i=1440932226",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440932226",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/08/08/b308085c-484f-252b-08cd-eff29793a9c5/mzaf_12325835654243976631.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440932226",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:38.770Z",
+        "appleArtistId": "106848",
+        "appleCollectionId": "1440932212",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 63,
+          "url": "https://music.apple.com/us/song/lines-on-my-face/1440932226",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "034315e39b564d8affcbcf4feec00268614d9e574491553bb195407aa0eb0bb0",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "a9c18f954a1499264d04e6fbf36f6e4d0967a27b9f047366c205c31663665368",
+          "width": 600,
+          "height": 595,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/4f/5d/164f5de8-1059-1eea-74d6-5fbc7de2e2a3/06UMGIM06425.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1285372789983
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Faces",
+        "song": "Borstal Boys",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/b7/d0/ebb7d087-2b75-bf0b-5dc6-33cf1e5ad084/mzaf_16092916287275471926.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/40/f9/c040f938-aa57-33c0-99e0-45be2ab9f350/603497886272.jpg/600x600bb.jpg",
+        "release_date": "1973-01-01",
+        "duration_sec": "175",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/borstal-boys/1031010809?i=1031010814",
+        "recording_id": "apple_music:1031010814",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Faces",
+        "song": "Borstal Boys",
+        "recordingUrl": "https://music.apple.com/us/album/borstal-boys/1031010809?i=1031010814",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1031010814",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/b7/d0/ebb7d087-2b75-bf0b-5dc6-33cf1e5ad084/mzaf_16092916287275471926.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1031010814",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:38.252Z",
+        "appleArtistId": "187955",
+        "appleCollectionId": "1031010809",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 67,
+          "url": "https://music.apple.com/us/song/borstal-boys/1031010814",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "79dfb8c478088251ae7a6f3b270f1432b5a034071e8ae739cb7520989e3aa5cd",
+          "durationSec": 30.014422,
+          "method": "afconvert",
+          "pcmBytes": 5298640
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "538d67dc74764e070f70c70728e40c7622c465edb1a968accfc3347254ae4d4a",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/40/f9/c040f938-aa57-33c0-99e0-45be2ab9f350/603497886272.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2133005893438717
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "The Moody Blues",
+        "song": "The Story In Your Eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/a4/d8/e8a4d830-d5da-97ad-1eae-4e084cb8a758/mzaf_6598281297281944763.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0c/09/94/0c0994e6-e990-d798-fe5a-02242ab29f2b/00600753066270.rgb.jpg/600x600bb.jpg",
+        "release_date": "1971-07-23",
+        "duration_sec": "177",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/the-story-in-your-eyes/1440765484?i=1440765646",
+        "recording_id": "apple_music:1440765646",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "The Moody Blues",
+        "song": "The Story In Your Eyes",
+        "recordingUrl": "https://music.apple.com/us/album/the-story-in-your-eyes/1440765484?i=1440765646",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440765646",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/a4/d8/e8a4d830-d5da-97ad-1eae-4e084cb8a758/mzaf_6598281297281944763.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440765646",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:39.001Z",
+        "appleArtistId": "133520",
+        "appleCollectionId": "1440765484",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 69,
+          "url": "https://music.apple.com/us/song/the-story-in-your-eyes/1440765646",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d87de9bbeaecdc51be5d6ec3b457c64a17bd20038ab5d9a8afe0bb082ca91af1",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "72ea41f375e15354c2f92614eee099700c8f4f2fa32a675c71658eab19ab7bf9",
+          "width": 600,
+          "height": 595,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0c/09/94/0c0994e6-e990-d798-fe5a-02242ab29f2b/00600753066270.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.183424506667239
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "The Pretenders",
+        "song": "The Adultress",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/69/92/086992a9-46cd-12d7-22ee-2ee801090fd1/mzaf_10117385197556002846.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/05/f6/mzi.soguthne.jpg/600x600bb.jpg",
+        "release_date": "1981-08-15",
+        "duration_sec": "239",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/the-adultress/118128528?i=118127977",
+        "recording_id": "apple_music:118127977",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "The Pretenders",
+        "song": "The Adultress",
+        "recordingUrl": "https://music.apple.com/us/album/the-adultress/118128528?i=118127977",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:118127977",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/69/92/086992a9-46cd-12d7-22ee-2ee801090fd1/mzaf_10117385197556002846.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "118127977",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:38.954Z",
+        "appleArtistId": "2663644",
+        "appleCollectionId": "118128528",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 70,
+          "url": "https://music.apple.com/us/song/the-adultress/118127977",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "11211f487d0684f908aa773fd09ed4a9b14a1f29642048b2a45f5f65a1f61778",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "6b4829ddd5c21a0a46a00563d1fa3ed57a83a91be21dab3b48d93dfa28a685b0",
+          "width": 600,
+          "height": 597,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/05/f6/mzi.soguthne.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1589283443272014
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Santana",
+        "song": "Open Invitation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/5b/68/ca5b687e-634d-7702-b502-14c53792512a/mzaf_11362330187989863791.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/16/82/b9/mzi.lhyplzcl.jpg/600x600bb.jpg",
+        "release_date": "1978-10-01",
+        "duration_sec": "286",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/open-invitation/186180450?i=186181958",
+        "recording_id": "apple_music:186181958",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Santana",
+        "song": "Open Invitation",
+        "recordingUrl": "https://music.apple.com/us/album/open-invitation/186180450?i=186181958",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:186181958",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/5b/68/ca5b687e-634d-7702-b502-14c53792512a/mzaf_11362330187989863791.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "186181958",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:38.851Z",
+        "appleArtistId": "217174",
+        "appleCollectionId": "186180450",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 71,
+          "url": "https://music.apple.com/us/song/open-invitation/186181958",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "91a3a166f905779d80f33e85847cc01a54475e0ded9cfc14ee777f429ebf5ce0",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "94ebeb4ab5c7d1b876c58eae5ce7a8b3d9f0a607572725d947011a036190ef1b",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/16/82/b9/mzi.lhyplzcl.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.207870254004025
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Supertramp",
+        "song": "Even In The Quietest Moments",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/49/56/6e49568b-b3fe-7511-a08d-2ce9d92daba0/mzaf_16205363738488579131.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/c5/0e/09c50ebf-2f8a-055b-3f57-ecce12f8f1c9/26UMGIM11002.rgb.jpg/600x600bb.jpg",
+        "release_date": "1977-04-03",
+        "duration_sec": "389",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/even-in-the-quietest-moments/1880517381?i=1880517670",
+        "recording_id": "apple_music:1880517670",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Supertramp",
+        "song": "Even In The Quietest Moments",
+        "recordingUrl": "https://music.apple.com/us/album/even-in-the-quietest-moments/1880517381?i=1880517670",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1880517670",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/49/56/6e49568b-b3fe-7511-a08d-2ce9d92daba0/mzaf_16205363738488579131.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1880517670",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:38.083Z",
+        "appleArtistId": "43246",
+        "appleCollectionId": "1880517381",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 73,
+          "url": "https://music.apple.com/us/song/even-in-the-quietest-moments/1880517670",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "dbc98143cf159c57a517133bbaccbb05b01566c33699885c2cbaecd295dbb829",
+          "durationSec": 30.01161,
+          "method": "afconvert",
+          "pcmBytes": 5298144
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "980f662fc6f2f0b88db4e0c73667efd3ed06ffb7ddb752d237d6f4ce64f289c9",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/c5/0e/09c50ebf-2f8a-055b-3f57-ecce12f8f1c9/26UMGIM11002.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.13883240200632
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "U2",
+        "song": "Seconds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/75/91/82759109-8fb7-6ed0-d3c0-187064535f44/mzaf_9476348760538211768.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/0a/0d/6b0a0d5b-2831-06e9-3471-3befad197c1d/17UMGIM87714.rgb.jpg/600x600bb.jpg",
+        "release_date": "1983-02-28",
+        "duration_sec": "191",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/seconds/1440894470?i=1440894539",
+        "recording_id": "apple_music:1440894539",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "U2",
+        "song": "Seconds",
+        "recordingUrl": "https://music.apple.com/us/album/seconds/1440894470?i=1440894539",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440894539",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/75/91/82759109-8fb7-6ed0-d3c0-187064535f44/mzaf_9476348760538211768.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440894539",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:38.906Z",
+        "appleArtistId": "78500",
+        "appleCollectionId": "1440894470",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 74,
+          "url": "https://music.apple.com/us/song/seconds/1440894539",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "27fab4c6239cfd64fe1f4d9ece97321c2e19db6120bd2fc7fae37816498a5c3a",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "981c70645c5dda2912e282015e513b3a30d2c2363ca77764721a343629236fb7",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/0a/0d/6b0a0d5b-2831-06e9-3471-3befad197c1d/17UMGIM87714.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1905155710053412
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "America",
+        "song": "Sandman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/4f/4f/ac4f4fe9-20aa-b04e-9288-e099b9bc736e/mzaf_419634654266137189.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/c6/c4/20c6c488-4791-6c15-323f-e7ea79a01f31/mzi.dbcrqaoq.jpg/600x600bb.jpg",
+        "release_date": "1971-12-29",
+        "duration_sec": "309",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/sandman/301027593?i=301027740",
+        "recording_id": "apple_music:301027740",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "America",
+        "song": "Sandman",
+        "recordingUrl": "https://music.apple.com/us/album/sandman/301027593?i=301027740",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:301027740",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/4f/4f/ac4f4fe9-20aa-b04e-9288-e099b9bc736e/mzaf_419634654266137189.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "301027740",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:39.012Z",
+        "appleArtistId": "572791",
+        "appleCollectionId": "301027593",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 75,
+          "url": "https://music.apple.com/us/song/sandman/301027740",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5deaf1895de24edf3f8e0d2733de37c95fe44d7d37b4b4b498468ce653ff3ea4",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "256ac413ecdde9a1f17920fe2def29e3feb66c1d1763139d3f02e3e92b328950",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/c6/c4/20c6c488-4791-6c15-323f-e7ea79a01f31/mzi.dbcrqaoq.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.198920098002845
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "The Doobie Brothers",
+        "song": "Eyes of Silver (2016 Remastered)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5e/29/ab5e299f-ec3d-272a-6f62-cd2c2c12da5e/mzaf_14767233755136983164.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/86/29/ba/8629baa1-3f3c-c129-2d64-dcbf40edf690/603497878123.jpg/600x600bb.jpg",
+        "release_date": "1974-02-01",
+        "duration_sec": "180",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/eyes-of-silver-2016-remastered/1111352184?i=1111352314",
+        "recording_id": "apple_music:1111352314",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "The Doobie Brothers",
+        "song": "Eyes of Silver (2016 Remastered)",
+        "recordingUrl": "https://music.apple.com/us/album/eyes-of-silver-2016-remastered/1111352184?i=1111352314",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1111352314",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5e/29/ab5e299f-ec3d-272a-6f62-cd2c2c12da5e/mzaf_14767233755136983164.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1111352314",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:50.796Z",
+        "appleArtistId": "117992093",
+        "appleCollectionId": "1111352184",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 76,
+          "url": "https://music.apple.com/us/song/eyes-of-silver-2016-remastered/1111352314",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d7dec67850e2311d3ac1a95d10f50fd941b286e00fad30f8ae799f26df686faa",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e7b7a88fe6e8fdc5eebc3900689f619113d5172acf1cced98383e8632f2420a9",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/86/29/ba/8629baa1-3f3c-c129-2d64-dcbf40edf690/603497878123.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1709587193308733
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Spirit",
+        "song": "Nature's Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/ff/78/8eff7844-d0e3-b68a-b5af-320d0458e892/mzaf_18348306882555095653.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/52/9b/53/mzi.iatdaywh.jpg/600x600bb.jpg",
+        "release_date": "1968-01-01",
+        "duration_sec": "160",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/natures-way/157415148?i=157415273",
+        "recording_id": "apple_music:157415273",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Spirit",
+        "song": "Nature's Way",
+        "recordingUrl": "https://music.apple.com/us/album/natures-way/157415148?i=157415273",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:157415273",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/ff/78/8eff7844-d0e3-b68a-b5af-320d0458e892/mzaf_18348306882555095653.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "157415273",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:51.026Z",
+        "appleArtistId": "489737",
+        "appleCollectionId": "157415148",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 78,
+          "url": "https://music.apple.com/us/song/natures-way/157415273",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "87dd429d76374da1a3a1cd6df3a5fbdcf231255cdf03b781dfdc1b75a55b6ef2",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "2f8560733f329f99ad28b5398c09b59d2705007ada3e599272b1908fa57bf355",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/52/9b/53/mzi.iatdaywh.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.139046708001029
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Bryan Adams",
+        "song": "Lonely Nights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/ab/61/08ab611c-7b89-6639-15ff-40cbf450ef7a/mzaf_12432178346107246488.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/36/e8/1036e87f-9f68-5226-db56-7f1346a9fcdd/00075021315426.rgb.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "226",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/lonely-nights/1443421212?i=1443421308",
+        "recording_id": "apple_music:1443421308",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Bryan Adams",
+        "song": "Lonely Nights",
+        "recordingUrl": "https://music.apple.com/us/album/lonely-nights/1443421212?i=1443421308",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1443421308",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/ab/61/08ab611c-7b89-6639-15ff-40cbf450ef7a/mzaf_12432178346107246488.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443421308",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:51.195Z",
+        "appleArtistId": "85932",
+        "appleCollectionId": "1443421212",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 79,
+          "url": "https://music.apple.com/us/song/lonely-nights/1443421308",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "730590f02515839659adc0270984d35baeba1a795a4e2700cbba73ddfceec0b0",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e4900f5e7bf9b401854beabb432bbbd5255cd1c0fe19e1bb67ac83ac20153fe1",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/36/e8/1036e87f-9f68-5226-db56-7f1346a9fcdd/00075021315426.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.155559240328019
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Genesis",
+        "song": "Turn It On Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/4c/6c/074c6c66-1e14-0834-4aab-c216e55a7780/mzaf_6843311391306203368.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/2f/5e/61/mzi.fornxdla.jpg/600x600bb.jpg",
+        "release_date": "1980-03-08",
+        "duration_sec": "231",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/turn-it-on-again/263064577?i=263064585",
+        "recording_id": "apple_music:263064585",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Genesis",
+        "song": "Turn It On Again",
+        "recordingUrl": "https://music.apple.com/us/album/turn-it-on-again/263064577?i=263064585",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:263064585",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/4c/6c/074c6c66-1e14-0834-4aab-c216e55a7780/mzaf_6843311391306203368.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "263064585",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:51.145Z",
+        "appleArtistId": "95966",
+        "appleCollectionId": "263064577",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 81,
+          "url": "https://music.apple.com/us/song/turn-it-on-again/263064585",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "2427fcc095ddf49c00ffbc9c35722dacc6b2c60c20d19389f24458794d136f9d",
+          "durationSec": 30.006803,
+          "method": "afconvert",
+          "pcmBytes": 5297296
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "83d85b2cfd2a16bdfb36072d1cb1178f8fa594a9605fd10ca9a48a9b494a3ae3",
+          "width": 600,
+          "height": 596,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/2f/5e/61/mzi.fornxdla.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.170941064004353
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Mountain",
+        "song": "The Great Train Robbery",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/8a/ab/078aab12-2d2e-9960-9296-0c8121785108/mzaf_7493445764442413306.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/7d/f5/mzi.owekydpw.jpg/600x600bb.jpg",
+        "release_date": "1970-01-01",
+        "duration_sec": "345",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/the-great-train-robbery/197898514?i=197898714",
+        "recording_id": "apple_music:197898714",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Mountain",
+        "song": "The Great Train Robbery",
+        "recordingUrl": "https://music.apple.com/us/album/the-great-train-robbery/197898514?i=197898714",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:197898714",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/8a/ab/078aab12-2d2e-9960-9296-0c8121785108/mzaf_7493445764442413306.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "197898714",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:51.138Z",
+        "appleArtistId": "501204",
+        "appleCollectionId": "197898514",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 82,
+          "url": "https://music.apple.com/us/song/the-great-train-robbery/197898714",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "cc29a44406a98c85eb0c33dcc5e436bed6974a8239da5580d01a85b9b9193e4b",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "6400bf21992bda7e25b5afd443c07a1281499ba6102b72bbe4debb2bdf259ce2",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/7d/f5/mzi.owekydpw.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1555629503273286
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "T. Rex",
+        "song": "Metal Guru",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/e0/db/e0e0db05-232a-c5be-c1f3-d4287b73d392/mzaf_16453600393394044252.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/24/ad/4024ad8e-67cc-8c7a-9d47-85c10fdc828a/00884977763348.rgb.jpg/600x600bb.jpg",
+        "release_date": "1972-05-05",
+        "duration_sec": "150",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/metal-guru/1440945199?i=1440945201",
+        "recording_id": "apple_music:1440945201",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "T. Rex",
+        "song": "Metal Guru",
+        "recordingUrl": "https://music.apple.com/us/album/metal-guru/1440945199?i=1440945201",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1440945201",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/e0/db/e0e0db05-232a-c5be-c1f3-d4287b73d392/mzaf_16453600393394044252.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440945201",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:51.105Z",
+        "appleArtistId": "5132974",
+        "appleCollectionId": "1440945199",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 83,
+          "url": "https://music.apple.com/us/song/metal-guru/1440945201",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "e5a01109fbe33608e2a04065440cabd5d588573a841fe4b1611afe449fa283b4",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4f74c9f5c479133f760ec7b8d7b7e69cfe3e330f09af706ba0688d60674b6580",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/24/ad/4024ad8e-67cc-8c7a-9d47-85c10fdc828a/00884977763348.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1239714100098235
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "classic_rock",
+        "artist": "Chicago",
+        "song": "Questions 67 and 68",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/cc/4b/edcc4b56-2b91-e149-dd85-c1775d8fe1fb/mzaf_12792329561970791397.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bc/2b/ab/bc2bab24-f7d9-8f96-7cc8-3dcc1fe24029/603497878321.jpg/600x600bb.jpg",
+        "release_date": "1969-04-28",
+        "duration_sec": "302",
+        "artist_genre": "classic_rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "source_url": "https://music.apple.com/us/album/questions-67-and-68/1109409662?i=1109410005",
+        "recording_id": "apple_music:1109410005",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "classic_rock",
+        "artist": "Chicago",
+        "song": "Questions 67 and 68",
+        "recordingUrl": "https://music.apple.com/us/album/questions-67-and-68/1109409662?i=1109410005",
+        "evidenceUrl": "https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39",
+        "recordingId": "apple_music:1109410005",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in Classic Rock Deep Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/cc/4b/edcc4b56-2b91-e149-dd85-c1775d8fe1fb/mzaf_12792329561970791397.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1109410005",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:16:51.054Z",
+        "appleArtistId": "197043",
+        "appleCollectionId": "1109409662",
+        "metadataSha256": "f98c8dffc24ccec8de767bb0f381bdcb2190c6430e9fa51494ebdf0c7a639b06",
+        "playlist": {
+          "name": "Classic Rock Deep Cuts",
+          "position": 84,
+          "url": "https://music.apple.com/us/song/questions-67-and-68/1109410005",
+          "sha256": "bdf30203c8507764dd5a8e1c2a69b08cb8505cc9572401008b87e9f00e779863",
+          "observedAt": "2026-12-18T03:09:14.014Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "8fcc59c43c176fc9fa7fc979c7cbf8dfe7ede4de60f229e2fe154aafafe4ef26",
+          "durationSec": 30.015986,
+          "method": "afconvert",
+          "pcmBytes": 5298916
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7bcd50e2ac05ddfdc0fe0c965e7f0df4c5e43718644ff6d08fb9d2b10e2b1de8",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bc/2b/ab/bc2bab24-f7d9-8f96-7cc8-3dcc1fe24029/603497878321.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.156024553662842
+        }
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "melodic_dubstep",
-  "checkedAt": "2026-12-15T01:04:00.794Z",
+  "checkedAt": "2026-12-18T03:24:52.980Z",
   "records": [
     {
       "row": {
@@ -1053,6 +1053,98 @@
           "receiptSha256": "c6a1d4310c6274c993412b2642d31fb7ef9d27b398ae740e13492ba8ca2ff27c",
           "approvedInputRecordSha256": "201c4f1fe64b5d9e1d9650ffa3a02f65be3096c11d2b6d31ab31219570dd67cb"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_dubstep",
+        "artist": "ILLENIUM",
+        "song": "Leaving",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/be/8f/22be8fbc-ca85-c1c3-4c02-340233d9520e/mzaf_881013549792104801.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/8d/01/3d8d0121-7405-13a1-029c-43299592c91d/191515614247.png/600x600bb.jpg",
+        "release_date": "2017-09-15",
+        "duration_sec": "234.857",
+        "artist_genre": "melodic dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fractures-feat-nevve/1701059375?i=1701059382&uo=4",
+        "source_url": "https://music.apple.com/gb/album/leaving/1701059375?i=1701059383&uo=4",
+        "recording_id": "apple_music:1701059383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_dubstep",
+        "artist": "ILLENIUM",
+        "song": "Leaving",
+        "recordingUrl": "https://music.apple.com/gb/album/leaving/1701059375?i=1701059383&uo=4",
+        "recordingId": "apple_music:1701059383",
+        "provider": "apple_music",
+        "appleTrackId": "1701059383",
+        "releaseTitle": "Awake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/be/8f/22be8fbc-ca85-c1c3-4c02-340233d9520e/mzaf_881013549792104801.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fractures-feat-nevve/1701059375?i=1701059382&uo=4",
+        "evidenceLabel": "Awake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1701059375",
+        "appleArtistId": "645420096",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/leaving/1701059375",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ILLENIUM"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:52.980Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/be/8f/22be8fbc-ca85-c1c3-4c02-340233d9520e/mzaf_881013549792104801.plus.aac.p.m4a",
+          "sha256": "cdd5cd9c2638184012893aba6570b5a2cbfc8f8958c92a65d30da3a4c2fc4eda",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6ccd1934a3a542d35abf5462738d4719cf964b538ba85e2f18daa56c50fdaad",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1524054856691963,
+          "checkedAt": "2026-12-18T03:24:52.980Z",
+          "recordingId": "apple_music:1701059383",
+          "artist": "ILLENIUM",
+          "song": "Leaving",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/be/8f/22be8fbc-ca85-c1c3-4c02-340233d9520e/mzaf_881013549792104801.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1d2af5cf611a8846f47882860857c0268a65b51f9bc44e840309feb4b9f328a1"
+        },
+        "metadataSha256": "063171c455a0f1233bcca6ce2faf443b8b09666fc387740201a399527688292a",
+        "anchorRecordingId": "apple_music:1701059382",
+        "anchorArtistName": "ILLENIUM",
+        "anchorTrackName": "Fractures"
       }
     }
   ],

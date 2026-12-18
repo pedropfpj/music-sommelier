@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "rock",
-  "checkedAt": "2026-12-01T10:07:50.076Z",
+  "checkedAt": "2026-12-18T03:17:53.886Z",
   "records": [
     {
       "row": {
@@ -1027,6 +1027,2318 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-01T10:07:50.076Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Black Keys",
+        "song": "Howlin' for You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/fb/8a/7ffb8af5-886b-7825-6842-54bd813998dc/mzaf_7444816410940128655.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/90/3c/62903c8f-5ed2-4a80-4718-115e62104f9b/075597918793.jpg/600x600bb.jpg",
+        "release_date": "2010-05-18",
+        "duration_sec": "192",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/howlin-for-you/1534937444?i=1534937676",
+        "recording_id": "apple_music:1534937676",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Black Keys",
+        "song": "Howlin' for You",
+        "recordingUrl": "https://music.apple.com/us/album/howlin-for-you/1534937444?i=1534937676",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1534937676",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/fb/8a/7ffb8af5-886b-7825-6842-54bd813998dc/mzaf_7444816410940128655.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1534937676",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:27.375Z",
+        "appleArtistId": "5893059",
+        "appleCollectionId": "1534937444",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 1,
+          "url": "https://music.apple.com/us/song/howlin-for-you/1534937676",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d075d1efc39de75924708660b66be32028c4b0a62111c267e79e2dc413e2cdb6",
+          "durationSec": 30.018957,
+          "method": "afconvert",
+          "pcmBytes": 5299440
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "699af4a7a784bdb3d9659f37ca5604fbf518a4cb411445d6fb121f0aecc4c593",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/90/3c/62903c8f-5ed2-4a80-4718-115e62104f9b/075597918793.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1448822423431455
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Alabama Shakes",
+        "song": "Hold On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/5b/e2/cf5be238-6423-8ed1-355a-5d1a1256d6f3/mzaf_7879818713225206912.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/92/3a/b1/923ab13e-48ae-03fb-c784-54111d1842da/1124.jpg/600x600bb.jpg",
+        "release_date": "2012-02-06",
+        "duration_sec": "226",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/hold-on/1651167943?i=1651168339",
+        "recording_id": "apple_music:1651168339",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Alabama Shakes",
+        "song": "Hold On",
+        "recordingUrl": "https://music.apple.com/us/album/hold-on/1651167943?i=1651168339",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1651168339",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/5b/e2/cf5be238-6423-8ed1-355a-5d1a1256d6f3/mzaf_7879818713225206912.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1651168339",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:26.610Z",
+        "appleArtistId": "498509884",
+        "appleCollectionId": "1651167943",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 2,
+          "url": "https://music.apple.com/us/song/hold-on/1651168339",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "09bd24cd9f82086f88e3fa0878633420afc273152ff519ed3547aea964627e4e",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "847dd9578f2d9e8cfd5fcfe92cb7e8422bfcb430cc33bcc2db979db540b95a65",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/92/3a/b1/923ab13e-48ae-03fb-c784-54111d1842da/1124.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1482642296694405
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Jack White",
+        "song": "Sixteen Saltines",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/31/11/92311112-b7ca-b950-387c-bb9537f6d65a/mzaf_14863682758684695420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/33/d3/0433d322-641d-8cf4-910c-08019f3d0667/886443413139.jpg/600x600bb.jpg",
+        "release_date": "2012-03-13",
+        "duration_sec": "157",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/sixteen-saltines/519241047?i=519241144",
+        "recording_id": "apple_music:519241144",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Jack White",
+        "song": "Sixteen Saltines",
+        "recordingUrl": "https://music.apple.com/us/album/sixteen-saltines/519241047?i=519241144",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:519241144",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/31/11/92311112-b7ca-b950-387c-bb9537f6d65a/mzaf_14863682758684695420.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "519241144",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:30.331Z",
+        "appleArtistId": "826980",
+        "appleCollectionId": "519241047",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 4,
+          "url": "https://music.apple.com/us/song/sixteen-saltines/519241144",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ab84c56d9e4aa731b598cab33ff24d9d984cc1c18138053ffdeabcf28f094649",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7dfd6323892daa769b914a714a8a4e28971476c3532d35fa3a481e8fbc282b16",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/33/d3/0433d322-641d-8cf4-910c-08019f3d0667/886443413139.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.173044687331924
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Foals",
+        "song": "Mountain at My Gates",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/f8/4c/0cf84cd9-8e1d-ea79-45bf-f8c1e4a06d62/mzaf_10619596338499586277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/97/28/81/9728810a-14b0-73be-1219-76706333f389/190295006358.jpg/600x600bb.jpg",
+        "release_date": "2015-07-21",
+        "duration_sec": "244",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/mountain-at-my-gates/1552267195?i=1552267619",
+        "recording_id": "apple_music:1552267619",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Foals",
+        "song": "Mountain at My Gates",
+        "recordingUrl": "https://music.apple.com/us/album/mountain-at-my-gates/1552267195?i=1552267619",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1552267619",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/f8/4c/0cf84cd9-8e1d-ea79-45bf-f8c1e4a06d62/mzaf_10619596338499586277.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1552267619",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:30.427Z",
+        "appleArtistId": "192738057",
+        "appleCollectionId": "1552267195",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/mountain-at-my-gates/1552267619",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "e54e4a2cd5c33f8eab270a4056bf672ea2abaf2693b743ae12b8fe0a4efc2480",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9af9be66e9d3f2c347a655be0e68cb6fd11c2999c7155ade8f52332533e47446",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/97/28/81/9728810a-14b0-73be-1219-76706333f389/190295006358.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.187485945991624
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Halestorm",
+        "song": "I Miss the Misery",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/93/0d/2e930d6f-9dd5-fddd-40a5-efc8e1108ca2/mzaf_16397686478652466623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/5b/dc/c15bdc20-c9da-892a-4cf6-9a84cd94f8e9/075679968395.jpg/600x600bb.jpg",
+        "release_date": "2012-04-10",
+        "duration_sec": "184",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/i-miss-the-misery/513677113?i=513677117",
+        "recording_id": "apple_music:513677117",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Halestorm",
+        "song": "I Miss the Misery",
+        "recordingUrl": "https://music.apple.com/us/album/i-miss-the-misery/513677113?i=513677117",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:513677117",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/93/0d/2e930d6f-9dd5-fddd-40a5-efc8e1108ca2/mzaf_16397686478652466623.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "513677117",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:30.312Z",
+        "appleArtistId": "3969358",
+        "appleCollectionId": "513677113",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 14,
+          "url": "https://music.apple.com/us/song/i-miss-the-misery/513677117",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "af2d9fc1ec62394292848318450a05a487ca07af9c1918b6231e0975cfebf21f",
+          "durationSec": 30.020499,
+          "method": "afconvert",
+          "pcmBytes": 5299712
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e34def193f9b1b43c229bffb3556f2dfb464a72e2152372183345f5b5dbf0809",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/5b/dc/c15bdc20-c9da-892a-4cf6-9a84cd94f8e9/075679968395.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1555509250031832
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Wolf Alice",
+        "song": "Moaning Lisa Smile",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/04/a4/3804a423-289d-c595-e6f0-66281abcdff3/mzaf_17982024720126851782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/36/0f/ee/360feeef-c70a-2677-ca26-0e24e5eb1a4e/dj.zqqdprng.jpg/600x600bb.jpg",
+        "release_date": "2014-05-26",
+        "duration_sec": "162",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/moaning-lisa-smile/976387708?i=976387712",
+        "recording_id": "apple_music:976387712",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Wolf Alice",
+        "song": "Moaning Lisa Smile",
+        "recordingUrl": "https://music.apple.com/us/album/moaning-lisa-smile/976387708?i=976387712",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:976387712",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/04/a4/3804a423-289d-c595-e6f0-66281abcdff3/mzaf_17982024720126851782.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "976387712",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:30.552Z",
+        "appleArtistId": "589384117",
+        "appleCollectionId": "976387708",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/moaning-lisa-smile/976387712",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d65cb9eae1bf28a06a16a0ccabbd93f2fdb0707fa2faece4d78e5caf1a555355",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "b250a6c947a2ecffe5f6dd85f0ac151be63b70c28145d9d6112f26eeeec0a08f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/36/0f/ee/360feeef-c70a-2677-ca26-0e24e5eb1a4e/dj.zqqdprng.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1644574563409473
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Badflower",
+        "song": "Ghost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/33/53/02335368-f2fb-4bd1-ab71-2b55d64ff30d/mzaf_5952059021240193179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/8e/02/958e02a4-a1b8-79d4-fe50-0f36cbc527bc/18OPBMR00099.rgb.jpg/600x600bb.jpg",
+        "release_date": "2018-06-08",
+        "duration_sec": "259",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/ghost/1436744837?i=1436744863",
+        "recording_id": "apple_music:1436744863",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Badflower",
+        "song": "Ghost",
+        "recordingUrl": "https://music.apple.com/us/album/ghost/1436744837?i=1436744863",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1436744863",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/33/53/02335368-f2fb-4bd1-ab71-2b55d64ff30d/mzaf_5952059021240193179.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1436744863",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:31.064Z",
+        "appleArtistId": "610204704",
+        "appleCollectionId": "1436744837",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/ghost/1436744863",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "96d00a6a9acb97be6a29f7b4f5c797fdacb991824a8c2f966c4f2a73cba748e7",
+          "durationSec": 30.000907,
+          "method": "afconvert",
+          "pcmBytes": 5296256
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "f7c58d6958411e1e055e208a741eabf0c5f9ca8d763255e4ccb65b4cf9d2a418",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/8e/02/958e02a4-a1b8-79d4-fe50-0f36cbc527bc/18OPBMR00099.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.2107258749959637
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Young Guns",
+        "song": "Bones",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/9f/2a/849f2a82-ca06-31c4-8717-dbc82bb26398/mzaf_7851937850066147237.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/84/e9/4e/84e94e34-51fe-3138-fe75-16c96fe5c270/5414939190179_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-02-03",
+        "duration_sec": "194",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/bones/1534308749?i=1534309119",
+        "recording_id": "apple_music:1534309119",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Young Guns",
+        "song": "Bones",
+        "recordingUrl": "https://music.apple.com/us/album/bones/1534308749?i=1534309119",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1534309119",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/84/9f/2a/849f2a82-ca06-31c4-8717-dbc82bb26398/mzaf_7851937850066147237.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1534309119",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:32.444Z",
+        "appleArtistId": "529526074",
+        "appleCollectionId": "1534308749",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/bones/1534309119",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "630b251b7e00748b9e3c587020788a3c80a96656932ab88a7425f77c354a1cb6",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "292e6c2f53e056f209e36505daec9975b91b61f2813911da2669c4db2cc6f7c3",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/84/e9/4e/84e94e34-51fe-3138-fe75-16c96fe5c270/5414939190179_cover.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.155070986669936
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Dead Weather",
+        "song": "I Feel Love (Every Million Miles)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/bc/a5/edbca59e-7ef8-5043-09ae-76cec050ed54/mzaf_595038122719245718.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ff/36/df/ff36df14-3b72-d822-38ee-5282dc8f4d6e/DW_DodgeAndBurn_Cover_iTunes_3000x3000.jpg/600x600bb.jpg",
+        "release_date": "2015-09-25",
+        "duration_sec": "196",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/i-feel-love-every-million-miles/1029604013?i=1029604021",
+        "recording_id": "apple_music:1029604021",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Dead Weather",
+        "song": "I Feel Love (Every Million Miles)",
+        "recordingUrl": "https://music.apple.com/us/album/i-feel-love-every-million-miles/1029604013?i=1029604021",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1029604021",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/bc/a5/edbca59e-7ef8-5043-09ae-76cec050ed54/mzaf_595038122719245718.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1029604021",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:32.718Z",
+        "appleArtistId": "307168816",
+        "appleCollectionId": "1029604013",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 32,
+          "url": "https://music.apple.com/us/song/i-feel-love-every-million-miles/1029604021",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "cf345f188c9b6bb4b87ace026d877c84d57b77785a74fae958b3a93d45e98ead",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "408d4f434a6a06fa29eae3048c7e82be2826c460633b30e834ce908545d6ff35",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ff/36/df/ff36df14-3b72-d822-38ee-5282dc8f4d6e/DW_DodgeAndBurn_Cover_iTunes_3000x3000.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.190521881010228
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Dirty Honey",
+        "song": "When I'm Gone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/be/8a/49be8a42-b995-df80-39d2-982b8e60ed71/mzaf_11044413202050112816.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8b/cb/0a/8bcb0a26-bb55-e00d-85f7-db9952006b9f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2019-03-22",
+        "duration_sec": "205",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/when-im-gone/1482163905?i=1482163910",
+        "recording_id": "apple_music:1482163910",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Dirty Honey",
+        "song": "When I'm Gone",
+        "recordingUrl": "https://music.apple.com/us/album/when-im-gone/1482163905?i=1482163910",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1482163910",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/be/8a/49be8a42-b995-df80-39d2-982b8e60ed71/mzaf_11044413202050112816.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1482163910",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:34.317Z",
+        "appleArtistId": "1437873183",
+        "appleCollectionId": "1482163905",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 33,
+          "url": "https://music.apple.com/us/song/when-im-gone/1482163910",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "538692461bc1fadffc2734b98887ac2e2fba2246eb801b646193aaa33071c39a",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "dd60030aa5525173864619f3580719f4af73aeb13a84cd62ca54bdfaed733c62",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8b/cb/0a/8bcb0a26-bb55-e00d-85f7-db9952006b9f/artwork.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1491439959960075
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Dead Sara",
+        "song": "Weatherman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/3a/71/d63a7192-16c3-bb3a-1c5d-9438c156920f/mzaf_8974766416946472677.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/36/7b/69367b00-ba65-01f2-beb1-23510ca0b5fc/609613400384_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-08-08",
+        "duration_sec": "261",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/weatherman/1313664757?i=1313665005",
+        "recording_id": "apple_music:1313665005",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Dead Sara",
+        "song": "Weatherman",
+        "recordingUrl": "https://music.apple.com/us/album/weatherman/1313664757?i=1313665005",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1313665005",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/3a/71/d63a7192-16c3-bb3a-1c5d-9438c156920f/mzaf_8974766416946472677.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1313665005",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:37.267Z",
+        "appleArtistId": "331701075",
+        "appleCollectionId": "1313664757",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 34,
+          "url": "https://music.apple.com/us/song/weatherman/1313665005",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "578312ec11e099ac5c7ba9b2b734b591bf58af98aa9854393a7d891901714e4a",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "177a8f4cbcf102ba4c6046b7285fb20558bf2f193e42b164735b6786734d885d",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/36/7b/69367b00-ba65-01f2-beb1-23510ca0b5fc/609613400384_cover.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1376021886628225
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Thirty Seconds to Mars",
+        "song": "Kings and Queens",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/3c/6e/5f3c6ef0-5e28-8559-0395-9518f8d2c69a/mzaf_15564958026617712113.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/58/03/fb5803f7-071b-adc2-73d1-928a772234ac/00602547996091.rgb.jpg/600x600bb.jpg",
+        "release_date": "2009-10-13",
+        "duration_sec": "348",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/kings-and-queens/1440839411?i=1440839440",
+        "recording_id": "apple_music:1440839440",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Thirty Seconds to Mars",
+        "song": "Kings and Queens",
+        "recordingUrl": "https://music.apple.com/us/album/kings-and-queens/1440839411?i=1440839440",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1440839440",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/3c/6e/5f3c6ef0-5e28-8559-0395-9518f8d2c69a/mzaf_15564958026617712113.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440839440",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:37.167Z",
+        "appleArtistId": "2307416",
+        "appleCollectionId": "1440839411",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/kings-and-queens/1440839440",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "b1201230b68cfc7a10d7a85e9aac52927eb302303d5b61747955e780d5d52a3b",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4766f89a275e977cc80047708cfa3e05631634b938e258691d90e112c8138367",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/58/03/fb5803f7-071b-adc2-73d1-928a772234ac/00602547996091.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.116639330329589
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Revivalists",
+        "song": "All My Friends",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/bf/c7/e0bfc73d-3c6e-babc-72b3-98bd04f723df/mzaf_10711418856411479493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/17/af/c117af34-fb73-d3eb-3256-7251a873182c/00888072077591.rgb.jpg/600x600bb.jpg",
+        "release_date": "2018-09-13",
+        "duration_sec": "218",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/all-my-friends/1435379987?i=1435380191",
+        "recording_id": "apple_music:1435380191",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Revivalists",
+        "song": "All My Friends",
+        "recordingUrl": "https://music.apple.com/us/album/all-my-friends/1435379987?i=1435380191",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1435380191",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/bf/c7/e0bfc73d-3c6e-babc-72b3-98bd04f723df/mzaf_10711418856411479493.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1435380191",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:38.070Z",
+        "appleArtistId": "288615324",
+        "appleCollectionId": "1435379987",
+        "metadataSha256": "94b7b407064a2b2eb176e5595d415ab4b7bcbb1920800b93e9ab1b9e3338c7b2",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/all-my-friends/1435380191",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "aeb7c2955cb72faeed1f98730a3c59b0b6509549e7b99771f2840410e7f69bf4",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d671900e173a052604c5600fe75c652898a16f64deb39c7faeb71957657be320",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/17/af/c117af34-fb73-d3eb-3256-7251a873182c/00888072077591.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1735264783371857
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Three Days Grace",
+        "song": "Painkiller",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/6c/17/126c17ba-9cb6-523e-8bcf-0b73a1310640/mzaf_15634314698720274769.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/75/5d/d2755d0a-aeb4-1f8e-900f-1b8027a1e488/886444692298.jpg/600x600bb.jpg",
+        "release_date": "2014-04-01",
+        "duration_sec": "179",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/painkiller/967339615?i=967339618",
+        "recording_id": "apple_music:967339618",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Three Days Grace",
+        "song": "Painkiller",
+        "recordingUrl": "https://music.apple.com/us/album/painkiller/967339615?i=967339618",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:967339618",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/6c/17/126c17ba-9cb6-523e-8bcf-0b73a1310640/mzaf_15634314698720274769.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "967339618",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:38.829Z",
+        "appleArtistId": "1973668",
+        "appleCollectionId": "967339615",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 47,
+          "url": "https://music.apple.com/us/song/painkiller/967339618",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "cba01c74fef94ecc6aa3743a66fb53dbbff844796fc6b52dc7c28ec25027197e",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "09692cf053e76b844a1593d6ebb73a196c3c339b1df75d960a1886bdc628469c",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/75/5d/d2755d0a-aeb4-1f8e-900f-1b8027a1e488/886444692298.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1455310070130236
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Sixx:A.M.",
+        "song": "Stars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/e4/4e/32e44ebc-87a5-829e-9000-70e4d95ac8be/mzaf_2286303913683013352.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/32/4f/b5324fd3-6a99-25a3-62e9-ad1ccab8a858/849320015277.png/600x600bb.jpg",
+        "release_date": "2014-10-03",
+        "duration_sec": "230",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/stars/1692931156?i=1692931157",
+        "recording_id": "apple_music:1692931157",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Sixx:A.M.",
+        "song": "Stars",
+        "recordingUrl": "https://music.apple.com/us/album/stars/1692931156?i=1692931157",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1692931157",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/e4/4e/32e44ebc-87a5-829e-9000-70e4d95ac8be/mzaf_2286303913683013352.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1692931157",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:38.195Z",
+        "appleArtistId": "257823434",
+        "appleCollectionId": "1692931156",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 48,
+          "url": "https://music.apple.com/us/song/stars/1692931157",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "6796c8d986443f7cf464cc9b4e7167de6eaa51a6a9279c9f250315a7c723e9dc",
+          "durationSec": 30.012789,
+          "method": "afconvert",
+          "pcmBytes": 5298352
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d0e333de76e396caf978732cd69350bc6dcd9d4864730bd95be502b2df970234",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/32/4f/b5324fd3-6a99-25a3-62e9-ad1ccab8a858/849320015277.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1965299879988462
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "KALEO",
+        "song": "No Good",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/ff/d7/ebffd7d6-b0c1-3ceb-07b9-48172913e283/mzaf_11066117696965069629.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/5e/74fb5e22-3a1b-4468-dc14-e097dc635e44/075679911506.jpg/600x600bb.jpg",
+        "release_date": "2016-02-15",
+        "duration_sec": "235",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/no-good/1107254993?i=1107254995",
+        "recording_id": "apple_music:1107254995",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "KALEO",
+        "song": "No Good",
+        "recordingUrl": "https://music.apple.com/us/album/no-good/1107254993?i=1107254995",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1107254995",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/ff/d7/ebffd7d6-b0c1-3ceb-07b9-48172913e283/mzaf_11066117696965069629.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1107254995",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:40.278Z",
+        "appleArtistId": "960112019",
+        "appleCollectionId": "1107254993",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/no-good/1107254995",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "73b6d91e9573e28756bde12d6c31a1f1f72f72b905a5f592623e2dfd5dcd70ab",
+          "durationSec": 30.018957,
+          "method": "afconvert",
+          "pcmBytes": 5299440
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "0ec72768736f3fe219560cc1f5ccee011c0d297bed14e4d6cbeef0006db0208e",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/5e/74fb5e22-3a1b-4468-dc14-e097dc635e44/075679911506.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1688812686539816
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Wonder Years",
+        "song": "Sister Cities",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/5e/8c/a05e8c7f-eb8e-8304-e44b-25a1b64d0bce/mzaf_12342655044359270940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/15/c3/9015c319-2afc-2cc6-dca2-5d541f4974bb/122.jpg/600x600bb.jpg",
+        "release_date": "2018-04-06",
+        "duration_sec": "181",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/sister-cities/1847459992?i=1847459998",
+        "recording_id": "apple_music:1847459998",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Wonder Years",
+        "song": "Sister Cities",
+        "recordingUrl": "https://music.apple.com/us/album/sister-cities/1847459992?i=1847459998",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1847459998",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/5e/8c/a05e8c7f-eb8e-8304-e44b-25a1b64d0bce/mzaf_12342655044359270940.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1847459998",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:38.580Z",
+        "appleArtistId": "485571263",
+        "appleCollectionId": "1847459992",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 50,
+          "url": "https://music.apple.com/us/song/sister-cities/1847459998",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "3398506d2878974bad225c83ddc7458cb0f008c3b4d89f9b3d500314b9fae3dc",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "fa3ef711b87069ea7bd921a8bd033ede455609e94dce87104e8f36b9329516fc",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/15/c3/9015c319-2afc-2cc6-dca2-5d541f4974bb/122.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.160358165667577
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Stone Sour",
+        "song": "Absolute Zero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/7e/a9/907ea9d5-cb65-6196-4dde-97ec349d70cb/mzaf_6020367971423967257.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/0e/02/eb0e02c9-cbd7-3cf6-29d5-f2814da60a48/016861766399.jpg/600x600bb.jpg",
+        "release_date": "2012-08-24",
+        "duration_sec": "230",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/absolute-zero/563993982?i=563994155",
+        "recording_id": "apple_music:563994155",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Stone Sour",
+        "song": "Absolute Zero",
+        "recordingUrl": "https://music.apple.com/us/album/absolute-zero/563993982?i=563994155",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:563994155",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/7e/a9/907ea9d5-cb65-6196-4dde-97ec349d70cb/mzaf_6020367971423967257.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "563994155",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:41.094Z",
+        "appleArtistId": "16643509",
+        "appleCollectionId": "563993982",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 52,
+          "url": "https://music.apple.com/us/song/absolute-zero/563994155",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "f5da5324323fcc6dbe08f395998e344f988cf513bdbeb1986bb3aa2be8a4edf6",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "2a0b76ed2ce39a80cc9006d0f7b8f13dced1dce951786621121bc3e136335f90",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/0e/02/eb0e02c9-cbd7-3cf6-29d5-f2814da60a48/016861766399.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.141393425334522
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Plague Vendor",
+        "song": "I Only Speak in Friction",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/01/8b/5c018b0a-87f0-5113-71b7-bd6ec337a2d9/mzaf_12832175353450869033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/14/e1/9b/14e19be6-47f0-3091-a3b0-3e06a393518c/0045778764143.png/600x600bb.jpg",
+        "release_date": "2018-07-24",
+        "duration_sec": "182",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/i-only-speak-in-friction/1491921749?i=1491921750",
+        "recording_id": "apple_music:1491921750",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Plague Vendor",
+        "song": "I Only Speak in Friction",
+        "recordingUrl": "https://music.apple.com/us/album/i-only-speak-in-friction/1491921749?i=1491921750",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1491921750",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/01/8b/5c018b0a-87f0-5113-71b7-bd6ec337a2d9/mzaf_12832175353450869033.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1491921750",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:44.033Z",
+        "appleArtistId": "831152905",
+        "appleCollectionId": "1491921749",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 53,
+          "url": "https://music.apple.com/us/song/i-only-speak-in-friction/1491921750",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "f87b647a02085824071ae4c1adc6bb8562fdb99a41cb634d50af98f19ffb0bdf",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7657d09503cd218ab53708fa50490c84e7d596c44dba9c4ac2ceaf491a55588b",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/14/e1/9b/14e19be6-47f0-3091-a3b0-3e06a393518c/0045778764143.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1432887799953995
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "White Denim",
+        "song": "Magazin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/88/b0/5288b045-78ee-aa2c-8518-ae135474ccd3/mzaf_4252278629168858731.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/93/d0/7d93d053-cb49-0829-db28-860350f33ca5/4250506829315_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-08-24",
+        "duration_sec": "219",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/magazin/1721053777?i=1721053783",
+        "recording_id": "apple_music:1721053783",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "White Denim",
+        "song": "Magazin",
+        "recordingUrl": "https://music.apple.com/us/album/magazin/1721053777?i=1721053783",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1721053783",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/88/b0/5288b045-78ee-aa2c-8518-ae135474ccd3/mzaf_4252278629168858731.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1721053783",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:43.972Z",
+        "appleArtistId": "255214139",
+        "appleCollectionId": "1721053777",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 55,
+          "url": "https://music.apple.com/us/song/magazin/1721053783",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "fd343e0df389ed995d3edf659e90dda0651aedad267c9cf875015d494e666b74",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d4e477e090b770f71735d2c87e1612f3bc4953ff206c9db0713610dbcaa3b337",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/93/d0/7d93d053-cb49-0829-db28-860350f33ca5/4250506829315_cover.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.152709954001805
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Gaslight Anthem",
+        "song": "\"45\"",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/95/5f/be955fe0-1ed0-c661-dc04-f784bff66e53/mzaf_10368631871370598400.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/19/ce/ef19ce97-6d7b-ffdb-8edd-fd9ef795c17c/00602537111824.rgb.jpg/600x600bb.jpg",
+        "release_date": "2012-01-01",
+        "duration_sec": "205",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/45/1440810498?i=1440810504",
+        "recording_id": "apple_music:1440810504",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Gaslight Anthem",
+        "song": "\"45\"",
+        "recordingUrl": "https://music.apple.com/us/album/45/1440810498?i=1440810504",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1440810504",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/95/5f/be955fe0-1ed0-c661-dc04-f784bff66e53/mzaf_10368631871370598400.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440810504",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:44.897Z",
+        "appleArtistId": "206699235",
+        "appleCollectionId": "1440810498",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 57,
+          "url": "https://music.apple.com/us/song/45/1440810504",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "a547b2dac5ce78082d2a8a0e8bbf127e4daa3096d5e8e605ae4e46608fd4b654",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "cd78eb1570117e441e6544610a20411aadaed7f5be378b0d93b6de3cf575aa6c",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/19/ce/ef19ce97-6d7b-ffdb-8edd-fd9ef795c17c/00602537111824.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1488437663289175
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Volbeat",
+        "song": "A Warrior's Call",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/49/fa/4e49fa0a-b85c-27bc-2e50-b04aa4ef9dc7/mzaf_13313261068680052038.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/6a/68/196a68ab-e5ee-5f08-48c9-7ee2909558a8/00602527504384.rgb.jpg/600x600bb.jpg",
+        "release_date": "2010-09-10",
+        "duration_sec": "263",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/a-warriors-call/1440738335?i=1440738448",
+        "recording_id": "apple_music:1440738448",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Volbeat",
+        "song": "A Warrior's Call",
+        "recordingUrl": "https://music.apple.com/us/album/a-warriors-call/1440738335?i=1440738448",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1440738448",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/49/fa/4e49fa0a-b85c-27bc-2e50-b04aa4ef9dc7/mzaf_13313261068680052038.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440738448",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:44.865Z",
+        "appleArtistId": "157709052",
+        "appleCollectionId": "1440738335",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 59,
+          "url": "https://music.apple.com/us/song/a-warriors-call/1440738448",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "6946694dae3a929f5f85a4848102d6576d481dee8f03b4313c32b5a1f381dbdb",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "57ba5f8c690e53398e9d5203ed74b0585c495288fc0eaed8477f39e3fa4d5e2d",
+          "width": 600,
+          "height": 596,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/6a/68/196a68ab-e5ee-5f08-48c9-7ee2909558a8/00602527504384.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1959188803256784
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "You Me At Six",
+        "song": "Room to Breathe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/58/f0/a458f0f0-7484-f267-8d98-1622ed787665/mzaf_539198934791931714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/1c/74/bb1c7432-d4c1-afaa-68f1-e486a880d479/0813985012148.jpg/600x600bb.jpg",
+        "release_date": "2014-01-27",
+        "duration_sec": "239",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/room-to-breathe/1536450661?i=1536450846",
+        "recording_id": "apple_music:1536450846",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "You Me At Six",
+        "song": "Room to Breathe",
+        "recordingUrl": "https://music.apple.com/us/album/room-to-breathe/1536450661?i=1536450846",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1536450846",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/58/f0/a458f0f0-7484-f267-8d98-1622ed787665/mzaf_539198934791931714.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1536450846",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:45.530Z",
+        "appleArtistId": "265224091",
+        "appleCollectionId": "1536450661",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 60,
+          "url": "https://music.apple.com/us/song/room-to-breathe/1536450846",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "2de7a6960e65d6b41876d398cc00ab4c8ce7393525ae7002c4b278cd2693708f",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c3259de987015ae94d4356a6a04f8d8d610132d9427e89a16dbfa71f0dd7264e",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/1c/74/bb1c7432-d4c1-afaa-68f1-e486a880d479/0813985012148.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.202016329325162
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Highly Suspect",
+        "song": "Lydia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/8c/79/5f8c7908-c145-5a36-ff78-e9b9d3feff69/mzaf_2010394112712799489.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/fa/34/03fa3470-4eb9-b17a-dbb9-ee234a0c39a5/857561005322.jpg/600x600bb.jpg",
+        "release_date": "2015-07-17",
+        "duration_sec": "243",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/lydia/975018114?i=975018119",
+        "recording_id": "apple_music:975018119",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Highly Suspect",
+        "song": "Lydia",
+        "recordingUrl": "https://music.apple.com/us/album/lydia/975018114?i=975018119",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:975018119",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/8c/79/5f8c7908-c145-5a36-ff78-e9b9d3feff69/mzaf_2010394112712799489.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "975018119",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:45.796Z",
+        "appleArtistId": "419913603",
+        "appleCollectionId": "975018114",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 61,
+          "url": "https://music.apple.com/us/song/lydia/975018119",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "286a4e55f113e47f1be1aec9f3a44a9d2e1eb1e615172e6d8e14eccadd11bab3",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "2baa0d4e1b8056413e6364f96e71145229d498871a7e5cc379ad13891830aaf8",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/fa/34/03fa3470-4eb9-b17a-dbb9-ee234a0c39a5/857561005322.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1712345169965652
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Bleeker",
+        "song": "Highway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/fd/2f/1dfd2fc2-0ead-a002-afd3-2a5c19073d90/mzaf_7154567464482181754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/8f/a2/228fa23a-ce30-63d8-5f4f-f92359f3d631/849320024286.png/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "202",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/highway/1692929924?i=1692929925",
+        "recording_id": "apple_music:1692929925",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Bleeker",
+        "song": "Highway",
+        "recordingUrl": "https://music.apple.com/us/album/highway/1692929924?i=1692929925",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1692929925",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/fd/2f/1dfd2fc2-0ead-a002-afd3-2a5c19073d90/mzaf_7154567464482181754.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1692929925",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:47.264Z",
+        "appleArtistId": "331676795",
+        "appleCollectionId": "1692929924",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 62,
+          "url": "https://music.apple.com/us/song/highway/1692929925",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "c1d108373e906b1e62d59954e0c56039e53074423c6617f8287ca7d38e729bad",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "0cb7b8611270f872a83fa9d36b4015afacdb08f1cda9e7dab26ffaf811b63d38",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/8f/a2/228fa23a-ce30-63d8-5f4f-f92359f3d631/849320024286.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1448589516710834
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Nothing But Thieves",
+        "song": "Ban All the Music",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/3f/3c/9a3f3ca6-26de-36cb-2063-2018dd307355/mzaf_15884405993246233706.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e3/fd/ec/e3fdecc8-2dd2-0cea-1c8e-8dce7212c0f0/dj.dthoguko.jpg/600x600bb.jpg",
+        "release_date": "2015-07-24",
+        "duration_sec": "172",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/ban-all-the-music/1016210775?i=1016210777",
+        "recording_id": "apple_music:1016210777",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Nothing But Thieves",
+        "song": "Ban All the Music",
+        "recordingUrl": "https://music.apple.com/us/album/ban-all-the-music/1016210775?i=1016210777",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1016210777",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/3f/3c/9a3f3ca6-26de-36cb-2063-2018dd307355/mzaf_15884405993246233706.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1016210777",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:47.242Z",
+        "appleArtistId": "524830875",
+        "appleCollectionId": "1016210775",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 64,
+          "url": "https://music.apple.com/us/song/ban-all-the-music/1016210777",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "d2963f895e1a06b1855836975ed323962100463884ebf0bc953db6b820a376ea",
+          "durationSec": 30.01898,
+          "method": "afconvert",
+          "pcmBytes": 5299444
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "e91691b95642ab4e56e2962f1437b6ae8e9f2c31429d7c43cabfd5797e27fd28",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e3/fd/ec/e3fdecc8-2dd2-0cea-1c8e-8dce7212c0f0/dj.dthoguko.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.132858915668009
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Pretty Reckless",
+        "song": "Heaven Knows",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/67/aa/8567aac7-5b42-845a-e4a1-4e844eba4c42/mzaf_10212900486092185057.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/97/97/21979705-e1c7-75f6-7634-e0815c0f86b6/16CRGIM00102.rgb.jpg/600x600bb.jpg",
+        "release_date": "2013-11-19",
+        "duration_sec": "225",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/heaven-knows/1440932571?i=1440932790",
+        "recording_id": "apple_music:1440932790",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Pretty Reckless",
+        "song": "Heaven Knows",
+        "recordingUrl": "https://music.apple.com/us/album/heaven-knows/1440932571?i=1440932790",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1440932790",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/67/aa/8567aac7-5b42-845a-e4a1-4e844eba4c42/mzaf_10212900486092185057.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440932790",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:50.126Z",
+        "appleArtistId": "363203347",
+        "appleCollectionId": "1440932571",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 67,
+          "url": "https://music.apple.com/us/song/heaven-knows/1440932790",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "59818855a11838dfeb814a01c372d12f2e5b5efb5b2927e027a032c1bb416f71",
+          "durationSec": 30.016417,
+          "method": "afconvert",
+          "pcmBytes": 5298992
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d34dfd82c4f553adc3c5ba82d427be754e7d24064c25eeb6ad621a60290ab5e6",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/97/97/21979705-e1c7-75f6-7634-e0815c0f86b6/16CRGIM00102.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1240269629969313
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Dropkick Murphys",
+        "song": "Rose Tattoo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/18/00/1d1800c3-74a8-b46b-1dac-e1d3e1d0ffca/mzaf_6561649218155329559.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/20/b7/0720b7a4-c542-c0cb-33bf-bfddc788d423/0075597959734.jpg/600x600bb.jpg",
+        "release_date": "2002-11-07",
+        "duration_sec": "307",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/rose-tattoo/1846366266?i=1846366278",
+        "recording_id": "apple_music:1846366278",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Dropkick Murphys",
+        "song": "Rose Tattoo",
+        "recordingUrl": "https://music.apple.com/us/album/rose-tattoo/1846366266?i=1846366278",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1846366278",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/18/00/1d1800c3-74a8-b46b-1dac-e1d3e1d0ffca/mzaf_6561649218155329559.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1846366278",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:50.236Z",
+        "appleArtistId": "2928220",
+        "appleCollectionId": "1846366266",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 69,
+          "url": "https://music.apple.com/us/song/rose-tattoo/1846366278",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "1c3add6b7bd5f07f317e451d6df6d0ca4f62fb0437e8f8aa25879a63646c7ae6",
+          "durationSec": 30.000181,
+          "method": "afconvert",
+          "pcmBytes": 5296128
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d7190a22345d03d1c8b4e0424eb5574dd44d72ccd39dfd4df8ad8c4371abd20f",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/20/b7/0720b7a4-c542-c0cb-33bf-bfddc788d423/0075597959734.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.143129304326418
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Arkells",
+        "song": "Relentless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/c3/c4/2fc3c4f1-7c6b-cc38-528c-64ac0cd58a31/mzaf_14922889264173205976.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/63/ad/ec63ad38-b006-fa3e-4df5-eb571b43c627/18UMGIM52946.rgb.jpg/600x600bb.jpg",
+        "release_date": "2018-10-19",
+        "duration_sec": "203",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/relentless/1432011094?i=1432011521",
+        "recording_id": "apple_music:1432011521",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Arkells",
+        "song": "Relentless",
+        "recordingUrl": "https://music.apple.com/us/album/relentless/1432011094?i=1432011521",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1432011521",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/c3/c4/2fc3c4f1-7c6b-cc38-528c-64ac0cd58a31/mzaf_14922889264173205976.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1432011521",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:51.562Z",
+        "appleArtistId": "278456235",
+        "appleCollectionId": "1432011094",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 76,
+          "url": "https://music.apple.com/us/song/relentless/1432011521",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "fabc9280978206eb9c4b8038fa821f0b3bc955e18a07c49d6b667aa4c526a7eb",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "a4ee884f6e2b0ded0bdf5270afddef98a9d2b338bf1db958810f82c140809c62",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/63/ad/ec63ad38-b006-fa3e-4df5-eb571b43c627/18UMGIM52946.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1452411426742435
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Glorious Sons",
+        "song": "S.O.S. (Sawed Off Shotgun)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/a5/d0/88a5d088-411d-a6cf-9417-b82661d9eb4c/mzaf_8649071895699233364.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/10/33/801033dd-caab-46cd-7b87-4e31c79c968e/4050538339406.jpg/600x600bb.jpg",
+        "release_date": "2017-10-13",
+        "duration_sec": "197",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/s-o-s-sawed-off-shotgun/1710195664?i=1710196055",
+        "recording_id": "apple_music:1710196055",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Glorious Sons",
+        "song": "S.O.S. (Sawed Off Shotgun)",
+        "recordingUrl": "https://music.apple.com/us/album/s-o-s-sawed-off-shotgun/1710195664?i=1710196055",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1710196055",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/a5/d0/88a5d088-411d-a6cf-9417-b82661d9eb4c/mzaf_8649071895699233364.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1710196055",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:51.575Z",
+        "appleArtistId": "738523151",
+        "appleCollectionId": "1710195664",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 78,
+          "url": "https://music.apple.com/us/song/s-o-s-sawed-off-shotgun/1710196055",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "4800a8ba04c60a60c641206e8ab143253aad61fe39b28307006762a29d492f67",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "8134b7ab34013a3c0ac68664dafb31149424b82c6234f01acf15f47b2e46c059",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/10/33/801033dd-caab-46cd-7b87-4e31c79c968e/4050538339406.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1866402336759347
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Record Company",
+        "song": "Life To Fix",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/30/78/103078c8-35c5-c7cd-0f1f-6f5631dd1d17/mzaf_6119088624306847417.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/07/46/71074658-dc34-8fee-eab8-6034ff63a153/00888072053076.rgb.jpg/600x600bb.jpg",
+        "release_date": "2018-04-20",
+        "duration_sec": "239",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/life-to-fix/1379065079?i=1379065452",
+        "recording_id": "apple_music:1379065452",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Record Company",
+        "song": "Life To Fix",
+        "recordingUrl": "https://music.apple.com/us/album/life-to-fix/1379065079?i=1379065452",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1379065452",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/30/78/103078c8-35c5-c7cd-0f1f-6f5631dd1d17/mzaf_6119088624306847417.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1379065452",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:51.597Z",
+        "appleArtistId": "518823311",
+        "appleCollectionId": "1379065079",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 82,
+          "url": "https://music.apple.com/us/song/life-to-fix/1379065452",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "f2dfe9556ebb0ec2e3dd2edc8aa401e9ba22185da1ebe3816286bbd7edd19390",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "49f8f5a57d44874b7268922641d0355c2393e4e5232f54996e4119f6e0482fa5",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/07/46/71074658-dc34-8fee-eab8-6034ff63a153/00888072053076.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.169816580669315
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "Royal Blood",
+        "song": "Out of the Black",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/f0/a6/14f0a632-cc91-f305-e1b2-644f69ade73f/mzaf_12182931198197011166.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/33/20/f6332053-fba1-187e-a42d-703e902dcb77/825646240913.jpg/600x600bb.jpg",
+        "release_date": "2013-11-22",
+        "duration_sec": "241",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/out-of-the-black/900459268?i=900459310",
+        "recording_id": "apple_music:900459310",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "Royal Blood",
+        "song": "Out of the Black",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-the-black/900459268?i=900459310",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:900459310",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/f0/a6/14f0a632-cc91-f305-e1b2-644f69ade73f/mzaf_12182931198197011166.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "900459310",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:52.326Z",
+        "appleArtistId": "809772445",
+        "appleCollectionId": "900459268",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 83,
+          "url": "https://music.apple.com/us/song/out-of-the-black/900459310",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "869730b18c21fd91f3857ed090ff75f8651d744fa0a144805c3d190f00479b51",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "1f09764097f8eba126c5defe35bdcc60b5aeb5edf20c9f2c9e54a489e7a88bba",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/33/20/f6332053-fba1-187e-a42d-703e902dcb77/825646240913.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.179059229009346
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "The Struts",
+        "song": "Put Your Money On Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/84/53/c58453ff-85db-bb18-82ea-383ddff5b24c/mzaf_16524634741810897544.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4b/74/6e/4b746eed-5b2c-01e4-61ad-adef5172e91c/00602547783462.rgb.jpg/600x600bb.jpg",
+        "release_date": "2014-07-24",
+        "duration_sec": "214",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/put-your-money-on-me/1440834480?i=1440834485",
+        "recording_id": "apple_music:1440834485",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "The Struts",
+        "song": "Put Your Money On Me",
+        "recordingUrl": "https://music.apple.com/us/album/put-your-money-on-me/1440834480?i=1440834485",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1440834485",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/84/53/c58453ff-85db-bb18-82ea-383ddff5b24c/mzaf_16524634741810897544.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440834485",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:52.737Z",
+        "appleArtistId": "419398308",
+        "appleCollectionId": "1440834480",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 85,
+          "url": "https://music.apple.com/us/song/put-your-money-on-me/1440834485",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "594e73a3529aa3d21ba8db507d73bcc5e110deac6cf2c6196187e8ebe410b534",
+          "durationSec": 30.000454,
+          "method": "afconvert",
+          "pcmBytes": 5296176
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "bdce56200a94d94fcbeb18d924e06b83c74f474d93a54222e8938a21e4884e6b",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4b/74/6e/4b746eed-5b2c-01e4-61ad-adef5172e91c/00602547783462.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.131640316002769
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "rock",
+        "artist": "White Reaper",
+        "song": "Might Be Right",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/83/d2/a183d20a-7d95-0382-2657-569ac8f368a3/mzaf_11318667706848921927.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4f/e4/e5/4fe4e532-b242-bccf-6624-a0892c719b18/075679843753.jpg/600x600bb.jpg",
+        "release_date": "2019-05-29",
+        "duration_sec": "237",
+        "artist_genre": "rock",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "source_url": "https://music.apple.com/us/album/might-be-right/1477202486?i=1477202493",
+        "recording_id": "apple_music:1477202493",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "rock",
+        "artist": "White Reaper",
+        "song": "Might Be Right",
+        "recordingUrl": "https://music.apple.com/us/album/might-be-right/1477202486?i=1477202493",
+        "evidenceUrl": "https://music.apple.com/us/playlist/2010s-rock-essentials/pl.9995d09520df40a497f4558e02947880",
+        "recordingId": "apple_music:1477202493",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in 2010s Rock Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/83/d2/a183d20a-7d95-0382-2657-569ac8f368a3/mzaf_11318667706848921927.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1477202493",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:17:53.886Z",
+        "appleArtistId": "887792817",
+        "appleCollectionId": "1477202486",
+        "metadataSha256": "b183824fdd6c6c887c3b67040abe7cbc5f0820d0c5f91259e62271159a6dea5a",
+        "playlist": {
+          "name": "2010s Rock Essentials",
+          "position": 88,
+          "url": "https://music.apple.com/us/song/might-be-right/1477202493",
+          "sha256": "3b91864fc8e9c2f7971cfc6afc7490932529c2fab5258d4403cc483685eb2b5c",
+          "observedAt": "2026-12-18T03:09:46.831Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "66c4d018d87334b1205b40086ce43bcdd47b3435e9a0b93ecc37e4cec3fddc99",
+          "durationSec": 30.003628,
+          "method": "afconvert",
+          "pcmBytes": 5296736
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "c3be3978c6abc06423383e2c7334c277f845fd404296779d22903fb81973cf5c",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4f/e4/e5/4fe4e532-b242-bccf-6624-a0892c719b18/075679843753.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1874714016625125
+        }
       }
     }
   ],

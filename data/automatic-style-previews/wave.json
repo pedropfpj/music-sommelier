@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "wave",
-  "checkedAt": "2026-12-10T20:13:34.481Z",
+  "checkedAt": "2026-12-18T03:31:16.227Z",
   "records": [
     {
       "row": {
@@ -1792,6 +1792,1110 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Fraunhofer Diffraction",
+        "song": "Awakening",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/26/ef/ac26ef89-6de8-6bf8-79ec-02020a55dc7c/mzaf_7132865826156487140.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/99/98/02999865-9106-fa17-bd26-637a36e7624a/840095704366_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-01-01",
+        "duration_sec": "210.732",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/star-trails/1676125962?i=1676126641&uo=4",
+        "source_url": "https://music.apple.com/us/album/awakening/1676125962?i=1676126342&uo=4",
+        "recording_id": "apple_music:1676126342",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Fraunhofer Diffraction",
+        "song": "Awakening",
+        "recordingUrl": "https://music.apple.com/us/album/awakening/1676125962?i=1676126342&uo=4",
+        "recordingId": "apple_music:1676126342",
+        "provider": "apple_music",
+        "appleTrackId": "1676126342",
+        "releaseTitle": "Star Trails",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/26/ef/ac26ef89-6de8-6bf8-79ec-02020a55dc7c/mzaf_7132865826156487140.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/star-trails/1676125962?i=1676126641&uo=4",
+        "evidenceLabel": "Star Trails",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1676125962",
+        "appleArtistId": "920619225",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/awakening/1676125962",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fraunhofer Diffraction"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:13.876Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/26/ef/ac26ef89-6de8-6bf8-79ec-02020a55dc7c/mzaf_7132865826156487140.plus.aac.p.m4a",
+          "sha256": "4c49f6b67f29d6dfaefce3746ed78e6fdca7bc6d4ff27285460a77a396c17a60",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb2956c17fc1c4cd33e67ccc6e6be57f5ffb8f6c708cc2dd8d225ecb3c192590",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153751496327745,
+          "checkedAt": "2026-12-18T03:31:13.876Z",
+          "recordingId": "apple_music:1676126342",
+          "artist": "Fraunhofer Diffraction",
+          "song": "Awakening",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/26/ef/ac26ef89-6de8-6bf8-79ec-02020a55dc7c/mzaf_7132865826156487140.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4ab948c8f491b0fb42e057788b1bac36a3e289690a94d12bec43aa8545ca53b"
+        },
+        "metadataSha256": "6195b27b392f0a06258d2561069bfe5abcf0bf2f145f962295b75abafa5e09cb",
+        "anchorRecordingId": "apple_music:1676126641",
+        "anchorArtistName": "Fraunhofer Diffraction",
+        "anchorTrackName": "Star Trails"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Fraunhofer Diffraction",
+        "song": "To the Core",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0a/02/f00a026c-f181-ffb5-df96-0ae07f60770e/mzaf_1730932447559283623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/99/98/02999865-9106-fa17-bd26-637a36e7624a/840095704366_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-01-01",
+        "duration_sec": "215.433",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/star-trails/1676125962?i=1676126641&uo=4",
+        "source_url": "https://music.apple.com/us/album/to-the-core/1676125962?i=1676126484&uo=4",
+        "recording_id": "apple_music:1676126484",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Fraunhofer Diffraction",
+        "song": "To the Core",
+        "recordingUrl": "https://music.apple.com/us/album/to-the-core/1676125962?i=1676126484&uo=4",
+        "recordingId": "apple_music:1676126484",
+        "provider": "apple_music",
+        "appleTrackId": "1676126484",
+        "releaseTitle": "Star Trails",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0a/02/f00a026c-f181-ffb5-df96-0ae07f60770e/mzaf_1730932447559283623.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/star-trails/1676125962?i=1676126641&uo=4",
+        "evidenceLabel": "Star Trails",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1676125962",
+        "appleArtistId": "920619225",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/to-the-core/1676125962",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fraunhofer Diffraction"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:16.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0a/02/f00a026c-f181-ffb5-df96-0ae07f60770e/mzaf_1730932447559283623.plus.aac.p.m4a",
+          "sha256": "14ef52bd3bdadc79fdadf1a64def4a0bef30d7b1509e68ed8176d0bbaab80849",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb2956c17fc1c4cd33e67ccc6e6be57f5ffb8f6c708cc2dd8d225ecb3c192590",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1986897346691245,
+          "checkedAt": "2026-12-18T03:31:16.227Z",
+          "recordingId": "apple_music:1676126484",
+          "artist": "Fraunhofer Diffraction",
+          "song": "To the Core",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0a/02/f00a026c-f181-ffb5-df96-0ae07f60770e/mzaf_1730932447559283623.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "63f6d39a91dd01257d9383bd460c884e911c8037919242b4a00f02c6e362404e"
+        },
+        "metadataSha256": "6195b27b392f0a06258d2561069bfe5abcf0bf2f145f962295b75abafa5e09cb",
+        "anchorRecordingId": "apple_music:1676126641",
+        "anchorArtistName": "Fraunhofer Diffraction",
+        "anchorTrackName": "Star Trails"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Skeler",
+        "song": "Umbrella",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bb/d2/d7/bbd2d710-4ee7-7e50-4689-37ed0ac93c1d/mzaf_14446771554036951708.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/01/ac/d8/01acd80d-f576-62e6-6cee-97b76659fb12/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-08-04",
+        "duration_sec": "211.812",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/in-my-mind/1700932518?i=1700932523&uo=4",
+        "source_url": "https://music.apple.com/de/album/umbrella/1700932518?i=1700932522&uo=4",
+        "recording_id": "apple_music:1700932522",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Skeler",
+        "song": "Umbrella",
+        "recordingUrl": "https://music.apple.com/de/album/umbrella/1700932518?i=1700932522&uo=4",
+        "recordingId": "apple_music:1700932522",
+        "provider": "apple_music",
+        "appleTrackId": "1700932522",
+        "releaseTitle": "No Words (Instrumentals, Pt. 1)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bb/d2/d7/bbd2d710-4ee7-7e50-4689-37ed0ac93c1d/mzaf_14446771554036951708.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/in-my-mind/1700932518?i=1700932523&uo=4",
+        "evidenceLabel": "No Words (Instrumentals, Pt. 1)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1700932518",
+        "appleArtistId": "1257397468",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/de/album/umbrella/1700932518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skeler"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:35.223Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bb/d2/d7/bbd2d710-4ee7-7e50-4689-37ed0ac93c1d/mzaf_14446771554036951708.plus.aac.p.m4a",
+          "sha256": "45d59e59d2ea18521e32573821ea91ad747ff9b635d14bc6ba260ff28df700fd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5a972412f702e2b2fd106ae3db3e483a9f0a24631e4f6a33098e1b375287bd04",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1346100439942175,
+          "checkedAt": "2026-12-18T03:20:35.223Z",
+          "recordingId": "apple_music:1700932522",
+          "artist": "Skeler",
+          "song": "Umbrella",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bb/d2/d7/bbd2d710-4ee7-7e50-4689-37ed0ac93c1d/mzaf_14446771554036951708.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e296541fdf63bb75862b987ae393875c0fd5881e4badbf65737de3a3dab0dfd"
+        },
+        "metadataSha256": "1e046be2e6db58b217081cef25dd0ce0824f0948cb4339387bc9f6c88950529e",
+        "anchorRecordingId": "apple_music:1700932523",
+        "anchorArtistName": "Skeler",
+        "anchorTrackName": "In My Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Skeler",
+        "song": "Lovely",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/13/4e/e7134ed0-6ab3-78d8-dde4-d99eebfba9cb/mzaf_16235815605912181029.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/01/ac/d8/01acd80d-f576-62e6-6cee-97b76659fb12/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-08-04",
+        "duration_sec": "228.928",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/in-my-mind/1700932518?i=1700932523&uo=4",
+        "source_url": "https://music.apple.com/de/album/lovely/1700932518?i=1700932524&uo=4",
+        "recording_id": "apple_music:1700932524",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Skeler",
+        "song": "Lovely",
+        "recordingUrl": "https://music.apple.com/de/album/lovely/1700932518?i=1700932524&uo=4",
+        "recordingId": "apple_music:1700932524",
+        "provider": "apple_music",
+        "appleTrackId": "1700932524",
+        "releaseTitle": "No Words (Instrumentals, Pt. 1)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/13/4e/e7134ed0-6ab3-78d8-dde4-d99eebfba9cb/mzaf_16235815605912181029.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/in-my-mind/1700932518?i=1700932523&uo=4",
+        "evidenceLabel": "No Words (Instrumentals, Pt. 1)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1700932518",
+        "appleArtistId": "1257397468",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/de/album/lovely/1700932518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skeler"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:35.345Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/13/4e/e7134ed0-6ab3-78d8-dde4-d99eebfba9cb/mzaf_16235815605912181029.plus.aac.p.m4a",
+          "sha256": "b4b830b47dabed2ca477d5fe8dd19b029c0e47d69a49a36db70b0c22811477c5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5a972412f702e2b2fd106ae3db3e483a9f0a24631e4f6a33098e1b375287bd04",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171632277670618,
+          "checkedAt": "2026-12-18T03:20:35.345Z",
+          "recordingId": "apple_music:1700932524",
+          "artist": "Skeler",
+          "song": "Lovely",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/13/4e/e7134ed0-6ab3-78d8-dde4-d99eebfba9cb/mzaf_16235815605912181029.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "347c7c351eb9e22b30d8bc1f8dea2d1f7e62f25fa59315be0087965386580212"
+        },
+        "metadataSha256": "1e046be2e6db58b217081cef25dd0ce0824f0948cb4339387bc9f6c88950529e",
+        "anchorRecordingId": "apple_music:1700932523",
+        "anchorArtistName": "Skeler",
+        "anchorTrackName": "In My Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "barnacle boi",
+        "song": "Introspect",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/e2/3e/01e23edf-de39-e977-4890-a8835146b2ed/mzaf_845947937274225157.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e8/ba/65/e8ba65f4-1168-c1b3-8f8e-b22adea8b701/193436360197_introspectartfinal.jpg/600x600bb.jpg",
+        "release_date": "2023-11-11",
+        "duration_sec": "198.4",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/u-were-everything-2-me/1711805973?i=1711805983&uo=4",
+        "source_url": "https://music.apple.com/us/album/introspect/1711805973?i=1711805974&uo=4",
+        "recording_id": "apple_music:1711805974",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "barnacle boi",
+        "song": "Introspect",
+        "recordingUrl": "https://music.apple.com/us/album/introspect/1711805973?i=1711805974&uo=4",
+        "recordingId": "apple_music:1711805974",
+        "provider": "apple_music",
+        "appleTrackId": "1711805974",
+        "releaseTitle": "Introspect - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/e2/3e/01e23edf-de39-e977-4890-a8835146b2ed/mzaf_845947937274225157.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/u-were-everything-2-me/1711805973?i=1711805983&uo=4",
+        "evidenceLabel": "Introspect - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1711805973",
+        "appleArtistId": "268706623",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/introspect/1711805973",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "barnacle boi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:13.543Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/e2/3e/01e23edf-de39-e977-4890-a8835146b2ed/mzaf_845947937274225157.plus.aac.p.m4a",
+          "sha256": "820b5fc19b3ad5dbea40d13e1b093da0273791064ab662b672c049b2e4f1b0ea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016984,
+            "pcmBytes": 5299092
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "abfcc29232d35faf81ad66df18a97f6e3eac8ff46f0419db1c326f9463315a45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.162174711332007,
+          "checkedAt": "2026-12-18T03:31:13.543Z",
+          "recordingId": "apple_music:1711805974",
+          "artist": "barnacle boi",
+          "song": "Introspect",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/e2/3e/01e23edf-de39-e977-4890-a8835146b2ed/mzaf_845947937274225157.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c38e071cb43a7c8c0b88f2130c223bdf17c33d0a7c184dd6ca4218e824dd1fc"
+        },
+        "metadataSha256": "8b10fb8011d16aa9a3f0ecfc413ba6cc32a933f3e2856a918dab50e8275d3110",
+        "anchorRecordingId": "apple_music:1711805983",
+        "anchorArtistName": "barnacle boi",
+        "anchorTrackName": "U Were Everything 2 Me"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "barnacle boi",
+        "song": "Love Hotel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b0/91/b3/b091b355-f717-0fac-2123-b97cf647c20d/mzaf_15568829548470848717.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e8/ba/65/e8ba65f4-1168-c1b3-8f8e-b22adea8b701/193436360197_introspectartfinal.jpg/600x600bb.jpg",
+        "release_date": "2023-10-27",
+        "duration_sec": "203.81",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/u-were-everything-2-me/1711805973?i=1711805983&uo=4",
+        "source_url": "https://music.apple.com/us/album/love-hotel/1711805973?i=1711805976&uo=4",
+        "recording_id": "apple_music:1711805976",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "barnacle boi",
+        "song": "Love Hotel",
+        "recordingUrl": "https://music.apple.com/us/album/love-hotel/1711805973?i=1711805976&uo=4",
+        "recordingId": "apple_music:1711805976",
+        "provider": "apple_music",
+        "appleTrackId": "1711805976",
+        "releaseTitle": "Introspect - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b0/91/b3/b091b355-f717-0fac-2123-b97cf647c20d/mzaf_15568829548470848717.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/u-were-everything-2-me/1711805973?i=1711805983&uo=4",
+        "evidenceLabel": "Introspect - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1711805973",
+        "appleArtistId": "268706623",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/love-hotel/1711805973",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "barnacle boi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:14.514Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b0/91/b3/b091b355-f717-0fac-2123-b97cf647c20d/mzaf_15568829548470848717.plus.aac.p.m4a",
+          "sha256": "33f862ca11290677b9efbe11a4bf21de9020b8a9c44fc2b6ebe0c5894143921d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "abfcc29232d35faf81ad66df18a97f6e3eac8ff46f0419db1c326f9463315a45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1095426373308985,
+          "checkedAt": "2026-12-18T03:31:14.514Z",
+          "recordingId": "apple_music:1711805976",
+          "artist": "barnacle boi",
+          "song": "Love Hotel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b0/91/b3/b091b355-f717-0fac-2123-b97cf647c20d/mzaf_15568829548470848717.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f62d7c2e3fe94df5812f89327c4bd9685267c9d7ced4a62e9372fd2bffbcc87f"
+        },
+        "metadataSha256": "8b10fb8011d16aa9a3f0ecfc413ba6cc32a933f3e2856a918dab50e8275d3110",
+        "anchorRecordingId": "apple_music:1711805983",
+        "anchorArtistName": "barnacle boi",
+        "anchorTrackName": "U Were Everything 2 Me"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "rSUN",
+        "song": "Show You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/45/a8/1045a82d-14b2-b3be-63f9-d30a9c40252b/mzaf_16753637166259668371.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/85/b7/e585b7de-2f83-abeb-acda-9342ce13d8f2/824221.jpg/600x600bb.jpg",
+        "release_date": "2025-07-30",
+        "duration_sec": "228.067",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spiral/1829575545?i=1829575548&uo=4",
+        "source_url": "https://music.apple.com/us/album/show-you/1829575545?i=1829575551&uo=4",
+        "recording_id": "apple_music:1829575551",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "rSUN",
+        "song": "Show You",
+        "recordingUrl": "https://music.apple.com/us/album/show-you/1829575545?i=1829575551&uo=4",
+        "recordingId": "apple_music:1829575551",
+        "provider": "apple_music",
+        "appleTrackId": "1829575551",
+        "releaseTitle": "Spiral - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/45/a8/1045a82d-14b2-b3be-63f9-d30a9c40252b/mzaf_16753637166259668371.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spiral/1829575545?i=1829575548&uo=4",
+        "evidenceLabel": "Spiral - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829575545",
+        "appleArtistId": "1437328848",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/show-you/1829575545",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "rSUN"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:17.497Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/45/a8/1045a82d-14b2-b3be-63f9-d30a9c40252b/mzaf_16753637166259668371.plus.aac.p.m4a",
+          "sha256": "8b648c53f3a35b5c5ffa27597ed621c4698885fd48df4214380259a146ae1eb9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e06c7653699ebcfb3608d21e5483b64baeb43eb7b822acef1e44ddb73cccad64",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1480452189924106,
+          "checkedAt": "2026-12-18T03:29:17.497Z",
+          "recordingId": "apple_music:1829575551",
+          "artist": "rSUN",
+          "song": "Show You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/45/a8/1045a82d-14b2-b3be-63f9-d30a9c40252b/mzaf_16753637166259668371.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f839141aace36f5f7ac5c5674274f3ddf0e1650a90ca43c256e72d40cb9c6cd3"
+        },
+        "metadataSha256": "c401b3aab27d2292a411e75b41e8e12d96fc9d67856a45793699d3a43d5d23f0",
+        "anchorRecordingId": "apple_music:1829575548",
+        "anchorArtistName": "rSUN",
+        "anchorTrackName": "Spiral"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "d:enigma",
+        "song": "French Parsel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/73/ea/5473eafb-4122-da49-478e-c62f1c157615/mzaf_9636569028515902637.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/cf/ba/34cfba31-2569-d908-37e1-380d62c804d1/885288329384.jpg/600x600bb.jpg",
+        "release_date": "2026-09-18",
+        "duration_sec": "164.571",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/numb/6806029373?i=6806029376&uo=4",
+        "source_url": "https://music.apple.com/us/album/french-parsel/6806029373?i=6806029379&uo=4",
+        "recording_id": "apple_music:6806029379",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "d:enigma",
+        "song": "French Parsel",
+        "recordingUrl": "https://music.apple.com/us/album/french-parsel/6806029373?i=6806029379&uo=4",
+        "recordingId": "apple_music:6806029379",
+        "provider": "apple_music",
+        "appleTrackId": "6806029379",
+        "releaseTitle": "Numb / French Parsel - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/73/ea/5473eafb-4122-da49-478e-c62f1c157615/mzaf_9636569028515902637.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/numb/6806029373?i=6806029376&uo=4",
+        "evidenceLabel": "Numb / French Parsel - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6806029373",
+        "appleArtistId": "1550349611",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/french-parsel/6806029373",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "d:enigma"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:16.128Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/73/ea/5473eafb-4122-da49-478e-c62f1c157615/mzaf_9636569028515902637.plus.aac.p.m4a",
+          "sha256": "34d15e5a2c77de44e04fcace7f5039f60504daca17650a712a994debbb96eada",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2958a39c23700d8c1517541a6482c174a15bb3c4b98eb115b22e3e139fc82b3e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1444511356589415,
+          "checkedAt": "2026-12-18T03:29:16.128Z",
+          "recordingId": "apple_music:6806029379",
+          "artist": "d:enigma",
+          "song": "French Parsel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/73/ea/5473eafb-4122-da49-478e-c62f1c157615/mzaf_9636569028515902637.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03a746f354b116052a2d2e939cba1f1cb29d3ee0e4605eb5b9a8a2d6390c1147"
+        },
+        "metadataSha256": "97d67602bf32864ee4ea01fe87b5beed25235ec3fa56702cfdd756c256d30fee",
+        "anchorRecordingId": "apple_music:6806029376",
+        "anchorArtistName": "d:enigma",
+        "anchorTrackName": "Numb"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "KTrek",
+        "song": "Cerne",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/df/e0/aadfe04c-0646-4d7e-5bb0-4f8b809cc70e/mzaf_4147849043080146739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/27/38/8b273867-fb99-f0fd-833a-6e0439af49c9/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-04-14",
+        "duration_sec": "185.379",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pryde/6816581559?i=6816581560&uo=4",
+        "source_url": "https://music.apple.com/us/album/cerne/6816581559?i=6816581561&uo=4",
+        "recording_id": "apple_music:6816581561",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "KTrek",
+        "song": "Cerne",
+        "recordingUrl": "https://music.apple.com/us/album/cerne/6816581559?i=6816581561&uo=4",
+        "recordingId": "apple_music:6816581561",
+        "provider": "apple_music",
+        "appleTrackId": "6816581561",
+        "releaseTitle": "Night City Auras (Side A)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/df/e0/aadfe04c-0646-4d7e-5bb0-4f8b809cc70e/mzaf_4147849043080146739.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pryde/6816581559?i=6816581560&uo=4",
+        "evidenceLabel": "Night City Auras (Side A)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6816581559",
+        "appleArtistId": "1366346669",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/cerne/6816581559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KTrek"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:14.505Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/df/e0/aadfe04c-0646-4d7e-5bb0-4f8b809cc70e/mzaf_4147849043080146739.plus.aac.p.m4a",
+          "sha256": "476cd2515b08f9c99b865c074a78604db19246d94d0f3838e10091e2d44fefa8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "066f4ebadb193de3cdd985f6c3c7d1508a7bb43dca931d012cfb351f6d57f7ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1431442836660195,
+          "checkedAt": "2026-12-18T03:29:14.505Z",
+          "recordingId": "apple_music:6816581561",
+          "artist": "KTrek",
+          "song": "Cerne",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/df/e0/aadfe04c-0646-4d7e-5bb0-4f8b809cc70e/mzaf_4147849043080146739.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e11dd8d83373883b3cfa803779b650efad7698495cf79ab5d1d8c65f71af0c5b"
+        },
+        "metadataSha256": "8ddf1dba2e2e4a2c3271b0dbacb6a4df66bc6b29ece364bfefcc055d076d9396",
+        "anchorRecordingId": "apple_music:6816581560",
+        "anchorArtistName": "KTrek",
+        "anchorTrackName": "Pryde"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "KTrek",
+        "song": "Acuela",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/60/97/4660974b-4a1e-b71d-b9aa-2afa876a138d/mzaf_792352308969558308.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/27/38/8b273867-fb99-f0fd-833a-6e0439af49c9/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-01",
+        "duration_sec": "245.143",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pryde/6816581559?i=6816581560&uo=4",
+        "source_url": "https://music.apple.com/us/album/acuela/6816581559?i=6816581562&uo=4",
+        "recording_id": "apple_music:6816581562",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "KTrek",
+        "song": "Acuela",
+        "recordingUrl": "https://music.apple.com/us/album/acuela/6816581559?i=6816581562&uo=4",
+        "recordingId": "apple_music:6816581562",
+        "provider": "apple_music",
+        "appleTrackId": "6816581562",
+        "releaseTitle": "Night City Auras (Side A)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/60/97/4660974b-4a1e-b71d-b9aa-2afa876a138d/mzaf_792352308969558308.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pryde/6816581559?i=6816581560&uo=4",
+        "evidenceLabel": "Night City Auras (Side A)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6816581559",
+        "appleArtistId": "1366346669",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/acuela/6816581559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KTrek"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:22.556Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/60/97/4660974b-4a1e-b71d-b9aa-2afa876a138d/mzaf_792352308969558308.plus.aac.p.m4a",
+          "sha256": "f626479e66289ac0e91bb34fc8f75a345f783b51edc069fe0258ff91e4cfa1f9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "066f4ebadb193de3cdd985f6c3c7d1508a7bb43dca931d012cfb351f6d57f7ac",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.161590611992567,
+          "checkedAt": "2026-12-18T03:29:22.556Z",
+          "recordingId": "apple_music:6816581562",
+          "artist": "KTrek",
+          "song": "Acuela",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/60/97/4660974b-4a1e-b71d-b9aa-2afa876a138d/mzaf_792352308969558308.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "88c128378d4d39581b1355801fb915b395eb16f982fd3882452fa07d5da558a7"
+        },
+        "metadataSha256": "8ddf1dba2e2e4a2c3271b0dbacb6a4df66bc6b29ece364bfefcc055d076d9396",
+        "anchorRecordingId": "apple_music:6816581560",
+        "anchorArtistName": "KTrek",
+        "anchorTrackName": "Pryde"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Skaen",
+        "song": "Divine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/5e/df/875edf40-ad06-1a5f-9df0-deb88ea10301/mzaf_8620481366103456844.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/8b/0b/948b0b54-106c-8247-2638-5bb0337b3173/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-01-01",
+        "duration_sec": "207.766",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vigilance/6817385991?i=6817385993&uo=4",
+        "source_url": "https://music.apple.com/us/album/divine/6817385991?i=6817385994&uo=4",
+        "recording_id": "apple_music:6817385994",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Skaen",
+        "song": "Divine",
+        "recordingUrl": "https://music.apple.com/us/album/divine/6817385991?i=6817385994&uo=4",
+        "recordingId": "apple_music:6817385994",
+        "provider": "apple_music",
+        "appleTrackId": "6817385994",
+        "releaseTitle": "Vigilance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/5e/df/875edf40-ad06-1a5f-9df0-deb88ea10301/mzaf_8620481366103456844.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vigilance/6817385991?i=6817385993&uo=4",
+        "evidenceLabel": "Vigilance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817385991",
+        "appleArtistId": "6788525817",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/divine/6817385991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skaen"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:14.166Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/5e/df/875edf40-ad06-1a5f-9df0-deb88ea10301/mzaf_8620481366103456844.plus.aac.p.m4a",
+          "sha256": "12d688dfb849ea877ef7ce3db2abc605b77c548d725c0e4947ece24b7f5218c4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c6cdad19e0c7c5e633f1585eea694542c9f25b640ae9d1642ba1e43006b005f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1445512980026376,
+          "checkedAt": "2026-12-18T03:29:14.166Z",
+          "recordingId": "apple_music:6817385994",
+          "artist": "Skaen",
+          "song": "Divine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/5e/df/875edf40-ad06-1a5f-9df0-deb88ea10301/mzaf_8620481366103456844.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c141304972e7f49d7b97c4aac6a3c98f47ae6153b18819f82b369ddb85224ce"
+        },
+        "metadataSha256": "b002bd8154f4f34e0ae2097ed9010bac4a26974b1716b6a465cc84a576a6493c",
+        "anchorRecordingId": "apple_music:6817385993",
+        "anchorArtistName": "Skaen",
+        "anchorTrackName": "Vigilance"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Skaen",
+        "song": "Church Of Sleep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/8a/3a/5a8a3af1-606d-0204-b663-1c2819df18ff/mzaf_17872486296724396454.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/8b/0b/948b0b54-106c-8247-2638-5bb0337b3173/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-01-01",
+        "duration_sec": "208.921",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vigilance/6817385991?i=6817385993&uo=4",
+        "source_url": "https://music.apple.com/us/album/church-of-sleep/6817385991?i=6817385995&uo=4",
+        "recording_id": "apple_music:6817385995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Skaen",
+        "song": "Church Of Sleep",
+        "recordingUrl": "https://music.apple.com/us/album/church-of-sleep/6817385991?i=6817385995&uo=4",
+        "recordingId": "apple_music:6817385995",
+        "provider": "apple_music",
+        "appleTrackId": "6817385995",
+        "releaseTitle": "Vigilance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/8a/3a/5a8a3af1-606d-0204-b663-1c2819df18ff/mzaf_17872486296724396454.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vigilance/6817385991?i=6817385993&uo=4",
+        "evidenceLabel": "Vigilance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817385991",
+        "appleArtistId": "6788525817",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/church-of-sleep/6817385991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skaen"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:20.280Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/8a/3a/5a8a3af1-606d-0204-b663-1c2819df18ff/mzaf_17872486296724396454.plus.aac.p.m4a",
+          "sha256": "9f3558c6993018a3a70604a9e8d91da1bd8f5aa5b65dab2a4f41050a7f73b0c7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c6cdad19e0c7c5e633f1585eea694542c9f25b640ae9d1642ba1e43006b005f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.114943223996699,
+          "checkedAt": "2026-12-18T03:29:20.280Z",
+          "recordingId": "apple_music:6817385995",
+          "artist": "Skaen",
+          "song": "Church Of Sleep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/8a/3a/5a8a3af1-606d-0204-b663-1c2819df18ff/mzaf_17872486296724396454.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d41b17ccd2c633e568c32d10d3e8a63da1069270af7d3f3555949b2fa494adeb"
+        },
+        "metadataSha256": "b002bd8154f4f34e0ae2097ed9010bac4a26974b1716b6a465cc84a576a6493c",
+        "anchorRecordingId": "apple_music:6817385993",
+        "anchorArtistName": "Skaen",
+        "anchorTrackName": "Vigilance"
       }
     }
   ],

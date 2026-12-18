@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "edm_trap",
-  "checkedAt": "2026-12-17T20:08:18.866Z",
+  "checkedAt": "2026-12-18T03:27:43.118Z",
   "records": [
     {
       "row": {
@@ -918,6 +918,2006 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "23c7775d3d71b7853b3d99c7b3abf29debb48406403475f224a9f7f6aeefd59a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Herobust",
+        "song": "Skurt Reynolds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/49/b86949d1-5cc4-0f2a-2935-2e2fd6a0c6fe/mzaf_7840533138868301754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/50/ab/ec50aba1-7e85-557c-beb1-939e5299bbb1/244.jpg/600x600bb.jpg",
+        "release_date": "2016-01-22",
+        "duration_sec": "225.103",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/skurt-reynolds/1074022271?i=1074022273&uo=4",
+        "recording_id": "apple_music:1074022273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Herobust",
+        "song": "Skurt Reynolds",
+        "recordingUrl": "https://music.apple.com/us/album/skurt-reynolds/1074022271?i=1074022273&uo=4",
+        "recordingId": "apple_music:1074022273",
+        "provider": "apple_music",
+        "appleTrackId": "1074022273",
+        "releaseTitle": "I'm Aloud",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/49/b86949d1-5cc4-0f2a-2935-2e2fd6a0c6fe/mzaf_7840533138868301754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Skurt Reynolds",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1074022271",
+        "appleArtistId": "422004310",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/skurt-reynolds/1074022271",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Herobust"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:02.179Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/49/b86949d1-5cc4-0f2a-2935-2e2fd6a0c6fe/mzaf_7840533138868301754.plus.aac.p.m4a",
+          "sha256": "2b32f36a4be594b3bd07ccdbcdbbd782e93c161ed17de1880669ad7b9f1555be",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "26838be89e7e8f8a91f3a89cd9e805bceb2f6e68f79d2f03fc0da8f619f4ee1e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1530364109994813,
+          "checkedAt": "2026-12-18T03:25:02.179Z",
+          "recordingId": "apple_music:1074022273",
+          "artist": "Herobust",
+          "song": "Skurt Reynolds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/49/b86949d1-5cc4-0f2a-2935-2e2fd6a0c6fe/mzaf_7840533138868301754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f45ee6b8dc5b88d4b2e3fe6ae8ff2f8017824d7e4de5783401908d2f62e82a66"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 29,
+          "url": "https://music.apple.com/us/song/skurt-reynolds/1074022273",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Rickyxsan & Dirty Audio",
+        "song": "Gettin' That",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/0c/5a/240c5aea-d5d0-d58d-895d-2c884b02a8b9/mzaf_9967073418663252344.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/78/bb/6678bb69-d2b8-410e-40cc-c570fab46f4e/518.jpg/600x600bb.jpg",
+        "release_date": "2016-05-13",
+        "duration_sec": "169.6",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/gettin-that/1104022209?i=1104022754&uo=4",
+        "recording_id": "apple_music:1104022754",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Rickyxsan & Dirty Audio",
+        "song": "Gettin' That",
+        "recordingUrl": "https://music.apple.com/us/album/gettin-that/1104022209?i=1104022754&uo=4",
+        "recordingId": "apple_music:1104022754",
+        "provider": "apple_music",
+        "appleTrackId": "1104022754",
+        "releaseTitle": "Gettin' That - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/0c/5a/240c5aea-d5d0-d58d-895d-2c884b02a8b9/mzaf_9967073418663252344.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Gettin' That",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1104022209",
+        "appleArtistId": "624828104",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gettin-that/1104022209",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rickyxsan & Dirty Audio"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:09.582Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/0c/5a/240c5aea-d5d0-d58d-895d-2c884b02a8b9/mzaf_9967073418663252344.plus.aac.p.m4a",
+          "sha256": "b6c855ccbba91a3e88bf729e24d3ce1c8a3094a213ac4f166947ce79dfc6b89f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "593d167b78e487d7eb89c6626e96501841a44971c06e48342b9faad2ef27d1e0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1974818499996163,
+          "checkedAt": "2026-12-18T03:25:09.582Z",
+          "recordingId": "apple_music:1104022754",
+          "artist": "Rickyxsan & Dirty Audio",
+          "song": "Gettin' That",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/0c/5a/240c5aea-d5d0-d58d-895d-2c884b02a8b9/mzaf_9967073418663252344.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dcb0b210638bc55b6d379edcf210aeb4e5318628b4ea2c2363c51a37b0d202d7"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 49,
+          "url": "https://music.apple.com/us/song/gettin-that/1104022754",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Keys N Krates",
+        "song": "Dum Dee Dum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/e6/6c/93e66cb0-680d-a817-9adb-075cb1244628/mzaf_2367490742911481762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/38/8a/75388a78-834e-131e-bcb7-ee1d86241ce5/888002957719.png/600x600bb.jpg",
+        "release_date": "2013-09-17",
+        "duration_sec": "192.0",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/dum-dee-dum/1439602789?i=1439602791&uo=4",
+        "recording_id": "apple_music:1439602791",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Keys N Krates",
+        "song": "Dum Dee Dum",
+        "recordingUrl": "https://music.apple.com/us/album/dum-dee-dum/1439602789?i=1439602791&uo=4",
+        "recordingId": "apple_music:1439602791",
+        "provider": "apple_music",
+        "appleTrackId": "1439602791",
+        "releaseTitle": "Solow - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/e6/6c/93e66cb0-680d-a817-9adb-075cb1244628/mzaf_2367490742911481762.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Dum Dee Dum",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439602789",
+        "appleArtistId": "414581461",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dum-dee-dum/1439602789",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keys N Krates"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:01.413Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/e6/6c/93e66cb0-680d-a817-9adb-075cb1244628/mzaf_2367490742911481762.plus.aac.p.m4a",
+          "sha256": "990428ed048a28bbb46c24377a343b0e638e4926b1e00ae3a1e842605b84a16b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cf7c3c58ccb656616bb060cbbc80afed99a6af78a7d7bf9ee06cf7dc317a80c0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1796808050059933,
+          "checkedAt": "2026-12-18T03:25:01.413Z",
+          "recordingId": "apple_music:1439602791",
+          "artist": "Keys N Krates",
+          "song": "Dum Dee Dum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/e6/6c/93e66cb0-680d-a817-9adb-075cb1244628/mzaf_2367490742911481762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dceff4dfff206249fa4631c4aecd6dd9d879a0ce7d62fb64ff79ca6663dd252f"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/dum-dee-dum/1439602791",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Ookay",
+        "song": "Thief",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/df/5d/74df5dd7-5b41-82b9-21e0-f1308f9dc178/mzaf_15696397110675185053.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/99/f9/30/99f93053-8d24-2fdc-129d-0c356f489c8b/00602557145137.rgb.jpg/600x600bb.jpg",
+        "release_date": "2016-03-25",
+        "duration_sec": "239.711",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/thief/1444848590?i=1444848604&uo=4",
+        "recording_id": "apple_music:1444848604",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Ookay",
+        "song": "Thief",
+        "recordingUrl": "https://music.apple.com/us/album/thief/1444848590?i=1444848604&uo=4",
+        "recordingId": "apple_music:1444848604",
+        "provider": "apple_music",
+        "appleTrackId": "1444848604",
+        "releaseTitle": "Thief - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/df/5d/74df5dd7-5b41-82b9-21e0-f1308f9dc178/mzaf_15696397110675185053.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Thief",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444848590",
+        "appleArtistId": "585281644",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/thief/1444848590",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ookay"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:01.048Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/df/5d/74df5dd7-5b41-82b9-21e0-f1308f9dc178/mzaf_15696397110675185053.plus.aac.p.m4a",
+          "sha256": "a5aebeeb99aa26c1ab00832b8ea4408f9c5b321af40be98caede83289a90ae7d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b66b3f1e707d1d9aa070fbb7c8723b6907170a36c68c7b4b860a82852fb0e14a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.156979265321425,
+          "checkedAt": "2026-12-18T03:25:01.048Z",
+          "recordingId": "apple_music:1444848604",
+          "artist": "Ookay",
+          "song": "Thief",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/df/5d/74df5dd7-5b41-82b9-21e0-f1308f9dc178/mzaf_15696397110675185053.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27ce840b55bdb5d1e61489f21ed0a00ef659985eca4765723ab4188d445a5370"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 26,
+          "url": "https://music.apple.com/us/song/thief/1444848604",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Eliminate",
+        "song": "Weeble Wobble",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/a5/91/c8a5917b-0946-31d3-2abe-6438b6984307/mzaf_6483853948872624519.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/65/cc/b065cc1b-0c43-fbff-acd2-47ac1c362f6f/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-03-13",
+        "duration_sec": "190.486",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/weeble-wobble/1453592631?i=1453593154&uo=4",
+        "recording_id": "apple_music:1453593154",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Eliminate",
+        "song": "Weeble Wobble",
+        "recordingUrl": "https://music.apple.com/us/album/weeble-wobble/1453592631?i=1453593154&uo=4",
+        "recordingId": "apple_music:1453593154",
+        "provider": "apple_music",
+        "appleTrackId": "1453593154",
+        "releaseTitle": "Cyber Whale EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/a5/91/c8a5917b-0946-31d3-2abe-6438b6984307/mzaf_6483853948872624519.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Weeble Wobble",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1453592631",
+        "appleArtistId": "455448073",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/weeble-wobble/1453592631",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eliminate"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:04.752Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/a5/91/c8a5917b-0946-31d3-2abe-6438b6984307/mzaf_6483853948872624519.plus.aac.p.m4a",
+          "sha256": "be511f3d17dcefcd87fe6ef97b3bf11b69ecbbc1c345b64b2ce133df68774046",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1ed20df717502de7cf0ddeea8bb42a5a7b1d989346b5256a073fbd7d61b06664",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1442710436732373,
+          "checkedAt": "2026-12-18T03:25:04.752Z",
+          "recordingId": "apple_music:1453593154",
+          "artist": "Eliminate",
+          "song": "Weeble Wobble",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/a5/91/c8a5917b-0946-31d3-2abe-6438b6984307/mzaf_6483853948872624519.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c99a72b1ff185f28fb3af37a508c531b6400a9644d1db3caf6a84122e1a62e27"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/weeble-wobble/1453593154",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Montell2099",
+        "song": "STARS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/ca/e1/3fcae153-da4e-80d2-9f2f-ec20af580da4/mzaf_16756857676329932785.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4c/9c/7e/4c9c7e71-9ba6-4296-1940-4ea2b6f377d6/193436190770_01_img001.jpg/600x600bb.jpg",
+        "release_date": "2019-12-13",
+        "duration_sec": "229.747",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/stars/1490158788?i=1490158790&uo=4",
+        "recording_id": "apple_music:1490158790",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Montell2099",
+        "song": "STARS",
+        "recordingUrl": "https://music.apple.com/us/album/stars/1490158788?i=1490158790&uo=4",
+        "recordingId": "apple_music:1490158790",
+        "provider": "apple_music",
+        "appleTrackId": "1490158790",
+        "releaseTitle": "STARS - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/ca/e1/3fcae153-da4e-80d2-9f2f-ec20af580da4/mzaf_16756857676329932785.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · STARS",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1490158788",
+        "appleArtistId": "1106039851",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/stars/1490158788",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Montell2099"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:06.205Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/ca/e1/3fcae153-da4e-80d2-9f2f-ec20af580da4/mzaf_16756857676329932785.plus.aac.p.m4a",
+          "sha256": "2fb64d0c038a8d163be0d9248a0e144884752eff62535a237571b1555be8e762",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1b7ad931f5fe4f92531f627b3563e1bc1064a366e8a0cf144a134be9704d061f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148411476665654,
+          "checkedAt": "2026-12-18T03:25:06.205Z",
+          "recordingId": "apple_music:1490158790",
+          "artist": "Montell2099",
+          "song": "STARS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/ca/e1/3fcae153-da4e-80d2-9f2f-ec20af580da4/mzaf_16756857676329932785.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9fc9add1da4d190f123b73e3a61b144493080961fea7fa80202d2245a82956f1"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 47,
+          "url": "https://music.apple.com/us/song/stars/1490158790",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Nitti Gritti",
+        "song": "Crack",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/a5/01/e2a50108-d311-3a1d-f56f-0eff1a7df667/mzaf_11537015254092491798.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/4e/ac/3b4eace5-9477-5f79-084b-c82e9054d5a1/8712944590456.jpg/600x600bb.jpg",
+        "release_date": "2018-01-29",
+        "duration_sec": "128.0",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/crack/1501569858?i=1501570279&uo=4",
+        "recording_id": "apple_music:1501570279",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Nitti Gritti",
+        "song": "Crack",
+        "recordingUrl": "https://music.apple.com/us/album/crack/1501569858?i=1501570279&uo=4",
+        "recordingId": "apple_music:1501570279",
+        "provider": "apple_music",
+        "appleTrackId": "1501570279",
+        "releaseTitle": "Crack - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/a5/01/e2a50108-d311-3a1d-f56f-0eff1a7df667/mzaf_11537015254092491798.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Crack",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1501569858",
+        "appleArtistId": "1555528475",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/crack/1501569858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nitti Gritti"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:05.781Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/a5/01/e2a50108-d311-3a1d-f56f-0eff1a7df667/mzaf_11537015254092491798.plus.aac.p.m4a",
+          "sha256": "b5a5bc58bd7d4c42107604cbcdc45f21323ff06ece42584c6c3fb9a144bedc4b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0bf54845161db5b62471111bb3d0cb4a1b429cd7a01d137aa09e3026fee3f789",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147220292333482,
+          "checkedAt": "2026-12-18T03:25:05.781Z",
+          "recordingId": "apple_music:1501570279",
+          "artist": "Nitti Gritti",
+          "song": "Crack",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/a5/01/e2a50108-d311-3a1d-f56f-0eff1a7df667/mzaf_11537015254092491798.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bc6df6985eeab3280e5ce1754fdd73d6007dc0d54005df06ff67dafc0f26e4f"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/crack/1501570279",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Lullaby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f8/e0/17f8e0db-51aa-a472-d7b5-920e7fa64911/mzaf_16906031327192153607.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/fe/0c5ffefc-4dfb-44a6-15f8-91cb07855f86/5000x5000-195164784528-0-0.jpg/600x600bb.jpg",
+        "release_date": "2013-10-04",
+        "duration_sec": "240.039",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "source_url": "https://music.apple.com/us/album/lullaby/1659331623?i=1659331624&uo=4",
+        "recording_id": "apple_music:1659331624",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Lullaby",
+        "recordingUrl": "https://music.apple.com/us/album/lullaby/1659331623?i=1659331624&uo=4",
+        "recordingId": "apple_music:1659331624",
+        "provider": "apple_music",
+        "appleTrackId": "1659331624",
+        "releaseTitle": "Rose Gold",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f8/e0/17f8e0db-51aa-a472-d7b5-920e7fa64911/mzaf_16906031327192153607.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "evidenceLabel": "Rose Gold",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659331623",
+        "appleArtistId": "587956078",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lullaby/1659331623",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hucci"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:36.086Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f8/e0/17f8e0db-51aa-a472-d7b5-920e7fa64911/mzaf_16906031327192153607.plus.aac.p.m4a",
+          "sha256": "bcb9c92d571cf8172dca19efcb6a83e438cdb04baa63494ee1c852f0e86a0572",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08a60ada81ffe85921e411ee11950120048a661f9f7a03438b4ce410819c89a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133041131331183,
+          "checkedAt": "2026-12-18T03:27:36.086Z",
+          "recordingId": "apple_music:1659331624",
+          "artist": "Hucci",
+          "song": "Lullaby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/f8/e0/17f8e0db-51aa-a472-d7b5-920e7fa64911/mzaf_16906031327192153607.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3cc95d8cc7e3804f62dda0a131ca3ee5d16e7b31c270635781a0fbe8ca797a61"
+        },
+        "metadataSha256": "fdc7bc103aaa22b0f2b081f3197dd69ea4d9ca6fa6748883a82a199b21e41d23",
+        "anchorRecordingId": "apple_music:1659331630",
+        "anchorArtistName": "Hucci",
+        "anchorTrackName": "Cashmere"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Mafia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/4d/c8/484dc82b-f885-bb7b-ed2b-5df3a1d3782e/mzaf_15749529537788752673.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/fe/0c5ffefc-4dfb-44a6-15f8-91cb07855f86/5000x5000-195164784528-0-0.jpg/600x600bb.jpg",
+        "release_date": "2013-10-04",
+        "duration_sec": "263.706",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "source_url": "https://music.apple.com/us/album/mafia/1659331623?i=1659331625&uo=4",
+        "recording_id": "apple_music:1659331625",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hucci",
+        "song": "Mafia",
+        "recordingUrl": "https://music.apple.com/us/album/mafia/1659331623?i=1659331625&uo=4",
+        "recordingId": "apple_music:1659331625",
+        "provider": "apple_music",
+        "appleTrackId": "1659331625",
+        "releaseTitle": "Rose Gold",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/4d/c8/484dc82b-f885-bb7b-ed2b-5df3a1d3782e/mzaf_15749529537788752673.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cashmere/1659331623?i=1659331630&uo=4",
+        "evidenceLabel": "Rose Gold",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659331623",
+        "appleArtistId": "587956078",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mafia/1659331623",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hucci"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:37.334Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/4d/c8/484dc82b-f885-bb7b-ed2b-5df3a1d3782e/mzaf_15749529537788752673.plus.aac.p.m4a",
+          "sha256": "47a6a18a3a0bfd86f011c4a17e1cacb4c2b68aa7ec3f31f245be0ee315eff337",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08a60ada81ffe85921e411ee11950120048a661f9f7a03438b4ce410819c89a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1856539543315456,
+          "checkedAt": "2026-12-18T03:27:37.334Z",
+          "recordingId": "apple_music:1659331625",
+          "artist": "Hucci",
+          "song": "Mafia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/4d/c8/484dc82b-f885-bb7b-ed2b-5df3a1d3782e/mzaf_15749529537788752673.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9dbe70efdedccdc39c74f091a31f96e5e98cd482dcce30c6f0e50e80b27c059"
+        },
+        "metadataSha256": "fdc7bc103aaa22b0f2b081f3197dd69ea4d9ca6fa6748883a82a199b21e41d23",
+        "anchorRecordingId": "apple_music:1659331630",
+        "anchorArtistName": "Hucci",
+        "anchorTrackName": "Cashmere"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Mr. Carmack",
+        "song": "Pay (For What)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/cc/9f/32cc9fef-7d1b-1683-4346-ad528af440c4/mzaf_13879131145277799379.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/40/7c/18/407c1876-cce1-57e6-1c4b-e168ad3fa3b4/669158526000_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-01-05",
+        "duration_sec": "191.351",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/pay-for-what/1693509427?i=1693509554&uo=4",
+        "recording_id": "apple_music:1693509554",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Mr. Carmack",
+        "song": "Pay (For What)",
+        "recordingUrl": "https://music.apple.com/us/album/pay-for-what/1693509427?i=1693509554&uo=4",
+        "recordingId": "apple_music:1693509554",
+        "provider": "apple_music",
+        "appleTrackId": "1693509554",
+        "releaseTitle": "Bang, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/cc/9f/32cc9fef-7d1b-1683-4346-ad528af440c4/mzaf_13879131145277799379.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Pay (For What)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1693509427",
+        "appleArtistId": "593735866",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/pay-for-what/1693509427",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mr. Carmack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:11.179Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/cc/9f/32cc9fef-7d1b-1683-4346-ad528af440c4/mzaf_13879131145277799379.plus.aac.p.m4a",
+          "sha256": "74d7875f70597c75b6a4d5c0c4938de1436a7718de7e9beb6cb6b36ae15e37fd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1757a8fb80fc8c9823b960bbdb4a0be3bdcb3c9876c0fe1c84e66f66fd406e66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150144386654692,
+          "checkedAt": "2026-12-18T03:25:11.179Z",
+          "recordingId": "apple_music:1693509554",
+          "artist": "Mr. Carmack",
+          "song": "Pay (For What)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/cc/9f/32cc9fef-7d1b-1683-4346-ad528af440c4/mzaf_13879131145277799379.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c1f653dcbcf178ee01a1104a4dd6f0a0afe1066e122d2cda3fb2ff70c957a57"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 39,
+          "url": "https://music.apple.com/us/song/pay-for-what/1693509554",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Gent & Jawns",
+        "song": "Turn Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/65/86/5965863c-a868-37e6-5c77-e0ebe9c3f7e2/mzaf_3116804656421869582.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/74/a4/e274a4bc-ae2b-4e76-cade-3bf57787624b/854349005352.jpg/600x600bb.jpg",
+        "release_date": "2013-02-10",
+        "duration_sec": "185.753",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/turn-up/1779603916?i=1779604069&uo=4",
+        "recording_id": "apple_music:1779604069",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Gent & Jawns",
+        "song": "Turn Up",
+        "recordingUrl": "https://music.apple.com/us/album/turn-up/1779603916?i=1779604069&uo=4",
+        "recordingId": "apple_music:1779604069",
+        "provider": "apple_music",
+        "appleTrackId": "1779604069",
+        "releaseTitle": "Faded - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/65/86/5965863c-a868-37e6-5c77-e0ebe9c3f7e2/mzaf_3116804656421869582.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Turn Up",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1779603916",
+        "appleArtistId": "560432644",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/turn-up/1779603916",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gent & Jawns"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:07.589Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/65/86/5965863c-a868-37e6-5c77-e0ebe9c3f7e2/mzaf_3116804656421869582.plus.aac.p.m4a",
+          "sha256": "20fc8087fd8cc31193d0eb13c52f40be54428431543556f3c4040df6b2f34508",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "490fcc6d5d53ab59685606c85d4ba153798fe6563a4fbe49720c94e9afeef2d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.165995833657892,
+          "checkedAt": "2026-12-18T03:25:07.589Z",
+          "recordingId": "apple_music:1779604069",
+          "artist": "Gent & Jawns",
+          "song": "Turn Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/65/86/5965863c-a868-37e6-5c77-e0ebe9c3f7e2/mzaf_3116804656421869582.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83a3bd4cb62a8107b0eab70db77153f5357318dffdedd700a0d8f77f77ab7d13"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/turn-up/1779604069",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "BRAIN MELT!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/0a/18/5a0a189b-3194-8a07-c49d-6d28d61fb4a0/mzaf_4260717343855701973.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/f9/8c/31f98ca0-b2c1-7364-8667-a44cbcc6de5d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "184.039",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "source_url": "https://music.apple.com/us/album/brain-melt/1844543007?i=1844543010&uo=4",
+        "recording_id": "apple_music:1844543010",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "BRAIN MELT!",
+        "recordingUrl": "https://music.apple.com/us/album/brain-melt/1844543007?i=1844543010&uo=4",
+        "recordingId": "apple_music:1844543010",
+        "provider": "apple_music",
+        "appleTrackId": "1844543010",
+        "releaseTitle": "EVERYTHING IS STATIC!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/0a/18/5a0a189b-3194-8a07-c49d-6d28d61fb4a0/mzaf_4260717343855701973.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "evidenceLabel": "EVERYTHING IS STATIC!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844543007",
+        "appleArtistId": "1819059012",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/brain-melt/1844543007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sonic Blood"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:40.195Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/0a/18/5a0a189b-3194-8a07-c49d-6d28d61fb4a0/mzaf_4260717343855701973.plus.aac.p.m4a",
+          "sha256": "066145cc70c9642664ec2a486ca5acd526d015e4fbe219393c74f692be40e5aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a910087f4e75142abd4ff74a8e07381b4372d265bd760508d993013a0821d6bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1444045339986433,
+          "checkedAt": "2026-12-18T03:27:40.195Z",
+          "recordingId": "apple_music:1844543010",
+          "artist": "Sonic Blood",
+          "song": "BRAIN MELT!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/0a/18/5a0a189b-3194-8a07-c49d-6d28d61fb4a0/mzaf_4260717343855701973.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9227c9a23f1316d74b44ea04e64bbd75c9bc5c36eae64ff5be5d9c292e924291"
+        },
+        "metadataSha256": "bb508a550519d5b5d0a7bd6c5b96df5e51033ace5c1a939c748ed189d845fe05",
+        "anchorRecordingId": "apple_music:1844543008",
+        "anchorArtistName": "Sonic Blood",
+        "anchorTrackName": "STRAWBERRY MILKSHAKE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "CAFFEINE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/8d/e1/c68de1e3-0a3b-2418-1a87-58763c36b94f/mzaf_34926304328840952.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/f9/8c/31f98ca0-b2c1-7364-8667-a44cbcc6de5d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "193.655",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "source_url": "https://music.apple.com/us/album/caffeine/1844543007?i=1844543012&uo=4",
+        "recording_id": "apple_music:1844543012",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Sonic Blood",
+        "song": "CAFFEINE",
+        "recordingUrl": "https://music.apple.com/us/album/caffeine/1844543007?i=1844543012&uo=4",
+        "recordingId": "apple_music:1844543012",
+        "provider": "apple_music",
+        "appleTrackId": "1844543012",
+        "releaseTitle": "EVERYTHING IS STATIC!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/8d/e1/c68de1e3-0a3b-2418-1a87-58763c36b94f/mzaf_34926304328840952.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strawberry-milkshake/1844543007?i=1844543008&uo=4",
+        "evidenceLabel": "EVERYTHING IS STATIC!",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844543007",
+        "appleArtistId": "1819059012",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/caffeine/1844543007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sonic Blood"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:43.118Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/8d/e1/c68de1e3-0a3b-2418-1a87-58763c36b94f/mzaf_34926304328840952.plus.aac.p.m4a",
+          "sha256": "269f4d3142ce02782ea3ae3037a94db95d581728e48f6f7372d28a2771b5c8df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a910087f4e75142abd4ff74a8e07381b4372d265bd760508d993013a0821d6bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1652908089988463,
+          "checkedAt": "2026-12-18T03:27:43.118Z",
+          "recordingId": "apple_music:1844543012",
+          "artist": "Sonic Blood",
+          "song": "CAFFEINE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/8d/e1/c68de1e3-0a3b-2418-1a87-58763c36b94f/mzaf_34926304328840952.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c858b5a36db7f4778f2014f8bfba4d60bbdf4d1e732f1092e1c703e3753009d4"
+        },
+        "metadataSha256": "bb508a550519d5b5d0a7bd6c5b96df5e51033ace5c1a939c748ed189d845fe05",
+        "anchorRecordingId": "apple_music:1844543008",
+        "anchorArtistName": "Sonic Blood",
+        "anchorTrackName": "STRAWBERRY MILKSHAKE"
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Hudson Mohawke",
+        "song": "Fuse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/99/e8/1f99e84a-f2a5-02d3-1785-c0644b67bb47/mzaf_2044226490329138701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/73/16/43731678-500d-76d6-c7c8-ea38493b295d/0801061018832.png/600x600bb.jpg",
+        "release_date": "2009-10-07",
+        "duration_sec": "192.24",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/fuse/331305005?i=331305202&uo=4",
+        "recording_id": "apple_music:331305202",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Hudson Mohawke",
+        "song": "Fuse",
+        "recordingUrl": "https://music.apple.com/us/album/fuse/331305005?i=331305202&uo=4",
+        "recordingId": "apple_music:331305202",
+        "provider": "apple_music",
+        "appleTrackId": "331305202",
+        "releaseTitle": "Butter",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/99/e8/1f99e84a-f2a5-02d3-1785-c0644b67bb47/mzaf_2044226490329138701.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Fuse",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "331305005",
+        "appleArtistId": "251161309",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fuse/331305005",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hudson Mohawke"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:11.500Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/99/e8/1f99e84a-f2a5-02d3-1785-c0644b67bb47/mzaf_2044226490329138701.plus.aac.p.m4a",
+          "sha256": "bdf4656a33db4791b9a8deaa08f50a19ca2759c701de6c491937dd5ac3e85eb3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1e9dbc2db57f38ee1f3fbd51fba2a48b4084933d7e12d10e2e9e6c417dcff8aa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1495872796670135,
+          "checkedAt": "2026-12-18T03:25:11.500Z",
+          "recordingId": "apple_music:331305202",
+          "artist": "Hudson Mohawke",
+          "song": "Fuse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/99/e8/1f99e84a-f2a5-02d3-1785-c0644b67bb47/mzaf_2044226490329138701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a3817e6df6501a93982d9b9037d7066feb7a3e9dc5f6e170aeaac8ad4605544"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 41,
+          "url": "https://music.apple.com/us/song/fuse/331305202",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "TNGHT",
+        "song": "Goooo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/c7/9d/b0c79d54-613a-357b-a0bd-d52b51d56766/mzaf_18065611623784610251.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/95/fb/8595fb4c-8483-9881-1651-7503d88eaa97/0801061933739.png/600x600bb.jpg",
+        "release_date": "2012-07-21",
+        "duration_sec": "201.41",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/goooo/539650970?i=539650979&uo=4",
+        "recording_id": "apple_music:539650979",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "TNGHT",
+        "song": "Goooo",
+        "recordingUrl": "https://music.apple.com/us/album/goooo/539650970?i=539650979&uo=4",
+        "recordingId": "apple_music:539650979",
+        "provider": "apple_music",
+        "appleTrackId": "539650979",
+        "releaseTitle": "TNGHT - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/c7/9d/b0c79d54-613a-357b-a0bd-d52b51d56766/mzaf_18065611623784610251.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Goooo",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "539650970",
+        "appleArtistId": "547267476",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/goooo/539650970",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNGHT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:01.972Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/c7/9d/b0c79d54-613a-357b-a0bd-d52b51d56766/mzaf_18065611623784610251.plus.aac.p.m4a",
+          "sha256": "1f2206403cc4a52469837004263d2b707c69b31eb5313db6c0c681dd29874f38",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ef9a39d06d58c49c57aac168eeb2399bbb113e7251c767750e8a0673e03c2bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1168590220106216,
+          "checkedAt": "2026-12-18T03:25:01.972Z",
+          "recordingId": "apple_music:539650979",
+          "artist": "TNGHT",
+          "song": "Goooo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/c7/9d/b0c79d54-613a-357b-a0bd-d52b51d56766/mzaf_18065611623784610251.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f03fccea48041ee680c11e6a5544cebceb356a4259d52082a5e29c15e232d0b0"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/goooo/539650979",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "ETC!ETC! & Brillz",
+        "song": "Swoop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/07/82/9f0782da-a8f2-75f9-7225-be08a1d1cc25/mzaf_2933195573664910405.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/a0/b0/19a0b0ae-9aef-af54-0b14-34823e6a0903/338.jpg/600x600bb.jpg",
+        "release_date": "2012-09-25",
+        "duration_sec": "221.519",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/swoop/560432632?i=560432918&uo=4",
+        "recording_id": "apple_music:560432918",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "ETC!ETC! & Brillz",
+        "song": "Swoop",
+        "recordingUrl": "https://music.apple.com/us/album/swoop/560432632?i=560432918&uo=4",
+        "recordingId": "apple_music:560432918",
+        "provider": "apple_music",
+        "appleTrackId": "560432918",
+        "releaseTitle": "Jeffree's, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/07/82/9f0782da-a8f2-75f9-7225-be08a1d1cc25/mzaf_2933195573664910405.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Swoop",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "560432632",
+        "appleArtistId": "379814037",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/swoop/560432632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ETC!ETC! & Brillz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:08.120Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/07/82/9f0782da-a8f2-75f9-7225-be08a1d1cc25/mzaf_2933195573664910405.plus.aac.p.m4a",
+          "sha256": "bcd030f4adf87008fbc60b3617a4232388ad1073d8da0320521a68e317fde8bb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f326cd0f40b06f05688c3c613a84f87fa00387c89fe317bc339a71377e09f1fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1878110023347848,
+          "checkedAt": "2026-12-18T03:25:08.120Z",
+          "recordingId": "apple_music:560432918",
+          "artist": "ETC!ETC! & Brillz",
+          "song": "Swoop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/07/82/9f0782da-a8f2-75f9-7225-be08a1d1cc25/mzaf_2933195573664910405.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5228008d5bd5112396295c2dbbd2d746fae2a897f3b4df66eafacc9e4f441b64"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 32,
+          "url": "https://music.apple.com/us/song/swoop/560432918",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Antiserum & Mayhem",
+        "song": "Trippy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f2/2c/e5f22cf2-9c00-34e3-ecf6-3a9ea4cce193/mzaf_1433951356457026095.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5e/5b/4e/5e5b4e47-d0e7-25c2-ee42-2d1cf1eca239/816769015946.jpg/600x600bb.jpg",
+        "release_date": "2013-03-12",
+        "duration_sec": "217.622",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/trippy/610053154?i=610054010&uo=4",
+        "recording_id": "apple_music:610054010",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Antiserum & Mayhem",
+        "song": "Trippy",
+        "recordingUrl": "https://music.apple.com/us/album/trippy/610053154?i=610054010&uo=4",
+        "recordingId": "apple_music:610054010",
+        "provider": "apple_music",
+        "appleTrackId": "610054010",
+        "releaseTitle": "Bangladesh / Trippy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f2/2c/e5f22cf2-9c00-34e3-ecf6-3a9ea4cce193/mzaf_1433951356457026095.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Trippy",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "610053154",
+        "appleArtistId": "292581599",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/trippy/610053154",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Antiserum & Mayhem"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:12.578Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f2/2c/e5f22cf2-9c00-34e3-ecf6-3a9ea4cce193/mzaf_1433951356457026095.plus.aac.p.m4a",
+          "sha256": "42fb9e7a521e44ec39ce5dbf7a7829cc534b17d18ac4a2393a097fed803f000d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21ee3686bb401162eeb0b337e0dfda6d6520ff8614fe4a8a25a6259784e2510a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1869034306578006,
+          "checkedAt": "2026-12-18T03:25:12.578Z",
+          "recordingId": "apple_music:610054010",
+          "artist": "Antiserum & Mayhem",
+          "song": "Trippy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f2/2c/e5f22cf2-9c00-34e3-ecf6-3a9ea4cce193/mzaf_1433951356457026095.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d7d5305c68f36655d26f6b26327c3d25832e41b3a1fae55748f407928a185cc"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 34,
+          "url": "https://music.apple.com/us/song/trippy/610054010",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Rustie",
+        "song": "Slasherr",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/22/a4/4822a432-0162-f432-cad6-978a012fdec8/mzaf_17154109649222293745.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/e3/8d/41/e38d4149-2738-bd8f-9b9f-36cdb0993ae9/Rustie-Triadzz-Slasherr-NMBRS30-digital-1400x1400.jpg/600x600bb.jpg",
+        "release_date": "2013-03-05",
+        "duration_sec": "218.483",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/slasherr/612280546?i=612280547&uo=4",
+        "recording_id": "apple_music:612280547",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Rustie",
+        "song": "Slasherr",
+        "recordingUrl": "https://music.apple.com/us/album/slasherr/612280546?i=612280547&uo=4",
+        "recordingId": "apple_music:612280547",
+        "provider": "apple_music",
+        "appleTrackId": "612280547",
+        "releaseTitle": "Slasherr - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/22/a4/4822a432-0162-f432-cad6-978a012fdec8/mzaf_17154109649222293745.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Slasherr",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "612280546",
+        "appleArtistId": "269380425",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/slasherr/612280546",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rustie"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:09.840Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/22/a4/4822a432-0162-f432-cad6-978a012fdec8/mzaf_17154109649222293745.plus.aac.p.m4a",
+          "sha256": "e7e691ca39db249f65a6a65d58b0ef07e68341653069cac88a169122703c5db0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ac4815e8cc34ef9ad10dbeed1528e6c10dc6b749c4e596eeebe7033a923825b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2016899513394157,
+          "checkedAt": "2026-12-18T03:25:09.840Z",
+          "recordingId": "apple_music:612280547",
+          "artist": "Rustie",
+          "song": "Slasherr",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/22/a4/4822a432-0162-f432-cad6-978a012fdec8/mzaf_17154109649222293745.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de024d7e52b7069dd689a221b73f272c979db61c1f213f3eb568d86e986c459e"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 24,
+          "url": "https://music.apple.com/us/song/slasherr/612280547",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Bro Safari",
+        "song": "The Drop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/4c/18/584c189f-c42a-aaa1-46c9-f66ef1b7e70d/mzaf_3566319290543159564.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/af/36/04/af3604b4-dd2a-f0fb-e140-c96471dcf28f/859711378324_cover.tif/600x600bb.jpg",
+        "release_date": "2013-05-21",
+        "duration_sec": "229.851",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/the-drop/724843204?i=724843536&uo=4",
+        "recording_id": "apple_music:724843536",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Bro Safari",
+        "song": "The Drop",
+        "recordingUrl": "https://music.apple.com/us/album/the-drop/724843204?i=724843536&uo=4",
+        "recordingId": "apple_music:724843536",
+        "provider": "apple_music",
+        "appleTrackId": "724843536",
+        "releaseTitle": "The Drop - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/4c/18/584c189f-c42a-aaa1-46c9-f66ef1b7e70d/mzaf_3566319290543159564.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · The Drop",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724843204",
+        "appleArtistId": "395671510",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-drop/724843204",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bro Safari"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:04.320Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/4c/18/584c189f-c42a-aaa1-46c9-f66ef1b7e70d/mzaf_3566319290543159564.plus.aac.p.m4a",
+          "sha256": "05e8ef6606a65ea422d2ac633861ddffb6fa5afc451f79a64d4560a938fb0258",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9d69b9f60689315d6600a28bd65020c16e090fddd909e6f656da9bab6aa01eaf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.123931112327723,
+          "checkedAt": "2026-12-18T03:25:04.320Z",
+          "recordingId": "apple_music:724843536",
+          "artist": "Bro Safari",
+          "song": "The Drop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/4c/18/584c189f-c42a-aaa1-46c9-f66ef1b7e70d/mzaf_3566319290543159564.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8982b4a6b19db73fe6f88fe5e6d5e00bef9bc42b4dfa89053d652e44dbe3e355"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/the-drop/724843536",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Dillon Francis & DJ Snake",
+        "song": "Get Low",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/93/df/4993df61-4fae-b889-0307-489251697f42/mzaf_3970469590409556014.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/93/33/36933300-8b4b-54e6-a769-86cf41224ae4/dj.wqaosoav.jpg/600x600bb.jpg",
+        "release_date": "2014-02-11",
+        "duration_sec": "212.777",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/get-low/898408993?i=898408997&uo=4",
+        "recording_id": "apple_music:898408997",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Dillon Francis & DJ Snake",
+        "song": "Get Low",
+        "recordingUrl": "https://music.apple.com/us/album/get-low/898408993?i=898408997&uo=4",
+        "recordingId": "apple_music:898408997",
+        "provider": "apple_music",
+        "appleTrackId": "898408997",
+        "releaseTitle": "Money Sucks, Friends Rule",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/93/df/4993df61-4fae-b889-0307-489251697f42/mzaf_3970469590409556014.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Get Low",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "898408993",
+        "appleArtistId": "366828522",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-low/898408993",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dillon Francis & DJ Snake"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:07.226Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/93/df/4993df61-4fae-b889-0307-489251697f42/mzaf_3970469590409556014.plus.aac.p.m4a",
+          "sha256": "0c6af8f1469eda2a8bde47550ed250f99271b90ae68a306f715eac8c41b99ac2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6906853e384a543b630a59b4bb71a9b0bff4be2ea8b8b88e0af2bad62d844c3c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143717021669153,
+          "checkedAt": "2026-12-18T03:25:07.226Z",
+          "recordingId": "apple_music:898408997",
+          "artist": "Dillon Francis & DJ Snake",
+          "song": "Get Low",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/93/df/4993df61-4fae-b889-0307-489251697f42/mzaf_3970469590409556014.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "296e333a857a0e9a59aafc5ba95c96cfc45bc090fd9a7a55b39ac310fdb24b94"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 16,
+          "url": "https://music.apple.com/us/song/get-low/898408997",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Party Thieves & ATLiens",
+        "song": "Chief",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/42/f7/4b42f738-10ae-48f5-a4e0-5418fa23a5a4/mzaf_6751738117552424239.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/32/0a/34320a13-ae2d-d6bc-e3fe-2a05f6f90fcf/812388026622_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-02-17",
+        "duration_sec": "182.069",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "source_url": "https://music.apple.com/us/album/chief/988504235?i=988504254&uo=4",
+        "recording_id": "apple_music:988504254",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Party Thieves & ATLiens",
+        "song": "Chief",
+        "recordingUrl": "https://music.apple.com/us/album/chief/988504235?i=988504254&uo=4",
+        "recordingId": "apple_music:988504254",
+        "provider": "apple_music",
+        "appleTrackId": "988504254",
+        "releaseTitle": "Main Course Presents YEAR TWO: The Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/42/f7/4b42f738-10ae-48f5-a4e0-5418fa23a5a4/mzaf_6751738117552424239.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trap-essentials/pl.02be033a86a145b79db0f97be00a9d8e",
+        "evidenceLabel": "Apple Music Dance · Trap Essentials · Chief",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "988504235",
+        "appleArtistId": "771781416",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/chief/988504235",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Party Thieves & ATLiens"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:07.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/42/f7/4b42f738-10ae-48f5-a4e0-5418fa23a5a4/mzaf_6751738117552424239.plus.aac.p.m4a",
+          "sha256": "0e73de47bbdea77f026cbe36126444026e70a06a7de9de7b1fd05bf96c19b9d5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b276ca23378a156726119fcf6ce4c8991507641a75c7fc55af8930b44d87e871",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.158085288675034,
+          "checkedAt": "2026-12-18T03:25:07.920Z",
+          "recordingId": "apple_music:988504254",
+          "artist": "Party Thieves & ATLiens",
+          "song": "Chief",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/42/f7/4b42f738-10ae-48f5-a4e0-5418fa23a5a4/mzaf_6751738117552424239.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6cea47e0ff508a53f818dbcf00aa0f24cf14112a859bbe61e022250e0bade9e5"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Trap Essentials",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/chief/988504254",
+          "observedAt": "2026-12-18T03:19:08.337Z",
+          "sha256": "086152d3f7223c736c4dc4ad19d84f80085cf35b9a42ab93603c2a3b9c66a293"
         }
       }
     }

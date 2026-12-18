@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "future_house",
-  "checkedAt": "2026-12-15T01:03:14.453Z",
+  "checkedAt": "2026-12-18T03:24:16.477Z",
   "records": [
     {
       "row": {
@@ -1032,6 +1032,1830 @@
           "extraPlayCalls": 0,
           "receiptSha256": "cb2cc6781c8f28e14cdaba23a6bf67f0747ada3f298d942da6f5e91189e95f67",
           "approvedInputRecordSha256": "8a0c6d2be5b275083e4a04a84ed7b9dc9ffc4a4615978dbeac1e3c9229e76345"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Curbi & Jess Ball",
+        "song": "Lied To",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/e5/0c/34e50cd0-d698-ca3b-cbda-a07bc0e928dd/mzaf_11474971187001527007.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/a7/40/d6a740ba-717e-7f3f-062b-1a9ec145d086/190295076870.jpg/600x600bb.jpg",
+        "release_date": "2020-12-11",
+        "duration_sec": "160.786",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/lied-to/1539912178?i=1539912179&uo=4",
+        "recording_id": "apple_music:1539912179",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Curbi & Jess Ball",
+        "song": "Lied To",
+        "recordingUrl": "https://music.apple.com/us/album/lied-to/1539912178?i=1539912179&uo=4",
+        "recordingId": "apple_music:1539912179",
+        "provider": "apple_music",
+        "appleTrackId": "1539912179",
+        "releaseTitle": "Lied To - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/e5/0c/34e50cd0-d698-ca3b-cbda-a07bc0e928dd/mzaf_11474971187001527007.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Lied To",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1539912178",
+        "appleArtistId": "973161812",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lied-to/1539912178",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Curbi & Jess Ball"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:16.477Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/e5/0c/34e50cd0-d698-ca3b-cbda-a07bc0e928dd/mzaf_11474971187001527007.plus.aac.p.m4a",
+          "sha256": "f5b13d3b95c3b868c34b1f83f5e0fe090eb74bf666dcc6a147a4eb3a984e2916",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81903184e11a4739b89a013562c8808a8adba430e8b877266480e95ad426c3f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1479580313434257,
+          "checkedAt": "2026-12-18T03:24:16.477Z",
+          "recordingId": "apple_music:1539912179",
+          "artist": "Curbi & Jess Ball",
+          "song": "Lied To",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/e5/0c/34e50cd0-d698-ca3b-cbda-a07bc0e928dd/mzaf_11474971187001527007.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de9c902490f137cbec57e9b4089cf548b7e531e6f3f1f935918e4ade76b9714c"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/lied-to/1539912179",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Firebeatz",
+        "song": "Let's Get Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/52/6e/00526ee4-e653-c417-7f1f-eb696aab7dce/mzaf_13100268124951044935.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/ca/5a/50ca5ac9-de6d-05eb-4386-2877bd3e172d/190295063122.jpg/600x600bb.jpg",
+        "release_date": "2020-12-11",
+        "duration_sec": "193.171",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/lets-get-down/1541026345?i=1541026694&uo=4",
+        "recording_id": "apple_music:1541026694",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Firebeatz",
+        "song": "Let's Get Down",
+        "recordingUrl": "https://music.apple.com/us/album/lets-get-down/1541026345?i=1541026694&uo=4",
+        "recordingId": "apple_music:1541026694",
+        "provider": "apple_music",
+        "appleTrackId": "1541026694",
+        "releaseTitle": "Let's Get Down - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/52/6e/00526ee4-e653-c417-7f1f-eb696aab7dce/mzaf_13100268124951044935.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Let's Get Down",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1541026345",
+        "appleArtistId": "292301214",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lets-get-down/1541026345",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Firebeatz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:09.875Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/52/6e/00526ee4-e653-c417-7f1f-eb696aab7dce/mzaf_13100268124951044935.plus.aac.p.m4a",
+          "sha256": "2f1a46ba236faf8ffae8af98ff926eefb8243c76ab30051531764ede75a2ede1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7ef5ef302275e3aa7af188ee756a6c7f8b1ee55a5ae5d4a33ef19cac614bc48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1776552493339385,
+          "checkedAt": "2026-12-18T03:24:09.875Z",
+          "recordingId": "apple_music:1541026694",
+          "artist": "Firebeatz",
+          "song": "Let's Get Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/52/6e/00526ee4-e653-c417-7f1f-eb696aab7dce/mzaf_13100268124951044935.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cc2612a52123d86908c62ee64f9fbc62c4087d88354a644d9d20c980fd1e0fa"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 43,
+          "url": "https://music.apple.com/us/song/lets-get-down/1541026694",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Steff da Campo & Brieuc",
+        "song": "Closer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/15/0b/4a150b74-61e4-8f5f-377a-6765757d449d/mzaf_7378043777891900486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e1/e2/6d/e1e26d61-d895-e178-5012-c01cf34cdbb8/190295047184.jpg/600x600bb.jpg",
+        "release_date": "2021-01-15",
+        "duration_sec": "209.761",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/closer/1544451392?i=1544451907&uo=4",
+        "recording_id": "apple_music:1544451907",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Steff da Campo & Brieuc",
+        "song": "Closer",
+        "recordingUrl": "https://music.apple.com/us/album/closer/1544451392?i=1544451907&uo=4",
+        "recordingId": "apple_music:1544451907",
+        "provider": "apple_music",
+        "appleTrackId": "1544451907",
+        "releaseTitle": "Closer - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/15/0b/4a150b74-61e4-8f5f-377a-6765757d449d/mzaf_7378043777891900486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Closer",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1544451392",
+        "appleArtistId": "292736883",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/closer/1544451392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steff da Campo & Brieuc"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:13.582Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/15/0b/4a150b74-61e4-8f5f-377a-6765757d449d/mzaf_7378043777891900486.plus.aac.p.m4a",
+          "sha256": "124fe0a32eb64a914b7dbd9efe4502f9e32cc2478ac68e2db98c356a9b0310ac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1391089bdc9a10ebc61e9aae737005a8ec75073494f73536f0fb94a6c149f768",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1447366639991254,
+          "checkedAt": "2026-12-18T03:24:13.582Z",
+          "recordingId": "apple_music:1544451907",
+          "artist": "Steff da Campo & Brieuc",
+          "song": "Closer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/15/0b/4a150b74-61e4-8f5f-377a-6765757d449d/mzaf_7378043777891900486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b772284067c3d72449e4d88149f5dc1b5fbb4fb04443fad96a4c970e7ff0812"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 47,
+          "url": "https://music.apple.com/us/song/closer/1544451907",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Jordan Oliver & Triple M",
+        "song": "Worry",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/22/28/e5222869-a6b8-f801-0758-766a7df75281/mzaf_11977294873379021450.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/16/18/cf16188a-a810-d02a-5a3c-5693f026e8c6/190295021061.jpg/600x600bb.jpg",
+        "release_date": "2021-02-15",
+        "duration_sec": "173.333",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/worry/1549545186?i=1549545187&uo=4",
+        "recording_id": "apple_music:1549545187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Jordan Oliver & Triple M",
+        "song": "Worry",
+        "recordingUrl": "https://music.apple.com/us/album/worry/1549545186?i=1549545187&uo=4",
+        "recordingId": "apple_music:1549545187",
+        "provider": "apple_music",
+        "appleTrackId": "1549545187",
+        "releaseTitle": "Worry - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/22/28/e5222869-a6b8-f801-0758-766a7df75281/mzaf_11977294873379021450.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Worry",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1549545186",
+        "appleArtistId": "164054517",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/worry/1549545186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jordan Oliver & Triple M"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:12.764Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/22/28/e5222869-a6b8-f801-0758-766a7df75281/mzaf_11977294873379021450.plus.aac.p.m4a",
+          "sha256": "fa5f4ac9b033b7e71c14ae2a1da94af2eec515437e2a4dd9f18c00f3cf48ea2a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "155347403a733ee9f421209c87992cf01ffb96e05ab76ac3b5a2bdd605c583cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.103193532998071,
+          "checkedAt": "2026-12-18T03:24:12.764Z",
+          "recordingId": "apple_music:1549545187",
+          "artist": "Jordan Oliver & Triple M",
+          "song": "Worry",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/22/28/e5222869-a6b8-f801-0758-766a7df75281/mzaf_11977294873379021450.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bbc9115a326ec593648eebd92643588502b8f9c8e8cf5440ae0616e5d6ba7ee"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 44,
+          "url": "https://music.apple.com/us/song/worry/1549545187",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Phil The Beat & ILIRA",
+        "song": "Anytime",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/42/4b/b8424bf1-ff85-9dd9-781c-2bbeb344260f/mzaf_7827255290540024455.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f7/44/98/f74498ee-3e63-8a80-2644-43139bb7d9de/190296769146.jpg/600x600bb.jpg",
+        "release_date": "2021-03-05",
+        "duration_sec": "148.5",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/anytime/1553135726?i=1553136075&uo=4",
+        "recording_id": "apple_music:1553136075",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Phil The Beat & ILIRA",
+        "song": "Anytime",
+        "recordingUrl": "https://music.apple.com/us/album/anytime/1553135726?i=1553136075&uo=4",
+        "recordingId": "apple_music:1553136075",
+        "provider": "apple_music",
+        "appleTrackId": "1553136075",
+        "releaseTitle": "Anytime - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/42/4b/b8424bf1-ff85-9dd9-781c-2bbeb344260f/mzaf_7827255290540024455.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Anytime",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553135726",
+        "appleArtistId": "955887072",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/anytime/1553135726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phil The Beat & ILIRA"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:15.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/42/4b/b8424bf1-ff85-9dd9-781c-2bbeb344260f/mzaf_7827255290540024455.plus.aac.p.m4a",
+          "sha256": "a1e3f217e3c93666323cb24adf04a9c4c34340e406a967ff255c4ac83cebe53f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a2cb8501079bd0746fbba44165e143db7946a8f3263101b2c02511510d936489",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1049255040015273,
+          "checkedAt": "2026-12-18T03:24:15.923Z",
+          "recordingId": "apple_music:1553136075",
+          "artist": "Phil The Beat & ILIRA",
+          "song": "Anytime",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/42/4b/b8424bf1-ff85-9dd9-781c-2bbeb344260f/mzaf_7827255290540024455.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "50fb672405f97dba03be789e3e5c6992599f2f884499612c299ffd890583e537"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/anytime/1553136075",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Sick Individuals",
+        "song": "All Of My Heart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f7/6c/9a/f76c9af9-ee60-1b25-0d43-6ca225577828/mzaf_4272477626217855309.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/aa/7d/d1aa7d0a-6017-81a8-c07a-debf6cef000c/190296765018.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "163.361",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/all-of-my-heart/1553791206?i=1553791209&uo=4",
+        "recording_id": "apple_music:1553791209",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Sick Individuals",
+        "song": "All Of My Heart",
+        "recordingUrl": "https://music.apple.com/us/album/all-of-my-heart/1553791206?i=1553791209&uo=4",
+        "recordingId": "apple_music:1553791209",
+        "provider": "apple_music",
+        "appleTrackId": "1553791209",
+        "releaseTitle": "All Of My Heart - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f7/6c/9a/f76c9af9-ee60-1b25-0d43-6ca225577828/mzaf_4272477626217855309.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · All Of My Heart",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553791206",
+        "appleArtistId": "270362240",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/all-of-my-heart/1553791206",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sick Individuals"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:06.018Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f7/6c/9a/f76c9af9-ee60-1b25-0d43-6ca225577828/mzaf_4272477626217855309.plus.aac.p.m4a",
+          "sha256": "1b3d97d3b989cc918e373b5c9e13dc3f190ecc58aa9cd9e8cb519143453d0f44",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "499cb180f2e0989821f566dc9015896413820d509725535bac1bc86e1f1ef257",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1831965316657795,
+          "checkedAt": "2026-12-18T03:24:06.018Z",
+          "recordingId": "apple_music:1553791209",
+          "artist": "Sick Individuals",
+          "song": "All Of My Heart",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f7/6c/9a/f76c9af9-ee60-1b25-0d43-6ca225577828/mzaf_4272477626217855309.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "61e35706ab22feb0f3c6758f893a51d94d2f21e6fd8f6b3f787049d16088abe7"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/all-of-my-heart/1553791209",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Jay Hardway",
+        "song": "In My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/6e/75/e5/6e75e519-4774-0407-02ce-6efc72533af2/mzaf_9258026764982053232.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/a8/11/97a8111e-2707-eaa6-43c4-8b7a5550b479/190296729133.jpg/600x600bb.jpg",
+        "release_date": "2021-04-09",
+        "duration_sec": "168.406",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/in-my-head/1559626215?i=1559626219&uo=4",
+        "recording_id": "apple_music:1559626219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Jay Hardway",
+        "song": "In My Head",
+        "recordingUrl": "https://music.apple.com/us/album/in-my-head/1559626215?i=1559626219&uo=4",
+        "recordingId": "apple_music:1559626219",
+        "provider": "apple_music",
+        "appleTrackId": "1559626219",
+        "releaseTitle": "In My Head - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/6e/75/e5/6e75e519-4774-0407-02ce-6efc72533af2/mzaf_9258026764982053232.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · In My Head",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1559626215",
+        "appleArtistId": "616082435",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/in-my-head/1559626215",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jay Hardway"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:10.254Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/6e/75/e5/6e75e519-4774-0407-02ce-6efc72533af2/mzaf_9258026764982053232.plus.aac.p.m4a",
+          "sha256": "01b5c556412c678c35a769fcc7a2991a3bcd132ca7d705d7e76f59ac8f8006fe",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ba622446fc53e35696a51c50955596f37aae14b74e843112b4d112d3026d36c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152976828336072,
+          "checkedAt": "2026-12-18T03:24:10.254Z",
+          "recordingId": "apple_music:1559626219",
+          "artist": "Jay Hardway",
+          "song": "In My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/6e/75/e5/6e75e519-4774-0407-02ce-6efc72533af2/mzaf_9258026764982053232.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b26037b10d4f2fce7e3c1731d726bf929a8a72ad23035a41093bae1b7899e899"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/in-my-head/1559626219",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Badjokes",
+        "song": "The Pain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/22/c2/40/22c24067-7d1e-b3a9-92d7-374a37713fd2/mzaf_14659008894797389849.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/90/7b/34/907b3490-4768-14f2-42b9-973ca1faf2c5/190296713552.jpg/600x600bb.jpg",
+        "release_date": "2021-04-30",
+        "duration_sec": "180.923",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/the-pain/1561188526?i=1561188532&uo=4",
+        "recording_id": "apple_music:1561188532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Badjokes",
+        "song": "The Pain",
+        "recordingUrl": "https://music.apple.com/us/album/the-pain/1561188526?i=1561188532&uo=4",
+        "recordingId": "apple_music:1561188532",
+        "provider": "apple_music",
+        "appleTrackId": "1561188532",
+        "releaseTitle": "The Pain - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/22/c2/40/22c24067-7d1e-b3a9-92d7-374a37713fd2/mzaf_14659008894797389849.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · The Pain",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1561188526",
+        "appleArtistId": "905805664",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-pain/1561188526",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Badjokes"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:06.657Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/22/c2/40/22c24067-7d1e-b3a9-92d7-374a37713fd2/mzaf_14659008894797389849.plus.aac.p.m4a",
+          "sha256": "9b740dc44ce530f59a6fef1fbdb818d68fa45608965d21c88d2187dae27ca1d3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f5b822010b62515eb21281b8515db7d0629d159b960b4bed05c4f55151ed2796",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142381746334712,
+          "checkedAt": "2026-12-18T03:24:06.657Z",
+          "recordingId": "apple_music:1561188532",
+          "artist": "Badjokes",
+          "song": "The Pain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/22/c2/40/22c24067-7d1e-b3a9-92d7-374a37713fd2/mzaf_14659008894797389849.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ccd55f9f4f6181d247722458b139977eb5c3d7d8989301ab1564f58004fe9cf"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 19,
+          "url": "https://music.apple.com/us/song/the-pain/1561188532",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Cheyenne Giles",
+        "song": "Jump Around",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/af/e0/c3afe016-c826-3b22-e204-59d19af5f452/mzaf_13571972260487724667.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/5b/e6/205be67b-5d7e-534d-fad3-837756ca9544/190296697715.jpg/600x600bb.jpg",
+        "release_date": "2021-05-07",
+        "duration_sec": "206.832",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/jump-around/1563066675?i=1563066685&uo=4",
+        "recording_id": "apple_music:1563066685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Cheyenne Giles",
+        "song": "Jump Around",
+        "recordingUrl": "https://music.apple.com/us/album/jump-around/1563066675?i=1563066685&uo=4",
+        "recordingId": "apple_music:1563066685",
+        "provider": "apple_music",
+        "appleTrackId": "1563066685",
+        "releaseTitle": "Jump Around - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/af/e0/c3afe016-c826-3b22-e204-59d19af5f452/mzaf_13571972260487724667.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Jump Around",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1563066675",
+        "appleArtistId": "1393924053",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/jump-around/1563066675",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cheyenne Giles"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:08.656Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/af/e0/c3afe016-c826-3b22-e204-59d19af5f452/mzaf_13571972260487724667.plus.aac.p.m4a",
+          "sha256": "fa21b3811d643c88e26a07720fe7b1f5a78e6ffbe45f234cd07d2652f1b2f7de",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ba596ce3c7d8f7e828927854d8c54a6da64c3eb9898ceaeac2add585d0aacd4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176121447663114,
+          "checkedAt": "2026-12-18T03:24:08.656Z",
+          "recordingId": "apple_music:1563066685",
+          "artist": "Cheyenne Giles",
+          "song": "Jump Around",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/af/e0/c3afe016-c826-3b22-e204-59d19af5f452/mzaf_13571972260487724667.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "69f3165bbf328ef1b15ddf4fd560265059dfe98c0c387c8cda54f3d259b083ed"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 30,
+          "url": "https://music.apple.com/us/song/jump-around/1563066685",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "HÄWK",
+        "song": "Alone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/60/83/b1608319-3a5c-6b0b-8c8f-9110a6650a50/mzaf_17429927941130719261.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9f/eb/dc/9febdcdc-b07b-bb41-ae81-170c62f747df/190296670978.jpg/600x600bb.jpg",
+        "release_date": "2021-06-04",
+        "duration_sec": "149.76",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/alone/1566890302?i=1566890307&uo=4",
+        "recording_id": "apple_music:1566890307",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "HÄWK",
+        "song": "Alone",
+        "recordingUrl": "https://music.apple.com/us/album/alone/1566890302?i=1566890307&uo=4",
+        "recordingId": "apple_music:1566890307",
+        "provider": "apple_music",
+        "appleTrackId": "1566890307",
+        "releaseTitle": "Alone - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/60/83/b1608319-3a5c-6b0b-8c8f-9110a6650a50/mzaf_17429927941130719261.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Alone",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1566890302",
+        "appleArtistId": "1019190860",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/alone/1566890302",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "HÄWK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:09.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/60/83/b1608319-3a5c-6b0b-8c8f-9110a6650a50/mzaf_17429927941130719261.plus.aac.p.m4a",
+          "sha256": "c16ce82580b75d00905a737d0ed048b7b5d0cd2a4195936f6b53c0c01ccc68dc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "360bb9040385a19be6e9ae568bb4c0c6216d0d0d89c4a9f2562cc09d34eee980",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143821700655926,
+          "checkedAt": "2026-12-18T03:24:09.920Z",
+          "recordingId": "apple_music:1566890307",
+          "artist": "HÄWK",
+          "song": "Alone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/60/83/b1608319-3a5c-6b0b-8c8f-9110a6650a50/mzaf_17429927941130719261.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a52d4169da1e5d53696aaee9efdd79a9a58d08077200a9bacd24b25b58c9e0a8"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 38,
+          "url": "https://music.apple.com/us/song/alone/1566890307",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Bougenvilla, Mairee & Nathalie Blue",
+        "song": "Bad Option",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/f3/4e/0df34e37-ed11-99f0-d5c6-e3e733bd4a09/mzaf_1228313309781410648.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b3/e3/04/b3e30423-5345-d539-784b-0ebd7679c0c1/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-28",
+        "duration_sec": "166.462",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/bad-option/1567243530?i=1567243531&uo=4",
+        "recording_id": "apple_music:1567243531",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Bougenvilla, Mairee & Nathalie Blue",
+        "song": "Bad Option",
+        "recordingUrl": "https://music.apple.com/us/album/bad-option/1567243530?i=1567243531&uo=4",
+        "recordingId": "apple_music:1567243531",
+        "provider": "apple_music",
+        "appleTrackId": "1567243531",
+        "releaseTitle": "Bad Option - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/f3/4e/0df34e37-ed11-99f0-d5c6-e3e733bd4a09/mzaf_1228313309781410648.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Bad Option",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1567243530",
+        "appleArtistId": "640568272",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/bad-option/1567243530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bougenvilla, Mairee & Nathalie Blue"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:14.315Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/f3/4e/0df34e37-ed11-99f0-d5c6-e3e733bd4a09/mzaf_1228313309781410648.plus.aac.p.m4a",
+          "sha256": "615634bca629d646ab64759b94ff785ecaa628c5ce93ee6199709454ffc3ed4a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f05e50f5552bfbb92ff6d6604d58dd8cbb4772058a855ca4afe80d511bf8b8f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2036693590002336,
+          "checkedAt": "2026-12-18T03:24:14.315Z",
+          "recordingId": "apple_music:1567243531",
+          "artist": "Bougenvilla, Mairee & Nathalie Blue",
+          "song": "Bad Option",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/f3/4e/0df34e37-ed11-99f0-d5c6-e3e733bd4a09/mzaf_1228313309781410648.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97b8c866555484a35afad393e63f1a1e8b60dd7b3672f6a91699e851d852cd6a"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 20,
+          "url": "https://music.apple.com/us/song/bad-option/1567243531",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Robbie Mendez",
+        "song": "Out Of My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/7a/7c/907a7c18-5fa1-39f8-5849-d341b167d7d5/mzaf_14138676912679257056.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/26/42/4c/26424c38-d851-f5f6-68f2-f467bb28b90a/190296653353.jpg/600x600bb.jpg",
+        "release_date": "2021-06-11",
+        "duration_sec": "161.91",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/out-of-my-head/1568286574?i=1568286996&uo=4",
+        "recording_id": "apple_music:1568286996",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Robbie Mendez",
+        "song": "Out Of My Head",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-my-head/1568286574?i=1568286996&uo=4",
+        "recordingId": "apple_music:1568286996",
+        "provider": "apple_music",
+        "appleTrackId": "1568286996",
+        "releaseTitle": "Out Of My Head - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/7a/7c/907a7c18-5fa1-39f8-5849-d341b167d7d5/mzaf_14138676912679257056.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Out Of My Head",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1568286574",
+        "appleArtistId": "575623328",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/out-of-my-head/1568286574",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robbie Mendez"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:05.914Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/7a/7c/907a7c18-5fa1-39f8-5849-d341b167d7d5/mzaf_14138676912679257056.plus.aac.p.m4a",
+          "sha256": "06da6d74d0a30ae407bf57ee4b941cb341a0fb118d54430f3cce1c27c12e6104",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ce85db6fc9af4cc276a968fe53497cd988f78316eca1da7faefe7b5f5cd8cce3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1682405966669798,
+          "checkedAt": "2026-12-18T03:24:05.914Z",
+          "recordingId": "apple_music:1568286996",
+          "artist": "Robbie Mendez",
+          "song": "Out Of My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/7a/7c/907a7c18-5fa1-39f8-5849-d341b167d7d5/mzaf_14138676912679257056.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7bbac45e3e449b3f9f418119b9cf136e1520e1acde4d0109825e6a72248e429c"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 16,
+          "url": "https://music.apple.com/us/song/out-of-my-head/1568286996",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "ESH & Kaan Pars",
+        "song": "Sometimes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/3f/b4/e63fb48b-7a11-934c-37e6-2696e45d0082/mzaf_17937586164115494471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0d/9a/20/0d9a2089-b872-bb2b-44fe-5402d7147300/190296641107.jpg/600x600bb.jpg",
+        "release_date": "2021-06-25",
+        "duration_sec": "157.143",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/sometimes/1569679223?i=1569679225&uo=4",
+        "recording_id": "apple_music:1569679225",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "ESH & Kaan Pars",
+        "song": "Sometimes",
+        "recordingUrl": "https://music.apple.com/us/album/sometimes/1569679223?i=1569679225&uo=4",
+        "recordingId": "apple_music:1569679225",
+        "provider": "apple_music",
+        "appleTrackId": "1569679225",
+        "releaseTitle": "Sometimes - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/3f/b4/e63fb48b-7a11-934c-37e6-2696e45d0082/mzaf_17937586164115494471.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Sometimes",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1569679223",
+        "appleArtistId": "1451227081",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sometimes/1569679223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ESH & Kaan Pars"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:11.587Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/3f/b4/e63fb48b-7a11-934c-37e6-2696e45d0082/mzaf_17937586164115494471.plus.aac.p.m4a",
+          "sha256": "9cb1f15b25e4e1d7e78529a2b7fbd9b34725c53795a4e348f52099144f0b1544",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c5edd875a34f7e6c21018658a1b2d9cc9c2f924b4124759cbd1752d4df00af54",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198841755326009,
+          "checkedAt": "2026-12-18T03:24:11.587Z",
+          "recordingId": "apple_music:1569679225",
+          "artist": "ESH & Kaan Pars",
+          "song": "Sometimes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/3f/b4/e63fb48b-7a11-934c-37e6-2696e45d0082/mzaf_17937586164115494471.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af20d19246cfa94a6863b506780af913c9154a96f8d0a0dee153b9b4fbb24bb5"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 29,
+          "url": "https://music.apple.com/us/song/sometimes/1569679225",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Plastik Funk & Inpetto",
+        "song": "I'll Be the One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/2a/f6/db2af6e8-5b92-5417-47f0-bc97d2d12d58/mzaf_2467828995087595469.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/7a/0e/497a0eff-112e-80c1-1fbc-e466dfaa09b4/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-06-18",
+        "duration_sec": "177.903",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/ill-be-the-one/1570442313?i=1570442314&uo=4",
+        "recording_id": "apple_music:1570442314",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Plastik Funk & Inpetto",
+        "song": "I'll Be the One",
+        "recordingUrl": "https://music.apple.com/us/album/ill-be-the-one/1570442313?i=1570442314&uo=4",
+        "recordingId": "apple_music:1570442314",
+        "provider": "apple_music",
+        "appleTrackId": "1570442314",
+        "releaseTitle": "I'll Be the One - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/2a/f6/db2af6e8-5b92-5417-47f0-bc97d2d12d58/mzaf_2467828995087595469.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · I'll Be the One",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1570442313",
+        "appleArtistId": "90797184",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/ill-be-the-one/1570442313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastik Funk & Inpetto"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:12.219Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/2a/f6/db2af6e8-5b92-5417-47f0-bc97d2d12d58/mzaf_2467828995087595469.plus.aac.p.m4a",
+          "sha256": "3ec276539666552b89cb04cadd198bdf0bbce71a17a2c1e7cd5a6b041d03d67d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd360429259521ccb90193dc764d4a42100a60ec14ef8bc4b2a575afcd30105e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1534379436690445,
+          "checkedAt": "2026-12-18T03:24:12.219Z",
+          "recordingId": "apple_music:1570442314",
+          "artist": "Plastik Funk & Inpetto",
+          "song": "I'll Be the One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/2a/f6/db2af6e8-5b92-5417-47f0-bc97d2d12d58/mzaf_2467828995087595469.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06754b48e83ca29c0bcb67c9d2bd17ea273e3a470fd0fc59b54efe3fe1298f3d"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/ill-be-the-one/1570442314",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Breathe Carolina & Raven & Kreyn",
+        "song": "Vibes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/31/fc/db31fcbf-a7b2-872c-3284-de00edfdc71f/mzaf_17360488772970064694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e7/ff/52/e7ff523e-62b3-921b-e566-36afbb159332/190295117955.jpg/600x600bb.jpg",
+        "release_date": "2021-03-05",
+        "duration_sec": "137.461",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/vibes/1570634334?i=1570634345&uo=4",
+        "recording_id": "apple_music:1570634345",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Breathe Carolina & Raven & Kreyn",
+        "song": "Vibes",
+        "recordingUrl": "https://music.apple.com/us/album/vibes/1570634334?i=1570634345&uo=4",
+        "recordingId": "apple_music:1570634345",
+        "provider": "apple_music",
+        "appleTrackId": "1570634345",
+        "releaseTitle": "Vibes - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/31/fc/db31fcbf-a7b2-872c-3284-de00edfdc71f/mzaf_17360488772970064694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Vibes",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1570634334",
+        "appleArtistId": "269267799",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/vibes/1570634334",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Breathe Carolina & Raven & Kreyn"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:13.852Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/31/fc/db31fcbf-a7b2-872c-3284-de00edfdc71f/mzaf_17360488772970064694.plus.aac.p.m4a",
+          "sha256": "7146e2dc5dd3f404428d0cfceb5a1a72251b00a137339338cab09c99dc1c5556",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7999238443623e6f08b1572233e0af857d03ad830bd2182c8e8a2767adb137e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1562502056659087,
+          "checkedAt": "2026-12-18T03:24:13.852Z",
+          "recordingId": "apple_music:1570634345",
+          "artist": "Breathe Carolina & Raven & Kreyn",
+          "song": "Vibes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/31/fc/db31fcbf-a7b2-872c-3284-de00edfdc71f/mzaf_17360488772970064694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04964a3906c195ee76f713f95374d590469080115c6f66d04613bf0ad6907e61"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/vibes/1570634345",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Bancali",
+        "song": "About You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/f0/b2/99f0b253-12e0-3060-f736-55ea5b777f48/mzaf_7497493902385017527.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ce/21/68ce214e-2e57-ab2d-3e8a-f00dfe73fd5e/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-06-25",
+        "duration_sec": "161.81",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/about-you/1570869321?i=1570869322&uo=4",
+        "recording_id": "apple_music:1570869322",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Bancali",
+        "song": "About You",
+        "recordingUrl": "https://music.apple.com/us/album/about-you/1570869321?i=1570869322&uo=4",
+        "recordingId": "apple_music:1570869322",
+        "provider": "apple_music",
+        "appleTrackId": "1570869322",
+        "releaseTitle": "About You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/f0/b2/99f0b253-12e0-3060-f736-55ea5b777f48/mzaf_7497493902385017527.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · About You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1570869321",
+        "appleArtistId": "1094984917",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/about-you/1570869321",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bancali"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:07.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/f0/b2/99f0b253-12e0-3060-f736-55ea5b777f48/mzaf_7497493902385017527.plus.aac.p.m4a",
+          "sha256": "8a2bd4bb351d64e479f4f25785ff7f15fc6fed379bfed5020cf1d32d2ba9aa41",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0d45801a027dde1f4b229c6edd46ce44436b05f4547a2706681bd201dfe07008",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1330387376666557,
+          "checkedAt": "2026-12-18T03:24:07.077Z",
+          "recordingId": "apple_music:1570869322",
+          "artist": "Bancali",
+          "song": "About You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/f0/b2/99f0b253-12e0-3060-f736-55ea5b777f48/mzaf_7497493902385017527.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "85264f2edf1d57e772fc2a5f08d5de57a82a7bfbb6b8e0ca9a6231078ad59773"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 18,
+          "url": "https://music.apple.com/us/song/about-you/1570869322",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Axel Boy & NuBass",
+        "song": "We House You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/4a/48/5d4a48da-a519-12a7-72d8-3f9425b2efc3/mzaf_14166736882599695704.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/94/91/be/9491bedf-a986-f026-06f9-3b824b5406b1/190296637155.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "150.698",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/we-house-you/1571162926?i=1571162928&uo=4",
+        "recording_id": "apple_music:1571162928",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Axel Boy & NuBass",
+        "song": "We House You",
+        "recordingUrl": "https://music.apple.com/us/album/we-house-you/1571162926?i=1571162928&uo=4",
+        "recordingId": "apple_music:1571162928",
+        "provider": "apple_music",
+        "appleTrackId": "1571162928",
+        "releaseTitle": "We House You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/4a/48/5d4a48da-a519-12a7-72d8-3f9425b2efc3/mzaf_14166736882599695704.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · We House You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1571162926",
+        "appleArtistId": "571908208",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/we-house-you/1571162926",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Axel Boy & NuBass"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:15.413Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/4a/48/5d4a48da-a519-12a7-72d8-3f9425b2efc3/mzaf_14166736882599695704.plus.aac.p.m4a",
+          "sha256": "c408070304b98bfc920064080dca99b73e7f49dd80274019cdf1fa03854be735",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dd951b71ee8e2ebde011c66297f61a9bb47be678f8e6d1594e9efd48d2a40d5b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181183182338205,
+          "checkedAt": "2026-12-18T03:24:15.413Z",
+          "recordingId": "apple_music:1571162928",
+          "artist": "Axel Boy & NuBass",
+          "song": "We House You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/4a/48/5d4a48da-a519-12a7-72d8-3f9425b2efc3/mzaf_14166736882599695704.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f5aa59334f604f626987890888e573329b9b5b58be957249ce0c3878916cd3f"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 21,
+          "url": "https://music.apple.com/us/song/we-house-you/1571162928",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Cim & Skinz & Kris Kiss",
+        "song": "Hurricane",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/e0/9a/c3e09aaf-5d45-dca8-26a1-3a4a9bf5cd62/mzaf_1478324624226663766.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/49/d8/0749d808-ccea-03bd-525b-43d276d98cdd/5059805077958_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "141.943",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/hurricane/1571262652?i=1571262654&uo=4",
+        "recording_id": "apple_music:1571262654",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Cim & Skinz & Kris Kiss",
+        "song": "Hurricane",
+        "recordingUrl": "https://music.apple.com/us/album/hurricane/1571262652?i=1571262654&uo=4",
+        "recordingId": "apple_music:1571262654",
+        "provider": "apple_music",
+        "appleTrackId": "1571262654",
+        "releaseTitle": "Hurricane - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/e0/9a/c3e09aaf-5d45-dca8-26a1-3a4a9bf5cd62/mzaf_1478324624226663766.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Hurricane",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1571262652",
+        "appleArtistId": "1571262653",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hurricane/1571262652",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cim & Skinz & Kris Kiss"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:15.892Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/e0/9a/c3e09aaf-5d45-dca8-26a1-3a4a9bf5cd62/mzaf_1478324624226663766.plus.aac.p.m4a",
+          "sha256": "716ca28265eb4e1964cb0b726cb18c28633f91a404f153e6e88b65c174d87298",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "958d16ceca3cc3169b5a274a085f7b8cd07ccd9b4ae80caf08ca8cad618a09c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1597740259914002,
+          "checkedAt": "2026-12-18T03:24:15.892Z",
+          "recordingId": "apple_music:1571262654",
+          "artist": "Cim & Skinz & Kris Kiss",
+          "song": "Hurricane",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/e0/9a/c3e09aaf-5d45-dca8-26a1-3a4a9bf5cd62/mzaf_1478324624226663766.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2f622a93be1882d1e9cebf17d502aa67dc142a2611bd9fc19ce75ebfb17c3ae"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 17,
+          "url": "https://music.apple.com/us/song/hurricane/1571262654",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Paul Mendez",
+        "song": "Live In the Moment",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/a5/cb/24a5cbb8-5767-a237-03c6-04f030b1b643/mzaf_5326868791451765443.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/c3/ad/b7c3ad05-d332-1c57-797f-71ed25cddfbf/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "210.804",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "source_url": "https://music.apple.com/us/album/live-in-the-moment/1808096537?i=1808096538&uo=4",
+        "recording_id": "apple_music:1808096538",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Paul Mendez",
+        "song": "Live In the Moment",
+        "recordingUrl": "https://music.apple.com/us/album/live-in-the-moment/1808096537?i=1808096538&uo=4",
+        "recordingId": "apple_music:1808096538",
+        "provider": "apple_music",
+        "appleTrackId": "1808096538",
+        "releaseTitle": "Live In the Moment - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/a5/cb/24a5cbb8-5767-a237-03c6-04f030b1b643/mzaf_5326868791451765443.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-house/pl.86cd8c8c3e51422c99805fbf9bf4fe73",
+        "evidenceLabel": "Spinnin’ Records · Future House · Live In the Moment",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1808096537",
+        "appleArtistId": "6545294",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/live-in-the-moment/1808096537",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Mendez"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:07.611Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/a5/cb/24a5cbb8-5767-a237-03c6-04f030b1b643/mzaf_5326868791451765443.plus.aac.p.m4a",
+          "sha256": "603bb28c3f2ff5eba1af9a9d09b012fcdc1f25d3cc31c3dd59ffd717f2db8b2c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ad11995c2576e91702ade8e499145ec593893eb06553a7c9271d1997a74538d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1510393906683554,
+          "checkedAt": "2026-12-18T03:24:07.611Z",
+          "recordingId": "apple_music:1808096538",
+          "artist": "Paul Mendez",
+          "song": "Live In the Moment",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/a5/cb/24a5cbb8-5767-a237-03c6-04f030b1b643/mzaf_5326868791451765443.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f64a8f319bc5b0104d649641fe783d66b8494c6f6d1268bd10f984067c88852"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Future House ",
+          "position": 28,
+          "url": "https://music.apple.com/us/song/live-in-the-moment/1808096538",
+          "observedAt": "2026-12-18T03:19:02.447Z",
+          "sha256": "158624aee8919e81a6dddc56e7b1a600dee9264807432f8dbc08dc5600e03eb9"
         }
       }
     }

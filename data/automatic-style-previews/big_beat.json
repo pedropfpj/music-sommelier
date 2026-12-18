@@ -2595,12 +2595,1300 @@
           "receiptSha256": "08cab9ea4112908d99c3c61e37e97e78ad8ef82c1ceb020880c4cf997f334aa2"
         }
       }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Mint Royale",
+        "song": "Blue Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/de/f8/c7def830-470d-d3b1-0644-ee9110cc319b/mzaf_8847578845856265537.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/2e/16/d02e163a-c45c-c48a-e661-a95be64515a5/5037880002836_1.jpg/600x600bb.jpg",
+        "release_date": "2002-09-09",
+        "duration_sec": "256.213",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sexiest-man-in-jamaica/1090119192?i=1090119373&uo=4",
+        "source_url": "https://music.apple.com/us/album/blue-song/1090119192?i=1090119219&uo=4",
+        "recording_id": "apple_music:1090119219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Mint Royale",
+        "song": "Blue Song",
+        "recordingUrl": "https://music.apple.com/us/album/blue-song/1090119192?i=1090119219&uo=4",
+        "recordingId": "apple_music:1090119219",
+        "provider": "apple_music",
+        "appleTrackId": "1090119219",
+        "releaseTitle": "Dancehall Places",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/de/f8/c7def830-470d-d3b1-0644-ee9110cc319b/mzaf_8847578845856265537.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sexiest-man-in-jamaica/1090119192?i=1090119373&uo=4",
+        "evidenceLabel": "Dancehall Places",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1090119192",
+        "appleArtistId": "278053",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/blue-song/1090119192",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mint Royale"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:40.256Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/de/f8/c7def830-470d-d3b1-0644-ee9110cc319b/mzaf_8847578845856265537.plus.aac.p.m4a",
+          "sha256": "4906005bb30ce47fcade3d8f6b9607f7abaef9de52aa628277994b6f0b5322ec",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9cd6f8be3ae6931a50cd31603c5dbf3746b0ff7d0a84ed14f5e67de937b15e6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191854789002453,
+          "checkedAt": "2026-12-18T03:26:40.256Z",
+          "recordingId": "apple_music:1090119219",
+          "artist": "Mint Royale",
+          "song": "Blue Song",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/de/f8/c7def830-470d-d3b1-0644-ee9110cc319b/mzaf_8847578845856265537.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bb7f83430f9e141443aab6d5193871951d4070bcc90b11f4f746772dafdb783"
+        },
+        "metadataSha256": "55db8c243c1113a9d7e4d2f5d413f88598422400d2d5a5e2ccf20eb11144a2b1",
+        "anchorRecordingId": "apple_music:1090119373",
+        "anchorArtistName": "Mint Royale",
+        "anchorTrackName": "Sexiest Man in Jamaica"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Propellerheads",
+        "song": "Velvet Pants",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/4d/70/154d7044-0b86-1225-707c-7cac4f554fc8/mzaf_512451242514519805.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/72/31/2f7231ae-1531-4bea-d025-22e13bb7f2ed/cover.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "347.027",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/comingtogetcha/1396678787?i=1396679401&uo=4",
+        "source_url": "https://music.apple.com/us/album/velvet-pants/1396678787?i=1396678792&uo=4",
+        "recording_id": "apple_music:1396678792",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Propellerheads",
+        "song": "Velvet Pants",
+        "recordingUrl": "https://music.apple.com/us/album/velvet-pants/1396678787?i=1396678792&uo=4",
+        "recordingId": "apple_music:1396678792",
+        "provider": "apple_music",
+        "appleTrackId": "1396678792",
+        "releaseTitle": "Decksandrumsandrockandroll 20th Anniversary",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/4d/70/154d7044-0b86-1225-707c-7cac4f554fc8/mzaf_512451242514519805.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/comingtogetcha/1396678787?i=1396679401&uo=4",
+        "evidenceLabel": "Decksandrumsandrockandroll 20th Anniversary",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1396678787",
+        "appleArtistId": "3444766",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/velvet-pants/1396678787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Propellerheads"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:37.630Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/4d/70/154d7044-0b86-1225-707c-7cac4f554fc8/mzaf_512451242514519805.plus.aac.p.m4a",
+          "sha256": "a5edffb11487865e3e45ec0b0e0038e377be92bc3f79efb91ddd0e33bffa0f1b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "253b1a41a060a09d497e8552259db4f185ec0c2a946f8cc5658619b5a6285af6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1645372153454225,
+          "checkedAt": "2026-12-18T03:19:37.630Z",
+          "recordingId": "apple_music:1396678792",
+          "artist": "Propellerheads",
+          "song": "Velvet Pants",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/4d/70/154d7044-0b86-1225-707c-7cac4f554fc8/mzaf_512451242514519805.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15f4bb3ad44803d620ffa715fd80d55405cadc4333a5ae2803372f0aeda1f8e0"
+        },
+        "metadataSha256": "55db8c243c1113a9d7e4d2f5d413f88598422400d2d5a5e2ccf20eb11144a2b1",
+        "anchorRecordingId": "apple_music:1396679401",
+        "anchorArtistName": "Propellerheads",
+        "anchorTrackName": "Comingtogetcha"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Propellerheads",
+        "song": "Winning Style",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/49/b5/e649b519-f7bb-1818-dc8f-815eddcaca94/mzaf_4694531358201823792.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/72/31/2f7231ae-1531-4bea-d025-22e13bb7f2ed/cover.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "358.467",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/comingtogetcha/1396678787?i=1396679401&uo=4",
+        "source_url": "https://music.apple.com/us/album/winning-style/1396678787?i=1396678798&uo=4",
+        "recording_id": "apple_music:1396678798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Propellerheads",
+        "song": "Winning Style",
+        "recordingUrl": "https://music.apple.com/us/album/winning-style/1396678787?i=1396678798&uo=4",
+        "recordingId": "apple_music:1396678798",
+        "provider": "apple_music",
+        "appleTrackId": "1396678798",
+        "releaseTitle": "Decksandrumsandrockandroll 20th Anniversary",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/49/b5/e649b519-f7bb-1818-dc8f-815eddcaca94/mzaf_4694531358201823792.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/comingtogetcha/1396678787?i=1396679401&uo=4",
+        "evidenceLabel": "Decksandrumsandrockandroll 20th Anniversary",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1396678787",
+        "appleArtistId": "3444766",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/winning-style/1396678787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Propellerheads"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:39.029Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/49/b5/e649b519-f7bb-1818-dc8f-815eddcaca94/mzaf_4694531358201823792.plus.aac.p.m4a",
+          "sha256": "e2f81793e53f57057b6a7f1d3b379ae969b67586980dc8268042560a6fc60dd7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "253b1a41a060a09d497e8552259db4f185ec0c2a946f8cc5658619b5a6285af6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1974576883371393,
+          "checkedAt": "2026-12-18T03:19:39.029Z",
+          "recordingId": "apple_music:1396678798",
+          "artist": "Propellerheads",
+          "song": "Winning Style",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/49/b5/e649b519-f7bb-1818-dc8f-815eddcaca94/mzaf_4694531358201823792.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "607de17a455934c19fe9bbba166f626e7921abd447952c69c334e9150f7de567"
+        },
+        "metadataSha256": "55db8c243c1113a9d7e4d2f5d413f88598422400d2d5a5e2ccf20eb11144a2b1",
+        "anchorRecordingId": "apple_music:1396679401",
+        "anchorArtistName": "Propellerheads",
+        "anchorTrackName": "Comingtogetcha"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Lo Fidelity Allstars",
+        "song": "Warming Up the Brain Farm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/6d/78/386d7816-cbad-a184-ed60-b4abf9e8200b/mzaf_13798879231595841309.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0d/6f/1a/0d6f1a84-1729-67da-39ba-311bc3ed1d64/5025425550836.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "174.84",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/will-i-get-out-of-jail/1436211726?i=1436212157&uo=4",
+        "source_url": "https://music.apple.com/gb/album/warming-up-the-brain-farm/1436211726?i=1436211728&uo=4",
+        "recording_id": "apple_music:1436211728",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Lo Fidelity Allstars",
+        "song": "Warming Up the Brain Farm",
+        "recordingUrl": "https://music.apple.com/gb/album/warming-up-the-brain-farm/1436211726?i=1436211728&uo=4",
+        "recordingId": "apple_music:1436211728",
+        "provider": "apple_music",
+        "appleTrackId": "1436211728",
+        "releaseTitle": "How to Operate With a Blown Mind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/6d/78/386d7816-cbad-a184-ed60-b4abf9e8200b/mzaf_13798879231595841309.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/will-i-get-out-of-jail/1436211726?i=1436212157&uo=4",
+        "evidenceLabel": "How to Operate With a Blown Mind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1436211726",
+        "appleArtistId": "893946",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/warming-up-the-brain-farm/1436211726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lo Fidelity Allstars"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:34.366Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/6d/78/386d7816-cbad-a184-ed60-b4abf9e8200b/mzaf_13798879231595841309.plus.aac.p.m4a",
+          "sha256": "5862ae376a4666f7a02b129d5676b27e9ca8c2634796921e3981d877dbfe140d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab09414788e812d250789f5ff4e9319076cc1dcc7875b0b6493103732c89f0e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1484680850038838,
+          "checkedAt": "2026-12-18T03:26:34.366Z",
+          "recordingId": "apple_music:1436211728",
+          "artist": "Lo Fidelity Allstars",
+          "song": "Warming Up the Brain Farm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/6d/78/386d7816-cbad-a184-ed60-b4abf9e8200b/mzaf_13798879231595841309.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2049c44736c2c643d510fb39a692fc43b31a11377a7ed76223815d7d9bfd994a"
+        },
+        "metadataSha256": "67d4bb8b88a32d881bc3615193c1e9cc82503fe58e7f4f414a815f4fc3a3314b",
+        "anchorRecordingId": "apple_music:1436212157",
+        "anchorArtistName": "Lo Fidelity Allstars",
+        "anchorTrackName": "Will I Get Out of Jail"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Lo Fidelity Allstars",
+        "song": "Kool Roc Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/f3/6c/83f36c5a-1613-471f-5de8-78f138f42458/mzaf_16903618032549284052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0d/6f/1a/0d6f1a84-1729-67da-39ba-311bc3ed1d64/5025425550836.jpg/600x600bb.jpg",
+        "release_date": "1996-06-01",
+        "duration_sec": "460.32",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/will-i-get-out-of-jail/1436211726?i=1436212157&uo=4",
+        "source_url": "https://music.apple.com/gb/album/kool-roc-bass/1436211726?i=1436211729&uo=4",
+        "recording_id": "apple_music:1436211729",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Lo Fidelity Allstars",
+        "song": "Kool Roc Bass",
+        "recordingUrl": "https://music.apple.com/gb/album/kool-roc-bass/1436211726?i=1436211729&uo=4",
+        "recordingId": "apple_music:1436211729",
+        "provider": "apple_music",
+        "appleTrackId": "1436211729",
+        "releaseTitle": "How to Operate With a Blown Mind",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/f3/6c/83f36c5a-1613-471f-5de8-78f138f42458/mzaf_16903618032549284052.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/will-i-get-out-of-jail/1436211726?i=1436212157&uo=4",
+        "evidenceLabel": "How to Operate With a Blown Mind",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1436211726",
+        "appleArtistId": "893946",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/kool-roc-bass/1436211726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lo Fidelity Allstars"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:38.174Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/f3/6c/83f36c5a-1613-471f-5de8-78f138f42458/mzaf_16903618032549284052.plus.aac.p.m4a",
+          "sha256": "cdb63abf4326dcd8a3d7f5238521750c546ef4b6274227cd5e8865333d5bb4d3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab09414788e812d250789f5ff4e9319076cc1dcc7875b0b6493103732c89f0e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.102006138996202,
+          "checkedAt": "2026-12-18T03:26:38.174Z",
+          "recordingId": "apple_music:1436211729",
+          "artist": "Lo Fidelity Allstars",
+          "song": "Kool Roc Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/f3/6c/83f36c5a-1613-471f-5de8-78f138f42458/mzaf_16903618032549284052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "41ca944b0b812d21987c791609f330cdf82b02d8be3ade4befb16a44e9dcfbb9"
+        },
+        "metadataSha256": "67d4bb8b88a32d881bc3615193c1e9cc82503fe58e7f4f414a815f4fc3a3314b",
+        "anchorRecordingId": "apple_music:1436212157",
+        "anchorArtistName": "Lo Fidelity Allstars",
+        "anchorTrackName": "Will I Get Out of Jail"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "The Crystal Method",
+        "song": "Cherry Twist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/a8/c9/e9a8c970-b918-5f50-22d4-e8f303e176bb/mzaf_15865168292907377079.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/3a/6f/b23a6f62-1d03-044a-71ab-edb55f385fc5/00607703000322.rgb.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "265.6",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/comin-back/1440899631?i=1440899869&uo=4",
+        "source_url": "https://music.apple.com/us/album/cherry-twist/1440899631?i=1440899765&uo=4",
+        "recording_id": "apple_music:1440899765",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "The Crystal Method",
+        "song": "Cherry Twist",
+        "recordingUrl": "https://music.apple.com/us/album/cherry-twist/1440899631?i=1440899765&uo=4",
+        "recordingId": "apple_music:1440899765",
+        "provider": "apple_music",
+        "appleTrackId": "1440899765",
+        "releaseTitle": "Vegas",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/a8/c9/e9a8c970-b918-5f50-22d4-e8f303e176bb/mzaf_15865168292907377079.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/comin-back/1440899631?i=1440899869&uo=4",
+        "evidenceLabel": "Vegas",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440899631",
+        "appleArtistId": "109716",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cherry-twist/1440899631",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Crystal Method"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:49.461Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/a8/c9/e9a8c970-b918-5f50-22d4-e8f303e176bb/mzaf_15865168292907377079.plus.aac.p.m4a",
+          "sha256": "6b321b214d687a85440b9cf579594e91180305a4746ca1185f2abfdb05559fc3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "af43a6264390228c534f0828bcca109bcf8839e7edb3a14607eab3c48f95d1d9",
+          "width": 600,
+          "height": 596,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133748339334582,
+          "checkedAt": "2026-12-18T03:19:49.461Z",
+          "recordingId": "apple_music:1440899765",
+          "artist": "The Crystal Method",
+          "song": "Cherry Twist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/a8/c9/e9a8c970-b918-5f50-22d4-e8f303e176bb/mzaf_15865168292907377079.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "234cfe6fbc8104a6ebf423b09f28ddaa1aee301fe23fc52e9941cff83047e4c9"
+        },
+        "metadataSha256": "5e5478ca1f6a7ad5cbd28c8aaadaf30eb46afdcda1e5dace26214c45512375d4",
+        "anchorRecordingId": "apple_music:1440899869",
+        "anchorArtistName": "The Crystal Method",
+        "anchorTrackName": "Comin' Back"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "The Crystal Method",
+        "song": "Keep Hope Alive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/06/49/e70649b8-d4bd-790f-c761-6f6e63655e0b/mzaf_14450504541637496207.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/3a/6f/b23a6f62-1d03-044a-71ab-edb55f385fc5/00607703000322.rgb.jpg/600x600bb.jpg",
+        "release_date": "1996-10-01",
+        "duration_sec": "372.667",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/comin-back/1440899631?i=1440899869&uo=4",
+        "source_url": "https://music.apple.com/us/album/keep-hope-alive/1440899631?i=1440899876&uo=4",
+        "recording_id": "apple_music:1440899876",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "The Crystal Method",
+        "song": "Keep Hope Alive",
+        "recordingUrl": "https://music.apple.com/us/album/keep-hope-alive/1440899631?i=1440899876&uo=4",
+        "recordingId": "apple_music:1440899876",
+        "provider": "apple_music",
+        "appleTrackId": "1440899876",
+        "releaseTitle": "Vegas",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/06/49/e70649b8-d4bd-790f-c761-6f6e63655e0b/mzaf_14450504541637496207.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/comin-back/1440899631?i=1440899869&uo=4",
+        "evidenceLabel": "Vegas",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440899631",
+        "appleArtistId": "109716",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/keep-hope-alive/1440899631",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Crystal Method"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:48.190Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/06/49/e70649b8-d4bd-790f-c761-6f6e63655e0b/mzaf_14450504541637496207.plus.aac.p.m4a",
+          "sha256": "79a971c758232eda1cd4239843df5cda268c75692ee06837f49c4baa9ab7b38b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "af43a6264390228c534f0828bcca109bcf8839e7edb3a14607eab3c48f95d1d9",
+          "width": 600,
+          "height": 596,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1416615836655906,
+          "checkedAt": "2026-12-18T03:19:48.190Z",
+          "recordingId": "apple_music:1440899876",
+          "artist": "The Crystal Method",
+          "song": "Keep Hope Alive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/06/49/e70649b8-d4bd-790f-c761-6f6e63655e0b/mzaf_14450504541637496207.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd55cea3f292503a5b3d1e2e8d08e35be37e3f28ab6b0e31f0271e93d1e958dc"
+        },
+        "metadataSha256": "5e5478ca1f6a7ad5cbd28c8aaadaf30eb46afdcda1e5dace26214c45512375d4",
+        "anchorRecordingId": "apple_music:1440899869",
+        "anchorArtistName": "The Crystal Method",
+        "anchorTrackName": "Comin' Back"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Colombo",
+        "song": "Combustion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/db/53/38db53b6-a8b8-e23c-eb40-eba03f64f5cc/mzaf_11573809677227254779.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/45/9b/6b459b53-4865-bbc1-25db-e814b677aeb8/192650853522_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-06-14",
+        "duration_sec": "329.36",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lets-go/1567623754?i=1567624035&uo=4",
+        "source_url": "https://music.apple.com/gb/album/combustion/1567623754?i=1567623755&uo=4",
+        "recording_id": "apple_music:1567623755",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Colombo",
+        "song": "Combustion",
+        "recordingUrl": "https://music.apple.com/gb/album/combustion/1567623754?i=1567623755&uo=4",
+        "recordingId": "apple_music:1567623755",
+        "provider": "apple_music",
+        "appleTrackId": "1567623755",
+        "releaseTitle": "The Antological Big Beat",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/db/53/38db53b6-a8b8-e23c-eb40-eba03f64f5cc/mzaf_11573809677227254779.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lets-go/1567623754?i=1567624035&uo=4",
+        "evidenceLabel": "The Antological Big Beat",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1567623754",
+        "appleArtistId": "33277828",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/combustion/1567623754",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Colombo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:36.289Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/db/53/38db53b6-a8b8-e23c-eb40-eba03f64f5cc/mzaf_11573809677227254779.plus.aac.p.m4a",
+          "sha256": "aa797fd743090c421ab7fe497fe122ada0a9bf4f6f448af94c56e643bb894bf2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2973d9057444a96cd73b7affcd0d73a73a67d927a293f8948c89d7a6790ca23b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.178374167340939,
+          "checkedAt": "2026-12-18T03:26:36.289Z",
+          "recordingId": "apple_music:1567623755",
+          "artist": "Colombo",
+          "song": "Combustion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/db/53/38db53b6-a8b8-e23c-eb40-eba03f64f5cc/mzaf_11573809677227254779.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0fdaba5a02e14ddcd7da27fb534526ffa14185a5b3cdd05b62e307c0e840a318"
+        },
+        "metadataSha256": "c9964e761398997aba129aea8eab2160a9d2d6a30fd6029b829fad8aa3fb900b",
+        "anchorRecordingId": "apple_music:1567624035",
+        "anchorArtistName": "Colombo",
+        "anchorTrackName": "Let's Go"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Colombo",
+        "song": "Hunting Chase",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/6c/9b/b56c9baf-4e49-23d4-0ba7-84ce71a75db6/mzaf_7079966909804598643.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/45/9b/6b459b53-4865-bbc1-25db-e814b677aeb8/192650853522_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-06-14",
+        "duration_sec": "263.28",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/lets-go/1567623754?i=1567624035&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hunting-chase/1567623754?i=1567624030&uo=4",
+        "recording_id": "apple_music:1567624030",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Colombo",
+        "song": "Hunting Chase",
+        "recordingUrl": "https://music.apple.com/gb/album/hunting-chase/1567623754?i=1567624030&uo=4",
+        "recordingId": "apple_music:1567624030",
+        "provider": "apple_music",
+        "appleTrackId": "1567624030",
+        "releaseTitle": "The Antological Big Beat",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/6c/9b/b56c9baf-4e49-23d4-0ba7-84ce71a75db6/mzaf_7079966909804598643.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/lets-go/1567623754?i=1567624035&uo=4",
+        "evidenceLabel": "The Antological Big Beat",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1567623754",
+        "appleArtistId": "33277828",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/hunting-chase/1567623754",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Colombo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:52.029Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/6c/9b/b56c9baf-4e49-23d4-0ba7-84ce71a75db6/mzaf_7079966909804598643.plus.aac.p.m4a",
+          "sha256": "ead9aa8167eced518187bbdf56a1284ba5bd067bd69c945164580a9c6d8bd159",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2973d9057444a96cd73b7affcd0d73a73a67d927a293f8948c89d7a6790ca23b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1508696546748505,
+          "checkedAt": "2026-12-18T03:26:52.029Z",
+          "recordingId": "apple_music:1567624030",
+          "artist": "Colombo",
+          "song": "Hunting Chase",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/6c/9b/b56c9baf-4e49-23d4-0ba7-84ce71a75db6/mzaf_7079966909804598643.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7bd72670cc3cf157fb99d45325091710b9a3f904b8b2c6f427ed9802a921355"
+        },
+        "metadataSha256": "c9964e761398997aba129aea8eab2160a9d2d6a30fd6029b829fad8aa3fb900b",
+        "anchorRecordingId": "apple_music:1567624035",
+        "anchorArtistName": "Colombo",
+        "anchorTrackName": "Let's Go"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Hardknox",
+        "song": "Fire Like This",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/7a/3a/8e7a3ae1-3285-8422-38a7-1d14a063d9a0/mzaf_13593231384198090403.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/ca/0d/31ca0d58-5b12-0a92-c6c3-4b3d965b18da/mzi.nvmblghj.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "278.533",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/psychopath/299631973?i=299632120&uo=4",
+        "source_url": "https://music.apple.com/us/album/fire-like-this/299631973?i=299632046&uo=4",
+        "recording_id": "apple_music:299632046",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Hardknox",
+        "song": "Fire Like This",
+        "recordingUrl": "https://music.apple.com/us/album/fire-like-this/299631973?i=299632046&uo=4",
+        "recordingId": "apple_music:299632046",
+        "provider": "apple_music",
+        "appleTrackId": "299632046",
+        "releaseTitle": "Hardknox",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/7a/3a/8e7a3ae1-3285-8422-38a7-1d14a063d9a0/mzaf_13593231384198090403.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/psychopath/299631973?i=299632120&uo=4",
+        "evidenceLabel": "Hardknox",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "299631973",
+        "appleArtistId": "16588745",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fire-like-this/299631973",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hardknox"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:45.582Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/7a/3a/8e7a3ae1-3285-8422-38a7-1d14a063d9a0/mzaf_13593231384198090403.plus.aac.p.m4a",
+          "sha256": "9c71d8ce9a97ac1853355567d45786e9be930447279756af973f78951def372b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9bcde993337dd7fd0228c5c34c57a5065c5e9806d6708d378c997495d5378c64",
+          "width": 600,
+          "height": 594,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1800497706656556,
+          "checkedAt": "2026-12-18T03:26:45.582Z",
+          "recordingId": "apple_music:299632046",
+          "artist": "Hardknox",
+          "song": "Fire Like This",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/7a/3a/8e7a3ae1-3285-8422-38a7-1d14a063d9a0/mzaf_13593231384198090403.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd322379c550e10b03a1877b22c02be5154b91cf4b0cbacd22f8d6e8a5e17deb"
+        },
+        "metadataSha256": "55db8c243c1113a9d7e4d2f5d413f88598422400d2d5a5e2ccf20eb11144a2b1",
+        "anchorRecordingId": "apple_music:299632120",
+        "anchorArtistName": "Hardknox",
+        "anchorTrackName": "Psychopath"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "The Prodigy",
+        "song": "Girls",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d9/22/0fd922da-aab4-00c2-bd6e-2c90343f9b37/mzaf_13541879569759905969.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/15/bf/4c/15bf4c52-dd06-d4b5-5da7-dba02a332857/634904918361.png/600x600bb.jpg",
+        "release_date": "2004-08-11",
+        "duration_sec": "252.573",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/spitfire/500402694?i=500402701&uo=4",
+        "source_url": "https://music.apple.com/us/album/girls/500402694?i=500402703&uo=4",
+        "recording_id": "apple_music:500402703",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "The Prodigy",
+        "song": "Girls",
+        "recordingUrl": "https://music.apple.com/us/album/girls/500402694?i=500402703&uo=4",
+        "recordingId": "apple_music:500402703",
+        "provider": "apple_music",
+        "appleTrackId": "500402703",
+        "releaseTitle": "Always Outnumbered, Never Outgunned",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d9/22/0fd922da-aab4-00c2-bd6e-2c90343f9b37/mzaf_13541879569759905969.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/spitfire/500402694?i=500402701&uo=4",
+        "evidenceLabel": "Always Outnumbered, Never Outgunned",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500402694",
+        "appleArtistId": "1093102",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/girls/500402694",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Prodigy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:41.279Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d9/22/0fd922da-aab4-00c2-bd6e-2c90343f9b37/mzaf_13541879569759905969.plus.aac.p.m4a",
+          "sha256": "4f6eba07882834426e00f43c7dbaa3baafbb9643ae02b82bbc211a8f96f4344d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eb19b4f681ddc1a19f00033f8c7e8f040e96b058910b2d2f392f5115d6b4e8bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1460018950027036,
+          "checkedAt": "2026-12-18T03:26:41.279Z",
+          "recordingId": "apple_music:500402703",
+          "artist": "The Prodigy",
+          "song": "Girls",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d9/22/0fd922da-aab4-00c2-bd6e-2c90343f9b37/mzaf_13541879569759905969.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30d8c3072f3c29b087779079ae1b87886d794b709bdfe63ba710c7c2c5ed1a5c"
+        },
+        "metadataSha256": "a369f7aba08ac9247c800537666ed99dce0c91a7da1e6cc1bc984c95c23e69df",
+        "anchorRecordingId": "apple_music:500402701",
+        "anchorArtistName": "The Prodigy",
+        "anchorTrackName": "Spitfire"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "The Prodigy",
+        "song": "Smack My Bitch Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/24/31/ac243169-da86-5984-a824-de7e92c5d7c3/mzaf_366262465755892585.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8e/37/6e/8e376ec9-d950-052a-54f5-e688785e4890/634904058661.png/600x600bb.jpg",
+        "release_date": "1997-06-30",
+        "duration_sec": "343.387",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/breathe/574422728?i=574422934&uo=4",
+        "source_url": "https://music.apple.com/gb/album/smack-my-bitch-up/574422728?i=574422933&uo=4",
+        "recording_id": "apple_music:574422933",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "The Prodigy",
+        "song": "Smack My Bitch Up",
+        "recordingUrl": "https://music.apple.com/gb/album/smack-my-bitch-up/574422728?i=574422933&uo=4",
+        "recordingId": "apple_music:574422933",
+        "provider": "apple_music",
+        "appleTrackId": "574422933",
+        "releaseTitle": "The Fat of the Land (Expanded Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/24/31/ac243169-da86-5984-a824-de7e92c5d7c3/mzaf_366262465755892585.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/breathe/574422728?i=574422934&uo=4",
+        "evidenceLabel": "The Fat of the Land (Expanded Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "574422728",
+        "appleArtistId": "1093102",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/smack-my-bitch-up/574422728",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Prodigy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:33.885Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/24/31/ac243169-da86-5984-a824-de7e92c5d7c3/mzaf_366262465755892585.plus.aac.p.m4a",
+          "sha256": "db3e82747f0c2f4f1f06d815cbb19c7d06c6e0785b17b19a1b3493d609c9d008",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "81e2273e91e3476705f7c25198437c24ae5019edb7f1431a3f353c026293022f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176303352671141,
+          "checkedAt": "2026-12-18T03:26:33.885Z",
+          "recordingId": "apple_music:574422933",
+          "artist": "The Prodigy",
+          "song": "Smack My Bitch Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/24/31/ac243169-da86-5984-a824-de7e92c5d7c3/mzaf_366262465755892585.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "350277a324e2aa51bd39c64e33f29a73739cce526e0c77afad424ed8b6dbfa35"
+        },
+        "metadataSha256": "16143dc535d1592b4cf7a5834fb21a59ebc5f4c8b8b5018cf8c2a27448e063d8",
+        "anchorRecordingId": "apple_music:574422934",
+        "anchorArtistName": "The Prodigy",
+        "anchorTrackName": "Breathe"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Fatboy Slim",
+        "song": "Right Here, Right Now",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/35/5c/e0355cb5-f29e-0904-9713-0b330a6ceab5/mzaf_9004063799453027448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/1a/16/451a1673-1aa4-63e7-cfca-8a44ce9d0779/14ULAIM03599.rgb.jpg/600x600bb.jpg",
+        "release_date": "1998-10-19",
+        "duration_sec": "387.707",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-rockafeller-skank/714927896?i=714928145&uo=4",
+        "source_url": "https://music.apple.com/us/album/right-here-right-now/714927896?i=714928131&uo=4",
+        "recording_id": "apple_music:714928131",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Fatboy Slim",
+        "song": "Right Here, Right Now",
+        "recordingUrl": "https://music.apple.com/us/album/right-here-right-now/714927896?i=714928131&uo=4",
+        "recordingId": "apple_music:714928131",
+        "provider": "apple_music",
+        "appleTrackId": "714928131",
+        "releaseTitle": "You've Come a Long Way Baby",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/35/5c/e0355cb5-f29e-0904-9713-0b330a6ceab5/mzaf_9004063799453027448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-rockafeller-skank/714927896?i=714928145&uo=4",
+        "evidenceLabel": "You've Come a Long Way Baby",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "714927896",
+        "appleArtistId": "1093405",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/right-here-right-now/714927896",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fatboy Slim"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:22.119Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/35/5c/e0355cb5-f29e-0904-9713-0b330a6ceab5/mzaf_9004063799453027448.plus.aac.p.m4a",
+          "sha256": "deae95201c7010a010fb1b9a6fdd87bb4fc969a3e8e15d2861e6a422c74a6d45",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "79f1fac60fedec5ceac16d895f5a4b151e5fa48bc7a94b9f3d3f6c026ba8a857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.160717479672133,
+          "checkedAt": "2026-12-18T03:22:22.119Z",
+          "recordingId": "apple_music:714928131",
+          "artist": "Fatboy Slim",
+          "song": "Right Here, Right Now",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/35/5c/e0355cb5-f29e-0904-9713-0b330a6ceab5/mzaf_9004063799453027448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a9baa0e976538b8d866184ba0d86e4cb58e068fad0ffbbf9bf3fcc5264a75e70"
+        },
+        "metadataSha256": "5e5478ca1f6a7ad5cbd28c8aaadaf30eb46afdcda1e5dace26214c45512375d4",
+        "anchorRecordingId": "apple_music:714928145",
+        "anchorArtistName": "Fatboy Slim",
+        "anchorTrackName": "The Rockafeller Skank"
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Fatboy Slim",
+        "song": "Gangster Trippin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/34/7b/e7347b97-81cf-3d8e-0d52-1f50de3836bd/mzaf_10398878218451339556.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/1a/16/451a1673-1aa4-63e7-cfca-8a44ce9d0779/14ULAIM03599.rgb.jpg/600x600bb.jpg",
+        "release_date": "1998-05-25",
+        "duration_sec": "320.053",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-rockafeller-skank/714927896?i=714928145&uo=4",
+        "source_url": "https://music.apple.com/us/album/gangster-trippin/714927896?i=714928219&uo=4",
+        "recording_id": "apple_music:714928219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Fatboy Slim",
+        "song": "Gangster Trippin'",
+        "recordingUrl": "https://music.apple.com/us/album/gangster-trippin/714927896?i=714928219&uo=4",
+        "recordingId": "apple_music:714928219",
+        "provider": "apple_music",
+        "appleTrackId": "714928219",
+        "releaseTitle": "You've Come a Long Way Baby",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/34/7b/e7347b97-81cf-3d8e-0d52-1f50de3836bd/mzaf_10398878218451339556.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-rockafeller-skank/714927896?i=714928145&uo=4",
+        "evidenceLabel": "You've Come a Long Way Baby",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "714927896",
+        "appleArtistId": "1093405",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gangster-trippin/714927896",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fatboy Slim"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:24.064Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/34/7b/e7347b97-81cf-3d8e-0d52-1f50de3836bd/mzaf_10398878218451339556.plus.aac.p.m4a",
+          "sha256": "9f667f9562d4d7876c6460e2030dfb928ce9fd0043f543bf35d80e87411178b6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "79f1fac60fedec5ceac16d895f5a4b151e5fa48bc7a94b9f3d3f6c026ba8a857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147815401658409,
+          "checkedAt": "2026-12-18T03:22:24.064Z",
+          "recordingId": "apple_music:714928219",
+          "artist": "Fatboy Slim",
+          "song": "Gangster Trippin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/34/7b/e7347b97-81cf-3d8e-0d52-1f50de3836bd/mzaf_10398878218451339556.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "68e6855031e1b1008b32c9b44a33ab9526722a56a9932364abf5f6d3285033ad"
+        },
+        "metadataSha256": "dc034dd7c3f6db9648025d6a6cab8a555f1eb3156e163e7c3ed7c3fa09a27657",
+        "anchorRecordingId": "apple_music:714928145",
+        "anchorArtistName": "Fatboy Slim",
+        "anchorTrackName": "The Rockafeller Skank"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T22:06:05.887Z",
+  "checkedAt": "2026-12-18T03:26:52.029Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1442074227",

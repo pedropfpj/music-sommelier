@@ -1355,12 +1355,472 @@
           "receiptSha256": "de14a0599f4a243370f4a220edcca520454e3e2d713998935b45ff253a4a4978"
         }
       }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "In My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/5c/a5/fc5ca502-e0cc-2dc0-6db0-d01aac962672/mzaf_2260525578341097977.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e6/af/mzi.mowhxsgl.jpg/600x600bb.jpg",
+        "release_date": "2008-12-24",
+        "duration_sec": "228.61",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "source_url": "https://music.apple.com/us/album/in-my-head/349571042?i=349571066&uo=4",
+        "recording_id": "apple_music:349571066",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "In My Head",
+        "recordingUrl": "https://music.apple.com/us/album/in-my-head/349571042?i=349571066&uo=4",
+        "recordingId": "apple_music:349571066",
+        "provider": "apple_music",
+        "appleTrackId": "349571066",
+        "releaseTitle": "On the Screen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/5c/a5/fc5ca502-e0cc-2dc0-6db0-d01aac962672/mzaf_2260525578341097977.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "evidenceLabel": "On the Screen",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "349571042",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/in-my-head/349571042",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:21.572Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/5c/a5/fc5ca502-e0cc-2dc0-6db0-d01aac962672/mzaf_2260525578341097977.plus.aac.p.m4a",
+          "sha256": "7e214d69a7aef918cec2c63bbc025e2fb7c8a5a41d096b49d7408290c5b17b00",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74135c472836c66274f712a09a9ac0abd25ad4484205b0b9dc0bd3f87fd057da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1286043623328683,
+          "checkedAt": "2026-12-18T03:21:21.572Z",
+          "recordingId": "apple_music:349571066",
+          "artist": "Linear Movement",
+          "song": "In My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/5c/a5/fc5ca502-e0cc-2dc0-6db0-d01aac962672/mzaf_2260525578341097977.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "982f9a46453a53a7716a7947e2c743ec1cb02004e2c58ad7d735e62d98f195b2"
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:349571075",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "The Game"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Five Faces",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/e1/a4/45e1a432-bff3-f34b-2f87-53d3029a12ac/mzaf_10170637195286937478.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e6/af/mzi.mowhxsgl.jpg/600x600bb.jpg",
+        "release_date": "2008-12-24",
+        "duration_sec": "311.146",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "source_url": "https://music.apple.com/us/album/five-faces/349571042?i=349571070&uo=4",
+        "recording_id": "apple_music:349571070",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Linear Movement",
+        "song": "Five Faces",
+        "recordingUrl": "https://music.apple.com/us/album/five-faces/349571042?i=349571070&uo=4",
+        "recordingId": "apple_music:349571070",
+        "provider": "apple_music",
+        "appleTrackId": "349571070",
+        "releaseTitle": "On the Screen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/e1/a4/45e1a432-bff3-f34b-2f87-53d3029a12ac/mzaf_10170637195286937478.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-game/349571042?i=349571075&uo=4",
+        "evidenceLabel": "On the Screen",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "349571042",
+        "appleArtistId": "202753418",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/five-faces/349571042",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Linear Movement"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:24.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/e1/a4/45e1a432-bff3-f34b-2f87-53d3029a12ac/mzaf_10170637195286937478.plus.aac.p.m4a",
+          "sha256": "8d7a7a9575c4cfd123968cf74175543aace0b4e12a76b203378cc2962fb86ce7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74135c472836c66274f712a09a9ac0abd25ad4484205b0b9dc0bd3f87fd057da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173951374993677,
+          "checkedAt": "2026-12-18T03:21:24.171Z",
+          "recordingId": "apple_music:349571070",
+          "artist": "Linear Movement",
+          "song": "Five Faces",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/e1/a4/45e1a432-bff3-f34b-2f87-53d3029a12ac/mzaf_10170637195286937478.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc0e235e4ff14171910bd77a0d5f0e36f511d10312cc01cd1de32eb008debef7"
+        },
+        "metadataSha256": "eb8c593a805e0651cd738cdca72d05f52041eb180fe2a227a0471f2992e8bf16",
+        "anchorRecordingId": "apple_music:349571075",
+        "anchorArtistName": "Linear Movement",
+        "anchorTrackName": "The Game"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Felicita",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/83/9c/64839cc1-d5a2-b9c2-e8e6-9dcaa1cdc864/mzaf_17822004608423961582.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "182.5",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/felicita/419672125?i=419672155&uo=4",
+        "recording_id": "apple_music:419672155",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Felicita",
+        "recordingUrl": "https://music.apple.com/br/album/felicita/419672125?i=419672155&uo=4",
+        "recordingId": "apple_music:419672155",
+        "provider": "apple_music",
+        "appleTrackId": "419672155",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/83/9c/64839cc1-d5a2-b9c2-e8e6-9dcaa1cdc864/mzaf_17822004608423961582.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/felicita/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:21.316Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/83/9c/64839cc1-d5a2-b9c2-e8e6-9dcaa1cdc864/mzaf_17822004608423961582.plus.aac.p.m4a",
+          "sha256": "d2c00777337a3320abe77b92df82464732a9082eb5860e0458fbe6e8adcf2379",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138271219332034,
+          "checkedAt": "2026-12-18T03:21:21.316Z",
+          "recordingId": "apple_music:419672155",
+          "artist": "Deux",
+          "song": "Felicita",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/83/9c/64839cc1-d5a2-b9c2-e8e6-9dcaa1cdc864/mzaf_17822004608423961582.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be721a4b4ed8472328bc6db15bb20b951b0cb582cd409b4304efadba84526f2f"
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Decadence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/00/56/1400561b-4bd4-9a30-7b53-d5aba751d3b0/mzaf_4967677424613540188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/07/f5/ef07f541-861e-9be6-3e95-717fb715c8c9/mzi.bxsqioyq.jpg/600x600bb.jpg",
+        "release_date": "2010-06-01",
+        "duration_sec": "201.5",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "source_url": "https://music.apple.com/br/album/decadence/419672125?i=419672160&uo=4",
+        "recording_id": "apple_music:419672160",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Deux",
+        "song": "Decadence",
+        "recordingUrl": "https://music.apple.com/br/album/decadence/419672125?i=419672160&uo=4",
+        "recordingId": "apple_music:419672160",
+        "provider": "apple_music",
+        "appleTrackId": "419672160",
+        "releaseTitle": "Decadence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/00/56/1400561b-4bd4-9a30-7b53-d5aba751d3b0/mzaf_4967677424613540188.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/game-and-performance/419672125?i=419672148&uo=4",
+        "evidenceLabel": "Decadence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "419672125",
+        "appleArtistId": "91728554",
+        "applePrimaryGenre": "Alternativo",
+        "metadataUrl": "https://music.apple.com/br/album/decadence/419672125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deux"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:22.959Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/00/56/1400561b-4bd4-9a30-7b53-d5aba751d3b0/mzaf_4967677424613540188.plus.aac.p.m4a",
+          "sha256": "9a81e5bd4d1700f920a232b507a429171e287f692d0ac28e89cd79b473a6d107",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "564270d6280c37f488274c2f10941997d6c0f8c111671f4ea5eea69824db3857",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1577602896636683,
+          "checkedAt": "2026-12-18T03:21:22.959Z",
+          "recordingId": "apple_music:419672160",
+          "artist": "Deux",
+          "song": "Decadence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/00/56/1400561b-4bd4-9a30-7b53-d5aba751d3b0/mzaf_4967677424613540188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f73857e462b7152002130a4acd51b369aab2912f55866d62501316d6bc9b87d1"
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:419672148",
+        "anchorArtistName": "Deux",
+        "anchorTrackName": "Game And Performance"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Binary Partners",
+        "song": "The Tea Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/42/57/eb/4257eb4a-5bcc-2313-e890-cd121299be98/mzaf_5435919091724797638.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/6a/9e/b0/6a9eb050-fac2-756d-4653-7e0cfbe23a2a/cover_10062402.jpg/600x600bb.jpg",
+        "release_date": "2013-09-16",
+        "duration_sec": "522.24",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-secret/700809603?i=700809938&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-tea-party/700809603?i=700810033&uo=4",
+        "recording_id": "apple_music:700810033",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Binary Partners",
+        "song": "The Tea Party",
+        "recordingUrl": "https://music.apple.com/us/album/the-tea-party/700809603?i=700810033&uo=4",
+        "recordingId": "apple_music:700810033",
+        "provider": "apple_music",
+        "appleTrackId": "700810033",
+        "releaseTitle": "Minimal Wave Barbecue - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/42/57/eb/4257eb4a-5bcc-2313-e890-cd121299be98/mzaf_5435919091724797638.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-secret/700809603?i=700809938&uo=4",
+        "evidenceLabel": "Minimal Wave Barbecue - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "700809603",
+        "appleArtistId": "700809934",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/the-tea-party/700809603",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Binary Partners"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:25.238Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/42/57/eb/4257eb4a-5bcc-2313-e890-cd121299be98/mzaf_5435919091724797638.plus.aac.p.m4a",
+          "sha256": "05f6c69db873b4fcce8826a4bd475e2bfffb24ba94e9013a98a51908adad38c9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac5fe3f66e2ae858bbe157e51f8a1bc19ffdec2ce3103e64e8c86ffabf2e105b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1346544950025583,
+          "checkedAt": "2026-12-18T03:28:25.238Z",
+          "recordingId": "apple_music:700810033",
+          "artist": "Binary Partners",
+          "song": "The Tea Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/42/57/eb/4257eb4a-5bcc-2313-e890-cd121299be98/mzaf_5435919091724797638.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d65dc6a61d01e8ab64cf2e34dd79d3883fb4dd1925af4900dcc68e5537c73c5e"
+        },
+        "metadataSha256": "1b014eb7aa11c5524ecf82df9994cb569afe96e3dda9ec7999dd6d4b75c62eb8",
+        "anchorRecordingId": "apple_music:700809938",
+        "anchorArtistName": "Binary Partners",
+        "anchorTrackName": "In Secret"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:09:55.162Z",
+  "checkedAt": "2026-12-18T03:28:25.238Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1367890574",

@@ -733,3 +733,43 @@ test("repeated family likes open up a fresh sibling without bypassing live artis
   c.markRecommendationPresented(neighbor, { persist: false });
   assert.equal(pick(), sameStyle, "an already heard recording cannot win either");
 });
+
+test("a filtered deck can serve both independent artists instead of consuming their joint credit", async () => {
+  const rows = JSON.parse(await readFile(new URL("../data/runtime-catalog-v1/styles/psy_comercial.json", import.meta.url), "utf8"));
+  const { c, prepare, source, warmed } = fixture();
+  const style = "psy_comercial";
+  c.styleEl = { value: style, options: [{ value: style }] };
+  c.swipeUserAnchoredStyle = style;
+  c.mergeExternalDatasetRows(rows, "dataset_local_runtime_" + style);
+  const pool = c.catalogTracksForStyle(style);
+  const find = (artist, title) => pool.find(t => t.artist === artist && t.song === title);
+  const a = find("Blastoyz", "Mandala"), b = find("Upgrade", "Spanish"), joint = find("Upgrade", "The Light");
+  assert.ok(a && b && joint && c.reviewedCatalogArtistKeys(joint).has("blastoyz"));
+  prepare([joint, a, b]);
+  assert.deepEqual(new Set(c.preparedSwipeTracks), new Set([a, b]));
+  assert.ok(warmed.includes(a) && warmed.includes(b));
+  c.preparedSwipeSharedCredits = () => assert.fail("No credit scan on release");
+  assert.ok([a, b].includes(c.pickPreparedSwipeTrack(source, true)?.track));
+});
+
+test("a collaboration stays in order without two eligible, artist- and recording-independent alternatives", () => {
+  const { c, source } = fixture();
+  const track = (artist, song) => ({ artist, song, style: source.style });
+  const group = track("Mira & Kira", "Shared"), a = track("Mira", "One"), b = track("Kira", "Two");
+  const blocked = new Set();
+  c.preparedSwipeAllowed = t => !blocked.has(t);
+  function shouldDefer(...options) {
+    const deferred = new Set();
+    Array.from(c.preparedSwipeSharedCredits([group, ...options], { style: source.style }, source, { blockedArtists: new Set() }, deferred));
+    return deferred.has(group);
+  }
+  assert.equal(shouldDefer(a), false);
+  assert.equal(shouldDefer(a, track("Mira", "Three")), false);
+  assert.equal(shouldDefer(track("Mira & Echo", "One"), track("Kira & Echo", "Two")), false);
+  blocked.add(b);
+  assert.equal(shouldDefer(a, b), false);
+  blocked.clear();
+  assert.equal(shouldDefer(a, b), true);
+  a.isrc = b.isrc = "USABC2600011";
+  assert.equal(shouldDefer(a, b), false);
+});

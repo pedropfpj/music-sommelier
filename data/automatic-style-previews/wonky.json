@@ -985,12 +985,1484 @@
           "approvedInputRecordSha256": "6ff6a5df811fac40008570b694b85c99f76b009032bda79e9a4ee6eb3a30cc67"
         }
       }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Dabrye",
+        "song": "Vert-Horiz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/db/e0/49dbe082-54a6-841d-10c3-2457a1658d38/mzaf_9142561804555381495.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/85/da/25/85da2513-2017-7186-f2ca-c08df14b8f25/804297830322.jpg/600x600bb.jpg",
+        "release_date": "2018-02-16",
+        "duration_sec": "164.653",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/first-law-of-nature-rock-day-feat-denmark-vessey/1302366396?i=1302366735&uo=4",
+        "source_url": "https://music.apple.com/us/album/vert-horiz/1302366396?i=1302366608&uo=4",
+        "recording_id": "apple_music:1302366608",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Dabrye",
+        "song": "Vert-Horiz",
+        "recordingUrl": "https://music.apple.com/us/album/vert-horiz/1302366396?i=1302366608&uo=4",
+        "recordingId": "apple_music:1302366608",
+        "provider": "apple_music",
+        "appleTrackId": "1302366608",
+        "releaseTitle": "Three/Three",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/db/e0/49dbe082-54a6-841d-10c3-2457a1658d38/mzaf_9142561804555381495.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/first-law-of-nature-rock-day-feat-denmark-vessey/1302366396?i=1302366735&uo=4",
+        "evidenceLabel": "Three/Three",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1302366396",
+        "appleArtistId": "5635274",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vert-horiz/1302366396",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dabrye"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:15.349Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/db/e0/49dbe082-54a6-841d-10c3-2457a1658d38/mzaf_9142561804555381495.plus.aac.p.m4a",
+          "sha256": "b168430b7152e195a6e971007251a96964b4cef02ead97e278b76881daa9ead2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0714496732e69f729c2a978f3ec4decbb85ab296f3a77a3198af6d21e2658fb5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1634090463374003,
+          "checkedAt": "2026-12-18T03:20:15.349Z",
+          "recordingId": "apple_music:1302366608",
+          "artist": "Dabrye",
+          "song": "Vert-Horiz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/db/e0/49dbe082-54a6-841d-10c3-2457a1658d38/mzaf_9142561804555381495.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "538927ecae0d2291ce54d69fde50f85aac9ac74cfb867045e2138c1f2a7868a9"
+        },
+        "metadataSha256": "dc034dd7c3f6db9648025d6a6cab8a555f1eb3156e163e7c3ed7c3fa09a27657",
+        "anchorRecordingId": "apple_music:1302366735",
+        "anchorArtistName": "Dabrye",
+        "anchorTrackName": "First Law of Nature Rock Day (feat. Denmark Vessey)"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Dabrye",
+        "song": "Honey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/13/bf/f713bf14-d76a-777e-8153-2b89e795e9a8/mzaf_13126526648209216395.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/85/da/25/85da2513-2017-7186-f2ca-c08df14b8f25/804297830322.jpg/600x600bb.jpg",
+        "release_date": "2018-02-16",
+        "duration_sec": "183.613",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/first-law-of-nature-rock-day-feat-denmark-vessey/1302366396?i=1302366735&uo=4",
+        "source_url": "https://music.apple.com/us/album/honey/1302366396?i=1302366734&uo=4",
+        "recording_id": "apple_music:1302366734",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Dabrye",
+        "song": "Honey",
+        "recordingUrl": "https://music.apple.com/us/album/honey/1302366396?i=1302366734&uo=4",
+        "recordingId": "apple_music:1302366734",
+        "provider": "apple_music",
+        "appleTrackId": "1302366734",
+        "releaseTitle": "Three/Three",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/13/bf/f713bf14-d76a-777e-8153-2b89e795e9a8/mzaf_13126526648209216395.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/first-law-of-nature-rock-day-feat-denmark-vessey/1302366396?i=1302366735&uo=4",
+        "evidenceLabel": "Three/Three",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1302366396",
+        "appleArtistId": "5635274",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/honey/1302366396",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dabrye"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:13.639Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/13/bf/f713bf14-d76a-777e-8153-2b89e795e9a8/mzaf_13126526648209216395.plus.aac.p.m4a",
+          "sha256": "f912c1fc4c73227108893bef8c372f840669a2577aa7be04e15d09a00e37d09c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0714496732e69f729c2a978f3ec4decbb85ab296f3a77a3198af6d21e2658fb5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.160582743008919,
+          "checkedAt": "2026-12-18T03:20:13.639Z",
+          "recordingId": "apple_music:1302366734",
+          "artist": "Dabrye",
+          "song": "Honey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/13/bf/f713bf14-d76a-777e-8153-2b89e795e9a8/mzaf_13126526648209216395.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0cbef8400b950b581c35e804af4d78368378dcc4cc4d8bd651f3da7e78604ef9"
+        },
+        "metadataSha256": "dc034dd7c3f6db9648025d6a6cab8a555f1eb3156e163e7c3ed7c3fa09a27657",
+        "anchorRecordingId": "apple_music:1302366735",
+        "anchorArtistName": "Dabrye",
+        "anchorTrackName": "First Law of Nature Rock Day (feat. Denmark Vessey)"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Flying Lotus",
+        "song": "Heroes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/07/fc/e507fc07-ea8a-1da9-cc3c-29dcefd28cd9/mzaf_13096935234400696418.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/e9/6c/fbe96cec-c571-797e-6cfe-c511afe6e598/0801061029135.jpg/600x600bb.jpg",
+        "release_date": "2019-05-24",
+        "duration_sec": "164.061",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/more-feat-anderson-paak/1458871217?i=1458871221&uo=4",
+        "source_url": "https://music.apple.com/us/album/heroes/1458871217?i=1458871218&uo=4",
+        "recording_id": "apple_music:1458871218",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Flying Lotus",
+        "song": "Heroes",
+        "recordingUrl": "https://music.apple.com/us/album/heroes/1458871217?i=1458871218&uo=4",
+        "recordingId": "apple_music:1458871218",
+        "provider": "apple_music",
+        "appleTrackId": "1458871218",
+        "releaseTitle": "Flamagra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/07/fc/e507fc07-ea8a-1da9-cc3c-29dcefd28cd9/mzaf_13096935234400696418.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/more-feat-anderson-paak/1458871217?i=1458871221&uo=4",
+        "evidenceLabel": "Flamagra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458871217",
+        "appleArtistId": "120737020",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/heroes/1458871217",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flying Lotus"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:34.823Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/07/fc/e507fc07-ea8a-1da9-cc3c-29dcefd28cd9/mzaf_13096935234400696418.plus.aac.p.m4a",
+          "sha256": "5759abfcd7470cc6b690d0da68c75882dc3e8c68fd31aa2d53a1cce09bab6cfa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f4437b1e786d6dc07d7b6364b9539df9ee93e002b09bea93fa98e1935510f0e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1832221946584482,
+          "checkedAt": "2026-12-18T03:25:34.823Z",
+          "recordingId": "apple_music:1458871218",
+          "artist": "Flying Lotus",
+          "song": "Heroes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/07/fc/e507fc07-ea8a-1da9-cc3c-29dcefd28cd9/mzaf_13096935234400696418.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9a6867fbdad17f467f8848e29263e4c8724804602d2a8ea0fe3e09c82042c4b"
+        },
+        "metadataSha256": "08cda8ffc4141edbddacc94612381db6b9c867d12f6e5f4bf0469c8c23f19ffe",
+        "anchorRecordingId": "apple_music:1458871221",
+        "anchorArtistName": "Flying Lotus",
+        "anchorTrackName": "More"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Flying Lotus",
+        "song": "Post Requisite",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/87/7b/82877b46-4621-43f7-4b36-3534f5f1bcfd/mzaf_15704879580777551336.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/e9/6c/fbe96cec-c571-797e-6cfe-c511afe6e598/0801061029135.jpg/600x600bb.jpg",
+        "release_date": "2019-05-24",
+        "duration_sec": "128.277",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/more-feat-anderson-paak/1458871217?i=1458871221&uo=4",
+        "source_url": "https://music.apple.com/us/album/post-requisite/1458871217?i=1458871219&uo=4",
+        "recording_id": "apple_music:1458871219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Flying Lotus",
+        "song": "Post Requisite",
+        "recordingUrl": "https://music.apple.com/us/album/post-requisite/1458871217?i=1458871219&uo=4",
+        "recordingId": "apple_music:1458871219",
+        "provider": "apple_music",
+        "appleTrackId": "1458871219",
+        "releaseTitle": "Flamagra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/87/7b/82877b46-4621-43f7-4b36-3534f5f1bcfd/mzaf_15704879580777551336.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/more-feat-anderson-paak/1458871217?i=1458871221&uo=4",
+        "evidenceLabel": "Flamagra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458871217",
+        "appleArtistId": "120737020",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/post-requisite/1458871217",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flying Lotus"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:40.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/87/7b/82877b46-4621-43f7-4b36-3534f5f1bcfd/mzaf_15704879580777551336.plus.aac.p.m4a",
+          "sha256": "953426a226eab726661906cf69be8d82c0c07e8948f45852270d790f38a2b3a1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f4437b1e786d6dc07d7b6364b9539df9ee93e002b09bea93fa98e1935510f0e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1485379590068963,
+          "checkedAt": "2026-12-18T03:25:40.583Z",
+          "recordingId": "apple_music:1458871219",
+          "artist": "Flying Lotus",
+          "song": "Post Requisite",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/87/7b/82877b46-4621-43f7-4b36-3534f5f1bcfd/mzaf_15704879580777551336.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d9d6981a7f9f85d1925ce4e754f9bfe31417aeb79cda3e2705c029e04950356"
+        },
+        "metadataSha256": "08cda8ffc4141edbddacc94612381db6b9c867d12f6e5f4bf0469c8c23f19ffe",
+        "anchorRecordingId": "apple_music:1458871221",
+        "anchorArtistName": "Flying Lotus",
+        "anchorTrackName": "More"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "REX Rebo",
+        "song": "Fukup Beat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d3/34/1bd334b5-1259-b155-405c-dab9b746a277/mzaf_10364921406269033656.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/f6/c1/86f6c1cd-27d3-9b7b-445b-e401e430a506/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-07-24",
+        "duration_sec": "177.643",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sub-sub-tram-tram/1524172355?i=1524172717&uo=4",
+        "source_url": "https://music.apple.com/us/album/fukup-beat/1524172355?i=1524172718&uo=4",
+        "recording_id": "apple_music:1524172718",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "REX Rebo",
+        "song": "Fukup Beat",
+        "recordingUrl": "https://music.apple.com/us/album/fukup-beat/1524172355?i=1524172718&uo=4",
+        "recordingId": "apple_music:1524172718",
+        "provider": "apple_music",
+        "appleTrackId": "1524172718",
+        "releaseTitle": "Rabbit Hole Mix & Other Wonky Cuts. - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d3/34/1bd334b5-1259-b155-405c-dab9b746a277/mzaf_10364921406269033656.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sub-sub-tram-tram/1524172355?i=1524172717&uo=4",
+        "evidenceLabel": "Rabbit Hole Mix & Other Wonky Cuts. - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1524172355",
+        "appleArtistId": "1501633331",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/fukup-beat/1524172355",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "REX Rebo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:50.588Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d3/34/1bd334b5-1259-b155-405c-dab9b746a277/mzaf_10364921406269033656.plus.aac.p.m4a",
+          "sha256": "8d77bdf036e591a08d22b9a68bf7fbb2736100191be6f7191244147edeb51660",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "046889c64a5abcdaaf7983cdd14a9c0d7b9a2dc5fa40f151abfe2ecd84d3ba1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172062265995446,
+          "checkedAt": "2026-12-18T03:25:50.588Z",
+          "recordingId": "apple_music:1524172718",
+          "artist": "REX Rebo",
+          "song": "Fukup Beat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d3/34/1bd334b5-1259-b155-405c-dab9b746a277/mzaf_10364921406269033656.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46792b4118012a1026269f5f879e32ae985ffc0c54c110e1b7db9a5704f611a6"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1524172717",
+        "anchorArtistName": "REX Rebo",
+        "anchorTrackName": "Sub Sub Tram Tram"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "REX Rebo",
+        "song": "Monday Vibe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/3a/25/3b3a258d-6f3b-4498-cd58-f47dab1b0fa1/mzaf_16452882430970182363.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/f6/c1/86f6c1cd-27d3-9b7b-445b-e401e430a506/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-07-24",
+        "duration_sec": "146.4",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sub-sub-tram-tram/1524172355?i=1524172717&uo=4",
+        "source_url": "https://music.apple.com/us/album/monday-vibe/1524172355?i=1524172719&uo=4",
+        "recording_id": "apple_music:1524172719",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "REX Rebo",
+        "song": "Monday Vibe",
+        "recordingUrl": "https://music.apple.com/us/album/monday-vibe/1524172355?i=1524172719&uo=4",
+        "recordingId": "apple_music:1524172719",
+        "provider": "apple_music",
+        "appleTrackId": "1524172719",
+        "releaseTitle": "Rabbit Hole Mix & Other Wonky Cuts. - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/3a/25/3b3a258d-6f3b-4498-cd58-f47dab1b0fa1/mzaf_16452882430970182363.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sub-sub-tram-tram/1524172355?i=1524172717&uo=4",
+        "evidenceLabel": "Rabbit Hole Mix & Other Wonky Cuts. - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1524172355",
+        "appleArtistId": "1501633331",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/monday-vibe/1524172355",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "REX Rebo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:52.011Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/3a/25/3b3a258d-6f3b-4498-cd58-f47dab1b0fa1/mzaf_16452882430970182363.plus.aac.p.m4a",
+          "sha256": "6fbfaec35d05f8e0b6054ffad5c7182779ad96990dc813f406dd929ea60a82f9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "046889c64a5abcdaaf7983cdd14a9c0d7b9a2dc5fa40f151abfe2ecd84d3ba1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1442433246619825,
+          "checkedAt": "2026-12-18T03:25:52.011Z",
+          "recordingId": "apple_music:1524172719",
+          "artist": "REX Rebo",
+          "song": "Monday Vibe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/3a/25/3b3a258d-6f3b-4498-cd58-f47dab1b0fa1/mzaf_16452882430970182363.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8fcf7a4b36e0ac8315bf67a9b746e051c47422e87c74ab7732523d75dc60c25"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1524172717",
+        "anchorArtistName": "REX Rebo",
+        "anchorTrackName": "Sub Sub Tram Tram"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Dan Worrall",
+        "song": "Han Solo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/65/f4/37/65f4377e-7739-ce19-af47-9648effc5c52/mzaf_6567863918490021832.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/69/30/b86930f1-18a2-a347-6abf-84936ef70f89/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-04-07",
+        "duration_sec": "203.566",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lost-art/1618685691?i=1618685695&uo=4",
+        "source_url": "https://music.apple.com/us/album/han-solo/1618685691?i=1618685692&uo=4",
+        "recording_id": "apple_music:1618685692",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Dan Worrall",
+        "song": "Han Solo",
+        "recordingUrl": "https://music.apple.com/us/album/han-solo/1618685691?i=1618685692&uo=4",
+        "recordingId": "apple_music:1618685692",
+        "provider": "apple_music",
+        "appleTrackId": "1618685692",
+        "releaseTitle": "Wonky Music That You'll Probably Hate - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/65/f4/37/65f4377e-7739-ce19-af47-9648effc5c52/mzaf_6567863918490021832.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lost-art/1618685691?i=1618685695&uo=4",
+        "evidenceLabel": "Wonky Music That You'll Probably Hate - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1618685691",
+        "appleArtistId": "1496313481",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/han-solo/1618685691",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dan Worrall"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:36.960Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/65/f4/37/65f4377e-7739-ce19-af47-9648effc5c52/mzaf_6567863918490021832.plus.aac.p.m4a",
+          "sha256": "1b0d95a6f661a55190a5f1fd8b18d0548af9408aaaa6503a0fcf35b65fb73b53",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "421268416029647f1be87de4fc977ec85e10e7ceecc8e37d307af0b25242fea0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106513223667661,
+          "checkedAt": "2026-12-18T03:25:36.960Z",
+          "recordingId": "apple_music:1618685692",
+          "artist": "Dan Worrall",
+          "song": "Han Solo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/65/f4/37/65f4377e-7739-ce19-af47-9648effc5c52/mzaf_6567863918490021832.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c24ea76cf01cf8e7c250469cb4120441a821b9784f4425adc253deaf77733393"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1618685695",
+        "anchorArtistName": "Dan Worrall",
+        "anchorTrackName": "Lost Art"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Dan Worrall",
+        "song": "Reincarnation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a8/da/6a/a8da6ace-04b9-85dc-1909-6a1d0a8d9f86/mzaf_4740826600083826722.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/69/30/b86930f1-18a2-a347-6abf-84936ef70f89/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-04-07",
+        "duration_sec": "456.392",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lost-art/1618685691?i=1618685695&uo=4",
+        "source_url": "https://music.apple.com/us/album/reincarnation/1618685691?i=1618685696&uo=4",
+        "recording_id": "apple_music:1618685696",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Dan Worrall",
+        "song": "Reincarnation",
+        "recordingUrl": "https://music.apple.com/us/album/reincarnation/1618685691?i=1618685696&uo=4",
+        "recordingId": "apple_music:1618685696",
+        "provider": "apple_music",
+        "appleTrackId": "1618685696",
+        "releaseTitle": "Wonky Music That You'll Probably Hate - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a8/da/6a/a8da6ace-04b9-85dc-1909-6a1d0a8d9f86/mzaf_4740826600083826722.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lost-art/1618685691?i=1618685695&uo=4",
+        "evidenceLabel": "Wonky Music That You'll Probably Hate - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1618685691",
+        "appleArtistId": "1496313481",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/reincarnation/1618685691",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dan Worrall"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:47.661Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a8/da/6a/a8da6ace-04b9-85dc-1909-6a1d0a8d9f86/mzaf_4740826600083826722.plus.aac.p.m4a",
+          "sha256": "e04d37c80270256eabc982fdffaa5af62a7444837cfdfcab4735c2cbdc92cf6d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "421268416029647f1be87de4fc977ec85e10e7ceecc8e37d307af0b25242fea0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147305152331568,
+          "checkedAt": "2026-12-18T03:25:47.661Z",
+          "recordingId": "apple_music:1618685696",
+          "artist": "Dan Worrall",
+          "song": "Reincarnation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a8/da/6a/a8da6ace-04b9-85dc-1909-6a1d0a8d9f86/mzaf_4740826600083826722.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ea2d009fdbde055a078683ef206bacfdbbd1aeafba7720f854ffde45f605e44"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1618685695",
+        "anchorArtistName": "Dan Worrall",
+        "anchorTrackName": "Lost Art"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "MALNEEZY",
+        "song": "Hi, This Is Malneezy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/00/a8/2b/00a82b01-e919-6d89-501e-7d6a978912fd/mzaf_11281934207374069534.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/ae/40/19ae4033-4bf4-1539-6adc-7820854fef95/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "298.688",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/head-empty/1676830290?i=1676830296&uo=4",
+        "source_url": "https://music.apple.com/us/album/hi-this-is-malneezy/1676830290?i=1676830292&uo=4",
+        "recording_id": "apple_music:1676830292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "MALNEEZY",
+        "song": "Hi, This Is Malneezy",
+        "recordingUrl": "https://music.apple.com/us/album/hi-this-is-malneezy/1676830290?i=1676830292&uo=4",
+        "recordingId": "apple_music:1676830292",
+        "provider": "apple_music",
+        "appleTrackId": "1676830292",
+        "releaseTitle": "Wonky Odd Rhythms & Spastic Tunes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/00/a8/2b/00a82b01-e919-6d89-501e-7d6a978912fd/mzaf_11281934207374069534.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/head-empty/1676830290?i=1676830296&uo=4",
+        "evidenceLabel": "Wonky Odd Rhythms & Spastic Tunes",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1676830290",
+        "appleArtistId": "1571402761",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/hi-this-is-malneezy/1676830290",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MALNEEZY"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:44.804Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/00/a8/2b/00a82b01-e919-6d89-501e-7d6a978912fd/mzaf_11281934207374069534.plus.aac.p.m4a",
+          "sha256": "ea414942ff787e5d508dc886321fac153add46581ad159e1abfaa1bf750499de",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b607d5e00fb19745decda9cf41892eb821e88bbf0fe978e7bd30e35c70a3282",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1054986529897826,
+          "checkedAt": "2026-12-18T03:25:44.804Z",
+          "recordingId": "apple_music:1676830292",
+          "artist": "MALNEEZY",
+          "song": "Hi, This Is Malneezy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/00/a8/2b/00a82b01-e919-6d89-501e-7d6a978912fd/mzaf_11281934207374069534.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6475f513abd3c4ad6df682f69456b34cb53ef11d71307c3559de6b2d2e19ca5c"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1676830296",
+        "anchorArtistName": "MALNEEZY",
+        "anchorTrackName": "Head Empty"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "MALNEEZY",
+        "song": "I Can't Dance To This!?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/34/a5/17/34a5178e-b4ab-df3f-ace8-132a2e2f21e7/mzaf_16252325912367024511.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/ae/40/19ae4033-4bf4-1539-6adc-7820854fef95/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "218.025",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/head-empty/1676830290?i=1676830296&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-cant-dance-to-this/1676830290?i=1676830293&uo=4",
+        "recording_id": "apple_music:1676830293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "MALNEEZY",
+        "song": "I Can't Dance To This!?",
+        "recordingUrl": "https://music.apple.com/us/album/i-cant-dance-to-this/1676830290?i=1676830293&uo=4",
+        "recordingId": "apple_music:1676830293",
+        "provider": "apple_music",
+        "appleTrackId": "1676830293",
+        "releaseTitle": "Wonky Odd Rhythms & Spastic Tunes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/34/a5/17/34a5178e-b4ab-df3f-ace8-132a2e2f21e7/mzaf_16252325912367024511.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/head-empty/1676830290?i=1676830296&uo=4",
+        "evidenceLabel": "Wonky Odd Rhythms & Spastic Tunes",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1676830290",
+        "appleArtistId": "1571402761",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/i-cant-dance-to-this/1676830290",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MALNEEZY"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:54.968Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/34/a5/17/34a5178e-b4ab-df3f-ace8-132a2e2f21e7/mzaf_16252325912367024511.plus.aac.p.m4a",
+          "sha256": "2094b88200372c4b1d0a919d42118632b4fd634cf8af73f64b2476f6ba4a11db",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b607d5e00fb19745decda9cf41892eb821e88bbf0fe978e7bd30e35c70a3282",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199305073663211,
+          "checkedAt": "2026-12-18T03:25:54.968Z",
+          "recordingId": "apple_music:1676830293",
+          "artist": "MALNEEZY",
+          "song": "I Can't Dance To This!?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/34/a5/17/34a5178e-b4ab-df3f-ace8-132a2e2f21e7/mzaf_16252325912367024511.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ed10c33c100bcc99045a647276235f922e0f7faa7da361fedff3e76f798506c"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1676830296",
+        "anchorArtistName": "MALNEEZY",
+        "anchorTrackName": "Head Empty"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Anthony Menzia",
+        "song": "What They Abandoned in Their Panic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/76/20/75762008-557d-5032-d6dd-9011dc83c86b/mzaf_11091375141433060609.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/80/6b/5a806b21-6665-5414-dc34-06f2bc06aafd/196056947021_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-20",
+        "duration_sec": "176.0",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/theres-no-escaping-reason/1792518273?i=1792518276&uo=4",
+        "source_url": "https://music.apple.com/us/album/what-they-abandoned-in-their-panic/1792518273?i=1792518282&uo=4",
+        "recording_id": "apple_music:1792518282",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Anthony Menzia",
+        "song": "What They Abandoned in Their Panic",
+        "recordingUrl": "https://music.apple.com/us/album/what-they-abandoned-in-their-panic/1792518273?i=1792518282&uo=4",
+        "recordingId": "apple_music:1792518282",
+        "provider": "apple_music",
+        "appleTrackId": "1792518282",
+        "releaseTitle": "Wonky Hop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/76/20/75762008-557d-5032-d6dd-9011dc83c86b/mzaf_11091375141433060609.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/theres-no-escaping-reason/1792518273?i=1792518276&uo=4",
+        "evidenceLabel": "Wonky Hop",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1792518273",
+        "appleArtistId": "1545303857",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/what-they-abandoned-in-their-panic/1792518273",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anthony Menzia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:48.438Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/76/20/75762008-557d-5032-d6dd-9011dc83c86b/mzaf_11091375141433060609.plus.aac.p.m4a",
+          "sha256": "bf3e3de3a446d078b71fb22a4e8fde828e490edd9fd0f5223e35cd9b4b92beb7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bda80f98921339d5e9fe3315ee099edd14db204d66e812f7156454726a9c482",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1550170696711133,
+          "checkedAt": "2026-12-18T03:25:48.438Z",
+          "recordingId": "apple_music:1792518282",
+          "artist": "Anthony Menzia",
+          "song": "What They Abandoned in Their Panic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/76/20/75762008-557d-5032-d6dd-9011dc83c86b/mzaf_11091375141433060609.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8447faaa8d976853f97ec087a2c76b00f6aeddf185c012dda0b21526dba07163"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1792518276",
+        "anchorArtistName": "Anthony Menzia",
+        "anchorTrackName": "There's No Escaping Reason"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Anthony Menzia",
+        "song": "Why Are You Wearing That Stupid Man Suit?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/86/56/9486560b-1599-25db-8ba8-77fd7934ef22/mzaf_249298000523647896.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/80/6b/5a806b21-6665-5414-dc34-06f2bc06aafd/196056947021_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-20",
+        "duration_sec": "145.25",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/theres-no-escaping-reason/1792518273?i=1792518276&uo=4",
+        "source_url": "https://music.apple.com/us/album/why-are-you-wearing-that-stupid-man-suit/1792518273?i=1792518284&uo=4",
+        "recording_id": "apple_music:1792518284",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Anthony Menzia",
+        "song": "Why Are You Wearing That Stupid Man Suit?",
+        "recordingUrl": "https://music.apple.com/us/album/why-are-you-wearing-that-stupid-man-suit/1792518273?i=1792518284&uo=4",
+        "recordingId": "apple_music:1792518284",
+        "provider": "apple_music",
+        "appleTrackId": "1792518284",
+        "releaseTitle": "Wonky Hop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/86/56/9486560b-1599-25db-8ba8-77fd7934ef22/mzaf_249298000523647896.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/theres-no-escaping-reason/1792518273?i=1792518276&uo=4",
+        "evidenceLabel": "Wonky Hop",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1792518273",
+        "appleArtistId": "1545303857",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/why-are-you-wearing-that-stupid-man-suit/1792518273",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anthony Menzia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:52.457Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/86/56/9486560b-1599-25db-8ba8-77fd7934ef22/mzaf_249298000523647896.plus.aac.p.m4a",
+          "sha256": "3eb85f95d6e462ac14c2132ed48923193db09d254aaa3eb1cb7919dc957f6676",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bda80f98921339d5e9fe3315ee099edd14db204d66e812f7156454726a9c482",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1613470750075985,
+          "checkedAt": "2026-12-18T03:25:52.457Z",
+          "recordingId": "apple_music:1792518284",
+          "artist": "Anthony Menzia",
+          "song": "Why Are You Wearing That Stupid Man Suit?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/86/56/9486560b-1599-25db-8ba8-77fd7934ef22/mzaf_249298000523647896.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "872a32b8231c1f40c2e0fd277934ff1469f03c95279cabb381de5d3b14834914"
+        },
+        "metadataSha256": "559061bcbb6aa9cc1cb2c93875c76ac7a4c5679d669a9a761a282dc465ff9762",
+        "anchorRecordingId": "apple_music:1792518276",
+        "anchorArtistName": "Anthony Menzia",
+        "anchorTrackName": "There's No Escaping Reason"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Hudson Mohawke",
+        "song": "Octan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/94/98/8594986b-d0bd-056a-d807-1e2354c4ea52/mzaf_12981024164502669193.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/de/52/5c/de525cbb-bec7-f30a-c9df-3411c38bf0fc/mzi.qukfsubo.jpg/600x600bb.jpg",
+        "release_date": "2011-07-29",
+        "duration_sec": "132.773",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cbat/452373148?i=452373171&uo=4",
+        "source_url": "https://music.apple.com/de/album/octan/452373148?i=452373167&uo=4",
+        "recording_id": "apple_music:452373167",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Hudson Mohawke",
+        "song": "Octan",
+        "recordingUrl": "https://music.apple.com/de/album/octan/452373148?i=452373167&uo=4",
+        "recordingId": "apple_music:452373167",
+        "provider": "apple_music",
+        "appleTrackId": "452373167",
+        "releaseTitle": "Satin Panthers - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/94/98/8594986b-d0bd-056a-d807-1e2354c4ea52/mzaf_12981024164502669193.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cbat/452373148?i=452373171&uo=4",
+        "evidenceLabel": "Satin Panthers - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "452373148",
+        "appleArtistId": "251161309",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/octan/452373148",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hudson Mohawke"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:33.880Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/94/98/8594986b-d0bd-056a-d807-1e2354c4ea52/mzaf_12981024164502669193.plus.aac.p.m4a",
+          "sha256": "696ac30cc81fc640e587b64928cb1ca82ea384e074263917450d6e744450fdc6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f86d8d7fbf9149bcd0ea777a14415cb9242da8a526520d317b3589d52db6c6a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185708081668401,
+          "checkedAt": "2026-12-18T03:25:33.880Z",
+          "recordingId": "apple_music:452373167",
+          "artist": "Hudson Mohawke",
+          "song": "Octan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/94/98/8594986b-d0bd-056a-d807-1e2354c4ea52/mzaf_12981024164502669193.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3448e82573dcc0cffef5cccce6ff197d43e81447682d6ec5151edb825f9304af"
+        },
+        "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
+        "anchorRecordingId": "apple_music:452373171",
+        "anchorArtistName": "Hudson Mohawke",
+        "anchorTrackName": "Cbat"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Hudson Mohawke",
+        "song": "Thunder Bay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/31/4c/99314cdd-e075-a416-9bce-b0a7b6ea03cf/mzaf_11680899059880570121.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/de/52/5c/de525cbb-bec7-f30a-c9df-3411c38bf0fc/mzi.qukfsubo.jpg/600x600bb.jpg",
+        "release_date": "2011-07-29",
+        "duration_sec": "198.173",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cbat/452373148?i=452373171&uo=4",
+        "source_url": "https://music.apple.com/de/album/thunder-bay/452373148?i=452373169&uo=4",
+        "recording_id": "apple_music:452373169",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Hudson Mohawke",
+        "song": "Thunder Bay",
+        "recordingUrl": "https://music.apple.com/de/album/thunder-bay/452373148?i=452373169&uo=4",
+        "recordingId": "apple_music:452373169",
+        "provider": "apple_music",
+        "appleTrackId": "452373169",
+        "releaseTitle": "Satin Panthers - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/31/4c/99314cdd-e075-a416-9bce-b0a7b6ea03cf/mzaf_11680899059880570121.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cbat/452373148?i=452373171&uo=4",
+        "evidenceLabel": "Satin Panthers - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "452373148",
+        "appleArtistId": "251161309",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/thunder-bay/452373148",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hudson Mohawke"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:35.539Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/31/4c/99314cdd-e075-a416-9bce-b0a7b6ea03cf/mzaf_11680899059880570121.plus.aac.p.m4a",
+          "sha256": "953d0825ef734a4f7c1db6a802401d722b814099eefcea74e7d11498751878a9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f86d8d7fbf9149bcd0ea777a14415cb9242da8a526520d317b3589d52db6c6a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1375926629975983,
+          "checkedAt": "2026-12-18T03:25:35.539Z",
+          "recordingId": "apple_music:452373169",
+          "artist": "Hudson Mohawke",
+          "song": "Thunder Bay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/31/4c/99314cdd-e075-a416-9bce-b0a7b6ea03cf/mzaf_11680899059880570121.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20c13f1c5097319c26cf80cdeed5d6920bf569d834e72b265190809641d261c6"
+        },
+        "metadataSha256": "813a6606b1ffffe4dbfdec1f434418d52ea1c0602644f6b63a2f8016515b0f27",
+        "anchorRecordingId": "apple_music:452373171",
+        "anchorArtistName": "Hudson Mohawke",
+        "anchorTrackName": "Cbat"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Rustie",
+        "song": "Workship",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/bb/b1/07bbb1f9-ded5-148e-d179-e21179e3e7f5/mzaf_7351798071414471263.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/3f/c4/ed3fc4d6-b94f-f72e-3903-61035bf8792b/0801061025335.png/600x600bb.jpg",
+        "release_date": "2014-08-25",
+        "duration_sec": "120.147",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/attak-feat-danny-brown/891326497?i=891326608&uo=4",
+        "source_url": "https://music.apple.com/us/album/workship/891326497?i=891326579&uo=4",
+        "recording_id": "apple_music:891326579",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Rustie",
+        "song": "Workship",
+        "recordingUrl": "https://music.apple.com/us/album/workship/891326497?i=891326579&uo=4",
+        "recordingId": "apple_music:891326579",
+        "provider": "apple_music",
+        "appleTrackId": "891326579",
+        "releaseTitle": "Green Language",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/bb/b1/07bbb1f9-ded5-148e-d179-e21179e3e7f5/mzaf_7351798071414471263.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/attak-feat-danny-brown/891326497?i=891326608&uo=4",
+        "evidenceLabel": "Green Language",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "891326497",
+        "appleArtistId": "269380425",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/workship/891326497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rustie"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:14.572Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/bb/b1/07bbb1f9-ded5-148e-d179-e21179e3e7f5/mzaf_7351798071414471263.plus.aac.p.m4a",
+          "sha256": "171d1b8e679a6f4366602de5cda6f5504527757821325d89b974ff1399ab05cb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d7765f59ee2e68dc2e641a31519b65e9a1edf7b88ed39ac2b92619fc7f8acb74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1401175253386473,
+          "checkedAt": "2026-12-18T03:21:14.572Z",
+          "recordingId": "apple_music:891326579",
+          "artist": "Rustie",
+          "song": "Workship",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/bb/b1/07bbb1f9-ded5-148e-d179-e21179e3e7f5/mzaf_7351798071414471263.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d21cdb5a1d167a37cb7f9959e7366d11570ab9a4e8f23523096c7ae1161ba170"
+        },
+        "metadataSha256": "80669d228e136b18ed6338559e47982f129c7b4e003bb431e4db9a5e03a32585",
+        "anchorRecordingId": "apple_music:891326608",
+        "anchorArtistName": "Rustie",
+        "anchorTrackName": "Attak (feat. Danny Brown)"
+      }
+    },
+    {
+      "row": {
+        "style": "wonky",
+        "artist": "Rustie",
+        "song": "A Glimpse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/cc/75/4ecc7560-8bf1-5cb4-14be-e74019c4e967/mzaf_13192553309892890202.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/3f/c4/ed3fc4d6-b94f-f72e-3903-61035bf8792b/0801061025335.png/600x600bb.jpg",
+        "release_date": "2014-08-25",
+        "duration_sec": "134.68",
+        "artist_genre": "wonky",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/attak-feat-danny-brown/891326497?i=891326608&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-glimpse/891326497?i=891326600&uo=4",
+        "recording_id": "apple_music:891326600",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wonky",
+        "artist": "Rustie",
+        "song": "A Glimpse",
+        "recordingUrl": "https://music.apple.com/us/album/a-glimpse/891326497?i=891326600&uo=4",
+        "recordingId": "apple_music:891326600",
+        "provider": "apple_music",
+        "appleTrackId": "891326600",
+        "releaseTitle": "Green Language",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/cc/75/4ecc7560-8bf1-5cb4-14be-e74019c4e967/mzaf_13192553309892890202.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/attak-feat-danny-brown/891326497?i=891326608&uo=4",
+        "evidenceLabel": "Green Language",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "891326497",
+        "appleArtistId": "269380425",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/a-glimpse/891326497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rustie"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:10.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/cc/75/4ecc7560-8bf1-5cb4-14be-e74019c4e967/mzaf_13192553309892890202.plus.aac.p.m4a",
+          "sha256": "84ca6d4e9d0a80530702a5bf2d2a0e79401fd2e878618b2b72d3281845612faa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d7765f59ee2e68dc2e641a31519b65e9a1edf7b88ed39ac2b92619fc7f8acb74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1966678303315224,
+          "checkedAt": "2026-12-18T03:21:10.059Z",
+          "recordingId": "apple_music:891326600",
+          "artist": "Rustie",
+          "song": "A Glimpse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/cc/75/4ecc7560-8bf1-5cb4-14be-e74019c4e967/mzaf_13192553309892890202.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7fb871fd23511f0bc55dadf2b9f4e79b450e169e127c5c172d1ae6b4a25a38e"
+        },
+        "metadataSha256": "80669d228e136b18ed6338559e47982f129c7b4e003bb431e4db9a5e03a32585",
+        "anchorRecordingId": "apple_music:891326608",
+        "anchorArtistName": "Rustie",
+        "anchorTrackName": "Attak (feat. Danny Brown)"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:02:40.268Z",
+  "checkedAt": "2026-12-18T03:25:54.968Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1447711244",

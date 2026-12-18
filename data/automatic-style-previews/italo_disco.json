@@ -1705,12 +1705,196 @@
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
       }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Kano",
+        "song": "I Need Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ea/4c/e7ea4c24-5095-79eb-0e08-0089720ee269/mzaf_11087955594927795248.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/58/88/bc588855-b312-f8c3-f419-a3849b7cf6d1/cover.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "365.08",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ikeya-seki/680187848?i=680188028&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-need-love/680187848?i=680188024&uo=4",
+        "recording_id": "apple_music:680188024",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Kano",
+        "song": "I Need Love",
+        "recordingUrl": "https://music.apple.com/us/album/i-need-love/680187848?i=680188024&uo=4",
+        "recordingId": "apple_music:680188024",
+        "provider": "apple_music",
+        "appleTrackId": "680188024",
+        "releaseTitle": "Another Life",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ea/4c/e7ea4c24-5095-79eb-0e08-0089720ee269/mzaf_11087955594927795248.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ikeya-seki/680187848?i=680188028&uo=4",
+        "evidenceLabel": "Another Life",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "680187848",
+        "appleArtistId": "596845493",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-need-love/680187848",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kano"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:54.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ea/4c/e7ea4c24-5095-79eb-0e08-0089720ee269/mzaf_11087955594927795248.plus.aac.p.m4a",
+          "sha256": "de26b471b4385a456744d09d2f3a5c482fe1c904061c7b4d7f44c70a829e6acb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.02068,
+            "pcmBytes": 5299744
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b09900fd07c137100a02b30719d773bdebfccc9c7a786d7c55e1f0115d48ae13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1431686216643713,
+          "checkedAt": "2026-12-18T03:30:54.396Z",
+          "recordingId": "apple_music:680188024",
+          "artist": "Kano",
+          "song": "I Need Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ea/4c/e7ea4c24-5095-79eb-0e08-0089720ee269/mzaf_11087955594927795248.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ad9f3f630c77977268d0b6fcf7ed9dbc4333d40f7ee8f6bac948920acda0aa7c"
+        },
+        "metadataSha256": "758a48362346d112ae3dbfeeff3e99884b1fcf9e4bd14eb4af67b7d2c9e2526f",
+        "anchorRecordingId": "apple_music:680188028",
+        "anchorArtistName": "Kano",
+        "anchorTrackName": "Ikeya Seki"
+      }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Kano",
+        "song": "She's a Star",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/8b/4e/408b4e19-668a-ebc0-17ea-9d44f4435e8c/mzaf_260229159021800727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/59/e2/a7/59e2a7d2-f5a7-cfcf-ad7e-25af2ae8178a/3406.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "350.86",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cant-hold-back-your-loving/915469023?i=915469052&uo=4",
+        "source_url": "https://music.apple.com/us/album/shes-a-star/915469023?i=915469060&uo=4",
+        "recording_id": "apple_music:915469060",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Kano",
+        "song": "She's a Star",
+        "recordingUrl": "https://music.apple.com/us/album/shes-a-star/915469023?i=915469060&uo=4",
+        "recordingId": "apple_music:915469060",
+        "provider": "apple_music",
+        "appleTrackId": "915469060",
+        "releaseTitle": "New York Cake",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/8b/4e/408b4e19-668a-ebc0-17ea-9d44f4435e8c/mzaf_260229159021800727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cant-hold-back-your-loving/915469023?i=915469052&uo=4",
+        "evidenceLabel": "New York Cake",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "915469023",
+        "appleArtistId": "596845493",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/shes-a-star/915469023",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kano"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:55.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/8b/4e/408b4e19-668a-ebc0-17ea-9d44f4435e8c/mzaf_260229159021800727.plus.aac.p.m4a",
+          "sha256": "946f814e23d8a1d3be2c68d0ed9a9fc8a01d17e0daf7eb36472beda35bcc0e41",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a134fdcc066f934817c18f26c5d0606ab6d3e50034a1dea96f7343e165bc6ad0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.134798793328533,
+          "checkedAt": "2026-12-18T03:30:55.319Z",
+          "recordingId": "apple_music:915469060",
+          "artist": "Kano",
+          "song": "She's a Star",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/8b/4e/408b4e19-668a-ebc0-17ea-9d44f4435e8c/mzaf_260229159021800727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "326a9ef1af9f0e1a3ba410c6595542fddcd66558fe429898612d5f60101bbc22"
+        },
+        "metadataSha256": "758a48362346d112ae3dbfeeff3e99884b1fcf9e4bd14eb4af67b7d2c9e2526f",
+        "anchorRecordingId": "apple_music:915469052",
+        "anchorArtistName": "Kano",
+        "anchorTrackName": "Can't Hold Back (Your Loving)"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T01:13:53.798Z",
+  "checkedAt": "2026-12-18T03:30:55.319Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:364584609",

@@ -575,12 +575,1484 @@
           "approvedInputRecordSha256": "f477fa24d3ff9cf30ce6f138b84d930b1328a74da67c24c138e96f4c64727d07"
         }
       }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Sawteeth",
+        "song": "Growing Sprout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/a4/8f/90a48f9f-afae-f5dd-0690-d0d25d4a97f5/mzaf_1954243420113728342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/f2/a0/5df2a050-fe3b-1dbc-b224-b514870be795/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-11-07",
+        "duration_sec": "316.235",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-silk-road/1722871625?i=1722871627&uo=4",
+        "source_url": "https://music.apple.com/us/album/growing-sprout/1722871625?i=1722871626&uo=4",
+        "recording_id": "apple_music:1722871626",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Sawteeth",
+        "song": "Growing Sprout",
+        "recordingUrl": "https://music.apple.com/us/album/growing-sprout/1722871625?i=1722871626&uo=4",
+        "recordingId": "apple_music:1722871626",
+        "provider": "apple_music",
+        "appleTrackId": "1722871626",
+        "releaseTitle": "Growing Sprout EP - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/a4/8f/90a48f9f-afae-f5dd-0690-d0d25d4a97f5/mzaf_1954243420113728342.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-silk-road/1722871625?i=1722871627&uo=4",
+        "evidenceLabel": "Growing Sprout EP - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1722871625",
+        "appleArtistId": "1606952840",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/growing-sprout/1722871625",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sawteeth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:24.540Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/a4/8f/90a48f9f-afae-f5dd-0690-d0d25d4a97f5/mzaf_1954243420113728342.plus.aac.p.m4a",
+          "sha256": "1207742e014760fdc73933ee1312e8f06eb3e5a0fbab1bee9b520d850b39cb72",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e2f3c90039c1e5feb65323f69234e51e8684f6839ad3f3bf8290941f16606d5d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143214150331813,
+          "checkedAt": "2026-12-18T03:23:24.540Z",
+          "recordingId": "apple_music:1722871626",
+          "artist": "Sawteeth",
+          "song": "Growing Sprout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/a4/8f/90a48f9f-afae-f5dd-0690-d0d25d4a97f5/mzaf_1954243420113728342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b42da7f3e422dee4924e88a320e74667c74fdbbca4df6e19bff4457b1d0f891d"
+        },
+        "metadataSha256": "31190a0f10f10fa099094a29283efb6b96f9aa78c88d5e7e690fbf5f0d67963c",
+        "anchorRecordingId": "apple_music:1722871627",
+        "anchorArtistName": "Sawteeth",
+        "anchorTrackName": "The Silk Road"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Sawteeth",
+        "song": "The Missing Link",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/1c/bd/641cbddf-ba00-af51-6982-8e9a48bc8dae/mzaf_11051757187341175911.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/f2/a0/5df2a050-fe3b-1dbc-b224-b514870be795/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-11-07",
+        "duration_sec": "314.286",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-silk-road/1722871625?i=1722871627&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-missing-link/1722871625?i=1722871628&uo=4",
+        "recording_id": "apple_music:1722871628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Sawteeth",
+        "song": "The Missing Link",
+        "recordingUrl": "https://music.apple.com/us/album/the-missing-link/1722871625?i=1722871628&uo=4",
+        "recordingId": "apple_music:1722871628",
+        "provider": "apple_music",
+        "appleTrackId": "1722871628",
+        "releaseTitle": "Growing Sprout EP - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/1c/bd/641cbddf-ba00-af51-6982-8e9a48bc8dae/mzaf_11051757187341175911.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-silk-road/1722871625?i=1722871627&uo=4",
+        "evidenceLabel": "Growing Sprout EP - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1722871625",
+        "appleArtistId": "1606952840",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/the-missing-link/1722871625",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sawteeth"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:29.569Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/1c/bd/641cbddf-ba00-af51-6982-8e9a48bc8dae/mzaf_11051757187341175911.plus.aac.p.m4a",
+          "sha256": "ab577b7d1fa748964aefbc38476003382b2a18059673c8e0687376329611be4d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e2f3c90039c1e5feb65323f69234e51e8684f6839ad3f3bf8290941f16606d5d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14380835233016,
+          "checkedAt": "2026-12-18T03:23:29.569Z",
+          "recordingId": "apple_music:1722871628",
+          "artist": "Sawteeth",
+          "song": "The Missing Link",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/64/1c/bd/641cbddf-ba00-af51-6982-8e9a48bc8dae/mzaf_11051757187341175911.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "933ca40f5fbee61db12bdf95f611ac564fd5cdfb65217ed7b86a6dbdd14f7979"
+        },
+        "metadataSha256": "31190a0f10f10fa099094a29283efb6b96f9aa78c88d5e7e690fbf5f0d67963c",
+        "anchorRecordingId": "apple_music:1722871627",
+        "anchorArtistName": "Sawteeth",
+        "anchorTrackName": "The Silk Road"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Eight Foot at Fisho's",
+        "song": "Goulburn Rage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/90/48/9a9048cb-205c-2028-8073-b09ad7274669/mzaf_17683382545768506020.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/aa/9a/15aa9aeb-095e-4639-2090-4e346ef3d4f3/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-06-03",
+        "duration_sec": "318.0",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/selektah/1750316862?i=1750316863&uo=4",
+        "source_url": "https://music.apple.com/us/album/goulburn-rage/1750316862?i=1750316864&uo=4",
+        "recording_id": "apple_music:1750316864",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Eight Foot at Fisho's",
+        "song": "Goulburn Rage",
+        "recordingUrl": "https://music.apple.com/us/album/goulburn-rage/1750316862?i=1750316864&uo=4",
+        "recordingId": "apple_music:1750316864",
+        "provider": "apple_music",
+        "appleTrackId": "1750316864",
+        "releaseTitle": "Search: Atmospheric Jungle - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/90/48/9a9048cb-205c-2028-8073-b09ad7274669/mzaf_17683382545768506020.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/selektah/1750316862?i=1750316863&uo=4",
+        "evidenceLabel": "Search: Atmospheric Jungle - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1750316862",
+        "appleArtistId": "1647445247",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/goulburn-rage/1750316862",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eight Foot at Fisho's"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:29.488Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/90/48/9a9048cb-205c-2028-8073-b09ad7274669/mzaf_17683382545768506020.plus.aac.p.m4a",
+          "sha256": "c18f85caa755b52c4e6dbc432886ee01a0e64f96bd3765a0184d86a0cf0766bf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "043d5d70b926bfb547dcde46c203a6bb8c1da96f0102626965b5c80567a78d71",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1371906019895106,
+          "checkedAt": "2026-12-18T03:23:29.488Z",
+          "recordingId": "apple_music:1750316864",
+          "artist": "Eight Foot at Fisho's",
+          "song": "Goulburn Rage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/90/48/9a9048cb-205c-2028-8073-b09ad7274669/mzaf_17683382545768506020.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c6f535c3f97f489225af8ef6e58285c33d304f66592b58f2f4eb3f7213f445e"
+        },
+        "metadataSha256": "1f8a5301686eb6bebfe21338d0c5233c9e01058984d3d3f25e69b63bcf1420e0",
+        "anchorRecordingId": "apple_music:1750316863",
+        "anchorArtistName": "Eight Foot at Fisho's",
+        "anchorTrackName": "Selektah"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "ASC",
+        "song": "Invisible Borders",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/b2/96/89b2967d-d266-e6ec-542a-5e88834d1567/mzaf_519255647547964323.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/e4/66/95e46686-2b68-c5e3-dda1-a9a1688d7776/5063817006790_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-12-12",
+        "duration_sec": "499.208",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/mystic-street/1858277104?i=1858277105&uo=4",
+        "source_url": "https://music.apple.com/gb/album/invisible-borders/1858277104?i=1858277109&uo=4",
+        "recording_id": "apple_music:1858277109",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "ASC",
+        "song": "Invisible Borders",
+        "recordingUrl": "https://music.apple.com/gb/album/invisible-borders/1858277104?i=1858277109&uo=4",
+        "recordingId": "apple_music:1858277109",
+        "provider": "apple_music",
+        "appleTrackId": "1858277109",
+        "releaseTitle": "Vanishing Point",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/b2/96/89b2967d-d266-e6ec-542a-5e88834d1567/mzaf_519255647547964323.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/mystic-street/1858277104?i=1858277105&uo=4",
+        "evidenceLabel": "Vanishing Point",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1858277104",
+        "appleArtistId": "4089548",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/invisible-borders/1858277104",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ASC"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:29.658Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/b2/96/89b2967d-d266-e6ec-542a-5e88834d1567/mzaf_519255647547964323.plus.aac.p.m4a",
+          "sha256": "2a647ff9a5fe06d383681a0fa2effcc350fa1007b673ca9274c5cb5bcc0cd400",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bff834099c6cf70b78b9fbcc91bd5ea52c311fb5a0ff9836380b64d106e12da1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1458851453385877,
+          "checkedAt": "2026-12-18T03:23:29.658Z",
+          "recordingId": "apple_music:1858277109",
+          "artist": "ASC",
+          "song": "Invisible Borders",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/b2/96/89b2967d-d266-e6ec-542a-5e88834d1567/mzaf_519255647547964323.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "37f3f8b05ff5b7d1275c43b00e4efac768f484b8c07401aa17885ad6a59204f4"
+        },
+        "metadataSha256": "a4ce1bc75fba6adb88e3591f43d7f1e256fd1dbddfa83fd6dfe28c0b02e8ea0a",
+        "anchorRecordingId": "apple_music:1858277105",
+        "anchorArtistName": "ASC",
+        "anchorTrackName": "Mystic Street"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "ASC",
+        "song": "Celestial Bodies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/10/39/f01039e7-e5ba-668e-3d0e-b9494f3a3580/mzaf_15417328463255487590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/e4/66/95e46686-2b68-c5e3-dda1-a9a1688d7776/5063817006790_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-12-12",
+        "duration_sec": "458.6",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/mystic-street/1858277104?i=1858277105&uo=4",
+        "source_url": "https://music.apple.com/gb/album/celestial-bodies/1858277104?i=1858277110&uo=4",
+        "recording_id": "apple_music:1858277110",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "ASC",
+        "song": "Celestial Bodies",
+        "recordingUrl": "https://music.apple.com/gb/album/celestial-bodies/1858277104?i=1858277110&uo=4",
+        "recordingId": "apple_music:1858277110",
+        "provider": "apple_music",
+        "appleTrackId": "1858277110",
+        "releaseTitle": "Vanishing Point",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/10/39/f01039e7-e5ba-668e-3d0e-b9494f3a3580/mzaf_15417328463255487590.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/mystic-street/1858277104?i=1858277105&uo=4",
+        "evidenceLabel": "Vanishing Point",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1858277104",
+        "appleArtistId": "4089548",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/celestial-bodies/1858277104",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ASC"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:32.260Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/10/39/f01039e7-e5ba-668e-3d0e-b9494f3a3580/mzaf_15417328463255487590.plus.aac.p.m4a",
+          "sha256": "c6f88e6f4f9f117e6569304fe403821f0cd92551df22addfaa71becb67ee4dfe",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bff834099c6cf70b78b9fbcc91bd5ea52c311fb5a0ff9836380b64d106e12da1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1006977006788095,
+          "checkedAt": "2026-12-18T03:23:32.260Z",
+          "recordingId": "apple_music:1858277110",
+          "artist": "ASC",
+          "song": "Celestial Bodies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/10/39/f01039e7-e5ba-668e-3d0e-b9494f3a3580/mzaf_15417328463255487590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd5a31ea01399145c6ff9022a9710464531d1d59b22ccea8b0184403de5a220c"
+        },
+        "metadataSha256": "a4ce1bc75fba6adb88e3591f43d7f1e256fd1dbddfa83fd6dfe28c0b02e8ea0a",
+        "anchorRecordingId": "apple_music:1858277105",
+        "anchorArtistName": "ASC",
+        "anchorTrackName": "Mystic Street"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Aural Imbalance",
+        "song": "Discreet Function",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/dd/ae/dcddaefa-5807-0691-9097-b3452c24e79b/mzaf_505602642517661775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/7f/6a/207f6a80-bdca-327b-b3ac-263f21c35d0b/5063817010599_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-05",
+        "duration_sec": "401.56",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/form-of-defraction/1893613909?i=1893613910&uo=4",
+        "source_url": "https://music.apple.com/us/album/discreet-function/1893613909?i=1893613911&uo=4",
+        "recording_id": "apple_music:1893613911",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Aural Imbalance",
+        "song": "Discreet Function",
+        "recordingUrl": "https://music.apple.com/us/album/discreet-function/1893613909?i=1893613911&uo=4",
+        "recordingId": "apple_music:1893613911",
+        "provider": "apple_music",
+        "appleTrackId": "1893613911",
+        "releaseTitle": "Fragile Shapes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/dd/ae/dcddaefa-5807-0691-9097-b3452c24e79b/mzaf_505602642517661775.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/form-of-defraction/1893613909?i=1893613910&uo=4",
+        "evidenceLabel": "Fragile Shapes",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1893613909",
+        "appleArtistId": "180315401",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/discreet-function/1893613909",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aural Imbalance"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:25.706Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/dd/ae/dcddaefa-5807-0691-9097-b3452c24e79b/mzaf_505602642517661775.plus.aac.p.m4a",
+          "sha256": "62fdb7f6d16145efb3d3f042e906fd840de2eb2f13c862f6db38b9aeb20228cf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "470cecc6b4beefdf9b3f0e8d0cbf14849759d22a53d1d236c29145486e6f60b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200370396665728,
+          "checkedAt": "2026-12-18T03:23:25.706Z",
+          "recordingId": "apple_music:1893613911",
+          "artist": "Aural Imbalance",
+          "song": "Discreet Function",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/dd/ae/dcddaefa-5807-0691-9097-b3452c24e79b/mzaf_505602642517661775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22ebdef28350bb528d672978673b964896505ce4bd04527c225f6873933bb900"
+        },
+        "metadataSha256": "b6350812280ffa0a84f72ecef5d131dd80e64e70f3f900c4eaf867f9e662cb54",
+        "anchorRecordingId": "apple_music:1893613910",
+        "anchorArtistName": "Aural Imbalance",
+        "anchorTrackName": "Form Of Defraction"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Aural Imbalance",
+        "song": "Softlight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/7e/ff/dc7eff7d-2c0f-693c-2797-a50e61be4250/mzaf_2065885753602041762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/7f/6a/207f6a80-bdca-327b-b3ac-263f21c35d0b/5063817010599_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-05",
+        "duration_sec": "453.044",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/form-of-defraction/1893613909?i=1893613910&uo=4",
+        "source_url": "https://music.apple.com/us/album/softlight/1893613909?i=1893613912&uo=4",
+        "recording_id": "apple_music:1893613912",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Aural Imbalance",
+        "song": "Softlight",
+        "recordingUrl": "https://music.apple.com/us/album/softlight/1893613909?i=1893613912&uo=4",
+        "recordingId": "apple_music:1893613912",
+        "provider": "apple_music",
+        "appleTrackId": "1893613912",
+        "releaseTitle": "Fragile Shapes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/7e/ff/dc7eff7d-2c0f-693c-2797-a50e61be4250/mzaf_2065885753602041762.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/form-of-defraction/1893613909?i=1893613910&uo=4",
+        "evidenceLabel": "Fragile Shapes",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1893613909",
+        "appleArtistId": "180315401",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/softlight/1893613909",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aural Imbalance"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:31.397Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/7e/ff/dc7eff7d-2c0f-693c-2797-a50e61be4250/mzaf_2065885753602041762.plus.aac.p.m4a",
+          "sha256": "56f9846d95052ccd5465c29a8d6610d2b6b53e851ac068f8ffb230498de00292",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "470cecc6b4beefdf9b3f0e8d0cbf14849759d22a53d1d236c29145486e6f60b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1685068240057017,
+          "checkedAt": "2026-12-18T03:23:31.397Z",
+          "recordingId": "apple_music:1893613912",
+          "artist": "Aural Imbalance",
+          "song": "Softlight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/7e/ff/dc7eff7d-2c0f-693c-2797-a50e61be4250/mzaf_2065885753602041762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "116653208d8c7df89a58738dc6f70f04b28263bfe009e85573fcf0c879eb45ca"
+        },
+        "metadataSha256": "b6350812280ffa0a84f72ecef5d131dd80e64e70f3f900c4eaf867f9e662cb54",
+        "anchorRecordingId": "apple_music:1893613910",
+        "anchorArtistName": "Aural Imbalance",
+        "anchorTrackName": "Form Of Defraction"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "LTJ Bukem",
+        "song": "Cosmic Interlude",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/6b/e0/d06be0cd-8321-fc9a-6d7b-28ddbfd72874/mzaf_2177593424554418947.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/57/13/d15713db-09fd-d905-a7ed-9abc248bb85e/7640152970504_Cover.jpg/600x600bb.jpg",
+        "release_date": "2001-02-13",
+        "duration_sec": "447.0",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atlantis-i-need-you/595853834?i=595853844&uo=4",
+        "source_url": "https://music.apple.com/us/album/cosmic-interlude/595853834?i=595853835&uo=4",
+        "recording_id": "apple_music:595853835",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "LTJ Bukem",
+        "song": "Cosmic Interlude",
+        "recordingUrl": "https://music.apple.com/us/album/cosmic-interlude/595853834?i=595853835&uo=4",
+        "recordingId": "apple_music:595853835",
+        "provider": "apple_music",
+        "appleTrackId": "595853835",
+        "releaseTitle": "Producer 01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/6b/e0/d06be0cd-8321-fc9a-6d7b-28ddbfd72874/mzaf_2177593424554418947.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atlantis-i-need-you/595853834?i=595853844&uo=4",
+        "evidenceLabel": "Producer 01",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "595853834",
+        "appleArtistId": "286748470",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cosmic-interlude/595853834",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LTJ Bukem"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:03.610Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/6b/e0/d06be0cd-8321-fc9a-6d7b-28ddbfd72874/mzaf_2177593424554418947.plus.aac.p.m4a",
+          "sha256": "6e4618400cfe8a05841ce1fb6735cc3bf79f0f9adad765e43e95d03d6fc5a6f4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ebbacdcc51c254d56dcd75adb783da04226a3037975369fd9101b1fa5e7fb686",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2022167809992848,
+          "checkedAt": "2026-12-18T03:20:03.610Z",
+          "recordingId": "apple_music:595853835",
+          "artist": "LTJ Bukem",
+          "song": "Cosmic Interlude",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/6b/e0/d06be0cd-8321-fc9a-6d7b-28ddbfd72874/mzaf_2177593424554418947.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66c37778375a642b004ff5bd284b57af8d824808d25a7f6b22073a959e918d46"
+        },
+        "metadataSha256": "0b7031580d075ad7a71b0b5fe160aca5311e48b60bea05e4d5626860bb46d82d",
+        "anchorRecordingId": "apple_music:595853844",
+        "anchorArtistName": "LTJ Bukem",
+        "anchorTrackName": "Atlantis (I Need You)"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "LTJ Bukem",
+        "song": "Moodswings",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/f2/1e/f6f21eee-dfe5-2896-e12c-b74ac888a729/mzaf_9767212368789854119.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/57/13/d15713db-09fd-d905-a7ed-9abc248bb85e/7640152970504_Cover.jpg/600x600bb.jpg",
+        "release_date": "2001-02-13",
+        "duration_sec": "474.5",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atlantis-i-need-you/595853834?i=595853844&uo=4",
+        "source_url": "https://music.apple.com/us/album/moodswings/595853834?i=595853837&uo=4",
+        "recording_id": "apple_music:595853837",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "LTJ Bukem",
+        "song": "Moodswings",
+        "recordingUrl": "https://music.apple.com/us/album/moodswings/595853834?i=595853837&uo=4",
+        "recordingId": "apple_music:595853837",
+        "provider": "apple_music",
+        "appleTrackId": "595853837",
+        "releaseTitle": "Producer 01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/f2/1e/f6f21eee-dfe5-2896-e12c-b74ac888a729/mzaf_9767212368789854119.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atlantis-i-need-you/595853834?i=595853844&uo=4",
+        "evidenceLabel": "Producer 01",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "595853834",
+        "appleArtistId": "286748470",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/moodswings/595853834",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LTJ Bukem"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:00.864Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/f2/1e/f6f21eee-dfe5-2896-e12c-b74ac888a729/mzaf_9767212368789854119.plus.aac.p.m4a",
+          "sha256": "bea89fa0078879f78fce644fa840b54eb0b6098961a9e8fde182d4436c5598a3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ebbacdcc51c254d56dcd75adb783da04226a3037975369fd9101b1fa5e7fb686",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.180952608013212,
+          "checkedAt": "2026-12-18T03:20:00.864Z",
+          "recordingId": "apple_music:595853837",
+          "artist": "LTJ Bukem",
+          "song": "Moodswings",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/f2/1e/f6f21eee-dfe5-2896-e12c-b74ac888a729/mzaf_9767212368789854119.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "746d0245a8554e67096bcae3fd41d49322d86f4c66f1a5d6ca927deb8c6be622"
+        },
+        "metadataSha256": "0b7031580d075ad7a71b0b5fe160aca5311e48b60bea05e4d5626860bb46d82d",
+        "anchorRecordingId": "apple_music:595853844",
+        "anchorArtistName": "LTJ Bukem",
+        "anchorTrackName": "Atlantis (I Need You)"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "P.F.M.",
+        "song": "Wash Over Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/c4/c8/e0c4c88b-3c81-3e24-adca-b65cc75458b9/mzaf_13287835298390159398.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bc/a5/30/bca530da-c4aa-54ad-aab4-2bf15375b9f4/7640152970528_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-01-28",
+        "duration_sec": "496.933",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-mystics/595861771?i=595861938&uo=4",
+        "source_url": "https://music.apple.com/us/album/wash-over-me/595861771?i=595861886&uo=4",
+        "recording_id": "apple_music:595861886",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "P.F.M.",
+        "song": "Wash Over Me",
+        "recordingUrl": "https://music.apple.com/us/album/wash-over-me/595861771?i=595861886&uo=4",
+        "recordingId": "apple_music:595861886",
+        "provider": "apple_music",
+        "appleTrackId": "595861886",
+        "releaseTitle": "Producer 02",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/c4/c8/e0c4c88b-3c81-3e24-adca-b65cc75458b9/mzaf_13287835298390159398.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-mystics/595861771?i=595861938&uo=4",
+        "evidenceLabel": "Producer 02",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "595861771",
+        "appleArtistId": "137165306",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wash-over-me/595861771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "P.F.M."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:25.239Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/c4/c8/e0c4c88b-3c81-3e24-adca-b65cc75458b9/mzaf_13287835298390159398.plus.aac.p.m4a",
+          "sha256": "891da4189741a542944a1baa118a8e0a34bba8ad78c31675298075075f2168fc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8950927bda8c691cd79650721866a537f08c02c558e967eded12af11f6998401",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1659056279966853,
+          "checkedAt": "2026-12-18T03:23:25.239Z",
+          "recordingId": "apple_music:595861886",
+          "artist": "P.F.M.",
+          "song": "Wash Over Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/c4/c8/e0c4c88b-3c81-3e24-adca-b65cc75458b9/mzaf_13287835298390159398.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eadf78086bbb9248c27f91a9d4ef9f008236c2bb0b216a3ff3d448eed56cdf9f"
+        },
+        "metadataSha256": "6e78fe8953491688dabed91d3791929e3bd73fec633de449e7ce97cdf580b21d",
+        "anchorRecordingId": "apple_music:595861938",
+        "anchorArtistName": "P.F.M.",
+        "anchorTrackName": "The Mystics"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "P.F.M.",
+        "song": "For All of Us",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/dc/86/acdc8658-f674-ab14-0c8e-aa1b60ce578b/mzaf_3670467990569488960.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bc/a5/30/bca530da-c4aa-54ad-aab4-2bf15375b9f4/7640152970528_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-01-28",
+        "duration_sec": "396.427",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-mystics/595861771?i=595861938&uo=4",
+        "source_url": "https://music.apple.com/us/album/for-all-of-us/595861771?i=595861888&uo=4",
+        "recording_id": "apple_music:595861888",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "P.F.M.",
+        "song": "For All of Us",
+        "recordingUrl": "https://music.apple.com/us/album/for-all-of-us/595861771?i=595861888&uo=4",
+        "recordingId": "apple_music:595861888",
+        "provider": "apple_music",
+        "appleTrackId": "595861888",
+        "releaseTitle": "Producer 02",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/dc/86/acdc8658-f674-ab14-0c8e-aa1b60ce578b/mzaf_3670467990569488960.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-mystics/595861771?i=595861938&uo=4",
+        "evidenceLabel": "Producer 02",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "595861771",
+        "appleArtistId": "137165306",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/for-all-of-us/595861771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "P.F.M."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:30.947Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/dc/86/acdc8658-f674-ab14-0c8e-aa1b60ce578b/mzaf_3670467990569488960.plus.aac.p.m4a",
+          "sha256": "4f535d9ea88d5d354164f5b148e0c10f7fd0bc39e83e1fd7ce82f41530ad77a0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8950927bda8c691cd79650721866a537f08c02c558e967eded12af11f6998401",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1504096370027157,
+          "checkedAt": "2026-12-18T03:23:30.947Z",
+          "recordingId": "apple_music:595861888",
+          "artist": "P.F.M.",
+          "song": "For All of Us",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/dc/86/acdc8658-f674-ab14-0c8e-aa1b60ce578b/mzaf_3670467990569488960.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b9d80c7de00a63fd5237d811fab535ba12005615fe154ae647280ad1e1ae485"
+        },
+        "metadataSha256": "6e78fe8953491688dabed91d3791929e3bd73fec633de449e7ce97cdf580b21d",
+        "anchorRecordingId": "apple_music:595861938",
+        "anchorArtistName": "P.F.M.",
+        "anchorTrackName": "The Mystics"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "IRIDEZENT",
+        "song": "The Tropics",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0a/c6/280ac667-7557-0343-540f-41c61e4a353a/mzaf_11790792371065626381.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/04/e2/7a04e20f-46c8-688e-b984-93408940f0cd/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-01",
+        "duration_sec": "252.496",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/drift-away/1895851587?i=6764618109&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-tropics/1895851587?i=6764618108&uo=4",
+        "recording_id": "apple_music:6764618108",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "IRIDEZENT",
+        "song": "The Tropics",
+        "recordingUrl": "https://music.apple.com/us/album/the-tropics/1895851587?i=6764618108&uo=4",
+        "recordingId": "apple_music:6764618108",
+        "provider": "apple_music",
+        "appleTrackId": "6764618108",
+        "releaseTitle": "The Tropics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0a/c6/280ac667-7557-0343-540f-41c61e4a353a/mzaf_11790792371065626381.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/drift-away/1895851587?i=6764618109&uo=4",
+        "evidenceLabel": "The Tropics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895851587",
+        "appleArtistId": "1793989596",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/the-tropics/1895851587",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "IRIDEZENT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:24.365Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0a/c6/280ac667-7557-0343-540f-41c61e4a353a/mzaf_11790792371065626381.plus.aac.p.m4a",
+          "sha256": "ba3c15b4f62df19f581749b2669568c76ae5d2d8f680729c184dcc6795096b2c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d58feceb4b95fa542c5671565435734c01fa2559b04cdca154a9ddfffcc8c959",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143821119341835,
+          "checkedAt": "2026-12-18T03:23:24.365Z",
+          "recordingId": "apple_music:6764618108",
+          "artist": "IRIDEZENT",
+          "song": "The Tropics",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0a/c6/280ac667-7557-0343-540f-41c61e4a353a/mzaf_11790792371065626381.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "470d7e1507724156df0d616d2cd82846294f350d03863307f117b56283c6fcf9"
+        },
+        "metadataSha256": "0b70412335289f6dbbd06f58a39e8a5a3382fadef1cbbd890bf51041309ab282",
+        "anchorRecordingId": "apple_music:6764618109",
+        "anchorArtistName": "IRIDEZENT",
+        "anchorTrackName": "Drift Away"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "IRIDEZENT",
+        "song": "Expedition IRI",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/56/9b/97569bd1-b130-9dd9-0fd2-8b408c25b7f9/mzaf_17828532230038586304.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/04/e2/7a04e20f-46c8-688e-b984-93408940f0cd/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-01",
+        "duration_sec": "429.216",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/drift-away/1895851587?i=6764618109&uo=4",
+        "source_url": "https://music.apple.com/us/album/expedition-iri/1895851587?i=6764618110&uo=4",
+        "recording_id": "apple_music:6764618110",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "IRIDEZENT",
+        "song": "Expedition IRI",
+        "recordingUrl": "https://music.apple.com/us/album/expedition-iri/1895851587?i=6764618110&uo=4",
+        "recordingId": "apple_music:6764618110",
+        "provider": "apple_music",
+        "appleTrackId": "6764618110",
+        "releaseTitle": "The Tropics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/56/9b/97569bd1-b130-9dd9-0fd2-8b408c25b7f9/mzaf_17828532230038586304.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/drift-away/1895851587?i=6764618109&uo=4",
+        "evidenceLabel": "The Tropics",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895851587",
+        "appleArtistId": "1793989596",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/expedition-iri/1895851587",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "IRIDEZENT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:28.133Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/56/9b/97569bd1-b130-9dd9-0fd2-8b408c25b7f9/mzaf_17828532230038586304.plus.aac.p.m4a",
+          "sha256": "c0be8ebf92756ad553e3a4b8d0aae5ea135f0390ed3d60f1e6ac440c052a39c1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020862,
+            "pcmBytes": 5299776
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d58feceb4b95fa542c5671565435734c01fa2559b04cdca154a9ddfffcc8c959",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150943391332381,
+          "checkedAt": "2026-12-18T03:23:28.133Z",
+          "recordingId": "apple_music:6764618110",
+          "artist": "IRIDEZENT",
+          "song": "Expedition IRI",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/56/9b/97569bd1-b130-9dd9-0fd2-8b408c25b7f9/mzaf_17828532230038586304.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bedd6f2e888d67645db03fab57b6fc699f377a2a575717254c69eca9c5d99c9f"
+        },
+        "metadataSha256": "0b70412335289f6dbbd06f58a39e8a5a3382fadef1cbbd890bf51041309ab282",
+        "anchorRecordingId": "apple_music:6764618109",
+        "anchorArtistName": "IRIDEZENT",
+        "anchorTrackName": "Drift Away"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "sirebeez",
+        "song": "folder",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/13/e8/3913e8f8-506c-790e-eb2a-0c90d626dd6f/mzaf_17340086467258775129.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/11/49/23114932-c91a-268b-412a-103b49b0d0ee/881392980862-copy-29f52361.png/600x600bb.jpg",
+        "release_date": "2026-08-12",
+        "duration_sec": "161.192",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mind-control/6799987225?i=6799987509&uo=4",
+        "source_url": "https://music.apple.com/us/album/folder/6799987225?i=6799987510&uo=4",
+        "recording_id": "apple_music:6799987510",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "sirebeez",
+        "song": "folder",
+        "recordingUrl": "https://music.apple.com/us/album/folder/6799987225?i=6799987510&uo=4",
+        "recordingId": "apple_music:6799987510",
+        "provider": "apple_music",
+        "appleTrackId": "6799987510",
+        "releaseTitle": "atmospheric jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/13/e8/3913e8f8-506c-790e-eb2a-0c90d626dd6f/mzaf_17340086467258775129.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mind-control/6799987225?i=6799987509&uo=4",
+        "evidenceLabel": "atmospheric jungle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6799987225",
+        "appleArtistId": "1865215292",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/folder/6799987225",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "sirebeez"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:31.910Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/13/e8/3913e8f8-506c-790e-eb2a-0c90d626dd6f/mzaf_17340086467258775129.plus.aac.p.m4a",
+          "sha256": "a5cdb0378ca4c6128092e1a56cb8dc09e52170268f3db30d1445456c7e4c6ded",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c42c89fa26f3fe33e1bc061b08f6a6c015d7725eaf5d11b7a8dc3903c1ec61bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1735179460077774,
+          "checkedAt": "2026-12-18T03:23:31.910Z",
+          "recordingId": "apple_music:6799987510",
+          "artist": "sirebeez",
+          "song": "folder",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/13/e8/3913e8f8-506c-790e-eb2a-0c90d626dd6f/mzaf_17340086467258775129.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91509b81cdb517e0e54df74bd9118649c7f3a0c42d827d446a362e1db7c79a9d"
+        },
+        "metadataSha256": "1f8a5301686eb6bebfe21338d0c5233c9e01058984d3d3f25e69b63bcf1420e0",
+        "anchorRecordingId": "apple_music:6799987509",
+        "anchorArtistName": "sirebeez",
+        "anchorTrackName": "mind control"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "sirebeez",
+        "song": "MHz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/ba/3b/aaba3bdf-4219-931e-8de6-2a56fc5ef985/mzaf_2340467858185458406.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/11/49/23114932-c91a-268b-412a-103b49b0d0ee/881392980862-copy-29f52361.png/600x600bb.jpg",
+        "release_date": "2026-08-12",
+        "duration_sec": "193.522",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mind-control/6799987225?i=6799987509&uo=4",
+        "source_url": "https://music.apple.com/us/album/mhz/6799987225?i=6799987512&uo=4",
+        "recording_id": "apple_music:6799987512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "sirebeez",
+        "song": "MHz",
+        "recordingUrl": "https://music.apple.com/us/album/mhz/6799987225?i=6799987512&uo=4",
+        "recordingId": "apple_music:6799987512",
+        "provider": "apple_music",
+        "appleTrackId": "6799987512",
+        "releaseTitle": "atmospheric jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/ba/3b/aaba3bdf-4219-931e-8de6-2a56fc5ef985/mzaf_2340467858185458406.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mind-control/6799987225?i=6799987509&uo=4",
+        "evidenceLabel": "atmospheric jungle",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6799987225",
+        "appleArtistId": "1865215292",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mhz/6799987225",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "sirebeez"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:33.920Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/ba/3b/aaba3bdf-4219-931e-8de6-2a56fc5ef985/mzaf_2340467858185458406.plus.aac.p.m4a",
+          "sha256": "9cf28f58df59682874737c6cb63315196f513a8782ccbc7adfaaa16ab8384851",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c42c89fa26f3fe33e1bc061b08f6a6c015d7725eaf5d11b7a8dc3903c1ec61bf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1404766033459395,
+          "checkedAt": "2026-12-18T03:23:33.920Z",
+          "recordingId": "apple_music:6799987512",
+          "artist": "sirebeez",
+          "song": "MHz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/ba/3b/aaba3bdf-4219-931e-8de6-2a56fc5ef985/mzaf_2340467858185458406.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d207ec304731b19fbe624195a588ffda647fd8c78053dffc14f210481daa77e"
+        },
+        "metadataSha256": "1f8a5301686eb6bebfe21338d0c5233c9e01058984d3d3f25e69b63bcf1420e0",
+        "anchorRecordingId": "apple_music:6799987509",
+        "anchorArtistName": "sirebeez",
+        "anchorTrackName": "mind control"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Thing",
+        "song": "Without You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/8d/88/688d88d5-f333-b629-65ad-fb35736efba5/mzaf_10956153722744619083.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/2a/f1/7b2af1ac-f51b-ef5a-cf6f-bc56874a0e7a/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "227.597",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/golden-era/6814698606?i=6814698614&uo=4",
+        "source_url": "https://music.apple.com/fr/album/without-you/6814698606?i=6814698618&uo=4",
+        "recording_id": "apple_music:6814698618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Thing",
+        "song": "Without You",
+        "recordingUrl": "https://music.apple.com/fr/album/without-you/6814698606?i=6814698618&uo=4",
+        "recordingId": "apple_music:6814698618",
+        "provider": "apple_music",
+        "appleTrackId": "6814698618",
+        "releaseTitle": "Inner Worlds",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/8d/88/688d88d5-f333-b629-65ad-fb35736efba5/mzaf_10956153722744619083.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/golden-era/6814698606?i=6814698614&uo=4",
+        "evidenceLabel": "Inner Worlds",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6814698606",
+        "appleArtistId": "283352751",
+        "applePrimaryGenre": "Jungle/Drum’n’bass",
+        "metadataUrl": "https://music.apple.com/fr/album/without-you/6814698606",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thing"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:36.993Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/8d/88/688d88d5-f333-b629-65ad-fb35736efba5/mzaf_10956153722744619083.plus.aac.p.m4a",
+          "sha256": "4252be14a2aa13de7754648ddee7e42f8a3792dde84c13a71c31e12e0b7db5ef",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009887,
+            "pcmBytes": 5297840
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be241f197081999ac658d556daa046e09a8aea7fc2798c30f89597e7796ceb1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139490047994075,
+          "checkedAt": "2026-12-18T03:23:36.993Z",
+          "recordingId": "apple_music:6814698618",
+          "artist": "Thing",
+          "song": "Without You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/8d/88/688d88d5-f333-b629-65ad-fb35736efba5/mzaf_10956153722744619083.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f3d0ec773b0690254b803b64c658fe3bab6880d18ff17dac543a114b97fb9d49"
+        },
+        "metadataSha256": "eecf7b5530ef661b82ef90628bd8c5be55149948d508f0ea15d3b226f371f898",
+        "anchorRecordingId": "apple_music:6814698614",
+        "anchorArtistName": "Thing",
+        "anchorTrackName": "Golden Era"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:06:18.653Z",
+  "checkedAt": "2026-12-18T03:23:36.993Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6764618109",

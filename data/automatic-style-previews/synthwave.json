@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "synthwave",
-  "checkedAt": "2026-12-10T20:05:20.309Z",
+  "checkedAt": "2026-12-18T03:20:30.916Z",
   "records": [
     {
       "row": {
@@ -1796,6 +1796,190 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Woken Furies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/9b/84/009b843a-7da8-db20-3b9e-10405aefb324/mzaf_18127828384466554251.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/fa/e8/d6fae8a6-e964-13ba-ee25-d238399da8a2/192641133589_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-05",
+        "duration_sec": "307.213",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "source_url": "https://music.apple.com/us/album/woken-furies/1406634586?i=1406634587&uo=4",
+        "recording_id": "apple_music:1406634587",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Woken Furies",
+        "recordingUrl": "https://music.apple.com/us/album/woken-furies/1406634586?i=1406634587&uo=4",
+        "recordingId": "apple_music:1406634587",
+        "provider": "apple_music",
+        "appleTrackId": "1406634587",
+        "releaseTitle": "Dark All Day",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/9b/84/009b843a-7da8-db20-3b9e-10405aefb324/mzaf_18127828384466554251.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "evidenceLabel": "Dark All Day",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1406634586",
+        "appleArtistId": "988231070",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/woken-furies/1406634586",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GUNSHIP"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:29.278Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/9b/84/009b843a-7da8-db20-3b9e-10405aefb324/mzaf_18127828384466554251.plus.aac.p.m4a",
+          "sha256": "a4295f0f60e92ce58c7fa774ebb8224f94298b09ef985b45d47f9b3be8ec29d5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020862,
+            "pcmBytes": 5299776
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0bede8dd5880e62f78f5ce40742412705f7108c574c981f3893519200c2bb4e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1637966569936773,
+          "checkedAt": "2026-12-18T03:20:29.278Z",
+          "recordingId": "apple_music:1406634587",
+          "artist": "GUNSHIP",
+          "song": "Woken Furies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/9b/84/009b843a-7da8-db20-3b9e-10405aefb324/mzaf_18127828384466554251.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5cd980571432ccb59adafa717da84082da4ac0a699d969b7abfafbcde9703c5d"
+        },
+        "metadataSha256": "c04c2941dbe398c33abe8f2f768d2b9402c80ce919ebac654c60e2a13176dd43",
+        "anchorRecordingId": "apple_music:1406634592",
+        "anchorArtistName": "GUNSHIP",
+        "anchorTrackName": "When You Grow Up, Your Heart Dies"
+      }
+    },
+    {
+      "row": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Rise the Midnight Girl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/11/fe/8f11fe8f-380c-91b7-e1c8-cbba209f16d0/mzaf_8218796542388000706.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/fa/e8/d6fae8a6-e964-13ba-ee25-d238399da8a2/192641133589_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-05",
+        "duration_sec": "347.493",
+        "artist_genre": "synthwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "source_url": "https://music.apple.com/us/album/rise-the-midnight-girl/1406634586?i=1406634594&uo=4",
+        "recording_id": "apple_music:1406634594",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "synthwave",
+        "artist": "GUNSHIP",
+        "song": "Rise the Midnight Girl",
+        "recordingUrl": "https://music.apple.com/us/album/rise-the-midnight-girl/1406634586?i=1406634594&uo=4",
+        "recordingId": "apple_music:1406634594",
+        "provider": "apple_music",
+        "appleTrackId": "1406634594",
+        "releaseTitle": "Dark All Day",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/11/fe/8f11fe8f-380c-91b7-e1c8-cbba209f16d0/mzaf_8218796542388000706.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-you-grow-up-your-heart-dies/1406634586?i=1406634592&uo=4",
+        "evidenceLabel": "Dark All Day",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1406634586",
+        "appleArtistId": "988231070",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rise-the-midnight-girl/1406634586",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GUNSHIP"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:30.916Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/11/fe/8f11fe8f-380c-91b7-e1c8-cbba209f16d0/mzaf_8218796542388000706.plus.aac.p.m4a",
+          "sha256": "5ab8438cd0fb8d638ca3bdc014ea227f67ae90edbe3cf671185997ff1f8e40a2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016508,
+            "pcmBytes": 5299008
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0bede8dd5880e62f78f5ce40742412705f7108c574c981f3893519200c2bb4e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1361735566656703,
+          "checkedAt": "2026-12-18T03:20:30.916Z",
+          "recordingId": "apple_music:1406634594",
+          "artist": "GUNSHIP",
+          "song": "Rise the Midnight Girl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/11/fe/8f11fe8f-380c-91b7-e1c8-cbba209f16d0/mzaf_8218796542388000706.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "20cf74d0ded75193f977b884532f83e54c1f44e8e8cc738df61a1aace4abcd77"
+        },
+        "metadataSha256": "c04c2941dbe398c33abe8f2f768d2b9402c80ce919ebac654c60e2a13176dd43",
+        "anchorRecordingId": "apple_music:1406634592",
+        "anchorArtistName": "GUNSHIP",
+        "anchorTrackName": "When You Grow Up, Your Heart Dies"
       }
     }
   ],

@@ -1343,6 +1343,374 @@
           "receiptSha256": "0db2475ddc1c76df28a9c228f7ef18851d6b40b4631bad283d9c827162a6910c"
         }
       }
+    },
+    {
+      "row": {
+        "style": "mainstage_techno",
+        "artist": "Eli Brown",
+        "song": "Avenger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/0a/ca/f60aca65-5cf4-9e60-b255-6b115efd0d62/mzaf_16960022266330185498.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4f/f6/d2/4ff6d2b7-4636-1810-b445-7ac158e626dd/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-14",
+        "duration_sec": "347.813",
+        "artist_genre": "mainstage techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/believe/1602791256?i=1602791257&uo=4",
+        "source_url": "https://music.apple.com/br/album/avenger/1602791256?i=1602791258&uo=4",
+        "recording_id": "apple_music:1602791258",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "mainstage_techno",
+        "artist": "Eli Brown",
+        "song": "Avenger",
+        "recordingUrl": "https://music.apple.com/br/album/avenger/1602791256?i=1602791258&uo=4",
+        "recordingId": "apple_music:1602791258",
+        "provider": "apple_music",
+        "appleTrackId": "1602791258",
+        "releaseTitle": "Believe - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/0a/ca/f60aca65-5cf4-9e60-b255-6b115efd0d62/mzaf_16960022266330185498.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/believe/1602791256?i=1602791257&uo=4",
+        "evidenceLabel": "Believe - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602791256",
+        "appleArtistId": "1453200399",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/br/album/avenger/1602791256",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eli Brown"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:44.688Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/0a/ca/f60aca65-5cf4-9e60-b255-6b115efd0d62/mzaf_16960022266330185498.plus.aac.p.m4a",
+          "sha256": "dfefd8a0670a188f710dc5d5b74ca75f77ac415ae64ad5f10aaa4e82ca62e149",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "718b1e4bbad3d3fa533b30aa9dc93cbf048835904e6c73606b270db33dbfd727",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1605368706650867,
+          "checkedAt": "2026-12-18T03:31:44.688Z",
+          "recordingId": "apple_music:1602791258",
+          "artist": "Eli Brown",
+          "song": "Avenger",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/0a/ca/f60aca65-5cf4-9e60-b255-6b115efd0d62/mzaf_16960022266330185498.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49cf5f0ee091f3675ab2c7c58b6f72d8821b69cabeb319abb0b3969485176697"
+        },
+        "metadataSha256": "d74a194ddfcdb7a81367ce8e17da60d9d20c429a9bb17cd93726e45f14be1b03",
+        "anchorRecordingId": "apple_music:1602791257",
+        "anchorArtistName": "Eli Brown",
+        "anchorTrackName": "Believe"
+      }
+    },
+    {
+      "row": {
+        "style": "mainstage_techno",
+        "artist": "Eli Brown",
+        "song": "Addicted",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/ae/32/0dae324b-c212-49f4-12d5-96c1039ac10d/mzaf_13812939161710637230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4f/f6/d2/4ff6d2b7-4636-1810-b445-7ac158e626dd/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-14",
+        "duration_sec": "347.969",
+        "artist_genre": "mainstage techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/believe/1602791256?i=1602791257&uo=4",
+        "source_url": "https://music.apple.com/de/album/addicted/1602791256?i=1602791259&uo=4",
+        "recording_id": "apple_music:1602791259",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "mainstage_techno",
+        "artist": "Eli Brown",
+        "song": "Addicted",
+        "recordingUrl": "https://music.apple.com/de/album/addicted/1602791256?i=1602791259&uo=4",
+        "recordingId": "apple_music:1602791259",
+        "provider": "apple_music",
+        "appleTrackId": "1602791259",
+        "releaseTitle": "Believe - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/ae/32/0dae324b-c212-49f4-12d5-96c1039ac10d/mzaf_13812939161710637230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/believe/1602791256?i=1602791257&uo=4",
+        "evidenceLabel": "Believe - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1602791256",
+        "appleArtistId": "1453200399",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/de/album/addicted/1602791256",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eli Brown"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:42.731Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/ae/32/0dae324b-c212-49f4-12d5-96c1039ac10d/mzaf_13812939161710637230.plus.aac.p.m4a",
+          "sha256": "b4591b26f58c1fd7bbd254e0743e64737fa739953bacfc1906893b4c3eecfede",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "718b1e4bbad3d3fa533b30aa9dc93cbf048835904e6c73606b270db33dbfd727",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.166416057002659,
+          "checkedAt": "2026-12-18T03:31:42.731Z",
+          "recordingId": "apple_music:1602791259",
+          "artist": "Eli Brown",
+          "song": "Addicted",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/ae/32/0dae324b-c212-49f4-12d5-96c1039ac10d/mzaf_13812939161710637230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a7bb8921ad8136da776bc5bb2625c425f3a272762b1e948d5faf7952532e7be"
+        },
+        "metadataSha256": "768b33eb90dfe9515bed8985fc36ed3df96361c973253510df173fd293422d33",
+        "anchorRecordingId": "apple_music:1602791257",
+        "anchorArtistName": "Eli Brown",
+        "anchorTrackName": "Believe"
+      }
+    },
+    {
+      "row": {
+        "style": "mainstage_techno",
+        "artist": "Space 92",
+        "song": "Luna",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/33/80/a43380c8-ab69-ab3a-fa71-ddb8b507817c/mzaf_4668691118890237648.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/eb/0b/66/eb0b66b8-7901-0e9d-e372-e93deaa86f9e/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-28",
+        "duration_sec": "364.0",
+        "artist_genre": "mainstage techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-door/1604434344?i=1604434345&uo=4",
+        "source_url": "https://music.apple.com/gb/album/luna/1604434344?i=1604434346&uo=4",
+        "recording_id": "apple_music:1604434346",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "mainstage_techno",
+        "artist": "Space 92",
+        "song": "Luna",
+        "recordingUrl": "https://music.apple.com/gb/album/luna/1604434344?i=1604434346&uo=4",
+        "recordingId": "apple_music:1604434346",
+        "provider": "apple_music",
+        "appleTrackId": "1604434346",
+        "releaseTitle": "The Door - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/33/80/a43380c8-ab69-ab3a-fa71-ddb8b507817c/mzaf_4668691118890237648.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-door/1604434344?i=1604434345&uo=4",
+        "evidenceLabel": "The Door - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1604434344",
+        "appleArtistId": "1465556022",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/luna/1604434344",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Space 92"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:42.891Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/33/80/a43380c8-ab69-ab3a-fa71-ddb8b507817c/mzaf_4668691118890237648.plus.aac.p.m4a",
+          "sha256": "ae70526a7c05a54d33a59ec7e8ede0d584cbc60c2c4fc7e67f89d2adc3c3daa9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020998,
+            "pcmBytes": 5299800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1d64da151eda99659fa4107ba22b555b9aed052e6afa88f90f239f0f529519ef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1552612606703194,
+          "checkedAt": "2026-12-18T03:31:42.891Z",
+          "recordingId": "apple_music:1604434346",
+          "artist": "Space 92",
+          "song": "Luna",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/33/80/a43380c8-ab69-ab3a-fa71-ddb8b507817c/mzaf_4668691118890237648.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a5ff3f1a466deff04460d83b4a4ddfc3e7a252bc0fcf3d5dd2ed2f3400119c39"
+        },
+        "metadataSha256": "aaa2adcee03247d7943597d281c87a14f634b9d81a52622dfc24889996be7d43",
+        "anchorRecordingId": "apple_music:1604434345",
+        "anchorArtistName": "Space 92",
+        "anchorTrackName": "The Door"
+      }
+    },
+    {
+      "row": {
+        "style": "mainstage_techno",
+        "artist": "Space 92",
+        "song": "Cyberspace",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/3f/3c/b43f3cf6-1529-8aa6-074d-1438b395aa2e/mzaf_4105905477162973930.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/eb/0b/66/eb0b66b8-7901-0e9d-e372-e93deaa86f9e/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-28",
+        "duration_sec": "402.868",
+        "artist_genre": "mainstage techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-door/1604434344?i=1604434345&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cyberspace/1604434344?i=1604434347&uo=4",
+        "recording_id": "apple_music:1604434347",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "mainstage_techno",
+        "artist": "Space 92",
+        "song": "Cyberspace",
+        "recordingUrl": "https://music.apple.com/gb/album/cyberspace/1604434344?i=1604434347&uo=4",
+        "recordingId": "apple_music:1604434347",
+        "provider": "apple_music",
+        "appleTrackId": "1604434347",
+        "releaseTitle": "The Door - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/3f/3c/b43f3cf6-1529-8aa6-074d-1438b395aa2e/mzaf_4105905477162973930.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-door/1604434344?i=1604434345&uo=4",
+        "evidenceLabel": "The Door - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1604434344",
+        "appleArtistId": "1465556022",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/cyberspace/1604434344",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Space 92"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:45.222Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/3f/3c/b43f3cf6-1529-8aa6-074d-1438b395aa2e/mzaf_4105905477162973930.plus.aac.p.m4a",
+          "sha256": "a99f89f0b5e26346bcc09948eaef24d2c4c4e0e06f40b1438a9fd36d0947b43a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.013515,
+            "pcmBytes": 5298480
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1d64da151eda99659fa4107ba22b555b9aed052e6afa88f90f239f0f529519ef",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181921245998056,
+          "checkedAt": "2026-12-18T03:31:45.222Z",
+          "recordingId": "apple_music:1604434347",
+          "artist": "Space 92",
+          "song": "Cyberspace",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/3f/3c/b43f3cf6-1529-8aa6-074d-1438b395aa2e/mzaf_4105905477162973930.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "53fac6942495dbef33391c75d3b45bc293dd56837f289c06b93fa1a60c0162c4"
+        },
+        "metadataSha256": "aaa2adcee03247d7943597d281c87a14f634b9d81a52622dfc24889996be7d43",
+        "anchorRecordingId": "apple_music:1604434345",
+        "anchorArtistName": "Space 92",
+        "anchorTrackName": "The Door"
+      }
     }
   ],
   "identityAliases": [],
@@ -1357,7 +1725,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-17T20:07:55.235Z",
+  "checkedAt": "2026-12-18T03:31:45.222Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1775195160",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "drum_and_bass",
-  "checkedAt": "2026-12-10T19:30:17.455Z",
+  "checkedAt": "2026-12-18T03:25:51.259Z",
   "records": [
     {
       "row": {
@@ -1480,6 +1480,1546 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Noisia",
+        "song": "Anomaly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/af/2b/4baf2ba4-525e-27df-dd40-234c9364bf23/mzaf_1109868974863655905.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/75/53/a0/7553a0f5-00d9-c041-8cd5-859b95a4dfac/5060448297771.png/600x600bb.jpg",
+        "release_date": "2016-06-10",
+        "duration_sec": "243.124",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/collider/1127791924?i=1127792060&uo=4",
+        "source_url": "https://music.apple.com/gb/album/anomaly/1127791924?i=1127792058&uo=4",
+        "recording_id": "apple_music:1127792058",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Noisia",
+        "song": "Anomaly",
+        "recordingUrl": "https://music.apple.com/gb/album/anomaly/1127791924?i=1127792058&uo=4",
+        "recordingId": "apple_music:1127792058",
+        "provider": "apple_music",
+        "appleTrackId": "1127792058",
+        "releaseTitle": "Outer Edges",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/af/2b/4baf2ba4-525e-27df-dd40-234c9364bf23/mzaf_1109868974863655905.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/collider/1127791924?i=1127792060&uo=4",
+        "evidenceLabel": "Outer Edges",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1127791924",
+        "appleArtistId": "103804740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/anomaly/1127791924",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noisia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:37.438Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/af/2b/4baf2ba4-525e-27df-dd40-234c9364bf23/mzaf_1109868974863655905.plus.aac.p.m4a",
+          "sha256": "9c50a977e016ba64b0e41fcd444c9b3504c19eca50b27a3e070e094568f46ca3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "109fe05d169f230e9ea64bccb495251c3d9db2db95f26efe924689f995df112d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1603499193280236,
+          "checkedAt": "2026-12-18T03:25:37.438Z",
+          "recordingId": "apple_music:1127792058",
+          "artist": "Noisia",
+          "song": "Anomaly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/af/2b/4baf2ba4-525e-27df-dd40-234c9364bf23/mzaf_1109868974863655905.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "730c85afcecef7b9117bea88a638f697d8d4faa6b13cb9c7a3a33dd3c3cf75c9"
+        },
+        "metadataSha256": "b5ae3915042ee6e6c68f568742c75e4a4ce075da391770c2e75d39c9b820e786",
+        "anchorRecordingId": "apple_music:1127792060",
+        "anchorArtistName": "Noisia",
+        "anchorTrackName": "Collider"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Noisia",
+        "song": "Vigilantes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/1e/84/e51e847c-9221-1ee6-9a7c-adec4ef21507/mzaf_6856460421274290483.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/75/53/a0/7553a0f5-00d9-c041-8cd5-859b95a4dfac/5060448297771.png/600x600bb.jpg",
+        "release_date": "2016-08-05",
+        "duration_sec": "167.501",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/collider/1127791924?i=1127792060&uo=4",
+        "source_url": "https://music.apple.com/gb/album/vigilantes/1127791924?i=1127792061&uo=4",
+        "recording_id": "apple_music:1127792061",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Noisia",
+        "song": "Vigilantes",
+        "recordingUrl": "https://music.apple.com/gb/album/vigilantes/1127791924?i=1127792061&uo=4",
+        "recordingId": "apple_music:1127792061",
+        "provider": "apple_music",
+        "appleTrackId": "1127792061",
+        "releaseTitle": "Outer Edges",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/1e/84/e51e847c-9221-1ee6-9a7c-adec4ef21507/mzaf_6856460421274290483.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/collider/1127791924?i=1127792060&uo=4",
+        "evidenceLabel": "Outer Edges",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1127791924",
+        "appleArtistId": "103804740",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/vigilantes/1127791924",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noisia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:51.259Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/1e/84/e51e847c-9221-1ee6-9a7c-adec4ef21507/mzaf_6856460421274290483.plus.aac.p.m4a",
+          "sha256": "8c60e4faa35f65ab9b144a3c64bd696ccbeaaa15e1ad9c085fd248a86c6d99c2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "109fe05d169f230e9ea64bccb495251c3d9db2db95f26efe924689f995df112d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152943168000187,
+          "checkedAt": "2026-12-18T03:25:51.259Z",
+          "recordingId": "apple_music:1127792061",
+          "artist": "Noisia",
+          "song": "Vigilantes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/1e/84/e51e847c-9221-1ee6-9a7c-adec4ef21507/mzaf_6856460421274290483.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ab529c4e44225e1fa4a14ea7d9e3e8d81e38b8189c578c71839fa7e22756990"
+        },
+        "metadataSha256": "b5ae3915042ee6e6c68f568742c75e4a4ce075da391770c2e75d39c9b820e786",
+        "anchorRecordingId": "apple_music:1127792060",
+        "anchorArtistName": "Noisia",
+        "anchorTrackName": "Collider"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Bad Company UK",
+        "song": "The Thing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/d7/6c/dad76c7d-7c37-db30-c360-1c2f58e66fa8/mzaf_8739290027437929469.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/79/0a/97790a6c-aee7-0534-0dc0-2c3c335a9987/4050538464825.jpg/600x600bb.jpg",
+        "release_date": "2018-04-22",
+        "duration_sec": "221.573",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-thing/1444765244",
+        "source_url": "https://music.apple.com/gb/album/the-thing/1444765244?i=1444766015&uo=4",
+        "recording_id": "apple_music:1444766015",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Bad Company UK",
+        "song": "The Thing",
+        "recordingUrl": "https://music.apple.com/gb/album/the-thing/1444765244?i=1444766015&uo=4",
+        "recordingId": "apple_music:1444766015",
+        "provider": "apple_music",
+        "appleTrackId": "1444766015",
+        "releaseTitle": "RAM Drum & Bass Annual 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/d7/6c/dad76c7d-7c37-db30-c360-1c2f58e66fa8/mzaf_8739290027437929469.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-thing/1444765244",
+        "evidenceLabel": "Apple Music · RAM Drum & Bass Annual 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444765244",
+        "appleArtistId": "3629459",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-thing/1444765244",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bad Company UK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:38.351Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/d7/6c/dad76c7d-7c37-db30-c360-1c2f58e66fa8/mzaf_8739290027437929469.plus.aac.p.m4a",
+          "sha256": "a2751dfb117370dc1cca4652d32c158c7d943276789dfeb91c164c096fc6f74a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e0a211e63432b8c0455928a7e524106bd0c52bb2a793a4f4f0e88295ea71468b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159656676669488,
+          "checkedAt": "2026-12-18T03:18:38.351Z",
+          "recordingId": "apple_music:1444766015",
+          "artist": "Bad Company UK",
+          "song": "The Thing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/d7/6c/dad76c7d-7c37-db30-c360-1c2f58e66fa8/mzaf_8739290027437929469.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18fbb514109daa94de7c8c5ca2add8e250bc85841b2d24d894513111cd1a3741"
+        },
+        "metadataSha256": "fb6e0824580a1b8d6a605645a9a3a76df2151df3e1d7daaafd27ea05f7051ae3"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Upgrade",
+        "song": "Won't Hold Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/67/66/c767662a-c48c-5f9f-6ce8-8a4793ed37f5/mzaf_1832774028252351942.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/b0/f7/7cb0f74d-2165-05a0-d016-a999371c2ab5/4050538594379.jpg/600x600bb.jpg",
+        "release_date": "2019-07-12",
+        "duration_sec": "251.403",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/wont-hold-back/1488971208",
+        "source_url": "https://music.apple.com/gb/album/wont-hold-back/1488971208?i=1488971219&uo=4",
+        "recording_id": "apple_music:1488971219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Upgrade",
+        "song": "Won't Hold Back",
+        "recordingUrl": "https://music.apple.com/gb/album/wont-hold-back/1488971208?i=1488971219&uo=4",
+        "recordingId": "apple_music:1488971219",
+        "provider": "apple_music",
+        "appleTrackId": "1488971219",
+        "releaseTitle": "RAM Drum & Bass Annual 2020",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/67/66/c767662a-c48c-5f9f-6ce8-8a4793ed37f5/mzaf_1832774028252351942.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/wont-hold-back/1488971208",
+        "evidenceLabel": "Apple Music · RAM Drum & Bass Annual 2020",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488971208",
+        "appleArtistId": "357708961",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/wont-hold-back/1488971208",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Upgrade"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:41.158Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/67/66/c767662a-c48c-5f9f-6ce8-8a4793ed37f5/mzaf_1832774028252351942.plus.aac.p.m4a",
+          "sha256": "8aaf42cadecf6d1bcd4e5de3857f8f6de356119739cc30135006bb859d08b4b2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4520506c832b944126bb7280e7bfcffb164186a2d2bbcaa980c22e87b84934b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1443049606704507,
+          "checkedAt": "2026-12-18T03:18:41.158Z",
+          "recordingId": "apple_music:1488971219",
+          "artist": "Upgrade",
+          "song": "Won't Hold Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/67/66/c767662a-c48c-5f9f-6ce8-8a4793ed37f5/mzaf_1832774028252351942.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa258ea0a6d7a0d579d118ee9fb6e3888a54bed1ae3f8e3ccafb4b9516ffe456"
+        },
+        "metadataSha256": "49048f54e4f44c451ed79765b66352255e58289f4570bac2f845da9cd598fb57"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Blu Mar Ten",
+        "song": "All Thoughts Are Prayers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/57/54/48/575448eb-ca36-194c-fd61-abd072b81a69/mzaf_9871292235838219179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/5c/11/695c1180-2d3f-98cf-372d-40174db7e75a/3663729178169_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-10-31",
+        "duration_sec": "347.816",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/into-the-light-feat-airwalker/1597117681?i=1597117998&uo=4",
+        "source_url": "https://music.apple.com/us/album/all-thoughts-are-prayers/1597117681?i=1597118007&uo=4",
+        "recording_id": "apple_music:1597118007",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Blu Mar Ten",
+        "song": "All Thoughts Are Prayers",
+        "recordingUrl": "https://music.apple.com/us/album/all-thoughts-are-prayers/1597117681?i=1597118007&uo=4",
+        "recordingId": "apple_music:1597118007",
+        "provider": "apple_music",
+        "appleTrackId": "1597118007",
+        "releaseTitle": "Love Is the Devil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/57/54/48/575448eb-ca36-194c-fd61-abd072b81a69/mzaf_9871292235838219179.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/into-the-light-feat-airwalker/1597117681?i=1597117998&uo=4",
+        "evidenceLabel": "Love Is the Devil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1597117681",
+        "appleArtistId": "102347031",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/all-thoughts-are-prayers/1597117681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blu Mar Ten"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:41.924Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/57/54/48/575448eb-ca36-194c-fd61-abd072b81a69/mzaf_9871292235838219179.plus.aac.p.m4a",
+          "sha256": "64286a710bae8cdf6de63f89f1033631933b754913796075cffc848f07c16444",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d344b893c17e7eb1d4adf78efcb5ea57cbaa361227c7d75f1868a337f5cfb6e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1265488540048922,
+          "checkedAt": "2026-12-18T03:25:41.924Z",
+          "recordingId": "apple_music:1597118007",
+          "artist": "Blu Mar Ten",
+          "song": "All Thoughts Are Prayers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/57/54/48/575448eb-ca36-194c-fd61-abd072b81a69/mzaf_9871292235838219179.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a35c316504cd91eba13293775b3c2035b2ab83f38efb9dabdf4912a7d69dbb0f"
+        },
+        "metadataSha256": "e71ec1dbc2900122d710c4d165287c3bcc427318fb2ddd54503f149be436ad6e",
+        "anchorRecordingId": "apple_music:1597117998",
+        "anchorArtistName": "Blu Mar Ten",
+        "anchorTrackName": "Into the Light (feat. Airwalker)"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Blu Mar Ten",
+        "song": "Damage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/73/6a/7b736ae8-71b4-ecb2-b148-72970e9a2893/mzaf_18057112484369730597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/5c/11/695c1180-2d3f-98cf-372d-40174db7e75a/3663729178169_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-10-31",
+        "duration_sec": "317.603",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/into-the-light-feat-airwalker/1597117681?i=1597117998&uo=4",
+        "source_url": "https://music.apple.com/us/album/damage/1597117681?i=1597118322&uo=4",
+        "recording_id": "apple_music:1597118322",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Blu Mar Ten",
+        "song": "Damage",
+        "recordingUrl": "https://music.apple.com/us/album/damage/1597117681?i=1597118322&uo=4",
+        "recordingId": "apple_music:1597118322",
+        "provider": "apple_music",
+        "appleTrackId": "1597118322",
+        "releaseTitle": "Love Is the Devil",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/73/6a/7b736ae8-71b4-ecb2-b148-72970e9a2893/mzaf_18057112484369730597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/into-the-light-feat-airwalker/1597117681?i=1597117998&uo=4",
+        "evidenceLabel": "Love Is the Devil",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1597117681",
+        "appleArtistId": "102347031",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/damage/1597117681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blu Mar Ten"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:50.349Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/73/6a/7b736ae8-71b4-ecb2-b148-72970e9a2893/mzaf_18057112484369730597.plus.aac.p.m4a",
+          "sha256": "9d842de4de95a0dcda6bb5af1c165ca03c54f80902fe3455f834300fb12babdc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d344b893c17e7eb1d4adf78efcb5ea57cbaa361227c7d75f1868a337f5cfb6e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1036952006749177,
+          "checkedAt": "2026-12-18T03:25:50.349Z",
+          "recordingId": "apple_music:1597118322",
+          "artist": "Blu Mar Ten",
+          "song": "Damage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/73/6a/7b736ae8-71b4-ecb2-b148-72970e9a2893/mzaf_18057112484369730597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7957c241f2bef9e36ce765c1fe1168daf330ab1ba8a8b7443b53365aae51d63e"
+        },
+        "metadataSha256": "e71ec1dbc2900122d710c4d165287c3bcc427318fb2ddd54503f149be436ad6e",
+        "anchorRecordingId": "apple_music:1597117998",
+        "anchorArtistName": "Blu Mar Ten",
+        "anchorTrackName": "Into the Light (feat. Airwalker)"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Metrik",
+        "song": "Automata",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/88/ce/4888ce62-5b51-7bce-f179-0b9768bfebf4/mzaf_11479263062265405616.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/ec/1d/0eec1d48-7d97-c4a5-fe65-07eb2be72949/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-26",
+        "duration_sec": "215.172",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gravity/1687769090?i=1687769655&uo=4",
+        "source_url": "https://music.apple.com/gb/album/automata/1687769090?i=1687769362&uo=4",
+        "recording_id": "apple_music:1687769362",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Metrik",
+        "song": "Automata",
+        "recordingUrl": "https://music.apple.com/gb/album/automata/1687769090?i=1687769362&uo=4",
+        "recordingId": "apple_music:1687769362",
+        "provider": "apple_music",
+        "appleTrackId": "1687769362",
+        "releaseTitle": "Ex Machina",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/88/ce/4888ce62-5b51-7bce-f179-0b9768bfebf4/mzaf_11479263062265405616.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gravity/1687769090?i=1687769655&uo=4",
+        "evidenceLabel": "Ex Machina",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687769090",
+        "appleArtistId": "274902565",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/automata/1687769090",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Metrik"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:32.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/88/ce/4888ce62-5b51-7bce-f179-0b9768bfebf4/mzaf_11479263062265405616.plus.aac.p.m4a",
+          "sha256": "0672d4b46cfb5a7f0fd72ff84a1e02e6207586ce5e1afc4f57c59dd4f8975a2e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006712,
+            "pcmBytes": 5297280
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9d7da7d22e0edd9b3f5c9881fa5bf5ff17ab21215bbafc2bd8d2b5bb652a89a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145051008004936,
+          "checkedAt": "2026-12-18T03:25:32.475Z",
+          "recordingId": "apple_music:1687769362",
+          "artist": "Metrik",
+          "song": "Automata",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/88/ce/4888ce62-5b51-7bce-f179-0b9768bfebf4/mzaf_11479263062265405616.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59e16fd29775f9514bb278b7dc2913f16e9b0830ad28508af98fe31f6cff0905"
+        },
+        "metadataSha256": "5e371facda51edcd0a804b48c5d55d83f94dee2c67c782fbc55996c6e657c782",
+        "anchorRecordingId": "apple_music:1687769655",
+        "anchorArtistName": "Metrik",
+        "anchorTrackName": "Gravity"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Metrik",
+        "song": "Closer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/9b/62/579b6220-f5aa-7d8e-a82d-16282780be79/mzaf_8640709051538322240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/ec/1d/0eec1d48-7d97-c4a5-fe65-07eb2be72949/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-26",
+        "duration_sec": "270.345",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gravity/1687769090?i=1687769655&uo=4",
+        "source_url": "https://music.apple.com/gb/album/closer/1687769090?i=1687769432&uo=4",
+        "recording_id": "apple_music:1687769432",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Metrik",
+        "song": "Closer",
+        "recordingUrl": "https://music.apple.com/gb/album/closer/1687769090?i=1687769432&uo=4",
+        "recordingId": "apple_music:1687769432",
+        "provider": "apple_music",
+        "appleTrackId": "1687769432",
+        "releaseTitle": "Ex Machina",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/9b/62/579b6220-f5aa-7d8e-a82d-16282780be79/mzaf_8640709051538322240.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gravity/1687769090?i=1687769655&uo=4",
+        "evidenceLabel": "Ex Machina",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687769090",
+        "appleArtistId": "274902565",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/closer/1687769090",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Metrik"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:45.909Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/9b/62/579b6220-f5aa-7d8e-a82d-16282780be79/mzaf_8640709051538322240.plus.aac.p.m4a",
+          "sha256": "a183f6ec97d352380c65ec804fbfdd9bff5a4953ba9330b83b0c96091c8a0839",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017596,
+            "pcmBytes": 5299200
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e9d7da7d22e0edd9b3f5c9881fa5bf5ff17ab21215bbafc2bd8d2b5bb652a89a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1864883830055173,
+          "checkedAt": "2026-12-18T03:25:45.909Z",
+          "recordingId": "apple_music:1687769432",
+          "artist": "Metrik",
+          "song": "Closer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/9b/62/579b6220-f5aa-7d8e-a82d-16282780be79/mzaf_8640709051538322240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6bad2a7013af28abbaced33c5d96a4dc01b66856f1bf8b6a484dcd633e7c738"
+        },
+        "metadataSha256": "5e371facda51edcd0a804b48c5d55d83f94dee2c67c782fbc55996c6e657c782",
+        "anchorRecordingId": "apple_music:1687769655",
+        "anchorArtistName": "Metrik",
+        "anchorTrackName": "Gravity"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Ed Rush & Optical",
+        "song": "Chubrub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/13/96/c5/1396c5ed-444e-e1a8-b502-c927df7ea23f/mzaf_5872811157878492996.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/5c/36/f9/mzi.sdrohqiz.jpg/600x600bb.jpg",
+        "release_date": "2009-05-04",
+        "duration_sec": "420.239",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/chubrub/337740526",
+        "source_url": "https://music.apple.com/gb/album/chubrub/337740526?i=337741655&uo=4",
+        "recording_id": "apple_music:337741655",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Ed Rush & Optical",
+        "song": "Chubrub",
+        "recordingUrl": "https://music.apple.com/gb/album/chubrub/337740526?i=337741655&uo=4",
+        "recordingId": "apple_music:337741655",
+        "provider": "apple_music",
+        "appleTrackId": "337741655",
+        "releaseTitle": "Drum & Bass Arena Anthems 2009",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/13/96/c5/1396c5ed-444e-e1a8-b502-c927df7ea23f/mzaf_5872811157878492996.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/chubrub/337740526",
+        "evidenceLabel": "Apple Music · Drum & Bass Arena Anthems 2009",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "337740526",
+        "appleArtistId": "111544402",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/chubrub/337740526",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ed Rush & Optical"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:42.691Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/13/96/c5/1396c5ed-444e-e1a8-b502-c927df7ea23f/mzaf_5872811157878492996.plus.aac.p.m4a",
+          "sha256": "7ab166b4c3957ac19bfe32f5c4fc56f46d7df9360548b955fbcf8398c30e20f4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70a2e62376c911fe033c621ada03215d4cd65086b57d4c43f2f290a9b1d16428",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1415708016628914,
+          "checkedAt": "2026-12-18T03:18:42.691Z",
+          "recordingId": "apple_music:337741655",
+          "artist": "Ed Rush & Optical",
+          "song": "Chubrub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/13/96/c5/1396c5ed-444e-e1a8-b502-c927df7ea23f/mzaf_5872811157878492996.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d504b75b0f7c78a693a275e2e13a3b4a23e34af7658c55153505c4ab287e1bc3"
+        },
+        "metadataSha256": "c7fd47bf8ffabf924534eebf65f9f82cfd349de9c5cfe3aa3d9ab2791490ff5f"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Delta Heavy",
+        "song": "Space Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/52/f2/c552f250-37aa-a065-31ef-a5eeb31a8cf3/mzaf_5291843968803191439.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d2/cb/00/d2cb00a4-b588-0c9a-5a52-4a1764c0d4be/mzi.ibfcdowv.jpg/600x600bb.jpg",
+        "release_date": "2010-01-01",
+        "duration_sec": "289.662",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/space-time/409099000",
+        "source_url": "https://music.apple.com/gb/album/space-time/409099000?i=409099003&uo=4",
+        "recording_id": "apple_music:409099003",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Delta Heavy",
+        "song": "Space Time",
+        "recordingUrl": "https://music.apple.com/gb/album/space-time/409099000?i=409099003&uo=4",
+        "recordingId": "apple_music:409099003",
+        "provider": "apple_music",
+        "appleTrackId": "409099003",
+        "releaseTitle": "UKF Drum & Bass 2010",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/52/f2/c552f250-37aa-a065-31ef-a5eeb31a8cf3/mzaf_5291843968803191439.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/space-time/409099000",
+        "evidenceLabel": "Apple Music · UKF Drum & Bass 2010",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "409099000",
+        "appleArtistId": "339726277",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/space-time/409099000",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delta Heavy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:44.038Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/52/f2/c552f250-37aa-a065-31ef-a5eeb31a8cf3/mzaf_5291843968803191439.plus.aac.p.m4a",
+          "sha256": "9883df6f0c7c979d26d74030acf6ac1dab05fc281da4c6711add3754c4d1e67f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015986,
+            "pcmBytes": 5298916
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "82fd304fe31046fa070a5be0b7824bdbf524ddbcb258a22925e970ca0c45237c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.164945730989257,
+          "checkedAt": "2026-12-18T03:18:44.038Z",
+          "recordingId": "apple_music:409099003",
+          "artist": "Delta Heavy",
+          "song": "Space Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/52/f2/c552f250-37aa-a065-31ef-a5eeb31a8cf3/mzaf_5291843968803191439.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a5bf7f63658d0e10b5a6ee275803a775e761c6497254a28efffb28a2f5e98672"
+        },
+        "metadataSha256": "3da3099b0f501b1354342adab438fa2685ce1a69d616f4a1322ab8bf764f40ec"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Logistics",
+        "song": "Back 2 U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/70/99/677099ad-926a-523b-dc1c-e25e9e3f4792/mzaf_7805065200061306035.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/d4/8a/mzi.iidgdzed.jpg/600x600bb.jpg",
+        "release_date": "2012-01-30",
+        "duration_sec": "293.737",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/back-2-u/489625332",
+        "source_url": "https://music.apple.com/gb/album/back-2-u/489625332?i=489625679&uo=4",
+        "recording_id": "apple_music:489625679",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Logistics",
+        "song": "Back 2 U",
+        "recordingUrl": "https://music.apple.com/gb/album/back-2-u/489625332?i=489625679&uo=4",
+        "recordingId": "apple_music:489625679",
+        "provider": "apple_music",
+        "appleTrackId": "489625679",
+        "releaseTitle": "Hospitality - Drum & Bass 2012",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/70/99/677099ad-926a-523b-dc1c-e25e9e3f4792/mzaf_7805065200061306035.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/back-2-u/489625332",
+        "evidenceLabel": "Apple Music · Hospitality - Drum & Bass 2012",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "489625332",
+        "appleArtistId": "6908894",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/back-2-u/489625332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Logistics"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:39.098Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/70/99/677099ad-926a-523b-dc1c-e25e9e3f4792/mzaf_7805065200061306035.plus.aac.p.m4a",
+          "sha256": "8ba4ec88ad255393366d591033a9a219dd68da3d81525b2263ff6089362aeae7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b28f3b62de1b1a369e1e51929bb921a61ddd59951eb822c419c167c1f4799896",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138978042335648,
+          "checkedAt": "2026-12-18T03:18:39.098Z",
+          "recordingId": "apple_music:489625679",
+          "artist": "Logistics",
+          "song": "Back 2 U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/70/99/677099ad-926a-523b-dc1c-e25e9e3f4792/mzaf_7805065200061306035.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15898f306db4d64f1666deaf753460d8e30d9ef4bac849ff02501efbdfd29e99"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "LSB",
+        "song": "Some Disco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/62/a6/0e/62a60ec0-a9e4-d4e4-b621-5f2a31d94ef6/mzaf_11757778914062053421.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/7b/fb/9d/7bfb9d6f-7f5f-f6d0-da5b-775fe5bef51f/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-15",
+        "duration_sec": "397.241",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/some-disco/605138074",
+        "source_url": "https://music.apple.com/gb/album/some-disco/605138074?i=605138760&uo=4",
+        "recording_id": "apple_music:605138760",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "LSB",
+        "song": "Some Disco",
+        "recordingUrl": "https://music.apple.com/gb/album/some-disco/605138074?i=605138760&uo=4",
+        "recordingId": "apple_music:605138760",
+        "provider": "apple_music",
+        "appleTrackId": "605138760",
+        "releaseTitle": "Drum & Bass Arena Summer Selection 2012",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/62/a6/0e/62a60ec0-a9e4-d4e4-b621-5f2a31d94ef6/mzaf_11757778914062053421.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/some-disco/605138074",
+        "evidenceLabel": "Apple Music · Drum & Bass Arena Summer Selection 2012",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "605138074",
+        "appleArtistId": "199165667",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/some-disco/605138074",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LSB"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:39.528Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/62/a6/0e/62a60ec0-a9e4-d4e4-b621-5f2a31d94ef6/mzaf_11757778914062053421.plus.aac.p.m4a",
+          "sha256": "2b625b400badc0cf2e987206228527c8f168a3bb544573680caf66b45ee682b4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dab5e2e3004d2a41e05790d602448f6a41d2e706eb60893416e6e293e8a1bec2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2001579999969594,
+          "checkedAt": "2026-12-18T03:18:39.528Z",
+          "recordingId": "apple_music:605138760",
+          "artist": "LSB",
+          "song": "Some Disco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/62/a6/0e/62a60ec0-a9e4-d4e4-b621-5f2a31d94ef6/mzaf_11757778914062053421.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9842a8026fd90467215cabc31eee8ce3aed66787054b949ac09bf71730188d77"
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Audio",
+        "song": "Headroom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/ae/89/22ae8908-6015-d442-6e1f-e27f7ed54357/mzaf_4229778668322584148.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b8/a1/3a/b8a13ada-f036-f714-0f24-a9e6148e01d2/DNBA010DD.jpg/600x600bb.jpg",
+        "release_date": "2012-10-29",
+        "duration_sec": "334.212",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/headroom/624636454",
+        "source_url": "https://music.apple.com/gb/album/headroom/624636454?i=624636677&uo=4",
+        "recording_id": "apple_music:624636677",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Audio",
+        "song": "Headroom",
+        "recordingUrl": "https://music.apple.com/gb/album/headroom/624636454?i=624636677&uo=4",
+        "recordingId": "apple_music:624636677",
+        "provider": "apple_music",
+        "appleTrackId": "624636677",
+        "releaseTitle": "Drum & Bass Arena 2013",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/ae/89/22ae8908-6015-d442-6e1f-e27f7ed54357/mzaf_4229778668322584148.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/headroom/624636454",
+        "evidenceLabel": "Apple Music · Drum & Bass Arena 2013",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "624636454",
+        "appleArtistId": "79381662",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/headroom/624636454",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audio"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:37.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/ae/89/22ae8908-6015-d442-6e1f-e27f7ed54357/mzaf_4229778668322584148.plus.aac.p.m4a",
+          "sha256": "7fd958d31e01f485cd1eff2994e2c0b7cd9a367cd74b310066998c7dc5311d17",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c8936c035e03daa12addf6e4e0d29adfe8bc6a3db92915c84c65cbf99285bc46",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1637854236654954,
+          "checkedAt": "2026-12-18T03:18:37.593Z",
+          "recordingId": "apple_music:624636677",
+          "artist": "Audio",
+          "song": "Headroom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/ae/89/22ae8908-6015-d442-6e1f-e27f7ed54357/mzaf_4229778668322584148.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "743cf77e34c93fa53e5122b8f458067c7573eb2d9c6d9bded85dbe60550d7578"
+        },
+        "metadataSha256": "03665b852a2702b8cc01cf6b4cbd967003b1c7948ed46dd909643518f8b651d5"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "The Upbeats",
+        "song": "Monogram",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/ae/b4/96aeb4e2-32f3-0896-7b75-529e59a23d80/mzaf_12823157764555327459.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/43/d0/66/43d06626-bab2-f9ba-1610-b16823d4c36f/dj.imtasdxm.jpg/600x600bb.jpg",
+        "release_date": "2013-04-29",
+        "duration_sec": "322.423",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/monogram/647170660",
+        "source_url": "https://music.apple.com/gb/album/monogram/647170660?i=647170700&uo=4",
+        "recording_id": "apple_music:647170700",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "The Upbeats",
+        "song": "Monogram",
+        "recordingUrl": "https://music.apple.com/gb/album/monogram/647170660?i=647170700&uo=4",
+        "recordingId": "apple_music:647170700",
+        "provider": "apple_music",
+        "appleTrackId": "647170700",
+        "releaseTitle": "Hospitality: Summer Drum & Bass 2013",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/ae/b4/96aeb4e2-32f3-0896-7b75-529e59a23d80/mzaf_12823157764555327459.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/monogram/647170660",
+        "evidenceLabel": "Apple Music · Hospitality: Summer Drum & Bass 2013",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "647170660",
+        "appleArtistId": "32977858",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/monogram/647170660",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Upbeats"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:42.055Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/ae/b4/96aeb4e2-32f3-0896-7b75-529e59a23d80/mzaf_12823157764555327459.plus.aac.p.m4a",
+          "sha256": "417fb32afce7d5bf5b950976a6be03bdfeeb28377f4e630997363f22937d9370",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4b1eb6f6956c2458b57546ee0efd575c71f7ef9e9debb010f5f3bee2e97fb11c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1037526346683926,
+          "checkedAt": "2026-12-18T03:18:42.055Z",
+          "recordingId": "apple_music:647170700",
+          "artist": "The Upbeats",
+          "song": "Monogram",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/96/ae/b4/96aeb4e2-32f3-0896-7b75-529e59a23d80/mzaf_12823157764555327459.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a5b7e5e4ca4533a26830003f3fff733bcacc28da48ff08843647a594bca7233"
+        },
+        "metadataSha256": "62ebe533b848e60be083b1c9d2ae9fb14826f1ea4822dad5f39b6d9e5510f88e"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Beta 2",
+        "song": "Kerb Kruncher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b7/97/d6b7975b-5a8d-c928-9232-83c5d6bbacbc/mzaf_200629100774002045.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/47/1a/59471a62-63bf-3fb2-6a90-b67d3658c797/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-28",
+        "duration_sec": "248.276",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/white-dahlia/6798729590?i=6798729592&uo=4",
+        "source_url": "https://music.apple.com/us/album/kerb-kruncher/6798729590?i=6798729595&uo=4",
+        "recording_id": "apple_music:6798729595",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Beta 2",
+        "song": "Kerb Kruncher",
+        "recordingUrl": "https://music.apple.com/us/album/kerb-kruncher/6798729590?i=6798729595&uo=4",
+        "recordingId": "apple_music:6798729595",
+        "provider": "apple_music",
+        "appleTrackId": "6798729595",
+        "releaseTitle": "White Dahlia - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b7/97/d6b7975b-5a8d-c928-9232-83c5d6bbacbc/mzaf_200629100774002045.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/white-dahlia/6798729590?i=6798729592&uo=4",
+        "evidenceLabel": "White Dahlia - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6798729590",
+        "appleArtistId": "158465977",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/kerb-kruncher/6798729590",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beta 2"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:39.364Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b7/97/d6b7975b-5a8d-c928-9232-83c5d6bbacbc/mzaf_200629100774002045.plus.aac.p.m4a",
+          "sha256": "08f0a53cc6df11f98845292fddfb9f64c6aa5a43c5d159b9c5331b07b7052e7c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017687,
+            "pcmBytes": 5299216
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e158a65269eb1c9f782d0611cc0bb4e37278cd8ecb1c8b2aa96f54e7be11e34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.10527571167052,
+          "checkedAt": "2026-12-18T03:25:39.364Z",
+          "recordingId": "apple_music:6798729595",
+          "artist": "Beta 2",
+          "song": "Kerb Kruncher",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/b7/97/d6b7975b-5a8d-c928-9232-83c5d6bbacbc/mzaf_200629100774002045.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "012b2cb0218d3da20ff51382384d558b098cb25d6acdbe4f66b9a750eb0990fa"
+        },
+        "metadataSha256": "5dadafff708cb5635bd08cd823b6e9ab53eff77a2facde61f8473659eb061f7e",
+        "anchorRecordingId": "apple_music:6798729592",
+        "anchorArtistName": "Beta 2",
+        "anchorTrackName": "White Dahlia"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Beta 2",
+        "song": "Carter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/2c/26/4c2c268e-e3eb-2ce0-c411-8d23789ba862/mzaf_7541228031566371778.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/47/1a/59471a62-63bf-3fb2-6a90-b67d3658c797/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-28",
+        "duration_sec": "334.138",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/white-dahlia/6798729590?i=6798729592&uo=4",
+        "source_url": "https://music.apple.com/us/album/carter/6798729590?i=6798729597&uo=4",
+        "recording_id": "apple_music:6798729597",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Beta 2",
+        "song": "Carter",
+        "recordingUrl": "https://music.apple.com/us/album/carter/6798729590?i=6798729597&uo=4",
+        "recordingId": "apple_music:6798729597",
+        "provider": "apple_music",
+        "appleTrackId": "6798729597",
+        "releaseTitle": "White Dahlia - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/2c/26/4c2c268e-e3eb-2ce0-c411-8d23789ba862/mzaf_7541228031566371778.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/white-dahlia/6798729590?i=6798729592&uo=4",
+        "evidenceLabel": "White Dahlia - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6798729590",
+        "appleArtistId": "158465977",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/carter/6798729590",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beta 2"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:49.622Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/2c/26/4c2c268e-e3eb-2ce0-c411-8d23789ba862/mzaf_7541228031566371778.plus.aac.p.m4a",
+          "sha256": "0759165239bdf85db4be31014ffec62254cad4423afd6d3e0f083c49c01bde8d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020998,
+            "pcmBytes": 5299800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2e158a65269eb1c9f782d0611cc0bb4e37278cd8ecb1c8b2aa96f54e7be11e34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143773466006097,
+          "checkedAt": "2026-12-18T03:25:49.622Z",
+          "recordingId": "apple_music:6798729597",
+          "artist": "Beta 2",
+          "song": "Carter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/2c/26/4c2c268e-e3eb-2ce0-c411-8d23789ba862/mzaf_7541228031566371778.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "839dfe8185d9a5f74dfd0118956e9e7e8129493ce5e437cbd77a44174eb721e4"
+        },
+        "metadataSha256": "5dadafff708cb5635bd08cd823b6e9ab53eff77a2facde61f8473659eb061f7e",
+        "anchorRecordingId": "apple_music:6798729592",
+        "anchorArtistName": "Beta 2",
+        "anchorTrackName": "White Dahlia"
+      }
+    },
+    {
+      "row": {
+        "style": "drum_and_bass",
+        "artist": "Vektah",
+        "song": "Simmer Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e8/35/41e8350f-784e-bb25-9f59-1b71d9bbbad0/mzaf_15747064218427811763.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/84/a9/e684a924-2f6a-245b-a1d2-0075367670d0/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "224.424",
+        "artist_genre": "drum and bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/together/6814695839?i=6814695840&uo=4",
+        "source_url": "https://music.apple.com/us/album/simmer-down/6814695839?i=6814695841&uo=4",
+        "recording_id": "apple_music:6814695841",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drum_and_bass",
+        "artist": "Vektah",
+        "song": "Simmer Down",
+        "recordingUrl": "https://music.apple.com/us/album/simmer-down/6814695839?i=6814695841&uo=4",
+        "recordingId": "apple_music:6814695841",
+        "provider": "apple_music",
+        "appleTrackId": "6814695841",
+        "releaseTitle": "Together / Simmer Down - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e8/35/41e8350f-784e-bb25-9f59-1b71d9bbbad0/mzaf_15747064218427811763.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/together/6814695839?i=6814695840&uo=4",
+        "evidenceLabel": "Together / Simmer Down - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6814695839",
+        "appleArtistId": "1551062078",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/simmer-down/6814695839",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vektah"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:40.687Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e8/35/41e8350f-784e-bb25-9f59-1b71d9bbbad0/mzaf_15747064218427811763.plus.aac.p.m4a",
+          "sha256": "b6c426a2213c39ba23308e0e46850caf19510712aae46590e56cb7bef653ecf9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c1d6e45fe9366de3d3fe0efb1428177a418241830d02b6082f5954a83041fca",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1652423790022843,
+          "checkedAt": "2026-12-18T03:25:40.687Z",
+          "recordingId": "apple_music:6814695841",
+          "artist": "Vektah",
+          "song": "Simmer Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e8/35/41e8350f-784e-bb25-9f59-1b71d9bbbad0/mzaf_15747064218427811763.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ecc81ea1032b12b64e5d86864cdc9f2173bbc9e947ed3691cce438036e2dc8d3"
+        },
+        "metadataSha256": "79f1215131cde09c7695f6122d3f222965e39c37807565ba6aef23034f17a9c6",
+        "anchorRecordingId": "apple_music:6814695840",
+        "anchorArtistName": "Vektah",
+        "anchorTrackName": "Together"
       }
     }
   ],

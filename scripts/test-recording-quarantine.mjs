@@ -48,3 +48,28 @@ ctx.sanitizeCatalogByStyleRules();
 assert.equal(ctx.catalog.some(t => t.artist === row.artist && t.song === row.song), false, 'A cached old classification is quarantined too');
 assert.equal(await fs.readFile(new URL('../data/runtime-catalog-v1/styles/full_on_night.json', import.meta.url), 'utf8'), rawBytes, 'Original provenance/snapshot stays intact');
 console.log('Recording quarantine passed: exact provider/confirmed-credit identity, psy-only scope, original shard/cache/API gates, and no artist/global/remix ban.');
+
+// Match IDs from both raw rows and hydrated tracks. Artists and their
+// other releases in the same style must remain eligible.
+const web = createAppRuntimeTestContext();
+web.window.location.protocol = 'https:';
+web.document.documentElement.dataset.webAudience = 'true';
+assert.ok(web.isWebVisualRefreshEnabled());
+for (const [style, ids] of Object.entries({
+  future_garage: ['apple_music:1855797196'],
+  dub_techno: ['apple_music:1536772490'],
+  downtempo: ['apple_music:1275771963', 'apple_music:1726496796', 'apple_music:1726496957'],
+  freeform: ['apple_music:1746984514', 'apple_music:1782523377'],
+  psycore: ['apple_music:1798838463', 'apple_music:1798838314', 'apple_music:282955202'],
+  psytrance: ['apple_music:1480229069', 'apple_music:83428268']
+})) {
+  const shard = JSON.parse(await fs.readFile(new URL('../data/runtime-catalog-v1/styles/' + style + '.json', import.meta.url), 'utf8'));
+  for (const id of ids) {
+    const original = shard.find(r => r.recording_id === id);
+    assert.ok(original, id);
+    assert.ok(web.trackBlockedForStyle(style, original));
+    assert.ok(web.trackBlockedForStyle(style, { catalogMetadata: { recording_id: id } }));
+    assert.equal(web.trackBlockedForStyle(style, { artist: original.artist, song: original.song, recording_id: 'apple_music:999999' }), false);
+    assert.equal(web.trackBlockedForStyle('chillstep', { recording_id: id }), false);
+  }
+}

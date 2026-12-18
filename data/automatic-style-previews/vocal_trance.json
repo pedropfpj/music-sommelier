@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "vocal_trance",
-  "checkedAt": "2026-12-17T20:08:21.794Z",
+  "checkedAt": "2026-12-18T03:18:55.765Z",
   "records": [
     {
       "row": {
@@ -1613,6 +1613,451 @@
           "extraPlayCalls": 0,
           "receiptSha256": "4e9dfd45a87100ab8abce7a49da5b778495d1d9b05eba710fde14112dca7e332"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Perpetuous Dreamer",
+        "song": "The Sound of Goodbye (Armin van Buuren Presents) [Above & Beyond Extended]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/44/87/ed44872d-a0cb-22a2-ab7a-d3ca18fd9fd3/mzaf_5680359932182088532.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/8e/cc/23/8ecc23f7-61f5-e1e5-a7c9-4e7da9de9423/mzm.plgewlnb.jpg/600x600bb.jpg",
+        "release_date": "2001-07-02",
+        "duration_sec": "436.107",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-sound-of-goodbye-armin-van-buuren-presents/1027028079",
+        "source_url": "https://music.apple.com/us/album/the-sound-of-goodbye-armin-van-buuren-presents/1027028079?i=1027029444&uo=4",
+        "recording_id": "apple_music:1027029444",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Perpetuous Dreamer",
+        "song": "The Sound of Goodbye (Armin van Buuren Presents) [Above & Beyond Extended]",
+        "recordingUrl": "https://music.apple.com/us/album/the-sound-of-goodbye-armin-van-buuren-presents/1027028079?i=1027029444&uo=4",
+        "recordingId": "apple_music:1027029444",
+        "provider": "apple_music",
+        "appleTrackId": "1027029444",
+        "releaseTitle": "Vocal Trance Anthems Extended, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/44/87/ed44872d-a0cb-22a2-ab7a-d3ca18fd9fd3/mzaf_5680359932182088532.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-sound-of-goodbye-armin-van-buuren-presents/1027028079",
+        "evidenceLabel": "Apple Music release: Vocal Trance Anthems Extended, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1027028079",
+        "appleArtistId": "6505449",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-sound-of-goodbye-armin-van-buuren-presents/1027028079",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Perpetuous Dreamer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:51.207Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/44/87/ed44872d-a0cb-22a2-ab7a-d3ca18fd9fd3/mzaf_5680359932182088532.plus.aac.p.m4a",
+          "sha256": "e4e12f7dcd165c3e1e91c8d315884ad47e294a0d2e11a7c380177b6cf1a01308",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "08eff6f0e1b0542f99cf2cc29563cc810e04ffc761cc7c1536530c6c2abbc825",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1268849086753776,
+          "checkedAt": "2026-12-18T03:18:51.207Z",
+          "recordingId": "apple_music:1027029444",
+          "artist": "Perpetuous Dreamer",
+          "song": "The Sound of Goodbye (Armin van Buuren Presents) [Above & Beyond Extended]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/44/87/ed44872d-a0cb-22a2-ab7a-d3ca18fd9fd3/mzaf_5680359932182088532.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28b027335b21057caeb89ab5c61b7b30570f6f25bc7d7ded4867148416f31115"
+        },
+        "metadataSha256": "9c47276546112e94c47da3d843f01a067f499b4fd443368b0eaa98d74d65cfa8"
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Masters & Nickson",
+        "song": "Out There (5th Dimension)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/b7/8b/74b78b24-2ecf-773f-0345-e1c6051afcf4/mzaf_8137446164900302841.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ea/0f/91/mzi.hubckfze.tif/600x600bb.jpg",
+        "release_date": "2003-06-30",
+        "duration_sec": "545.901",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/out-there-5th-dimension/129778017",
+        "source_url": "https://music.apple.com/us/album/out-there-5th-dimension/129778017?i=129778053&uo=4",
+        "recording_id": "apple_music:129778053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Masters & Nickson",
+        "song": "Out There (5th Dimension)",
+        "recordingUrl": "https://music.apple.com/us/album/out-there-5th-dimension/129778017?i=129778053&uo=4",
+        "recordingId": "apple_music:129778053",
+        "provider": "apple_music",
+        "appleTrackId": "129778053",
+        "releaseTitle": "Vocal Trance Hits, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/b7/8b/74b78b24-2ecf-773f-0345-e1c6051afcf4/mzaf_8137446164900302841.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/out-there-5th-dimension/129778017",
+        "evidenceLabel": "Apple Music · Vocal Trance Hits, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "129778017",
+        "appleArtistId": "4504302",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/out-there-5th-dimension/129778017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Masters & Nickson"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:55.098Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/b7/8b/74b78b24-2ecf-773f-0345-e1c6051afcf4/mzaf_8137446164900302841.plus.aac.p.m4a",
+          "sha256": "26a7fceee2f1b8467ac4646f6c944d6e8215f5e76dbb397787c7fc76030be1db",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f9e8ca688a81f00c726ad36209460626c624a700d7a80b10bfc82ca68ff3093a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.125737351661447,
+          "checkedAt": "2026-12-18T03:18:55.098Z",
+          "recordingId": "apple_music:129778053",
+          "artist": "Masters & Nickson",
+          "song": "Out There (5th Dimension)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/b7/8b/74b78b24-2ecf-773f-0345-e1c6051afcf4/mzaf_8137446164900302841.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f301672b628fc110d9148cfc66b478a06affb29f35125f9db605c38a3bf856da"
+        },
+        "metadataSha256": "f2234e4a6549cacd9a4b6692486e5934d2ba1491aaf77edbccfbd9ebff00e60b"
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Lost Witness & Kate Louise Smith",
+        "song": "This Dream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/73/fe/2073fe19-3d44-25da-db48-aa8f5327068b/mzaf_1798389102426232170.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/1a/a7/dd1aa7cf-102b-5405-e749-ac233ae4fea1/8720205010247.png/600x600bb.jpg",
+        "release_date": "2020-01-31",
+        "duration_sec": "226.087",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/this-dream/1497515702",
+        "source_url": "https://music.apple.com/us/album/this-dream/1497515702?i=1497516068&uo=4",
+        "recording_id": "apple_music:1497516068",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Lost Witness & Kate Louise Smith",
+        "song": "This Dream",
+        "recordingUrl": "https://music.apple.com/us/album/this-dream/1497515702?i=1497516068&uo=4",
+        "recordingId": "apple_music:1497516068",
+        "provider": "apple_music",
+        "appleTrackId": "1497516068",
+        "releaseTitle": "Female Vocal Trance 2020",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/73/fe/2073fe19-3d44-25da-db48-aa8f5327068b/mzaf_1798389102426232170.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/this-dream/1497515702",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2020",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1497515702",
+        "appleArtistId": "47333153",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/this-dream/1497515702",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lost Witness & Kate Louise Smith"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:52.637Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/73/fe/2073fe19-3d44-25da-db48-aa8f5327068b/mzaf_1798389102426232170.plus.aac.p.m4a",
+          "sha256": "2fb57f169c545d6d49d33d31327e5c4bffe603ac13a0c1e055d68cec957ae824",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21e6c9250255769106f1af275f4474e64b02d0f43b198c1e240af6f58e5f2a00",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1780654190077477,
+          "checkedAt": "2026-12-18T03:18:52.637Z",
+          "recordingId": "apple_music:1497516068",
+          "artist": "Lost Witness & Kate Louise Smith",
+          "song": "This Dream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/73/fe/2073fe19-3d44-25da-db48-aa8f5327068b/mzaf_1798389102426232170.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59f82a13687abc8dc92b35b8b92499207d1187d8862d739a42a11ce53fc1050e"
+        },
+        "metadataSha256": "f2234e4a6549cacd9a4b6692486e5934d2ba1491aaf77edbccfbd9ebff00e60b"
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Factor B & Cat Martin",
+        "song": "Move Mountains",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3c/6d/ff/3c6dff25-0bc5-2cc2-9033-c20a678c94b1/mzaf_4548770901961289950.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fa/10/b8/fa10b8b4-a2b4-8bde-8890-945c1e99224f/8718522370700.png/600x600bb.jpg",
+        "release_date": "2021-11-26",
+        "duration_sec": "258.401",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/move-mountains/1614888997",
+        "source_url": "https://music.apple.com/gb/album/move-mountains/1614888997?i=1614889029&uo=4",
+        "recording_id": "apple_music:1614889029",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Factor B & Cat Martin",
+        "song": "Move Mountains",
+        "recordingUrl": "https://music.apple.com/gb/album/move-mountains/1614888997?i=1614889029&uo=4",
+        "recordingId": "apple_music:1614889029",
+        "provider": "apple_music",
+        "appleTrackId": "1614889029",
+        "releaseTitle": "Vocal Trance Hits 2022, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3c/6d/ff/3c6dff25-0bc5-2cc2-9033-c20a678c94b1/mzaf_4548770901961289950.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/move-mountains/1614888997",
+        "evidenceLabel": "Apple Music · Vocal Trance Hits 2022, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614888997",
+        "appleArtistId": "406427787",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/move-mountains/1614888997",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Factor B & Cat Martin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:52.540Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3c/6d/ff/3c6dff25-0bc5-2cc2-9033-c20a678c94b1/mzaf_4548770901961289950.plus.aac.p.m4a",
+          "sha256": "707083839a686c2fcab75e49e6d22c32617dff262b028131a0083e90abaccaf8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36ee7d09efd9088cb3e2a89417de9e373932da88f0332992d1c31b24202debfc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168018980339258,
+          "checkedAt": "2026-12-18T03:18:52.540Z",
+          "recordingId": "apple_music:1614889029",
+          "artist": "Factor B & Cat Martin",
+          "song": "Move Mountains",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3c/6d/ff/3c6dff25-0bc5-2cc2-9033-c20a678c94b1/mzaf_4548770901961289950.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e199dffe32c47d34a8db2f0112c63e07d38ac10c62ca1a22a9eb1e4041c9d967"
+        },
+        "metadataSha256": "4b22e0d1d26ceb29875b75abc58d0d79c18cd75c7e492281bc2e83cf455e61fa"
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "ARTY, Nadia Ali & BT",
+        "song": "Must Be the Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/54/bd/a054bde0-1de0-c920-54a4-338b2e9bbdaa/mzaf_14099247853204568386.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/1e/1e/f91e1ea7-258e-f2aa-facc-46574e0c1bee/8718522016271.png/600x600bb.jpg",
+        "release_date": "2012-10-01",
+        "duration_sec": "469.966",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/must-be-the-love/586632510",
+        "source_url": "https://music.apple.com/gb/album/must-be-the-love/586632510?i=586632616&uo=4",
+        "recording_id": "apple_music:586632616",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "ARTY, Nadia Ali & BT",
+        "song": "Must Be the Love",
+        "recordingUrl": "https://music.apple.com/gb/album/must-be-the-love/586632510?i=586632616&uo=4",
+        "recordingId": "apple_music:586632616",
+        "provider": "apple_music",
+        "appleTrackId": "586632616",
+        "releaseTitle": "Vocal Trance Sessions 2013 - 01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/54/bd/a054bde0-1de0-c920-54a4-338b2e9bbdaa/mzaf_14099247853204568386.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/must-be-the-love/586632510",
+        "evidenceLabel": "Apple Music · Vocal Trance Sessions 2013 - 01",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "586632510",
+        "appleArtistId": "15956984",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/must-be-the-love/586632510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ARTY, Nadia Ali & BT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:55.765Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/54/bd/a054bde0-1de0-c920-54a4-338b2e9bbdaa/mzaf_14099247853204568386.plus.aac.p.m4a",
+          "sha256": "ebf818604823cb628d2863121b9be0ccde97857243f8e5f154519532757cae73",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01542,
+            "pcmBytes": 5298816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7631a191207713a5abb2b42e22036ad69ec55fd4dcb37a40be9b94a42bc19bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159205231326173,
+          "checkedAt": "2026-12-18T03:18:55.765Z",
+          "recordingId": "apple_music:586632616",
+          "artist": "ARTY, Nadia Ali & BT",
+          "song": "Must Be the Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/54/bd/a054bde0-1de0-c920-54a4-338b2e9bbdaa/mzaf_14099247853204568386.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0b1115a0baf3b361eac32dd50cd937885683b131fb9eaaea2f2313623d4d9ef"
+        },
+        "metadataSha256": "1f197cda5fbc327bb230b177706fca9abcc6806241fdcdc8de17ce3061ecf909"
       }
     }
   ],

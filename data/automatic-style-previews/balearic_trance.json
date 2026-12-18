@@ -1261,12 +1261,908 @@
           "receiptSha256": "17154f3cd45b857fdbb4c8b00380327bca5ef7ab06460a53e906344bafb43010"
         }
       }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Attila Syah & LTN",
+        "song": "Bromo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/29/61/d729613e-aa6b-cf36-f1a6-34497a80f8db/mzaf_14826974193531621790.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/81/7fa4816d-d9c3-58c0-9853-15c61a878c83/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-02-13",
+        "duration_sec": "389.583",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bromo/1219488763",
+        "source_url": "https://music.apple.com/us/album/bromo/1219488763?i=1219488771&uo=4",
+        "recording_id": "apple_music:1219488771",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Attila Syah & LTN",
+        "song": "Bromo",
+        "recordingUrl": "https://music.apple.com/us/album/bromo/1219488763?i=1219488771&uo=4",
+        "recordingId": "apple_music:1219488771",
+        "provider": "apple_music",
+        "appleTrackId": "1219488771",
+        "releaseTitle": "Balearic Trance 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/29/61/d729613e-aa6b-cf36-f1a6-34497a80f8db/mzaf_14826974193531621790.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bromo/1219488763",
+        "evidenceLabel": "Apple Music · Balearic Trance 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1219488763",
+        "appleArtistId": "888703943",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/bromo/1219488763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Attila Syah & LTN"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:34.888Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/29/61/d729613e-aa6b-cf36-f1a6-34497a80f8db/mzaf_14826974193531621790.plus.aac.p.m4a",
+          "sha256": "e52d720a158f41f4e109b1aa1d1f088ebbcde0ebf73dcc64bec808b30b0008e2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "521793eee601ad3e67a3563846dcd21705ce184302037431501bea3f93fee42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.201594060335031,
+          "checkedAt": "2026-12-18T03:18:34.888Z",
+          "recordingId": "apple_music:1219488771",
+          "artist": "Attila Syah & LTN",
+          "song": "Bromo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/29/61/d729613e-aa6b-cf36-f1a6-34497a80f8db/mzaf_14826974193531621790.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cefc6ed2bd035cfe927a6da76524c87b41ed20546438c32c8b6a0efd1ac55577"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Frainbreeze & Cari",
+        "song": "Stronger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/61/92/6061929e-d617-735d-9f2f-057ab6a37873/mzaf_17010405547863217714.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/81/7fa4816d-d9c3-58c0-9853-15c61a878c83/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-02-03",
+        "duration_sec": "385.928",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stronger/1219488763",
+        "source_url": "https://music.apple.com/us/album/stronger/1219488763?i=1219488782&uo=4",
+        "recording_id": "apple_music:1219488782",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Frainbreeze & Cari",
+        "song": "Stronger",
+        "recordingUrl": "https://music.apple.com/us/album/stronger/1219488763?i=1219488782&uo=4",
+        "recordingId": "apple_music:1219488782",
+        "provider": "apple_music",
+        "appleTrackId": "1219488782",
+        "releaseTitle": "Balearic Trance 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/61/92/6061929e-d617-735d-9f2f-057ab6a37873/mzaf_17010405547863217714.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stronger/1219488763",
+        "evidenceLabel": "Apple Music · Balearic Trance 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1219488763",
+        "appleArtistId": "799029001",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/stronger/1219488763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frainbreeze & Cari"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:36.427Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/61/92/6061929e-d617-735d-9f2f-057ab6a37873/mzaf_17010405547863217714.plus.aac.p.m4a",
+          "sha256": "219936ecbd0115a65f3f592d397d1071fd011b7e580afd2a8054dea04eb52d71",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003991,
+            "pcmBytes": 5296800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "521793eee601ad3e67a3563846dcd21705ce184302037431501bea3f93fee42d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1999977899988146,
+          "checkedAt": "2026-12-18T03:18:36.427Z",
+          "recordingId": "apple_music:1219488782",
+          "artist": "Frainbreeze & Cari",
+          "song": "Stronger",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/61/92/6061929e-d617-735d-9f2f-057ab6a37873/mzaf_17010405547863217714.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2703a24139a49d90537568e28f0b92bd52bc93061fa6562439e1fbdd3880609b"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Lightscape",
+        "song": "Inner Warmth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/18/7d/af187d9a-24c3-ca3e-4981-43c779898bdc/mzaf_724644793477670309.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/3c/ab/fa3cabb4-e691-9c7c-6e46-4971cd1e5d60/8718525396301.png/600x600bb.jpg",
+        "release_date": "2008-09-16",
+        "duration_sec": "542.56",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/inner-warmth/1892988190",
+        "source_url": "https://music.apple.com/us/album/inner-warmth/1892988190?i=1892988354&uo=4",
+        "recording_id": "apple_music:1892988354",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Lightscape",
+        "song": "Inner Warmth",
+        "recordingUrl": "https://music.apple.com/us/album/inner-warmth/1892988190?i=1892988354&uo=4",
+        "recordingId": "apple_music:1892988354",
+        "provider": "apple_music",
+        "appleTrackId": "1892988354",
+        "releaseTitle": "Hypnotised Presents Balearic Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/18/7d/af187d9a-24c3-ca3e-4981-43c779898bdc/mzaf_724644793477670309.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/inner-warmth/1892988190",
+        "evidenceLabel": "Apple Music · Hypnotised Presents Balearic Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1892988190",
+        "appleArtistId": "1514830938",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/inner-warmth/1892988190",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lightscape"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:32.480Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/18/7d/af187d9a-24c3-ca3e-4981-43c779898bdc/mzaf_724644793477670309.plus.aac.p.m4a",
+          "sha256": "04cab6fddd23ea29ca3d1918de65ce21a7ba4c916887bd49270277a3f1a72f9a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.00254,
+            "pcmBytes": 5296544
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d9462d8c700153722b18d5c8e5d650e4bc13426c4b2d87dff2748e52b29e520f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.135420627002523,
+          "checkedAt": "2026-12-18T03:18:32.480Z",
+          "recordingId": "apple_music:1892988354",
+          "artist": "Lightscape",
+          "song": "Inner Warmth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/18/7d/af187d9a-24c3-ca3e-4981-43c779898bdc/mzaf_724644793477670309.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ee21ba7b346b003e5dd8db252d3cd47566fd2c9d598df833c5660f11b781066"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Estuera",
+        "song": "Tales from the South",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/f7/3d/93f73d2e-501a-17fa-cd9b-dfa38266e79f/mzaf_10766059854247543594.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/3c/ab/fa3cabb4-e691-9c7c-6e46-4971cd1e5d60/8718525396301.png/600x600bb.jpg",
+        "release_date": "2008-12-28",
+        "duration_sec": "732.32",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tales-from-the-south/1892988190",
+        "source_url": "https://music.apple.com/us/album/tales-from-the-south/1892988190?i=1892988356&uo=4",
+        "recording_id": "apple_music:1892988356",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Estuera",
+        "song": "Tales from the South",
+        "recordingUrl": "https://music.apple.com/us/album/tales-from-the-south/1892988190?i=1892988356&uo=4",
+        "recordingId": "apple_music:1892988356",
+        "provider": "apple_music",
+        "appleTrackId": "1892988356",
+        "releaseTitle": "Hypnotised Presents Balearic Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/f7/3d/93f73d2e-501a-17fa-cd9b-dfa38266e79f/mzaf_10766059854247543594.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tales-from-the-south/1892988190",
+        "evidenceLabel": "Apple Music · Hypnotised Presents Balearic Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1892988190",
+        "appleArtistId": "213489326",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tales-from-the-south/1892988190",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Estuera"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:32.543Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/f7/3d/93f73d2e-501a-17fa-cd9b-dfa38266e79f/mzaf_10766059854247543594.plus.aac.p.m4a",
+          "sha256": "28da535e30bef69b5e7198e4c4971310e58ac9f51cb62d5d105612436223b747",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.002993,
+            "pcmBytes": 5296624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d9462d8c700153722b18d5c8e5d650e4bc13426c4b2d87dff2748e52b29e520f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1461335126648984,
+          "checkedAt": "2026-12-18T03:18:32.543Z",
+          "recordingId": "apple_music:1892988356",
+          "artist": "Estuera",
+          "song": "Tales from the South",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/f7/3d/93f73d2e-501a-17fa-cd9b-dfa38266e79f/mzaf_10766059854247543594.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7a73357d44dd8871a497f937e7451758458d7b32026f0e320fa608769c37279"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Filterheadz",
+        "song": "Yimanya",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/73/e9/0b73e977-0efc-17fb-2bdd-cb0c48924c62/mzaf_6453617861930132735.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/3c/ab/fa3cabb4-e691-9c7c-6e46-4971cd1e5d60/8718525396301.png/600x600bb.jpg",
+        "release_date": "2026-05-08",
+        "duration_sec": "514.267",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/yimanya/1892988190",
+        "source_url": "https://music.apple.com/us/album/yimanya/1892988190?i=1892988359&uo=4",
+        "recording_id": "apple_music:1892988359",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Filterheadz",
+        "song": "Yimanya",
+        "recordingUrl": "https://music.apple.com/us/album/yimanya/1892988190?i=1892988359&uo=4",
+        "recordingId": "apple_music:1892988359",
+        "provider": "apple_music",
+        "appleTrackId": "1892988359",
+        "releaseTitle": "Hypnotised Presents Balearic Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/73/e9/0b73e977-0efc-17fb-2bdd-cb0c48924c62/mzaf_6453617861930132735.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/yimanya/1892988190",
+        "evidenceLabel": "Apple Music · Hypnotised Presents Balearic Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1892988190",
+        "appleArtistId": "211261524",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/yimanya/1892988190",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Filterheadz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:30.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/73/e9/0b73e977-0efc-17fb-2bdd-cb0c48924c62/mzaf_6453617861930132735.plus.aac.p.m4a",
+          "sha256": "1bb70a936e371e0834c1e3f18da5fa8852f56051e1bad0639046941139298066",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d9462d8c700153722b18d5c8e5d650e4bc13426c4b2d87dff2748e52b29e520f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1069413399958763,
+          "checkedAt": "2026-12-18T03:18:30.704Z",
+          "recordingId": "apple_music:1892988359",
+          "artist": "Filterheadz",
+          "song": "Yimanya",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/73/e9/0b73e977-0efc-17fb-2bdd-cb0c48924c62/mzaf_6453617861930132735.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "23d60b35dd40498d627c2abc2338ebd73d493eddcab3215b130522c4fc262480"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Audien",
+        "song": "The Reach",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/b5/ca/ceb5ca45-51ef-31b6-d69c-f34ef098bf43/mzaf_8533987312205439285.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/aa/a5/50aaa5d2-4406-915b-02ac-0ba87ee6660f/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-02",
+        "duration_sec": "457.846",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-reach/662565554",
+        "source_url": "https://music.apple.com/us/album/the-reach/662565554?i=662565902&uo=4",
+        "recording_id": "apple_music:662565902",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Audien",
+        "song": "The Reach",
+        "recordingUrl": "https://music.apple.com/us/album/the-reach/662565554?i=662565902&uo=4",
+        "recordingId": "apple_music:662565902",
+        "provider": "apple_music",
+        "appleTrackId": "662565902",
+        "releaseTitle": "The Best of Balearic Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/b5/ca/ceb5ca45-51ef-31b6-d69c-f34ef098bf43/mzaf_8533987312205439285.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-reach/662565554",
+        "evidenceLabel": "Apple Music · The Best of Balearic Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "662565554",
+        "appleArtistId": "352711990",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-reach/662565554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audien"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:36.210Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/b5/ca/ceb5ca45-51ef-31b6-d69c-f34ef098bf43/mzaf_8533987312205439285.plus.aac.p.m4a",
+          "sha256": "8c980a2b8e5211f545e878cd2922b0fd7d20aa9518e8ef3c36dc93997f75bebc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017982,
+            "pcmBytes": 5299268
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e39844ae49c971d62585930d11fb0962225b3d99446a1bfed8779dd91559ab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153762212664915,
+          "checkedAt": "2026-12-18T03:18:36.210Z",
+          "recordingId": "apple_music:662565902",
+          "artist": "Audien",
+          "song": "The Reach",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/b5/ca/ceb5ca45-51ef-31b6-d69c-f34ef098bf43/mzaf_8533987312205439285.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c2385626a41b4f6d2be902b6f23799bc402d94a74e8b2288f3ea405e6860f0b"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Dermot Kirby",
+        "song": "Opalescent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8c/bf/de8cbf1a-36e5-4279-b440-b12485c32258/mzaf_11676124066149730325.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/02/e2/4002e283-dfea-b9f7-ee53-7e6ccd95ccba/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-17",
+        "duration_sec": "255.429",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/opalescent/6805689583",
+        "source_url": "https://music.apple.com/us/album/opalescent/6805689583?i=6805690055&uo=4",
+        "recording_id": "apple_music:6805690055",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Dermot Kirby",
+        "song": "Opalescent",
+        "recordingUrl": "https://music.apple.com/us/album/opalescent/6805689583?i=6805690055&uo=4",
+        "recordingId": "apple_music:6805690055",
+        "provider": "apple_music",
+        "appleTrackId": "6805690055",
+        "releaseTitle": "Balearic Trance 2026",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8c/bf/de8cbf1a-36e5-4279-b440-b12485c32258/mzaf_11676124066149730325.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/opalescent/6805689583",
+        "evidenceLabel": "Apple Music · Balearic Trance 2026",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6805689583",
+        "appleArtistId": "1689077830",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/opalescent/6805689583",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dermot Kirby"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:30.708Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8c/bf/de8cbf1a-36e5-4279-b440-b12485c32258/mzaf_11676124066149730325.plus.aac.p.m4a",
+          "sha256": "0768ff2eca322320768691eb72cf69138a99ecc01fd3b853bf1e1a2c07d25ce2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.011519,
+            "pcmBytes": 5298128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bdffd39d6fdb595d254789546f3551a8f2c4cf3732f2f01289ff82180cb3832d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1930663113348716,
+          "checkedAt": "2026-12-18T03:18:30.708Z",
+          "recordingId": "apple_music:6805690055",
+          "artist": "Dermot Kirby",
+          "song": "Opalescent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8c/bf/de8cbf1a-36e5-4279-b440-b12485c32258/mzaf_11676124066149730325.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dbb2e0c311ece751fd74ff0072cd350343a9ed613ee779f8382671b34a33bbf6"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Adrian Morton",
+        "song": "No More Silence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/fa/75/aafa752a-853e-10b9-ed79-ab26b46357e7/mzaf_17560441868681118112.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/02/e2/4002e283-dfea-b9f7-ee53-7e6ccd95ccba/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-26",
+        "duration_sec": "271.309",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/no-more-silence/6805689583",
+        "source_url": "https://music.apple.com/us/album/no-more-silence/6805689583?i=6805690056&uo=4",
+        "recording_id": "apple_music:6805690056",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Adrian Morton",
+        "song": "No More Silence",
+        "recordingUrl": "https://music.apple.com/us/album/no-more-silence/6805689583?i=6805690056&uo=4",
+        "recordingId": "apple_music:6805690056",
+        "provider": "apple_music",
+        "appleTrackId": "6805690056",
+        "releaseTitle": "Balearic Trance 2026",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/fa/75/aafa752a-853e-10b9-ed79-ab26b46357e7/mzaf_17560441868681118112.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/no-more-silence/6805689583",
+        "evidenceLabel": "Apple Music · Balearic Trance 2026",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6805689583",
+        "appleArtistId": "472808451",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/no-more-silence/6805689583",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adrian Morton"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:30.807Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/fa/75/aafa752a-853e-10b9-ed79-ab26b46357e7/mzaf_17560441868681118112.plus.aac.p.m4a",
+          "sha256": "27a0646172b676789b8ff207d3d9f6186647406f2b71bd8e0074e8ddfaa2a40b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022404,
+            "pcmBytes": 5300048
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bdffd39d6fdb595d254789546f3551a8f2c4cf3732f2f01289ff82180cb3832d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.124285678000877,
+          "checkedAt": "2026-12-18T03:18:30.807Z",
+          "recordingId": "apple_music:6805690056",
+          "artist": "Adrian Morton",
+          "song": "No More Silence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/fa/75/aafa752a-853e-10b9-ed79-ab26b46357e7/mzaf_17560441868681118112.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "53ea463949e0a2b97761f096dd6894fff7865dde8a445aa4afec22abbf448509"
+        },
+        "metadataSha256": "63b6d4b041bdb3a56d49506fb328c01570fce47a5c02107d007553678be98b45"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Chicane",
+        "song": "Église",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6d/24/1a6d241e-5ae7-322e-967c-6050fcafdcb4/mzaf_15445848172675216227.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/37/3f/87373f81-5caa-5761-a757-87909a5200f8/8718522053689.png/600x600bb.jpg",
+        "release_date": "2014-11-16",
+        "duration_sec": "275.752",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/motion-feat-paul-aiden/938821679?i=938821825&uo=4",
+        "source_url": "https://music.apple.com/br/album/%C3%A9glise/938821679?i=938821779&uo=4",
+        "recording_id": "apple_music:938821779",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Chicane",
+        "song": "Église",
+        "recordingUrl": "https://music.apple.com/br/album/%C3%A9glise/938821679?i=938821779&uo=4",
+        "recordingId": "apple_music:938821779",
+        "provider": "apple_music",
+        "appleTrackId": "938821779",
+        "releaseTitle": "The Sum of Its Parts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6d/24/1a6d241e-5ae7-322e-967c-6050fcafdcb4/mzaf_15445848172675216227.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/motion-feat-paul-aiden/938821679?i=938821825&uo=4",
+        "evidenceLabel": "The Sum of Its Parts",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "938821679",
+        "appleArtistId": "725028",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/%C3%A9glise/938821679",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chicane"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:57.072Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6d/24/1a6d241e-5ae7-322e-967c-6050fcafdcb4/mzaf_15445848172675216227.plus.aac.p.m4a",
+          "sha256": "1eb5f5942fb5dc14da93edbcaeb264a1cc7b1e973e252655d3f40c4379a0d694",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020862,
+            "pcmBytes": 5299776
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "862d7685dda504ed31d3b55b5aa629bf3ae9ff32baad9616ec93232fabc20ee0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169756170342063,
+          "checkedAt": "2026-12-18T03:25:57.072Z",
+          "recordingId": "apple_music:938821779",
+          "artist": "Chicane",
+          "song": "Église",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6d/24/1a6d241e-5ae7-322e-967c-6050fcafdcb4/mzaf_15445848172675216227.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a2e8f5bd7cbb02755ced015b857dfe5ff90390e6171f289b793ac5240a83451"
+        },
+        "metadataSha256": "6e830fda0a5ad891be1e3effd85e4957a49a81a9e9254fefedc988ca5d14f9a3",
+        "anchorRecordingId": "apple_music:938821825",
+        "anchorArtistName": "Chicane",
+        "anchorTrackName": "Motion"
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Chicane",
+        "song": "Fibreglasses",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/db/fd/32dbfd3d-3dcf-df10-7fdb-b26fb66e05c7/mzaf_12955007482813782351.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/37/3f/87373f81-5caa-5761-a757-87909a5200f8/8718522053689.png/600x600bb.jpg",
+        "release_date": "2014-11-16",
+        "duration_sec": "374.972",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/motion-feat-paul-aiden/938821679?i=938821825&uo=4",
+        "source_url": "https://music.apple.com/br/album/fibreglasses/938821679?i=938821811&uo=4",
+        "recording_id": "apple_music:938821811",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Chicane",
+        "song": "Fibreglasses",
+        "recordingUrl": "https://music.apple.com/br/album/fibreglasses/938821679?i=938821811&uo=4",
+        "recordingId": "apple_music:938821811",
+        "provider": "apple_music",
+        "appleTrackId": "938821811",
+        "releaseTitle": "The Sum of Its Parts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/db/fd/32dbfd3d-3dcf-df10-7fdb-b26fb66e05c7/mzaf_12955007482813782351.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/motion-feat-paul-aiden/938821679?i=938821825&uo=4",
+        "evidenceLabel": "The Sum of Its Parts",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "938821679",
+        "appleArtistId": "725028",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/fibreglasses/938821679",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chicane"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:14.525Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/db/fd/32dbfd3d-3dcf-df10-7fdb-b26fb66e05c7/mzaf_12955007482813782351.plus.aac.p.m4a",
+          "sha256": "5256d0dab61dec690415e19386fe4a84377d80d107cab6907c2cb3affe2ded26",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.004807,
+            "pcmBytes": 5296944
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "862d7685dda504ed31d3b55b5aa629bf3ae9ff32baad9616ec93232fabc20ee0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1535879296721068,
+          "checkedAt": "2026-12-18T03:26:14.525Z",
+          "recordingId": "apple_music:938821811",
+          "artist": "Chicane",
+          "song": "Fibreglasses",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/db/fd/32dbfd3d-3dcf-df10-7fdb-b26fb66e05c7/mzaf_12955007482813782351.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "250164ac549722c7dbedeb916291ba59f385118bf323fa7b925e61b19d298ed5"
+        },
+        "metadataSha256": "6e830fda0a5ad891be1e3effd85e4957a49a81a9e9254fefedc988ca5d14f9a3",
+        "anchorRecordingId": "apple_music:938821825",
+        "anchorArtistName": "Chicane",
+        "anchorTrackName": "Motion"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:08:05.519Z",
+  "checkedAt": "2026-12-18T03:26:14.525Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:190976118",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient",
-  "checkedAt": "2026-12-18T01:14:16.017Z",
+  "checkedAt": "2026-12-18T03:20:32.371Z",
   "records": [
     {
       "row": {
@@ -649,6 +649,466 @@
         "metadataSha256": "aa5242cce65f7f9289d56fa4390e738e357d17d1b62fa4df01d6f25921bfb4c3",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 898
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Huerco S.",
+        "song": "A Sea of Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/83/d6/8083d6ac-f260-d203-aafe-344135ce62c7/mzaf_17777983277259770684.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f0/d6/19/f0d6199b-d1ea-dbb8-a05a-f7077c4d43a5/816216020998.jpg/600x600bb.jpg",
+        "release_date": "2016-06-10",
+        "duration_sec": "437.907",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cubist-camouflage/1111704765?i=1111704888&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-sea-of-love/1111704765?i=1111704881&uo=4",
+        "recording_id": "apple_music:1111704881",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Huerco S.",
+        "song": "A Sea of Love",
+        "recordingUrl": "https://music.apple.com/us/album/a-sea-of-love/1111704765?i=1111704881&uo=4",
+        "recordingId": "apple_music:1111704881",
+        "provider": "apple_music",
+        "appleTrackId": "1111704881",
+        "releaseTitle": "For Those of You Who Have Never (And Also Those Who Have)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/83/d6/8083d6ac-f260-d203-aafe-344135ce62c7/mzaf_17777983277259770684.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cubist-camouflage/1111704765?i=1111704888&uo=4",
+        "evidenceLabel": "For Those of You Who Have Never (And Also Those Who Have)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1111704765",
+        "appleArtistId": "445482393",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/a-sea-of-love/1111704765",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Huerco S."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:32.371Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/83/d6/8083d6ac-f260-d203-aafe-344135ce62c7/mzaf_17777983277259770684.plus.aac.p.m4a",
+          "sha256": "7ae385eefe12a1302eeb1799315ad8f070cb9e4036853e273944614d606be0a5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "436c4ba9d364c459a3ffa5da9d4f9d3c8933982db83fc6df48a7eb61491979d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1837024156597473,
+          "checkedAt": "2026-12-18T03:20:32.371Z",
+          "recordingId": "apple_music:1111704881",
+          "artist": "Huerco S.",
+          "song": "A Sea of Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/83/d6/8083d6ac-f260-d203-aafe-344135ce62c7/mzaf_17777983277259770684.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b72ee290de90286a91a0038bc1fab39441cad67b2e032e64dcc82857b922b44"
+        },
+        "metadataSha256": "194c64feae5ad6c0fb708e84763e95f00ea7e6cf71988177c31c125bb57543e6",
+        "anchorRecordingId": "apple_music:1111704888",
+        "anchorArtistName": "Huerco S.",
+        "anchorTrackName": "Cubist Camouflage"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Stars of the Lid",
+        "song": "Another Ballad for Heavy Lids",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/be/3a/bcbe3ac2-2374-ec01-542d-325f295afe7d/mzaf_7901318580472865438.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/58/cf/4b/58cf4be7-3c52-66ad-2cef-01501cc647fd/dj.bwdoajsf.jpg/600x600bb.jpg",
+        "release_date": "2007-04-02",
+        "duration_sec": "272.76",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/articulate-silences-pt-1/218111332?i=218111365&uo=4",
+        "source_url": "https://music.apple.com/us/album/another-ballad-for-heavy-lids/218111332?i=218111756&uo=4",
+        "recording_id": "apple_music:218111756",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Stars of the Lid",
+        "song": "Another Ballad for Heavy Lids",
+        "recordingUrl": "https://music.apple.com/us/album/another-ballad-for-heavy-lids/218111332?i=218111756&uo=4",
+        "recordingId": "apple_music:218111756",
+        "provider": "apple_music",
+        "appleTrackId": "218111756",
+        "releaseTitle": "And Their Refinement of the Decline",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/be/3a/bcbe3ac2-2374-ec01-542d-325f295afe7d/mzaf_7901318580472865438.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/articulate-silences-pt-1/218111332?i=218111365&uo=4",
+        "evidenceLabel": "And Their Refinement of the Decline",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "218111332",
+        "appleArtistId": "40883221",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/another-ballad-for-heavy-lids/218111332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stars of the Lid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:44.837Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/be/3a/bcbe3ac2-2374-ec01-542d-325f295afe7d/mzaf_7901318580472865438.plus.aac.p.m4a",
+          "sha256": "979d012de7183d75245d7ccd821ac8015bf1499fa41c9ce4785e1bafbfc9048d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d5898ef384a7840f99d8d8999c126740d9ce1e3f57a138f8f7627154b069a73",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2035018429861326,
+          "checkedAt": "2026-12-18T03:19:44.837Z",
+          "recordingId": "apple_music:218111756",
+          "artist": "Stars of the Lid",
+          "song": "Another Ballad for Heavy Lids",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/be/3a/bcbe3ac2-2374-ec01-542d-325f295afe7d/mzaf_7901318580472865438.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bcc2eb2bbd67a3c9cec2458b800c5fcddd6adbf05cfc6739fd4ceda25e857059"
+        },
+        "metadataSha256": "f5f446da3960f545e7191675931a6b5fb1c702e5460184ca33baea049f7cec0d",
+        "anchorRecordingId": "apple_music:218111365",
+        "anchorArtistName": "Stars of the Lid",
+        "anchorTrackName": "Articulate Silences, Pt. 1"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Stars of the Lid",
+        "song": "The Daughters of Quiet Minds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/7a/86/a17a8602-1347-7524-4d1a-2db9b04ef99e/mzaf_7284415950601994357.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/58/cf/4b/58cf4be7-3c52-66ad-2cef-01501cc647fd/dj.bwdoajsf.jpg/600x600bb.jpg",
+        "release_date": "2007-04-02",
+        "duration_sec": "801.92",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/articulate-silences-pt-1/218111332?i=218111365&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-daughters-of-quiet-minds/218111332?i=218111787&uo=4",
+        "recording_id": "apple_music:218111787",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Stars of the Lid",
+        "song": "The Daughters of Quiet Minds",
+        "recordingUrl": "https://music.apple.com/us/album/the-daughters-of-quiet-minds/218111332?i=218111787&uo=4",
+        "recordingId": "apple_music:218111787",
+        "provider": "apple_music",
+        "appleTrackId": "218111787",
+        "releaseTitle": "And Their Refinement of the Decline",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/7a/86/a17a8602-1347-7524-4d1a-2db9b04ef99e/mzaf_7284415950601994357.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/articulate-silences-pt-1/218111332?i=218111365&uo=4",
+        "evidenceLabel": "And Their Refinement of the Decline",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "218111332",
+        "appleArtistId": "40883221",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-daughters-of-quiet-minds/218111332",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stars of the Lid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:46.416Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/7a/86/a17a8602-1347-7524-4d1a-2db9b04ef99e/mzaf_7284415950601994357.plus.aac.p.m4a",
+          "sha256": "7d2d52e9e716580aa294e341ed8bf365d5bb19d3826c629c68240e52f88665c8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d5898ef384a7840f99d8d8999c126740d9ce1e3f57a138f8f7627154b069a73",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1586662280019966,
+          "checkedAt": "2026-12-18T03:19:46.416Z",
+          "recordingId": "apple_music:218111787",
+          "artist": "Stars of the Lid",
+          "song": "The Daughters of Quiet Minds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/7a/86/a17a8602-1347-7524-4d1a-2db9b04ef99e/mzaf_7284415950601994357.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa6ed2311ee0e834d6ca173b1c8430e9849aaef89bf7ee4e34550a73047bc618"
+        },
+        "metadataSha256": "f5f446da3960f545e7191675931a6b5fb1c702e5460184ca33baea049f7cec0d",
+        "anchorRecordingId": "apple_music:218111365",
+        "anchorArtistName": "Stars of the Lid",
+        "anchorTrackName": "Articulate Silences, Pt. 1"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Tim Hecker",
+        "song": "Song of the Highwire Shrimper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/f6/68/57f6682f-cfd3-d09c-a199-06ef51ea7f6d/mzaf_12203858613225351873.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/af/40/23af4076-fe4e-80b6-0856-0e6af9a48a75/859708462890_cover.tif/600x600bb.jpg",
+        "release_date": "2003-03-25",
+        "duration_sec": "444.333",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-transmitting-tonight/557258962?i=557259038&uo=4",
+        "source_url": "https://music.apple.com/us/album/song-of-the-highwire-shrimper/557258962?i=557259035&uo=4",
+        "recording_id": "apple_music:557259035",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Tim Hecker",
+        "song": "Song of the Highwire Shrimper",
+        "recordingUrl": "https://music.apple.com/us/album/song-of-the-highwire-shrimper/557258962?i=557259035&uo=4",
+        "recordingId": "apple_music:557259035",
+        "provider": "apple_music",
+        "appleTrackId": "557259035",
+        "releaseTitle": "Radio Amor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/f6/68/57f6682f-cfd3-d09c-a199-06ef51ea7f6d/mzaf_12203858613225351873.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-transmitting-tonight/557258962?i=557259038&uo=4",
+        "evidenceLabel": "Radio Amor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "557258962",
+        "appleArtistId": "3823891",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/song-of-the-highwire-shrimper/557258962",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tim Hecker"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:08.973Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/f6/68/57f6682f-cfd3-d09c-a199-06ef51ea7f6d/mzaf_12203858613225351873.plus.aac.p.m4a",
+          "sha256": "468a02ae137c37ab12d2b5d06ee7e6981f9b851bcf55a590d05f785343bca8fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a55039541f0e465b31e76b62be638dc0bbe0379018a6082d97c72f174dd9d683",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187628791329309,
+          "checkedAt": "2026-12-18T03:20:08.973Z",
+          "recordingId": "apple_music:557259035",
+          "artist": "Tim Hecker",
+          "song": "Song of the Highwire Shrimper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/f6/68/57f6682f-cfd3-d09c-a199-06ef51ea7f6d/mzaf_12203858613225351873.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a2fc01c83fc7ed2b5e3d82fe6b9d4e510fa11ccd06d7370d769856538773a5df"
+        },
+        "metadataSha256": "757704fb3bb68c1b576482a5efe4dab47b1cf415d030ca148db3224f7ddc7ef5",
+        "anchorRecordingId": "apple_music:557259038",
+        "anchorArtistName": "Tim Hecker",
+        "anchorTrackName": "I'm Transmitting Tonight"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient",
+        "artist": "Tim Hecker",
+        "song": "7000 Miles",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/53/af/3053af1b-b03e-80d6-bd40-276843a8fa29/mzaf_10591020091756716624.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/af/40/23af4076-fe4e-80b6-0856-0e6af9a48a75/859708462890_cover.tif/600x600bb.jpg",
+        "release_date": "2003-03-25",
+        "duration_sec": "343.76",
+        "artist_genre": "ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-transmitting-tonight/557258962?i=557259038&uo=4",
+        "source_url": "https://music.apple.com/us/album/7000-miles/557258962?i=557259039&uo=4",
+        "recording_id": "apple_music:557259039",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient",
+        "artist": "Tim Hecker",
+        "song": "7000 Miles",
+        "recordingUrl": "https://music.apple.com/us/album/7000-miles/557258962?i=557259039&uo=4",
+        "recordingId": "apple_music:557259039",
+        "provider": "apple_music",
+        "appleTrackId": "557259039",
+        "releaseTitle": "Radio Amor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/53/af/3053af1b-b03e-80d6-bd40-276843a8fa29/mzaf_10591020091756716624.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-transmitting-tonight/557258962?i=557259038&uo=4",
+        "evidenceLabel": "Radio Amor",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "557258962",
+        "appleArtistId": "3823891",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/7000-miles/557258962",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tim Hecker"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:08.869Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/53/af/3053af1b-b03e-80d6-bd40-276843a8fa29/mzaf_10591020091756716624.plus.aac.p.m4a",
+          "sha256": "903fbc063ba7dfd4abcffefede40d404996ea7ed941447bd0de7e445985ee5db",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a55039541f0e465b31e76b62be638dc0bbe0379018a6082d97c72f174dd9d683",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1711537573278226,
+          "checkedAt": "2026-12-18T03:20:08.869Z",
+          "recordingId": "apple_music:557259039",
+          "artist": "Tim Hecker",
+          "song": "7000 Miles",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/53/af/3053af1b-b03e-80d6-bd40-276843a8fa29/mzaf_10591020091756716624.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c53146a5624b15cf8695382e7bb23b137d158c6b96dce51e719ab7fe3a4f1d59"
+        },
+        "metadataSha256": "757704fb3bb68c1b576482a5efe4dab47b1cf415d030ca148db3224f7ddc7ef5",
+        "anchorRecordingId": "apple_music:557259038",
+        "anchorArtistName": "Tim Hecker",
+        "anchorTrackName": "I'm Transmitting Tonight"
       }
     }
   ],

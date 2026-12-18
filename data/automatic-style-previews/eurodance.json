@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "eurodance",
-  "checkedAt": "2026-12-17T22:06:07.452Z",
+  "checkedAt": "2026-12-18T03:31:05.143Z",
   "records": [
     {
       "row": {
@@ -1528,6 +1528,1095 @@
           "extraPlayCalls": 0,
           "receiptSha256": "7bb0051a55ad93da796f0d7c9e8d72da20f364f3b9c7389bf6f13fc4fd0b04c7"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Fun Factory",
+        "song": "I Wanna B with U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/d9/d7/a2d9d795-ca81-228a-30e7-f82cf82af98f/mzaf_5638691624305952594.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/f5/aa/60f5aaa2-6346-d178-071b-50ff1e74bb07/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-08-03",
+        "duration_sec": "213.6",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/celebration/1135000524?i=1135001227&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-wanna-b-with-u/1135000524?i=1135001277&uo=4",
+        "recording_id": "apple_music:1135001277",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Fun Factory",
+        "song": "I Wanna B with U",
+        "recordingUrl": "https://music.apple.com/us/album/i-wanna-b-with-u/1135000524?i=1135001277&uo=4",
+        "recordingId": "apple_music:1135001277",
+        "provider": "apple_music",
+        "appleTrackId": "1135001277",
+        "releaseTitle": "Back to the Factory",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/d9/d7/a2d9d795-ca81-228a-30e7-f82cf82af98f/mzaf_5638691624305952594.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/celebration/1135000524?i=1135001227&uo=4",
+        "evidenceLabel": "Back to the Factory",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1135000524",
+        "appleArtistId": "192627475",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-wanna-b-with-u/1135000524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fun Factory"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:34.384Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/d9/d7/a2d9d795-ca81-228a-30e7-f82cf82af98f/mzaf_5638691624305952594.plus.aac.p.m4a",
+          "sha256": "ef91261beac33fd40b8eb2066cc112f6bd6d0acb9aae38f94e74140ad2cb5a6b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003628,
+            "pcmBytes": 5296736
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5bab4338721b2d297b20b85d8512d42df7c3e50e52261bc49a6373a93418142c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149662067331257,
+          "checkedAt": "2026-12-18T03:28:34.384Z",
+          "recordingId": "apple_music:1135001277",
+          "artist": "Fun Factory",
+          "song": "I Wanna B with U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/d9/d7/a2d9d795-ca81-228a-30e7-f82cf82af98f/mzaf_5638691624305952594.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2f877d91b653a3238a8279652919e1b9831d29d8f928869825a250bd80f7bbe"
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895",
+        "anchorRecordingId": "apple_music:1135001227",
+        "anchorArtistName": "Fun Factory",
+        "anchorTrackName": "Celebration"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Culture Beat",
+        "song": "Obsession (Short Cut)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/bf/10/ddbf105e-cfdd-aa74-fe53-7b78b3088fd0/mzaf_5091161031327587287.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/4f/ec/34/4fec34ca-0f6f-5982-993f-47fb31c68f54/4251234318751_1448.jpg/600x600bb.jpg",
+        "release_date": "2003-12-09",
+        "duration_sec": "181.827",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/mr-vain-recall-radio-edit/1161738670?i=1161738682&uo=4",
+        "source_url": "https://music.apple.com/br/album/obsession-short-cut/1161738670?i=1161738897&uo=4",
+        "recording_id": "apple_music:1161738897",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Culture Beat",
+        "song": "Obsession (Short Cut)",
+        "recordingUrl": "https://music.apple.com/br/album/obsession-short-cut/1161738670?i=1161738897&uo=4",
+        "recordingId": "apple_music:1161738897",
+        "provider": "apple_music",
+        "appleTrackId": "1161738897",
+        "releaseTitle": "Mr. Vain Recall - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/bf/10/ddbf105e-cfdd-aa74-fe53-7b78b3088fd0/mzaf_5091161031327587287.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/mr-vain-recall-radio-edit/1161738670?i=1161738682&uo=4",
+        "evidenceLabel": "Mr. Vain Recall - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1161738670",
+        "appleArtistId": "15028867",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/obsession-short-cut/1161738670",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Culture Beat"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:28.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/bf/10/ddbf105e-cfdd-aa74-fe53-7b78b3088fd0/mzaf_5091161031327587287.plus.aac.p.m4a",
+          "sha256": "49255ce0f7d5dff769c5740b897e7d78568c9ba9992280d448637067d5ba7702",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8044a7679593f2aa874ff6b319465f9e420ff8a8b71ba2ab7553b3ab4fbed38",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1670945523441065,
+          "checkedAt": "2026-12-18T03:28:28.940Z",
+          "recordingId": "apple_music:1161738897",
+          "artist": "Culture Beat",
+          "song": "Obsession (Short Cut)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/bf/10/ddbf105e-cfdd-aa74-fe53-7b78b3088fd0/mzaf_5091161031327587287.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3252ebf46c2e9e22f2796feb708a9fda331ec3062eb160cd1f8ec0de2d26c762"
+        },
+        "metadataSha256": "47c43256d655f6887c924002a0f66d3d0fca4542d8f6a52a81198a9a62afd159",
+        "anchorRecordingId": "apple_music:1161738682",
+        "anchorArtistName": "Culture Beat",
+        "anchorTrackName": "Mr. Vain Recall"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Cult of SNAP!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/2f/3b/612f3b46-66d4-c892-37bb-43c216c3407c/mzaf_10505581946680757832.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/24/5b/ea245b86-6946-e391-e82d-195ad99089a2/4250344455554.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "321.432",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cult-of-snap/1437337373?i=1437337384&uo=4",
+        "recording_id": "apple_music:1437337384",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "Cult of SNAP!",
+        "recordingUrl": "https://music.apple.com/gb/album/cult-of-snap/1437337373?i=1437337384&uo=4",
+        "recordingId": "apple_music:1437337384",
+        "provider": "apple_music",
+        "appleTrackId": "1437337384",
+        "releaseTitle": "World Power",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/2f/3b/612f3b46-66d4-c892-37bb-43c216c3407c/mzaf_10505581946680757832.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "evidenceLabel": "World Power",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437337373",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cult-of-snap/1437337373",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:18.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/2f/3b/612f3b46-66d4-c892-37bb-43c216c3407c/mzaf_10505581946680757832.plus.aac.p.m4a",
+          "sha256": "e6bb05a13a43b1fec79fe45c1ea87aa039006ea3799f054fb13ac95c96e4fbac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "765638b220a18b86a6417980ebd24c24e201d1d436aae1fdd53c27d09c4f5f7d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139757729000906,
+          "checkedAt": "2026-12-18T03:20:18.992Z",
+          "recordingId": "apple_music:1437337384",
+          "artist": "Snap!",
+          "song": "Cult of SNAP!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/2f/3b/612f3b46-66d4-c892-37bb-43c216c3407c/mzaf_10505581946680757832.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2a7184f0bb54f40f4477efdc7d46204da9adac8a543651cd1365efc8bc06b9a"
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1437337383",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Ooops Up"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "I'm Gonna Get You (To Whom It May Concern)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/5c/91/f35c9115-6ff7-935e-28d3-2dcd1173dc88/mzaf_12255192466418352220.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/24/5b/ea245b86-6946-e391-e82d-195ad99089a2/4250344455554.jpg/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "320.016",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "source_url": "https://music.apple.com/us/album/im-gonna-get-you-to-whom-it-may-concern/1437337373?i=1437337386&uo=4",
+        "recording_id": "apple_music:1437337386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Snap!",
+        "song": "I'm Gonna Get You (To Whom It May Concern)",
+        "recordingUrl": "https://music.apple.com/us/album/im-gonna-get-you-to-whom-it-may-concern/1437337373?i=1437337386&uo=4",
+        "recordingId": "apple_music:1437337386",
+        "provider": "apple_music",
+        "appleTrackId": "1437337386",
+        "releaseTitle": "World Power",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/5c/91/f35c9115-6ff7-935e-28d3-2dcd1173dc88/mzaf_12255192466418352220.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ooops-up/1437337373?i=1437337383&uo=4",
+        "evidenceLabel": "World Power",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437337373",
+        "appleArtistId": "41892336",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/im-gonna-get-you-to-whom-it-may-concern/1437337373",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Snap!"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:20.673Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/5c/91/f35c9115-6ff7-935e-28d3-2dcd1173dc88/mzaf_12255192466418352220.plus.aac.p.m4a",
+          "sha256": "1aeb8d71d40a9bbd13deeeacecda4c353a5fb7f2814a9158fe36b4c3a881d3d2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "765638b220a18b86a6417980ebd24c24e201d1d436aae1fdd53c27d09c4f5f7d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199547716674555,
+          "checkedAt": "2026-12-18T03:20:20.673Z",
+          "recordingId": "apple_music:1437337386",
+          "artist": "Snap!",
+          "song": "I'm Gonna Get You (To Whom It May Concern)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/5c/91/f35c9115-6ff7-935e-28d3-2dcd1173dc88/mzaf_12255192466418352220.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f7a30ac27cbcbe914b2a2ce010db8360c61effaeb226f49045a1b84ac4a5a3a"
+        },
+        "metadataSha256": "c261a728a723aaff7ffe7fadf4143d61ee80f0ab2ff1b3f95654cc532652f943",
+        "anchorRecordingId": "apple_music:1437337383",
+        "anchorArtistName": "Snap!",
+        "anchorTrackName": "Ooops Up"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Marlon Hoffstadt",
+        "song": "Don't Stop The Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5a/85/05/5a850539-407c-6afd-6f4b-4f70c55a44e8/mzaf_8819653715705240028.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/db/22/1edb22cf-b068-ac0e-6953-3d4fbb14c0a0/196871912556.jpg/600x600bb.jpg",
+        "release_date": "2024-03-22",
+        "duration_sec": "185.498",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/daddys-groove/1733896940?i=1733896943&uo=4",
+        "source_url": "https://music.apple.com/us/album/dont-stop-the-party/1733896940?i=1733896941&uo=4",
+        "recording_id": "apple_music:1733896941",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Marlon Hoffstadt",
+        "song": "Don't Stop The Party",
+        "recordingUrl": "https://music.apple.com/us/album/dont-stop-the-party/1733896940?i=1733896941&uo=4",
+        "recordingId": "apple_music:1733896941",
+        "provider": "apple_music",
+        "appleTrackId": "1733896941",
+        "releaseTitle": "Don't Stop The Party - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5a/85/05/5a850539-407c-6afd-6f4b-4f70c55a44e8/mzaf_8819653715705240028.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/daddys-groove/1733896940?i=1733896943&uo=4",
+        "evidenceLabel": "Don't Stop The Party - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733896940",
+        "appleArtistId": "457222498",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dont-stop-the-party/1733896940",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marlon Hoffstadt"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:05.143Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5a/85/05/5a850539-407c-6afd-6f4b-4f70c55a44e8/mzaf_8819653715705240028.plus.aac.p.m4a",
+          "sha256": "9e54f5b5fff3f8de6ce2641f12470e609ce61a27e328b3a90410c658de1c6eb8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e0154adfe76e56b713cbd70c563c3141acbda271251bce623d21b2442a9d8cd6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1460916020003,
+          "checkedAt": "2026-12-18T03:31:05.143Z",
+          "recordingId": "apple_music:1733896941",
+          "artist": "Marlon Hoffstadt",
+          "song": "Don't Stop The Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5a/85/05/5a850539-407c-6afd-6f4b-4f70c55a44e8/mzaf_8819653715705240028.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "067e140379928a6128684f9c8a16245b1cf03297b3cf90ee8c3305543b4ade5d"
+        },
+        "metadataSha256": "e162819465688263bd67c06c771c433552ad4d0e13649e36c745a8c77756190b",
+        "anchorRecordingId": "apple_music:1733896943",
+        "anchorArtistName": "Marlon Hoffstadt",
+        "anchorTrackName": "Daddy's Groove"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Vengaboys",
+        "song": "We Like To Party! (The Vengabus)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ad/cc/d4adccef-43ec-0f20-3799-c2997a4e96d0/mzaf_8525040225819659368.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/f0/81/46f08113-0358-e0c4-c9d6-df2594d49fec/23UMGIM77922.rgb.jpg/600x600bb.jpg",
+        "release_date": "1998-05-30",
+        "duration_sec": "222.76",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/we-like-to-party-the-vengabus/1755762556?i=1755762803&uo=4",
+        "recording_id": "apple_music:1755762803",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Vengaboys",
+        "song": "We Like To Party! (The Vengabus)",
+        "recordingUrl": "https://music.apple.com/us/album/we-like-to-party-the-vengabus/1755762556?i=1755762803&uo=4",
+        "recordingId": "apple_music:1755762803",
+        "provider": "apple_music",
+        "appleTrackId": "1755762803",
+        "releaseTitle": "The Greatest Hits Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ad/cc/d4adccef-43ec-0f20-3799-c2997a4e96d0/mzaf_8525040225819659368.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · We Like To Party! (The Vengabus)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1755762556",
+        "appleArtistId": "884199",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/we-like-to-party-the-vengabus/1755762556",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vengaboys"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:47.899Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ad/cc/d4adccef-43ec-0f20-3799-c2997a4e96d0/mzaf_8525040225819659368.plus.aac.p.m4a",
+          "sha256": "c7ae7ca71988a0bc85407324b18af209c4c1a49b8b0f2a9410b96a58f7b4012b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009887,
+            "pcmBytes": 5297840
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aa371634b11c3ed6014f7a6d6f5ac3505e8df61b55a9b44a556c470bc34381a4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141275518345188,
+          "checkedAt": "2026-12-18T03:18:47.899Z",
+          "recordingId": "apple_music:1755762803",
+          "artist": "Vengaboys",
+          "song": "We Like To Party! (The Vengabus)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ad/cc/d4adccef-43ec-0f20-3799-c2997a4e96d0/mzaf_8525040225819659368.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12744eba4af62239e12fddec80e7024b84cdc4b69b9f4d8f13e3ac9c91015581"
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Rozalla",
+        "song": "Everybody's Free (To Feel Good)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/4a/5d/354a5dc7-a1f1-1e3a-3d3d-0f707f803d22/mzaf_4920960638298294855.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/b2/ad/29b2ad1b-5ac5-774c-3de2-215a92c47833/074645289724.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "211.96",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/everybodys-free-to-feel-good/1808533366?i=1808533367&uo=4",
+        "recording_id": "apple_music:1808533367",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Rozalla",
+        "song": "Everybody's Free (To Feel Good)",
+        "recordingUrl": "https://music.apple.com/us/album/everybodys-free-to-feel-good/1808533366?i=1808533367&uo=4",
+        "recordingId": "apple_music:1808533367",
+        "provider": "apple_music",
+        "appleTrackId": "1808533367",
+        "releaseTitle": "Everybody's Free",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/4a/5d/354a5dc7-a1f1-1e3a-3d3d-0f707f803d22/mzaf_4920960638298294855.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Everybody's Free (To Feel Good)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1808533366",
+        "appleArtistId": "44165708",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/everybodys-free-to-feel-good/1808533366",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rozalla"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:45.591Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/4a/5d/354a5dc7-a1f1-1e3a-3d3d-0f707f803d22/mzaf_4920960638298294855.plus.aac.p.m4a",
+          "sha256": "3ce5723ffc81fd9e071db8a8a71dea7224deb13b00d24daebbad4b8d25dd73b3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "094c024dd5c505f2b55472b6fd9dbe7f4ce07aa504cdd12919d82bc19e5faa86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1439040716659843,
+          "checkedAt": "2026-12-18T03:18:45.591Z",
+          "recordingId": "apple_music:1808533367",
+          "artist": "Rozalla",
+          "song": "Everybody's Free (To Feel Good)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/4a/5d/354a5dc7-a1f1-1e3a-3d3d-0f707f803d22/mzaf_4920960638298294855.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa85ed3970285de4a95c8e20f6a50eb11db10ab105fc83065dac88833d98ce45"
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Real McCoy",
+        "song": "Run Away",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/61/21/346121ab-1487-170e-e959-5a663441ed99/mzaf_13073262710570357335.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/e3/c1/f2e3c1d7-053e-abb4-4d2f-ba453c23742c/078221877824.jpg/600x600bb.jpg",
+        "release_date": "1995-03-14",
+        "duration_sec": "244.133",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/another-night/271452922?i=271452961&uo=4",
+        "source_url": "https://music.apple.com/us/album/run-away/271452922?i=271452982&uo=4",
+        "recording_id": "apple_music:271452982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Real McCoy",
+        "song": "Run Away",
+        "recordingUrl": "https://music.apple.com/us/album/run-away/271452922?i=271452982&uo=4",
+        "recordingId": "apple_music:271452982",
+        "provider": "apple_music",
+        "appleTrackId": "271452982",
+        "releaseTitle": "Another Night",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/61/21/346121ab-1487-170e-e959-5a663441ed99/mzaf_13073262710570357335.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/another-night/271452922?i=271452961&uo=4",
+        "evidenceLabel": "Another Night",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "271452922",
+        "appleArtistId": "1574695",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/run-away/271452922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Real McCoy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:28.614Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/61/21/346121ab-1487-170e-e959-5a663441ed99/mzaf_13073262710570357335.plus.aac.p.m4a",
+          "sha256": "9cf8a51b2163647f178da506e3aab068365bc08bd4f9ae1ed7b71fcc7cb0fec1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "90d2f152cbb8c581e545a1fdd8f2126c6e4ef3f5917e90f4a993e96f68178e66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14547214632891,
+          "checkedAt": "2026-12-18T03:22:28.614Z",
+          "recordingId": "apple_music:271452982",
+          "artist": "Real McCoy",
+          "song": "Run Away",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/61/21/346121ab-1487-170e-e959-5a663441ed99/mzaf_13073262710570357335.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0265584b4750368616612c4f8b9830dd5d1709fb4367b83e3047a0f5f6ce0319"
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895",
+        "anchorRecordingId": "apple_music:271452961",
+        "anchorArtistName": "Real McCoy",
+        "anchorTrackName": "Another Night"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Scatman John",
+        "song": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) [Basic-Radio]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ab/c4/d4abc442-73f1-bf69-e3b0-348781b5a763/mzaf_10386820774794193.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/98/21/7d/98217d06-8681-cede-5e54-4f23856f1707/cover.jpg/600x600bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "213.427",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/scatman-ski-ba-bop-ba-dop-bop-basic-radio/330235491?i=330235641&uo=4",
+        "recording_id": "apple_music:330235641",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Scatman John",
+        "song": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) [Basic-Radio]",
+        "recordingUrl": "https://music.apple.com/us/album/scatman-ski-ba-bop-ba-dop-bop-basic-radio/330235491?i=330235641&uo=4",
+        "recordingId": "apple_music:330235641",
+        "provider": "apple_music",
+        "appleTrackId": "330235641",
+        "releaseTitle": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ab/c4/d4abc442-73f1-bf69-e3b0-348781b5a763/mzaf_10386820774794193.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Scatman (Ski-Ba-Bop-Ba-Dop-Bop) [Basic-Radio]",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "330235491",
+        "appleArtistId": "41785189",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/scatman-ski-ba-bop-ba-dop-bop-basic-radio/330235491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scatman John"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:47.087Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ab/c4/d4abc442-73f1-bf69-e3b0-348781b5a763/mzaf_10386820774794193.plus.aac.p.m4a",
+          "sha256": "576d698b4ecf2fbd964aa652423f4385f8cbbad50c7216f87e22b1f142927485",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85736e27f474b24f6e49f7dba7f29a9826e0b813c58b2461cf018f7b78a43ada",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1509710880005404,
+          "checkedAt": "2026-12-18T03:18:47.087Z",
+          "recordingId": "apple_music:330235641",
+          "artist": "Scatman John",
+          "song": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) [Basic-Radio]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ab/c4/d4abc442-73f1-bf69-e3b0-348781b5a763/mzaf_10386820774794193.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed2dc21f0b2e2870007d0a516e24feebc7862c2407b97d3a62ad29ae9db02fb4"
+        },
+        "metadataSha256": "099ed70b6d047269e68900197729559a40bd26253a6209624990428e90776b01"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Maxx",
+        "song": "No More (I Can't Stand It)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/0b/1a/1b0b1a5a-29b9-64d5-5d34-497e5bdd59cb/mzaf_10992690498186722532.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/ae/a6/b7aea61b-2f78-7c48-01c1-aca1458fa284/5413647339917.png/600x600bb.jpg",
+        "release_date": "1994-05-06",
+        "duration_sec": "281.933",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/get-a-way/377693402?i=377693415&uo=4",
+        "source_url": "https://music.apple.com/us/album/no-more-i-cant-stand-it/377693402?i=377693409&uo=4",
+        "recording_id": "apple_music:377693409",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Maxx",
+        "song": "No More (I Can't Stand It)",
+        "recordingUrl": "https://music.apple.com/us/album/no-more-i-cant-stand-it/377693402?i=377693409&uo=4",
+        "recordingId": "apple_music:377693409",
+        "provider": "apple_music",
+        "appleTrackId": "377693409",
+        "releaseTitle": "To the Maxximum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/0b/1a/1b0b1a5a-29b9-64d5-5d34-497e5bdd59cb/mzaf_10992690498186722532.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/get-a-way/377693402?i=377693415&uo=4",
+        "evidenceLabel": "To the Maxximum",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "377693402",
+        "appleArtistId": "1458622512",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/no-more-i-cant-stand-it/377693402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maxx"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:35.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/0b/1a/1b0b1a5a-29b9-64d5-5d34-497e5bdd59cb/mzaf_10992690498186722532.plus.aac.p.m4a",
+          "sha256": "d80db999b72a9bc27fb526f0499732dd1520e4d288a260697e5de21be6cd42c7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e7eb356401a6daf7008e6feb366d813c6bb6b36468148626c41369a13f7aa2f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1892649136622477,
+          "checkedAt": "2026-12-18T03:28:35.704Z",
+          "recordingId": "apple_music:377693409",
+          "artist": "Maxx",
+          "song": "No More (I Can't Stand It)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/0b/1a/1b0b1a5a-29b9-64d5-5d34-497e5bdd59cb/mzaf_10992690498186722532.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0dabac53724f732e790dc43882ab6a970b80436f6c2225c4c8783aca100b549a"
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895",
+        "anchorRecordingId": "apple_music:377693415",
+        "anchorArtistName": "Maxx",
+        "anchorTrackName": "Get a Way"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Cascada",
+        "song": "Evacuate the Dancefloor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/c6/53/74c65330-4474-4e8b-de7f-f0ddf3127bf8/mzaf_14019468586545604989.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5e/78/2c/5e782cda-25de-56af-88ea-80ca5f13e474/mzi.undjaftu.jpg/600x600bb.jpg",
+        "release_date": "2009-06-29",
+        "duration_sec": "205.884",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/evacuate-the-dancefloor/413632187?i=413632188&uo=4",
+        "recording_id": "apple_music:413632188",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Cascada",
+        "song": "Evacuate the Dancefloor",
+        "recordingUrl": "https://music.apple.com/us/album/evacuate-the-dancefloor/413632187?i=413632188&uo=4",
+        "recordingId": "apple_music:413632188",
+        "provider": "apple_music",
+        "appleTrackId": "413632188",
+        "releaseTitle": "Evacuate the Dancefloor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/c6/53/74c65330-4474-4e8b-de7f-f0ddf3127bf8/mzaf_14019468586545604989.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Evacuate the Dancefloor",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "413632187",
+        "appleArtistId": "27456059",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/evacuate-the-dancefloor/413632187",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cascada"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:48.910Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/c6/53/74c65330-4474-4e8b-de7f-f0ddf3127bf8/mzaf_14019468586545604989.plus.aac.p.m4a",
+          "sha256": "da3ee5e8b0f603fa79534abb45cfb7dc3d83b50c35e08674b401fcf4532bb1b4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eb49be2604ecd9e03c329ea5baad66d8de755d1ee2629895f9881f7722d6fa1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1304517490028116,
+          "checkedAt": "2026-12-18T03:18:48.910Z",
+          "recordingId": "apple_music:413632188",
+          "artist": "Cascada",
+          "song": "Evacuate the Dancefloor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/c6/53/74c65330-4474-4e8b-de7f-f0ddf3127bf8/mzaf_14019468586545604989.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "53f8386ceb532b15bcb40fbae84d099b1bdc04aad8541724d3d3b1ff3719cbdc"
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895"
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "DJ Company",
+        "song": "Forever Young",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/4a/aa/344aaae8-2848-c3a7-25d8-9391094c3125/mzaf_9476194120993876999.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/94/1e/d5/mzi.enlrzuyc.jpg/600x600bb.jpg",
+        "release_date": "1997-08-05",
+        "duration_sec": "247.265",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/forever-young/443500267",
+        "source_url": "https://music.apple.com/us/album/forever-young/443500267?i=443500496&uo=4",
+        "recording_id": "apple_music:443500496",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "DJ Company",
+        "song": "Forever Young",
+        "recordingUrl": "https://music.apple.com/us/album/forever-young/443500267?i=443500496&uo=4",
+        "recordingId": "apple_music:443500496",
+        "provider": "apple_music",
+        "appleTrackId": "443500496",
+        "releaseTitle": "90's Eurodance - 20 Eurodance Essentials",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/4a/aa/344aaae8-2848-c3a7-25d8-9391094c3125/mzaf_9476194120993876999.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/forever-young/443500267",
+        "evidenceLabel": "Apple Music · 90's Eurodance - 20 Eurodance Essentials",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "443500267",
+        "appleArtistId": "870741",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/forever-young/443500267",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Company"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:48.631Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/4a/aa/344aaae8-2848-c3a7-25d8-9391094c3125/mzaf_9476194120993876999.plus.aac.p.m4a",
+          "sha256": "4db9d3b54a9978e897258e5afdb9046cde5ea9095c5e2f474cd4b4cdd2d05cd0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8eec8321d3d7f0959764bb320ba5a78c8a870ed4d3f66e6762b7cef605aac1da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1881869993328635,
+          "checkedAt": "2026-12-18T03:18:48.631Z",
+          "recordingId": "apple_music:443500496",
+          "artist": "DJ Company",
+          "song": "Forever Young",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/4a/aa/344aaae8-2848-c3a7-25d8-9391094c3125/mzaf_9476194120993876999.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cb9937c92733036a6f210618e108083d8fe59ec7f484568f1a15de09a8c2116"
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895"
       }
     }
   ],

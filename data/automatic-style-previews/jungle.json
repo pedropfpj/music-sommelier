@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jungle",
-  "checkedAt": "2026-12-10T20:14:26.690Z",
+  "checkedAt": "2026-12-18T03:29:12.505Z",
   "records": [
     {
       "row": {
@@ -1816,6 +1816,813 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Ray Keith",
+        "song": "Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/33/fd/ea/33fdea70-8399-e414-4d44-8f7b5a02d896/mzaf_4370471337907107809.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9c/ee/ac/9ceeacdf-c156-d683-e523-4549abcbaa8c/5051142031884_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-04-02",
+        "duration_sec": "473.143",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/deeper-love/1283653384?i=1283655098&uo=4",
+        "source_url": "https://music.apple.com/us/album/future/1283653384?i=1283655082&uo=4",
+        "recording_id": "apple_music:1283655082",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Ray Keith",
+        "song": "Future",
+        "recordingUrl": "https://music.apple.com/us/album/future/1283653384?i=1283655082&uo=4",
+        "recordingId": "apple_music:1283655082",
+        "provider": "apple_music",
+        "appleTrackId": "1283655082",
+        "releaseTitle": "Dub Dread 4 Sampler (Dub Plate Clash Episode One) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/33/fd/ea/33fdea70-8399-e414-4d44-8f7b5a02d896/mzaf_4370471337907107809.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/deeper-love/1283653384?i=1283655098&uo=4",
+        "evidenceLabel": "Dub Dread 4 Sampler (Dub Plate Clash Episode One) - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1283653384",
+        "appleArtistId": "111544458",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/future/1283653384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ray Keith"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:12.505Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/33/fd/ea/33fdea70-8399-e414-4d44-8f7b5a02d896/mzaf_4370471337907107809.plus.aac.p.m4a",
+          "sha256": "d804a490d57687dce75f458772f24a0d84340e181af308381bf9fe1890c2222a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "27512e456e64d3e328f6beabc6e0a0f6946341c7e55b5fc8025c67cdf6b2c391",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1043337683338947,
+          "checkedAt": "2026-12-18T03:29:12.505Z",
+          "recordingId": "apple_music:1283655082",
+          "artist": "Ray Keith",
+          "song": "Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/33/fd/ea/33fdea70-8399-e414-4d44-8f7b5a02d896/mzaf_4370471337907107809.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7f6d6754a1cc794b623702da19250255334b5af76b2cd0cb60bfdb3b6cef75ad"
+        },
+        "metadataSha256": "7f2ef8ad0f3f9445d25d539acfb4ff486892327848e64fbe90f19188456921ee",
+        "anchorRecordingId": "apple_music:1283655098",
+        "anchorArtistName": "Ray Keith",
+        "anchorTrackName": "Deeper Love"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Remarc",
+        "song": "You And Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/51/b9/7e/51b97e9f-569c-9228-861c-c2e98cfa226e/mzaf_2308135343537992890.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/47/20/76/47207652-91a9-4e16-519d-2be9bfcff367/885012015750.jpg/600x600bb.jpg",
+        "release_date": "1996-03-03",
+        "duration_sec": "371.13",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/in-da-hood/1678909502?i=1678909505&uo=4",
+        "source_url": "https://music.apple.com/gb/album/you-and-me/1678909502?i=1678909506&uo=4",
+        "recording_id": "apple_music:1678909506",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Remarc",
+        "song": "You And Me",
+        "recordingUrl": "https://music.apple.com/gb/album/you-and-me/1678909502?i=1678909506&uo=4",
+        "recordingId": "apple_music:1678909506",
+        "provider": "apple_music",
+        "appleTrackId": "1678909506",
+        "releaseTitle": "In da Hood / You and Me - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/51/b9/7e/51b97e9f-569c-9228-861c-c2e98cfa226e/mzaf_2308135343537992890.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/in-da-hood/1678909502?i=1678909505&uo=4",
+        "evidenceLabel": "In da Hood / You and Me - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678909502",
+        "appleArtistId": "73699194",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/you-and-me/1678909502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Remarc"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:11.802Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/51/b9/7e/51b97e9f-569c-9228-861c-c2e98cfa226e/mzaf_2308135343537992890.plus.aac.p.m4a",
+          "sha256": "1e16b0c005ac6a1ab8f6c534e5e4f6a910b865ff45811c7c75a146be2ba9382d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "be327b123c5eb3e8bce0c8323a5d8851e3345df6eb92f4da06215aa8a3f0d417",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1698893923340474,
+          "checkedAt": "2026-12-18T03:29:11.802Z",
+          "recordingId": "apple_music:1678909506",
+          "artist": "Remarc",
+          "song": "You And Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/51/b9/7e/51b97e9f-569c-9228-861c-c2e98cfa226e/mzaf_2308135343537992890.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da4ed7d482ba63f0200dbfc6827690c7599cb403d9ca6f59a0945917ef63eef7"
+        },
+        "metadataSha256": "6614e64b30328ab8a3ee6d866a842bad5684fc7a315f83d3fb679541ba30cf81",
+        "anchorRecordingId": "apple_music:1678909505",
+        "anchorArtistName": "Remarc",
+        "anchorTrackName": "In Da Hood"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "JDizz & DeFeKT",
+        "song": "Raw Style",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1f/e5/6f/1fe56f01-6211-eb98-9d6a-4515a1ff7c83/mzaf_2769388046797428.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b5/fb/aa/b5fbaaa9-f18a-8519-8f25-76d7cf62a68b/5056685975268.png/600x600bb.jpg",
+        "release_date": "2021-10-15",
+        "duration_sec": "219.429",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/raw-style/1696626017",
+        "source_url": "https://music.apple.com/us/album/raw-style/1696626017?i=1696626045&uo=4",
+        "recording_id": "apple_music:1696626045",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "JDizz & DeFeKT",
+        "song": "Raw Style",
+        "recordingUrl": "https://music.apple.com/us/album/raw-style/1696626017?i=1696626045&uo=4",
+        "recordingId": "apple_music:1696626045",
+        "provider": "apple_music",
+        "appleTrackId": "1696626045",
+        "releaseTitle": "This Is Jungle Music 2023",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1f/e5/6f/1fe56f01-6211-eb98-9d6a-4515a1ff7c83/mzaf_2769388046797428.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/raw-style/1696626017",
+        "evidenceLabel": "Apple Music · This Is Jungle Music 2023",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1696626017",
+        "appleArtistId": "1530976373",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/raw-style/1696626017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JDizz & DeFeKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:56.438Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1f/e5/6f/1fe56f01-6211-eb98-9d6a-4515a1ff7c83/mzaf_2769388046797428.plus.aac.p.m4a",
+          "sha256": "6249868a18b30c599756e7b5ee2b9af78e787f52554bedc2d4c78d64f3a8642d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70e9d53c41b9ad4b5cfe5b8bfe70396b656499471526c73151bb3d7545e3c07f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142654721999007,
+          "checkedAt": "2026-12-18T03:17:56.438Z",
+          "recordingId": "apple_music:1696626045",
+          "artist": "JDizz & DeFeKT",
+          "song": "Raw Style",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1f/e5/6f/1fe56f01-6211-eb98-9d6a-4515a1ff7c83/mzaf_2769388046797428.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "324b775ce8cecc0ec7a5079929910959d18c1ed74e761a86ffc7a03ac36438b1"
+        },
+        "metadataSha256": "7ad061ea81911d0f14ed2e99ac02cc66e446952687469d3ea817ab84f576663b"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Lion.UK",
+        "song": "Ancient Breaks",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f2/bb/16/f2bb1644-96ae-3298-cff9-5aac25527edf/mzaf_2387347842323479928.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/99/e8/84/99e88451-2d0d-eb87-6298-f3a98e080924/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-12",
+        "duration_sec": "360.727",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ancient-breaks/1709120820",
+        "source_url": "https://music.apple.com/gb/album/ancient-breaks/1709120820?i=1709123251&uo=4",
+        "recording_id": "apple_music:1709123251",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Lion.UK",
+        "song": "Ancient Breaks",
+        "recordingUrl": "https://music.apple.com/gb/album/ancient-breaks/1709120820?i=1709123251&uo=4",
+        "recordingId": "apple_music:1709123251",
+        "provider": "apple_music",
+        "appleTrackId": "1709123251",
+        "releaseTitle": "This Is Nu Skool Jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f2/bb/16/f2bb1644-96ae-3298-cff9-5aac25527edf/mzaf_2387347842323479928.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ancient-breaks/1709120820",
+        "evidenceLabel": "Apple Music · This Is Nu Skool Jungle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709120820",
+        "appleArtistId": "661928532",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/ancient-breaks/1709120820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lion.UK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:56.539Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f2/bb/16/f2bb1644-96ae-3298-cff9-5aac25527edf/mzaf_2387347842323479928.plus.aac.p.m4a",
+          "sha256": "0533066c4f3981bc86f150a5bbabaeaf2fc3cbc4175ef626f440e002b79489fd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0119df85e90ac63eb455837890c2009617759c043be279d0ea4e00ffe8feba4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1598596863416124,
+          "checkedAt": "2026-12-18T03:17:56.539Z",
+          "recordingId": "apple_music:1709123251",
+          "artist": "Lion.UK",
+          "song": "Ancient Breaks",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f2/bb/16/f2bb1644-96ae-3298-cff9-5aac25527edf/mzaf_2387347842323479928.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c65a161cf573cdb973a65fa0ca0f0f0520db9a1bbcd81a8aaea4107d02240c17"
+        },
+        "metadataSha256": "87539de6978e9a629e586848aaa908864e09e9982cabc9f4f1dc69c9597969d1"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Thing",
+        "song": "Jungle Mania",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/a2/45/faa24538-f629-e0d2-4a27-6e736fc19d66/mzaf_14270119433135403189.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f6/b5/5bf6b596-628b-49ed-4973-dd4ec1e3c74a/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-09-29",
+        "duration_sec": "180.152",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/jungle-mania/1742696968",
+        "source_url": "https://music.apple.com/gb/album/jungle-mania/1742696968?i=1742696977&uo=4",
+        "recording_id": "apple_music:1742696977",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Thing",
+        "song": "Jungle Mania",
+        "recordingUrl": "https://music.apple.com/gb/album/jungle-mania/1742696968?i=1742696977&uo=4",
+        "recordingId": "apple_music:1742696977",
+        "provider": "apple_music",
+        "appleTrackId": "1742696977",
+        "releaseTitle": "Jungle Is Massive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/a2/45/faa24538-f629-e0d2-4a27-6e736fc19d66/mzaf_14270119433135403189.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/jungle-mania/1742696968",
+        "evidenceLabel": "Apple Music · Jungle Is Massive",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1742696968",
+        "appleArtistId": "283352751",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/jungle-mania/1742696968",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thing"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:00.603Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/a2/45/faa24538-f629-e0d2-4a27-6e736fc19d66/mzaf_14270119433135403189.plus.aac.p.m4a",
+          "sha256": "1de509636984ea66f1f21048dad3ef04f9ff2d16aa5a54318b18a7ecf417f16e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "547f364c1a84cd2b77ced17b0134b8e00eaea898fc4f86ebec13c5a5bd89caa9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193545352657716,
+          "checkedAt": "2026-12-18T03:18:00.603Z",
+          "recordingId": "apple_music:1742696977",
+          "artist": "Thing",
+          "song": "Jungle Mania",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/a2/45/faa24538-f629-e0d2-4a27-6e736fc19d66/mzaf_14270119433135403189.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "acbd052eac55f649c3cf92cd68fdb53578fe54be711292284a110c77f373036a"
+        },
+        "metadataSha256": "a4ce1bc75fba6adb88e3591f43d7f1e256fd1dbddfa83fd6dfe28c0b02e8ea0a"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Ed Solo",
+        "song": "Devotion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/40/05/5440057a-f804-4d62-e4b8-71037258ebf9/mzaf_6420262336928029734.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/7b/c9/d97bc948-47df-2d22-e0f7-3e17939d3c65/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-12-16",
+        "duration_sec": "241.457",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/devotion/1760175385",
+        "source_url": "https://music.apple.com/br/album/devotion/1760175385?i=1760175541&uo=4",
+        "recording_id": "apple_music:1760175541",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Ed Solo",
+        "song": "Devotion",
+        "recordingUrl": "https://music.apple.com/br/album/devotion/1760175385?i=1760175541&uo=4",
+        "recordingId": "apple_music:1760175541",
+        "provider": "apple_music",
+        "appleTrackId": "1760175541",
+        "releaseTitle": "JFB Presents: Welcome to the Jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/40/05/5440057a-f804-4d62-e4b8-71037258ebf9/mzaf_6420262336928029734.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/devotion/1760175385",
+        "evidenceLabel": "Apple Music · JFB Presents: Welcome to the Jungle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760175385",
+        "appleArtistId": "72602400",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/br/album/devotion/1760175385",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ed Solo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:59.546Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/40/05/5440057a-f804-4d62-e4b8-71037258ebf9/mzaf_6420262336928029734.plus.aac.p.m4a",
+          "sha256": "c48ba4b7d508cdb664dcfdc8eacb17555d31493bdbb3cecd5b86f6fb960a2fcc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017596,
+            "pcmBytes": 5299200
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "43f298b6d2d2bf132221647e6fd3105b3567e364c025789459dd710ebb8ad6a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128616115329846,
+          "checkedAt": "2026-12-18T03:17:59.546Z",
+          "recordingId": "apple_music:1760175541",
+          "artist": "Ed Solo",
+          "song": "Devotion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/40/05/5440057a-f804-4d62-e4b8-71037258ebf9/mzaf_6420262336928029734.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25879bfbf4efbaee621888681b720984faf7318c0d556cc1b235f11a77abde85"
+        },
+        "metadataSha256": "d74a194ddfcdb7a81367ce8e17da60d9d20c429a9bb17cd93726e45f14be1b03"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Serial Killaz",
+        "song": "In Your Eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/64/22/ee642266-6a0b-0485-4750-ecdea4613080/mzaf_794984416746145154.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/03/0b/a2030be5-a436-73b7-9b49-93af96407645/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-11-25",
+        "duration_sec": "320.455",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/in-your-eyes/1761425605",
+        "source_url": "https://music.apple.com/gb/album/in-your-eyes/1761425605?i=1761425743&uo=4",
+        "recording_id": "apple_music:1761425743",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Serial Killaz",
+        "song": "In Your Eyes",
+        "recordingUrl": "https://music.apple.com/gb/album/in-your-eyes/1761425605?i=1761425743&uo=4",
+        "recordingId": "apple_music:1761425743",
+        "provider": "apple_music",
+        "appleTrackId": "1761425743",
+        "releaseTitle": "Jungle Cakes Presents: We Need Jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/64/22/ee642266-6a0b-0485-4750-ecdea4613080/mzaf_794984416746145154.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/in-your-eyes/1761425605",
+        "evidenceLabel": "Apple Music · Jungle Cakes Presents: We Need Jungle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1761425605",
+        "appleArtistId": "285553577",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/in-your-eyes/1761425605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Serial Killaz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:00.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/64/22/ee642266-6a0b-0485-4750-ecdea4613080/mzaf_794984416746145154.plus.aac.p.m4a",
+          "sha256": "6f60d9289d18b8966c099ee9390b5cb536bc3a380bfcd59c86865b108a065c49",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008617,
+            "pcmBytes": 5297616
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "09603a63ea4cdd307ffcd27715b738e5e5bac23fb8205e27c89051afff035d3f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1662693070011363,
+          "checkedAt": "2026-12-18T03:18:00.454Z",
+          "recordingId": "apple_music:1761425743",
+          "artist": "Serial Killaz",
+          "song": "In Your Eyes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/64/22/ee642266-6a0b-0485-4750-ecdea4613080/mzaf_794984416746145154.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee9f7bf9d9e590306b2386bbd73fbd991b93abd4455fa228bebd1ee7b12a421d"
+        },
+        "metadataSha256": "93042c1226de7d4c7be0ad92e6723b7c2d8b3fd58848cf9758caf707f3b540db"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Submerse",
+        "song": "Everything Will Be OK",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/73/33/327333e9-530b-7a3d-1471-3f03d7db96e9/mzaf_18119561449835612558.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/f1/37/a2f1378f-5724-3744-bb1f-d469b6edafb9/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-05-28",
+        "duration_sec": "301.714",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/everything-will-be-ok/1878167291",
+        "source_url": "https://music.apple.com/gb/album/everything-will-be-ok/1878167291?i=1878168396&uo=4",
+        "recording_id": "apple_music:1878168396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Submerse",
+        "song": "Everything Will Be OK",
+        "recordingUrl": "https://music.apple.com/gb/album/everything-will-be-ok/1878167291?i=1878168396&uo=4",
+        "recordingId": "apple_music:1878168396",
+        "provider": "apple_music",
+        "appleTrackId": "1878168396",
+        "releaseTitle": "Fast Jungle Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/73/33/327333e9-530b-7a3d-1471-3f03d7db96e9/mzaf_18119561449835612558.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/everything-will-be-ok/1878167291",
+        "evidenceLabel": "Apple Music · Fast Jungle Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1878167291",
+        "appleArtistId": "533741441",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/everything-will-be-ok/1878167291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Submerse"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:58.212Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/73/33/327333e9-530b-7a3d-1471-3f03d7db96e9/mzaf_18119561449835612558.plus.aac.p.m4a",
+          "sha256": "65b61bc7b0553763bf4618b0db6849abff739fffadc881f52c8ebd6bbc3d5b8d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bf5f50502a4a81252f51d464be3aab78b9ce88f49b82d553719d6bb4d93f656",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175151210663021,
+          "checkedAt": "2026-12-18T03:17:58.212Z",
+          "recordingId": "apple_music:1878168396",
+          "artist": "Submerse",
+          "song": "Everything Will Be OK",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/73/33/327333e9-530b-7a3d-1471-3f03d7db96e9/mzaf_18119561449835612558.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "69b8c55f48d47d7e5bae2244e0c0a47e89b9f9b43e9907156f8a41d915a0fc51"
+        },
+        "metadataSha256": "f8cae589b189f5338eee6fd834f9923ed9adcbbf9cf2ad222784db368f8dab40"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "FFF",
+        "song": "Timing & Execution",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5e/35/93/5e359390-2839-bbda-c5bc-f0187e19cc93/mzaf_10632733198728641471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/54/67/e9/mzi.kqpcyrnn.jpg/600x600bb.jpg",
+        "release_date": "2012-02-28",
+        "duration_sec": "324.0",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/timing-execution/500229605",
+        "source_url": "https://music.apple.com/us/album/timing-execution/500229605?i=500229971&uo=4",
+        "recording_id": "apple_music:500229971",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "FFF",
+        "song": "Timing & Execution",
+        "recordingUrl": "https://music.apple.com/us/album/timing-execution/500229605?i=500229971&uo=4",
+        "recordingId": "apple_music:500229971",
+        "provider": "apple_music",
+        "appleTrackId": "500229971",
+        "releaseTitle": "Bay B Kane Presents: The United Nations of Jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5e/35/93/5e359390-2839-bbda-c5bc-f0187e19cc93/mzaf_10632733198728641471.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/timing-execution/500229605",
+        "evidenceLabel": "Apple Music · Bay B Kane Presents: The United Nations of Jungle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "500229605",
+        "appleArtistId": "364163557",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/timing-execution/500229605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FFF"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:57.657Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5e/35/93/5e359390-2839-bbda-c5bc-f0187e19cc93/mzaf_10632733198728641471.plus.aac.p.m4a",
+          "sha256": "97bec931660610202b73a9f509cb2d18fd4efd4414caa9ed017939e222e1b421",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0253b25294d506c1c5623330a3f8201b5d937dd81bef9dce558ecbcf48f0cdf9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1514714913340036,
+          "checkedAt": "2026-12-18T03:17:57.657Z",
+          "recordingId": "apple_music:500229971",
+          "artist": "FFF",
+          "song": "Timing & Execution",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5e/35/93/5e359390-2839-bbda-c5bc-f0187e19cc93/mzaf_10632733198728641471.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b651d7a9e07589164859a2a9aa007ebd89ca340330864523dc2e601d88f1db7"
+        },
+        "metadataSha256": "2680fe612eb8a03bc76e88d414f0dc3dc81ef855e7811d286377e71edc278c3f"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "riddim",
-  "checkedAt": "2026-12-10T20:12:41.506Z",
+  "checkedAt": "2026-12-18T03:28:38.976Z",
   "records": [
     {
       "row": {
@@ -1792,6 +1792,374 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "My Name Is",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/dc/00/78dc005b-0781-7994-5785-6e216c589e2c/mzaf_12433929852619522702.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/56/cf/3c56cf66-eaa2-ff7e-f872-7ebfb7a69d86/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-09",
+        "duration_sec": "176.276",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "source_url": "https://music.apple.com/gb/album/my-name-is/1533736787?i=1533736788&uo=4",
+        "recording_id": "apple_music:1533736788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "My Name Is",
+        "recordingUrl": "https://music.apple.com/gb/album/my-name-is/1533736787?i=1533736788&uo=4",
+        "recordingId": "apple_music:1533736788",
+        "provider": "apple_music",
+        "appleTrackId": "1533736788",
+        "releaseTitle": "Kaizen EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/dc/00/78dc005b-0781-7994-5785-6e216c589e2c/mzaf_12433929852619522702.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-parasite/1533736787?i=1533736789&uo=4",
+        "evidenceLabel": "Kaizen EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533736787",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/my-name-is/1533736787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:23.376Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/dc/00/78dc005b-0781-7994-5785-6e216c589e2c/mzaf_12433929852619522702.plus.aac.p.m4a",
+          "sha256": "e70a5b3c10c0f1b49635e468b7025eaa996e9ebc6913880583a8747766aa1961",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68c01bb9c76114109c0c460fce20a2805a798e166f098e6ca92153238fa78eb4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1588266083320096,
+          "checkedAt": "2026-12-18T03:21:23.376Z",
+          "recordingId": "apple_music:1533736788",
+          "artist": "INFEKT",
+          "song": "My Name Is",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/dc/00/78dc005b-0781-7994-5785-6e216c589e2c/mzaf_12433929852619522702.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b084768d1b395fca9a7196a9ed8cf2b2c10ba0eb7535f0fb0ffb6c4275f9a4e4"
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1533736789",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "The Parasite"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Breakout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/87/9d/5b879d20-7df6-0600-57e5-055a2e1734c8/mzaf_12435593675026372158.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/7b/40/cd7b4074-cf6a-ed40-c6e8-3a7304589503/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "188.69",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "source_url": "https://music.apple.com/gb/album/breakout/1606454681?i=1606454683&uo=4",
+        "recording_id": "apple_music:1606454683",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "INFEKT",
+        "song": "Breakout",
+        "recordingUrl": "https://music.apple.com/gb/album/breakout/1606454681?i=1606454683&uo=4",
+        "recordingId": "apple_music:1606454683",
+        "provider": "apple_music",
+        "appleTrackId": "1606454683",
+        "releaseTitle": "Breakout EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/87/9d/5b879d20-7df6-0600-57e5-055a2e1734c8/mzaf_12435593675026372158.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/expression/1606454681?i=1606454682&uo=4",
+        "evidenceLabel": "Breakout EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606454681",
+        "appleArtistId": "329193923",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/breakout/1606454681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "INFEKT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:24.680Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/87/9d/5b879d20-7df6-0600-57e5-055a2e1734c8/mzaf_12435593675026372158.plus.aac.p.m4a",
+          "sha256": "4e8f6c102110e8fa87b02aa3a03399a116234e96816968935646cd833e272bce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c69dd6b707adf3883bd9c77d679987f5c7758ca972893ca14b0249158833dbbd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1817888753252266,
+          "checkedAt": "2026-12-18T03:21:24.680Z",
+          "recordingId": "apple_music:1606454683",
+          "artist": "INFEKT",
+          "song": "Breakout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/87/9d/5b879d20-7df6-0600-57e5-055a2e1734c8/mzaf_12435593675026372158.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b128e767cc6479aea6d16abb7fb9aad3fbeaad0215695b9e5ed1e4994f63d105"
+        },
+        "metadataSha256": "4edbfdd91fac9462a5468788388afd402dd95870700f8c5c967ac2184447739c",
+        "anchorRecordingId": "apple_music:1606454682",
+        "anchorArtistName": "INFEKT",
+        "anchorTrackName": "Expression"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Izzy Vadim",
+        "song": "Broccoli Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/a8/7b/b5a87be4-7979-cc1d-1698-2c912d5f69cd/mzaf_17358515774757010255.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/ce/e3/c4cee3a9-3db4-f69d-245f-13b41405ba2e/199348949475_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-22",
+        "duration_sec": "180.0",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/radioactive/1831855202?i=1831855203&uo=4",
+        "source_url": "https://music.apple.com/us/album/broccoli-head/1831855202?i=1831855204&uo=4",
+        "recording_id": "apple_music:1831855204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Izzy Vadim",
+        "song": "Broccoli Head",
+        "recordingUrl": "https://music.apple.com/us/album/broccoli-head/1831855202?i=1831855204&uo=4",
+        "recordingId": "apple_music:1831855204",
+        "provider": "apple_music",
+        "appleTrackId": "1831855204",
+        "releaseTitle": "Radioactive - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/a8/7b/b5a87be4-7979-cc1d-1698-2c912d5f69cd/mzaf_17358515774757010255.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/radioactive/1831855202?i=1831855203&uo=4",
+        "evidenceLabel": "Radioactive - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1831855202",
+        "appleArtistId": "1124071109",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/broccoli-head/1831855202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Izzy Vadim"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:37.554Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/a8/7b/b5a87be4-7979-cc1d-1698-2c912d5f69cd/mzaf_17358515774757010255.plus.aac.p.m4a",
+          "sha256": "6b2f171427c0a7fea3c28f5c99b0c2c5a1842f99723b5462e783af2873dbc29c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001905,
+            "pcmBytes": 5296432
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7227d7f1be6def35fc2a1b252ce3abc942b2187b882e9e1a9d1990fd40c694b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1627226923385643,
+          "checkedAt": "2026-12-18T03:28:37.554Z",
+          "recordingId": "apple_music:1831855204",
+          "artist": "Izzy Vadim",
+          "song": "Broccoli Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/a8/7b/b5a87be4-7979-cc1d-1698-2c912d5f69cd/mzaf_17358515774757010255.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "951f4c7718f9a51a108cf6487f90662b55f80614f7ef6137e4d4494a035abbdc"
+        },
+        "metadataSha256": "d058f787092fb2284c81d1572b9be59f1c00924e30f024f689d1ff538fc1a674",
+        "anchorRecordingId": "apple_music:1831855203",
+        "anchorArtistName": "Izzy Vadim",
+        "anchorTrackName": "Radioactive"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Izzy Vadim",
+        "song": "Lost Nation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/19/c7/8f19c7d4-590c-bde2-cb69-4dc73cda8b91/mzaf_5961018728837600680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/ce/e3/c4cee3a9-3db4-f69d-245f-13b41405ba2e/199348949475_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-22",
+        "duration_sec": "167.172",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/radioactive/1831855202?i=1831855203&uo=4",
+        "source_url": "https://music.apple.com/us/album/lost-nation/1831855202?i=1831855205&uo=4",
+        "recording_id": "apple_music:1831855205",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Izzy Vadim",
+        "song": "Lost Nation",
+        "recordingUrl": "https://music.apple.com/us/album/lost-nation/1831855202?i=1831855205&uo=4",
+        "recordingId": "apple_music:1831855205",
+        "provider": "apple_music",
+        "appleTrackId": "1831855205",
+        "releaseTitle": "Radioactive - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/19/c7/8f19c7d4-590c-bde2-cb69-4dc73cda8b91/mzaf_5961018728837600680.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/radioactive/1831855202?i=1831855203&uo=4",
+        "evidenceLabel": "Radioactive - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1831855202",
+        "appleArtistId": "1124071109",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lost-nation/1831855202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Izzy Vadim"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:38.976Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/19/c7/8f19c7d4-590c-bde2-cb69-4dc73cda8b91/mzaf_5961018728837600680.plus.aac.p.m4a",
+          "sha256": "a2f3919b6f280e64300c74a33f54bfcec7b4186f0d34afa0a893372a4ab71bb6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006531,
+            "pcmBytes": 5297248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7227d7f1be6def35fc2a1b252ce3abc942b2187b882e9e1a9d1990fd40c694b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1335231076651273,
+          "checkedAt": "2026-12-18T03:28:38.976Z",
+          "recordingId": "apple_music:1831855205",
+          "artist": "Izzy Vadim",
+          "song": "Lost Nation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/19/c7/8f19c7d4-590c-bde2-cb69-4dc73cda8b91/mzaf_5961018728837600680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71f0b714bf33747d0b447ebe49df56ffc48fcd636419ea5e3f24d60dd859eb85"
+        },
+        "metadataSha256": "d058f787092fb2284c81d1572b9be59f1c00924e30f024f689d1ff538fc1a674",
+        "anchorRecordingId": "apple_music:1831855203",
+        "anchorArtistName": "Izzy Vadim",
+        "anchorTrackName": "Radioactive"
       }
     }
   ],

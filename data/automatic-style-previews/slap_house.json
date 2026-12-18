@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "slap_house",
-  "checkedAt": "2026-12-15T01:05:10.711Z",
+  "checkedAt": "2026-12-18T03:24:22.187Z",
   "records": [
     {
       "row": {
@@ -1138,6 +1138,390 @@
           "extraPlayCalls": 0,
           "receiptSha256": "11db4f9a11c3807b6b43126b0ceb776d85f6d6061f19055d0fc713ed144cb0d7",
           "approvedInputRecordSha256": "eafed3a42fd4e70795d99d4b5a8ce05d757a1f2464f50f8a648a618bf1d45381"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Robert Falcon, Thrillion & JUSTN X",
+        "song": "Ridin' Solo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/b1/c2/51b1c2e3-9aeb-6477-fb91-39337dc4f077/mzaf_1932289598058869791.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/17/4d/39174d19-68b7-1b56-2c00-4906e657c3f6/190296547195.jpg/600x600bb.jpg",
+        "release_date": "2021-07-16",
+        "duration_sec": "141.0",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "source_url": "https://music.apple.com/us/album/ridin-solo/1574940094?i=1574940486&uo=4",
+        "recording_id": "apple_music:1574940486",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Robert Falcon, Thrillion & JUSTN X",
+        "song": "Ridin' Solo",
+        "recordingUrl": "https://music.apple.com/us/album/ridin-solo/1574940094?i=1574940486&uo=4",
+        "recordingId": "apple_music:1574940486",
+        "provider": "apple_music",
+        "appleTrackId": "1574940486",
+        "releaseTitle": "Ridin' Solo - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/b1/c2/51b1c2e3-9aeb-6477-fb91-39337dc4f077/mzaf_1932289598058869791.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "evidenceLabel": "Spinnin’ Records · Slap House · Ridin' Solo",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1574940094",
+        "appleArtistId": "1106250746",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ridin-solo/1574940094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Falcon, Thrillion & JUSTN X"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:21.197Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/b1/c2/51b1c2e3-9aeb-6477-fb91-39337dc4f077/mzaf_1932289598058869791.plus.aac.p.m4a",
+          "sha256": "692c548060e2a564ec6923f5fda76474b6dc8a79d246ce183eef04e5c20c5382",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9475fd6a5bd984b8666e6c038949b6e940bf57923f03a4870051d2343e42726b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146970967337239,
+          "checkedAt": "2026-12-18T03:24:21.197Z",
+          "recordingId": "apple_music:1574940486",
+          "artist": "Robert Falcon, Thrillion & JUSTN X",
+          "song": "Ridin' Solo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/b1/c2/51b1c2e3-9aeb-6477-fb91-39337dc4f077/mzaf_1932289598058869791.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57b011d43d530aea391240c12bda6990dc00c40ea127495920430339c4151e7e"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Slap House ",
+          "position": 37,
+          "url": "https://music.apple.com/us/song/ridin-solo/1574940486",
+          "observedAt": "2026-12-18T03:19:04.110Z",
+          "sha256": "5d5882c1751686879112120fd370272aa2b64c245cc90f0817ce9c27fc776eb4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Le Pedre, Sexycools & Paolo Pellegrino",
+        "song": "Million Voices",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/a6/eb/e4a6eb6c-69e5-a17a-8ffc-d0442069b5a1/mzaf_6471273887704533820.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/88/a9/2b/88a92b2c-8dfc-5ec2-74e3-d8b15eab621c/190296607899.jpg/600x600bb.jpg",
+        "release_date": "2021-08-27",
+        "duration_sec": "159.0",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "source_url": "https://music.apple.com/us/album/million-voices/1578529297?i=1578529325&uo=4",
+        "recording_id": "apple_music:1578529325",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Le Pedre, Sexycools & Paolo Pellegrino",
+        "song": "Million Voices",
+        "recordingUrl": "https://music.apple.com/us/album/million-voices/1578529297?i=1578529325&uo=4",
+        "recordingId": "apple_music:1578529325",
+        "provider": "apple_music",
+        "appleTrackId": "1578529325",
+        "releaseTitle": "Million Voices - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/a6/eb/e4a6eb6c-69e5-a17a-8ffc-d0442069b5a1/mzaf_6471273887704533820.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "evidenceLabel": "Spinnin’ Records · Slap House · Million Voices",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1578529297",
+        "appleArtistId": "1217500325",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/million-voices/1578529297",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Pedre, Sexycools & Paolo Pellegrino"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:22.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/a6/eb/e4a6eb6c-69e5-a17a-8ffc-d0442069b5a1/mzaf_6471273887704533820.plus.aac.p.m4a",
+          "sha256": "5dad451c6fc4eb385f89f7b8093db707db51d93ab6c27629a680b0db2365a903",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "32707be534a4de0fc5c40c3b1471e6e59eb3d483de51516bfe5b70b9b79a0e7e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14341304133781,
+          "checkedAt": "2026-12-18T03:24:22.187Z",
+          "recordingId": "apple_music:1578529325",
+          "artist": "Le Pedre, Sexycools & Paolo Pellegrino",
+          "song": "Million Voices",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/a6/eb/e4a6eb6c-69e5-a17a-8ffc-d0442069b5a1/mzaf_6471273887704533820.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "686405ab394ed9c582d04a7c3a93930353d9fe92b11271b39d16764d9766506e"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Slap House ",
+          "position": 42,
+          "url": "https://music.apple.com/us/song/million-voices/1578529325",
+          "observedAt": "2026-12-18T03:19:04.110Z",
+          "sha256": "5d5882c1751686879112120fd370272aa2b64c245cc90f0817ce9c27fc776eb4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Kilian K & Mannymore",
+        "song": "Pleasure and Pain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/a0/b5/8fa0b569-6e62-ca78-55ed-4643c89cc4f1/mzaf_15904128861623753665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/9e/6a/299e6a42-d2fe-b9ca-96ee-14bcff4eb367/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-09-24",
+        "duration_sec": "127.624",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "source_url": "https://music.apple.com/us/album/pleasure-and-pain/1582625798?i=1582625800&uo=4",
+        "recording_id": "apple_music:1582625800",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Kilian K & Mannymore",
+        "song": "Pleasure and Pain",
+        "recordingUrl": "https://music.apple.com/us/album/pleasure-and-pain/1582625798?i=1582625800&uo=4",
+        "recordingId": "apple_music:1582625800",
+        "provider": "apple_music",
+        "appleTrackId": "1582625800",
+        "releaseTitle": "Pleasure and Pain - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/a0/b5/8fa0b569-6e62-ca78-55ed-4643c89cc4f1/mzaf_15904128861623753665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "evidenceLabel": "Spinnin’ Records · Slap House · Pleasure and Pain",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1582625798",
+        "appleArtistId": "1498129003",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pleasure-and-pain/1582625798",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kilian K & Mannymore"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:19.639Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/a0/b5/8fa0b569-6e62-ca78-55ed-4643c89cc4f1/mzaf_15904128861623753665.plus.aac.p.m4a",
+          "sha256": "f5e0589ff41094bb0ac8cac68ac5ab4612e4eb9cde741ff15451f1d6e4011548",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "965914a55fc3c5bf65eab93094c6236a497b577b7f92c2ee0f4970fd5670f9bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1549721763445993,
+          "checkedAt": "2026-12-18T03:24:19.639Z",
+          "recordingId": "apple_music:1582625800",
+          "artist": "Kilian K & Mannymore",
+          "song": "Pleasure and Pain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/a0/b5/8fa0b569-6e62-ca78-55ed-4643c89cc4f1/mzaf_15904128861623753665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6aeac665c0852cb81820b359a811d89b86826d6cc0bbff9f00b064c5233a0d48"
+        },
+        "metadataSha256": "8b643db92ba9befda62d66cc91bac01425b2062a8c21ed286bf3fcb90eda1357",
+        "playlist": {
+          "name": "Slap House ",
+          "position": 8,
+          "url": "https://music.apple.com/us/song/pleasure-and-pain/1582625800",
+          "observedAt": "2026-12-18T03:19:04.110Z",
+          "sha256": "5d5882c1751686879112120fd370272aa2b64c245cc90f0817ce9c27fc776eb4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "lonelysoul. & KÄMI",
+        "song": "Need To Feel Loved",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/78/36/a8783675-7ec2-b6f9-f8ef-70710f17e6f8/mzaf_2714391056560630051.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/da/43/3eda43d9-b730-add9-2917-ab9be6d03934/cover_0196032055733.jpg/600x600bb.jpg",
+        "release_date": "2021-07-07",
+        "duration_sec": "175.332",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "source_url": "https://music.apple.com/us/album/need-to-feel-loved/6791131768?i=6791131769&uo=4",
+        "recording_id": "apple_music:6791131769",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "lonelysoul. & KÄMI",
+        "song": "Need To Feel Loved",
+        "recordingUrl": "https://music.apple.com/us/album/need-to-feel-loved/6791131768?i=6791131769&uo=4",
+        "recordingId": "apple_music:6791131769",
+        "provider": "apple_music",
+        "appleTrackId": "6791131769",
+        "releaseTitle": "Need To Feel Loved - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/78/36/a8783675-7ec2-b6f9-f8ef-70710f17e6f8/mzaf_2714391056560630051.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "evidenceLabel": "Spinnin’ Records · Slap House · Need To Feel Loved",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6791131768",
+        "appleArtistId": "1472426723",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/need-to-feel-loved/6791131768",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "lonelysoul. & KÄMI"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:20.243Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/78/36/a8783675-7ec2-b6f9-f8ef-70710f17e6f8/mzaf_2714391056560630051.plus.aac.p.m4a",
+          "sha256": "177cce88c96511d4b57b456121b34384e8cc540c445d9ba4e20f6171e4a401a0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f425a1ff091a24d5d70e7b8f5b5bf7ca0d340a9b56dbd6295c6edb98455b3055",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1576051819909474,
+          "checkedAt": "2026-12-18T03:24:20.243Z",
+          "recordingId": "apple_music:6791131769",
+          "artist": "lonelysoul. & KÄMI",
+          "song": "Need To Feel Loved",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/78/36/a8783675-7ec2-b6f9-f8ef-70710f17e6f8/mzaf_2714391056560630051.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "16d8d3f2ecdb6747b7a365b8c9a83a133b3cff1399d1e9b1fca8b0f51035f822"
+        },
+        "metadataSha256": "aad46c7adbca21985be5ec2fb1b2c0a16e8b215a0fb5a9cdd5c0bf0f34eaf17f",
+        "playlist": {
+          "name": "Slap House ",
+          "position": 14,
+          "url": "https://music.apple.com/us/song/need-to-feel-loved/6791131769",
+          "observedAt": "2026-12-18T03:19:04.110Z",
+          "sha256": "5d5882c1751686879112120fd370272aa2b64c245cc90f0817ce9c27fc776eb4"
         }
       }
     }

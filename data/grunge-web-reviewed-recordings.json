@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "grunge",
-  "checkedAt": "2026-12-07T17:01:30.088Z",
+  "checkedAt": "2026-12-18T03:13:19.192Z",
   "records": [
     {
       "row": {
@@ -609,6 +609,618 @@
           "audio_browser_verified"
         ],
         "checkedAt": "2026-12-07T17:01:30.088Z"
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Mudhoney",
+        "song": "Overblown (Remastered)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/88/83/4e888395-894f-78dc-3643-cf88bbc3233b/mzaf_1816462040830838921.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/7b/9c/cb7b9cbc-7675-cb68-64cb-4a202b043a9d/098787141467.png/600x600bb.jpg",
+        "release_date": "1991-07-23",
+        "duration_sec": "179",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/overblown-remastered/1566490714?i=1566490946",
+        "recording_id": "apple_music:1566490946",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Mudhoney",
+        "song": "Overblown (Remastered)",
+        "recordingUrl": "https://music.apple.com/us/album/overblown-remastered/1566490714?i=1566490946",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:1566490946",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/88/83/4e888395-894f-78dc-3643-cf88bbc3233b/mzaf_1816462040830838921.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1566490946",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:12.722Z",
+        "appleArtistId": "191949",
+        "appleCollectionId": "1566490714",
+        "metadataSha256": "631c3d03bc8dbef162706bdf229087df1f699f3a9599a1d7bcd87c09b528a28d",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 23,
+          "url": "https://music.apple.com/us/song/overblown-remastered/1566490946",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "59e26bdaa7c32dbc36b8a8358e8a75984ae50103c813e0151af2df5dd9240382",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "d12bf75a1897417e4246cd0e799e19a064c4eb6ed009dff8b391c90def7d54c3",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/7b/9c/cb7b9cbc-7675-cb68-64cb-4a202b043a9d/098787141467.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1659526136684404
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Green River",
+        "song": "Swallow My Pride",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/83/06/24830681-b469-e0ff-821f-c169ec04599e/mzaf_8877246216488207281.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/95/62/db95622c-1c3a-95d1-43a1-1206b5045b43/098787001167.png/600x600bb.jpg",
+        "release_date": "1985-05-01",
+        "duration_sec": "180",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/swallow-my-pride/283554815?i=283554877",
+        "recording_id": "apple_music:283554877",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Green River",
+        "song": "Swallow My Pride",
+        "recordingUrl": "https://music.apple.com/us/album/swallow-my-pride/283554815?i=283554877",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:283554877",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/83/06/24830681-b469-e0ff-821f-c169ec04599e/mzaf_8877246216488207281.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "283554877",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:12.686Z",
+        "appleArtistId": "283554827",
+        "appleCollectionId": "283554815",
+        "metadataSha256": "631c3d03bc8dbef162706bdf229087df1f699f3a9599a1d7bcd87c09b528a28d",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 27,
+          "url": "https://music.apple.com/us/song/swallow-my-pride/283554877",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "1b1bb0600203d14f59ab4d0786f0ffb9495a4f06a3a064a3359e4eca4fa4a360",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9679c527acfee39862e20dd1c13f5a766948562e2fdaaa2f322b5d8862aea746",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/95/62/db95622c-1c3a-95d1-43a1-1206b5045b43/098787001167.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.144895794340565
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Love Battery",
+        "song": "Out of Focus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ce/3e/85/ce3e85b6-f49a-10a2-930c-2c7bab22ce75/mzaf_6264695452942818045.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/5d/26/fb5d26f2-09b5-8d06-9e0f-63fbbcd3b109/098787013160.png/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "323",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/out-of-focus/437888062?i=437888157",
+        "recording_id": "apple_music:437888157",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Love Battery",
+        "song": "Out of Focus",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-focus/437888062?i=437888157",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:437888157",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ce/3e/85/ce3e85b6-f49a-10a2-930c-2c7bab22ce75/mzaf_6264695452942818045.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "437888157",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:12.718Z",
+        "appleArtistId": "3906292",
+        "appleCollectionId": "437888062",
+        "metadataSha256": "631c3d03bc8dbef162706bdf229087df1f699f3a9599a1d7bcd87c09b528a28d",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 31,
+          "url": "https://music.apple.com/us/song/out-of-focus/437888157",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "7486434e3da21d851cc4a0ef92d25c15d9f509310eaf7787786abb26da91f3ab",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "ecbcd1833afba6e2d78541bd8013e5c5f16bcc7e6fc6ffa2f91ffb0b2cdd5050",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/5d/26/fb5d26f2-09b5-8d06-9e0f-63fbbcd3b109/098787013160.png/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1766278243342474
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Skin Yard",
+        "song": "1000 Smiling Knuckles",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/2f/3b/aa2f3b3c-0ee2-8332-b289-29bf1d276058/mzaf_10823868398537262012.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a2/ff/6c/a2ff6cdb-3792-a912-d838-7bd6a2c2a7cf/Cover.jpg/600x600bb.jpg",
+        "release_date": "1991-08-06",
+        "duration_sec": "204",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/1000-smiling-knuckles/520711376?i=520711379",
+        "recording_id": "apple_music:520711379",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Skin Yard",
+        "song": "1000 Smiling Knuckles",
+        "recordingUrl": "https://music.apple.com/us/album/1000-smiling-knuckles/520711376?i=520711379",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:520711379",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/2f/3b/aa2f3b3c-0ee2-8332-b289-29bf1d276058/mzaf_10823868398537262012.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "520711379",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:12.716Z",
+        "appleArtistId": "159314284",
+        "appleCollectionId": "520711376",
+        "metadataSha256": "631c3d03bc8dbef162706bdf229087df1f699f3a9599a1d7bcd87c09b528a28d",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 36,
+          "url": "https://music.apple.com/us/song/1000-smiling-knuckles/520711379",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ea0bc5893e6aa32b29207a0378b633ad4cd9ba2a0cf2f6cef5fea4af11edd16a",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "ef9b56a7d19b147b1f3b74b0f81231e92431e1224c8538d695e6cc1c87ea3b38",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a2/ff/6c/a2ff6cdb-3792-a912-d838-7bd6a2c2a7cf/Cover.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1872652859996826
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Pond",
+        "song": "Young Splendor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/22/84/4c2284b4-9f9b-2b03-822b-8910c2ad0201/mzaf_12978653412087201064.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d20/h10/s05.xqchqmsx.jpg/600x600bb.jpg",
+        "release_date": "1993-02-02",
+        "duration_sec": "286",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/young-splendor/3246797?i=3246766",
+        "recording_id": "apple_music:3246766",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Pond",
+        "song": "Young Splendor",
+        "recordingUrl": "https://music.apple.com/us/album/young-splendor/3246797?i=3246766",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:3246766",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/22/84/4c2284b4-9f9b-2b03-822b-8910c2ad0201/mzaf_12978653412087201064.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "3246766",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:12.652Z",
+        "appleArtistId": "3246768",
+        "appleCollectionId": "3246797",
+        "metadataSha256": "631c3d03bc8dbef162706bdf229087df1f699f3a9599a1d7bcd87c09b528a28d",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 40,
+          "url": "https://music.apple.com/us/song/young-splendor/3246766",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "8810dd638a00e2e54538495229104d4d06c677867519d74db91dd3f8c382ed21",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "66e9d3e4d785310b780873f6b1d554af46bc00d4bce20fb1d50f32648dafd8bc",
+          "width": 352,
+          "height": 350,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d20/h10/s05.xqchqmsx.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1553582259942714
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Malfunkshun",
+        "song": "Until the Ocean",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a8/ac/73/a8ac73d9-8bf5-1aca-426c-490b2541fb5b/mzaf_15959760895266785794.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/f4/10/2d/mzi.yacwaxlo.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "173",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/until-the-ocean/320260749?i=320260853",
+        "recording_id": "apple_music:320260853",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Malfunkshun",
+        "song": "Until the Ocean",
+        "recordingUrl": "https://music.apple.com/us/album/until-the-ocean/320260749?i=320260853",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:320260853",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a8/ac/73/a8ac73d9-8bf5-1aca-426c-490b2541fb5b/mzaf_15959760895266785794.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "320260853",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:12.941Z",
+        "appleArtistId": "320260758",
+        "appleCollectionId": "320260749",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 46,
+          "url": "https://music.apple.com/us/song/until-the-ocean/320260853",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "085882d034665d5dfa37cba5a2fbee6c2c3353dd0970645260b446e9d93eb9b4",
+          "durationSec": 29.92907,
+          "method": "afconvert",
+          "pcmBytes": 5283584
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "69d2dc7152288bdfa0612ae056516c60e9b202363de533e7e9f6c64d20d2181a",
+          "width": 600,
+          "height": 599,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/f4/10/2d/mzi.yacwaxlo.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1782396396670087
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Gruntruck",
+        "song": "Above Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/74/18/3a7418df-4a64-4896-99fe-318a00375009/mzaf_14688112788628302424.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fa/06/ee/mzi.nreesqts.jpg/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "299",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/above-me/299831621?i=299831652",
+        "recording_id": "apple_music:299831652",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Gruntruck",
+        "song": "Above Me",
+        "recordingUrl": "https://music.apple.com/us/album/above-me/299831621?i=299831652",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:299831652",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/74/18/3a7418df-4a64-4896-99fe-318a00375009/mzaf_14688112788628302424.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "299831652",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:13.109Z",
+        "appleArtistId": "299831626",
+        "appleCollectionId": "299831621",
+        "metadataSha256": "8c4bc278afae572b46f2626c7b6db3a59fda026a7552cbac44f620d07c571dcd",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 50,
+          "url": "https://music.apple.com/us/song/above-me/299831652",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "3316c84708d6178c78567cfee19d74d004e24c3da4606e13697f07a794823f19",
+          "durationSec": 30.022494,
+          "method": "afconvert",
+          "pcmBytes": 5300064
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "4dab75108507a0475620c42a15daf3a7579b945fdb05a18e48822ff2443ac101",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fa/06/ee/mzi.nreesqts.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1569434026605343
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Bush",
+        "song": "Machinehead (Remastered)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/6c/3b/f16c3be0-3882-35d9-04c0-4621b7d1c554/mzaf_3569767415266430212.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/10/83/ad1083d4-6a79-8f5e-aad5-665a58df2615/17UMGIM79375.rgb.jpg/600x600bb.jpg",
+        "release_date": "1994-12-06",
+        "duration_sec": "256",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/machinehead-remastered/1440946044?i=1440946056",
+        "recording_id": "apple_music:1440946056",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Bush",
+        "song": "Machinehead (Remastered)",
+        "recordingUrl": "https://music.apple.com/us/album/machinehead-remastered/1440946044?i=1440946056",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:1440946056",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/6c/3b/f16c3be0-3882-35d9-04c0-4621b7d1c554/mzaf_3569767415266430212.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440946056",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:13.167Z",
+        "appleArtistId": "154751",
+        "appleCollectionId": "1440946044",
+        "metadataSha256": "631c3d03bc8dbef162706bdf229087df1f699f3a9599a1d7bcd87c09b528a28d",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 10,
+          "url": "https://music.apple.com/us/song/machinehead-remastered/1440946056",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "5c97ba4db0a21af7be133f378def86e3860b22d2c61c5be1d7a56051ea2ce9dc",
+          "durationSec": 30,
+          "method": "afconvert",
+          "pcmBytes": 5296096
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "7b5e706f72b34b75cad16be207f6e33085aee4017bd5e390be048c170c044675",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/10/83/ad1083d4-6a79-8f5e-aad5-665a58df2615/17UMGIM79375.rgb.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.147608909004841
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "rock_metal",
+        "style": "grunge",
+        "artist": "Candlebox",
+        "song": "You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/52/9a/19529a3f-bc11-d2ea-2d02-a21c2363e119/mzaf_13358349245350052181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1f/21/9d/1f219d66-2298-0bf9-97f2-b26af580793e/mzm.nssvbgfk.jpg/600x600bb.jpg",
+        "release_date": "1993-07-16",
+        "duration_sec": "297",
+        "artist_genre": "grunge",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "source_url": "https://music.apple.com/us/album/you/300983126?i=300983129",
+        "recording_id": "apple_music:300983129",
+        "source_tags": "web_rock_wave_v1;recording_identity_verified;audio_browser_verified;rock_editorial_20261218;bpm_unknown;vocals_unknown",
+        "source": "web_rock_wave_v1_20261201"
+      },
+      "proof": {
+        "style": "grunge",
+        "artist": "Candlebox",
+        "song": "You",
+        "recordingUrl": "https://music.apple.com/us/album/you/300983126?i=300983129",
+        "evidenceUrl": "https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384",
+        "recordingId": "apple_music:300983129",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music in I Miss Grunge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/52/9a/19529a3f-bc11-d2ea-2d02-a21c2363e119/mzaf_13358349245350052181.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "300983129",
+        "requiredTags": [
+          "web_rock_wave_v1",
+          "recording_identity_verified",
+          "audio_browser_verified",
+          "rock_editorial_20261218"
+        ],
+        "checkedAt": "2026-12-18T03:13:19.192Z",
+        "appleArtistId": "1093119",
+        "appleCollectionId": "300983126",
+        "metadataSha256": "631c3d03bc8dbef162706bdf229087df1f699f3a9599a1d7bcd87c09b528a28d",
+        "playlist": {
+          "name": "I Miss Grunge",
+          "position": 14,
+          "url": "https://music.apple.com/us/song/you/300983129",
+          "sha256": "5a24a5e7157e1c7a07b65b266c3ee9c1fb0d82d71f17a85a51056c00afd2e5f9",
+          "observedAt": "2026-12-18T03:09:08.402Z"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "sha256": "ed18b5c396dd705d784a268e985a68d65e970e0c3c4189cadfbc719a3c7e7f50",
+          "durationSec": 30.003537,
+          "method": "afconvert",
+          "pcmBytes": 5296720
+        },
+        "coverCheck": {
+          "httpStatus": 200,
+          "sha256": "9316154ce71c1763a7b4feb9793f4ac3cc27f5d470a94de0d8607a3aefe08116",
+          "width": 600,
+          "height": 600,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1f/21/9d/1f219d66-2298-0bf9-97f2-b26af580793e/mzm.nssvbgfk.jpg/600x600bb.jpg"
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "muted": true,
+          "seconds": 3.1570171480079887
+        }
       }
     }
   ],

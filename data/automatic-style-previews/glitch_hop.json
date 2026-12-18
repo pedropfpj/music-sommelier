@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "glitch_hop",
-  "checkedAt": "2026-12-17T22:06:19.057Z",
+  "checkedAt": "2026-12-18T03:22:14.044Z",
   "records": [
     {
       "row": {
@@ -1732,6 +1732,374 @@
           "extraPlayCalls": 0,
           "receiptSha256": "30b9bc6d28039760bd858834727dcbe951e136f3c8d149eb7310794bb3e1638b"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Quack Fat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/06/33/f00633a8-b8b8-2683-9b3e-097312703ef2/mzaf_12993196565021025377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/69/69/a3/6969a3f8-ca94-c03c-2765-ca2ed1d729f9/190374693059.jpg/600x600bb.jpg",
+        "release_date": "2014-03-21",
+        "duration_sec": "204.413",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "source_url": "https://music.apple.com/gb/album/quack-fat/1112610635?i=1112610857&uo=4",
+        "recording_id": "apple_music:1112610857",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Quack Fat",
+        "recordingUrl": "https://music.apple.com/gb/album/quack-fat/1112610635?i=1112610857&uo=4",
+        "recordingId": "apple_music:1112610857",
+        "provider": "apple_music",
+        "appleTrackId": "1112610857",
+        "releaseTitle": "Meraki",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/06/33/f00633a8-b8b8-2683-9b3e-097312703ef2/mzaf_12993196565021025377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "evidenceLabel": "Meraki",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1112610635",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/quack-fat/1112610635",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:13.959Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/06/33/f00633a8-b8b8-2683-9b3e-097312703ef2/mzaf_12993196565021025377.plus.aac.p.m4a",
+          "sha256": "1feb960d176f96b92b4031ae64ef7d1ed704f73ec9b1777e245afc37db3b9841",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70530fed2a93240a0310524e053ecaefeb28347a5e2c954d2e4d3e0f761886e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2302596073308667,
+          "checkedAt": "2026-12-18T03:22:13.959Z",
+          "recordingId": "apple_music:1112610857",
+          "artist": "Opiuo",
+          "song": "Quack Fat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/06/33/f00633a8-b8b8-2683-9b3e-097312703ef2/mzaf_12993196565021025377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff7de69ad2dda03015679bcc8931e466a05388bc46220abb8cbdfd3dd8e6c77c"
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1112610715",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Snorkle"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Clumpy Cider",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/5a/b7/1f5ab75a-36cc-c842-17b3-3907762699e3/mzaf_14211245277704124330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/69/69/a3/6969a3f8-ca94-c03c-2765-ca2ed1d729f9/190374693059.jpg/600x600bb.jpg",
+        "release_date": "2014-03-21",
+        "duration_sec": "374.28",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "source_url": "https://music.apple.com/gb/album/clumpy-cider/1112610635?i=1112610877&uo=4",
+        "recording_id": "apple_music:1112610877",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Opiuo",
+        "song": "Clumpy Cider",
+        "recordingUrl": "https://music.apple.com/gb/album/clumpy-cider/1112610635?i=1112610877&uo=4",
+        "recordingId": "apple_music:1112610877",
+        "provider": "apple_music",
+        "appleTrackId": "1112610877",
+        "releaseTitle": "Meraki",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/5a/b7/1f5ab75a-36cc-c842-17b3-3907762699e3/mzaf_14211245277704124330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/snorkle/1112610635?i=1112610715&uo=4",
+        "evidenceLabel": "Meraki",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1112610635",
+        "appleArtistId": "350121467",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/clumpy-cider/1112610635",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opiuo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:14.044Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/5a/b7/1f5ab75a-36cc-c842-17b3-3907762699e3/mzaf_14211245277704124330.plus.aac.p.m4a",
+          "sha256": "7ce51b10c1e15dee82b0e6af428ac0b337beadb29fb49542820221a802c01450",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70530fed2a93240a0310524e053ecaefeb28347a5e2c954d2e4d3e0f761886e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1458155803344106,
+          "checkedAt": "2026-12-18T03:22:14.044Z",
+          "recordingId": "apple_music:1112610877",
+          "artist": "Opiuo",
+          "song": "Clumpy Cider",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/5a/b7/1f5ab75a-36cc-c842-17b3-3907762699e3/mzaf_14211245277704124330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0d941d37fd031e823dd00452b82aa3f78e6b8541813f62949b7ec9dcaa894799"
+        },
+        "metadataSha256": "63c9d974526b6d0707132ecde86e7325e12fd4cdf31688ccc2af3d61e51ff70d",
+        "anchorRecordingId": "apple_music:1112610715",
+        "anchorArtistName": "Opiuo",
+        "anchorTrackName": "Snorkle"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Animus Vox",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/31/62/b931621d-125b-fed1-81d8-deacef1dc67e/mzaf_12561347413360380033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/80/f1/1680f131-69da-6d55-6224-6114097d6d72/mzi.mejmfstx.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "404.04",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "source_url": "https://music.apple.com/us/album/animus-vox/367738582?i=367738740&uo=4",
+        "recording_id": "apple_music:367738740",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "Animus Vox",
+        "recordingUrl": "https://music.apple.com/us/album/animus-vox/367738582?i=367738740&uo=4",
+        "recordingId": "apple_music:367738740",
+        "provider": "apple_music",
+        "appleTrackId": "367738740",
+        "releaseTitle": "Drink the Sea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/31/62/b931621d-125b-fed1-81d8-deacef1dc67e/mzaf_12561347413360380033.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "evidenceLabel": "Drink the Sea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "367738582",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/animus-vox/367738582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:21.994Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/31/62/b931621d-125b-fed1-81d8-deacef1dc67e/mzaf_12561347413360380033.plus.aac.p.m4a",
+          "sha256": "75bd286eca5536921f7715e5e3d5d1fe235e5625f96b6501dc13ecdc51aa2625",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e18ee2f229f76d634b54c5e7429ba5c6f504e90f3380860da248d6cf8a9b09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1545367106777635,
+          "checkedAt": "2026-12-18T03:20:21.994Z",
+          "recordingId": "apple_music:367738740",
+          "artist": "The Glitch Mob",
+          "song": "Animus Vox",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/31/62/b931621d-125b-fed1-81d8-deacef1dc67e/mzaf_12561347413360380033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ebf34defdbe3ed2c020a80c46ca54873c50800c934f8061997660e084a75ac82"
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3",
+        "anchorRecordingId": "apple_music:367738907",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Fortune Days"
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "How To Be Eaten By a Woman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/db/62/22db621d-e6a4-6064-74cc-3f01a755baa6/mzaf_12991435004345408894.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/80/f1/1680f131-69da-6d55-6224-6114097d6d72/mzi.mejmfstx.jpg/600x600bb.jpg",
+        "release_date": "2010-05-25",
+        "duration_sec": "359.918",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "source_url": "https://music.apple.com/us/album/how-to-be-eaten-by-a-woman/367738582?i=367738786&uo=4",
+        "recording_id": "apple_music:367738786",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "The Glitch Mob",
+        "song": "How To Be Eaten By a Woman",
+        "recordingUrl": "https://music.apple.com/us/album/how-to-be-eaten-by-a-woman/367738582?i=367738786&uo=4",
+        "recordingId": "apple_music:367738786",
+        "provider": "apple_music",
+        "appleTrackId": "367738786",
+        "releaseTitle": "Drink the Sea",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/db/62/22db621d-e6a4-6064-74cc-3f01a755baa6/mzaf_12991435004345408894.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-days/367738582?i=367738907&uo=4",
+        "evidenceLabel": "Drink the Sea",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "367738582",
+        "appleArtistId": "314913876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/how-to-be-eaten-by-a-woman/367738582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Glitch Mob"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:24.844Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/db/62/22db621d-e6a4-6064-74cc-3f01a755baa6/mzaf_12991435004345408894.plus.aac.p.m4a",
+          "sha256": "af5d08cac6709df0f9221726457d6ab16e45a48fb4fa0fc7967409f7d36ad723",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "14e18ee2f229f76d634b54c5e7429ba5c6f504e90f3380860da248d6cf8a9b09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1674551906578112,
+          "checkedAt": "2026-12-18T03:20:24.844Z",
+          "recordingId": "apple_music:367738786",
+          "artist": "The Glitch Mob",
+          "song": "How To Be Eaten By a Woman",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/db/62/22db621d-e6a4-6064-74cc-3f01a755baa6/mzaf_12991435004345408894.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b6b6febb31ada180f2cf047d60d8450f5907f7e88bdcb43d9d00ecc7b2add86c"
+        },
+        "metadataSha256": "644b93bfc174db0902580eae8dd15eb85195e1e53e1e304d7568fd3d4c8f93b3",
+        "anchorRecordingId": "apple_music:367738907",
+        "anchorArtistName": "The Glitch Mob",
+        "anchorTrackName": "Fortune Days"
       }
     }
   ],

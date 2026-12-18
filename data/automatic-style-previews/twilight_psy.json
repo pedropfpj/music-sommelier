@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "twilight_psy",
-  "checkedAt": "2026-12-14T20:25:49.711Z",
+  "checkedAt": "2026-12-18T03:31:26.492Z",
   "records": [
     {
       "row": {
@@ -1723,6 +1723,374 @@
           "receiptSha256": "ee0a3f5ce663f8590992f038122591c7a99e30117f029d1e6422de53ea7e478b",
           "approvedInputRecordSha256": "7c84a6f537d909b361b3067e7a62776f3ee2e281acde33565c9ca2307f894891"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Southwild",
+        "song": "Fizzgig Spacecat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/9e/bc/699ebc14-77a0-c978-e909-3298e7cf5fb6/mzaf_8760052312516903934.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/09/e9/fb/09e9fbdb-0ff5-08c7-8c5a-f9fc2c800131/5060376221985_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-14",
+        "duration_sec": "454.865",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/state-of-mind/1070417715?i=1070417723&uo=4",
+        "source_url": "https://music.apple.com/us/album/fizzgig-spacecat/1070417715?i=1070417716&uo=4",
+        "recording_id": "apple_music:1070417716",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Southwild",
+        "song": "Fizzgig Spacecat",
+        "recordingUrl": "https://music.apple.com/us/album/fizzgig-spacecat/1070417715?i=1070417716&uo=4",
+        "recordingId": "apple_music:1070417716",
+        "provider": "apple_music",
+        "appleTrackId": "1070417716",
+        "releaseTitle": "Space Cat",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/9e/bc/699ebc14-77a0-c978-e909-3298e7cf5fb6/mzaf_8760052312516903934.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/state-of-mind/1070417715?i=1070417723&uo=4",
+        "evidenceLabel": "Space Cat",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1070417715",
+        "appleArtistId": "391885095",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/fizzgig-spacecat/1070417715",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Southwild"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:26.492Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/9e/bc/699ebc14-77a0-c978-e909-3298e7cf5fb6/mzaf_8760052312516903934.plus.aac.p.m4a",
+          "sha256": "97ba1555235cc8dec8ec12d433111f9ef907b6e99601b340251436996cabed48",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "31231d46f8832f829c581251d73d74d4ae0b7acb7cac4be99741b579ad6279a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1407736966737105,
+          "checkedAt": "2026-12-18T03:31:26.492Z",
+          "recordingId": "apple_music:1070417716",
+          "artist": "Southwild",
+          "song": "Fizzgig Spacecat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/9e/bc/699ebc14-77a0-c978-e909-3298e7cf5fb6/mzaf_8760052312516903934.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77ab1a2dc8f6e41f5c6ba3470b16c7487e193f91699feceadc78bb076a06c929"
+        },
+        "metadataSha256": "e59faf554cac3d7340fbb8f9cc73419cc44b2ce63e378c34d0cbc189dd0552a0",
+        "anchorRecordingId": "apple_music:1070417723",
+        "anchorArtistName": "Southwild",
+        "anchorTrackName": "State of Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Southwild",
+        "song": "Groove Within the Beat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/17/4d/7a174d04-c2b7-532e-b23d-d773618e01a3/mzaf_13204221159196911848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/09/e9/fb/09e9fbdb-0ff5-08c7-8c5a-f9fc2c800131/5060376221985_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-14",
+        "duration_sec": "463.784",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/state-of-mind/1070417715?i=1070417723&uo=4",
+        "source_url": "https://music.apple.com/us/album/groove-within-the-beat/1070417715?i=1070417717&uo=4",
+        "recording_id": "apple_music:1070417717",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Southwild",
+        "song": "Groove Within the Beat",
+        "recordingUrl": "https://music.apple.com/us/album/groove-within-the-beat/1070417715?i=1070417717&uo=4",
+        "recordingId": "apple_music:1070417717",
+        "provider": "apple_music",
+        "appleTrackId": "1070417717",
+        "releaseTitle": "Space Cat",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/17/4d/7a174d04-c2b7-532e-b23d-d773618e01a3/mzaf_13204221159196911848.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/state-of-mind/1070417715?i=1070417723&uo=4",
+        "evidenceLabel": "Space Cat",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1070417715",
+        "appleArtistId": "391885095",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/groove-within-the-beat/1070417715",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Southwild"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:24.752Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/17/4d/7a174d04-c2b7-532e-b23d-d773618e01a3/mzaf_13204221159196911848.plus.aac.p.m4a",
+          "sha256": "964d2db097bccfed960ecc8b5ef125efabf3f28189d6c27373c40142b9139e4b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "31231d46f8832f829c581251d73d74d4ae0b7acb7cac4be99741b579ad6279a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106861544328334,
+          "checkedAt": "2026-12-18T03:31:24.752Z",
+          "recordingId": "apple_music:1070417717",
+          "artist": "Southwild",
+          "song": "Groove Within the Beat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/17/4d/7a174d04-c2b7-532e-b23d-d773618e01a3/mzaf_13204221159196911848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58ce2422584f27da603e97dbedd09e19f41f092a3966cf4a6104986c5de0cbb0"
+        },
+        "metadataSha256": "e59faf554cac3d7340fbb8f9cc73419cc44b2ce63e378c34d0cbc189dd0552a0",
+        "anchorRecordingId": "apple_music:1070417723",
+        "anchorArtistName": "Southwild",
+        "anchorTrackName": "State of Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Sequoya",
+        "song": "Terra Magica",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/fe/68/5afe68d5-8fad-4e8e-8dfc-6c97bc2e544f/mzaf_4956431051228250756.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/1b/c4/e31bc4e8-505e-a8b4-e617-852289ff0e40/198704383694_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-10",
+        "duration_sec": "543.579",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/petrichor/1798677085?i=1798677098&uo=4",
+        "source_url": "https://music.apple.com/gb/album/terra-magica/1798677085?i=1798677087&uo=4",
+        "recording_id": "apple_music:1798677087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Sequoya",
+        "song": "Terra Magica",
+        "recordingUrl": "https://music.apple.com/gb/album/terra-magica/1798677085?i=1798677087&uo=4",
+        "recordingId": "apple_music:1798677087",
+        "provider": "apple_music",
+        "appleTrackId": "1798677087",
+        "releaseTitle": "Penumbra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/fe/68/5afe68d5-8fad-4e8e-8dfc-6c97bc2e544f/mzaf_4956431051228250756.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/petrichor/1798677085?i=1798677098&uo=4",
+        "evidenceLabel": "Penumbra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798677085",
+        "appleArtistId": "251066027",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/terra-magica/1798677085",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sequoya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:14.871Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/fe/68/5afe68d5-8fad-4e8e-8dfc-6c97bc2e544f/mzaf_4956431051228250756.plus.aac.p.m4a",
+          "sha256": "dbfc46d2367d012f74685958c7eeaab63c8cf32edbbba138f83eb0ae77c15752",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6f762a2030e101ac173e97a54cb83826c6527bbc3699defdd99ffd1c67e4582",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.127717276663842,
+          "checkedAt": "2026-12-18T03:30:14.871Z",
+          "recordingId": "apple_music:1798677087",
+          "artist": "Sequoya",
+          "song": "Terra Magica",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/fe/68/5afe68d5-8fad-4e8e-8dfc-6c97bc2e544f/mzaf_4956431051228250756.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1932ead630f717a4fef77419b46b3880357f99be02bb704b5bc424897faf20fb"
+        },
+        "metadataSha256": "482f472ce672dd8c4220df5d8aa09a53f663d2b4cc7991eb10aef26ac3797c52",
+        "anchorRecordingId": "apple_music:1798677098",
+        "anchorArtistName": "Sequoya",
+        "anchorTrackName": "Petrichor"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Sequoya",
+        "song": "Penumbra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/22/a3/6e22a3cd-c11c-fc88-2d37-d4bfad942b87/mzaf_7713375991829511695.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/1b/c4/e31bc4e8-505e-a8b4-e617-852289ff0e40/198704383694_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-10",
+        "duration_sec": "465.943",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/petrichor/1798677085?i=1798677098&uo=4",
+        "source_url": "https://music.apple.com/gb/album/penumbra/1798677085?i=1798677092&uo=4",
+        "recording_id": "apple_music:1798677092",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Sequoya",
+        "song": "Penumbra",
+        "recordingUrl": "https://music.apple.com/gb/album/penumbra/1798677085?i=1798677092&uo=4",
+        "recordingId": "apple_music:1798677092",
+        "provider": "apple_music",
+        "appleTrackId": "1798677092",
+        "releaseTitle": "Penumbra",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/22/a3/6e22a3cd-c11c-fc88-2d37-d4bfad942b87/mzaf_7713375991829511695.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/petrichor/1798677085?i=1798677098&uo=4",
+        "evidenceLabel": "Penumbra",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798677085",
+        "appleArtistId": "251066027",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/penumbra/1798677085",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sequoya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:15.122Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/22/a3/6e22a3cd-c11c-fc88-2d37-d4bfad942b87/mzaf_7713375991829511695.plus.aac.p.m4a",
+          "sha256": "044f752f114575790afe93df13537720f3a8438a78f9451b5c3ecb6793bf14dd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6f762a2030e101ac173e97a54cb83826c6527bbc3699defdd99ffd1c67e4582",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.296522243996746,
+          "checkedAt": "2026-12-18T03:30:15.122Z",
+          "recordingId": "apple_music:1798677092",
+          "artist": "Sequoya",
+          "song": "Penumbra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/22/a3/6e22a3cd-c11c-fc88-2d37-d4bfad942b87/mzaf_7713375991829511695.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c374d249aef3bac303002c8449ea5dcf091bc7fd2e00b1506ed64aee3327f572"
+        },
+        "metadataSha256": "482f472ce672dd8c4220df5d8aa09a53f663d2b4cc7991eb10aef26ac3797c52",
+        "anchorRecordingId": "apple_music:1798677098",
+        "anchorArtistName": "Sequoya",
+        "anchorTrackName": "Petrichor"
       }
     }
   ],

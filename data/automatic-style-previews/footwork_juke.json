@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "footwork_juke",
-  "checkedAt": "2026-12-17T20:07:51.531Z",
+  "checkedAt": "2026-12-18T03:28:34.643Z",
   "records": [
     {
       "row": {
@@ -1891,6 +1891,558 @@
           "extraPlayCalls": 0,
           "receiptSha256": "43f07639f7d8796828ab1498846ac681a0210947f420d0801e37731191807d56"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Last Winter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/bc/d1/3abcd120-78c0-b7ee-c66c-acbe24803a7f/mzaf_2035422249611202838.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/3e/80/633e800f-a60b-82cb-b41c-9c654e6e976d/0720841303985_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-10-20",
+        "duration_sec": "271.535",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feelin-feat-dj-spinn-taso/1783197295?i=1783197300&uo=4",
+        "source_url": "https://music.apple.com/gb/album/last-winter/1783197295?i=1783197592&uo=4",
+        "recording_id": "apple_music:1783197592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Last Winter",
+        "recordingUrl": "https://music.apple.com/gb/album/last-winter/1783197295?i=1783197592&uo=4",
+        "recordingId": "apple_music:1783197592",
+        "provider": "apple_music",
+        "appleTrackId": "1783197592",
+        "releaseTitle": "Double Cup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/bc/d1/3abcd120-78c0-b7ee-c66c-acbe24803a7f/mzaf_2035422249611202838.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feelin-feat-dj-spinn-taso/1783197295?i=1783197300&uo=4",
+        "evidenceLabel": "Double Cup",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783197295",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/last-winter/1783197295",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:50.492Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/bc/d1/3abcd120-78c0-b7ee-c66c-acbe24803a7f/mzaf_2035422249611202838.plus.aac.p.m4a",
+          "sha256": "b0dd16959debe9c6eeb7742a84037b7f7739b465edfd7783991a60efebf9f978",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b9ce5224e9bfd7f429e0a0a0e6179d69263cdcdaa05a909fa81262fc557549f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1382337583304443,
+          "checkedAt": "2026-12-18T03:19:50.492Z",
+          "recordingId": "apple_music:1783197592",
+          "artist": "DJ Rashad",
+          "song": "Last Winter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/bc/d1/3abcd120-78c0-b7ee-c66c-acbe24803a7f/mzaf_2035422249611202838.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b9b44ef1847ad322a91651c717754a9a3ec380dfa4ff5b7cfd0a90301e1b5d0"
+        },
+        "metadataSha256": "b06ad3877a52ce5585117caa9f2e03ffa12a44dda81721d99871edffd9de9e41",
+        "anchorRecordingId": "apple_music:1783197300",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Feelin (feat. DJ Spinn & Taso)"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "2hi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/f7/d9/adf7d965-5a0b-1d82-2ecf-a0c986efb7a7/mzaf_566928630046826849.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/c7/56/fdc75645-5cbb-ce1f-b51e-6647c5c3bf96/8721465993868.png/600x600bb.jpg",
+        "release_date": "2026-04-10",
+        "duration_sec": "168.114",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/work-da-flo/1893053251?i=1893053254&uo=4",
+        "source_url": "https://music.apple.com/us/album/2hi/1893053251?i=1893053252&uo=4",
+        "recording_id": "apple_music:1893053252",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "2hi",
+        "recordingUrl": "https://music.apple.com/us/album/2hi/1893053251?i=1893053252&uo=4",
+        "recordingId": "apple_music:1893053252",
+        "provider": "apple_music",
+        "appleTrackId": "1893053252",
+        "releaseTitle": "Charged up 3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/f7/d9/adf7d965-5a0b-1d82-2ecf-a0c986efb7a7/mzaf_566928630046826849.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/work-da-flo/1893053251?i=1893053254&uo=4",
+        "evidenceLabel": "Charged up 3 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1893053251",
+        "appleArtistId": "859005544",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/2hi/1893053251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heavee"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:12.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/f7/d9/adf7d965-5a0b-1d82-2ecf-a0c986efb7a7/mzaf_566928630046826849.plus.aac.p.m4a",
+          "sha256": "311aa33cf17a9478bde811a832b6a50e5b04027c0583f15bb734fcd02ba30d82",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "856722595957beeb76806652bb23a809e544dd7aee737c45201ac897ee859d11",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1931626396593726,
+          "checkedAt": "2026-12-18T03:28:12.583Z",
+          "recordingId": "apple_music:1893053252",
+          "artist": "Heavee",
+          "song": "2hi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/f7/d9/adf7d965-5a0b-1d82-2ecf-a0c986efb7a7/mzaf_566928630046826849.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df5cf00d90bcc3fe9a9c510ffdea07f0f2285ccb498383d71584ee863cf97699"
+        },
+        "metadataSha256": "c7a621135a8909dd3bd212df2584f8c4e33d1ebc7551e4450e2064970943deb9",
+        "anchorRecordingId": "apple_music:1893053254",
+        "anchorArtistName": "Heavee",
+        "anchorTrackName": "Work Da Flo"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Juke the Box",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/6f/ab/bc6fab04-51b3-1c84-8300-44a47d73fbbb/mzaf_12614658050621708646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/07/7a/mzi.olxsctiz.jpg/600x600bb.jpg",
+        "release_date": "2007-02-08",
+        "duration_sec": "216.347",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "source_url": "https://music.apple.com/br/album/juke-the-box/212886806?i=212886994&uo=4",
+        "recording_id": "apple_music:212886994",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Rashad",
+        "song": "Juke the Box",
+        "recordingUrl": "https://music.apple.com/br/album/juke-the-box/212886806?i=212886994&uo=4",
+        "recordingId": "apple_music:212886994",
+        "provider": "apple_music",
+        "appleTrackId": "212886994",
+        "releaseTitle": "Juke Trax Online, Vol. 13",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/6f/ab/bc6fab04-51b3-1c84-8300-44a47d73fbbb/mzaf_12614658050621708646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/work-07/212886806?i=212887061&uo=4",
+        "evidenceLabel": "Juke Trax Online, Vol. 13",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212886806",
+        "appleArtistId": "77801705",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/juke-the-box/212886806",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rashad"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:20.321Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/6f/ab/bc6fab04-51b3-1c84-8300-44a47d73fbbb/mzaf_12614658050621708646.plus.aac.p.m4a",
+          "sha256": "fe72cab292718b86782ed45331a49e9cb6d4c69609d5425de69650a22670b9a3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "570f728535c8b603627b6fc85d6edf1b13de6735b4011c90946296294c783c02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1014711356622757,
+          "checkedAt": "2026-12-18T03:20:20.321Z",
+          "recordingId": "apple_music:212886994",
+          "artist": "DJ Rashad",
+          "song": "Juke the Box",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/6f/ab/bc6fab04-51b3-1c84-8300-44a47d73fbbb/mzaf_12614658050621708646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d79d75087c864290af3546bc3229b14cebc8646dd04f2344b249a7662d7bbe2"
+        },
+        "metadataSha256": "68cb7ba50eca8960a6a5a192e3ac62bf4be151752a4a407d46ec4ebb6defda73",
+        "anchorRecordingId": "apple_music:212887061",
+        "anchorArtistName": "DJ Rashad",
+        "anchorTrackName": "Work 07"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "What U Need",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/a0/12/a3a012da-8214-c2c0-fb3b-d3316d46ee00/mzaf_5774716765341292973.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/11/91/911191ff-6d92-3cee-838a-28a0a321253e/126527.jpg/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "264.0",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/work-it-out/1895320974?i=6763448585&uo=4",
+        "source_url": "https://music.apple.com/us/album/what-u-need/1895320974?i=6763448584&uo=4",
+        "recording_id": "apple_music:6763448584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "What U Need",
+        "recordingUrl": "https://music.apple.com/us/album/what-u-need/1895320974?i=6763448584&uo=4",
+        "recordingId": "apple_music:6763448584",
+        "provider": "apple_music",
+        "appleTrackId": "6763448584",
+        "releaseTitle": "Mainframe EP - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/a0/12/a3a012da-8214-c2c0-fb3b-d3316d46ee00/mzaf_5774716765341292973.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/work-it-out/1895320974?i=6763448585&uo=4",
+        "evidenceLabel": "Mainframe EP - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895320974",
+        "appleArtistId": "859005544",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/what-u-need/1895320974",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heavee"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:19.186Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/a0/12/a3a012da-8214-c2c0-fb3b-d3316d46ee00/mzaf_5774716765341292973.plus.aac.p.m4a",
+          "sha256": "e69c36fb42ea827db7a503758047f62ad58aedf5108b2b068b8a38f577078d9d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "92e43745bf63dfc3aac97b78da68468aa579e8d14201cd8f84fbea4659fbe7f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1435893290031793,
+          "checkedAt": "2026-12-18T03:21:19.186Z",
+          "recordingId": "apple_music:6763448584",
+          "artist": "Heavee",
+          "song": "What U Need",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/a0/12/a3a012da-8214-c2c0-fb3b-d3316d46ee00/mzaf_5774716765341292973.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd7377719926e759e6077927a694bb437dea7407d3213961ec301fb53027cd73"
+        },
+        "metadataSha256": "c7a621135a8909dd3bd212df2584f8c4e33d1ebc7551e4450e2064970943deb9",
+        "anchorRecordingId": "apple_music:6763448585",
+        "anchorArtistName": "Heavee",
+        "anchorTrackName": "Work It Out"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Roc",
+        "song": "One Blood",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/24/ed/bb24ed86-001c-4138-0233-5b299c06ca89/mzaf_9687036733199503892.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/ce/aa/3fceaab9-7003-fef8-466d-7ab98f7266c8/17916.jpg/600x600bb.jpg",
+        "release_date": "2010-10-18",
+        "duration_sec": "168.84",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/f-k-dat/687501131?i=687501333&uo=4",
+        "source_url": "https://music.apple.com/us/album/one-blood/687501131?i=687501370&uo=4",
+        "recording_id": "apple_music:687501370",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Roc",
+        "song": "One Blood",
+        "recordingUrl": "https://music.apple.com/us/album/one-blood/687501131?i=687501370&uo=4",
+        "recordingId": "apple_music:687501370",
+        "provider": "apple_music",
+        "appleTrackId": "687501370",
+        "releaseTitle": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/24/ed/bb24ed86-001c-4138-0233-5b299c06ca89/mzaf_9687036733199503892.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/f-k-dat/687501131?i=687501333&uo=4",
+        "evidenceLabel": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "687501131",
+        "appleArtistId": "687501334",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/one-blood/687501131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Roc"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:34.643Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/24/ed/bb24ed86-001c-4138-0233-5b299c06ca89/mzaf_9687036733199503892.plus.aac.p.m4a",
+          "sha256": "6258e0161ae795609f35d7a9181a52eb7f7e6aff7f9c004208295d074662b171",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa280278657fa1b06e13d6de64aef2add9c81d06dcbebda0607cfb0a8dd576e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152202577338433,
+          "checkedAt": "2026-12-18T03:28:34.643Z",
+          "recordingId": "apple_music:687501370",
+          "artist": "DJ Roc",
+          "song": "One Blood",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/24/ed/bb24ed86-001c-4138-0233-5b299c06ca89/mzaf_9687036733199503892.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29423885d804fff9556b574ba8970ce497d5cca40814957e4a0b46886aa49333"
+        },
+        "metadataSha256": "8cfb0e3a397c81d2fb3c431187325071edb053471a46ea55e9e8b99a7a600f96",
+        "anchorRecordingId": "apple_music:687501333",
+        "anchorArtistName": "DJ Roc",
+        "anchorTrackName": "F**k Dat"
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "RP Boo",
+        "song": "Eraser",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/58/c8/0358c824-1447-b81a-2e9c-df81d0d58608/mzaf_16406868148499349774.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/ce/aa/3fceaab9-7003-fef8-466d-7ab98f7266c8/17916.jpg/600x600bb.jpg",
+        "release_date": "2010-12-06",
+        "duration_sec": "197.973",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/total-darkness/687501131?i=687501337&uo=4",
+        "source_url": "https://music.apple.com/us/album/eraser/687501131?i=687501372&uo=4",
+        "recording_id": "apple_music:687501372",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "RP Boo",
+        "song": "Eraser",
+        "recordingUrl": "https://music.apple.com/us/album/eraser/687501131?i=687501372&uo=4",
+        "recordingId": "apple_music:687501372",
+        "provider": "apple_music",
+        "appleTrackId": "687501372",
+        "releaseTitle": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/58/c8/0358c824-1447-b81a-2e9c-df81d0d58608/mzaf_16406868148499349774.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/total-darkness/687501131?i=687501337&uo=4",
+        "evidenceLabel": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "687501131",
+        "appleArtistId": "404956999",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/eraser/687501131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RP Boo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:33.868Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/58/c8/0358c824-1447-b81a-2e9c-df81d0d58608/mzaf_16406868148499349774.plus.aac.p.m4a",
+          "sha256": "a0563abac44a3a4a2931f255d641add5c0e6b1dc73bac51b4a34a61faf45f924",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa280278657fa1b06e13d6de64aef2add9c81d06dcbebda0607cfb0a8dd576e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1457500753241923,
+          "checkedAt": "2026-12-18T03:28:33.868Z",
+          "recordingId": "apple_music:687501372",
+          "artist": "RP Boo",
+          "song": "Eraser",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/58/c8/0358c824-1447-b81a-2e9c-df81d0d58608/mzaf_16406868148499349774.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7afcd4a268f24cab8a9f67231ef2b880f59b60e5aa725d64b58a4b3ce206e2e3"
+        },
+        "metadataSha256": "8cfb0e3a397c81d2fb3c431187325071edb053471a46ea55e9e8b99a7a600f96",
+        "anchorRecordingId": "apple_music:687501337",
+        "anchorArtistName": "RP Boo",
+        "anchorTrackName": "Total Darkness"
       }
     }
   ],

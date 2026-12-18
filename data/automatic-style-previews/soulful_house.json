@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "soulful_house",
-  "checkedAt": "2026-12-17T20:07:34.747Z",
+  "checkedAt": "2026-12-18T03:26:16.736Z",
   "records": [
     {
       "row": {
@@ -1221,6 +1221,641 @@
           "extraPlayCalls": 0,
           "receiptSha256": "38dcf937ebe050a1e2fe6616f23a6da5fa77c21926431ea493cd97481a056dcc"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Louie Vega",
+        "song": "Another Day In My Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/78/c9/7778c9bf-78dc-ddb6-d46c-47c70d6002ba/mzaf_187607913430961652.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/95/4b/c4/954bc4e4-b190-059d-9b9f-6db4f3eb9237/091012577963.jpg/600x600bb.jpg",
+        "release_date": "2021-07-16",
+        "duration_sec": "354.294",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/seven-mile-feat-moodymann/1618071401?i=1618071779&uo=4",
+        "source_url": "https://music.apple.com/de/album/another-day-in-my-life/1618071401?i=1618072716&uo=4",
+        "recording_id": "apple_music:1618072716",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Louie Vega",
+        "song": "Another Day In My Life",
+        "recordingUrl": "https://music.apple.com/de/album/another-day-in-my-life/1618071401?i=1618072716&uo=4",
+        "recordingId": "apple_music:1618072716",
+        "provider": "apple_music",
+        "appleTrackId": "1618072716",
+        "releaseTitle": "Expansions In The NYC",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/78/c9/7778c9bf-78dc-ddb6-d46c-47c70d6002ba/mzaf_187607913430961652.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/seven-mile-feat-moodymann/1618071401?i=1618071779&uo=4",
+        "evidenceLabel": "Expansions In The NYC",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1618071401",
+        "appleArtistId": "153848",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/another-day-in-my-life/1618071401",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Louie Vega"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:43.949Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/78/c9/7778c9bf-78dc-ddb6-d46c-47c70d6002ba/mzaf_187607913430961652.plus.aac.p.m4a",
+          "sha256": "03b92e4190ee9c340c9be46694830885d3eca0dd137ae2c03ce7d040311c1890",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "df3e9803e6060b8f6d921d1ac4fb548aaffe054bf810515d120c9a30d6b962c7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1582507693418194,
+          "checkedAt": "2026-12-18T03:20:43.949Z",
+          "recordingId": "apple_music:1618072716",
+          "artist": "Louie Vega",
+          "song": "Another Day In My Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/78/c9/7778c9bf-78dc-ddb6-d46c-47c70d6002ba/mzaf_187607913430961652.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "79e197527cebdd3c3abd309b449e2bd2f79e7b3975e404e7726a16e6fd8d9277"
+        },
+        "metadataSha256": "3675cd54c04994f819bad52b7ae4e3f940903eeba37252c380dd0ed745338553",
+        "anchorRecordingId": "apple_music:1618071779",
+        "anchorArtistName": "Louie Vega",
+        "anchorTrackName": "Seven Mile (feat. Moodymann)"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Kubbix",
+        "song": "Soulful",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/22/b0/7922b0df-a739-41bf-eac8-b6fd6948db98/mzaf_1049565254945813512.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/16/51/ce/1651cebc-0418-f36b-8a6c-8ec8a94520db/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-15",
+        "duration_sec": "222.938",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/soulful/1662579354",
+        "source_url": "https://music.apple.com/us/album/soulful/1662579354?i=1662579358&uo=4",
+        "recording_id": "apple_music:1662579358",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Kubbix",
+        "song": "Soulful",
+        "recordingUrl": "https://music.apple.com/us/album/soulful/1662579354?i=1662579358&uo=4",
+        "recordingId": "apple_music:1662579358",
+        "provider": "apple_music",
+        "appleTrackId": "1662579358",
+        "releaseTitle": "Nothing But... Soulful House Essentials, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/22/b0/7922b0df-a739-41bf-eac8-b6fd6948db98/mzaf_1049565254945813512.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/soulful/1662579354",
+        "evidenceLabel": "Apple Music · Nothing But... Soulful House Essentials, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1662579354",
+        "appleArtistId": "1235375852",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/soulful/1662579354",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kubbix"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:42.808Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/22/b0/7922b0df-a739-41bf-eac8-b6fd6948db98/mzaf_1049565254945813512.plus.aac.p.m4a",
+          "sha256": "b9ad255c75a54f3da6b3cc0ad82ec8782e4ac034393a993d8d68818eb66d840e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de73b62712f3b805a03b2389f20128914a0c94dc96fd893a784b7779b809be37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1783947106570807,
+          "checkedAt": "2026-12-18T03:18:42.808Z",
+          "recordingId": "apple_music:1662579358",
+          "artist": "Kubbix",
+          "song": "Soulful",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/22/b0/7922b0df-a739-41bf-eac8-b6fd6948db98/mzaf_1049565254945813512.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64d3585e9f1c8a2256e8308da693d177708c36ee69fb753e99c1ee2f4f517af1"
+        },
+        "metadataSha256": "fde072e1c0e6f9dd5d5105b0af87b7b163f13de0c975dfb3c8f3730d0cb50a2a"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Jordi Cabrera",
+        "song": "I'm Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/81/08/2881082e-0d0a-716e-83ff-6465cc476798/mzaf_11746804515765100883.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/5b/e3/485be322-90d0-eab8-1077-46513580e5f8/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-05-25",
+        "duration_sec": "449.524",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-fire/1708621436",
+        "source_url": "https://music.apple.com/us/album/im-fire/1708621436?i=1708621574&uo=4",
+        "recording_id": "apple_music:1708621574",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Jordi Cabrera",
+        "song": "I'm Fire",
+        "recordingUrl": "https://music.apple.com/us/album/im-fire/1708621436?i=1708621574&uo=4",
+        "recordingId": "apple_music:1708621574",
+        "provider": "apple_music",
+        "appleTrackId": "1708621574",
+        "releaseTitle": "Soulful House (Gold Selection 2023)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/81/08/2881082e-0d0a-716e-83ff-6465cc476798/mzaf_11746804515765100883.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-fire/1708621436",
+        "evidenceLabel": "Apple Music · Soulful House (Gold Selection 2023)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1708621436",
+        "appleArtistId": "1598185705",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/us/album/im-fire/1708621436",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jordi Cabrera"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:44.302Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/81/08/2881082e-0d0a-716e-83ff-6465cc476798/mzaf_11746804515765100883.plus.aac.p.m4a",
+          "sha256": "06d7a86304396b65557b7d0ec796ded9198fc9798460c57c17bf3f55613c713e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "80089f4bafd38d5c049a60fb9973316eb7d51f5db0966731754150629bb7f7cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1341742159991806,
+          "checkedAt": "2026-12-18T03:18:44.302Z",
+          "recordingId": "apple_music:1708621574",
+          "artist": "Jordi Cabrera",
+          "song": "I'm Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/81/08/2881082e-0d0a-716e-83ff-6465cc476798/mzaf_11746804515765100883.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f192f34db3594af25a4d7aab6cbff96d2b62ff90edebb1ad8a16566caa4f682"
+        },
+        "metadataSha256": "fde072e1c0e6f9dd5d5105b0af87b7b163f13de0c975dfb3c8f3730d0cb50a2a"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Ananda Project",
+        "song": "Stay as You Are",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/12/5f/b4/125fb4f1-602d-e2df-84e4-9d4f2c29a5b9/mzaf_5742995791663104850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/4f/9c/744f9c26-f5c2-6060-581b-73b65ccf0654/8720996857397.png/600x600bb.jpg",
+        "release_date": "2007-07-17",
+        "duration_sec": "364.466",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/many-starred-sky/1727307956?i=1727307963&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stay-as-you-are/1727307956?i=1727307966&uo=4",
+        "recording_id": "apple_music:1727307966",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Ananda Project",
+        "song": "Stay as You Are",
+        "recordingUrl": "https://music.apple.com/gb/album/stay-as-you-are/1727307956?i=1727307966&uo=4",
+        "recordingId": "apple_music:1727307966",
+        "provider": "apple_music",
+        "appleTrackId": "1727307966",
+        "releaseTitle": "Fire Flower",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/12/5f/b4/125fb4f1-602d-e2df-84e4-9d4f2c29a5b9/mzaf_5742995791663104850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/many-starred-sky/1727307956?i=1727307963&uo=4",
+        "evidenceLabel": "Fire Flower",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1727307956",
+        "appleArtistId": "3538090",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/stay-as-you-are/1727307956",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ananda Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:16.129Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/12/5f/b4/125fb4f1-602d-e2df-84e4-9d4f2c29a5b9/mzaf_5742995791663104850.plus.aac.p.m4a",
+          "sha256": "8b3f4c7c42dd692b8bb90dda6660f64988d2c35995ee101bee1878d45615bb1b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f385ebce6e649839accd06dfdd2e5cd9ab7fa0d2fc0f080d4a47ddeb89bffeba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1524848110004497,
+          "checkedAt": "2026-12-18T03:26:16.129Z",
+          "recordingId": "apple_music:1727307966",
+          "artist": "Ananda Project",
+          "song": "Stay as You Are",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/12/5f/b4/125fb4f1-602d-e2df-84e4-9d4f2c29a5b9/mzaf_5742995791663104850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef2ce03a23c8a706e47e43a7020f11759a6e56f5cd8980a1a14745a2d89b9a28"
+        },
+        "metadataSha256": "b4ba015935464edf7952cc5abd7e453bf12f794194a788f3536413bb241b8723",
+        "anchorRecordingId": "apple_music:1727307963",
+        "anchorArtistName": "Ananda Project",
+        "anchorTrackName": "Many Starred Sky"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Ananda Project",
+        "song": "Universal Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/89/dd/c889ddbd-a9cb-614f-d087-f9f6ae74b267/mzaf_6797304441946309388.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/4f/9c/744f9c26-f5c2-6060-581b-73b65ccf0654/8720996857397.png/600x600bb.jpg",
+        "release_date": "2007-04-23",
+        "duration_sec": "290.333",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/many-starred-sky/1727307956?i=1727307963&uo=4",
+        "source_url": "https://music.apple.com/gb/album/universal-love/1727307956?i=1727307967&uo=4",
+        "recording_id": "apple_music:1727307967",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Ananda Project",
+        "song": "Universal Love",
+        "recordingUrl": "https://music.apple.com/gb/album/universal-love/1727307956?i=1727307967&uo=4",
+        "recordingId": "apple_music:1727307967",
+        "provider": "apple_music",
+        "appleTrackId": "1727307967",
+        "releaseTitle": "Fire Flower",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/89/dd/c889ddbd-a9cb-614f-d087-f9f6ae74b267/mzaf_6797304441946309388.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/many-starred-sky/1727307956?i=1727307963&uo=4",
+        "evidenceLabel": "Fire Flower",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1727307956",
+        "appleArtistId": "3538090",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/universal-love/1727307956",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ananda Project"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:16.736Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/89/dd/c889ddbd-a9cb-614f-d087-f9f6ae74b267/mzaf_6797304441946309388.plus.aac.p.m4a",
+          "sha256": "a4305f957d2f9f4758ca0df86bbd53b72b5e0557895140a654fe934734f037f0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f385ebce6e649839accd06dfdd2e5cd9ab7fa0d2fc0f080d4a47ddeb89bffeba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179931516669935,
+          "checkedAt": "2026-12-18T03:26:16.736Z",
+          "recordingId": "apple_music:1727307967",
+          "artist": "Ananda Project",
+          "song": "Universal Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/89/dd/c889ddbd-a9cb-614f-d087-f9f6ae74b267/mzaf_6797304441946309388.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4c905965c62cd3d2a9dda377356c84f43265dc1a4f8636ec216739eb6fef498"
+        },
+        "metadataSha256": "b4ba015935464edf7952cc5abd7e453bf12f794194a788f3536413bb241b8723",
+        "anchorRecordingId": "apple_music:1727307963",
+        "anchorArtistName": "Ananda Project",
+        "anchorTrackName": "Many Starred Sky"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Sandy Rivera",
+        "song": "C'mon Baby",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/de/b9/91deb921-1326-1c50-20df-4c39f147379d/mzaf_17883887386899151424.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/ec/4d/b0ec4dec-ce05-73b2-d5df-a97efd92649e/3614598431848.png/600x600bb.jpg",
+        "release_date": "2016-04-15",
+        "duration_sec": "291.229",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/so-good/1783951890?i=1783951891&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cmon-baby/1783951890?i=1783951894&uo=4",
+        "recording_id": "apple_music:1783951894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Sandy Rivera",
+        "song": "C'mon Baby",
+        "recordingUrl": "https://music.apple.com/gb/album/cmon-baby/1783951890?i=1783951894&uo=4",
+        "recordingId": "apple_music:1783951894",
+        "provider": "apple_music",
+        "appleTrackId": "1783951894",
+        "releaseTitle": "So Good / C'mon Baby - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/de/b9/91deb921-1326-1c50-20df-4c39f147379d/mzaf_17883887386899151424.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/so-good/1783951890?i=1783951891&uo=4",
+        "evidenceLabel": "So Good / C'mon Baby - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783951890",
+        "appleArtistId": "256556485",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cmon-baby/1783951890",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sandy Rivera"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:05.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/de/b9/91deb921-1326-1c50-20df-4c39f147379d/mzaf_17883887386899151424.plus.aac.p.m4a",
+          "sha256": "d113cd31249c9287167b4522cff2d4c904af99e249fde03838260b3dbf407867",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d207b8922f4863b7393d3714542bbdd7d8bd5826dbc327b6c1491275734d6604",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1676482206659853,
+          "checkedAt": "2026-12-18T03:26:05.227Z",
+          "recordingId": "apple_music:1783951894",
+          "artist": "Sandy Rivera",
+          "song": "C'mon Baby",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/de/b9/91deb921-1326-1c50-20df-4c39f147379d/mzaf_17883887386899151424.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a05222a5df6fe7e6cf78bc03cc6ffa18c2b13f2b943768e240bcbebf9f69c3bb"
+        },
+        "metadataSha256": "0fe465e3ee9511af79cdf29708d70848e4d6d7443e279f45f95cc77e112c08ef",
+        "anchorRecordingId": "apple_music:1783951891",
+        "anchorArtistName": "Sandy Rivera",
+        "anchorTrackName": "So Good"
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Vick Lavender & Peter Jehrico",
+        "song": "The L.O.V.E. Song (From Chicago to New York)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/71/15/877115f2-17f1-6d45-40d2-0892fc20b67c/mzaf_1947067740310702941.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/29/fa/23/29fa2378-dd90-8d06-979c-dab0ab0e2113/sl0001.jpg/600x600bb.jpg",
+        "release_date": "2014-03-17",
+        "duration_sec": "555.729",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-l-o-v-e-song-from-chicago-to-new-york/821637063",
+        "source_url": "https://music.apple.com/us/album/the-l-o-v-e-song-from-chicago-to-new-york/821637063?i=821637117&uo=4",
+        "recording_id": "apple_music:821637117",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Vick Lavender & Peter Jehrico",
+        "song": "The L.O.V.E. Song (From Chicago to New York)",
+        "recordingUrl": "https://music.apple.com/us/album/the-l-o-v-e-song-from-chicago-to-new-york/821637063?i=821637117&uo=4",
+        "recordingId": "apple_music:821637117",
+        "provider": "apple_music",
+        "appleTrackId": "821637117",
+        "releaseTitle": "The Sophisticado Ultimate Soulful House Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/71/15/877115f2-17f1-6d45-40d2-0892fc20b67c/mzaf_1947067740310702941.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-l-o-v-e-song-from-chicago-to-new-york/821637063",
+        "evidenceLabel": "Apple Music · The Sophisticado Ultimate Soulful House Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "821637063",
+        "appleArtistId": "161176541",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-l-o-v-e-song-from-chicago-to-new-york/821637063",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vick Lavender & Peter Jehrico"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:45.672Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/71/15/877115f2-17f1-6d45-40d2-0892fc20b67c/mzaf_1947067740310702941.plus.aac.p.m4a",
+          "sha256": "a45ca5bc3c06a48230bcbc69fb8c2db8365126fb32194240a34144bb15cdbcef",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68cbaab6344e9bcde0b990ea21ecad50201027707abe94f701d748ab415f2859",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140536441327043,
+          "checkedAt": "2026-12-18T03:18:45.672Z",
+          "recordingId": "apple_music:821637117",
+          "artist": "Vick Lavender & Peter Jehrico",
+          "song": "The L.O.V.E. Song (From Chicago to New York)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/71/15/877115f2-17f1-6d45-40d2-0892fc20b67c/mzaf_1947067740310702941.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2340ca895f4b267b3c1ca2dbfa53af59c1e2b2562ba0cbb9ac3e4542c649fb7b"
+        },
+        "metadataSha256": "fde072e1c0e6f9dd5d5105b0af87b7b163f13de0c975dfb3c8f3730d0cb50a2a"
       }
     }
   ],

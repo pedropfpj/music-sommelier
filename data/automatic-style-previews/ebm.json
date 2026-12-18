@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ebm",
-  "checkedAt": "2026-12-18T01:13:15.310Z",
+  "checkedAt": "2026-12-18T03:30:35.589Z",
   "records": [
     {
       "row": {
@@ -1640,6 +1640,1202 @@
         "metadataSha256": "583c517d5531ffbdac45161cec7064149a54354044a55f782e22d7b27f3a520f",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "DAF",
+        "song": "Sato-Sato",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/5f/b6/7a5fb6a0-54d4-1eb2-54e0-5e111fce9132/mzaf_17684059929524323314.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ef/ac/68/efac686e-87e2-d631-3107-4f4e5abf5ce4/5060238633611.jpg/600x600bb.jpg",
+        "release_date": "1979-01-01",
+        "duration_sec": "169.24",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "source_url": "https://music.apple.com/us/album/sato-sato/1355199708?i=1355199971&uo=4",
+        "recording_id": "apple_music:1355199971",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "DAF",
+        "song": "Sato-Sato",
+        "recordingUrl": "https://music.apple.com/us/album/sato-sato/1355199708?i=1355199971&uo=4",
+        "recordingId": "apple_music:1355199971",
+        "provider": "apple_music",
+        "appleTrackId": "1355199971",
+        "releaseTitle": "Alles Ist Gut",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/5f/b6/7a5fb6a0-54d4-1eb2-54e0-5e111fce9132/mzaf_17684059929524323314.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "evidenceLabel": "Alles Ist Gut",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1355199708",
+        "appleArtistId": "155797907",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sato-sato/1355199708",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DAF"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:53.360Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/5f/b6/7a5fb6a0-54d4-1eb2-54e0-5e111fce9132/mzaf_17684059929524323314.plus.aac.p.m4a",
+          "sha256": "447d64493218601916501a3c794c34c649e0b825cbc736a9940471a508a11f13",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f327a6c22905706288bfb7c560e152b16d8aa4f39d569057411c4d2a56676fc5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181683894333145,
+          "checkedAt": "2026-12-18T03:23:53.360Z",
+          "recordingId": "apple_music:1355199971",
+          "artist": "DAF",
+          "song": "Sato-Sato",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/5f/b6/7a5fb6a0-54d4-1eb2-54e0-5e111fce9132/mzaf_17684059929524323314.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f347a1ae817c7e12a614151840a476f0d99be8a64bcd22367f38531d9ee52954"
+        },
+        "metadataSha256": "839ee8f08ab603abfe2ba9491825e17a56b3325d50c522d03849a26371fc3df6",
+        "anchorRecordingId": "apple_music:1355199972",
+        "anchorArtistName": "DAF",
+        "anchorTrackName": "Der Mussolini"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "DAF",
+        "song": "Rote Lippen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/de/7c/d0de7c51-fd95-1ed2-2527-5c82cf783bc9/mzaf_9056110276785039381.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ef/ac/68/efac686e-87e2-d631-3107-4f4e5abf5ce4/5060238633611.jpg/600x600bb.jpg",
+        "release_date": "1979-01-01",
+        "duration_sec": "162.987",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "source_url": "https://music.apple.com/us/album/rote-lippen/1355199708?i=1355199973&uo=4",
+        "recording_id": "apple_music:1355199973",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "DAF",
+        "song": "Rote Lippen",
+        "recordingUrl": "https://music.apple.com/us/album/rote-lippen/1355199708?i=1355199973&uo=4",
+        "recordingId": "apple_music:1355199973",
+        "provider": "apple_music",
+        "appleTrackId": "1355199973",
+        "releaseTitle": "Alles Ist Gut",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/de/7c/d0de7c51-fd95-1ed2-2527-5c82cf783bc9/mzaf_9056110276785039381.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/der-mussolini/1355199708?i=1355199972&uo=4",
+        "evidenceLabel": "Alles Ist Gut",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1355199708",
+        "appleArtistId": "155797907",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rote-lippen/1355199708",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DAF"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:04.398Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/de/7c/d0de7c51-fd95-1ed2-2527-5c82cf783bc9/mzaf_9056110276785039381.plus.aac.p.m4a",
+          "sha256": "145124991cb49b6a54354dc5da49d715aca7f516dc2d72d35dd7b3d889ed5d7c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f327a6c22905706288bfb7c560e152b16d8aa4f39d569057411c4d2a56676fc5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1494611770039564,
+          "checkedAt": "2026-12-18T03:24:04.398Z",
+          "recordingId": "apple_music:1355199973",
+          "artist": "DAF",
+          "song": "Rote Lippen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/de/7c/d0de7c51-fd95-1ed2-2527-5c82cf783bc9/mzaf_9056110276785039381.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cb985a37dc058bdbd99feec7322abc1bedfb4bd9562264dc3e4d5893cd8003d"
+        },
+        "metadataSha256": "839ee8f08ab603abfe2ba9491825e17a56b3325d50c522d03849a26371fc3df6",
+        "anchorRecordingId": "apple_music:1355199972",
+        "anchorArtistName": "DAF",
+        "anchorTrackName": "Der Mussolini"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Parissior",
+        "song": "The Chase",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/87/35/d3873569-a6fa-1778-7775-903b332aadf9/mzaf_5569468303582254822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/fd/a6/befda6bc-8971-1403-37ac-ee07214b0436/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2026-06-24",
+        "duration_sec": "263.14",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/human-control/1886926863?i=1886926865&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-chase/1886926863?i=1886926864&uo=4",
+        "recording_id": "apple_music:1886926864",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Parissior",
+        "song": "The Chase",
+        "recordingUrl": "https://music.apple.com/us/album/the-chase/1886926863?i=1886926864&uo=4",
+        "recordingId": "apple_music:1886926864",
+        "provider": "apple_music",
+        "appleTrackId": "1886926864",
+        "releaseTitle": "Human Control",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/87/35/d3873569-a6fa-1778-7775-903b332aadf9/mzaf_5569468303582254822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/human-control/1886926863?i=1886926865&uo=4",
+        "evidenceLabel": "Human Control",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1886926863",
+        "appleArtistId": "868753263",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-chase/1886926863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Parissior"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:55.603Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/87/35/d3873569-a6fa-1778-7775-903b332aadf9/mzaf_5569468303582254822.plus.aac.p.m4a",
+          "sha256": "314a930f4cf79cb9fcd4d8f27c31e11b57ce35811ca69e5300a72d43f6faa302",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "63e031b027410159b260d56b9ede5473c4f30dc6d7529dc32286624e92d9090f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1484961986732674,
+          "checkedAt": "2026-12-18T03:23:55.603Z",
+          "recordingId": "apple_music:1886926864",
+          "artist": "Parissior",
+          "song": "The Chase",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/87/35/d3873569-a6fa-1778-7775-903b332aadf9/mzaf_5569468303582254822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0eb31bda89bb2a19999bc797d0b0dbcd8ebb1458c9686ed2b9af3098042330c"
+        },
+        "metadataSha256": "cae7b53bd90fd6454eb545129798fed6b3b6a3d5187becc268f3519335093fd4",
+        "anchorRecordingId": "apple_music:1886926865",
+        "anchorArtistName": "Parissior",
+        "anchorTrackName": "Human Control"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Parissior",
+        "song": "True Connection",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/2e/96/d82e96cf-6bf2-9389-4db5-c6585b1610ab/mzaf_10229146598733423260.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/fd/a6/befda6bc-8971-1403-37ac-ee07214b0436/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2026-06-03",
+        "duration_sec": "306.567",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/human-control/1886926863?i=1886926865&uo=4",
+        "source_url": "https://music.apple.com/us/album/true-connection/1886926863?i=1886926867&uo=4",
+        "recording_id": "apple_music:1886926867",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Parissior",
+        "song": "True Connection",
+        "recordingUrl": "https://music.apple.com/us/album/true-connection/1886926863?i=1886926867&uo=4",
+        "recordingId": "apple_music:1886926867",
+        "provider": "apple_music",
+        "appleTrackId": "1886926867",
+        "releaseTitle": "Human Control",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/2e/96/d82e96cf-6bf2-9389-4db5-c6585b1610ab/mzaf_10229146598733423260.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/human-control/1886926863?i=1886926865&uo=4",
+        "evidenceLabel": "Human Control",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1886926863",
+        "appleArtistId": "868753263",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/true-connection/1886926863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Parissior"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:14.510Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/2e/96/d82e96cf-6bf2-9389-4db5-c6585b1610ab/mzaf_10229146598733423260.plus.aac.p.m4a",
+          "sha256": "682265a1ccb50cb9c30159cb4c0a57fea15d5e7e30657f61dcf823a5304aa4fc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "63e031b027410159b260d56b9ede5473c4f30dc6d7529dc32286624e92d9090f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.102790738008639,
+          "checkedAt": "2026-12-18T03:24:14.510Z",
+          "recordingId": "apple_music:1886926867",
+          "artist": "Parissior",
+          "song": "True Connection",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/2e/96/d82e96cf-6bf2-9389-4db5-c6585b1610ab/mzaf_10229146598733423260.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aafa89212734ad7a81513bbeae7b6096689960951b111224b8927f4a85fa1b1c"
+        },
+        "metadataSha256": "cae7b53bd90fd6454eb545129798fed6b3b6a3d5187becc268f3519335093fd4",
+        "anchorRecordingId": "apple_music:1886926865",
+        "anchorArtistName": "Parissior",
+        "anchorTrackName": "Human Control"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Front Line Assembly",
+        "song": "Final Impact",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/53/ad/0a53ad1c-468d-5d39-751c-c87aaf93db98/mzaf_12187506557780807655.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6d/db/d0/mzi.eoiqowtj.jpg/600x600bb.jpg",
+        "release_date": "1992-04-20",
+        "duration_sec": "363.627",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "source_url": "https://music.apple.com/us/album/final-impact/216663097?i=216663099&uo=4",
+        "recording_id": "apple_music:216663099",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Front Line Assembly",
+        "song": "Final Impact",
+        "recordingUrl": "https://music.apple.com/us/album/final-impact/216663097?i=216663099&uo=4",
+        "recordingId": "apple_music:216663099",
+        "provider": "apple_music",
+        "appleTrackId": "216663099",
+        "releaseTitle": "Tactical Neural Implant",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/53/ad/0a53ad1c-468d-5d39-751c-c87aaf93db98/mzaf_12187506557780807655.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "evidenceLabel": "Tactical Neural Implant",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "216663097",
+        "appleArtistId": "6516319",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/us/album/final-impact/216663097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Front Line Assembly"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:32.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/53/ad/0a53ad1c-468d-5d39-751c-c87aaf93db98/mzaf_12187506557780807655.plus.aac.p.m4a",
+          "sha256": "2036d18e5a0e891167683a91c0ebb95631ec456af335c0c9a81619cdddfe2b84",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a3542933a3d62f02fbe2f0a3cada947872d7fb0bf641806373d317cfdc2b73e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.189726561661644,
+          "checkedAt": "2026-12-18T03:30:32.676Z",
+          "recordingId": "apple_music:216663099",
+          "artist": "Front Line Assembly",
+          "song": "Final Impact",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/53/ad/0a53ad1c-468d-5d39-751c-c87aaf93db98/mzaf_12187506557780807655.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "50d9f9064aef6758009a8bcb8ded50b3648599c06ce327c531be01ce6e63dec0"
+        },
+        "metadataSha256": "84e9128586fbc3b2187b9f0f31a40ecf80138faaf1eba8f1bbd56a384058297a",
+        "anchorRecordingId": "apple_music:216663140",
+        "anchorArtistName": "Front Line Assembly",
+        "anchorTrackName": "Mindphaser"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Front Line Assembly",
+        "song": "The Blade",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/4e/d8/894ed821-b52c-7489-c413-0ffdf453b9f1/mzaf_13086620102456726124.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6d/db/d0/mzi.eoiqowtj.jpg/600x600bb.jpg",
+        "release_date": "1992-04-20",
+        "duration_sec": "350.867",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-blade/216663097?i=216663121&uo=4",
+        "recording_id": "apple_music:216663121",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Front Line Assembly",
+        "song": "The Blade",
+        "recordingUrl": "https://music.apple.com/us/album/the-blade/216663097?i=216663121&uo=4",
+        "recordingId": "apple_music:216663121",
+        "provider": "apple_music",
+        "appleTrackId": "216663121",
+        "releaseTitle": "Tactical Neural Implant",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/4e/d8/894ed821-b52c-7489-c413-0ffdf453b9f1/mzaf_13086620102456726124.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mindphaser/216663097?i=216663140&uo=4",
+        "evidenceLabel": "Tactical Neural Implant",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "216663097",
+        "appleArtistId": "6516319",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/us/album/the-blade/216663097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Front Line Assembly"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:35.132Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/4e/d8/894ed821-b52c-7489-c413-0ffdf453b9f1/mzaf_13086620102456726124.plus.aac.p.m4a",
+          "sha256": "7401fa69707397f7614dc11834079219e3db591b49d6912f0e6be0077ab1be1f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0a3542933a3d62f02fbe2f0a3cada947872d7fb0bf641806373d317cfdc2b73e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.166919038990219,
+          "checkedAt": "2026-12-18T03:30:35.132Z",
+          "recordingId": "apple_music:216663121",
+          "artist": "Front Line Assembly",
+          "song": "The Blade",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/4e/d8/894ed821-b52c-7489-c413-0ffdf453b9f1/mzaf_13086620102456726124.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8129ec1d1c185f122173e1428301afed5f92ba40a76298b5188d94b8ffe3825d"
+        },
+        "metadataSha256": "84e9128586fbc3b2187b9f0f31a40ecf80138faaf1eba8f1bbd56a384058297a",
+        "anchorRecordingId": "apple_music:216663140",
+        "anchorArtistName": "Front Line Assembly",
+        "anchorTrackName": "Mindphaser"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Ayria",
+        "song": "Not My First Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/a3/42/30a34275-24e7-00dd-a6a5-83973f0cf7ce/mzaf_14205732034641573800.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/13/e6/4013e6f5-689a-d9de-ed7b-3f5ed857241a/628070649594.jpg/600x600bb.jpg",
+        "release_date": "2026-03-27",
+        "duration_sec": "229.375",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feeding-your-monsters/6788489418?i=6788489662&uo=4",
+        "source_url": "https://music.apple.com/us/album/not-my-first-time/6788489418?i=6788489681&uo=4",
+        "recording_id": "apple_music:6788489681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Ayria",
+        "song": "Not My First Time",
+        "recordingUrl": "https://music.apple.com/us/album/not-my-first-time/6788489418?i=6788489681&uo=4",
+        "recordingId": "apple_music:6788489681",
+        "provider": "apple_music",
+        "appleTrackId": "6788489681",
+        "releaseTitle": "13 Stitches",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/a3/42/30a34275-24e7-00dd-a6a5-83973f0cf7ce/mzaf_14205732034641573800.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feeding-your-monsters/6788489418?i=6788489662&uo=4",
+        "evidenceLabel": "13 Stitches",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6788489418",
+        "appleArtistId": "112212166",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/not-my-first-time/6788489418",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ayria"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:06.783Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/a3/42/30a34275-24e7-00dd-a6a5-83973f0cf7ce/mzaf_14205732034641573800.plus.aac.p.m4a",
+          "sha256": "dc89d607de82b4b6e2c6e6f89f2cf613f02745fc825feda152b9bc3ba5900cc8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0eb323aa6b750ee6f97724b84a8ef8c4d13711a8e1a1cc9606c3f8d1164e67be",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1452386846625466,
+          "checkedAt": "2026-12-18T03:24:06.783Z",
+          "recordingId": "apple_music:6788489681",
+          "artist": "Ayria",
+          "song": "Not My First Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/a3/42/30a34275-24e7-00dd-a6a5-83973f0cf7ce/mzaf_14205732034641573800.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c45ace197b5b519722d195fcb936fa3b1c9a100712c9bec4ce9140a134e95e89"
+        },
+        "metadataSha256": "60bbc03c007ba05511aa1f4f9ec001356b817ceea1c1b63a1cd4015d13edd40b",
+        "anchorRecordingId": "apple_music:6788489662",
+        "anchorArtistName": "Ayria",
+        "anchorTrackName": "Feeding Your Monsters"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Ayria",
+        "song": "Long Gone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/22/66/2a2266ab-b066-e9da-e0d4-0fa36f74f632/mzaf_4119684322197805879.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/13/e6/4013e6f5-689a-d9de-ed7b-3f5ed857241a/628070649594.jpg/600x600bb.jpg",
+        "release_date": "2026-05-08",
+        "duration_sec": "247.375",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/feeding-your-monsters/6788489418?i=6788489662&uo=4",
+        "source_url": "https://music.apple.com/us/album/long-gone/6788489418?i=6788489687&uo=4",
+        "recording_id": "apple_music:6788489687",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Ayria",
+        "song": "Long Gone",
+        "recordingUrl": "https://music.apple.com/us/album/long-gone/6788489418?i=6788489687&uo=4",
+        "recordingId": "apple_music:6788489687",
+        "provider": "apple_music",
+        "appleTrackId": "6788489687",
+        "releaseTitle": "13 Stitches",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/22/66/2a2266ab-b066-e9da-e0d4-0fa36f74f632/mzaf_4119684322197805879.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/feeding-your-monsters/6788489418?i=6788489662&uo=4",
+        "evidenceLabel": "13 Stitches",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6788489418",
+        "appleArtistId": "112212166",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/long-gone/6788489418",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ayria"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:13.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/22/66/2a2266ab-b066-e9da-e0d4-0fa36f74f632/mzaf_4119684322197805879.plus.aac.p.m4a",
+          "sha256": "db065adf8b0eb96fdd56c23ce0ce4b08cf519154368d67d49a82372ec2c7f068",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0eb323aa6b750ee6f97724b84a8ef8c4d13711a8e1a1cc9606c3f8d1164e67be",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159220729998374,
+          "checkedAt": "2026-12-18T03:24:13.475Z",
+          "recordingId": "apple_music:6788489687",
+          "artist": "Ayria",
+          "song": "Long Gone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/22/66/2a2266ab-b066-e9da-e0d4-0fa36f74f632/mzaf_4119684322197805879.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "993deea129e59bb73d4840dac44db519d31229e6c13743524672b02914df1d12"
+        },
+        "metadataSha256": "60bbc03c007ba05511aa1f4f9ec001356b817ceea1c1b63a1cd4015d13edd40b",
+        "anchorRecordingId": "apple_music:6788489662",
+        "anchorArtistName": "Ayria",
+        "anchorTrackName": "Feeding Your Monsters"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Boy Harsher",
+        "song": "Jeans",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/5d/79/7f5d7932-dba9-67d5-ee52-6213c218f150/mzaf_14443964493464577732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/8e/82/0e8e8211-42bd-40d6-05b8-2b87f98ddd6c/075679568533.jpg/600x600bb.jpg",
+        "release_date": "2026-06-26",
+        "duration_sec": "207.467",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ronny/6791675210?i=6791675211&uo=4",
+        "source_url": "https://music.apple.com/us/album/jeans/6791675210?i=6791675212&uo=4",
+        "recording_id": "apple_music:6791675212",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Boy Harsher",
+        "song": "Jeans",
+        "recordingUrl": "https://music.apple.com/us/album/jeans/6791675210?i=6791675212&uo=4",
+        "recordingId": "apple_music:6791675212",
+        "provider": "apple_music",
+        "appleTrackId": "6791675212",
+        "releaseTitle": "GET MEAN",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/5d/79/7f5d7932-dba9-67d5-ee52-6213c218f150/mzaf_14443964493464577732.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ronny/6791675210?i=6791675211&uo=4",
+        "evidenceLabel": "GET MEAN",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6791675210",
+        "appleArtistId": "1022460442",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/jeans/6791675210",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boy Harsher"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:35.589Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/5d/79/7f5d7932-dba9-67d5-ee52-6213c218f150/mzaf_14443964493464577732.plus.aac.p.m4a",
+          "sha256": "96d8365320e12c2e8ae19cc4ec4bd0ce3701bb705645f53ed13b768ed1be7f98",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e938e3513d941c78f50c12c4b75975e186f4ea2628ffeaa030f230fda07c8d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1968678376555153,
+          "checkedAt": "2026-12-18T03:30:35.589Z",
+          "recordingId": "apple_music:6791675212",
+          "artist": "Boy Harsher",
+          "song": "Jeans",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/5d/79/7f5d7932-dba9-67d5-ee52-6213c218f150/mzaf_14443964493464577732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bef9d3dc8d23b0ed6fdb3ab79aaf3f322f8669619855884431c39c7f43f6717"
+        },
+        "metadataSha256": "b40def465b670aaada47a01497c75ef232616a9530627e4e1d51418476e00981",
+        "anchorRecordingId": "apple_music:6791675211",
+        "anchorArtistName": "Boy Harsher",
+        "anchorTrackName": "Ronny"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Fix8:Sëd8",
+        "song": "Baptism of Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/10/ed/f210edd5-eb9e-9be8-bc87-f0bfe598a854/mzaf_15210353966499618958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/b7/9c/5ab79cef-9401-c3fa-efe9-d903009faf0c/2961.jpg/600x600bb.jpg",
+        "release_date": "2026-10-16",
+        "duration_sec": "240.0",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-mistress/6795934141?i=6795934142&uo=4",
+        "source_url": "https://music.apple.com/us/album/baptism-of-fire/6795934141?i=6795934143&uo=4",
+        "recording_id": "apple_music:6795934143",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Fix8:Sëd8",
+        "song": "Baptism of Fire",
+        "recordingUrl": "https://music.apple.com/us/album/baptism-of-fire/6795934141?i=6795934143&uo=4",
+        "recordingId": "apple_music:6795934143",
+        "provider": "apple_music",
+        "appleTrackId": "6795934143",
+        "releaseTitle": "Foren6 (Surgical Precision Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/10/ed/f210edd5-eb9e-9be8-bc87-f0bfe598a854/mzaf_15210353966499618958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-mistress/6795934141?i=6795934142&uo=4",
+        "evidenceLabel": "Foren6 (Surgical Precision Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6795934141",
+        "appleArtistId": "261358830",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/baptism-of-fire/6795934141",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fix8:Sëd8"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:01.207Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/10/ed/f210edd5-eb9e-9be8-bc87-f0bfe598a854/mzaf_15210353966499618958.plus.aac.p.m4a",
+          "sha256": "6d85a75be371c2c2c219b12ac0cff9ff8d5fcd904fde09e9061fb6b25b8f6457",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b8892211f59b29ea609ff6b8066e95379307a8d47f1a6af7735608780a1c583",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.201093614005168,
+          "checkedAt": "2026-12-18T03:24:01.207Z",
+          "recordingId": "apple_music:6795934143",
+          "artist": "Fix8:Sëd8",
+          "song": "Baptism of Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/10/ed/f210edd5-eb9e-9be8-bc87-f0bfe598a854/mzaf_15210353966499618958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d0bc7f30fb4925571c0be6022c880da26ce58a8dd3ee1846e97d5b2df2857763"
+        },
+        "metadataSha256": "e62841836bbc1b544da1a5b4a1509c26ea299bfe4a00727c8cf76103dce17c2c",
+        "anchorRecordingId": "apple_music:6795934142",
+        "anchorArtistName": "Fix8:Sëd8",
+        "anchorTrackName": "My Mistress"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Fix8:Sëd8",
+        "song": "Permanent Memory Loss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/f7/17/f5f71730-d0bf-4300-4a0c-6893cd16cf5a/mzaf_10565666332417044716.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/b7/9c/5ab79cef-9401-c3fa-efe9-d903009faf0c/2961.jpg/600x600bb.jpg",
+        "release_date": "2026-10-16",
+        "duration_sec": "245.001",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-mistress/6795934141?i=6795934142&uo=4",
+        "source_url": "https://music.apple.com/us/album/permanent-memory-loss/6795934141?i=6795934145&uo=4",
+        "recording_id": "apple_music:6795934145",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Fix8:Sëd8",
+        "song": "Permanent Memory Loss",
+        "recordingUrl": "https://music.apple.com/us/album/permanent-memory-loss/6795934141?i=6795934145&uo=4",
+        "recordingId": "apple_music:6795934145",
+        "provider": "apple_music",
+        "appleTrackId": "6795934145",
+        "releaseTitle": "Foren6 (Surgical Precision Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/f7/17/f5f71730-d0bf-4300-4a0c-6893cd16cf5a/mzaf_10565666332417044716.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-mistress/6795934141?i=6795934142&uo=4",
+        "evidenceLabel": "Foren6 (Surgical Precision Edition)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6795934141",
+        "appleArtistId": "261358830",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/permanent-memory-loss/6795934141",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fix8:Sëd8"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:14.948Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/f7/17/f5f71730-d0bf-4300-4a0c-6893cd16cf5a/mzaf_10565666332417044716.plus.aac.p.m4a",
+          "sha256": "f93032c6d18f525b718d7680bcce98b4f6591784e2f55325588b3e21d094f77a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b8892211f59b29ea609ff6b8066e95379307a8d47f1a6af7735608780a1c583",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198971971673748,
+          "checkedAt": "2026-12-18T03:24:14.948Z",
+          "recordingId": "apple_music:6795934145",
+          "artist": "Fix8:Sëd8",
+          "song": "Permanent Memory Loss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/f7/17/f5f71730-d0bf-4300-4a0c-6893cd16cf5a/mzaf_10565666332417044716.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57334cf6d1c3728d23337d7ddc795d03be2340342ae27b540c342e8fb1d15436"
+        },
+        "metadataSha256": "e62841836bbc1b544da1a5b4a1509c26ea299bfe4a00727c8cf76103dce17c2c",
+        "anchorRecordingId": "apple_music:6795934142",
+        "anchorArtistName": "Fix8:Sëd8",
+        "anchorTrackName": "My Mistress"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Italo Brutalo",
+        "song": "Please Hurt Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/b9/65/a4b965d0-09bf-5267-f0de-f5ffaf912481/mzaf_341013054711113198.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/42/92/da42925c-630b-582d-9e6b-ce495c2177e7/8721554539960.png/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "291.0",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-that-matters/6808199022?i=6808199023&uo=4",
+        "source_url": "https://music.apple.com/us/album/please-hurt-me/6808199022?i=6808199024&uo=4",
+        "recording_id": "apple_music:6808199024",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Italo Brutalo",
+        "song": "Please Hurt Me",
+        "recordingUrl": "https://music.apple.com/us/album/please-hurt-me/6808199022?i=6808199024&uo=4",
+        "recordingId": "apple_music:6808199024",
+        "provider": "apple_music",
+        "appleTrackId": "6808199024",
+        "releaseTitle": "All That Matters - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/b9/65/a4b965d0-09bf-5267-f0de-f5ffaf912481/mzaf_341013054711113198.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-that-matters/6808199022?i=6808199023&uo=4",
+        "evidenceLabel": "All That Matters - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6808199022",
+        "appleArtistId": "522654937",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/please-hurt-me/6808199022",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Italo Brutalo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:05.845Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/b9/65/a4b965d0-09bf-5267-f0de-f5ffaf912481/mzaf_341013054711113198.plus.aac.p.m4a",
+          "sha256": "d324b64f6a331b3ecc54c62e0988e103cd037ae0450592d02a005cf120dd2945",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b28ce368d491f0a03faa00d3333d9b7a4aad2810833254f0ed6091ebc1c3251c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148288334341072,
+          "checkedAt": "2026-12-18T03:24:05.845Z",
+          "recordingId": "apple_music:6808199024",
+          "artist": "Italo Brutalo",
+          "song": "Please Hurt Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/b9/65/a4b965d0-09bf-5267-f0de-f5ffaf912481/mzaf_341013054711113198.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa93611561bba19b0312bcf0eecdb895c654bd8abb7442140df67bf70f0fdcf5"
+        },
+        "metadataSha256": "8ae11d57f4730c6f0b1978c6923d09954c5290d0ee364cf1c9cb7a6f2da7a569",
+        "anchorRecordingId": "apple_music:6808199023",
+        "anchorArtistName": "Italo Brutalo",
+        "anchorTrackName": "All That Matters"
+      }
+    },
+    {
+      "row": {
+        "style": "ebm",
+        "artist": "Italo Brutalo",
+        "song": "Borderline Pressure",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/bd/82/0abd828e-a503-4e4e-4e27-abe14350ea89/mzaf_349929913650597343.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/42/92/da42925c-630b-582d-9e6b-ce495c2177e7/8721554539960.png/600x600bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "302.0",
+        "artist_genre": "ebm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-that-matters/6808199022?i=6808199023&uo=4",
+        "source_url": "https://music.apple.com/us/album/borderline-pressure/6808199022?i=6808199335&uo=4",
+        "recording_id": "apple_music:6808199335",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ebm",
+        "artist": "Italo Brutalo",
+        "song": "Borderline Pressure",
+        "recordingUrl": "https://music.apple.com/us/album/borderline-pressure/6808199022?i=6808199335&uo=4",
+        "recordingId": "apple_music:6808199335",
+        "provider": "apple_music",
+        "appleTrackId": "6808199335",
+        "releaseTitle": "All That Matters - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/bd/82/0abd828e-a503-4e4e-4e27-abe14350ea89/mzaf_349929913650597343.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-that-matters/6808199022?i=6808199023&uo=4",
+        "evidenceLabel": "All That Matters - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6808199022",
+        "appleArtistId": "522654937",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/borderline-pressure/6808199022",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Italo Brutalo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:08.696Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/bd/82/0abd828e-a503-4e4e-4e27-abe14350ea89/mzaf_349929913650597343.plus.aac.p.m4a",
+          "sha256": "1500be1b87810ab6a485ca318ce713c77be3fdfc7a5065f0a37b43896a004076",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b28ce368d491f0a03faa00d3333d9b7a4aad2810833254f0ed6091ebc1c3251c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.126214993997492,
+          "checkedAt": "2026-12-18T03:24:08.696Z",
+          "recordingId": "apple_music:6808199335",
+          "artist": "Italo Brutalo",
+          "song": "Borderline Pressure",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/bd/82/0abd828e-a503-4e4e-4e27-abe14350ea89/mzaf_349929913650597343.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c0653b611ac84f3ff61092df40ff9dffa67284f03aaddc515cb2ee2795e2ab27"
+        },
+        "metadataSha256": "8ae11d57f4730c6f0b1978c6923d09954c5290d0ee364cf1c9cb7a6f2da7a569",
+        "anchorRecordingId": "apple_music:6808199023",
+        "anchorArtistName": "Italo Brutalo",
+        "anchorTrackName": "All That Matters"
       }
     }
   ],

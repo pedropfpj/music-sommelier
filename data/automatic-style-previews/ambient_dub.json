@@ -1274,12 +1274,837 @@
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 1054
       }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Moving into a New Space",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/2a/18/1e2a1823-00c5-efea-7f77-3dbf3b055b2f/mzaf_4481686977915657562.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "370.013",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/moving-into-a-new-space/1405453049?i=1405453059&uo=4",
+        "recording_id": "apple_music:1405453059",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Moving into a New Space",
+        "recordingUrl": "https://music.apple.com/us/album/moving-into-a-new-space/1405453049?i=1405453059&uo=4",
+        "recordingId": "apple_music:1405453059",
+        "provider": "apple_music",
+        "appleTrackId": "1405453059",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/2a/18/1e2a1823-00c5-efea-7f77-3dbf3b055b2f/mzaf_4481686977915657562.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/moving-into-a-new-space/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:11.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/2a/18/1e2a1823-00c5-efea-7f77-3dbf3b055b2f/mzaf_4481686977915657562.plus.aac.p.m4a",
+          "sha256": "33c084c2b57bdb083a4663bfc8052181c562841ae933eb35c101ecc57a360449",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1336432316733016,
+          "checkedAt": "2026-12-18T03:21:11.676Z",
+          "recordingId": "apple_music:1405453059",
+          "artist": "Sounds from the Ground",
+          "song": "Moving into a New Space",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/2a/18/1e2a1823-00c5-efea-7f77-3dbf3b055b2f/mzaf_4481686977915657562.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18609775e877d5bee91e2fe8d49be048f932792c806d92212bdfc68488d6a789"
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Inner World",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/f3/28/4af3285b-2e99-c936-226a-05931f82073a/mzaf_4962794597159191984.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/c2/de/67c2dece-0656-5250-193e-dc0746bfacff/192641131653_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-10-07",
+        "duration_sec": "412.787",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "source_url": "https://music.apple.com/us/album/inner-world/1405453049?i=1405453242&uo=4",
+        "recording_id": "apple_music:1405453242",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Sounds from the Ground",
+        "song": "Inner World",
+        "recordingUrl": "https://music.apple.com/us/album/inner-world/1405453049?i=1405453242&uo=4",
+        "recordingId": "apple_music:1405453242",
+        "provider": "apple_music",
+        "appleTrackId": "1405453242",
+        "releaseTitle": "Natural Selection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/f3/28/4af3285b-2e99-c936-226a-05931f82073a/mzaf_4962794597159191984.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lean-on-me/1405453049?i=1405453050&uo=4",
+        "evidenceLabel": "Natural Selection",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1405453049",
+        "appleArtistId": "5315226",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/inner-world/1405453049",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sounds from the Ground"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:13.147Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/f3/28/4af3285b-2e99-c936-226a-05931f82073a/mzaf_4962794597159191984.plus.aac.p.m4a",
+          "sha256": "76c063637c35a338fba502ea1a646c2fd26228dd8576d36834fbababce866adf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e22227d93ad96e01b7118294892d1e294944e4b466234b4c3184928882b15d41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1586706666688147,
+          "checkedAt": "2026-12-18T03:21:13.147Z",
+          "recordingId": "apple_music:1405453242",
+          "artist": "Sounds from the Ground",
+          "song": "Inner World",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/f3/28/4af3285b-2e99-c936-226a-05931f82073a/mzaf_4962794597159191984.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33db7f77f8cb7f8eb921bb80bb963f824cceecb3c83dfb5db4804253d9877518"
+        },
+        "metadataSha256": "37c8d0141d1eb12b3ac8346d4d39c9cf9ee6ff15e52ca584f71e2b048dc58b65",
+        "anchorRecordingId": "apple_music:1405453050",
+        "anchorArtistName": "Sounds from the Ground",
+        "anchorTrackName": "Lean on Me"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Perpetual Dawn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/4f/4e/654f4e38-f680-85e4-41b3-1e18b581242b/mzaf_8877819337276618950.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/d9/94/e6d994a2-585a-4940-ff6d-5b4d73b330b2/06UMGIM03957.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-01-24",
+        "duration_sec": "572.293",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "source_url": "https://music.apple.com/de/album/perpetual-dawn/1452851519?i=1452851536&uo=4",
+        "recording_id": "apple_music:1452851536",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Perpetual Dawn",
+        "recordingUrl": "https://music.apple.com/de/album/perpetual-dawn/1452851519?i=1452851536&uo=4",
+        "recordingId": "apple_music:1452851536",
+        "provider": "apple_music",
+        "appleTrackId": "1452851536",
+        "releaseTitle": "The Orb's Adventures Beyond the Ultraworld",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/4f/4e/654f4e38-f680-85e4-41b3-1e18b581242b/mzaf_8877819337276618950.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "evidenceLabel": "The Orb's Adventures Beyond the Ultraworld",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452851519",
+        "appleArtistId": "77255",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/de/album/perpetual-dawn/1452851519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Orb"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:09.404Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/4f/4e/654f4e38-f680-85e4-41b3-1e18b581242b/mzaf_8877819337276618950.plus.aac.p.m4a",
+          "sha256": "16c01aa41e8031ed1957068da8e47729a3fc4252132c3826f829845998a1ed5b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c0713dacb9e816b6f35e67712a70442dd26ecdc91734980646f8fcb1d948b86d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.183007537656908,
+          "checkedAt": "2026-12-18T03:22:09.404Z",
+          "recordingId": "apple_music:1452851536",
+          "artist": "The Orb",
+          "song": "Perpetual Dawn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/4f/4e/654f4e38-f680-85e4-41b3-1e18b581242b/mzaf_8877819337276618950.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5560be2a81409958be5597173b020dd41deea8428f15f4106a08895f273e62ac"
+        },
+        "metadataSha256": "e0c69e56b2fe6e405ec7baad228b7d5070303893c50e8fed3bf92db87b331962",
+        "anchorRecordingId": "apple_music:1452851522",
+        "anchorArtistName": "The Orb",
+        "anchorTrackName": "Little Fluffy Clouds"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Into the Fourth Dimension: Essenes in Starlight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/3e/8e/173e8e94-4b9a-0c47-0e45-c4bc53417faf/mzaf_16166254083364094747.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/d9/94/e6d994a2-585a-4940-ff6d-5b4d73b330b2/06UMGIM03957.rgb.jpg/600x600bb.jpg",
+        "release_date": "1991-04-02",
+        "duration_sec": "555.907",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "source_url": "https://music.apple.com/gb/album/into-the-fourth-dimension-essenes-in-starlight/1452851519?i=1452851539&uo=4",
+        "recording_id": "apple_music:1452851539",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "The Orb",
+        "song": "Into the Fourth Dimension: Essenes in Starlight",
+        "recordingUrl": "https://music.apple.com/gb/album/into-the-fourth-dimension-essenes-in-starlight/1452851519?i=1452851539&uo=4",
+        "recordingId": "apple_music:1452851539",
+        "provider": "apple_music",
+        "appleTrackId": "1452851539",
+        "releaseTitle": "The Orb's Adventures Beyond the Ultraworld",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/3e/8e/173e8e94-4b9a-0c47-0e45-c4bc53417faf/mzaf_16166254083364094747.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/little-fluffy-clouds/1452851519?i=1452851522&uo=4",
+        "evidenceLabel": "The Orb's Adventures Beyond the Ultraworld",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452851519",
+        "appleArtistId": "77255",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/into-the-fourth-dimension-essenes-in-starlight/1452851519",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Orb"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:07.508Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/3e/8e/173e8e94-4b9a-0c47-0e45-c4bc53417faf/mzaf_16166254083364094747.plus.aac.p.m4a",
+          "sha256": "83e0b66fd36db117409293f9b54fa24f8294688808e48383143480b59bda7e9b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c0713dacb9e816b6f35e67712a70442dd26ecdc91734980646f8fcb1d948b86d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1648702736612915,
+          "checkedAt": "2026-12-18T03:22:07.508Z",
+          "recordingId": "apple_music:1452851539",
+          "artist": "The Orb",
+          "song": "Into the Fourth Dimension: Essenes in Starlight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/3e/8e/173e8e94-4b9a-0c47-0e45-c4bc53417faf/mzaf_16166254083364094747.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22b89e2fb2c8deb3159fb9b6616cb989fec10e87323dc205c6fd518c1feaaef8"
+        },
+        "metadataSha256": "6b6b8f13dc7a21d5e9e3a615a42d78ae0347292155c1186bd8442d2b80b7f775",
+        "anchorRecordingId": "apple_music:1452851522",
+        "anchorArtistName": "The Orb",
+        "anchorTrackName": "Little Fluffy Clouds"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Insanity Sect",
+        "song": "Choctaw Ridge",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4c/7b/70/4c7b707d-7d8f-89be-681c-1738d1d1bbfe/mzaf_5337832835878395181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/8f/e6/aa8fe665-d9c1-b4f0-422a-4f815d4b3b09/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-04-10",
+        "duration_sec": "748.093",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/choctaw-ridge/1681693124",
+        "source_url": "https://music.apple.com/us/album/choctaw-ridge/1681693124?i=1681693246&uo=4",
+        "recording_id": "apple_music:1681693246",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Insanity Sect",
+        "song": "Choctaw Ridge",
+        "recordingUrl": "https://music.apple.com/us/album/choctaw-ridge/1681693124?i=1681693246&uo=4",
+        "recordingId": "apple_music:1681693246",
+        "provider": "apple_music",
+        "appleTrackId": "1681693246",
+        "releaseTitle": "Beyond Ambient Dub - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4c/7b/70/4c7b707d-7d8f-89be-681c-1738d1d1bbfe/mzaf_5337832835878395181.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/choctaw-ridge/1681693124",
+        "evidenceLabel": "Apple Music · Beyond Ambient Dub - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1681693124",
+        "appleArtistId": "35757974",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/choctaw-ridge/1681693124",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Insanity Sect"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:26.139Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4c/7b/70/4c7b707d-7d8f-89be-681c-1738d1d1bbfe/mzaf_5337832835878395181.plus.aac.p.m4a",
+          "sha256": "4a142b7ef1d5958619b2646fffc415e88e12424725ae6ed963b928f5596ff2f1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dcd40b8fded26c357b44ec17baa1963f3796335f4b3eec2ad3276339a31f150c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1437800160083538,
+          "checkedAt": "2026-12-18T03:17:26.139Z",
+          "recordingId": "apple_music:1681693246",
+          "artist": "Insanity Sect",
+          "song": "Choctaw Ridge",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4c/7b/70/4c7b707d-7d8f-89be-681c-1738d1d1bbfe/mzaf_5337832835878395181.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "93b88111a66c9b02f621729ad5035f58803d563f11a5fcd4bcce1001e397ccc7"
+        },
+        "metadataSha256": "04adf07ae4cbb595dc32bca64f72ff1f814d7a8719e9f61859bbe6d6c9d0f7c0"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "OWA",
+        "song": "A Look That Contains The History Of Man",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/81/b7/c381b7a3-a616-f12c-ed96-2df065763ada/mzaf_6615997092126159885.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/c7/36/71c73665-80c0-7f73-a055-ca07c74f6d3f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-12-12",
+        "duration_sec": "816.0",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/return-to-derangement/1858939464?i=1858939465&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-look-that-contains-the-history-of-man/1858939464?i=1858939466&uo=4",
+        "recording_id": "apple_music:1858939466",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "OWA",
+        "song": "A Look That Contains The History Of Man",
+        "recordingUrl": "https://music.apple.com/us/album/a-look-that-contains-the-history-of-man/1858939464?i=1858939466&uo=4",
+        "recordingId": "apple_music:1858939466",
+        "provider": "apple_music",
+        "appleTrackId": "1858939466",
+        "releaseTitle": "In Memoriam - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/81/b7/c381b7a3-a616-f12c-ed96-2df065763ada/mzaf_6615997092126159885.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/return-to-derangement/1858939464?i=1858939465&uo=4",
+        "evidenceLabel": "In Memoriam - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1858939464",
+        "appleArtistId": "1858879124",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/a-look-that-contains-the-history-of-man/1858939464",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "OWA"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:38.866Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/81/b7/c381b7a3-a616-f12c-ed96-2df065763ada/mzaf_6615997092126159885.plus.aac.p.m4a",
+          "sha256": "85f70d123937b8dfc8feb343e913bb96ec607283ef963e4afa5c3996706d1e92",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3b5e1591174a597b42ef0c466d85102296f80b24d07b06df4c44a8ee9e773d64",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13561773800062,
+          "checkedAt": "2026-12-18T03:25:38.866Z",
+          "recordingId": "apple_music:1858939466",
+          "artist": "OWA",
+          "song": "A Look That Contains The History Of Man",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/81/b7/c381b7a3-a616-f12c-ed96-2df065763ada/mzaf_6615997092126159885.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be4c2822e255fe770ad4237dcaa72b192e0d00fd3abf4be69c40fff3b745c146"
+        },
+        "metadataSha256": "a0d0ba90a74d1d267bf7e69405632fddd4b84c7ac9ef282a2363f9bab8b69dc9",
+        "anchorRecordingId": "apple_music:1858939465",
+        "anchorArtistName": "OWA",
+        "anchorTrackName": "Return to Derangement"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Woob",
+        "song": "Strange Air",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/24/91/f1249157-3571-e7a1-5491-f09ce65f2054/mzaf_11188008283711149232.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/92/99/3a/92993aab-e9d1-c974-8928-104ea34ea1b5/859702444847_cover.jpg/600x600bb.jpg",
+        "release_date": "1994-07-01",
+        "duration_sec": "621.587",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "source_url": "https://music.apple.com/us/album/strange-air/340957820?i=340957955&uo=4",
+        "recording_id": "apple_music:340957955",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Woob",
+        "song": "Strange Air",
+        "recordingUrl": "https://music.apple.com/us/album/strange-air/340957820?i=340957955&uo=4",
+        "recordingId": "apple_music:340957955",
+        "provider": "apple_music",
+        "appleTrackId": "340957955",
+        "releaseTitle": "Woob 1194",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/24/91/f1249157-3571-e7a1-5491-f09ce65f2054/mzaf_11188008283711149232.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "evidenceLabel": "Woob 1194",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "340957820",
+        "appleArtistId": "340957864",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/strange-air/340957820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Woob"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:56.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/24/91/f1249157-3571-e7a1-5491-f09ce65f2054/mzaf_11188008283711149232.plus.aac.p.m4a",
+          "sha256": "786721ae33d6ca8cee00da2c338fa9b0a9e6741e77fcbb258bd8a52e2c438044",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d494029a7b0fdd9e6da3091783162a63c74f8e08bb5515b26ba21ab181ca0dc6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106739039334054,
+          "checkedAt": "2026-12-18T03:25:56.583Z",
+          "recordingId": "apple_music:340957955",
+          "artist": "Woob",
+          "song": "Strange Air",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/24/91/f1249157-3571-e7a1-5491-f09ce65f2054/mzaf_11188008283711149232.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "35c1bb3fecb6624f1d14a69bb52adb4884c9e024c5009e4790b30d304c2a7ede"
+        },
+        "metadataSha256": "8229056dac625528ea2c20a9aa4d379c0a3cba8903ad59d1964892c36969f643",
+        "anchorRecordingId": "apple_music:340957927",
+        "anchorArtistName": "Woob",
+        "anchorTrackName": "Odonna"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Woob",
+        "song": "Emperor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/38/38/ad3838df-9469-9b2a-e02b-f5ad24ae66f1/mzaf_5423873577356962511.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/92/99/3a/92993aab-e9d1-c974-8928-104ea34ea1b5/859702444847_cover.jpg/600x600bb.jpg",
+        "release_date": "1994-07-01",
+        "duration_sec": "353.533",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "source_url": "https://music.apple.com/us/album/emperor/340957820?i=340957962&uo=4",
+        "recording_id": "apple_music:340957962",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Woob",
+        "song": "Emperor",
+        "recordingUrl": "https://music.apple.com/us/album/emperor/340957820?i=340957962&uo=4",
+        "recordingId": "apple_music:340957962",
+        "provider": "apple_music",
+        "appleTrackId": "340957962",
+        "releaseTitle": "Woob 1194",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/38/38/ad3838df-9469-9b2a-e02b-f5ad24ae66f1/mzaf_5423873577356962511.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "evidenceLabel": "Woob 1194",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "340957820",
+        "appleArtistId": "340957864",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/emperor/340957820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Woob"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:58.198Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/38/38/ad3838df-9469-9b2a-e02b-f5ad24ae66f1/mzaf_5423873577356962511.plus.aac.p.m4a",
+          "sha256": "3033e5656d8e1176840110dac115e9187f4bd4a5a10831f10db828545130a08d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d494029a7b0fdd9e6da3091783162a63c74f8e08bb5515b26ba21ab181ca0dc6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1853583833413666,
+          "checkedAt": "2026-12-18T03:25:58.198Z",
+          "recordingId": "apple_music:340957962",
+          "artist": "Woob",
+          "song": "Emperor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/38/38/ad3838df-9469-9b2a-e02b-f5ad24ae66f1/mzaf_5423873577356962511.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0d8975c596bed340b3a1a4cf7600fef71cee27d690fccc2e313d3e4acbd953cd"
+        },
+        "metadataSha256": "8229056dac625528ea2c20a9aa4d379c0a3cba8903ad59d1964892c36969f643",
+        "anchorRecordingId": "apple_music:340957927",
+        "anchorArtistName": "Woob",
+        "anchorTrackName": "Odonna"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Pitch Black",
+        "song": "Freefall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/88/19/48881955-d849-dbad-e9b8-8d0422bd850c/mzaf_13605946820037936547.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/34/ab/5334ab30-64ce-4802-eabc-09a359bfa2ca/mzi.yszvdiqi.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "344.867",
+        "artist_genre": "ambient dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ape-to-angel/78617986?i=78617853&uo=4",
+        "source_url": "https://music.apple.com/us/album/freefall/78617986?i=78617877&uo=4",
+        "recording_id": "apple_music:78617877",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Pitch Black",
+        "song": "Freefall",
+        "recordingUrl": "https://music.apple.com/us/album/freefall/78617986?i=78617877&uo=4",
+        "recordingId": "apple_music:78617877",
+        "provider": "apple_music",
+        "appleTrackId": "78617877",
+        "releaseTitle": "Ape to Angel",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/88/19/48881955-d849-dbad-e9b8-8d0422bd850c/mzaf_13605946820037936547.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ape-to-angel/78617986?i=78617853&uo=4",
+        "evidenceLabel": "Ape to Angel",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "78617986",
+        "appleArtistId": "89763321",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/freefall/78617986",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pitch Black"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:42.666Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/88/19/48881955-d849-dbad-e9b8-8d0422bd850c/mzaf_13605946820037936547.plus.aac.p.m4a",
+          "sha256": "13396d78b9d19601a1352b4a560fbe7decf8bf6732545fbeaedae4ec1b36236f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0cecce631a6163714f63479b0c8acbec1e9fa438de500dafbfe83758ada38d8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1852207640065706,
+          "checkedAt": "2026-12-18T03:25:42.666Z",
+          "recordingId": "apple_music:78617877",
+          "artist": "Pitch Black",
+          "song": "Freefall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/88/19/48881955-d849-dbad-e9b8-8d0422bd850c/mzaf_13605946820037936547.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08dba4522679ffbad5ec32df7fb49e087f7120597b9542bb3aa263a9ad1e78e4"
+        },
+        "metadataSha256": "b35f54bdc4f4b4afc2877ad9009693fcfc786a994a7c83ec9e4ae15f110c39be",
+        "anchorRecordingId": "apple_music:78617853",
+        "anchorArtistName": "Pitch Black",
+        "anchorTrackName": "Ape to Angel"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T01:13:11.739Z",
+  "checkedAt": "2026-12-18T03:25:58.198Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1784299476",

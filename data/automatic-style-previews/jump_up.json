@@ -1519,12 +1519,1024 @@
           "receiptSha256": "04b7ebdb5ad42faa00f073140f5504efb71f5b19fb68358d5f5e7f5b746976e3"
         }
       }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Magness",
+        "song": "Grandma",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/c8/9f/02c89ff7-1261-c4ec-e550-ee687f7b3370/mzaf_17331938327280800330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/45/af/54/45af549c-a29d-ff69-f6c0-78961e3ef76d/cover_10114685.jpg/600x600bb.jpg",
+        "release_date": "2016-12-19",
+        "duration_sec": "260.0",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/junglist/1174284362?i=1174285298&uo=4",
+        "source_url": "https://music.apple.com/gb/album/grandma/1174284362?i=1174285481&uo=4",
+        "recording_id": "apple_music:1174285481",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Magness",
+        "song": "Grandma",
+        "recordingUrl": "https://music.apple.com/gb/album/grandma/1174284362?i=1174285481&uo=4",
+        "recordingId": "apple_music:1174285481",
+        "provider": "apple_music",
+        "appleTrackId": "1174285481",
+        "releaseTitle": "Jump up Injection, Vol. 28",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/c8/9f/02c89ff7-1261-c4ec-e550-ee687f7b3370/mzaf_17331938327280800330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/junglist/1174284362?i=1174285298&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 28",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1174284362",
+        "appleArtistId": "170331892",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/grandma/1174284362",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magness"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:30.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/c8/9f/02c89ff7-1261-c4ec-e550-ee687f7b3370/mzaf_17331938327280800330.plus.aac.p.m4a",
+          "sha256": "522010d53352de241d77a0cc66108dc42628937ab5984ed1e6b14469a53822f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cee110966b92eaadbc2ff72caa4be0d365f3349c9cf5a6810e2b2c0b57676e96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.156025702006267,
+          "checkedAt": "2026-12-18T03:29:30.931Z",
+          "recordingId": "apple_music:1174285481",
+          "artist": "Magness",
+          "song": "Grandma",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/c8/9f/02c89ff7-1261-c4ec-e550-ee687f7b3370/mzaf_17331938327280800330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e5f988c571fcbb11baf7f0c512f3ac0e809bf5dadc036c02a1d5419cc3387d7"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1174285298",
+        "anchorArtistName": "Magness",
+        "anchorTrackName": "Junglist"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Magness",
+        "song": "Diclonius",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/8a/a0/d38aa0a6-3c59-3c8f-ec42-c7b8e7dd2e60/mzaf_4488220385218787398.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/45/af/54/45af549c-a29d-ff69-f6c0-78961e3ef76d/cover_10114685.jpg/600x600bb.jpg",
+        "release_date": "2016-12-30",
+        "duration_sec": "266.358",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/junglist/1174284362?i=1174285298&uo=4",
+        "source_url": "https://music.apple.com/gb/album/diclonius/1174284362?i=1174285484&uo=4",
+        "recording_id": "apple_music:1174285484",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Magness",
+        "song": "Diclonius",
+        "recordingUrl": "https://music.apple.com/gb/album/diclonius/1174284362?i=1174285484&uo=4",
+        "recordingId": "apple_music:1174285484",
+        "provider": "apple_music",
+        "appleTrackId": "1174285484",
+        "releaseTitle": "Jump up Injection, Vol. 28",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/8a/a0/d38aa0a6-3c59-3c8f-ec42-c7b8e7dd2e60/mzaf_4488220385218787398.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/junglist/1174284362?i=1174285298&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 28",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1174284362",
+        "appleArtistId": "170331892",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/diclonius/1174284362",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magness"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:33.301Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/8a/a0/d38aa0a6-3c59-3c8f-ec42-c7b8e7dd2e60/mzaf_4488220385218787398.plus.aac.p.m4a",
+          "sha256": "e8bf530601176b586a734e7d2b799be53f04f3a42502846b9c68dd4e54912670",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cee110966b92eaadbc2ff72caa4be0d365f3349c9cf5a6810e2b2c0b57676e96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1419316489995035,
+          "checkedAt": "2026-12-18T03:29:33.301Z",
+          "recordingId": "apple_music:1174285484",
+          "artist": "Magness",
+          "song": "Diclonius",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/8a/a0/d38aa0a6-3c59-3c8f-ec42-c7b8e7dd2e60/mzaf_4488220385218787398.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa5cc275b72d01166160effa701577c5fe44607a1496a5cb062136a95d5a396c"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1174285298",
+        "anchorArtistName": "Magness",
+        "anchorTrackName": "Junglist"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Devoid",
+        "song": "Incantation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/c8/76/38/c87638e4-905c-60d7-a724-99be529de0f3/mzaf_4788896215718678647.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/c4/84/96c484d5-a3c1-08df-8030-2db4939f5a76/cover_10118823.jpg/600x600bb.jpg",
+        "release_date": "2017-02-13",
+        "duration_sec": "286.632",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/hitori/1205898927?i=1205899821&uo=4",
+        "source_url": "https://music.apple.com/br/album/incantation/1205898927?i=1205899830&uo=4",
+        "recording_id": "apple_music:1205899830",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Devoid",
+        "song": "Incantation",
+        "recordingUrl": "https://music.apple.com/br/album/incantation/1205898927?i=1205899830&uo=4",
+        "recordingId": "apple_music:1205899830",
+        "provider": "apple_music",
+        "appleTrackId": "1205899830",
+        "releaseTitle": "Jump up Injection, Vol. 30",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/c8/76/38/c87638e4-905c-60d7-a724-99be529de0f3/mzaf_4788896215718678647.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/hitori/1205898927?i=1205899821&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 30",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1205898927",
+        "appleArtistId": "267200164",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/br/album/incantation/1205898927",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Devoid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:37.694Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/c8/76/38/c87638e4-905c-60d7-a724-99be529de0f3/mzaf_4788896215718678647.plus.aac.p.m4a",
+          "sha256": "86898a68fbd99ce39aca6c6fd50160f8b5971938cd227289854be4c4ff40f404",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf420ace157e4c5fc89cb67832654768592c28e205946540f5f5fd3690e27bc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181433268332015,
+          "checkedAt": "2026-12-18T03:29:37.694Z",
+          "recordingId": "apple_music:1205899830",
+          "artist": "Devoid",
+          "song": "Incantation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/c8/76/38/c87638e4-905c-60d7-a724-99be529de0f3/mzaf_4788896215718678647.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8051422c9dc25d7e2e5c01cf8e3076b9d03090c9e02c805426ac72253e460e08"
+        },
+        "metadataSha256": "c0b6d6144a9878c383263f26b1c3b8e4daa414de73b7e8709db6f3dcea89fc64",
+        "anchorRecordingId": "apple_music:1205899821",
+        "anchorArtistName": "Devoid",
+        "anchorTrackName": "Hitori"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Joy Mobility",
+        "song": "Goast",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/b8/6a/41b86af8-55ac-5fed-47b7-5fa2d9592ccf/mzaf_3959394999714051236.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/c4/84/96c484d5-a3c1-08df-8030-2db4939f5a76/cover_10118823.jpg/600x600bb.jpg",
+        "release_date": "2017-03-06",
+        "duration_sec": "307.619",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/whoa/1205898927?i=1205899828&uo=4",
+        "source_url": "https://music.apple.com/br/album/goast/1205898927?i=1205899831&uo=4",
+        "recording_id": "apple_music:1205899831",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Joy Mobility",
+        "song": "Goast",
+        "recordingUrl": "https://music.apple.com/br/album/goast/1205898927?i=1205899831&uo=4",
+        "recordingId": "apple_music:1205899831",
+        "provider": "apple_music",
+        "appleTrackId": "1205899831",
+        "releaseTitle": "Jump up Injection, Vol. 30",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/b8/6a/41b86af8-55ac-5fed-47b7-5fa2d9592ccf/mzaf_3959394999714051236.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/whoa/1205898927?i=1205899828&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 30",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1205898927",
+        "appleArtistId": "844195059",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/br/album/goast/1205898927",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joy Mobility"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:35.579Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/b8/6a/41b86af8-55ac-5fed-47b7-5fa2d9592ccf/mzaf_3959394999714051236.plus.aac.p.m4a",
+          "sha256": "df997185b002f41e9a965284e3febf47a51aec0839de32200cc33c74aed1e5e3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf420ace157e4c5fc89cb67832654768592c28e205946540f5f5fd3690e27bc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2004094763342086,
+          "checkedAt": "2026-12-18T03:29:35.579Z",
+          "recordingId": "apple_music:1205899831",
+          "artist": "Joy Mobility",
+          "song": "Goast",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/41/b8/6a/41b86af8-55ac-5fed-47b7-5fa2d9592ccf/mzaf_3959394999714051236.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b0cbb302e80a5617e7aa8a21920a6f73f38a0c6908595403d1f14ebd1f603f51"
+        },
+        "metadataSha256": "c0b6d6144a9878c383263f26b1c3b8e4daa414de73b7e8709db6f3dcea89fc64",
+        "anchorRecordingId": "apple_music:1205899828",
+        "anchorArtistName": "Joy Mobility",
+        "anchorTrackName": "Whoa"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Tomoyoshi",
+        "song": "Pigeon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c4/58/eec458a4-63b7-6e37-a21a-4d590ce135ff/mzaf_2284440735586385529.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/f1/4f/a3f14fc6-c55b-7d01-f982-6d2a75a2ca85/cover_10124318.jpg/600x600bb.jpg",
+        "release_date": "2017-08-07",
+        "duration_sec": "290.743",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bassline-factory/1263463111?i=1263463338&uo=4",
+        "source_url": "https://music.apple.com/gb/album/pigeon/1263463111?i=1263463333&uo=4",
+        "recording_id": "apple_music:1263463333",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Tomoyoshi",
+        "song": "Pigeon",
+        "recordingUrl": "https://music.apple.com/gb/album/pigeon/1263463111?i=1263463333&uo=4",
+        "recordingId": "apple_music:1263463333",
+        "provider": "apple_music",
+        "appleTrackId": "1263463333",
+        "releaseTitle": "Jump Up Injection, Vol. 32",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c4/58/eec458a4-63b7-6e37-a21a-4d590ce135ff/mzaf_2284440735586385529.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bassline-factory/1263463111?i=1263463338&uo=4",
+        "evidenceLabel": "Jump Up Injection, Vol. 32",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1263463111",
+        "appleArtistId": "840157802",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/pigeon/1263463111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tomoyoshi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:34.053Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c4/58/eec458a4-63b7-6e37-a21a-4d590ce135ff/mzaf_2284440735586385529.plus.aac.p.m4a",
+          "sha256": "7ea070ae245a110754c851bdd3017f91c9599a9a6e36b5d3f0e29ba97560beed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b97d1dc68806aac56090518ee84859d2969060282dd42fb77407cb9b788b1cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1483212593334384,
+          "checkedAt": "2026-12-18T03:29:34.053Z",
+          "recordingId": "apple_music:1263463333",
+          "artist": "Tomoyoshi",
+          "song": "Pigeon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c4/58/eec458a4-63b7-6e37-a21a-4d590ce135ff/mzaf_2284440735586385529.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "055423a1deeecec0804b10570f8f6e13441afe1d7a28f5ce21ad9dc16529cb72"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1263463338",
+        "anchorArtistName": "Tomoyoshi",
+        "anchorTrackName": "Bassline Factory"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Tomoyoshi",
+        "song": "Game Brain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/79/ee/17/79ee17cb-b8e3-01fa-7e6b-260fc2559d2e/mzaf_3301258280341481754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/f1/4f/a3f14fc6-c55b-7d01-f982-6d2a75a2ca85/cover_10124318.jpg/600x600bb.jpg",
+        "release_date": "2017-08-07",
+        "duration_sec": "268.8",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bassline-factory/1263463111?i=1263463338&uo=4",
+        "source_url": "https://music.apple.com/gb/album/game-brain/1263463111?i=1263463343&uo=4",
+        "recording_id": "apple_music:1263463343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Tomoyoshi",
+        "song": "Game Brain",
+        "recordingUrl": "https://music.apple.com/gb/album/game-brain/1263463111?i=1263463343&uo=4",
+        "recordingId": "apple_music:1263463343",
+        "provider": "apple_music",
+        "appleTrackId": "1263463343",
+        "releaseTitle": "Jump Up Injection, Vol. 32",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/79/ee/17/79ee17cb-b8e3-01fa-7e6b-260fc2559d2e/mzaf_3301258280341481754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bassline-factory/1263463111?i=1263463338&uo=4",
+        "evidenceLabel": "Jump Up Injection, Vol. 32",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1263463111",
+        "appleArtistId": "840157802",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/game-brain/1263463111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tomoyoshi"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:40.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/79/ee/17/79ee17cb-b8e3-01fa-7e6b-260fc2559d2e/mzaf_3301258280341481754.plus.aac.p.m4a",
+          "sha256": "31695aa4ee90c0678d0353cc502748a9b1e7984cc450b94fc36fc3c42bbe9850",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b97d1dc68806aac56090518ee84859d2969060282dd42fb77407cb9b788b1cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1367075366644364,
+          "checkedAt": "2026-12-18T03:29:40.803Z",
+          "recordingId": "apple_music:1263463343",
+          "artist": "Tomoyoshi",
+          "song": "Game Brain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/79/ee/17/79ee17cb-b8e3-01fa-7e6b-260fc2559d2e/mzaf_3301258280341481754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7f5c4439a41b7c048ac92d65918d9b06d6e9eb49f6b7eaea8eccfb50f4e7998"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1263463338",
+        "anchorArtistName": "Tomoyoshi",
+        "anchorTrackName": "Bassline Factory"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Z3nit",
+        "song": "Wonders of Space",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b8/8a/b6/b88ab6f4-e4a6-7cd3-7ef7-0f346c59212a/mzaf_7021875837234655053.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f8/de/63/f8de630c-b6a2-68c0-e414-bb84037cbcf7/cover_10129809.jpg/600x600bb.jpg",
+        "release_date": "2017-12-04",
+        "duration_sec": "322.289",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/danger/1313692879?i=1313693210&uo=4",
+        "source_url": "https://music.apple.com/gb/album/wonders-of-space/1313692879?i=1313693222&uo=4",
+        "recording_id": "apple_music:1313693222",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Z3nit",
+        "song": "Wonders of Space",
+        "recordingUrl": "https://music.apple.com/gb/album/wonders-of-space/1313692879?i=1313693222&uo=4",
+        "recordingId": "apple_music:1313693222",
+        "provider": "apple_music",
+        "appleTrackId": "1313693222",
+        "releaseTitle": "Jump up Injection, Vol. 33",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b8/8a/b6/b88ab6f4-e4a6-7cd3-7ef7-0f346c59212a/mzaf_7021875837234655053.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/danger/1313692879?i=1313693210&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 33",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1313692879",
+        "appleArtistId": "1313693211",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/wonders-of-space/1313692879",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Z3nit"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:37.956Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b8/8a/b6/b88ab6f4-e4a6-7cd3-7ef7-0f346c59212a/mzaf_7021875837234655053.plus.aac.p.m4a",
+          "sha256": "6ac620e74c5e3bf6e4d6c183f76fa3de70ec872ca5352c2dc1ca217db9efeba7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "503f4cdcc3a54756a0acc74f4240c47431799bfae718073621f1f01361a50663",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186931064322161,
+          "checkedAt": "2026-12-18T03:29:37.956Z",
+          "recordingId": "apple_music:1313693222",
+          "artist": "Z3nit",
+          "song": "Wonders of Space",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b8/8a/b6/b88ab6f4-e4a6-7cd3-7ef7-0f346c59212a/mzaf_7021875837234655053.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "788754c5da36b2a9d2fccc90f93b9551f3076b3e008c4435977ca51d79fba467"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1313693210",
+        "anchorArtistName": "Z3nit",
+        "anchorTrackName": "Danger"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "MONSS",
+        "song": "Undead",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/77/df/e577df70-3a96-6cd5-79c3-f134899da8ef/mzaf_11666374363229481773.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b8/1b/6b/b81b6b6a-dce6-c2b2-2a54-82ab0db3ae99/cover_10143498.jpg/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "263.318",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/redline/1444450649?i=1444450650&uo=4",
+        "source_url": "https://music.apple.com/gb/album/undead/1444450649?i=1444450654&uo=4",
+        "recording_id": "apple_music:1444450654",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "MONSS",
+        "song": "Undead",
+        "recordingUrl": "https://music.apple.com/gb/album/undead/1444450649?i=1444450654&uo=4",
+        "recordingId": "apple_music:1444450654",
+        "provider": "apple_music",
+        "appleTrackId": "1444450654",
+        "releaseTitle": "Jump Up Injection, Vol. 36",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/77/df/e577df70-3a96-6cd5-79c3-f134899da8ef/mzaf_11666374363229481773.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/redline/1444450649?i=1444450650&uo=4",
+        "evidenceLabel": "Jump Up Injection, Vol. 36",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444450649",
+        "appleArtistId": "1442193227",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/undead/1444450649",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MONSS"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:32.621Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/77/df/e577df70-3a96-6cd5-79c3-f134899da8ef/mzaf_11666374363229481773.plus.aac.p.m4a",
+          "sha256": "6f93ef3eded40fc80dce741b9cb50686444c7544f99d022630bdd8172f908d8c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6014ff8535ceb4941a6b95aa707b736967b3e82009d4c00afeb6eeddd80ecc72",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1441269750055887,
+          "checkedAt": "2026-12-18T03:29:32.621Z",
+          "recordingId": "apple_music:1444450654",
+          "artist": "MONSS",
+          "song": "Undead",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/77/df/e577df70-3a96-6cd5-79c3-f134899da8ef/mzaf_11666374363229481773.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab24dce7db5cc698cb40b820879caa4c445bf91b4dd290eb05b19347305e14f2"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1444450650",
+        "anchorArtistName": "MONSS",
+        "anchorTrackName": "Redline"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "MONSS",
+        "song": "Porno Movie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/2b/5e/6c2b5e9e-fc4c-db39-8890-405b3ebc6857/mzaf_15239341713946435326.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b8/1b/6b/b81b6b6a-dce6-c2b2-2a54-82ab0db3ae99/cover_10143498.jpg/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "202.631",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/redline/1444450649?i=1444450650&uo=4",
+        "source_url": "https://music.apple.com/gb/album/porno-movie/1444450649?i=1444450658&uo=4",
+        "recording_id": "apple_music:1444450658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "MONSS",
+        "song": "Porno Movie",
+        "recordingUrl": "https://music.apple.com/gb/album/porno-movie/1444450649?i=1444450658&uo=4",
+        "recordingId": "apple_music:1444450658",
+        "provider": "apple_music",
+        "appleTrackId": "1444450658",
+        "releaseTitle": "Jump Up Injection, Vol. 36",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/2b/5e/6c2b5e9e-fc4c-db39-8890-405b3ebc6857/mzaf_15239341713946435326.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/redline/1444450649?i=1444450650&uo=4",
+        "evidenceLabel": "Jump Up Injection, Vol. 36",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444450649",
+        "appleArtistId": "1442193227",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/porno-movie/1444450649",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MONSS"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:36.808Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/2b/5e/6c2b5e9e-fc4c-db39-8890-405b3ebc6857/mzaf_15239341713946435326.plus.aac.p.m4a",
+          "sha256": "5d049dbe12cfacee5f60db3e2c7ceb54c686f1183d38777b117c1076c9f1621d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6014ff8535ceb4941a6b95aa707b736967b3e82009d4c00afeb6eeddd80ecc72",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14583695799551,
+          "checkedAt": "2026-12-18T03:29:36.808Z",
+          "recordingId": "apple_music:1444450658",
+          "artist": "MONSS",
+          "song": "Porno Movie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/2b/5e/6c2b5e9e-fc4c-db39-8890-405b3ebc6857/mzaf_15239341713946435326.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d8788c3c7a09548950db21544581aef167886108c02f32c376152c9a4022809"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1444450650",
+        "anchorArtistName": "MONSS",
+        "anchorTrackName": "Redline"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "SkankAge",
+        "song": "Memories",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/7c/28/c57c281a-5ceb-b2a5-49bc-68eb67632e09/mzaf_5721780821050535246.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bd/c8/01/bdc801cb-5ae9-e9f9-6c52-6c2205329349/cover_10150645.jpg/600x600bb.jpg",
+        "release_date": "2019-02-11",
+        "duration_sec": "253.714",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/benzodiazepines/1458589787?i=1458589789&uo=4",
+        "source_url": "https://music.apple.com/gb/album/memories/1458589787?i=1458589793&uo=4",
+        "recording_id": "apple_music:1458589793",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "SkankAge",
+        "song": "Memories",
+        "recordingUrl": "https://music.apple.com/gb/album/memories/1458589787?i=1458589793&uo=4",
+        "recordingId": "apple_music:1458589793",
+        "provider": "apple_music",
+        "appleTrackId": "1458589793",
+        "releaseTitle": "Jump up Injection, Vol. 37",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/7c/28/c57c281a-5ceb-b2a5-49bc-68eb67632e09/mzaf_5721780821050535246.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/benzodiazepines/1458589787?i=1458589789&uo=4",
+        "evidenceLabel": "Jump up Injection, Vol. 37",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458589787",
+        "appleArtistId": "1062626963",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/memories/1458589787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SkankAge"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:32.977Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/7c/28/c57c281a-5ceb-b2a5-49bc-68eb67632e09/mzaf_5721780821050535246.plus.aac.p.m4a",
+          "sha256": "b895b16a213c650eb3d0e256d1db4248e07c7a8a821fe86861e495d983ec6821",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a125b5d45ab033bdb8cd7c2ed8616cd503318899a237eb106892142168360ece",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145771187671155,
+          "checkedAt": "2026-12-18T03:29:32.977Z",
+          "recordingId": "apple_music:1458589793",
+          "artist": "SkankAge",
+          "song": "Memories",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/7c/28/c57c281a-5ceb-b2a5-49bc-68eb67632e09/mzaf_5721780821050535246.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28444a1c547434280b238dd42c98b7af5406b3bfad33d82fc2999ad7b54e3a81"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1458589789",
+        "anchorArtistName": "SkankAge",
+        "anchorTrackName": "Benzodiazepines"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Jexin",
+        "song": "Motivate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/70/46/e0/7046e018-1f0a-8e2c-d33c-61b50e0ce126/mzaf_11747360312009328789.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/62/a9/65/62a96531-4350-a6b3-1cc0-bf10717c0cbe/cover_10154046.jpg/600x600bb.jpg",
+        "release_date": "2019-08-19",
+        "duration_sec": "312.686",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/together/1476286294?i=1476286295&uo=4",
+        "source_url": "https://music.apple.com/gb/album/motivate/1476286294?i=1476286300&uo=4",
+        "recording_id": "apple_music:1476286300",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Jexin",
+        "song": "Motivate",
+        "recordingUrl": "https://music.apple.com/gb/album/motivate/1476286294?i=1476286300&uo=4",
+        "recordingId": "apple_music:1476286300",
+        "provider": "apple_music",
+        "appleTrackId": "1476286300",
+        "releaseTitle": "Jump Up Injection, Vol. 38",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/70/46/e0/7046e018-1f0a-8e2c-d33c-61b50e0ce126/mzaf_11747360312009328789.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/together/1476286294?i=1476286295&uo=4",
+        "evidenceLabel": "Jump Up Injection, Vol. 38",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1476286294",
+        "appleArtistId": "1443763830",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/motivate/1476286294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jexin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:35.866Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/70/46/e0/7046e018-1f0a-8e2c-d33c-61b50e0ce126/mzaf_11747360312009328789.plus.aac.p.m4a",
+          "sha256": "39537923b1b87544ccec1720b80014844a18dfca8280ce37e31d3e716a757113",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "102b792c861b592474e518b9bc7a14720c4c82b810244789e86ec01ff05eee73",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1446585056671745,
+          "checkedAt": "2026-12-18T03:29:35.866Z",
+          "recordingId": "apple_music:1476286300",
+          "artist": "Jexin",
+          "song": "Motivate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/70/46/e0/7046e018-1f0a-8e2c-d33c-61b50e0ce126/mzaf_11747360312009328789.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f9fa6a8b96f8987bd2f458ab896639a4e647b5d306c7fda650399adf7d16ed4e"
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5",
+        "anchorRecordingId": "apple_music:1476286295",
+        "anchorArtistName": "Jexin",
+        "anchorTrackName": "Together"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:10:16.017Z",
+  "checkedAt": "2026-12-18T03:29:40.803Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1205899819",

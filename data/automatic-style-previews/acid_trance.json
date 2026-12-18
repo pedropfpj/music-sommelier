@@ -1027,12 +1027,1751 @@
           "receiptSha256": "5eea0441de2092e03809202f8b96f6f0aadb421563746734ad3b6cf344d6a28a"
         }
       }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Egordy",
+        "song": "Alien X",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/be/7b/38/be7b3899-b417-2cd6-a1c2-33b0257db60b/mzaf_5415003735777923917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6c/b3/9d/6cb39d8e-4343-7bd8-8871-64b0b2a9c9e2/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-11",
+        "duration_sec": "220.8",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-night/1218332758?i=1218332884&uo=4",
+        "source_url": "https://music.apple.com/us/album/alien-x/1218332758?i=1218332885&uo=4",
+        "recording_id": "apple_music:1218332885",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Egordy",
+        "song": "Alien X",
+        "recordingUrl": "https://music.apple.com/us/album/alien-x/1218332758?i=1218332885&uo=4",
+        "recordingId": "apple_music:1218332885",
+        "provider": "apple_music",
+        "appleTrackId": "1218332885",
+        "releaseTitle": "Acid Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/be/7b/38/be7b3899-b417-2cd6-a1c2-33b0257db60b/mzaf_5415003735777923917.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-night/1218332758?i=1218332884&uo=4",
+        "evidenceLabel": "Acid Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1218332758",
+        "appleArtistId": "1019622885",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/alien-x/1218332758",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Egordy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:01.013Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/be/7b/38/be7b3899-b417-2cd6-a1c2-33b0257db60b/mzaf_5415003735777923917.plus.aac.p.m4a",
+          "sha256": "4ad37e9fae9e132d4901ae4f73aebf436794b80c21a2224ebf8f7239432339fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea9ddd8e7479502649e902db3045b62acb0e453730be26f8e46a318f234799cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1443380256680666,
+          "checkedAt": "2026-12-18T03:28:01.013Z",
+          "recordingId": "apple_music:1218332885",
+          "artist": "Egordy",
+          "song": "Alien X",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/be/7b/38/be7b3899-b417-2cd6-a1c2-33b0257db60b/mzaf_5415003735777923917.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "141538c613253921d8103fdcf04f5bca6c01edc283d77f1bed92a4ea6fb26473"
+        },
+        "metadataSha256": "b0b5f780f99205623052756f1d0bfab9fb1b6b56ccb1b27b4cf8f73b60a09b5c",
+        "anchorRecordingId": "apple_music:1218332884",
+        "anchorArtistName": "Egordy",
+        "anchorTrackName": "Acid Night"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Egordy",
+        "song": "Azazaza",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/76/10/bc/7610bccb-416b-712e-26de-84b68ab38249/mzaf_1726123922764891305.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6c/b3/9d/6cb39d8e-4343-7bd8-8871-64b0b2a9c9e2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-08-10",
+        "duration_sec": "554.463",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/acid-night/1218332758?i=1218332884&uo=4",
+        "source_url": "https://music.apple.com/us/album/azazaza/1218332758?i=1218332886&uo=4",
+        "recording_id": "apple_music:1218332886",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Egordy",
+        "song": "Azazaza",
+        "recordingUrl": "https://music.apple.com/us/album/azazaza/1218332758?i=1218332886&uo=4",
+        "recordingId": "apple_music:1218332886",
+        "provider": "apple_music",
+        "appleTrackId": "1218332886",
+        "releaseTitle": "Acid Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/76/10/bc/7610bccb-416b-712e-26de-84b68ab38249/mzaf_1726123922764891305.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/acid-night/1218332758?i=1218332884&uo=4",
+        "evidenceLabel": "Acid Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1218332758",
+        "appleArtistId": "1019622885",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/azazaza/1218332758",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Egordy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:07.284Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/76/10/bc/7610bccb-416b-712e-26de-84b68ab38249/mzaf_1726123922764891305.plus.aac.p.m4a",
+          "sha256": "e66f6b1f83c80f9b5fbfb54384787a3ed9874d3ee6076d269047de79801cd6c9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea9ddd8e7479502649e902db3045b62acb0e453730be26f8e46a318f234799cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185667957006985,
+          "checkedAt": "2026-12-18T03:28:07.284Z",
+          "recordingId": "apple_music:1218332886",
+          "artist": "Egordy",
+          "song": "Azazaza",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/76/10/bc/7610bccb-416b-712e-26de-84b68ab38249/mzaf_1726123922764891305.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4f522ae9db15f6bb4842a03b2364b5498aa210cbace7491129ea416be03a9bd"
+        },
+        "metadataSha256": "b0b5f780f99205623052756f1d0bfab9fb1b6b56ccb1b27b4cf8f73b60a09b5c",
+        "anchorRecordingId": "apple_music:1218332884",
+        "anchorArtistName": "Egordy",
+        "anchorTrackName": "Acid Night"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Gangnia",
+        "song": "Helicoop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f0/90/44/f09044fa-9bee-0936-76cb-159df421b028/mzaf_15792499507996062773.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/16/66/43166615-cbc8-1acf-7ba9-fab93daf67b3/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-05-03",
+        "duration_sec": "555.173",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chayot/1617890050?i=1617890053&uo=4",
+        "source_url": "https://music.apple.com/us/album/helicoop/1617890050?i=1617890052&uo=4",
+        "recording_id": "apple_music:1617890052",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Gangnia",
+        "song": "Helicoop",
+        "recordingUrl": "https://music.apple.com/us/album/helicoop/1617890050?i=1617890052&uo=4",
+        "recordingId": "apple_music:1617890052",
+        "provider": "apple_music",
+        "appleTrackId": "1617890052",
+        "releaseTitle": "Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f0/90/44/f09044fa-9bee-0936-76cb-159df421b028/mzaf_15792499507996062773.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chayot/1617890050?i=1617890053&uo=4",
+        "evidenceLabel": "Vol. 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1617890050",
+        "appleArtistId": "1617890051",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/helicoop/1617890050",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gangnia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:49.325Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f0/90/44/f09044fa-9bee-0936-76cb-159df421b028/mzaf_15792499507996062773.plus.aac.p.m4a",
+          "sha256": "2f17d70774ef5c9eef5a6c1a64d79c6a8a039308b3aa51353437b70f46af950e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d568ceca2dac4ff22d619b5ce0a9e80b3abca91e1d90c1ff46a6713cdb16f17",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1470863003279668,
+          "checkedAt": "2026-12-18T03:27:49.325Z",
+          "recordingId": "apple_music:1617890052",
+          "artist": "Gangnia",
+          "song": "Helicoop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f0/90/44/f09044fa-9bee-0936-76cb-159df421b028/mzaf_15792499507996062773.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b03cce38858f42a4aac99d54d6fc2585c881b749ace573764a92d920f44a73d"
+        },
+        "metadataSha256": "e0959e2eff0190df76d5bccf6fc0748641e2d179122155b24a696a413ee8e453",
+        "anchorRecordingId": "apple_music:1617890053",
+        "anchorArtistName": "Gangnia",
+        "anchorTrackName": "Chayot"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Gangnia",
+        "song": "Aural Eye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c5/5c/24/c55c2437-d273-d51f-2f25-042215d00ab6/mzaf_12634632966403321362.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/16/66/43166615-cbc8-1acf-7ba9-fab93daf67b3/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-05-03",
+        "duration_sec": "483.36",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chayot/1617890050?i=1617890053&uo=4",
+        "source_url": "https://music.apple.com/us/album/aural-eye/1617890050?i=1617890054&uo=4",
+        "recording_id": "apple_music:1617890054",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Gangnia",
+        "song": "Aural Eye",
+        "recordingUrl": "https://music.apple.com/us/album/aural-eye/1617890050?i=1617890054&uo=4",
+        "recordingId": "apple_music:1617890054",
+        "provider": "apple_music",
+        "appleTrackId": "1617890054",
+        "releaseTitle": "Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c5/5c/24/c55c2437-d273-d51f-2f25-042215d00ab6/mzaf_12634632966403321362.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chayot/1617890050?i=1617890053&uo=4",
+        "evidenceLabel": "Vol. 2",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1617890050",
+        "appleArtistId": "1617890051",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/aural-eye/1617890050",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gangnia"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:57.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c5/5c/24/c55c2437-d273-d51f-2f25-042215d00ab6/mzaf_12634632966403321362.plus.aac.p.m4a",
+          "sha256": "b2a4f1e4f042519775443ad1938751b54162609871f7fc9ee367be8bf3639e5e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d568ceca2dac4ff22d619b5ce0a9e80b3abca91e1d90c1ff46a6713cdb16f17",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149449390673136,
+          "checkedAt": "2026-12-18T03:27:57.776Z",
+          "recordingId": "apple_music:1617890054",
+          "artist": "Gangnia",
+          "song": "Aural Eye",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c5/5c/24/c55c2437-d273-d51f-2f25-042215d00ab6/mzaf_12634632966403321362.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ebedc3cbdeae05589832467bdfd1d0d42c0bedf9e7c3fd207d58d92e9f85d21e"
+        },
+        "metadataSha256": "e0959e2eff0190df76d5bccf6fc0748641e2d179122155b24a696a413ee8e453",
+        "anchorRecordingId": "apple_music:1617890053",
+        "anchorArtistName": "Gangnia",
+        "anchorTrackName": "Chayot"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Samoh",
+        "song": "Vapor Trails",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/bf/61/a9bf61b7-2543-d8e7-f28e-a436145d5ba9/mzaf_7138828846403717960.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/93/2b/18932bec-8b2a-344d-634b-69f9e8ac7ad1/8721215429630.png/600x600bb.jpg",
+        "release_date": "2025-05-30",
+        "duration_sec": "354.751",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/step-it-up/1813883035?i=1813883037&uo=4",
+        "source_url": "https://music.apple.com/us/album/vapor-trails/1813883035?i=1813883036&uo=4",
+        "recording_id": "apple_music:1813883036",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Samoh",
+        "song": "Vapor Trails",
+        "recordingUrl": "https://music.apple.com/us/album/vapor-trails/1813883035?i=1813883036&uo=4",
+        "recordingId": "apple_music:1813883036",
+        "provider": "apple_music",
+        "appleTrackId": "1813883036",
+        "releaseTitle": "Acid Phases - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/bf/61/a9bf61b7-2543-d8e7-f28e-a436145d5ba9/mzaf_7138828846403717960.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/step-it-up/1813883035?i=1813883037&uo=4",
+        "evidenceLabel": "Acid Phases - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1813883035",
+        "appleArtistId": "1488683824",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vapor-trails/1813883035",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samoh"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:01.563Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/bf/61/a9bf61b7-2543-d8e7-f28e-a436145d5ba9/mzaf_7138828846403717960.plus.aac.p.m4a",
+          "sha256": "b9f8769bcf4ed96359ae8392d1cc7e68e5e90e07b9073ae7811cb29286b297f2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016871,
+            "pcmBytes": 5299072
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9a9b9c90097abebc8b9ffd91e08b0e0c2baba08e24881403821dda00c5bf52b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149889648662315,
+          "checkedAt": "2026-12-18T03:31:01.563Z",
+          "recordingId": "apple_music:1813883036",
+          "artist": "Samoh",
+          "song": "Vapor Trails",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/bf/61/a9bf61b7-2543-d8e7-f28e-a436145d5ba9/mzaf_7138828846403717960.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cda47f2282b2c56c1d39a1e7e06d86087cb335e57db31fb35e409ff384e251d"
+        },
+        "metadataSha256": "07a795604147ef8f2c8326ed85bc7ceef198a8cf3c588fbceac76940aa5de6a6",
+        "anchorRecordingId": "apple_music:1813883037",
+        "anchorArtistName": "Samoh",
+        "anchorTrackName": "Step it up"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Samoh",
+        "song": "Acid Phases",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/7a/c5/f67ac58f-b156-1629-a5df-d4d914f4aaf9/mzaf_4399281514709820345.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/93/2b/18932bec-8b2a-344d-634b-69f9e8ac7ad1/8721215429630.png/600x600bb.jpg",
+        "release_date": "2025-05-30",
+        "duration_sec": "383.0",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/step-it-up/1813883035?i=1813883037&uo=4",
+        "source_url": "https://music.apple.com/us/album/acid-phases/1813883035?i=1813883038&uo=4",
+        "recording_id": "apple_music:1813883038",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Samoh",
+        "song": "Acid Phases",
+        "recordingUrl": "https://music.apple.com/us/album/acid-phases/1813883035?i=1813883038&uo=4",
+        "recordingId": "apple_music:1813883038",
+        "provider": "apple_music",
+        "appleTrackId": "1813883038",
+        "releaseTitle": "Acid Phases - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/7a/c5/f67ac58f-b156-1629-a5df-d4d914f4aaf9/mzaf_4399281514709820345.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/step-it-up/1813883035?i=1813883037&uo=4",
+        "evidenceLabel": "Acid Phases - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1813883035",
+        "appleArtistId": "1488683824",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/acid-phases/1813883035",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Samoh"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:03.121Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/7a/c5/f67ac58f-b156-1629-a5df-d4d914f4aaf9/mzaf_4399281514709820345.plus.aac.p.m4a",
+          "sha256": "b53e01ecfa9f0c098d9284016ffbf1b7dd07d4b8547aa3058a293d4604710aed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016871,
+            "pcmBytes": 5299072
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9a9b9c90097abebc8b9ffd91e08b0e0c2baba08e24881403821dda00c5bf52b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1724811213323236,
+          "checkedAt": "2026-12-18T03:31:03.121Z",
+          "recordingId": "apple_music:1813883038",
+          "artist": "Samoh",
+          "song": "Acid Phases",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/7a/c5/f67ac58f-b156-1629-a5df-d4d914f4aaf9/mzaf_4399281514709820345.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b208e682493866401a6a46bd6cd39a6581143a5a80be7e7338ecf54c1b2f7c6"
+        },
+        "metadataSha256": "07a795604147ef8f2c8326ed85bc7ceef198a8cf3c588fbceac76940aa5de6a6",
+        "anchorRecordingId": "apple_music:1813883037",
+        "anchorArtistName": "Samoh",
+        "anchorTrackName": "Step it up"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Cacola",
+        "song": "BRIGHT EYES IN THE DARK",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/a5/2d/d0a52dd9-eb04-8f48-270a-8340c769a03a/mzaf_381542771551949310.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/db/11/dfdb113b-f5f1-08b1-ecc4-2d776dbe51d4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "395.346",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/first-night-alive/1852266844?i=1852266847&uo=4",
+        "source_url": "https://music.apple.com/us/album/bright-eyes-in-the-dark/1852266844?i=1852266849&uo=4",
+        "recording_id": "apple_music:1852266849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Cacola",
+        "song": "BRIGHT EYES IN THE DARK",
+        "recordingUrl": "https://music.apple.com/us/album/bright-eyes-in-the-dark/1852266844?i=1852266849&uo=4",
+        "recordingId": "apple_music:1852266849",
+        "provider": "apple_music",
+        "appleTrackId": "1852266849",
+        "releaseTitle": "azazil-X",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/a5/2d/d0a52dd9-eb04-8f48-270a-8340c769a03a/mzaf_381542771551949310.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/first-night-alive/1852266844?i=1852266847&uo=4",
+        "evidenceLabel": "azazil-X",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1852266844",
+        "appleArtistId": "864192337",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/bright-eyes-in-the-dark/1852266844",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cacola"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:06.812Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/a5/2d/d0a52dd9-eb04-8f48-270a-8340c769a03a/mzaf_381542771551949310.plus.aac.p.m4a",
+          "sha256": "1214d3ed1a001892dfbd959b73709a1e0cf543690e55006d2f93fdde3a672194",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "855ec16693b7e9afffc183bb659341c5133a297f9bba6c5cf878a02ddbd892a0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1404023603289044,
+          "checkedAt": "2026-12-18T03:28:06.812Z",
+          "recordingId": "apple_music:1852266849",
+          "artist": "Cacola",
+          "song": "BRIGHT EYES IN THE DARK",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/a5/2d/d0a52dd9-eb04-8f48-270a-8340c769a03a/mzaf_381542771551949310.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "881e0bdfbce20f3e0d896285e6d03960e24dee95c8f450a008fed82550af897e"
+        },
+        "metadataSha256": "620d797fb489503b414c73d27c072acabc0e268897674ab9b3e07e95e2008f7f",
+        "anchorRecordingId": "apple_music:1852266847",
+        "anchorArtistName": "Cacola",
+        "anchorTrackName": "FIRST NIGHT ALIVE"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Cacola",
+        "song": "BATTERY DRAINER",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/7e/f2/5a7ef26c-c4fd-0315-83fe-844bbc0b5958/mzaf_3901238688886062998.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/db/11/dfdb113b-f5f1-08b1-ecc4-2d776dbe51d4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "210.688",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/first-night-alive/1852266844?i=1852266847&uo=4",
+        "source_url": "https://music.apple.com/us/album/battery-drainer/1852266844?i=1852266850&uo=4",
+        "recording_id": "apple_music:1852266850",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Cacola",
+        "song": "BATTERY DRAINER",
+        "recordingUrl": "https://music.apple.com/us/album/battery-drainer/1852266844?i=1852266850&uo=4",
+        "recordingId": "apple_music:1852266850",
+        "provider": "apple_music",
+        "appleTrackId": "1852266850",
+        "releaseTitle": "azazil-X",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/7e/f2/5a7ef26c-c4fd-0315-83fe-844bbc0b5958/mzaf_3901238688886062998.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/first-night-alive/1852266844?i=1852266847&uo=4",
+        "evidenceLabel": "azazil-X",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1852266844",
+        "appleArtistId": "864192337",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/battery-drainer/1852266844",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cacola"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:08.788Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/7e/f2/5a7ef26c-c4fd-0315-83fe-844bbc0b5958/mzaf_3901238688886062998.plus.aac.p.m4a",
+          "sha256": "9d2f2acec93d8b6a45142162f2719abdeda0f4d1c845a4de337bb629e27b2d56",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "855ec16693b7e9afffc183bb659341c5133a297f9bba6c5cf878a02ddbd892a0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153352478334445,
+          "checkedAt": "2026-12-18T03:28:08.788Z",
+          "recordingId": "apple_music:1852266850",
+          "artist": "Cacola",
+          "song": "BATTERY DRAINER",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/7e/f2/5a7ef26c-c4fd-0315-83fe-844bbc0b5958/mzaf_3901238688886062998.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5211ddaecfe0dc9b239d0338d93af962ec50431955c00be04de9754458907dba"
+        },
+        "metadataSha256": "620d797fb489503b414c73d27c072acabc0e268897674ab9b3e07e95e2008f7f",
+        "anchorRecordingId": "apple_music:1852266847",
+        "anchorArtistName": "Cacola",
+        "anchorTrackName": "FIRST NIGHT ALIVE"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Hardfloor",
+        "song": "Two Guys Three Boxes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/e3/53/8fe3532e-18b0-b1da-511c-e900d0d40cfc/mzaf_12101056760700330359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/42/39/af/mzi.taxnguzd.jpg/600x600bb.jpg",
+        "release_date": "2010-11-05",
+        "duration_sec": "472.979",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mesmerizing-liquids/394890527?i=394890538&uo=4",
+        "source_url": "https://music.apple.com/us/album/two-guys-three-boxes/394890527?i=394890536&uo=4",
+        "recording_id": "apple_music:394890536",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Hardfloor",
+        "song": "Two Guys Three Boxes",
+        "recordingUrl": "https://music.apple.com/us/album/two-guys-three-boxes/394890527?i=394890536&uo=4",
+        "recordingId": "apple_music:394890536",
+        "provider": "apple_music",
+        "appleTrackId": "394890536",
+        "releaseTitle": "Two Guys Three Boxes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/e3/53/8fe3532e-18b0-b1da-511c-e900d0d40cfc/mzaf_12101056760700330359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mesmerizing-liquids/394890527?i=394890538&uo=4",
+        "evidenceLabel": "Two Guys Three Boxes",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "394890527",
+        "appleArtistId": "5353253",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/two-guys-three-boxes/394890527",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hardfloor"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:05.569Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/e3/53/8fe3532e-18b0-b1da-511c-e900d0d40cfc/mzaf_12101056760700330359.plus.aac.p.m4a",
+          "sha256": "d0637289b0b111fd0b0fe6c2a9142bf18635c5a4271cf5e4bba519a7212b13a4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "45fc0e38d3bc005d1a4acea0334d518daba2d004b7b62b98d6f45d0217449979",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145449448333208,
+          "checkedAt": "2026-12-18T03:31:05.569Z",
+          "recordingId": "apple_music:394890536",
+          "artist": "Hardfloor",
+          "song": "Two Guys Three Boxes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/e3/53/8fe3532e-18b0-b1da-511c-e900d0d40cfc/mzaf_12101056760700330359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f16d2afff9e83a6a2cd66f7862a6ba879014887a223bd35e21a2d1e05c379d1f"
+        },
+        "metadataSha256": "4b26d2df64313158ec044e023f08254907d4c85aff2c355d82a7b9c6e413b489",
+        "anchorRecordingId": "apple_music:394890538",
+        "anchorArtistName": "Hardfloor",
+        "anchorTrackName": "Mesmerizing Liquids"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Hardfloor",
+        "song": "One Flew Over the Silverbox",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/b8/74/36b874d2-e843-3629-e804-dc8160fe881f/mzaf_8926749735581002395.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/42/39/af/mzi.taxnguzd.jpg/600x600bb.jpg",
+        "release_date": "2010-11-05",
+        "duration_sec": "418.995",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mesmerizing-liquids/394890527?i=394890538&uo=4",
+        "source_url": "https://music.apple.com/us/album/one-flew-over-the-silverbox/394890527?i=394890537&uo=4",
+        "recording_id": "apple_music:394890537",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Hardfloor",
+        "song": "One Flew Over the Silverbox",
+        "recordingUrl": "https://music.apple.com/us/album/one-flew-over-the-silverbox/394890527?i=394890537&uo=4",
+        "recordingId": "apple_music:394890537",
+        "provider": "apple_music",
+        "appleTrackId": "394890537",
+        "releaseTitle": "Two Guys Three Boxes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/b8/74/36b874d2-e843-3629-e804-dc8160fe881f/mzaf_8926749735581002395.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mesmerizing-liquids/394890527?i=394890538&uo=4",
+        "evidenceLabel": "Two Guys Three Boxes",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "394890527",
+        "appleArtistId": "5353253",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/one-flew-over-the-silverbox/394890527",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hardfloor"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:02.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/b8/74/36b874d2-e843-3629-e804-dc8160fe881f/mzaf_8926749735581002395.plus.aac.p.m4a",
+          "sha256": "d398acad0193b87e060f12fa5f861204c32607bed795297ded747bf64396d046",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "45fc0e38d3bc005d1a4acea0334d518daba2d004b7b62b98d6f45d0217449979",
+          "width": 598,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1454833653414607,
+          "checkedAt": "2026-12-18T03:31:02.923Z",
+          "recordingId": "apple_music:394890537",
+          "artist": "Hardfloor",
+          "song": "One Flew Over the Silverbox",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/b8/74/36b874d2-e843-3629-e804-dc8160fe881f/mzaf_8926749735581002395.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83d5ede11d81b13837bbdc56f88feb0424b8ee78e6cb0e65ce44ad4a807560a8"
+        },
+        "metadataSha256": "4b26d2df64313158ec044e023f08254907d4c85aff2c355d82a7b9c6e413b489",
+        "anchorRecordingId": "apple_music:394890538",
+        "anchorArtistName": "Hardfloor",
+        "anchorTrackName": "Mesmerizing Liquids"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Union Jack",
+        "song": "Submerge",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/bf/f6/e4bff628-3d5a-e5ed-468c-b49fc85c25d1/mzaf_3812516299959543625.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/44/58/49/mzi.kigtpeus.jpg/600x600bb.jpg",
+        "release_date": "2009-09-14",
+        "duration_sec": "423.04",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-dark-major/486203179?i=486203188&uo=4",
+        "source_url": "https://music.apple.com/us/album/submerge/486203179?i=486203181&uo=4",
+        "recording_id": "apple_music:486203181",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Union Jack",
+        "song": "Submerge",
+        "recordingUrl": "https://music.apple.com/us/album/submerge/486203179?i=486203181&uo=4",
+        "recordingId": "apple_music:486203181",
+        "provider": "apple_music",
+        "appleTrackId": "486203181",
+        "releaseTitle": "Pylon Pigs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/bf/f6/e4bff628-3d5a-e5ed-468c-b49fc85c25d1/mzaf_3812516299959543625.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-dark-major/486203179?i=486203188&uo=4",
+        "evidenceLabel": "Pylon Pigs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "486203179",
+        "appleArtistId": "27454146",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/submerge/486203179",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Union Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:33.661Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/bf/f6/e4bff628-3d5a-e5ed-468c-b49fc85c25d1/mzaf_3812516299959543625.plus.aac.p.m4a",
+          "sha256": "6dd6bf68e66319b9248322ed661661665728ff00a1c397e907da542911b1e251",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "382cf5c5df7c67fd77eae09a1d5fd6936648505216f161cdc21695a5cb17e654",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1091961599950015,
+          "checkedAt": "2026-12-18T03:20:33.661Z",
+          "recordingId": "apple_music:486203181",
+          "artist": "Union Jack",
+          "song": "Submerge",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/bf/f6/e4bff628-3d5a-e5ed-468c-b49fc85c25d1/mzaf_3812516299959543625.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42698f04a0a7558dd162409000e465e19dcae25cef7e04388208f78c7a072a67"
+        },
+        "metadataSha256": "0987058ffa0e5f401a27e26dc8efa77e724e5c4bcf67d2d11d8129126a550b2a",
+        "anchorRecordingId": "apple_music:486203188",
+        "anchorArtistName": "Union Jack",
+        "anchorTrackName": "The Dark Major"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Union Jack",
+        "song": "Triclops (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/ae/ce/3caecefd-014c-2a19-9afc-6d92ff6d0cd3/mzaf_10314508220319255020.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/44/58/49/mzi.kigtpeus.jpg/600x600bb.jpg",
+        "release_date": "2009-09-14",
+        "duration_sec": "412.947",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-dark-major/486203179?i=486203188&uo=4",
+        "source_url": "https://music.apple.com/us/album/triclops-original-mix/486203179?i=486203182&uo=4",
+        "recording_id": "apple_music:486203182",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Union Jack",
+        "song": "Triclops (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/triclops-original-mix/486203179?i=486203182&uo=4",
+        "recordingId": "apple_music:486203182",
+        "provider": "apple_music",
+        "appleTrackId": "486203182",
+        "releaseTitle": "Pylon Pigs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/ae/ce/3caecefd-014c-2a19-9afc-6d92ff6d0cd3/mzaf_10314508220319255020.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-dark-major/486203179?i=486203188&uo=4",
+        "evidenceLabel": "Pylon Pigs",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "486203179",
+        "appleArtistId": "27454146",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/triclops-original-mix/486203179",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Union Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:37.921Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/ae/ce/3caecefd-014c-2a19-9afc-6d92ff6d0cd3/mzaf_10314508220319255020.plus.aac.p.m4a",
+          "sha256": "7da76b6ae770d12b2f07b5b2132f34475d7f63f49e6c76d476bc04b7e0e3aed3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "382cf5c5df7c67fd77eae09a1d5fd6936648505216f161cdc21695a5cb17e654",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1883289299888156,
+          "checkedAt": "2026-12-18T03:20:37.921Z",
+          "recordingId": "apple_music:486203182",
+          "artist": "Union Jack",
+          "song": "Triclops (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/ae/ce/3caecefd-014c-2a19-9afc-6d92ff6d0cd3/mzaf_10314508220319255020.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aaa549f3d14ce1032ef93ef115ff6d8a560c6d9f93b3f180735fc02051edd065"
+        },
+        "metadataSha256": "0987058ffa0e5f401a27e26dc8efa77e724e5c4bcf67d2d11d8129126a550b2a",
+        "anchorRecordingId": "apple_music:486203188",
+        "anchorArtistName": "Union Jack",
+        "anchorTrackName": "The Dark Major"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Cellblock X",
+        "song": "Jump Ravin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/3e/ec/d23eec2d-3570-42f8-f893-766c59bd545e/mzaf_11278204990493171739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "2012-04-30",
+        "duration_sec": "262.627",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jump-ravin/6830583036",
+        "source_url": "https://music.apple.com/us/album/jump-ravin/6830583036?i=6830583341&uo=4",
+        "recording_id": "apple_music:6830583341",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Cellblock X",
+        "song": "Jump Ravin",
+        "recordingUrl": "https://music.apple.com/us/album/jump-ravin/6830583036?i=6830583341&uo=4",
+        "recordingId": "apple_music:6830583341",
+        "provider": "apple_music",
+        "appleTrackId": "6830583341",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/3e/ec/d23eec2d-3570-42f8-f893-766c59bd545e/mzaf_11278204990493171739.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jump-ravin/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "156118848",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/jump-ravin/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cellblock X"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:55.837Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/3e/ec/d23eec2d-3570-42f8-f893-766c59bd545e/mzaf_11278204990493171739.plus.aac.p.m4a",
+          "sha256": "959e31b7a7512cfe80ebde41f2126cc64b789120d62f38745be5a235d3af5e02",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14334540001351,
+          "checkedAt": "2026-12-18T03:18:55.837Z",
+          "recordingId": "apple_music:6830583341",
+          "artist": "Cellblock X",
+          "song": "Jump Ravin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/3e/ec/d23eec2d-3570-42f8-f893-766c59bd545e/mzaf_11278204990493171739.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5c87954abecc8b3a1d58864f97e0600fb288c20639ce4afb3014b0cd71232024"
+        },
+        "metadataSha256": "823b4c34c344f0ec9f6a9a3f0fb1ef3030bb3c0929da1b01c205692469367f17"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Binelli",
+        "song": "Lonely Stallion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/d8/a048d805-2095-c446-18fb-bdb3c9ca0ab8/mzaf_4094894130065273345.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1999-01-01",
+        "duration_sec": "405.8",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lonely-stallion/6830583036",
+        "source_url": "https://music.apple.com/us/album/lonely-stallion/6830583036?i=6830583490&uo=4",
+        "recording_id": "apple_music:6830583490",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Binelli",
+        "song": "Lonely Stallion",
+        "recordingUrl": "https://music.apple.com/us/album/lonely-stallion/6830583036?i=6830583490&uo=4",
+        "recordingId": "apple_music:6830583490",
+        "provider": "apple_music",
+        "appleTrackId": "6830583490",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/d8/a048d805-2095-c446-18fb-bdb3c9ca0ab8/mzaf_4094894130065273345.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lonely-stallion/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "155792752",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lonely-stallion/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Binelli"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:56.255Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/d8/a048d805-2095-c446-18fb-bdb3c9ca0ab8/mzaf_4094894130065273345.plus.aac.p.m4a",
+          "sha256": "3abf88ac351d2249879298095177e997b7bf7a172b00cb2fe59f46714447d502",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1396238463341004,
+          "checkedAt": "2026-12-18T03:18:56.255Z",
+          "recordingId": "apple_music:6830583490",
+          "artist": "Binelli",
+          "song": "Lonely Stallion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/d8/a048d805-2095-c446-18fb-bdb3c9ca0ab8/mzaf_4094894130065273345.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed5cf5c81d39a686eb9b8fae07dbc61e903c346a16dd25ede57b27e3f983b9c7"
+        },
+        "metadataSha256": "823b4c34c344f0ec9f6a9a3f0fb1ef3030bb3c0929da1b01c205692469367f17"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Safron",
+        "song": "Lost in Paradise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/c3/74/64c374b2-bbb5-71b9-184f-b86c2ce47789/mzaf_12782254284954114887.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1999-01-01",
+        "duration_sec": "332.533",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lost-in-paradise/6830583036",
+        "source_url": "https://music.apple.com/us/album/lost-in-paradise/6830583036?i=6830583691&uo=4",
+        "recording_id": "apple_music:6830583691",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Safron",
+        "song": "Lost in Paradise",
+        "recordingUrl": "https://music.apple.com/us/album/lost-in-paradise/6830583036?i=6830583691&uo=4",
+        "recordingId": "apple_music:6830583691",
+        "provider": "apple_music",
+        "appleTrackId": "6830583691",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/c3/74/64c374b2-bbb5-71b9-184f-b86c2ce47789/mzaf_12782254284954114887.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lost-in-paradise/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "152796475",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lost-in-paradise/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Safron"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:00.537Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/c3/74/64c374b2-bbb5-71b9-184f-b86c2ce47789/mzaf_12782254284954114887.plus.aac.p.m4a",
+          "sha256": "27b5b915b6cc622b60d4606b0dbdfbcf626f9578417156a06ed971ca4c336fc3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1879733283308016,
+          "checkedAt": "2026-12-18T03:19:00.537Z",
+          "recordingId": "apple_music:6830583691",
+          "artist": "Safron",
+          "song": "Lost in Paradise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/c3/74/64c374b2-bbb5-71b9-184f-b86c2ce47789/mzaf_12782254284954114887.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "69cb8c2ea351f9bd2b2a5450d70acb9b32ac926cb1fbd5e52dbe587ea8d3bbab"
+        },
+        "metadataSha256": "823b4c34c344f0ec9f6a9a3f0fb1ef3030bb3c0929da1b01c205692469367f17"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Aerial Servant",
+        "song": "Etrea Superhill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/41/79/17417923-3d5a-47f0-5d44-e3bc2173c1a4/mzaf_10965430523424057148.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "455.893",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/weird-i-d/6830583036?i=6830583060&uo=4",
+        "source_url": "https://music.apple.com/us/album/etrea-superhill/6830583036?i=6830584328&uo=4",
+        "recording_id": "apple_music:6830584328",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Aerial Servant",
+        "song": "Etrea Superhill",
+        "recordingUrl": "https://music.apple.com/us/album/etrea-superhill/6830583036?i=6830584328&uo=4",
+        "recordingId": "apple_music:6830584328",
+        "provider": "apple_music",
+        "appleTrackId": "6830584328",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/41/79/17417923-3d5a-47f0-5d44-e3bc2173c1a4/mzaf_10965430523424057148.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/weird-i-d/6830583036?i=6830583060&uo=4",
+        "evidenceLabel": "This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "156118655",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/etrea-superhill/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aerial Servant"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:10.825Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/41/79/17417923-3d5a-47f0-5d44-e3bc2173c1a4/mzaf_10965430523424057148.plus.aac.p.m4a",
+          "sha256": "62bd6d154ecdab48ca35146539522b91504e5683a355e72ff97cf23759e262f4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143563133330402,
+          "checkedAt": "2026-12-18T03:28:10.825Z",
+          "recordingId": "apple_music:6830584328",
+          "artist": "Aerial Servant",
+          "song": "Etrea Superhill",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/41/79/17417923-3d5a-47f0-5d44-e3bc2173c1a4/mzaf_10965430523424057148.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aaad32505025bb7815f3cd1446de2a2f0a09ac859dabd1a6f105394505d407d0"
+        },
+        "metadataSha256": "823b4c34c344f0ec9f6a9a3f0fb1ef3030bb3c0929da1b01c205692469367f17",
+        "anchorRecordingId": "apple_music:6830583060",
+        "anchorArtistName": "Aerial Servant",
+        "anchorTrackName": "Weird I.D."
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Bloque",
+        "song": "Deutsche Rundfunk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/52/45/3152454a-50cb-1b76-a50d-86baab400ae1/mzaf_2896346407998189061.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "284.36",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blank/6830583036?i=6830583485&uo=4",
+        "source_url": "https://music.apple.com/us/album/deutsche-rundfunk/6830583036?i=6830584487&uo=4",
+        "recording_id": "apple_music:6830584487",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Bloque",
+        "song": "Deutsche Rundfunk",
+        "recordingUrl": "https://music.apple.com/us/album/deutsche-rundfunk/6830583036?i=6830584487&uo=4",
+        "recordingId": "apple_music:6830584487",
+        "provider": "apple_music",
+        "appleTrackId": "6830584487",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/52/45/3152454a-50cb-1b76-a50d-86baab400ae1/mzaf_2896346407998189061.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blank/6830583036?i=6830583485&uo=4",
+        "evidenceLabel": "This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "28169523",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/deutsche-rundfunk/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bloque"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:11.254Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/52/45/3152454a-50cb-1b76-a50d-86baab400ae1/mzaf_2896346407998189061.plus.aac.p.m4a",
+          "sha256": "615faa130a721a70d6534073cfa4f49471c957ae1817a8e5b1b9054d427df8fc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145367213007175,
+          "checkedAt": "2026-12-18T03:28:11.254Z",
+          "recordingId": "apple_music:6830584487",
+          "artist": "Bloque",
+          "song": "Deutsche Rundfunk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/52/45/3152454a-50cb-1b76-a50d-86baab400ae1/mzaf_2896346407998189061.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f2ade93909b5275b603129fe65979f05762092694707f7b01ea5fe6852d2915"
+        },
+        "metadataSha256": "823b4c34c344f0ec9f6a9a3f0fb1ef3030bb3c0929da1b01c205692469367f17",
+        "anchorRecordingId": "apple_music:6830583485",
+        "anchorArtistName": "Bloque",
+        "anchorTrackName": "Blank"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "TRAVELER 505",
+        "song": "Apollo 303",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/68/5b/64685bb2-5bc4-bd85-edf6-a460e23a55cf/mzaf_14941540130612230456.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/b0/21/02b02147-c692-3fc5-4859-eb8457832a8e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-11-08",
+        "duration_sec": "397.241",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tokyo-1995/6835630379?i=6835630380&uo=4",
+        "source_url": "https://music.apple.com/us/album/apollo-303/6835630379?i=6835630382&uo=4",
+        "recording_id": "apple_music:6835630382",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "TRAVELER 505",
+        "song": "Apollo 303",
+        "recordingUrl": "https://music.apple.com/us/album/apollo-303/6835630379?i=6835630382&uo=4",
+        "recordingId": "apple_music:6835630382",
+        "provider": "apple_music",
+        "appleTrackId": "6835630382",
+        "releaseTitle": "Echoes Of Atitlan",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/68/5b/64685bb2-5bc4-bd85-edf6-a460e23a55cf/mzaf_14941540130612230456.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tokyo-1995/6835630379?i=6835630380&uo=4",
+        "evidenceLabel": "Echoes Of Atitlan",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6835630379",
+        "appleArtistId": "1835938423",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/apollo-303/6835630379",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TRAVELER 505"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:53.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/68/5b/64685bb2-5bc4-bd85-edf6-a460e23a55cf/mzaf_14941540130612230456.plus.aac.p.m4a",
+          "sha256": "7d06f831ae84d669cc61a6cb62cfe3a77c4b5bbc43b08ba050b0313795fafd8d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "12a59738e96ad55cad20a0897726f9c38f86c4079a4fb2feef8f970089107fe2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1456223076683676,
+          "checkedAt": "2026-12-18T03:27:53.506Z",
+          "recordingId": "apple_music:6835630382",
+          "artist": "TRAVELER 505",
+          "song": "Apollo 303",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/68/5b/64685bb2-5bc4-bd85-edf6-a460e23a55cf/mzaf_14941540130612230456.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b369e6aaab131e65152b88ae0f7ba61dabf1bfb71d455d2488b2a0614894e06"
+        },
+        "metadataSha256": "1e9d4edf25aa0880b0f960d17b0b809050afc79ea01710db222478ef7849d55b",
+        "anchorRecordingId": "apple_music:6835630380",
+        "anchorArtistName": "TRAVELER 505",
+        "anchorTrackName": "Tokyo 1995"
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "TRAVELER 505",
+        "song": "Magnitude Power",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/2b/11/cf2b11c8-dace-fca5-40fc-d75237a87827/mzaf_5669215688928240919.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/b0/21/02b02147-c692-3fc5-4859-eb8457832a8e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-11-08",
+        "duration_sec": "420.0",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tokyo-1995/6835630379?i=6835630380&uo=4",
+        "source_url": "https://music.apple.com/us/album/magnitude-power/6835630379?i=6835630383&uo=4",
+        "recording_id": "apple_music:6835630383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "TRAVELER 505",
+        "song": "Magnitude Power",
+        "recordingUrl": "https://music.apple.com/us/album/magnitude-power/6835630379?i=6835630383&uo=4",
+        "recordingId": "apple_music:6835630383",
+        "provider": "apple_music",
+        "appleTrackId": "6835630383",
+        "releaseTitle": "Echoes Of Atitlan",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/2b/11/cf2b11c8-dace-fca5-40fc-d75237a87827/mzaf_5669215688928240919.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tokyo-1995/6835630379?i=6835630380&uo=4",
+        "evidenceLabel": "Echoes Of Atitlan",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6835630379",
+        "appleArtistId": "1835938423",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/magnitude-power/6835630379",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TRAVELER 505"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:03.023Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/2b/11/cf2b11c8-dace-fca5-40fc-d75237a87827/mzaf_5669215688928240919.plus.aac.p.m4a",
+          "sha256": "b79f4afe675d1aebbed012c5c6abfbdaaaa62f184f191b24eef88d025d5a8f91",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "12a59738e96ad55cad20a0897726f9c38f86c4079a4fb2feef8f970089107fe2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1912469113341153,
+          "checkedAt": "2026-12-18T03:28:03.023Z",
+          "recordingId": "apple_music:6835630383",
+          "artist": "TRAVELER 505",
+          "song": "Magnitude Power",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/2b/11/cf2b11c8-dace-fca5-40fc-d75237a87827/mzaf_5669215688928240919.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c63805b5cf53b1a7853c4acd9b8dd9d0d85fc2717a818874ec9280ba309833f0"
+        },
+        "metadataSha256": "1e9d4edf25aa0880b0f960d17b0b809050afc79ea01710db222478ef7849d55b",
+        "anchorRecordingId": "apple_music:6835630380",
+        "anchorArtistName": "TRAVELER 505",
+        "anchorTrackName": "Tokyo 1995"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:06:55.558Z",
+  "checkedAt": "2026-12-18T03:31:05.569Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6830583874",

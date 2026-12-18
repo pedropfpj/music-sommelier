@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardcore",
-  "checkedAt": "2026-12-13T22:17:43.839Z",
+  "checkedAt": "2026-12-18T03:31:57.238Z",
   "records": [
     {
       "row": {
@@ -411,6 +411,926 @@
           "receiptSha256": "2b24e6fb0fc99de054a80690c77b736623de693ac81274b2928cdf86fd65ad30",
           "approvedInputRecordSha256": "d481674752982cf5f154f23bf3716e4a04290cc02e128390ba94a4d5acc27736"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Oblivion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/3c/b3/3c3cb39c-4852-245c-3921-6712cd38202c/mzaf_14323242243008627274.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/65/4a/f1/654af180-b1ba-b359-0881-299a41adfc9e/8717472374813.jpg/600x600bb.jpg",
+        "release_date": "2015-06-29",
+        "duration_sec": "319.227",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "source_url": "https://music.apple.com/us/album/oblivion/1002002915?i=1002002925&uo=4",
+        "recording_id": "apple_music:1002002925",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Oblivion",
+        "recordingUrl": "https://music.apple.com/us/album/oblivion/1002002915?i=1002002925&uo=4",
+        "recordingId": "apple_music:1002002925",
+        "provider": "apple_music",
+        "appleTrackId": "1002002925",
+        "releaseTitle": "Analog Mind in a Digital World",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/3c/b3/3c3cb39c-4852-245c-3921-6712cd38202c/mzaf_14323242243008627274.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "evidenceLabel": "Analog Mind in a Digital World",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1002002915",
+        "appleArtistId": "179885065",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/oblivion/1002002915",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Promo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:31.828Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/3c/b3/3c3cb39c-4852-245c-3921-6712cd38202c/mzaf_14323242243008627274.plus.aac.p.m4a",
+          "sha256": "eab60ccdb8d3b524543b0667e7065da28d866fc4ba6dd0fee636fe11652c3439",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6084341810bf7fc9ac6e391252201463ff28d455ec5f0366ccdd3896cb67397",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1001323760008166,
+          "checkedAt": "2026-12-18T03:31:31.828Z",
+          "recordingId": "apple_music:1002002925",
+          "artist": "Promo",
+          "song": "Oblivion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/3c/b3/3c3cb39c-4852-245c-3921-6712cd38202c/mzaf_14323242243008627274.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d6d20922caf7841a968a4ee4ed44853c79c568fdaaf325161877f7a1cb9af6bc"
+        },
+        "metadataSha256": "f5af80c24394668bae0fada445422a1ef1257bf8843c09623b87a1c3e249e746",
+        "anchorRecordingId": "apple_music:1002002939",
+        "anchorArtistName": "Promo",
+        "anchorTrackName": "Phreak Ya Speaka (N-Vitral Re-Phreak)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Sick Dude",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e0/19/7de019cc-2086-127d-f086-faf04ca6bf02/mzaf_10891747757799260297.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/65/4a/f1/654af180-b1ba-b359-0881-299a41adfc9e/8717472374813.jpg/600x600bb.jpg",
+        "release_date": "2015-06-29",
+        "duration_sec": "300.467",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "source_url": "https://music.apple.com/us/album/sick-dude/1002002915?i=1002002932&uo=4",
+        "recording_id": "apple_music:1002002932",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Promo",
+        "song": "Sick Dude",
+        "recordingUrl": "https://music.apple.com/us/album/sick-dude/1002002915?i=1002002932&uo=4",
+        "recordingId": "apple_music:1002002932",
+        "provider": "apple_music",
+        "appleTrackId": "1002002932",
+        "releaseTitle": "Analog Mind in a Digital World",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e0/19/7de019cc-2086-127d-f086-faf04ca6bf02/mzaf_10891747757799260297.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/phreak-ya-speaka-n-vitral-re-phreak/1002002915?i=1002002939&uo=4",
+        "evidenceLabel": "Analog Mind in a Digital World",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1002002915",
+        "appleArtistId": "179885065",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sick-dude/1002002915",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Promo"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:37.507Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e0/19/7de019cc-2086-127d-f086-faf04ca6bf02/mzaf_10891747757799260297.plus.aac.p.m4a",
+          "sha256": "bd38ecac0faa3ecfb2000a91b05829e98703d55ab5f42f230881281625415254",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6084341810bf7fc9ac6e391252201463ff28d455ec5f0366ccdd3896cb67397",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1472178176647057,
+          "checkedAt": "2026-12-18T03:31:37.507Z",
+          "recordingId": "apple_music:1002002932",
+          "artist": "Promo",
+          "song": "Sick Dude",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/e0/19/7de019cc-2086-127d-f086-faf04ca6bf02/mzaf_10891747757799260297.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7247c5533b2f3a299cf7b93530c6dc4f80b2ecf6ec3a12f3b300293ee1d436db"
+        },
+        "metadataSha256": "f5af80c24394668bae0fada445422a1ef1257bf8843c09623b87a1c3e249e746",
+        "anchorRecordingId": "apple_music:1002002939",
+        "anchorArtistName": "Promo",
+        "anchorTrackName": "Phreak Ya Speaka (N-Vitral Re-Phreak)"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "The Illest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/41/27/264127ff-4b68-c01d-99af-abe9d135907e/mzaf_5707155938385166018.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3d/68/da/3d68da8f-d193-a875-dddf-e1bc4af4c190/8719632133384.png/600x600bb.jpg",
+        "release_date": "2019-08-23",
+        "duration_sec": "234.333",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-illest/1474074080?i=1474074356&uo=4",
+        "recording_id": "apple_music:1474074356",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "The Illest",
+        "recordingUrl": "https://music.apple.com/us/album/the-illest/1474074080?i=1474074356&uo=4",
+        "recordingId": "apple_music:1474074356",
+        "provider": "apple_music",
+        "appleTrackId": "1474074356",
+        "releaseTitle": "Sick and Twisted",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/41/27/264127ff-4b68-c01d-99af-abe9d135907e/mzaf_5707155938385166018.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "evidenceLabel": "Sick and Twisted",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1474074080",
+        "appleArtistId": "205781649",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/the-illest/1474074080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tha Playah"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:57.238Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/41/27/264127ff-4b68-c01d-99af-abe9d135907e/mzaf_5707155938385166018.plus.aac.p.m4a",
+          "sha256": "96466ca08a97dd2f387ead6a8549f85a08adf8cd8a55f517281a556a8b95d6be",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "079261142d8af20018d1be413bcfb553f3b7fc84593b263a84e68906c54ff5fe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1636938173403766,
+          "checkedAt": "2026-12-18T03:31:57.238Z",
+          "recordingId": "apple_music:1474074356",
+          "artist": "Tha Playah",
+          "song": "The Illest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/41/27/264127ff-4b68-c01d-99af-abe9d135907e/mzaf_5707155938385166018.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e3cb89c748eda41dbc59ee2e05f308af0f8fda940b306dccd148a280508aa45"
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:1474074361",
+        "anchorArtistName": "Tha Playah",
+        "anchorTrackName": "Vigilance"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "Be Cool",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/2a/f6/1a2af63c-e87e-1f18-7a97-971f5eaf579a/mzaf_13858543619037087390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3d/68/da/3d68da8f-d193-a875-dddf-e1bc4af4c190/8719632133384.png/600x600bb.jpg",
+        "release_date": "2019-08-23",
+        "duration_sec": "193.263",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "source_url": "https://music.apple.com/us/album/be-cool/1474074080?i=1474074366&uo=4",
+        "recording_id": "apple_music:1474074366",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Tha Playah",
+        "song": "Be Cool",
+        "recordingUrl": "https://music.apple.com/us/album/be-cool/1474074080?i=1474074366&uo=4",
+        "recordingId": "apple_music:1474074366",
+        "provider": "apple_music",
+        "appleTrackId": "1474074366",
+        "releaseTitle": "Sick and Twisted",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/2a/f6/1a2af63c-e87e-1f18-7a97-971f5eaf579a/mzaf_13858543619037087390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vigilance/1474074080?i=1474074361&uo=4",
+        "evidenceLabel": "Sick and Twisted",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1474074080",
+        "appleArtistId": "205781649",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/be-cool/1474074080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tha Playah"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:49.545Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/2a/f6/1a2af63c-e87e-1f18-7a97-971f5eaf579a/mzaf_13858543619037087390.plus.aac.p.m4a",
+          "sha256": "6e00c71af82c204e3e8e4c93ab2244ad48554f3cb51ac2067a8619dbb53200a8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "079261142d8af20018d1be413bcfb553f3b7fc84593b263a84e68906c54ff5fe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153230893988335,
+          "checkedAt": "2026-12-18T03:31:49.545Z",
+          "recordingId": "apple_music:1474074366",
+          "artist": "Tha Playah",
+          "song": "Be Cool",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/2a/f6/1a2af63c-e87e-1f18-7a97-971f5eaf579a/mzaf_13858543619037087390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "856b87e708d3f7f71ed7dbe36c74dea453f1bf1c05214b3166a2aafb04e21120"
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:1474074361",
+        "anchorArtistName": "Tha Playah",
+        "anchorTrackName": "Vigilance"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Asylum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/78/41/91784155-9721-4d8c-f2c1-76fa1d76f24b/mzaf_520460046862864915.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/af/56/fa/af56fa91-0e74-59f4-2f65-e15b01d411e3/cover.jpg/600x600bb.jpg",
+        "release_date": "2007-11-19",
+        "duration_sec": "360.169",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/emperia-23/1518839774?i=1518839775&uo=4",
+        "source_url": "https://music.apple.com/gb/album/asylum/1518839774?i=1518839777&uo=4",
+        "recording_id": "apple_music:1518839777",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Asylum",
+        "recordingUrl": "https://music.apple.com/gb/album/asylum/1518839774?i=1518839777&uo=4",
+        "recordingId": "apple_music:1518839777",
+        "provider": "apple_music",
+        "appleTrackId": "1518839777",
+        "releaseTitle": "Bouin Bouin 02 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/78/41/91784155-9721-4d8c-f2c1-76fa1d76f24b/mzaf_520460046862864915.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/emperia-23/1518839774?i=1518839775&uo=4",
+        "evidenceLabel": "Bouin Bouin 02 - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1518839774",
+        "appleArtistId": "689692099",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/asylum/1518839774",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Bask"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:30.593Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/78/41/91784155-9721-4d8c-f2c1-76fa1d76f24b/mzaf_520460046862864915.plus.aac.p.m4a",
+          "sha256": "960abb3c9b40106a1b5ffb88047fbd66faa0ba56644e9300d34c3ea1948f0c66",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e04e25e5ef30eb7c4d7ba0cd2de06b24111bae96a8ea2f77f99f31fc02d433a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1453525903324127,
+          "checkedAt": "2026-12-18T03:31:30.593Z",
+          "recordingId": "apple_music:1518839777",
+          "artist": "Le Bask",
+          "song": "Asylum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/78/41/91784155-9721-4d8c-f2c1-76fa1d76f24b/mzaf_520460046862864915.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c31522d24aa4764c8d3cbfba5ed0b59853bb8dced76e2ee1b61ab09f77181bef"
+        },
+        "metadataSha256": "57808881e34d4bda034005163a2a534745397999005446318e58f1bd8e43f63d",
+        "anchorRecordingId": "apple_music:1518839775",
+        "anchorArtistName": "Le Bask",
+        "anchorTrackName": "Emperia 23"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Epidémie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/91/6c/9a916c93-82ed-7ec4-4103-fa4b702f5f1c/mzaf_12908111320392548863.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/02/dc/7802dcfc-cc87-a71c-2b04-48cf8a085f76/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-02-11",
+        "duration_sec": "305.225",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shepper-armada/1518845501?i=1518845505&uo=4",
+        "source_url": "https://music.apple.com/gb/album/epid%C3%A9mie/1518845501?i=1518845503&uo=4",
+        "recording_id": "apple_music:1518845503",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Le Bask",
+        "song": "Epidémie",
+        "recordingUrl": "https://music.apple.com/gb/album/epid%C3%A9mie/1518845501?i=1518845503&uo=4",
+        "recordingId": "apple_music:1518845503",
+        "provider": "apple_music",
+        "appleTrackId": "1518845503",
+        "releaseTitle": "Shepper Armada \\ Experience 01 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/91/6c/9a916c93-82ed-7ec4-4103-fa4b702f5f1c/mzaf_12908111320392548863.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shepper-armada/1518845501?i=1518845505&uo=4",
+        "evidenceLabel": "Shepper Armada \\ Experience 01 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1518845501",
+        "appleArtistId": "689692099",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/epid%C3%A9mie/1518845501",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Bask"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:31.238Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/91/6c/9a916c93-82ed-7ec4-4103-fa4b702f5f1c/mzaf_12908111320392548863.plus.aac.p.m4a",
+          "sha256": "a88958bf4bb2454a473ce1fc86dad10f7833327d853a6c7f16e77e208051fe74",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16bf77083944dc83d8815b8dcfc9338a1f54fadb26bbe5aba99d6e4199e0a3fc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.108318117338026,
+          "checkedAt": "2026-12-18T03:31:31.238Z",
+          "recordingId": "apple_music:1518845503",
+          "artist": "Le Bask",
+          "song": "Epidémie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/91/6c/9a916c93-82ed-7ec4-4103-fa4b702f5f1c/mzaf_12908111320392548863.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d08a388ba44d10fbfc5eb92249959b1014eccd7c3d7dcf0820dd3ce393b871c"
+        },
+        "metadataSha256": "57808881e34d4bda034005163a2a534745397999005446318e58f1bd8e43f63d",
+        "anchorRecordingId": "apple_music:1518845505",
+        "anchorArtistName": "Le Bask",
+        "anchorTrackName": "Shepper Armada"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Gladiator",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/65/d6/2265d6a7-7c52-129b-5773-413f3fc82eb5/mzaf_14609191802433168304.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/89/f5/7989f5d9-168f-f84b-e98d-1ebcb3e1ebef/8718522480782.png/600x600bb.jpg",
+        "release_date": "2014-03-14",
+        "duration_sec": "228.706",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "source_url": "https://music.apple.com/us/album/gladiator/1749637324?i=1749637329&uo=4",
+        "recording_id": "apple_music:1749637329",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Gladiator",
+        "recordingUrl": "https://music.apple.com/us/album/gladiator/1749637324?i=1749637329&uo=4",
+        "recordingId": "apple_music:1749637329",
+        "provider": "apple_music",
+        "appleTrackId": "1749637329",
+        "releaseTitle": "Be a Voice, Not an Echo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/65/d6/2265d6a7-7c52-129b-5773-413f3fc82eb5/mzaf_14609191802433168304.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "evidenceLabel": "Be a Voice, Not an Echo",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1749637324",
+        "appleArtistId": "217793138",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/gladiator/1749637324",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Endymion"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:33.915Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/65/d6/2265d6a7-7c52-129b-5773-413f3fc82eb5/mzaf_14609191802433168304.plus.aac.p.m4a",
+          "sha256": "751f68ccc4cd0583c337abd4e87fb20ed6d0158938f1d9872a4ef662cbbc880a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6e1abb8370f9b6fb0cbaf5e43ed6b21206deb1e6634029436c632f6e9357f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13884422967479,
+          "checkedAt": "2026-12-18T03:31:33.915Z",
+          "recordingId": "apple_music:1749637329",
+          "artist": "Endymion",
+          "song": "Gladiator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/65/d6/2265d6a7-7c52-129b-5773-413f3fc82eb5/mzaf_14609191802433168304.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e95e8f8dee7504d3ae68d95ab6e27ee6a156540ac73c62756be0fae8e2b623dd"
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1749637330",
+        "anchorArtistName": "Endymion",
+        "anchorTrackName": "Reload"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Punk - Ass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/95/6c/f5956c88-a9a3-e7bb-a921-0f43cdf341af/mzaf_2323183263343857403.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/89/f5/7989f5d9-168f-f84b-e98d-1ebcb3e1ebef/8718522480782.png/600x600bb.jpg",
+        "release_date": "2014-03-14",
+        "duration_sec": "241.548",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "source_url": "https://music.apple.com/us/album/punk-ass/1749637324?i=1749637332&uo=4",
+        "recording_id": "apple_music:1749637332",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Endymion",
+        "song": "Punk - Ass",
+        "recordingUrl": "https://music.apple.com/us/album/punk-ass/1749637324?i=1749637332&uo=4",
+        "recordingId": "apple_music:1749637332",
+        "provider": "apple_music",
+        "appleTrackId": "1749637332",
+        "releaseTitle": "Be a Voice, Not an Echo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/95/6c/f5956c88-a9a3-e7bb-a921-0f43cdf341af/mzaf_2323183263343857403.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reload-feat-feral-is-kinky/1749637324?i=1749637330&uo=4",
+        "evidenceLabel": "Be a Voice, Not an Echo",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1749637324",
+        "appleArtistId": "217793138",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/punk-ass/1749637324",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Endymion"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:32.812Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/95/6c/f5956c88-a9a3-e7bb-a921-0f43cdf341af/mzaf_2323183263343857403.plus.aac.p.m4a",
+          "sha256": "77e76e2492d7aa66bb416ae402e2fd8933d96ac42df0b142eb2c91dee0bb04c2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e6e1abb8370f9b6fb0cbaf5e43ed6b21206deb1e6634029436c632f6e9357f34",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1455558396641283,
+          "checkedAt": "2026-12-18T03:31:32.812Z",
+          "recordingId": "apple_music:1749637332",
+          "artist": "Endymion",
+          "song": "Punk - Ass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/95/6c/f5956c88-a9a3-e7bb-a921-0f43cdf341af/mzaf_2323183263343857403.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c020273f8df5c7a1eaf0de28ed7f7d38d6877feca1837e6e904622b578bc0956"
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1749637330",
+        "anchorArtistName": "Endymion",
+        "anchorTrackName": "Reload"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Fear",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/5b/a1/355ba1f5-bc87-b54b-851d-a0b6d75af619/mzaf_8771560741646134636.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/00/53/60005374-dc29-a627-a8c6-62aee9468bca/8721466830476.png/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "210.083",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "source_url": "https://music.apple.com/us/album/fear/1896019047?i=6765636867&uo=4",
+        "recording_id": "apple_music:6765636867",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Fear",
+        "recordingUrl": "https://music.apple.com/us/album/fear/1896019047?i=6765636867&uo=4",
+        "recordingId": "apple_music:6765636867",
+        "provider": "apple_music",
+        "appleTrackId": "6765636867",
+        "releaseTitle": "Fear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/5b/a1/355ba1f5-bc87-b54b-851d-a0b6d75af619/mzaf_8771560741646134636.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "evidenceLabel": "Fear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1896019047",
+        "appleArtistId": "284737648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fear/1896019047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floxytek"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:32.211Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/5b/a1/355ba1f5-bc87-b54b-851d-a0b6d75af619/mzaf_8771560741646134636.plus.aac.p.m4a",
+          "sha256": "ba5137d86ea330140ddd3877bb26f446e09efba30d7ebe54db75b8855aec1023",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcff647c5c24a98ce459977cf85a863e09cef5ff032780c8a10c1d329c59299f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1418950063398925,
+          "checkedAt": "2026-12-18T03:31:32.211Z",
+          "recordingId": "apple_music:6765636867",
+          "artist": "Floxytek",
+          "song": "Fear",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/5b/a1/355ba1f5-bc87-b54b-851d-a0b6d75af619/mzaf_8771560741646134636.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26678ff1e75508a01e39cf2efb944b2071502fcb6b0d6b37912ae3be2b69a689"
+        },
+        "metadataSha256": "52d2221c451f9ef2b1d3d3edeecedb7bf34f09496f0f0d90a7d18d0b9c325e30",
+        "anchorRecordingId": "apple_music:6765636872",
+        "anchorArtistName": "Floxytek",
+        "anchorTrackName": "Real Villains"
+      }
+    },
+    {
+      "row": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Oham Dahni",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/97/10/ed97108c-936e-4fff-14ef-765e24772ac7/mzaf_11400880752810805231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/00/53/60005374-dc29-a627-a8c6-62aee9468bca/8721466830476.png/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "227.987",
+        "artist_genre": "hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "source_url": "https://music.apple.com/gb/album/oham-dahni/1896019047?i=6765636868&uo=4",
+        "recording_id": "apple_music:6765636868",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardcore",
+        "artist": "Floxytek",
+        "song": "Oham Dahni",
+        "recordingUrl": "https://music.apple.com/gb/album/oham-dahni/1896019047?i=6765636868&uo=4",
+        "recordingId": "apple_music:6765636868",
+        "provider": "apple_music",
+        "appleTrackId": "6765636868",
+        "releaseTitle": "Fear",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/97/10/ed97108c-936e-4fff-14ef-765e24772ac7/mzaf_11400880752810805231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/real-villains/1896019047?i=6765636872&uo=4",
+        "evidenceLabel": "Fear",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1896019047",
+        "appleArtistId": "284737648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/oham-dahni/1896019047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floxytek"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:34.482Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/97/10/ed97108c-936e-4fff-14ef-765e24772ac7/mzaf_11400880752810805231.plus.aac.p.m4a",
+          "sha256": "12af89b7e4120121d08336c0846dc32524aa0b3eae8ba5d728fc901994ea047a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcff647c5c24a98ce459977cf85a863e09cef5ff032780c8a10c1d329c59299f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1934228670032754,
+          "checkedAt": "2026-12-18T03:31:34.482Z",
+          "recordingId": "apple_music:6765636868",
+          "artist": "Floxytek",
+          "song": "Oham Dahni",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/97/10/ed97108c-936e-4fff-14ef-765e24772ac7/mzaf_11400880752810805231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2730b2149f5d90c50641b4fae9f612d03ffd757cd3fe9b60536a22b6a9280f6b"
+        },
+        "metadataSha256": "402997320989d79c61b1c1859dfb4cd05281f344a9ce65a262d23e47ddb843a6",
+        "anchorRecordingId": "apple_music:6765636872",
+        "anchorArtistName": "Floxytek",
+        "anchorTrackName": "Real Villains"
       }
     }
   ],

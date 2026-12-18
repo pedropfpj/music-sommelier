@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "broken_techno",
-  "checkedAt": "2026-12-18T01:13:06.508Z",
+  "checkedAt": "2026-12-18T03:30:30.682Z",
   "records": [
     {
       "row": {
@@ -644,6 +644,1570 @@
         "metadataSha256": "54d831a735baa332f2294c54619cf16994f8390b92e174637aac67b5d719266f",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Bruce",
+        "song": "Relevant Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/33/6b/7d336b9a-f052-5071-e8e6-e53984c58cfd/mzaf_2751537102147465831.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ce/45/3f/ce453f0a-fc61-ecaf-f73c-7219e3de3f98/5050580650459.jpg/600x600bb.jpg",
+        "release_date": "2016-03-25",
+        "duration_sec": "334.655",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/steals/1089014514?i=1089014515&uo=4",
+        "source_url": "https://music.apple.com/us/album/relevant-again/1089014514?i=1089014518&uo=4",
+        "recording_id": "apple_music:1089014518",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Bruce",
+        "song": "Relevant Again",
+        "recordingUrl": "https://music.apple.com/us/album/relevant-again/1089014514?i=1089014518&uo=4",
+        "recordingId": "apple_music:1089014518",
+        "provider": "apple_music",
+        "appleTrackId": "1089014518",
+        "releaseTitle": "Steals - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/33/6b/7d336b9a-f052-5071-e8e6-e53984c58cfd/mzaf_2751537102147465831.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/steals/1089014514?i=1089014515&uo=4",
+        "evidenceLabel": "Steals - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1089014514",
+        "appleArtistId": "524945136",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/relevant-again/1089014514",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bruce"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:34.823Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/33/6b/7d336b9a-f052-5071-e8e6-e53984c58cfd/mzaf_2751537102147465831.plus.aac.p.m4a",
+          "sha256": "b6f88db7b0c1e2495134a7c305d44a9a9d5499db40a8bca4c60ace9d2d76e1ff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75ada4750f3a406af5837f8d1e0798d07b7df209703e035fe1daa8632d08358c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1051172606657396,
+          "checkedAt": "2026-12-18T03:22:34.823Z",
+          "recordingId": "apple_music:1089014518",
+          "artist": "Bruce",
+          "song": "Relevant Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/33/6b/7d336b9a-f052-5071-e8e6-e53984c58cfd/mzaf_2751537102147465831.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6362277fb4fb8e991772c358fa6c4d034013169a3fc3da9359501880fdc59ec2"
+        },
+        "metadataSha256": "57e3a93748a8e173cd4854b569ea1f1c6be2d7a1f03b6af709660eba08313538",
+        "anchorRecordingId": "apple_music:1089014515",
+        "anchorArtistName": "Bruce",
+        "anchorTrackName": "Steals"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Bruce",
+        "song": "Petal Pluck",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/c2/ea/1bc2ea7d-1c4c-1e29-1461-a9185675978c/mzaf_5085115254088801266.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ce/45/3f/ce453f0a-fc61-ecaf-f73c-7219e3de3f98/5050580650459.jpg/600x600bb.jpg",
+        "release_date": "2016-03-25",
+        "duration_sec": "276.329",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/steals/1089014514?i=1089014515&uo=4",
+        "source_url": "https://music.apple.com/us/album/petal-pluck/1089014514?i=1089014519&uo=4",
+        "recording_id": "apple_music:1089014519",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Bruce",
+        "song": "Petal Pluck",
+        "recordingUrl": "https://music.apple.com/us/album/petal-pluck/1089014514?i=1089014519&uo=4",
+        "recordingId": "apple_music:1089014519",
+        "provider": "apple_music",
+        "appleTrackId": "1089014519",
+        "releaseTitle": "Steals - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/c2/ea/1bc2ea7d-1c4c-1e29-1461-a9185675978c/mzaf_5085115254088801266.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/steals/1089014514?i=1089014515&uo=4",
+        "evidenceLabel": "Steals - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1089014514",
+        "appleArtistId": "524945136",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/petal-pluck/1089014514",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bruce"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:40.294Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/c2/ea/1bc2ea7d-1c4c-1e29-1461-a9185675978c/mzaf_5085115254088801266.plus.aac.p.m4a",
+          "sha256": "9ca3191fc114df37ca2affd2f11936c69f2c67ed97e30c17bf5e339559651cbb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75ada4750f3a406af5837f8d1e0798d07b7df209703e035fe1daa8632d08358c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140881334331409,
+          "checkedAt": "2026-12-18T03:22:40.294Z",
+          "recordingId": "apple_music:1089014519",
+          "artist": "Bruce",
+          "song": "Petal Pluck",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/c2/ea/1bc2ea7d-1c4c-1e29-1461-a9185675978c/mzaf_5085115254088801266.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "277bbfa8a2a72f6d7ed592113727da979b7e620469778e2ca892d96a986a44fa"
+        },
+        "metadataSha256": "57e3a93748a8e173cd4854b569ea1f1c6be2d7a1f03b6af709660eba08313538",
+        "anchorRecordingId": "apple_music:1089014515",
+        "anchorArtistName": "Bruce",
+        "anchorTrackName": "Steals"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Pearson Sound",
+        "song": "Tsunan Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/44/0f/ab/440fabba-b689-f46d-b20c-736f8f304b7f/mzaf_6349225277635009215.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e1/19/35/e1193572-ad5a-866e-8f16-b4996e5ffa04/5050580657397.jpg/600x600bb.jpg",
+        "release_date": "2016-08-05",
+        "duration_sec": "488.612",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/xlb/1138248733?i=1138248736&uo=4",
+        "source_url": "https://music.apple.com/br/album/tsunan-sun/1138248733?i=1138248737&uo=4",
+        "recording_id": "apple_music:1138248737",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Pearson Sound",
+        "song": "Tsunan Sun",
+        "recordingUrl": "https://music.apple.com/br/album/tsunan-sun/1138248733?i=1138248737&uo=4",
+        "recordingId": "apple_music:1138248737",
+        "provider": "apple_music",
+        "appleTrackId": "1138248737",
+        "releaseTitle": "XLB - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/44/0f/ab/440fabba-b689-f46d-b20c-736f8f304b7f/mzaf_6349225277635009215.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/xlb/1138248733?i=1138248736&uo=4",
+        "evidenceLabel": "XLB - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1138248733",
+        "appleArtistId": "324306080",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/br/album/tsunan-sun/1138248733",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pearson Sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:26.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/44/0f/ab/440fabba-b689-f46d-b20c-736f8f304b7f/mzaf_6349225277635009215.plus.aac.p.m4a",
+          "sha256": "ad2395e7773a3abb11c857b5bbfa3966d99945cba7f2c3158d1cbe5376d66dae",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f539a7a242d9e80fd3c1d95a26fc235c92d7a7bf6979a00d6d280fea62abc00e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148904276659679,
+          "checkedAt": "2026-12-18T03:30:26.066Z",
+          "recordingId": "apple_music:1138248737",
+          "artist": "Pearson Sound",
+          "song": "Tsunan Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/44/0f/ab/440fabba-b689-f46d-b20c-736f8f304b7f/mzaf_6349225277635009215.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0023c44b2a97e4cb89e141015b8a6b8b4aec438b9a0b01fe6f7db7b73b4c678"
+        },
+        "metadataSha256": "54d831a735baa332f2294c54619cf16994f8390b92e174637aac67b5d719266f",
+        "anchorRecordingId": "apple_music:1138248736",
+        "anchorArtistName": "Pearson Sound",
+        "anchorTrackName": "XLB"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Tessela",
+        "song": "Helter Skelter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/e0/f6/35e0f6a7-800a-d395-e21d-8989be9b37a1/mzaf_16352935447336010809.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/94/31/8f/94318f07-0449-f396-9758-74a4d2a75772/5050580666641.png/600x600bb.jpg",
+        "release_date": "2013-03-01",
+        "duration_sec": "241.152",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/hackney-parrot/1197491158?i=1197491430&uo=4",
+        "source_url": "https://music.apple.com/gb/album/helter-skelter/1197491158?i=1197491433&uo=4",
+        "recording_id": "apple_music:1197491433",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Tessela",
+        "song": "Helter Skelter",
+        "recordingUrl": "https://music.apple.com/gb/album/helter-skelter/1197491158?i=1197491433&uo=4",
+        "recordingId": "apple_music:1197491433",
+        "provider": "apple_music",
+        "appleTrackId": "1197491433",
+        "releaseTitle": "Hackney Parrot / Helter Skelter - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/e0/f6/35e0f6a7-800a-d395-e21d-8989be9b37a1/mzaf_16352935447336010809.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/hackney-parrot/1197491158?i=1197491430&uo=4",
+        "evidenceLabel": "Hackney Parrot / Helter Skelter - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1197491158",
+        "appleArtistId": "434850196",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/helter-skelter/1197491158",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tessela"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:34.819Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/e0/f6/35e0f6a7-800a-d395-e21d-8989be9b37a1/mzaf_16352935447336010809.plus.aac.p.m4a",
+          "sha256": "165b057ecd35b40aa877c7a6fbed49eb78dce661719a9379b4fd08898e783a11",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "324f8160d91ca422aea9cc0c409ca7e6ec4b69bb2d2a73be0f0bd27231446ca4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1866669779949204,
+          "checkedAt": "2026-12-18T03:22:34.819Z",
+          "recordingId": "apple_music:1197491433",
+          "artist": "Tessela",
+          "song": "Helter Skelter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/e0/f6/35e0f6a7-800a-d395-e21d-8989be9b37a1/mzaf_16352935447336010809.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca92ffd94536d75b54a23eee7d8fdad51216378635044d1d99ddd8a23026c21f"
+        },
+        "metadataSha256": "a8816468357b65c6b28844c75d98d80927bbad213da06bc043371e4891d1e36d",
+        "anchorRecordingId": "apple_music:1197491430",
+        "anchorArtistName": "Tessela",
+        "anchorTrackName": "Hackney Parrot"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Batu",
+        "song": "Off Court",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/0a/a0/2b0aa000-6d11-ac89-ec2c-844b643bcb96/mzaf_11820726994441163713.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/d9/fa/21d9fa67-2199-4895-30e8-6ee757bb6b7b/5050580672987.png/600x600bb.jpg",
+        "release_date": "2017-06-23",
+        "duration_sec": "319.208",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "source_url": "https://music.apple.com/gb/album/off-court/1249412554?i=1249413379&uo=4",
+        "recording_id": "apple_music:1249413379",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Batu",
+        "song": "Off Court",
+        "recordingUrl": "https://music.apple.com/gb/album/off-court/1249412554?i=1249413379&uo=4",
+        "recordingId": "apple_music:1249413379",
+        "provider": "apple_music",
+        "appleTrackId": "1249413379",
+        "releaseTitle": "Marius - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/0a/a0/2b0aa000-6d11-ac89-ec2c-844b643bcb96/mzaf_11820726994441163713.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "evidenceLabel": "Marius - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1249412554",
+        "appleArtistId": "322775923",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/off-court/1249412554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Batu"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:34.105Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/0a/a0/2b0aa000-6d11-ac89-ec2c-844b643bcb96/mzaf_11820726994441163713.plus.aac.p.m4a",
+          "sha256": "a636c6550ef77b1efd4b4f44a674c0462d65e0514228a277ce3af1284f4de622",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c3e3aec9faa294b9d72f09d2f9202ef62dba1158ab3fdf32a11dee5d148af17",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18864703933057,
+          "checkedAt": "2026-12-18T03:22:34.105Z",
+          "recordingId": "apple_music:1249413379",
+          "artist": "Batu",
+          "song": "Off Court",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/0a/a0/2b0aa000-6d11-ac89-ec2c-844b643bcb96/mzaf_11820726994441163713.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de6ded74a565ba586f9862776b1c17017f0571f79645b95febd9b2dbc69b9ed9"
+        },
+        "metadataSha256": "67d4bb8b88a32d881bc3615193c1e9cc82503fe58e7f4f414a815f4fc3a3314b",
+        "anchorRecordingId": "apple_music:1249413376",
+        "anchorArtistName": "Batu",
+        "anchorTrackName": "Marius"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Batu",
+        "song": "Nosema",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a1/a9/46a1a9b7-e3e9-17d2-bcc9-e1fe5685f33b/mzaf_16015141180689116263.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/d9/fa/21d9fa67-2199-4895-30e8-6ee757bb6b7b/5050580672987.png/600x600bb.jpg",
+        "release_date": "2017-06-23",
+        "duration_sec": "341.5",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "source_url": "https://music.apple.com/gb/album/nosema/1249412554?i=1249413380&uo=4",
+        "recording_id": "apple_music:1249413380",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Batu",
+        "song": "Nosema",
+        "recordingUrl": "https://music.apple.com/gb/album/nosema/1249412554?i=1249413380&uo=4",
+        "recordingId": "apple_music:1249413380",
+        "provider": "apple_music",
+        "appleTrackId": "1249413380",
+        "releaseTitle": "Marius - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a1/a9/46a1a9b7-e3e9-17d2-bcc9-e1fe5685f33b/mzaf_16015141180689116263.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/marius/1249412554?i=1249413376&uo=4",
+        "evidenceLabel": "Marius - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1249412554",
+        "appleArtistId": "322775923",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/nosema/1249412554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Batu"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:42.533Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a1/a9/46a1a9b7-e3e9-17d2-bcc9-e1fe5685f33b/mzaf_16015141180689116263.plus.aac.p.m4a",
+          "sha256": "767b1a9f607c4f2db3926c0f335d6e040f95c2d549ce76b22150ac22ce619502",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9c3e3aec9faa294b9d72f09d2f9202ef62dba1158ab3fdf32a11dee5d148af17",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1672849363371345,
+          "checkedAt": "2026-12-18T03:22:42.533Z",
+          "recordingId": "apple_music:1249413380",
+          "artist": "Batu",
+          "song": "Nosema",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a1/a9/46a1a9b7-e3e9-17d2-bcc9-e1fe5685f33b/mzaf_16015141180689116263.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e72163575abdb5eb89cf5d70ee0998130a4a023cb855d8470138c04e32be95aa"
+        },
+        "metadataSha256": "67d4bb8b88a32d881bc3615193c1e9cc82503fe58e7f4f414a815f4fc3a3314b",
+        "anchorRecordingId": "apple_music:1249413376",
+        "anchorArtistName": "Batu",
+        "anchorTrackName": "Marius"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Asusu",
+        "song": "Rendering",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/98/2e/37/982e3753-b57c-05c0-6d5d-a4deb4acc672/mzaf_9027804148993294003.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/78/a2/98/78a2985e-5854-998f-df5c-f931deafb1b8/5055317238900_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-06-24",
+        "duration_sec": "408.34",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velez/1282881616?i=1282881621&uo=4",
+        "source_url": "https://music.apple.com/us/album/rendering/1282881616?i=1282881626&uo=4",
+        "recording_id": "apple_music:1282881626",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Asusu",
+        "song": "Rendering",
+        "recordingUrl": "https://music.apple.com/us/album/rendering/1282881616?i=1282881626&uo=4",
+        "recordingId": "apple_music:1282881626",
+        "provider": "apple_music",
+        "appleTrackId": "1282881626",
+        "releaseTitle": "Velez / Rendering - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/98/2e/37/982e3753-b57c-05c0-6d5d-a4deb4acc672/mzaf_9027804148993294003.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velez/1282881616?i=1282881621&uo=4",
+        "evidenceLabel": "Velez / Rendering - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1282881616",
+        "appleArtistId": "64973781",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rendering/1282881616",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Asusu"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:39.711Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/98/2e/37/982e3753-b57c-05c0-6d5d-a4deb4acc672/mzaf_9027804148993294003.plus.aac.p.m4a",
+          "sha256": "970be2025960505b461d81784b6777d0324ed77971129ae2bed33b35ca947054",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6127324d84b6f03473199728190547fb6ea833b9a4fd347fde696885e5d2cfc8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1613256189990024,
+          "checkedAt": "2026-12-18T03:22:39.711Z",
+          "recordingId": "apple_music:1282881626",
+          "artist": "Asusu",
+          "song": "Rendering",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/98/2e/37/982e3753-b57c-05c0-6d5d-a4deb4acc672/mzaf_9027804148993294003.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "73e92498edfc35882a3829b6dbb48b268c5abb03590acf19425ff7808c9e6cec"
+        },
+        "metadataSha256": "57e3a93748a8e173cd4854b569ea1f1c6be2d7a1f03b6af709660eba08313538",
+        "anchorRecordingId": "apple_music:1282881621",
+        "anchorArtistName": "Asusu",
+        "anchorTrackName": "Velez"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "2562",
+        "song": "Lost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/fb/c4/14fbc436-2c5f-8382-2753-2fd4ecea336f/mzaf_11391858915962617754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8b/67/ba/8b67bade-ee92-435c-f737-311dc3c414f5/5051142093448_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-10-12",
+        "duration_sec": "261.373",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/flashback/1284198619?i=1284200421&uo=4",
+        "source_url": "https://music.apple.com/us/album/lost/1284198619?i=1284200817&uo=4",
+        "recording_id": "apple_music:1284200817",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "2562",
+        "song": "Lost",
+        "recordingUrl": "https://music.apple.com/us/album/lost/1284198619?i=1284200817&uo=4",
+        "recordingId": "apple_music:1284200817",
+        "provider": "apple_music",
+        "appleTrackId": "1284200817",
+        "releaseTitle": "Unbalance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/fb/c4/14fbc436-2c5f-8382-2753-2fd4ecea336f/mzaf_11391858915962617754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/flashback/1284198619?i=1284200421&uo=4",
+        "evidenceLabel": "Unbalance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1284198619",
+        "appleArtistId": "275077060",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lost/1284198619",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "2562"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:42.114Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/fb/c4/14fbc436-2c5f-8382-2753-2fd4ecea336f/mzaf_11391858915962617754.plus.aac.p.m4a",
+          "sha256": "7acab3afe892985c5ab5c5a3d620729d602d738e143726c25f3a304a9d49ceac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e20cefeef11e40a22447fb7fd56d9c7e36e607f8c36e35cde6dc7b6cde15da5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1750225096623437,
+          "checkedAt": "2026-12-18T03:22:42.114Z",
+          "recordingId": "apple_music:1284200817",
+          "artist": "2562",
+          "song": "Lost",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/fb/c4/14fbc436-2c5f-8382-2753-2fd4ecea336f/mzaf_11391858915962617754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0326e476ca75c629c78600b0db197935cf070ec7f47c7cd76e7f7a4079fc6a71"
+        },
+        "metadataSha256": "57e3a93748a8e173cd4854b569ea1f1c6be2d7a1f03b6af709660eba08313538",
+        "anchorRecordingId": "apple_music:1284200421",
+        "anchorArtistName": "2562",
+        "anchorTrackName": "Flashback"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "2562",
+        "song": "Like a Dream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/33/5a/c2335abe-2815-dc45-9394-0d48e00a2e1e/mzaf_4517650902550380822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8b/67/ba/8b67bade-ee92-435c-f737-311dc3c414f5/5051142093448_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-10-12",
+        "duration_sec": "261.48",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/flashback/1284198619?i=1284200421&uo=4",
+        "source_url": "https://music.apple.com/us/album/like-a-dream/1284198619?i=1284201265&uo=4",
+        "recording_id": "apple_music:1284201265",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "2562",
+        "song": "Like a Dream",
+        "recordingUrl": "https://music.apple.com/us/album/like-a-dream/1284198619?i=1284201265&uo=4",
+        "recordingId": "apple_music:1284201265",
+        "provider": "apple_music",
+        "appleTrackId": "1284201265",
+        "releaseTitle": "Unbalance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/33/5a/c2335abe-2815-dc45-9394-0d48e00a2e1e/mzaf_4517650902550380822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/flashback/1284198619?i=1284200421&uo=4",
+        "evidenceLabel": "Unbalance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1284198619",
+        "appleArtistId": "275077060",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/like-a-dream/1284198619",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "2562"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:43.310Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/33/5a/c2335abe-2815-dc45-9394-0d48e00a2e1e/mzaf_4517650902550380822.plus.aac.p.m4a",
+          "sha256": "93e18b64402023fb6f26c9575520b09f8a6438636b7c5c5eff494a7093f1e131",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e20cefeef11e40a22447fb7fd56d9c7e36e607f8c36e35cde6dc7b6cde15da5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1553694326537274,
+          "checkedAt": "2026-12-18T03:22:43.310Z",
+          "recordingId": "apple_music:1284201265",
+          "artist": "2562",
+          "song": "Like a Dream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/33/5a/c2335abe-2815-dc45-9394-0d48e00a2e1e/mzaf_4517650902550380822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa15967c191d44df1c9f7e1745cabee6c9dcdc41f80ecac308a331dbbc8669c1"
+        },
+        "metadataSha256": "57e3a93748a8e173cd4854b569ea1f1c6be2d7a1f03b6af709660eba08313538",
+        "anchorRecordingId": "apple_music:1284200421",
+        "anchorArtistName": "2562",
+        "anchorTrackName": "Flashback"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Errorsmith",
+        "song": "Lightspeed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/d8/2f/dcd82f6a-b6a2-fcc8-0f5f-cee379deb8e8/mzaf_17712632881622590459.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fa/63/3c/fa633ca7-d3a5-3d76-e59a-d6de9ca2603b/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-10-17",
+        "duration_sec": "324.831",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/superlative-fatigue/1501576006?i=1501576510&uo=4",
+        "source_url": "https://music.apple.com/us/album/lightspeed/1501576006?i=1501576018&uo=4",
+        "recording_id": "apple_music:1501576018",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Errorsmith",
+        "song": "Lightspeed",
+        "recordingUrl": "https://music.apple.com/us/album/lightspeed/1501576006?i=1501576018&uo=4",
+        "recordingId": "apple_music:1501576018",
+        "provider": "apple_music",
+        "appleTrackId": "1501576018",
+        "releaseTitle": "Superlative Fatigue",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/d8/2f/dcd82f6a-b6a2-fcc8-0f5f-cee379deb8e8/mzaf_17712632881622590459.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/superlative-fatigue/1501576006?i=1501576510&uo=4",
+        "evidenceLabel": "Superlative Fatigue",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1501576006",
+        "appleArtistId": "4294402",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lightspeed/1501576006",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Errorsmith"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:34.899Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/d8/2f/dcd82f6a-b6a2-fcc8-0f5f-cee379deb8e8/mzaf_17712632881622590459.plus.aac.p.m4a",
+          "sha256": "ad031035384ed4fa098e3991c33fa3fa7a508820aa3140ae12773fa9f3a3e437",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0728875bf0e4fbb394a809c0ebd20a6ab466a4735d2b0857f264b824cf80f07f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.122267682676159,
+          "checkedAt": "2026-12-18T03:22:34.899Z",
+          "recordingId": "apple_music:1501576018",
+          "artist": "Errorsmith",
+          "song": "Lightspeed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/d8/2f/dcd82f6a-b6a2-fcc8-0f5f-cee379deb8e8/mzaf_17712632881622590459.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8dcb30fbe1d8bfd8f56d952665e31ca7b12ec5fedbc5190c7610c294370cc822"
+        },
+        "metadataSha256": "bd74a269b89f90bca18f87fd400e6b0191026c39caea999ab4322a4e2c5a8d75",
+        "anchorRecordingId": "apple_music:1501576510",
+        "anchorArtistName": "Errorsmith",
+        "anchorTrackName": "Superlative Fatigue"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Errorsmith",
+        "song": "Who-Is",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/18/04/651804bd-edaf-5ebe-855a-31d0be650b70/mzaf_16690097743748340362.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fa/63/3c/fa633ca7-d3a5-3d76-e59a-d6de9ca2603b/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-10-17",
+        "duration_sec": "361.773",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/superlative-fatigue/1501576006?i=1501576510&uo=4",
+        "source_url": "https://music.apple.com/us/album/who-is/1501576006?i=1501576019&uo=4",
+        "recording_id": "apple_music:1501576019",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Errorsmith",
+        "song": "Who-Is",
+        "recordingUrl": "https://music.apple.com/us/album/who-is/1501576006?i=1501576019&uo=4",
+        "recordingId": "apple_music:1501576019",
+        "provider": "apple_music",
+        "appleTrackId": "1501576019",
+        "releaseTitle": "Superlative Fatigue",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/18/04/651804bd-edaf-5ebe-855a-31d0be650b70/mzaf_16690097743748340362.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/superlative-fatigue/1501576006?i=1501576510&uo=4",
+        "evidenceLabel": "Superlative Fatigue",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1501576006",
+        "appleArtistId": "4294402",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/who-is/1501576006",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Errorsmith"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:36.337Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/18/04/651804bd-edaf-5ebe-855a-31d0be650b70/mzaf_16690097743748340362.plus.aac.p.m4a",
+          "sha256": "d5e2de68ce7f56d6768bd40288085a340d29a05e7d37747f55c916b4d034a991",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0728875bf0e4fbb394a809c0ebd20a6ab466a4735d2b0857f264b824cf80f07f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1959807459989533,
+          "checkedAt": "2026-12-18T03:22:36.337Z",
+          "recordingId": "apple_music:1501576019",
+          "artist": "Errorsmith",
+          "song": "Who-Is",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/18/04/651804bd-edaf-5ebe-855a-31d0be650b70/mzaf_16690097743748340362.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2808ddad844f29ac768ba6959f69a2d4fd06ef02ecb71937fbe188a8ea10a698"
+        },
+        "metadataSha256": "bd74a269b89f90bca18f87fd400e6b0191026c39caea999ab4322a4e2c5a8d75",
+        "anchorRecordingId": "apple_music:1501576510",
+        "anchorArtistName": "Errorsmith",
+        "anchorTrackName": "Superlative Fatigue"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Pangaea",
+        "song": "Hole Away",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5f/50/435f50ae-a39b-3db9-165b-9937e79576d9/mzaf_6080163913907524618.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bb/94/77/bb94770c-21b5-ee72-3d38-92c7a368ab13/5050580814530.png/600x600bb.jpg",
+        "release_date": "2023-06-13",
+        "duration_sec": "211.702",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/the-slip/1709186639?i=1709186643&uo=4",
+        "source_url": "https://music.apple.com/fr/album/hole-away/1709186639?i=1709186641&uo=4",
+        "recording_id": "apple_music:1709186641",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Pangaea",
+        "song": "Hole Away",
+        "recordingUrl": "https://music.apple.com/fr/album/hole-away/1709186639?i=1709186641&uo=4",
+        "recordingId": "apple_music:1709186641",
+        "provider": "apple_music",
+        "appleTrackId": "1709186641",
+        "releaseTitle": "Changing Channels",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5f/50/435f50ae-a39b-3db9-165b-9937e79576d9/mzaf_6080163913907524618.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/the-slip/1709186639?i=1709186643&uo=4",
+        "evidenceLabel": "Changing Channels",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709186639",
+        "appleArtistId": "1542680817",
+        "applePrimaryGenre": "Électronique",
+        "metadataUrl": "https://music.apple.com/fr/album/hole-away/1709186639",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pangaea"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:30.682Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5f/50/435f50ae-a39b-3db9-165b-9937e79576d9/mzaf_6080163913907524618.plus.aac.p.m4a",
+          "sha256": "c3fe923a5e705c284605bfe94fc96e802c390da03e7b80ac5739fd237a2b3028",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.021995,
+            "pcmBytes": 5299976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a75da6bb2dc915023e09830275efa1c04acf823b0e5876a43d33a5038bcd6b8e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14863674766172,
+          "checkedAt": "2026-12-18T03:30:30.682Z",
+          "recordingId": "apple_music:1709186641",
+          "artist": "Pangaea",
+          "song": "Hole Away",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5f/50/435f50ae-a39b-3db9-165b-9937e79576d9/mzaf_6080163913907524618.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c6fcc781eb06f7b3127821bca462b33a3d3df4916e8f174830da2730b99121e"
+        },
+        "metadataSha256": "e52b471bb6672100534353a79edc9dd57cc08345ebbea6ee269127bf9f07c1a1",
+        "anchorRecordingId": "apple_music:1709186643",
+        "anchorArtistName": "Pangaea",
+        "anchorTrackName": "The Slip"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Call Super",
+        "song": "Snipe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/e1/c2/76e1c204-3dfa-700f-e208-816598eebdbc/mzaf_3821613750244906080.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/fa/69/4cfa69fd-3a04-9e37-e1f2-1fd08a88830d/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-09-15",
+        "duration_sec": "120.087",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sulu-sekou/1782550220?i=1782550312&uo=4",
+        "source_url": "https://music.apple.com/us/album/snipe/1782550220?i=1782550223&uo=4",
+        "recording_id": "apple_music:1782550223",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Call Super",
+        "song": "Snipe",
+        "recordingUrl": "https://music.apple.com/us/album/snipe/1782550220?i=1782550223&uo=4",
+        "recordingId": "apple_music:1782550223",
+        "provider": "apple_music",
+        "appleTrackId": "1782550223",
+        "releaseTitle": "Suzi Ecto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/e1/c2/76e1c204-3dfa-700f-e208-816598eebdbc/mzaf_3821613750244906080.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sulu-sekou/1782550220?i=1782550312&uo=4",
+        "evidenceLabel": "Suzi Ecto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1782550220",
+        "appleArtistId": "449183673",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/snipe/1782550220",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Call Super"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:33.856Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/e1/c2/76e1c204-3dfa-700f-e208-816598eebdbc/mzaf_3821613750244906080.plus.aac.p.m4a",
+          "sha256": "570bc22ae3f76aac3500f37e6b2b2369202a38e2622dcfab9991338169f6a18e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "959f2fdff13f7b9ff00826db5a0ae8834d79e2102abff7bdcce9360fadd1ea60",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1865224956681804,
+          "checkedAt": "2026-12-18T03:22:33.856Z",
+          "recordingId": "apple_music:1782550223",
+          "artist": "Call Super",
+          "song": "Snipe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/e1/c2/76e1c204-3dfa-700f-e208-816598eebdbc/mzaf_3821613750244906080.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3daaa9ba70605803ff56c6c0dba9cbf42eca8d83ac6a017656e29a1227428dc"
+        },
+        "metadataSha256": "bd74a269b89f90bca18f87fd400e6b0191026c39caea999ab4322a4e2c5a8d75",
+        "anchorRecordingId": "apple_music:1782550312",
+        "anchorArtistName": "Call Super",
+        "anchorTrackName": "Sulu Sekou"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Call Super",
+        "song": "Dovetail",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/26/f2/7b26f2ac-4378-f10a-d00b-702843d01513/mzaf_11337358730864499558.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/fa/69/4cfa69fd-3a04-9e37-e1f2-1fd08a88830d/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-09-15",
+        "duration_sec": "273.295",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sulu-sekou/1782550220?i=1782550312&uo=4",
+        "source_url": "https://music.apple.com/us/album/dovetail/1782550220?i=1782550232&uo=4",
+        "recording_id": "apple_music:1782550232",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Call Super",
+        "song": "Dovetail",
+        "recordingUrl": "https://music.apple.com/us/album/dovetail/1782550220?i=1782550232&uo=4",
+        "recordingId": "apple_music:1782550232",
+        "provider": "apple_music",
+        "appleTrackId": "1782550232",
+        "releaseTitle": "Suzi Ecto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/26/f2/7b26f2ac-4378-f10a-d00b-702843d01513/mzaf_11337358730864499558.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sulu-sekou/1782550220?i=1782550312&uo=4",
+        "evidenceLabel": "Suzi Ecto",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1782550220",
+        "appleArtistId": "449183673",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/dovetail/1782550220",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Call Super"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:39.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/26/f2/7b26f2ac-4378-f10a-d00b-702843d01513/mzaf_11337358730864499558.plus.aac.p.m4a",
+          "sha256": "36b1693895b9b0150d0e01d410e34028fe5d3478bfd851d47683a27fc80418fe",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "959f2fdff13f7b9ff00826db5a0ae8834d79e2102abff7bdcce9360fadd1ea60",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139786900337968,
+          "checkedAt": "2026-12-18T03:22:39.605Z",
+          "recordingId": "apple_music:1782550232",
+          "artist": "Call Super",
+          "song": "Dovetail",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/26/f2/7b26f2ac-4378-f10a-d00b-702843d01513/mzaf_11337358730864499558.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90ddf548908611e829635f805e8e0e220cf56496df6671895ded2af032733109"
+        },
+        "metadataSha256": "bd74a269b89f90bca18f87fd400e6b0191026c39caea999ab4322a4e2c5a8d75",
+        "anchorRecordingId": "apple_music:1782550312",
+        "anchorArtistName": "Call Super",
+        "anchorTrackName": "Sulu Sekou"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Pangaea",
+        "song": "Fatalist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/90/91/a29091af-1c5d-1e78-354f-797cfccdf9f1/mzaf_7290625365589572873.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/df/c9/f4/dfc9f407-60e5-9f64-d9b4-412b46f70703/5055317216526.jpg/600x600bb.jpg",
+        "release_date": "2011-09-12",
+        "duration_sec": "264.345",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/hex/915285764?i=915285798&uo=4",
+        "source_url": "https://music.apple.com/fr/album/fatalist/915285764?i=915285799&uo=4",
+        "recording_id": "apple_music:915285799",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Pangaea",
+        "song": "Fatalist",
+        "recordingUrl": "https://music.apple.com/fr/album/fatalist/915285764?i=915285799&uo=4",
+        "recordingId": "apple_music:915285799",
+        "provider": "apple_music",
+        "appleTrackId": "915285799",
+        "releaseTitle": "Hex / Fatalist - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/90/91/a29091af-1c5d-1e78-354f-797cfccdf9f1/mzaf_7290625365589572873.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/hex/915285764?i=915285798&uo=4",
+        "evidenceLabel": "Hex / Fatalist - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "915285764",
+        "appleArtistId": "1542680817",
+        "applePrimaryGenre": "Électronique",
+        "metadataUrl": "https://music.apple.com/fr/album/fatalist/915285764",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pangaea"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:28.962Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/90/91/a29091af-1c5d-1e78-354f-797cfccdf9f1/mzaf_7290625365589572873.plus.aac.p.m4a",
+          "sha256": "10a70e21c355541d0efb9baf0be1b7ade3d2cff215676f79116c7357eb4c7d9e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cdc23cda80733e39ed2dc59d3932eaf247114b4fd68db33e9111f80e92976d32",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176593830668121,
+          "checkedAt": "2026-12-18T03:30:28.962Z",
+          "recordingId": "apple_music:915285799",
+          "artist": "Pangaea",
+          "song": "Fatalist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/90/91/a29091af-1c5d-1e78-354f-797cfccdf9f1/mzaf_7290625365589572873.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "408261044d2655cdc6e5eb0d9fb6fd76a7bdc501445bff63480d03107c3454a5"
+        },
+        "metadataSha256": "e52b471bb6672100534353a79edc9dd57cc08345ebbea6ee269127bf9f07c1a1",
+        "anchorRecordingId": "apple_music:915285798",
+        "anchorArtistName": "Pangaea",
+        "anchorTrackName": "Hex"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Zenker Brothers",
+        "song": "Inti",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/23/ae/9123ae9d-7e05-0ed9-c4a2-1b65187f5797/mzaf_11422585529109783985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/3a/0c/a7/3a0ca7be-77c4-114a-461b-c7089fc8fad4/4044693396183_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-01-01",
+        "duration_sec": "380.32",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/berg-10/915785996?i=915785999&uo=4",
+        "source_url": "https://music.apple.com/us/album/inti/915785996?i=915786005&uo=4",
+        "recording_id": "apple_music:915786005",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Zenker Brothers",
+        "song": "Inti",
+        "recordingUrl": "https://music.apple.com/us/album/inti/915785996?i=915786005&uo=4",
+        "recordingId": "apple_music:915786005",
+        "provider": "apple_music",
+        "appleTrackId": "915786005",
+        "releaseTitle": "Berg 10 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/23/ae/9123ae9d-7e05-0ed9-c4a2-1b65187f5797/mzaf_11422585529109783985.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/berg-10/915785996?i=915785999&uo=4",
+        "evidenceLabel": "Berg 10 - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "915785996",
+        "appleArtistId": "511854358",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/inti/915785996",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zenker Brothers"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:36.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/23/ae/9123ae9d-7e05-0ed9-c4a2-1b65187f5797/mzaf_11422585529109783985.plus.aac.p.m4a",
+          "sha256": "ef34b2c1fbce609716a6dd3e96dd01f8835a0a4077354d8c3ac23c9ab9d21c68",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b198235b1597bcdfbc40af87b762f25f66152026d1d7c32e07290cf3b8e849d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179708865325455,
+          "checkedAt": "2026-12-18T03:22:36.272Z",
+          "recordingId": "apple_music:915786005",
+          "artist": "Zenker Brothers",
+          "song": "Inti",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/23/ae/9123ae9d-7e05-0ed9-c4a2-1b65187f5797/mzaf_11422585529109783985.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ed28a5f81118c04f7cf8e6644e3dc547e5247762642165dc46509d870734eaf"
+        },
+        "metadataSha256": "bd74a269b89f90bca18f87fd400e6b0191026c39caea999ab4322a4e2c5a8d75",
+        "anchorRecordingId": "apple_music:915785999",
+        "anchorArtistName": "Zenker Brothers",
+        "anchorTrackName": "Berg 10"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Zenker Brothers",
+        "song": "Studio",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/f9/d6/5df9d69f-4302-7c38-54fb-5b32146818db/mzaf_6451762408533218487.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/3a/0c/a7/3a0ca7be-77c4-114a-461b-c7089fc8fad4/4044693396183_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-01-01",
+        "duration_sec": "365.827",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/berg-10/915785996?i=915785999&uo=4",
+        "source_url": "https://music.apple.com/us/album/studio/915785996?i=915786006&uo=4",
+        "recording_id": "apple_music:915786006",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Zenker Brothers",
+        "song": "Studio",
+        "recordingUrl": "https://music.apple.com/us/album/studio/915785996?i=915786006&uo=4",
+        "recordingId": "apple_music:915786006",
+        "provider": "apple_music",
+        "appleTrackId": "915786006",
+        "releaseTitle": "Berg 10 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/f9/d6/5df9d69f-4302-7c38-54fb-5b32146818db/mzaf_6451762408533218487.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/berg-10/915785996?i=915785999&uo=4",
+        "evidenceLabel": "Berg 10 - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "915785996",
+        "appleArtistId": "511854358",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/studio/915785996",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zenker Brothers"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:42.030Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/f9/d6/5df9d69f-4302-7c38-54fb-5b32146818db/mzaf_6451762408533218487.plus.aac.p.m4a",
+          "sha256": "7717691bba3ce350c8cc5a00f3869c9169f40dbb80d264a542427ce1afd9328e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b198235b1597bcdfbc40af87b762f25f66152026d1d7c32e07290cf3b8e849d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.177379270654721,
+          "checkedAt": "2026-12-18T03:22:42.030Z",
+          "recordingId": "apple_music:915786006",
+          "artist": "Zenker Brothers",
+          "song": "Studio",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/f9/d6/5df9d69f-4302-7c38-54fb-5b32146818db/mzaf_6451762408533218487.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af137d67e8cdef6558520ca8ebb6897d0074d2a1598dd3c5e65b3689282d223a"
+        },
+        "metadataSha256": "bd74a269b89f90bca18f87fd400e6b0191026c39caea999ab4322a4e2c5a8d75",
+        "anchorRecordingId": "apple_music:915785999",
+        "anchorArtistName": "Zenker Brothers",
+        "anchorTrackName": "Berg 10"
       }
     }
   ],

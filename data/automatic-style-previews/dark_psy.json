@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_psy",
-  "checkedAt": "2026-12-18T01:13:47.351Z",
+  "checkedAt": "2026-12-18T03:31:49.248Z",
   "records": [
     {
       "row": {
@@ -538,6 +538,1938 @@
         "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 781
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Phagos Sonus",
+        "song": "Prodelki Frestena",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/2a/14/0e/2a140eac-98bd-44c7-ee11-8ef5eabd4836/mzaf_5349147415217775142.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/ad/9e/ab/ad9eab5a-ea03-a2f1-9324-c9e19b93c7e9/5054526783027_1.jpg/600x600bb.jpg",
+        "release_date": "2014-03-28",
+        "duration_sec": "864.258",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/invitation-to-a-beheading/1364601021?i=1364601036&uo=4",
+        "source_url": "https://music.apple.com/gb/album/prodelki-frestena/1364601021?i=1364601555&uo=4",
+        "recording_id": "apple_music:1364601555",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Phagos Sonus",
+        "song": "Prodelki Frestena",
+        "recordingUrl": "https://music.apple.com/gb/album/prodelki-frestena/1364601021?i=1364601555&uo=4",
+        "recordingId": "apple_music:1364601555",
+        "provider": "apple_music",
+        "appleTrackId": "1364601555",
+        "releaseTitle": "Theatre of the Dust",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/2a/14/0e/2a140eac-98bd-44c7-ee11-8ef5eabd4836/mzaf_5349147415217775142.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/invitation-to-a-beheading/1364601021?i=1364601036&uo=4",
+        "evidenceLabel": "Theatre of the Dust",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1364601021",
+        "appleArtistId": "844825512",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/prodelki-frestena/1364601021",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phagos Sonus"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:52.370Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/2a/14/0e/2a140eac-98bd-44c7-ee11-8ef5eabd4836/mzaf_5349147415217775142.plus.aac.p.m4a",
+          "sha256": "c97219554b48b0b5aba1ecbad1d2cdc589b97563a0b9512b34cf0d476ad49d96",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1cbd0630d9f35e176ab305c207068dfb956c9c2f54816cfcbbc2725962499ee4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14093503766542,
+          "checkedAt": "2026-12-18T03:19:52.370Z",
+          "recordingId": "apple_music:1364601555",
+          "artist": "Phagos Sonus",
+          "song": "Prodelki Frestena",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/2a/14/0e/2a140eac-98bd-44c7-ee11-8ef5eabd4836/mzaf_5349147415217775142.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "53de25ef5bc6185bf3609a2ca890f2ba86ea3d1097be575c2b9773f62169ac9e"
+        },
+        "metadataSha256": "f4244dc41ec7b0b27dda281306536a8c6b23758b5ecbc784182b2f1838a25e17",
+        "anchorRecordingId": "apple_music:1364601036",
+        "anchorArtistName": "Phagos Sonus",
+        "anchorTrackName": "Invitation to a Beheading"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Baphomet Engine",
+        "song": "Lalienation Mentale",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/97/44/0c/97440c68-eac1-6a04-a145-1824664755dd/mzaf_906291238484908972.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/94/f2/d5/94f2d5a2-c884-e500-9612-f97b7fc22f42/0.jpg/600x600bb.jpg",
+        "release_date": "2006-04-02",
+        "duration_sec": "469.96",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/prel%C3%BAdio/1439727200?i=1439727201&uo=4",
+        "source_url": "https://music.apple.com/us/album/lalienation-mentale/1439727200?i=1439727203&uo=4",
+        "recording_id": "apple_music:1439727203",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Baphomet Engine",
+        "song": "Lalienation Mentale",
+        "recordingUrl": "https://music.apple.com/us/album/lalienation-mentale/1439727200?i=1439727203&uo=4",
+        "recordingId": "apple_music:1439727203",
+        "provider": "apple_music",
+        "appleTrackId": "1439727203",
+        "releaseTitle": "Baphomet Engine",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/97/44/0c/97440c68-eac1-6a04-a145-1824664755dd/mzaf_906291238484908972.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/prel%C3%BAdio/1439727200?i=1439727201&uo=4",
+        "evidenceLabel": "Baphomet Engine",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439727200",
+        "appleArtistId": "166678876",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/lalienation-mentale/1439727200",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baphomet Engine"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:36.701Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/97/44/0c/97440c68-eac1-6a04-a145-1824664755dd/mzaf_906291238484908972.plus.aac.p.m4a",
+          "sha256": "95e58cd573ada431a232a064b6f58730e614edb74a747237b89ef1b06e9619a5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10305fb3b8d903d7f84c0e9997ecc5163390f90163030dede4e80703c5b18439",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1700399369977417,
+          "checkedAt": "2026-12-18T03:21:36.701Z",
+          "recordingId": "apple_music:1439727203",
+          "artist": "Baphomet Engine",
+          "song": "Lalienation Mentale",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/97/44/0c/97440c68-eac1-6a04-a145-1824664755dd/mzaf_906291238484908972.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d010e71f7dd884b8a1812ad56fca380c122bcfa31d5f63eeed357503eabfc20e"
+        },
+        "metadataSha256": "0e95f1ca60816f1561169817026e6b46c52fcf35b6094f901b2c19d8f024cfdb",
+        "anchorRecordingId": "apple_music:1439727201",
+        "anchorArtistName": "Baphomet Engine",
+        "anchorTrackName": "Prelúdio"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Baphomet Engine",
+        "song": "Hades",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8c/d3/b7/8cd3b7d2-33f0-b9c4-7622-977a4b51224c/mzaf_1340514049641588005.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/94/f2/d5/94f2d5a2-c884-e500-9612-f97b7fc22f42/0.jpg/600x600bb.jpg",
+        "release_date": "2006-04-02",
+        "duration_sec": "399.013",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/prel%C3%BAdio/1439727200?i=1439727201&uo=4",
+        "source_url": "https://music.apple.com/us/album/hades/1439727200?i=1439727204&uo=4",
+        "recording_id": "apple_music:1439727204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Baphomet Engine",
+        "song": "Hades",
+        "recordingUrl": "https://music.apple.com/us/album/hades/1439727200?i=1439727204&uo=4",
+        "recordingId": "apple_music:1439727204",
+        "provider": "apple_music",
+        "appleTrackId": "1439727204",
+        "releaseTitle": "Baphomet Engine",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8c/d3/b7/8cd3b7d2-33f0-b9c4-7622-977a4b51224c/mzaf_1340514049641588005.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/prel%C3%BAdio/1439727200?i=1439727201&uo=4",
+        "evidenceLabel": "Baphomet Engine",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439727200",
+        "appleArtistId": "166678876",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/hades/1439727200",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baphomet Engine"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:34.606Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8c/d3/b7/8cd3b7d2-33f0-b9c4-7622-977a4b51224c/mzaf_1340514049641588005.plus.aac.p.m4a",
+          "sha256": "6b88c450161d864e98e89951bb71585eb5d8984f565cf4545e268f7db689e9e6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "10305fb3b8d903d7f84c0e9997ecc5163390f90163030dede4e80703c5b18439",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.126649208329405,
+          "checkedAt": "2026-12-18T03:21:34.606Z",
+          "recordingId": "apple_music:1439727204",
+          "artist": "Baphomet Engine",
+          "song": "Hades",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8c/d3/b7/8cd3b7d2-33f0-b9c4-7622-977a4b51224c/mzaf_1340514049641588005.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d60ae2d287dab45902c77fceb1c824b44575f1c229980055dcf1c589cfb3006e"
+        },
+        "metadataSha256": "0e95f1ca60816f1561169817026e6b46c52fcf35b6094f901b2c19d8f024cfdb",
+        "anchorRecordingId": "apple_music:1439727201",
+        "anchorArtistName": "Baphomet Engine",
+        "anchorTrackName": "Prelúdio"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Dark Whisper",
+        "song": "Origins",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/8f/65/e98f6508-293b-d7c6-0ee4-3cc22c7ceee4/mzaf_875727584672572458.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/52/86/20/52862047-7b28-4888-937e-7d4310df3faa/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-12",
+        "duration_sec": "706.827",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "source_url": "https://music.apple.com/gb/album/origins/1459091986?i=1459091989&uo=4",
+        "recording_id": "apple_music:1459091989",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Dark Whisper",
+        "song": "Origins",
+        "recordingUrl": "https://music.apple.com/gb/album/origins/1459091986?i=1459091989&uo=4",
+        "recordingId": "apple_music:1459091989",
+        "provider": "apple_music",
+        "appleTrackId": "1459091989",
+        "releaseTitle": "The Trivium",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/8f/65/e98f6508-293b-d7c6-0ee4-3cc22c7ceee4/mzaf_875727584672572458.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "evidenceLabel": "The Trivium",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459091986",
+        "appleArtistId": "330396122",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/origins/1459091986",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Whisper"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:50.168Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/8f/65/e98f6508-293b-d7c6-0ee4-3cc22c7ceee4/mzaf_875727584672572458.plus.aac.p.m4a",
+          "sha256": "1f2e6ea4f5747cc571795908a2c09b1b3c2b2e7c47e457e276f0a2890e068d5f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "797929a1e85066e4400680615f44266dd512a9dfea2c727da8e80c8b1eb0495b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1466116553305743,
+          "checkedAt": "2026-12-18T03:28:50.168Z",
+          "recordingId": "apple_music:1459091989",
+          "artist": "Dark Whisper",
+          "song": "Origins",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/8f/65/e98f6508-293b-d7c6-0ee4-3cc22c7ceee4/mzaf_875727584672572458.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bdfebcd4202f3af21ae9a5239ed6f03b42da0895657d10f1973171b96ba3b9f7"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:1459092266",
+        "anchorArtistName": "Dark Whisper",
+        "anchorTrackName": "Yage Curandee"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Dark Whisper",
+        "song": "Black Goo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/29/0a/1d290a0c-9d8c-941b-82a5-7cdc93fc74e8/mzaf_11076005201202526267.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/52/86/20/52862047-7b28-4888-937e-7d4310df3faa/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-12",
+        "duration_sec": "394.093",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "source_url": "https://music.apple.com/gb/album/black-goo/1459091986?i=1459091990&uo=4",
+        "recording_id": "apple_music:1459091990",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Dark Whisper",
+        "song": "Black Goo",
+        "recordingUrl": "https://music.apple.com/gb/album/black-goo/1459091986?i=1459091990&uo=4",
+        "recordingId": "apple_music:1459091990",
+        "provider": "apple_music",
+        "appleTrackId": "1459091990",
+        "releaseTitle": "The Trivium",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/29/0a/1d290a0c-9d8c-941b-82a5-7cdc93fc74e8/mzaf_11076005201202526267.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/yage-curandee/1459091986?i=1459092266&uo=4",
+        "evidenceLabel": "The Trivium",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459091986",
+        "appleArtistId": "330396122",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/black-goo/1459091986",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Whisper"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:54.660Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/29/0a/1d290a0c-9d8c-941b-82a5-7cdc93fc74e8/mzaf_11076005201202526267.plus.aac.p.m4a",
+          "sha256": "297455f645b78c72a913d3730470fb630970bdba9292d038304575cfb616d499",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "797929a1e85066e4400680615f44266dd512a9dfea2c727da8e80c8b1eb0495b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1796354163277667,
+          "checkedAt": "2026-12-18T03:28:54.660Z",
+          "recordingId": "apple_music:1459091990",
+          "artist": "Dark Whisper",
+          "song": "Black Goo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/29/0a/1d290a0c-9d8c-941b-82a5-7cdc93fc74e8/mzaf_11076005201202526267.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d5f3c45f902441e4b2389c752ec3b5cee907152b83dde10dcda1b2bd625cdc48"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:1459092266",
+        "anchorArtistName": "Dark Whisper",
+        "anchorTrackName": "Yage Curandee"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "ZIK",
+        "song": "Welcome",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/cb/c9/79cbc99f-fd70-67ed-3b9b-78f405ac1c66/mzaf_6782380776388786651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/26/1b/60261b2a-6d15-f3d1-cb28-d6f12dd5cf0a/681378264500_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-21",
+        "duration_sec": "184.563",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/biomecca/1568443129?i=1568443136&uo=4",
+        "source_url": "https://music.apple.com/gb/album/welcome/1568443129?i=1568443130&uo=4",
+        "recording_id": "apple_music:1568443130",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "ZIK",
+        "song": "Welcome",
+        "recordingUrl": "https://music.apple.com/gb/album/welcome/1568443129?i=1568443130&uo=4",
+        "recordingId": "apple_music:1568443130",
+        "provider": "apple_music",
+        "appleTrackId": "1568443130",
+        "releaseTitle": "Mystification",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/cb/c9/79cbc99f-fd70-67ed-3b9b-78f405ac1c66/mzaf_6782380776388786651.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/biomecca/1568443129?i=1568443136&uo=4",
+        "evidenceLabel": "Mystification",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1568443129",
+        "appleArtistId": "208632559",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/welcome/1568443129",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ZIK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:51.769Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/cb/c9/79cbc99f-fd70-67ed-3b9b-78f405ac1c66/mzaf_6782380776388786651.plus.aac.p.m4a",
+          "sha256": "8e3d93b6aeecd64896eba60966b70cb93e4ed6a408b319116deca18e65d155e7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0551e16e977831bc410d8655d6cbc9439ed8cf0424836e88a99fc4efa2111355",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.104558909668446,
+          "checkedAt": "2026-12-18T03:28:51.769Z",
+          "recordingId": "apple_music:1568443130",
+          "artist": "ZIK",
+          "song": "Welcome",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/cb/c9/79cbc99f-fd70-67ed-3b9b-78f405ac1c66/mzaf_6782380776388786651.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d2a576097a095838e91e68c706b6d423b290ba01cab0c7c56ef8dc3eadb5444"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:1568443136",
+        "anchorArtistName": "ZIK",
+        "anchorTrackName": "Biomecca"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "ZIK",
+        "song": "Follow Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/30/0d/cf300d0b-6c14-7488-5105-16f358d54fe4/mzaf_13062252587645963006.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/26/1b/60261b2a-6d15-f3d1-cb28-d6f12dd5cf0a/681378264500_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-05-21",
+        "duration_sec": "491.589",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/biomecca/1568443129?i=1568443136&uo=4",
+        "source_url": "https://music.apple.com/gb/album/follow-me/1568443129?i=1568443132&uo=4",
+        "recording_id": "apple_music:1568443132",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "ZIK",
+        "song": "Follow Me",
+        "recordingUrl": "https://music.apple.com/gb/album/follow-me/1568443129?i=1568443132&uo=4",
+        "recordingId": "apple_music:1568443132",
+        "provider": "apple_music",
+        "appleTrackId": "1568443132",
+        "releaseTitle": "Mystification",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/30/0d/cf300d0b-6c14-7488-5105-16f358d54fe4/mzaf_13062252587645963006.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/biomecca/1568443129?i=1568443136&uo=4",
+        "evidenceLabel": "Mystification",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1568443129",
+        "appleArtistId": "208632559",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/follow-me/1568443129",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ZIK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:00.782Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/30/0d/cf300d0b-6c14-7488-5105-16f358d54fe4/mzaf_13062252587645963006.plus.aac.p.m4a",
+          "sha256": "f7cc3e26e29304a85f17151440c60aa4dc01e78b6a76673571e63e6171cc562f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0551e16e977831bc410d8655d6cbc9439ed8cf0424836e88a99fc4efa2111355",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1589228490025967,
+          "checkedAt": "2026-12-18T03:29:00.782Z",
+          "recordingId": "apple_music:1568443132",
+          "artist": "ZIK",
+          "song": "Follow Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/30/0d/cf300d0b-6c14-7488-5105-16f358d54fe4/mzaf_13062252587645963006.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9a856f1df22059766188b4d3a7145c5aa66b8d69c78d4cc7d1f5348cb0a6dd7"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:1568443136",
+        "anchorArtistName": "ZIK",
+        "anchorTrackName": "Biomecca"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Highko",
+        "song": "Billy Jean",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a0/b1/46a0b162-4b72-2b31-b872-e4e234ff096b/mzaf_4637230543783843354.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/7e/45/827e45e7-f283-3a50-d72f-68ca26eaa552/196292302783.jpg/600x600bb.jpg",
+        "release_date": "2021-08-13",
+        "duration_sec": "439.059",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bong-bong/1581105910?i=1581106558&uo=4",
+        "source_url": "https://music.apple.com/us/album/billy-jean/1581105910?i=1581105924&uo=4",
+        "recording_id": "apple_music:1581105924",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Highko",
+        "song": "Billy Jean",
+        "recordingUrl": "https://music.apple.com/us/album/billy-jean/1581105910?i=1581105924&uo=4",
+        "recordingId": "apple_music:1581105924",
+        "provider": "apple_music",
+        "appleTrackId": "1581105924",
+        "releaseTitle": "25/7",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a0/b1/46a0b162-4b72-2b31-b872-e4e234ff096b/mzaf_4637230543783843354.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bong-bong/1581105910?i=1581106558&uo=4",
+        "evidenceLabel": "25/7",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581105910",
+        "appleArtistId": "145931094",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/billy-jean/1581105910",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Highko"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:47.067Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a0/b1/46a0b162-4b72-2b31-b872-e4e234ff096b/mzaf_4637230543783843354.plus.aac.p.m4a",
+          "sha256": "bcb52814ef60e68ac25bd92bdf0c816dd77e243103025abb90e6341f94e64cff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f6fbac6b0f7e00721e6b71014e0a26871daaba737398f72e79e0ba27d8d3803",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149921291995766,
+          "checkedAt": "2026-12-18T03:31:47.067Z",
+          "recordingId": "apple_music:1581105924",
+          "artist": "Highko",
+          "song": "Billy Jean",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a0/b1/46a0b162-4b72-2b31-b872-e4e234ff096b/mzaf_4637230543783843354.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4630c0c2e110ede3ac7de4c271c0acebd2339abcba292256933f2e4f85f7f213"
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1581106558",
+        "anchorArtistName": "Highko",
+        "anchorTrackName": "Bong Bong"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Highko",
+        "song": "Blast Is a Nice Word",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/58/33/48583352-1be2-e207-2479-9d4cccb3ffe9/mzaf_4483059135965138200.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/7e/45/827e45e7-f283-3a50-d72f-68ca26eaa552/196292302783.jpg/600x600bb.jpg",
+        "release_date": "2021-08-13",
+        "duration_sec": "418.671",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bong-bong/1581105910?i=1581106558&uo=4",
+        "source_url": "https://music.apple.com/us/album/blast-is-a-nice-word/1581105910?i=1581105934&uo=4",
+        "recording_id": "apple_music:1581105934",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Highko",
+        "song": "Blast Is a Nice Word",
+        "recordingUrl": "https://music.apple.com/us/album/blast-is-a-nice-word/1581105910?i=1581105934&uo=4",
+        "recordingId": "apple_music:1581105934",
+        "provider": "apple_music",
+        "appleTrackId": "1581105934",
+        "releaseTitle": "25/7",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/58/33/48583352-1be2-e207-2479-9d4cccb3ffe9/mzaf_4483059135965138200.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bong-bong/1581105910?i=1581106558&uo=4",
+        "evidenceLabel": "25/7",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581105910",
+        "appleArtistId": "145931094",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/blast-is-a-nice-word/1581105910",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Highko"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:49.052Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/58/33/48583352-1be2-e207-2479-9d4cccb3ffe9/mzaf_4483059135965138200.plus.aac.p.m4a",
+          "sha256": "580a218b2d1a714b788520284c1bc5760e1beee982d5091c16cd873b146dfbf4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f6fbac6b0f7e00721e6b71014e0a26871daaba737398f72e79e0ba27d8d3803",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172235692664537,
+          "checkedAt": "2026-12-18T03:31:49.052Z",
+          "recordingId": "apple_music:1581105934",
+          "artist": "Highko",
+          "song": "Blast Is a Nice Word",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/58/33/48583352-1be2-e207-2479-9d4cccb3ffe9/mzaf_4483059135965138200.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "79ccc40e9ea178d5bd6c138e85def7ba31c6b01aa80faacca55d2d9c3e4d4fe0"
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1581106558",
+        "anchorArtistName": "Highko",
+        "anchorTrackName": "Bong Bong"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Necropsycho",
+        "song": "Prelude",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/03/c7/1203c76b-2a9f-1995-1c8f-84268b7159fe/mzaf_16660892819648042363.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/3b/a1/c43ba1f0-bbcd-ff70-973a-2121ee101a6e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-02-09",
+        "duration_sec": "505.615",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/astro/1607818746?i=1607818747&uo=4",
+        "source_url": "https://music.apple.com/us/album/prelude/1607818746?i=1607818748&uo=4",
+        "recording_id": "apple_music:1607818748",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Necropsycho",
+        "song": "Prelude",
+        "recordingUrl": "https://music.apple.com/us/album/prelude/1607818746?i=1607818748&uo=4",
+        "recordingId": "apple_music:1607818748",
+        "provider": "apple_music",
+        "appleTrackId": "1607818748",
+        "releaseTitle": "Esfera",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/03/c7/1203c76b-2a9f-1995-1c8f-84268b7159fe/mzaf_16660892819648042363.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/astro/1607818746?i=1607818747&uo=4",
+        "evidenceLabel": "Esfera",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607818746",
+        "appleArtistId": "314381285",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/prelude/1607818746",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Necropsycho"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:46.509Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/03/c7/1203c76b-2a9f-1995-1c8f-84268b7159fe/mzaf_16660892819648042363.plus.aac.p.m4a",
+          "sha256": "b35801430b17fcf280efd84ce9cec4f4ee0cbd49be8a5859562989769045ca17",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "49f4052daa5ecf49f8841b67636ea6c2370450dc098ef8feae91ecf946088cd3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1895874426591586,
+          "checkedAt": "2026-12-18T03:31:46.509Z",
+          "recordingId": "apple_music:1607818748",
+          "artist": "Necropsycho",
+          "song": "Prelude",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/03/c7/1203c76b-2a9f-1995-1c8f-84268b7159fe/mzaf_16660892819648042363.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87a325301acc0c6acfa1db28ccd7a3d9b46af688dece2a55ae9549fc43f005d3"
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1607818747",
+        "anchorArtistName": "Necropsycho",
+        "anchorTrackName": "Astro"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Necropsycho",
+        "song": "Arcano Xlll",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/f0/7e/78f07e6c-de2f-ce56-6676-a0728d6c8515/mzaf_15914226406888539729.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/3b/a1/c43ba1f0-bbcd-ff70-973a-2121ee101a6e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-02-09",
+        "duration_sec": "474.924",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/astro/1607818746?i=1607818747&uo=4",
+        "source_url": "https://music.apple.com/us/album/arcano-xlll/1607818746?i=1607818749&uo=4",
+        "recording_id": "apple_music:1607818749",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Necropsycho",
+        "song": "Arcano Xlll",
+        "recordingUrl": "https://music.apple.com/us/album/arcano-xlll/1607818746?i=1607818749&uo=4",
+        "recordingId": "apple_music:1607818749",
+        "provider": "apple_music",
+        "appleTrackId": "1607818749",
+        "releaseTitle": "Esfera",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/f0/7e/78f07e6c-de2f-ce56-6676-a0728d6c8515/mzaf_15914226406888539729.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/astro/1607818746?i=1607818747&uo=4",
+        "evidenceLabel": "Esfera",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1607818746",
+        "appleArtistId": "314381285",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/arcano-xlll/1607818746",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Necropsycho"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:49.248Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/f0/7e/78f07e6c-de2f-ce56-6676-a0728d6c8515/mzaf_15914226406888539729.plus.aac.p.m4a",
+          "sha256": "721af6ab703cad4e042d18314b5c652acde5eb71638724dff1cd335451a751d1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "49f4052daa5ecf49f8841b67636ea6c2370450dc098ef8feae91ecf946088cd3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.112486056337467,
+          "checkedAt": "2026-12-18T03:31:49.248Z",
+          "recordingId": "apple_music:1607818749",
+          "artist": "Necropsycho",
+          "song": "Arcano Xlll",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/78/f0/7e/78f07e6c-de2f-ce56-6676-a0728d6c8515/mzaf_15914226406888539729.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f30a1eee86b9df289bc1ebee4bb5111813a1739d35374f6f56e0cd363e6122d7"
+        },
+        "metadataSha256": "a8814355398ac0a92facab4cbb97cd44a0506b2c64b9fd73fe52fa965385bca8",
+        "anchorRecordingId": "apple_music:1607818747",
+        "anchorArtistName": "Necropsycho",
+        "anchorTrackName": "Astro"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Ipotocaticac",
+        "song": "Dysto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/00/db/cb/00dbcbdc-6aac-267e-0a59-099626c7d736/mzaf_16811269221890004269.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/67/5d/2f/675d2fe1-8d2b-d1f6-b775-2c799275ab58/cover_10225044.jpg/600x600bb.jpg",
+        "release_date": "2022-06-10",
+        "duration_sec": "647.5",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mescalito/1626076933?i=1626076934&uo=4",
+        "source_url": "https://music.apple.com/us/album/dysto/1626076933?i=1626076936&uo=4",
+        "recording_id": "apple_music:1626076936",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Ipotocaticac",
+        "song": "Dysto",
+        "recordingUrl": "https://music.apple.com/us/album/dysto/1626076933?i=1626076936&uo=4",
+        "recordingId": "apple_music:1626076936",
+        "provider": "apple_music",
+        "appleTrackId": "1626076936",
+        "releaseTitle": "People from Somewhere",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/00/db/cb/00dbcbdc-6aac-267e-0a59-099626c7d736/mzaf_16811269221890004269.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mescalito/1626076933?i=1626076934&uo=4",
+        "evidenceLabel": "People from Somewhere",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1626076933",
+        "appleArtistId": "446044339",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dysto/1626076933",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ipotocaticac"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:12.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/00/db/cb/00dbcbdc-6aac-267e-0a59-099626c7d736/mzaf_16811269221890004269.plus.aac.p.m4a",
+          "sha256": "3d9eb9d9981f76eee55918cf41a665cfe686aee743eb738dd2305943a61c6afb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e855a15e900a73645fdea66b4b2ce6cd9fa94d4b1838484a923821d2c4321bd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138688095339572,
+          "checkedAt": "2026-12-18T03:31:12.923Z",
+          "recordingId": "apple_music:1626076936",
+          "artist": "Ipotocaticac",
+          "song": "Dysto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/00/db/cb/00dbcbdc-6aac-267e-0a59-099626c7d736/mzaf_16811269221890004269.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71ffe5e0c17928c51ab5ff6f3313ac22d2e7e6b1edbca443608b547390973f62"
+        },
+        "metadataSha256": "1b88e6dfa7ffc8733d53d35b99a8b6c38e83f647e12633b217b90c1a5e37536e",
+        "anchorRecordingId": "apple_music:1626076934",
+        "anchorArtistName": "Ipotocaticac",
+        "anchorTrackName": "Mescalito"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Ipotocaticac",
+        "song": "Night Walk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/87/b4/6b/87b46b25-408a-d1a7-41ed-234ca61358e1/mzaf_16174579061599684564.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/67/5d/2f/675d2fe1-8d2b-d1f6-b775-2c799275ab58/cover_10225044.jpg/600x600bb.jpg",
+        "release_date": "2022-06-10",
+        "duration_sec": "530.5",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mescalito/1626076933?i=1626076934&uo=4",
+        "source_url": "https://music.apple.com/us/album/night-walk/1626076933?i=1626076938&uo=4",
+        "recording_id": "apple_music:1626076938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Ipotocaticac",
+        "song": "Night Walk",
+        "recordingUrl": "https://music.apple.com/us/album/night-walk/1626076933?i=1626076938&uo=4",
+        "recordingId": "apple_music:1626076938",
+        "provider": "apple_music",
+        "appleTrackId": "1626076938",
+        "releaseTitle": "People from Somewhere",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/87/b4/6b/87b46b25-408a-d1a7-41ed-234ca61358e1/mzaf_16174579061599684564.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mescalito/1626076933?i=1626076934&uo=4",
+        "evidenceLabel": "People from Somewhere",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1626076933",
+        "appleArtistId": "446044339",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/night-walk/1626076933",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ipotocaticac"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:11.426Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/87/b4/6b/87b46b25-408a-d1a7-41ed-234ca61358e1/mzaf_16174579061599684564.plus.aac.p.m4a",
+          "sha256": "f874278c0dfb23290ca08de178fb5cf01268cf4b1514ff876532cc8e717ddaa2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e855a15e900a73645fdea66b4b2ce6cd9fa94d4b1838484a923821d2c4321bd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1787704386783857,
+          "checkedAt": "2026-12-18T03:31:11.426Z",
+          "recordingId": "apple_music:1626076938",
+          "artist": "Ipotocaticac",
+          "song": "Night Walk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/87/b4/6b/87b46b25-408a-d1a7-41ed-234ca61358e1/mzaf_16174579061599684564.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3995b5e94737c2dc2fe9e87dbbb8a459c7c6b928280852155af8636d9314f012"
+        },
+        "metadataSha256": "1b88e6dfa7ffc8733d53d35b99a8b6c38e83f647e12633b217b90c1a5e37536e",
+        "anchorRecordingId": "apple_music:1626076934",
+        "anchorArtistName": "Ipotocaticac",
+        "anchorTrackName": "Mescalito"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "KinDzaDza",
+        "song": "Higher Summits",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a5/32/91a53289-0e57-508b-3446-6a5fed7fc237/mzaf_3104759565794405169.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/96/5c/aa965c29-d682-22bf-272c-1666a5d5f9e5/5063287120941.jpg/600x600bb.jpg",
+        "release_date": "2023-12-04",
+        "duration_sec": "460.8",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/svistoplyaska/1718862072?i=1718862074&uo=4",
+        "source_url": "https://music.apple.com/us/album/higher-summits/1718862072?i=1718862076&uo=4",
+        "recording_id": "apple_music:1718862076",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "KinDzaDza",
+        "song": "Higher Summits",
+        "recordingUrl": "https://music.apple.com/us/album/higher-summits/1718862072?i=1718862076&uo=4",
+        "recordingId": "apple_music:1718862076",
+        "provider": "apple_music",
+        "appleTrackId": "1718862076",
+        "releaseTitle": "Born to Grit",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a5/32/91a53289-0e57-508b-3446-6a5fed7fc237/mzaf_3104759565794405169.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/svistoplyaska/1718862072?i=1718862074&uo=4",
+        "evidenceLabel": "Born to Grit",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718862072",
+        "appleArtistId": "183294657",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/higher-summits/1718862072",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KinDzaDza"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:33.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a5/32/91a53289-0e57-508b-3446-6a5fed7fc237/mzaf_3104759565794405169.plus.aac.p.m4a",
+          "sha256": "9d7114edfd96c914cffe371596a0fb8b89de3a7fe511cd5129d3c79b21ed23be",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "69db36b989ccacab595e824501069bbe59a33c7d4b5c8cdf5afd64c49dba13e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.196531141667387,
+          "checkedAt": "2026-12-18T03:21:33.654Z",
+          "recordingId": "apple_music:1718862076",
+          "artist": "KinDzaDza",
+          "song": "Higher Summits",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a5/32/91a53289-0e57-508b-3446-6a5fed7fc237/mzaf_3104759565794405169.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbf0f9b970cb08ee19e1ba19f4077a84ddab7b641dccb72a896950c16eebc204"
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1718862074",
+        "anchorArtistName": "KinDzaDza",
+        "anchorTrackName": "Svistoplyaska"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "KinDzaDza",
+        "song": "Secret Planet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/83/c1/7383c1f9-22ac-83d0-e341-ff13446d9c74/mzaf_1817768727745857274.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/96/5c/aa965c29-d682-22bf-272c-1666a5d5f9e5/5063287120941.jpg/600x600bb.jpg",
+        "release_date": "2023-12-04",
+        "duration_sec": "482.743",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/svistoplyaska/1718862072?i=1718862074&uo=4",
+        "source_url": "https://music.apple.com/us/album/secret-planet/1718862072?i=1718862227&uo=4",
+        "recording_id": "apple_music:1718862227",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "KinDzaDza",
+        "song": "Secret Planet",
+        "recordingUrl": "https://music.apple.com/us/album/secret-planet/1718862072?i=1718862227&uo=4",
+        "recordingId": "apple_music:1718862227",
+        "provider": "apple_music",
+        "appleTrackId": "1718862227",
+        "releaseTitle": "Born to Grit",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/83/c1/7383c1f9-22ac-83d0-e341-ff13446d9c74/mzaf_1817768727745857274.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/svistoplyaska/1718862072?i=1718862074&uo=4",
+        "evidenceLabel": "Born to Grit",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718862072",
+        "appleArtistId": "183294657",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/secret-planet/1718862072",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KinDzaDza"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:39.068Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/83/c1/7383c1f9-22ac-83d0-e341-ff13446d9c74/mzaf_1817768727745857274.plus.aac.p.m4a",
+          "sha256": "4974dbecfc4fe8fa44f60a47046838c61653ab83b047126deb663eca4ad2e484",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "69db36b989ccacab595e824501069bbe59a33c7d4b5c8cdf5afd64c49dba13e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1459486620004564,
+          "checkedAt": "2026-12-18T03:21:39.068Z",
+          "recordingId": "apple_music:1718862227",
+          "artist": "KinDzaDza",
+          "song": "Secret Planet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/83/c1/7383c1f9-22ac-83d0-e341-ff13446d9c74/mzaf_1817768727745857274.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91d85f0739a853ebab1bf63dc8cf64df8849fc22a1a1a5a5ab402efc9e86db78"
+        },
+        "metadataSha256": "a8c44e8bdbeac7c55780341a61bc29efc4f145b1250c17628bed964513c0362f",
+        "anchorRecordingId": "apple_music:1718862074",
+        "anchorArtistName": "KinDzaDza",
+        "anchorTrackName": "Svistoplyaska"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Alcohbata",
+        "song": "Time Warp",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/27/17/c7271737-05ac-8e76-2771-4b0e66b19b7a/mzaf_13400429525360397960.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/f3/10/02f310f6-7b6e-359b-1c67-112a704a77ed/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2017-08-14",
+        "duration_sec": "502.5",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/morning-ritual/1847704558?i=1847704565&uo=4",
+        "source_url": "https://music.apple.com/gb/album/time-warp/1847704558?i=1847704560&uo=4",
+        "recording_id": "apple_music:1847704560",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Alcohbata",
+        "song": "Time Warp",
+        "recordingUrl": "https://music.apple.com/gb/album/time-warp/1847704558?i=1847704560&uo=4",
+        "recordingId": "apple_music:1847704560",
+        "provider": "apple_music",
+        "appleTrackId": "1847704560",
+        "releaseTitle": "Time Warp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/27/17/c7271737-05ac-8e76-2771-4b0e66b19b7a/mzaf_13400429525360397960.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/morning-ritual/1847704558?i=1847704565&uo=4",
+        "evidenceLabel": "Time Warp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1847704558",
+        "appleArtistId": "1257618151",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/time-warp/1847704558",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alcohbata"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:58.813Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/27/17/c7271737-05ac-8e76-2771-4b0e66b19b7a/mzaf_13400429525360397960.plus.aac.p.m4a",
+          "sha256": "e08ad1ee6f57c939a7483f69ca693c6c72d1d8ec51f517c40f2e7bffbcad70f9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cfd684d0288bfba3f01d0330ff1a25adc5f526ffcb8392d7a0c726fe0576ba5a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151246912672674,
+          "checkedAt": "2026-12-18T03:28:58.813Z",
+          "recordingId": "apple_music:1847704560",
+          "artist": "Alcohbata",
+          "song": "Time Warp",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/27/17/c7271737-05ac-8e76-2771-4b0e66b19b7a/mzaf_13400429525360397960.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be174b1b508af1d110d8203e2154e49fd7167d283963886e07d7cfa1be1c3efd"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:1847704565",
+        "anchorArtistName": "Alcohbata",
+        "anchorTrackName": "Morning Ritual"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Alcohbata",
+        "song": "Darknology",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/91/fa/7891fa7f-8580-fa88-b2b1-6773b112109b/mzaf_17573324215496192788.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/f3/10/02f310f6-7b6e-359b-1c67-112a704a77ed/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2017-08-14",
+        "duration_sec": "452.0",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/morning-ritual/1847704558?i=1847704565&uo=4",
+        "source_url": "https://music.apple.com/gb/album/darknology/1847704558?i=1847704561&uo=4",
+        "recording_id": "apple_music:1847704561",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Alcohbata",
+        "song": "Darknology",
+        "recordingUrl": "https://music.apple.com/gb/album/darknology/1847704558?i=1847704561&uo=4",
+        "recordingId": "apple_music:1847704561",
+        "provider": "apple_music",
+        "appleTrackId": "1847704561",
+        "releaseTitle": "Time Warp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/91/fa/7891fa7f-8580-fa88-b2b1-6773b112109b/mzaf_17573324215496192788.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/morning-ritual/1847704558?i=1847704565&uo=4",
+        "evidenceLabel": "Time Warp",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1847704558",
+        "appleArtistId": "1257618151",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/darknology/1847704558",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alcohbata"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:03.665Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/91/fa/7891fa7f-8580-fa88-b2b1-6773b112109b/mzaf_17573324215496192788.plus.aac.p.m4a",
+          "sha256": "bd55fa99a2c5c5e9e2a4a6f0494b8e7963226a5e192424a3eef34ce2141bcd9b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cfd684d0288bfba3f01d0330ff1a25adc5f526ffcb8392d7a0c726fe0576ba5a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136661246663132,
+          "checkedAt": "2026-12-18T03:29:03.665Z",
+          "recordingId": "apple_music:1847704561",
+          "artist": "Alcohbata",
+          "song": "Darknology",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/91/fa/7891fa7f-8580-fa88-b2b1-6773b112109b/mzaf_17573324215496192788.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14e089bdbc0024484f36cbdbea3ee6e2d1491042a9cb54024421ba3a0840f177"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:1847704565",
+        "anchorArtistName": "Alcohbata",
+        "anchorTrackName": "Morning Ritual"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Osom",
+        "song": "Xaggittariuss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/10/da/2a10dae4-ec97-563a-a677-c2f5448e48dc/mzaf_17873209679035938677.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5b/dc/f4/5bdcf446-ee60-c1a5-9c78-9de23d15125a/mzi.sjxglycn.jpg/600x600bb.jpg",
+        "release_date": "2011-03-31",
+        "duration_sec": "317.773",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "source_url": "https://music.apple.com/gb/album/xaggittariuss/428785007?i=428785013&uo=4",
+        "recording_id": "apple_music:428785013",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Osom",
+        "song": "Xaggittariuss",
+        "recordingUrl": "https://music.apple.com/gb/album/xaggittariuss/428785007?i=428785013&uo=4",
+        "recordingId": "apple_music:428785013",
+        "provider": "apple_music",
+        "appleTrackId": "428785013",
+        "releaseTitle": "Midnight`s Shared Blossom",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/10/da/2a10dae4-ec97-563a-a677-c2f5448e48dc/mzaf_17873209679035938677.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "evidenceLabel": "Midnight`s Shared Blossom",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "428785007",
+        "appleArtistId": "283329248",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/xaggittariuss/428785007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Osom"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:02.635Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/10/da/2a10dae4-ec97-563a-a677-c2f5448e48dc/mzaf_17873209679035938677.plus.aac.p.m4a",
+          "sha256": "037ad286ee9a6ca3607454bc461abb549ea959f0cbd3a2f8a1cd6bca75f81ebb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed1de83b4e12bc1959065603ff8c8bfd5208e109d298bdd513556f68169a2774",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1339326463403823,
+          "checkedAt": "2026-12-18T03:29:02.635Z",
+          "recordingId": "apple_music:428785013",
+          "artist": "Osom",
+          "song": "Xaggittariuss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/10/da/2a10dae4-ec97-563a-a677-c2f5448e48dc/mzaf_17873209679035938677.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e24f343e2f8edc268063e40efad627665e9dade725d8767617a3f4a39f4d3a6e"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:428785012",
+        "anchorArtistName": "Osom",
+        "anchorTrackName": "Exorcisto"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Osom",
+        "song": "Wimp",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/33/d3/0233d357-3265-8d43-a7cd-4fc25bcc02eb/mzaf_16172416167551933951.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5b/dc/f4/5bdcf446-ee60-c1a5-9c78-9de23d15125a/mzi.sjxglycn.jpg/600x600bb.jpg",
+        "release_date": "2011-03-31",
+        "duration_sec": "475.52",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "source_url": "https://music.apple.com/gb/album/wimp/428785007?i=428785014&uo=4",
+        "recording_id": "apple_music:428785014",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Osom",
+        "song": "Wimp",
+        "recordingUrl": "https://music.apple.com/gb/album/wimp/428785007?i=428785014&uo=4",
+        "recordingId": "apple_music:428785014",
+        "provider": "apple_music",
+        "appleTrackId": "428785014",
+        "releaseTitle": "Midnight`s Shared Blossom",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/33/d3/0233d357-3265-8d43-a7cd-4fc25bcc02eb/mzaf_16172416167551933951.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/exorcisto/428785007?i=428785012&uo=4",
+        "evidenceLabel": "Midnight`s Shared Blossom",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "428785007",
+        "appleArtistId": "283329248",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/wimp/428785007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Osom"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:10.037Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/33/d3/0233d357-3265-8d43-a7cd-4fc25bcc02eb/mzaf_16172416167551933951.plus.aac.p.m4a",
+          "sha256": "9b296c151d19e87aa930694ebe64821e1e1cdd3b449f36d107cd9582ac9486e2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed1de83b4e12bc1959065603ff8c8bfd5208e109d298bdd513556f68169a2774",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1099420819919152,
+          "checkedAt": "2026-12-18T03:29:10.037Z",
+          "recordingId": "apple_music:428785014",
+          "artist": "Osom",
+          "song": "Wimp",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/33/d3/0233d357-3265-8d43-a7cd-4fc25bcc02eb/mzaf_16172416167551933951.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "89f1126a682767bd0258917eddc40bd946145eaea1b5eda706fa41dfe2ec9953"
+        },
+        "metadataSha256": "aea964ce7f4ed4b988c969d36ee7a79bb1aeea390191afdb209459fb46b2956d",
+        "anchorRecordingId": "apple_music:428785012",
+        "anchorArtistName": "Osom",
+        "anchorTrackName": "Exorcisto"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Blisargon Demogorgon",
+        "song": "Toxic Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/d4/dc/61d4dc57-a27c-a8f5-d82c-6b4080b8ddb8/mzaf_6261258294778453867.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/54/c7/a0/54c7a006-12ee-7ba1-85bb-8b4d85996a44/cover.jpg/600x600bb.jpg",
+        "release_date": "2007-02-15",
+        "duration_sec": "437.587",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/book-of-magic-4/665277140?i=665277279&uo=4",
+        "source_url": "https://music.apple.com/us/album/toxic-soul/665277140?i=665277276&uo=4",
+        "recording_id": "apple_music:665277276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Blisargon Demogorgon",
+        "song": "Toxic Soul",
+        "recordingUrl": "https://music.apple.com/us/album/toxic-soul/665277140?i=665277276&uo=4",
+        "recordingId": "apple_music:665277276",
+        "provider": "apple_music",
+        "appleTrackId": "665277276",
+        "releaseTitle": "Book of Magic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/d4/dc/61d4dc57-a27c-a8f5-d82c-6b4080b8ddb8/mzaf_6261258294778453867.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/book-of-magic-4/665277140?i=665277279&uo=4",
+        "evidenceLabel": "Book of Magic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "665277140",
+        "appleArtistId": "145932952",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/toxic-soul/665277140",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blisargon Demogorgon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:58.513Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/d4/dc/61d4dc57-a27c-a8f5-d82c-6b4080b8ddb8/mzaf_6261258294778453867.plus.aac.p.m4a",
+          "sha256": "279e20226b18003d909b970143097984f8381a1f360c02bf63ff24ffb890bf49",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e3a36d66abfe0fda023c4f800a1734d4ace78678747fe732df56f38b869cd8df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191744532659307,
+          "checkedAt": "2026-12-18T03:28:58.513Z",
+          "recordingId": "apple_music:665277276",
+          "artist": "Blisargon Demogorgon",
+          "song": "Toxic Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/d4/dc/61d4dc57-a27c-a8f5-d82c-6b4080b8ddb8/mzaf_6261258294778453867.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15cdfd37750d72e41747eb716ab2d3fbb3b397f980fcfc23e75c51065403ced0"
+        },
+        "metadataSha256": "b5ffd285146063f44d18d2c11e0d6f69485ee11820e226b5271ead9343a0dd71",
+        "anchorRecordingId": "apple_music:665277279",
+        "anchorArtistName": "Blisargon Demogorgon",
+        "anchorTrackName": "Book of Magic 4"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_psy",
+        "artist": "Blisargon Demogorgon",
+        "song": "Legend of the Past",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/b9/7f/56b97feb-d4d3-7d82-3a7a-1a5cd02bf98b/mzaf_18041301347845089095.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/54/c7/a0/54c7a006-12ee-7ba1-85bb-8b4d85996a44/cover.jpg/600x600bb.jpg",
+        "release_date": "2007-02-15",
+        "duration_sec": "460.547",
+        "artist_genre": "dark psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/book-of-magic-4/665277140?i=665277279&uo=4",
+        "source_url": "https://music.apple.com/us/album/legend-of-the-past/665277140?i=665277277&uo=4",
+        "recording_id": "apple_music:665277277",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_psy",
+        "artist": "Blisargon Demogorgon",
+        "song": "Legend of the Past",
+        "recordingUrl": "https://music.apple.com/us/album/legend-of-the-past/665277140?i=665277277&uo=4",
+        "recordingId": "apple_music:665277277",
+        "provider": "apple_music",
+        "appleTrackId": "665277277",
+        "releaseTitle": "Book of Magic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/b9/7f/56b97feb-d4d3-7d82-3a7a-1a5cd02bf98b/mzaf_18041301347845089095.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/book-of-magic-4/665277140?i=665277279&uo=4",
+        "evidenceLabel": "Book of Magic",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "665277140",
+        "appleArtistId": "145932952",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/legend-of-the-past/665277140",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blisargon Demogorgon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:05.038Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/b9/7f/56b97feb-d4d3-7d82-3a7a-1a5cd02bf98b/mzaf_18041301347845089095.plus.aac.p.m4a",
+          "sha256": "a795c126647d9ac29372b164f4208e8614f628db59d1937cccaf6d7bcea95e85",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e3a36d66abfe0fda023c4f800a1734d4ace78678747fe732df56f38b869cd8df",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141234413662409,
+          "checkedAt": "2026-12-18T03:29:05.038Z",
+          "recordingId": "apple_music:665277277",
+          "artist": "Blisargon Demogorgon",
+          "song": "Legend of the Past",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/b9/7f/56b97feb-d4d3-7d82-3a7a-1a5cd02bf98b/mzaf_18041301347845089095.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb2a4375d7fd2ed70bdd31c166c560ab439719c6fcbf641c0966b71da3749a88"
+        },
+        "metadataSha256": "b5ffd285146063f44d18d2c11e0d6f69485ee11820e226b5271ead9343a0dd71",
+        "anchorRecordingId": "apple_music:665277279",
+        "anchorArtistName": "Blisargon Demogorgon",
+        "anchorTrackName": "Book of Magic 4"
       }
     }
   ],

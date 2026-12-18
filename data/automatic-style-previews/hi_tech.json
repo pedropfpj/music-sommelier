@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_tech",
-  "checkedAt": "2026-12-18T01:14:08.447Z",
+  "checkedAt": "2026-12-18T03:31:07.355Z",
   "records": [
     {
       "row": {
@@ -2211,6 +2211,558 @@
         "metadataSha256": "8e02ec597c42ff8d6917e2d29ebaefea4db81a11d13e60d26f8f55823094ed73",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Mentalecho",
+        "song": "Orquestra Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/88/57/58885775-04c9-22dd-b5e1-e2ae8a876da3/mzaf_1552333699044824359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/86/38/96/86389639-8376-f750-e48d-79d41b3749fd/192641054365_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-04-09",
+        "duration_sec": "474.857",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/codex-gigas/1360144752?i=1360145031&uo=4",
+        "source_url": "https://music.apple.com/gb/album/orquestra-digital/1360144752?i=1360144760&uo=4",
+        "recording_id": "apple_music:1360144760",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Mentalecho",
+        "song": "Orquestra Digital",
+        "recordingUrl": "https://music.apple.com/gb/album/orquestra-digital/1360144752?i=1360144760&uo=4",
+        "recordingId": "apple_music:1360144760",
+        "provider": "apple_music",
+        "appleTrackId": "1360144760",
+        "releaseTitle": "Digital Nature",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/88/57/58885775-04c9-22dd-b5e1-e2ae8a876da3/mzaf_1552333699044824359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/codex-gigas/1360144752?i=1360145031&uo=4",
+        "evidenceLabel": "Digital Nature",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1360144752",
+        "appleArtistId": "1360144757",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/orquestra-digital/1360144752",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mentalecho"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:25.262Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/88/57/58885775-04c9-22dd-b5e1-e2ae8a876da3/mzaf_1552333699044824359.plus.aac.p.m4a",
+          "sha256": "84a6e238818c29472aab27bbb16f62e3f6b56bb8465ee2592ce29fc6445f0241",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6fa244cb8b2505bb0da6c004e165662568a9ce2bc5aa8cad03c096beb7e39e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154528194339789,
+          "checkedAt": "2026-12-18T03:21:25.262Z",
+          "recordingId": "apple_music:1360144760",
+          "artist": "Mentalecho",
+          "song": "Orquestra Digital",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/88/57/58885775-04c9-22dd-b5e1-e2ae8a876da3/mzaf_1552333699044824359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a2167a07fd06732592ac3e6b2718a61ca699e141596e2796a2fef2c51634db78"
+        },
+        "metadataSha256": "8e02ec597c42ff8d6917e2d29ebaefea4db81a11d13e60d26f8f55823094ed73",
+        "anchorRecordingId": "apple_music:1360145031",
+        "anchorArtistName": "Mentalecho",
+        "anchorTrackName": "Codex Gigas"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Mentalecho",
+        "song": "Fallout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/35/1e/2d351e77-a631-da9a-3c70-269b697c7e0e/mzaf_1788166811048969541.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/86/38/96/86389639-8376-f750-e48d-79d41b3749fd/192641054365_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-04-09",
+        "duration_sec": "390.857",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/codex-gigas/1360144752?i=1360145031&uo=4",
+        "source_url": "https://music.apple.com/gb/album/fallout/1360144752?i=1360144774&uo=4",
+        "recording_id": "apple_music:1360144774",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Mentalecho",
+        "song": "Fallout",
+        "recordingUrl": "https://music.apple.com/gb/album/fallout/1360144752?i=1360144774&uo=4",
+        "recordingId": "apple_music:1360144774",
+        "provider": "apple_music",
+        "appleTrackId": "1360144774",
+        "releaseTitle": "Digital Nature",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/35/1e/2d351e77-a631-da9a-3c70-269b697c7e0e/mzaf_1788166811048969541.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/codex-gigas/1360144752?i=1360145031&uo=4",
+        "evidenceLabel": "Digital Nature",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1360144752",
+        "appleArtistId": "1360144757",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/fallout/1360144752",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mentalecho"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:26.947Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/35/1e/2d351e77-a631-da9a-3c70-269b697c7e0e/mzaf_1788166811048969541.plus.aac.p.m4a",
+          "sha256": "dd0b4c0157330f1de8e71a8ef6fe74762981733e6c03cd1aa49a8602f26f38c8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6fa244cb8b2505bb0da6c004e165662568a9ce2bc5aa8cad03c096beb7e39e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14260618299253,
+          "checkedAt": "2026-12-18T03:21:26.947Z",
+          "recordingId": "apple_music:1360144774",
+          "artist": "Mentalecho",
+          "song": "Fallout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/35/1e/2d351e77-a631-da9a-3c70-269b697c7e0e/mzaf_1788166811048969541.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cdab0be0867fa25ca168dc31f96d5f84c549438c01e97b692bad4d48f1df97d5"
+        },
+        "metadataSha256": "8e02ec597c42ff8d6917e2d29ebaefea4db81a11d13e60d26f8f55823094ed73",
+        "anchorRecordingId": "apple_music:1360145031",
+        "anchorArtistName": "Mentalecho",
+        "anchorTrackName": "Codex Gigas"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Distortion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/39/5e/91/395e91f0-0755-1747-9051-ef03b63d4a0e/mzaf_1959179973643004294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d6/15/79/d6157929-cbda-55aa-b86e-96df48c55496/053000111382_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-01",
+        "duration_sec": "464.0",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/facefuck-193-feat-critical-freak/1458020740?i=1458021407&uo=4",
+        "source_url": "https://music.apple.com/gb/album/distortion/1458020740?i=1458021406&uo=4",
+        "recording_id": "apple_music:1458021406",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Distortion",
+        "recordingUrl": "https://music.apple.com/gb/album/distortion/1458020740?i=1458021406&uo=4",
+        "recordingId": "apple_music:1458021406",
+        "provider": "apple_music",
+        "appleTrackId": "1458021406",
+        "releaseTitle": "Distortion - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/39/5e/91/395e91f0-0755-1747-9051-ef03b63d4a0e/mzaf_1959179973643004294.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/facefuck-193-feat-critical-freak/1458020740?i=1458021407&uo=4",
+        "evidenceLabel": "Distortion - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458020740",
+        "appleArtistId": "690311816",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/distortion/1458020740",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alien Chaos"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:07.271Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/39/5e/91/395e91f0-0755-1747-9051-ef03b63d4a0e/mzaf_1959179973643004294.plus.aac.p.m4a",
+          "sha256": "7ff921fb8d25b2ec4fb083c6c8d71671ba29207615a8b9a7a1f3d29dcab15601",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16314324d451eacc34e84a730d998a8f6f9c1b9b88ed85082db6e6e3a8664781",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1411239829871263,
+          "checkedAt": "2026-12-18T03:31:07.271Z",
+          "recordingId": "apple_music:1458021406",
+          "artist": "Alien Chaos",
+          "song": "Distortion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/39/5e/91/395e91f0-0755-1747-9051-ef03b63d4a0e/mzaf_1959179973643004294.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da061a8c65e3f286c64df7a14141ba2c6df24d840c03650af3c744348c31fb26"
+        },
+        "metadataSha256": "8885c1a1d004e986f3aaa01cf29964d2e598ec7fa12b785bc1decaa3654a977c",
+        "anchorRecordingId": "apple_music:1458021407",
+        "anchorArtistName": "Alien Chaos",
+        "anchorTrackName": "Facefuck - 193"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Breaking Paradigms",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/c8/66/3bc86644-70a0-0ed5-7d76-8e24a3500dbe/mzaf_13082518829289645709.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/55/c2/da55c2d1-3d54-fbcc-3307-cf1474a0d088/192641295966_Cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-25",
+        "duration_sec": "360.0",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/torus-generator/1459467393?i=1459467399&uo=4",
+        "source_url": "https://music.apple.com/gb/album/breaking-paradigms/1459467393?i=1459467394&uo=4",
+        "recording_id": "apple_music:1459467394",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Alien Chaos",
+        "song": "Breaking Paradigms",
+        "recordingUrl": "https://music.apple.com/gb/album/breaking-paradigms/1459467393?i=1459467394&uo=4",
+        "recordingId": "apple_music:1459467394",
+        "provider": "apple_music",
+        "appleTrackId": "1459467394",
+        "releaseTitle": "Mind of the Universe",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/c8/66/3bc86644-70a0-0ed5-7d76-8e24a3500dbe/mzaf_13082518829289645709.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/torus-generator/1459467393?i=1459467399&uo=4",
+        "evidenceLabel": "Mind of the Universe",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1459467393",
+        "appleArtistId": "690311816",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/breaking-paradigms/1459467393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alien Chaos"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:07.355Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/c8/66/3bc86644-70a0-0ed5-7d76-8e24a3500dbe/mzaf_13082518829289645709.plus.aac.p.m4a",
+          "sha256": "e1aafecfd2e0face57f4795845c9482dee3ceeb7af0564f9b175760e73773f7f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "86d801a8f56e8fa33d89d8b5cc073659f0e89618c82e35a3f5e0199a0506ddd6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1391145426617113,
+          "checkedAt": "2026-12-18T03:31:07.355Z",
+          "recordingId": "apple_music:1459467394",
+          "artist": "Alien Chaos",
+          "song": "Breaking Paradigms",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/c8/66/3bc86644-70a0-0ed5-7d76-8e24a3500dbe/mzaf_13082518829289645709.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "65e01a5253f48f5082263e994e2f7f0e7060d85d1062754bcca0eb2895999ec6"
+        },
+        "metadataSha256": "8885c1a1d004e986f3aaa01cf29964d2e598ec7fa12b785bc1decaa3654a977c",
+        "anchorRecordingId": "apple_music:1459467399",
+        "anchorArtistName": "Alien Chaos",
+        "anchorTrackName": "Torus Generator"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Marambá",
+        "song": "Re-Entry",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/a3/97/8ba39794-6f81-de67-6021-13926cbd16a5/mzaf_3006521969098650218.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/d2/4d/20d24d2c-51da-9205-8037-9951e9c408f4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "432.0",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/passageiro/6794662445?i=6794662446&uo=4",
+        "source_url": "https://music.apple.com/gb/album/re-entry/6794662445?i=6794662447&uo=4",
+        "recording_id": "apple_music:6794662447",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Marambá",
+        "song": "Re-Entry",
+        "recordingUrl": "https://music.apple.com/gb/album/re-entry/6794662445?i=6794662447&uo=4",
+        "recordingId": "apple_music:6794662447",
+        "provider": "apple_music",
+        "appleTrackId": "6794662447",
+        "releaseTitle": "The Psychedelic Experience, Pt. 3 Sidpa - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/a3/97/8ba39794-6f81-de67-6021-13926cbd16a5/mzaf_3006521969098650218.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/passageiro/6794662445?i=6794662446&uo=4",
+        "evidenceLabel": "The Psychedelic Experience, Pt. 3 Sidpa - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6794662445",
+        "appleArtistId": "931851331",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/re-entry/6794662445",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marambá"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:37.994Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/a3/97/8ba39794-6f81-de67-6021-13926cbd16a5/mzaf_3006521969098650218.plus.aac.p.m4a",
+          "sha256": "e0bf71f82c0f4182407fe903911fe8b1f0b34e4056b97629a817077d9600214d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.02068,
+            "pcmBytes": 5299744
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d8dfeaffe92909919b28fb7c2e6f2124d9d85cb7af693e8d5ad7e7f993217c0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1759957950026187,
+          "checkedAt": "2026-12-18T03:28:37.994Z",
+          "recordingId": "apple_music:6794662447",
+          "artist": "Marambá",
+          "song": "Re-Entry",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/a3/97/8ba39794-6f81-de67-6021-13926cbd16a5/mzaf_3006521969098650218.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9777a5a4c47d72b635b0d9f74774fc7b0a487433656d48b02525444a6f4e87a9"
+        },
+        "metadataSha256": "edad26d4691a06390bc716f9746d01d0697e7f3c78a7f975d608585f6c22a1e0",
+        "anchorRecordingId": "apple_music:6794662446",
+        "anchorArtistName": "Marambá",
+        "anchorTrackName": "Passageiro"
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Marambá",
+        "song": "New Home",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/61/ffe661e3-98f1-0da2-8605-17cb56ad1961/mzaf_14645108394670186311.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/d2/4d/20d24d2c-51da-9205-8037-9951e9c408f4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "417.73",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/passageiro/6794662445?i=6794662446&uo=4",
+        "source_url": "https://music.apple.com/gb/album/new-home/6794662445?i=6794662448&uo=4",
+        "recording_id": "apple_music:6794662448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Marambá",
+        "song": "New Home",
+        "recordingUrl": "https://music.apple.com/gb/album/new-home/6794662445?i=6794662448&uo=4",
+        "recordingId": "apple_music:6794662448",
+        "provider": "apple_music",
+        "appleTrackId": "6794662448",
+        "releaseTitle": "The Psychedelic Experience, Pt. 3 Sidpa - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/61/ffe661e3-98f1-0da2-8605-17cb56ad1961/mzaf_14645108394670186311.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/passageiro/6794662445?i=6794662446&uo=4",
+        "evidenceLabel": "The Psychedelic Experience, Pt. 3 Sidpa - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6794662445",
+        "appleArtistId": "931851331",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/new-home/6794662445",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marambá"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:28:45.571Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/61/ffe661e3-98f1-0da2-8605-17cb56ad1961/mzaf_14645108394670186311.plus.aac.p.m4a",
+          "sha256": "4505812b60292dc98f5f6a9556a3f83d0953f1f84ee18b62ba99f0bfb4d5bcf8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.021995,
+            "pcmBytes": 5299976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d8dfeaffe92909919b28fb7c2e6f2124d9d85cb7af693e8d5ad7e7f993217c0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15816810000667,
+          "checkedAt": "2026-12-18T03:28:45.571Z",
+          "recordingId": "apple_music:6794662448",
+          "artist": "Marambá",
+          "song": "New Home",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/e6/61/ffe661e3-98f1-0da2-8605-17cb56ad1961/mzaf_14645108394670186311.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e7a0353c4fb4195775869044fbe888767a6fcac4f4a3e96a5b7453dd8c61f80"
+        },
+        "metadataSha256": "edad26d4691a06390bc716f9746d01d0697e7f3c78a7f975d608585f6c22a1e0",
+        "anchorRecordingId": "apple_music:6794662446",
+        "anchorArtistName": "Marambá",
+        "anchorTrackName": "Passageiro"
       }
     }
   ],

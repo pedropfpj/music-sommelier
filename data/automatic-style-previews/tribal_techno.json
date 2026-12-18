@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "tribal_techno",
-  "checkedAt": "2026-12-10T19:55:01.461Z",
+  "checkedAt": "2026-12-18T03:30:28.936Z",
   "records": [
     {
       "row": {
@@ -1789,6 +1789,558 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Methodical",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1f/80/74/1f80747e-c41d-6357-ffa0-2a297bee2bb6/mzaf_4147927721747627865.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/47/e1/bc/47e1bc4e-b7ce-0cb4-086c-b78183f4c8d4/8790001239494.png/600x600bb.jpg",
+        "release_date": "2018-09-28",
+        "duration_sec": "321.741",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "source_url": "https://music.apple.com/gb/album/methodical/1437215478?i=1437215480&uo=4",
+        "recording_id": "apple_music:1437215480",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Methodical",
+        "recordingUrl": "https://music.apple.com/gb/album/methodical/1437215478?i=1437215480&uo=4",
+        "recordingId": "apple_music:1437215480",
+        "provider": "apple_music",
+        "appleTrackId": "1437215480",
+        "releaseTitle": "Archives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1f/80/74/1f80747e-c41d-6357-ffa0-2a297bee2bb6/mzaf_4147927721747627865.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "evidenceLabel": "Archives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437215478",
+        "appleArtistId": "1823675597",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/methodical/1437215478",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reeko"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:53.046Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1f/80/74/1f80747e-c41d-6357-ffa0-2a297bee2bb6/mzaf_4147927721747627865.plus.aac.p.m4a",
+          "sha256": "0eeb451ff601bec8c1512438a7b543e946068450ae0606168cb6edb01622101e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5dcf5b2e40a1d6ad81645a0616ef44f023b48a395f9e253b8f98ba6d71d955a5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137665278671197,
+          "checkedAt": "2026-12-18T03:22:53.046Z",
+          "recordingId": "apple_music:1437215480",
+          "artist": "Reeko",
+          "song": "Methodical",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1f/80/74/1f80747e-c41d-6357-ffa0-2a297bee2bb6/mzaf_4147927721747627865.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5a46a47ff7ac2cea97e51601ca03f331d740aef0b6f7c7de970423fb63af0784"
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1437215481",
+        "anchorArtistName": "Reeko",
+        "anchorTrackName": "A bad day"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Psychiatric Hospital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/89/0b/6a890bc6-cc06-954e-dd1e-4e5f4d877099/mzaf_10769206433009516604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/47/e1/bc/47e1bc4e-b7ce-0cb4-086c-b78183f4c8d4/8790001239494.png/600x600bb.jpg",
+        "release_date": "2018-09-28",
+        "duration_sec": "366.252",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "source_url": "https://music.apple.com/gb/album/psychiatric-hospital/1437215478?i=1437215482&uo=4",
+        "recording_id": "apple_music:1437215482",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Reeko",
+        "song": "Psychiatric Hospital",
+        "recordingUrl": "https://music.apple.com/gb/album/psychiatric-hospital/1437215478?i=1437215482&uo=4",
+        "recordingId": "apple_music:1437215482",
+        "provider": "apple_music",
+        "appleTrackId": "1437215482",
+        "releaseTitle": "Archives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/89/0b/6a890bc6-cc06-954e-dd1e-4e5f4d877099/mzaf_10769206433009516604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-bad-day/1437215478?i=1437215481&uo=4",
+        "evidenceLabel": "Archives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1437215478",
+        "appleArtistId": "1823675597",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/psychiatric-hospital/1437215478",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reeko"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:03.556Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/89/0b/6a890bc6-cc06-954e-dd1e-4e5f4d877099/mzaf_10769206433009516604.plus.aac.p.m4a",
+          "sha256": "f7737deedb0d2ebeed7643f089c6f45b39df0b8a2374740f835a5cdf33837ccd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5dcf5b2e40a1d6ad81645a0616ef44f023b48a395f9e253b8f98ba6d71d955a5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1495759353296573,
+          "checkedAt": "2026-12-18T03:23:03.556Z",
+          "recordingId": "apple_music:1437215482",
+          "artist": "Reeko",
+          "song": "Psychiatric Hospital",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/89/0b/6a890bc6-cc06-954e-dd1e-4e5f4d877099/mzaf_10769206433009516604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1edff10bd6d0e36a2be83470a85348a315351a38aad6bf2e897f0721c03c992b"
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8",
+        "anchorRecordingId": "apple_music:1437215481",
+        "anchorArtistName": "Reeko",
+        "anchorTrackName": "A bad day"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Paco Osuna",
+        "song": "What That",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/64/a6/1464a68d-cfd9-e8b2-ec51-c30bc16a1e30/mzaf_5732018066497078931.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f8/92/ec/f892ec39-5e00-b39e-19fe-694d1603caf6/00815349011101_Cover.jpg/600x600bb.jpg",
+        "release_date": "2011-07-20",
+        "duration_sec": "373.5",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atopisimo/1488552289?i=1488552290&uo=4",
+        "source_url": "https://music.apple.com/us/album/what-that/1488552289?i=1488552293&uo=4",
+        "recording_id": "apple_music:1488552293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Paco Osuna",
+        "song": "What That",
+        "recordingUrl": "https://music.apple.com/us/album/what-that/1488552289?i=1488552293&uo=4",
+        "recordingId": "apple_music:1488552293",
+        "provider": "apple_music",
+        "appleTrackId": "1488552293",
+        "releaseTitle": "Four - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/64/a6/1464a68d-cfd9-e8b2-ec51-c30bc16a1e30/mzaf_5732018066497078931.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atopisimo/1488552289?i=1488552290&uo=4",
+        "evidenceLabel": "Four - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488552289",
+        "appleArtistId": "136038933",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/what-that/1488552289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paco Osuna"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:01.967Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/64/a6/1464a68d-cfd9-e8b2-ec51-c30bc16a1e30/mzaf_5732018066497078931.plus.aac.p.m4a",
+          "sha256": "c19a7f31db5eb5856efe98fa8e4313e42e2165e56ebe8b4a80d6f8f115878693",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d684a53f43b425118d4279e476a65696704370ec680d154b0b730357cc9bae10",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187253947332368,
+          "checkedAt": "2026-12-18T03:23:01.967Z",
+          "recordingId": "apple_music:1488552293",
+          "artist": "Paco Osuna",
+          "song": "What That",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/64/a6/1464a68d-cfd9-e8b2-ec51-c30bc16a1e30/mzaf_5732018066497078931.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8262eb9a6d167a3092b587befbe25a2b226aad915e4edf34a89bc580a909e286"
+        },
+        "metadataSha256": "1d560a271ade62d5d99bd599795094c919febbdd5fefaff85af67c74b7a9a6f8",
+        "anchorRecordingId": "apple_music:1488552290",
+        "anchorArtistName": "Paco Osuna",
+        "anchorTrackName": "Atopisimo"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Paco Osuna",
+        "song": "Jackthor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/a9/0e/c8a90e10-9921-1efa-4ddc-61da6a2d6e83/mzaf_14074474088856440817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f8/92/ec/f892ec39-5e00-b39e-19fe-694d1603caf6/00815349011101_Cover.jpg/600x600bb.jpg",
+        "release_date": "2011-07-20",
+        "duration_sec": "505.5",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atopisimo/1488552289?i=1488552290&uo=4",
+        "source_url": "https://music.apple.com/us/album/jackthor/1488552289?i=1488552295&uo=4",
+        "recording_id": "apple_music:1488552295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Paco Osuna",
+        "song": "Jackthor",
+        "recordingUrl": "https://music.apple.com/us/album/jackthor/1488552289?i=1488552295&uo=4",
+        "recordingId": "apple_music:1488552295",
+        "provider": "apple_music",
+        "appleTrackId": "1488552295",
+        "releaseTitle": "Four - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/a9/0e/c8a90e10-9921-1efa-4ddc-61da6a2d6e83/mzaf_14074474088856440817.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atopisimo/1488552289?i=1488552290&uo=4",
+        "evidenceLabel": "Four - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1488552289",
+        "appleArtistId": "136038933",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/jackthor/1488552289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paco Osuna"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:06.040Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/a9/0e/c8a90e10-9921-1efa-4ddc-61da6a2d6e83/mzaf_14074474088856440817.plus.aac.p.m4a",
+          "sha256": "7a4f6fdb0f783946fa0b32aae5dac6cd75ec6a245ad4a98a22d152584a8ccae6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d684a53f43b425118d4279e476a65696704370ec680d154b0b730357cc9bae10",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.162914315006007,
+          "checkedAt": "2026-12-18T03:23:06.040Z",
+          "recordingId": "apple_music:1488552295",
+          "artist": "Paco Osuna",
+          "song": "Jackthor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/a9/0e/c8a90e10-9921-1efa-4ddc-61da6a2d6e83/mzaf_14074474088856440817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "874cedd1a5d4532b06d0717a7e0365144260f4975b79c32bac07cd2deef261a1"
+        },
+        "metadataSha256": "1d560a271ade62d5d99bd599795094c919febbdd5fefaff85af67c74b7a9a6f8",
+        "anchorRecordingId": "apple_music:1488552290",
+        "anchorArtistName": "Paco Osuna",
+        "anchorTrackName": "Atopisimo"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "The Advent",
+        "song": "Void",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/14/16/c3141649-f7fe-9e3f-73b0-815f06eb41d7/mzaf_4509316765884838913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/36/d1/1f36d1cd-b471-1720-e0f9-8444a8e30334/5060972807897.jpg/600x600bb.jpg",
+        "release_date": "2022-11-11",
+        "duration_sec": "389.774",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/format/1678904265?i=1678904600&uo=4",
+        "source_url": "https://music.apple.com/gb/album/void/1678904265?i=1678904608&uo=4",
+        "recording_id": "apple_music:1678904608",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "The Advent",
+        "song": "Void",
+        "recordingUrl": "https://music.apple.com/gb/album/void/1678904265?i=1678904608&uo=4",
+        "recordingId": "apple_music:1678904608",
+        "provider": "apple_music",
+        "appleTrackId": "1678904608",
+        "releaseTitle": "Format - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/14/16/c3141649-f7fe-9e3f-73b0-815f06eb41d7/mzaf_4509316765884838913.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/format/1678904265?i=1678904600&uo=4",
+        "evidenceLabel": "Format - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678904265",
+        "appleArtistId": "5207790",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/void/1678904265",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Advent"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:28.936Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/14/16/c3141649-f7fe-9e3f-73b0-815f06eb41d7/mzaf_4509316765884838913.plus.aac.p.m4a",
+          "sha256": "efa4bbaaa3c70eb61ed01ffdc9645319b3e44c7d0106b58c7b33afff7f2d731a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c96093d46d38223b8921318aa5adc93aa51e4112356baae9c63c636a6a01f641",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197623128669757,
+          "checkedAt": "2026-12-18T03:30:28.936Z",
+          "recordingId": "apple_music:1678904608",
+          "artist": "The Advent",
+          "song": "Void",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/14/16/c3141649-f7fe-9e3f-73b0-815f06eb41d7/mzaf_4509316765884838913.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b883c61d705fb7efb3e9d01b896d10b617ca81776f7c863eacf021307b280265"
+        },
+        "metadataSha256": "01227e9c01400c892a7c6cf71dd7d235c2320e7adb498a8dfe2dda702f955f2a",
+        "anchorRecordingId": "apple_music:1678904600",
+        "anchorArtistName": "The Advent",
+        "anchorTrackName": "Format"
+      }
+    },
+    {
+      "row": {
+        "style": "tribal_techno",
+        "artist": "Ben Sims",
+        "song": "Gotta Have House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/6b/5f/206b5fdf-2e7f-77e8-8c02-89abf3d8ce56/mzaf_10655927931040443189.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a6/44/47/mzi.fxvjnwot.jpg/600x600bb.jpg",
+        "release_date": "1999-12-20",
+        "duration_sec": "339.813",
+        "artist_genre": "tribal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dubs-3/438635543?i=438635544&uo=4",
+        "source_url": "https://music.apple.com/us/album/gotta-have-house/438635543?i=438635545&uo=4",
+        "recording_id": "apple_music:438635545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_techno",
+        "artist": "Ben Sims",
+        "song": "Gotta Have House",
+        "recordingUrl": "https://music.apple.com/us/album/gotta-have-house/438635543?i=438635545&uo=4",
+        "recordingId": "apple_music:438635545",
+        "provider": "apple_music",
+        "appleTrackId": "438635545",
+        "releaseTitle": "The Dubs 3 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/6b/5f/206b5fdf-2e7f-77e8-8c02-89abf3d8ce56/mzaf_10655927931040443189.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dubs-3/438635543?i=438635544&uo=4",
+        "evidenceLabel": "The Dubs 3 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438635543",
+        "appleArtistId": "4382225",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gotta-have-house/438635543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ben Sims"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:27.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/6b/5f/206b5fdf-2e7f-77e8-8c02-89abf3d8ce56/mzaf_10655927931040443189.plus.aac.p.m4a",
+          "sha256": "4b75376f270969bee0e1de540e5156a6d3f09ba4456415bb76ae7cd41d53e8ce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2ae18cc91ce7d6890b423190b9133200a3bc22d7ce83a6fa1e95ceaa57cf6e22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.109922121333756,
+          "checkedAt": "2026-12-18T03:30:27.654Z",
+          "recordingId": "apple_music:438635545",
+          "artist": "Ben Sims",
+          "song": "Gotta Have House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/6b/5f/206b5fdf-2e7f-77e8-8c02-89abf3d8ce56/mzaf_10655927931040443189.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac8b86a596ea42d08e1cf9355ad648ef55c5edcf1fe0c07a11fdc2997700b1b4"
+        },
+        "metadataSha256": "4dbecf4d06781f5526fd7f65f9cb1e75b79b9461694fd9da4650f3be0b4612ee",
+        "anchorRecordingId": "apple_music:438635544",
+        "anchorArtistName": "Ben Sims",
+        "anchorTrackName": "Dubs 3"
       }
     }
   ],

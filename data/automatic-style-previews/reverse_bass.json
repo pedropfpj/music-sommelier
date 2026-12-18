@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "reverse_bass",
-  "checkedAt": "2026-12-17T20:09:52.475Z",
+  "checkedAt": "2026-12-18T03:23:29.964Z",
   "records": [
     {
       "row": {
@@ -1243,6 +1243,374 @@
           "extraPlayCalls": 0,
           "receiptSha256": "6b8693dfffab7c6880484ad1cbe0e2457cccd7b1fde22ca3349134d0e25bad1b"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Cupid",
+        "song": "They Ghost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/9b/3e/179b3edb-4239-36b0-329a-151638333fb8/mzaf_9829691610756833968.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/87/97/ac879731-477d-efc7-223e-4b07a595f8e6/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-16",
+        "duration_sec": "336.954",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/your-mind/1784505007?i=1784505017&uo=4",
+        "source_url": "https://music.apple.com/gb/album/they-ghost/1784505007?i=1784505013&uo=4",
+        "recording_id": "apple_music:1784505013",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Cupid",
+        "song": "They Ghost",
+        "recordingUrl": "https://music.apple.com/gb/album/they-ghost/1784505007?i=1784505013&uo=4",
+        "recordingId": "apple_music:1784505013",
+        "provider": "apple_music",
+        "appleTrackId": "1784505013",
+        "releaseTitle": "Reverse Bass - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/9b/3e/179b3edb-4239-36b0-329a-151638333fb8/mzaf_9829691610756833968.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/your-mind/1784505007?i=1784505017&uo=4",
+        "evidenceLabel": "Reverse Bass - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1784505007",
+        "appleArtistId": "1655133095",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/they-ghost/1784505007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cupid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:26.268Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/9b/3e/179b3edb-4239-36b0-329a-151638333fb8/mzaf_9829691610756833968.plus.aac.p.m4a",
+          "sha256": "fbae79f5d2b780408d6ba1f6c503cb8712baa0fcdaf6e5a85660f48ecce3aca3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c121773449b5649e26c24eb76944596c8f7d750fa6a164c37520932a21a1053",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1705312176788842,
+          "checkedAt": "2026-12-18T03:23:26.268Z",
+          "recordingId": "apple_music:1784505013",
+          "artist": "Cupid",
+          "song": "They Ghost",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/9b/3e/179b3edb-4239-36b0-329a-151638333fb8/mzaf_9829691610756833968.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c4139a8b37eaa04b82d7adbcdfce14a622619422c4e9a588041695d4062f897"
+        },
+        "metadataSha256": "de0f1824d6e69e3dc5349081008d8d1ee81620648a200a7f8a13264610a88078",
+        "anchorRecordingId": "apple_music:1784505017",
+        "anchorArtistName": "Cupid",
+        "anchorTrackName": "Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Cupid",
+        "song": "Bassline for People",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/22/e3/5522e397-1cd6-fbea-c522-f3adc3e7f6e7/mzaf_4138568393016082926.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/87/97/ac879731-477d-efc7-223e-4b07a595f8e6/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-16",
+        "duration_sec": "310.9",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/your-mind/1784505007?i=1784505017&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bassline-for-people/1784505007?i=1784505016&uo=4",
+        "recording_id": "apple_music:1784505016",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Cupid",
+        "song": "Bassline for People",
+        "recordingUrl": "https://music.apple.com/gb/album/bassline-for-people/1784505007?i=1784505016&uo=4",
+        "recordingId": "apple_music:1784505016",
+        "provider": "apple_music",
+        "appleTrackId": "1784505016",
+        "releaseTitle": "Reverse Bass - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/22/e3/5522e397-1cd6-fbea-c522-f3adc3e7f6e7/mzaf_4138568393016082926.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/your-mind/1784505007?i=1784505017&uo=4",
+        "evidenceLabel": "Reverse Bass - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1784505007",
+        "appleArtistId": "1655133095",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/bassline-for-people/1784505007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cupid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:29.964Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/22/e3/5522e397-1cd6-fbea-c522-f3adc3e7f6e7/mzaf_4138568393016082926.plus.aac.p.m4a",
+          "sha256": "b8cd81397c1b6e547d53dee0e42aadb437f6fad9553e454821c9978250191954",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c121773449b5649e26c24eb76944596c8f7d750fa6a164c37520932a21a1053",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197839449332912,
+          "checkedAt": "2026-12-18T03:23:29.964Z",
+          "recordingId": "apple_music:1784505016",
+          "artist": "Cupid",
+          "song": "Bassline for People",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/22/e3/5522e397-1cd6-fbea-c522-f3adc3e7f6e7/mzaf_4138568393016082926.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4b6838a1986c830901e13cfd71df9d4ee4c1de3cf0048d4d4d6c1ca5d97003c"
+        },
+        "metadataSha256": "de0f1824d6e69e3dc5349081008d8d1ee81620648a200a7f8a13264610a88078",
+        "anchorRecordingId": "apple_music:1784505017",
+        "anchorArtistName": "Cupid",
+        "anchorTrackName": "Your Mind"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Ddd 2-013",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/d2/77/c0d27765-28e0-a89c-6b34-ba105c237761/mzaf_6439468781812984599.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-27",
+        "duration_sec": "188.732",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/ddd-2-013/440663621?i=440663795&uo=4",
+        "recording_id": "apple_music:440663795",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Ddd 2-013",
+        "recordingUrl": "https://music.apple.com/gb/album/ddd-2-013/440663621?i=440663795&uo=4",
+        "recordingId": "apple_music:440663795",
+        "provider": "apple_music",
+        "appleTrackId": "440663795",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/d2/77/c0d27765-28e0-a89c-6b34-ba105c237761/mzaf_6439468781812984599.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/ddd-2-013/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:23.087Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/d2/77/c0d27765-28e0-a89c-6b34-ba105c237761/mzaf_6439468781812984599.plus.aac.p.m4a",
+          "sha256": "6b49d5e234d2a24a7926b0e5c71241131ab9a615d7afebf738c3195ef6fa0e6b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1397276800045364,
+          "checkedAt": "2026-12-18T03:23:23.087Z",
+          "recordingId": "apple_music:440663795",
+          "artist": "TNT",
+          "song": "Ddd 2-013",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/d2/77/c0d27765-28e0-a89c-6b34-ba105c237761/mzaf_6439468781812984599.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd83d227439c630614c12cc1f5ae48d13411ee494ea511fac4edd6650de0e3a0"
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Scared",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/af/57/4baf5700-49a5-ca6d-9c7c-cd18c2f4cf6a/mzaf_4088152848329446385.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/98/e5/mzi.qyqgqqti.jpg/600x600bb.jpg",
+        "release_date": "2011-05-25",
+        "duration_sec": "237.888",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "source_url": "https://music.apple.com/gb/album/scared/440663621?i=440663803&uo=4",
+        "recording_id": "apple_music:440663803",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "TNT",
+        "song": "Scared",
+        "recordingUrl": "https://music.apple.com/gb/album/scared/440663621?i=440663803&uo=4",
+        "recordingId": "apple_music:440663803",
+        "provider": "apple_music",
+        "appleTrackId": "440663803",
+        "releaseTitle": "The Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/af/57/4baf5700-49a5-ca6d-9c7c-cd18c2f4cf6a/mzaf_4088152848329446385.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/first-match-2011/440663621?i=440663900&uo=4",
+        "evidenceLabel": "The Album",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "440663621",
+        "appleArtistId": "81348",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/scared/440663621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:27.032Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/af/57/4baf5700-49a5-ca6d-9c7c-cd18c2f4cf6a/mzaf_4088152848329446385.plus.aac.p.m4a",
+          "sha256": "c0dc10aad48fd394f309aedd0570ca540c943ee83370e5fe3e76ef54061e9dc8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9731fbc1ca7a472b2c5056231a57fa0801d50e0eb465d79a0bbd12a9cc7d84fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1674060453232804,
+          "checkedAt": "2026-12-18T03:23:27.032Z",
+          "recordingId": "apple_music:440663803",
+          "artist": "TNT",
+          "song": "Scared",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/af/57/4baf5700-49a5-ca6d-9c7c-cd18c2f4cf6a/mzaf_4088152848329446385.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c615572c66c2695f4693a3e1b6ee3d80cf258af5e31c0bfe037c1ab2e49c16b2"
+        },
+        "metadataSha256": "11c3a76c490cdbec6d7a14db6d986fd181303b6ac822b205e1905ff839a0b1b1",
+        "anchorRecordingId": "apple_music:440663900",
+        "anchorArtistName": "TNT",
+        "anchorTrackName": "First Match 2011"
       }
     }
   ],

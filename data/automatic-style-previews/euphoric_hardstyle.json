@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "euphoric_hardstyle",
-  "checkedAt": "2026-12-17T20:10:09.791Z",
+  "checkedAt": "2026-12-18T03:27:28.690Z",
   "records": [
     {
       "row": {
@@ -1267,6 +1267,466 @@
           "extraPlayCalls": 0,
           "receiptSha256": "2476cc4ac9a35a3a2293e72f32d79e59192f49bbd94dffcc93fb93589a118810"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "Coming Back To Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/16/96/bc169610-6414-58b8-efd3-f658e1a89ce3/mzaf_17637195004377624956.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/b7/c5/2fb7c592-fcb8-0405-98e8-7a540255796c/bigup13949631.jpg/600x600bb.jpg",
+        "release_date": "2024-10-27",
+        "duration_sec": "239.323",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "source_url": "https://music.apple.com/gb/album/coming-back-to-life/1778613133?i=1778613181&uo=4",
+        "recording_id": "apple_music:1778613181",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "Coming Back To Life",
+        "recordingUrl": "https://music.apple.com/gb/album/coming-back-to-life/1778613133?i=1778613181&uo=4",
+        "recordingId": "apple_music:1778613181",
+        "provider": "apple_music",
+        "appleTrackId": "1778613181",
+        "releaseTitle": "Stargazing - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/16/96/bc169610-6414-58b8-efd3-f658e1a89ce3/mzaf_17637195004377624956.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "evidenceLabel": "Stargazing - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1778613133",
+        "appleArtistId": "1708486864",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/coming-back-to-life/1778613133",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keyvell."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:04.235Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/16/96/bc169610-6414-58b8-efd3-f658e1a89ce3/mzaf_17637195004377624956.plus.aac.p.m4a",
+          "sha256": "e302f39314bf511b8104f6073e382c4eda7edaecd5f104fceccd9bbee5768302",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c6fbc88b19b529994e89f1caa663d479bdff83b742528b53ad29b35754c1fd6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13308617234288,
+          "checkedAt": "2026-12-18T03:27:04.235Z",
+          "recordingId": "apple_music:1778613181",
+          "artist": "Keyvell.",
+          "song": "Coming Back To Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/16/96/bc169610-6414-58b8-efd3-f658e1a89ce3/mzaf_17637195004377624956.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d38476d8e7c9350c7584eee537a6bf70c9d44a69822119f3f9578d112901d7d"
+        },
+        "metadataSha256": "cbdb0a8cddd91d07474bdfcb99790d8bdb7de920e532b8868bef51eab28bc824",
+        "anchorRecordingId": "apple_music:1778613169",
+        "anchorArtistName": "Keyvell.",
+        "anchorTrackName": "Next To Me"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "Statue",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/06/25/e706251d-2c79-51da-597a-5e994f671193/mzaf_18299091657735982242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/b7/c5/2fb7c592-fcb8-0405-98e8-7a540255796c/bigup13949631.jpg/600x600bb.jpg",
+        "release_date": "2024-10-27",
+        "duration_sec": "219.871",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "source_url": "https://music.apple.com/gb/album/statue/1778613133?i=1778613182&uo=4",
+        "recording_id": "apple_music:1778613182",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "Statue",
+        "recordingUrl": "https://music.apple.com/gb/album/statue/1778613133?i=1778613182&uo=4",
+        "recordingId": "apple_music:1778613182",
+        "provider": "apple_music",
+        "appleTrackId": "1778613182",
+        "releaseTitle": "Stargazing - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/06/25/e706251d-2c79-51da-597a-5e994f671193/mzaf_18299091657735982242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "evidenceLabel": "Stargazing - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1778613133",
+        "appleArtistId": "1708486864",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/statue/1778613133",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keyvell."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:16.789Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/06/25/e706251d-2c79-51da-597a-5e994f671193/mzaf_18299091657735982242.plus.aac.p.m4a",
+          "sha256": "fa1acc8004194cd4142c750f2968a02704694facbcff3857fabdb4b8a00beb58",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01288,
+            "pcmBytes": 5298368
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c6fbc88b19b529994e89f1caa663d479bdff83b742528b53ad29b35754c1fd6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.134952435334009,
+          "checkedAt": "2026-12-18T03:27:16.789Z",
+          "recordingId": "apple_music:1778613182",
+          "artist": "Keyvell.",
+          "song": "Statue",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/06/25/e706251d-2c79-51da-597a-5e994f671193/mzaf_18299091657735982242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "320c6b8e4b68095d3d8e2c68ee9fbfdd28a6ac48d53c5a8d5e362826b72b0b81"
+        },
+        "metadataSha256": "cbdb0a8cddd91d07474bdfcb99790d8bdb7de920e532b8868bef51eab28bc824",
+        "anchorRecordingId": "apple_music:1778613169",
+        "anchorArtistName": "Keyvell.",
+        "anchorTrackName": "Next To Me"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Harkiadel",
+        "song": "Black Hole",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/9e/99/1d9e996b-3ba7-90ad-cffa-ed27a2666ffa/mzaf_3207508804058476823.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/46/57/d946574f-c142-51a6-3513-142a9feb936a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-06-02",
+        "duration_sec": "198.246",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sun-is-rising/6799709351?i=6799709353&uo=4",
+        "source_url": "https://music.apple.com/us/album/black-hole/6799709351?i=6799709355&uo=4",
+        "recording_id": "apple_music:6799709355",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Harkiadel",
+        "song": "Black Hole",
+        "recordingUrl": "https://music.apple.com/us/album/black-hole/6799709351?i=6799709355&uo=4",
+        "recordingId": "apple_music:6799709355",
+        "provider": "apple_music",
+        "appleTrackId": "6799709355",
+        "releaseTitle": "rêveries - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/9e/99/1d9e996b-3ba7-90ad-cffa-ed27a2666ffa/mzaf_3207508804058476823.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sun-is-rising/6799709351?i=6799709353&uo=4",
+        "evidenceLabel": "rêveries - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6799709351",
+        "appleArtistId": "1466506060",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/black-hole/6799709351",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harkiadel"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:22.150Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/9e/99/1d9e996b-3ba7-90ad-cffa-ed27a2666ffa/mzaf_3207508804058476823.plus.aac.p.m4a",
+          "sha256": "ae2ae588461ed1946fc5e53aa43b8db62b378c2b532a7109dbfc4bb1c685cdc8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "24138e91a7447ae0c26be9c8fddf7ee6944a57fa606a2950cadf4cb05413403f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106634588996491,
+          "checkedAt": "2026-12-18T03:27:22.150Z",
+          "recordingId": "apple_music:6799709355",
+          "artist": "Harkiadel",
+          "song": "Black Hole",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/9e/99/1d9e996b-3ba7-90ad-cffa-ed27a2666ffa/mzaf_3207508804058476823.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0e9f935e8804098adcc83faa82fe381988a30c907cae88be7ba65728b298298"
+        },
+        "metadataSha256": "f1fd4cd31758ffdccf5e7805207aae08a615e733c88adbed2a4c93791f28dad8",
+        "anchorRecordingId": "apple_music:6799709353",
+        "anchorArtistName": "Harkiadel",
+        "anchorTrackName": "Sun is Rising"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Harkiadel",
+        "song": "EURO★CORE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/db/eb/e7dbeb85-16e7-281c-710c-99777cd0903a/mzaf_12691281841373591590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/46/57/d946574f-c142-51a6-3513-142a9feb936a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-06-02",
+        "duration_sec": "165.007",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sun-is-rising/6799709351?i=6799709353&uo=4",
+        "source_url": "https://music.apple.com/us/album/euro-core/6799709351?i=6799709356&uo=4",
+        "recording_id": "apple_music:6799709356",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Harkiadel",
+        "song": "EURO★CORE",
+        "recordingUrl": "https://music.apple.com/us/album/euro-core/6799709351?i=6799709356&uo=4",
+        "recordingId": "apple_music:6799709356",
+        "provider": "apple_music",
+        "appleTrackId": "6799709356",
+        "releaseTitle": "rêveries - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/db/eb/e7dbeb85-16e7-281c-710c-99777cd0903a/mzaf_12691281841373591590.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sun-is-rising/6799709351?i=6799709353&uo=4",
+        "evidenceLabel": "rêveries - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6799709351",
+        "appleArtistId": "1466506060",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/euro-core/6799709351",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harkiadel"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:28.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/db/eb/e7dbeb85-16e7-281c-710c-99777cd0903a/mzaf_12691281841373591590.plus.aac.p.m4a",
+          "sha256": "9802e127cd4b50a945ea49ed3fa7ab00fa0ca880f87ea94e045ad02fca9e6f4d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "24138e91a7447ae0c26be9c8fddf7ee6944a57fa606a2950cadf4cb05413403f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.160442717665458,
+          "checkedAt": "2026-12-18T03:27:28.690Z",
+          "recordingId": "apple_music:6799709356",
+          "artist": "Harkiadel",
+          "song": "EURO★CORE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/db/eb/e7dbeb85-16e7-281c-710c-99777cd0903a/mzaf_12691281841373591590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f1296ddb89e82a62d91638e3493fdbaa450f20170dfbdb6d5252a9a4df5816b8"
+        },
+        "metadataSha256": "f1fd4cd31758ffdccf5e7805207aae08a615e733c88adbed2a4c93791f28dad8",
+        "anchorRecordingId": "apple_music:6799709353",
+        "anchorArtistName": "Harkiadel",
+        "anchorTrackName": "Sun is Rising"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "LUNEVYRON",
+        "song": "Beyond the Stars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/36/68/943668de-76f2-9345-21b7-500a46381ce1/mzaf_12645591241293821227.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/e8/9d/53e89d67-2aa4-6a79-d635-07c0353b868f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-11-03",
+        "duration_sec": "193.189",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/one-last-dream/6831245795?i=6831245796&uo=4",
+        "source_url": "https://music.apple.com/us/album/beyond-the-stars/6831245795?i=6831245798&uo=4",
+        "recording_id": "apple_music:6831245798",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "LUNEVYRON",
+        "song": "Beyond the Stars",
+        "recordingUrl": "https://music.apple.com/us/album/beyond-the-stars/6831245795?i=6831245798&uo=4",
+        "recordingId": "apple_music:6831245798",
+        "provider": "apple_music",
+        "appleTrackId": "6831245798",
+        "releaseTitle": "Euphoric Hardstyle - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/36/68/943668de-76f2-9345-21b7-500a46381ce1/mzaf_12645591241293821227.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/one-last-dream/6831245795?i=6831245796&uo=4",
+        "evidenceLabel": "Euphoric Hardstyle - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6831245795",
+        "appleArtistId": "6828614633",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/beyond-the-stars/6831245795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LUNEVYRON"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:16.106Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/36/68/943668de-76f2-9345-21b7-500a46381ce1/mzaf_12645591241293821227.plus.aac.p.m4a",
+          "sha256": "cc76fe7a30a3ad3c9707b1891eb947f010d24fb8b9fe02578e3a5b00909f6b9b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c00e3a3380868b0711e90090c4146a85f7e1461899cb768191bdc5dcc76498e8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1411766039941327,
+          "checkedAt": "2026-12-18T03:27:16.106Z",
+          "recordingId": "apple_music:6831245798",
+          "artist": "LUNEVYRON",
+          "song": "Beyond the Stars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/36/68/943668de-76f2-9345-21b7-500a46381ce1/mzaf_12645591241293821227.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f607539fc4367ebe5598d1e8b2b3ab78a480e128caabf045874dd4361663ae9"
+        },
+        "metadataSha256": "5a78283965096ca759fa2014d30c5a0d9ccbd55dc7716bb5ee1b22e7ec7c9cfb",
+        "anchorRecordingId": "apple_music:6831245796",
+        "anchorArtistName": "LUNEVYRON",
+        "anchorTrackName": "One Last Dream"
       }
     }
   ],

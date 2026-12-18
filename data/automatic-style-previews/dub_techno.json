@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dub_techno",
-  "checkedAt": "2026-12-18T01:14:06.532Z",
+  "checkedAt": "2026-12-18T03:20:26.895Z",
   "records": [
     {
       "row": {
@@ -647,6 +647,374 @@
         "metadataSha256": "8cf3403a3646286a5b6450bc9c777116072c3f7c4246216a9607e31ac9d968a0",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 773
+      }
+    },
+    {
+      "row": {
+        "style": "dub_techno",
+        "artist": "Fluxion",
+        "song": "Lark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/f8/b8/06f8b8dd-84da-a4a9-f0a3-0b079ad3c335/mzaf_2808821142599413484.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f8/47/61/f8476142-f9fd-26e6-a385-9b588f3d5fba/4251804103053_3000.jpg/600x600bb.jpg",
+        "release_date": "1999-06-01",
+        "duration_sec": "533.261",
+        "artist_genre": "dub techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atlos/1511934848?i=1511934871&uo=4",
+        "source_url": "https://music.apple.com/us/album/lark/1511934848?i=1511934859&uo=4",
+        "recording_id": "apple_music:1511934859",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dub_techno",
+        "artist": "Fluxion",
+        "song": "Lark",
+        "recordingUrl": "https://music.apple.com/us/album/lark/1511934848?i=1511934859&uo=4",
+        "recordingId": "apple_music:1511934859",
+        "provider": "apple_music",
+        "appleTrackId": "1511934859",
+        "releaseTitle": "Vibrant Forms",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/f8/b8/06f8b8dd-84da-a4a9-f0a3-0b079ad3c335/mzaf_2808821142599413484.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atlos/1511934848?i=1511934871&uo=4",
+        "evidenceLabel": "Vibrant Forms",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1511934848",
+        "appleArtistId": "298466938",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/lark/1511934848",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fluxion"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:26.895Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/f8/b8/06f8b8dd-84da-a4a9-f0a3-0b079ad3c335/mzaf_2808821142599413484.plus.aac.p.m4a",
+          "sha256": "813dc1a6797045567f938aa3cc64ebbe3e61a94116fc7b524c92a7505e766d83",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9dd3f75a5bd5708301faed7d27f05ab70a917922f8c0995dc44f50666606b43b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1685440246717698,
+          "checkedAt": "2026-12-18T03:20:26.895Z",
+          "recordingId": "apple_music:1511934859",
+          "artist": "Fluxion",
+          "song": "Lark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/f8/b8/06f8b8dd-84da-a4a9-f0a3-0b079ad3c335/mzaf_2808821142599413484.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9684817a838c579bf25531f99aa26de7364758ebc08a4cdb4f943f9f1d9ab70"
+        },
+        "metadataSha256": "2beae97d3d57aeb86aa872d9f76fd829404031b58efb0f24614ec403b3351bfc",
+        "anchorRecordingId": "apple_music:1511934871",
+        "anchorArtistName": "Fluxion",
+        "anchorTrackName": "Atlos"
+      }
+    },
+    {
+      "row": {
+        "style": "dub_techno",
+        "artist": "Fluxion",
+        "song": "Hiatus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/2d/09/292d0903-519c-a624-3717-690cc84446c3/mzaf_4790323875286466725.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f8/47/61/f8476142-f9fd-26e6-a385-9b588f3d5fba/4251804103053_3000.jpg/600x600bb.jpg",
+        "release_date": "1999-06-01",
+        "duration_sec": "434.266",
+        "artist_genre": "dub techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atlos/1511934848?i=1511934871&uo=4",
+        "source_url": "https://music.apple.com/us/album/hiatus/1511934848?i=1511934862&uo=4",
+        "recording_id": "apple_music:1511934862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dub_techno",
+        "artist": "Fluxion",
+        "song": "Hiatus",
+        "recordingUrl": "https://music.apple.com/us/album/hiatus/1511934848?i=1511934862&uo=4",
+        "recordingId": "apple_music:1511934862",
+        "provider": "apple_music",
+        "appleTrackId": "1511934862",
+        "releaseTitle": "Vibrant Forms",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/2d/09/292d0903-519c-a624-3717-690cc84446c3/mzaf_4790323875286466725.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atlos/1511934848?i=1511934871&uo=4",
+        "evidenceLabel": "Vibrant Forms",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1511934848",
+        "appleArtistId": "298466938",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/hiatus/1511934848",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fluxion"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:25.584Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/2d/09/292d0903-519c-a624-3717-690cc84446c3/mzaf_4790323875286466725.plus.aac.p.m4a",
+          "sha256": "f5a798d0f73a8e99e4e0a337ae4fa15e31ff3ec1a05437f51eba8226b4b312a3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9dd3f75a5bd5708301faed7d27f05ab70a917922f8c0995dc44f50666606b43b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1386636720100647,
+          "checkedAt": "2026-12-18T03:20:25.584Z",
+          "recordingId": "apple_music:1511934862",
+          "artist": "Fluxion",
+          "song": "Hiatus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/2d/09/292d0903-519c-a624-3717-690cc84446c3/mzaf_4790323875286466725.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48da5e842f62b83763270624f4c036473a5d0db9d09d102c646de8eb51ad2428"
+        },
+        "metadataSha256": "2beae97d3d57aeb86aa872d9f76fd829404031b58efb0f24614ec403b3351bfc",
+        "anchorRecordingId": "apple_music:1511934871",
+        "anchorArtistName": "Fluxion",
+        "anchorTrackName": "Atlos"
+      }
+    },
+    {
+      "row": {
+        "style": "dub_techno",
+        "artist": "Yagya",
+        "song": "Sleepygirl 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/04/25/5b042591-d33f-118f-1c81-b1e6c7f0265c/mzaf_2225840138385477732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/44/e2/3a/44e23a25-bd50-2f7e-ac2e-d025f28c23cf/8718754950299.jpg/600x600bb.jpg",
+        "release_date": "2014-06-23",
+        "duration_sec": "323.178",
+        "artist_genre": "dub techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sleepygirl-2/885822336?i=885822388&uo=4",
+        "source_url": "https://music.apple.com/us/album/sleepygirl-1/885822336?i=885822387&uo=4",
+        "recording_id": "apple_music:885822387",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dub_techno",
+        "artist": "Yagya",
+        "song": "Sleepygirl 1",
+        "recordingUrl": "https://music.apple.com/us/album/sleepygirl-1/885822336?i=885822387&uo=4",
+        "recordingId": "apple_music:885822387",
+        "provider": "apple_music",
+        "appleTrackId": "885822387",
+        "releaseTitle": "Sleepygirls",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/04/25/5b042591-d33f-118f-1c81-b1e6c7f0265c/mzaf_2225840138385477732.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sleepygirl-2/885822336?i=885822388&uo=4",
+        "evidenceLabel": "Sleepygirls",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "885822336",
+        "appleArtistId": "257076297",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sleepygirl-1/885822336",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yagya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:24.221Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/04/25/5b042591-d33f-118f-1c81-b1e6c7f0265c/mzaf_2225840138385477732.plus.aac.p.m4a",
+          "sha256": "774fc222c2a988562640b1671426d7e88e14dd22ff103b6e0c627c9ab1e7eb79",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1781f616b709b9d1c8cb932926e8a8b82f4c5c51ede6b3bcea66678a01a9ad9e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1404142560000063,
+          "checkedAt": "2026-12-18T03:20:24.221Z",
+          "recordingId": "apple_music:885822387",
+          "artist": "Yagya",
+          "song": "Sleepygirl 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/04/25/5b042591-d33f-118f-1c81-b1e6c7f0265c/mzaf_2225840138385477732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bec0e59139454efd2c9c7180489701ed6332f99d021311e5b4fec8a81642fd5e"
+        },
+        "metadataSha256": "de75f792403402be5f00c935d885b5aea7462ec4dba1cee9f7a23740ba4eda20",
+        "anchorRecordingId": "apple_music:885822388",
+        "anchorArtistName": "Yagya",
+        "anchorTrackName": "Sleepygirl 2"
+      }
+    },
+    {
+      "row": {
+        "style": "dub_techno",
+        "artist": "Yagya",
+        "song": "Sleepygirl 3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/e4/39/8ce439aa-050b-74c8-3e7c-6135c4bc8d1e/mzaf_3541340756087534840.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/44/e2/3a/44e23a25-bd50-2f7e-ac2e-d025f28c23cf/8718754950299.jpg/600x600bb.jpg",
+        "release_date": "2014-06-23",
+        "duration_sec": "358.679",
+        "artist_genre": "dub techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sleepygirl-2/885822336?i=885822388&uo=4",
+        "source_url": "https://music.apple.com/us/album/sleepygirl-3/885822336?i=885822389&uo=4",
+        "recording_id": "apple_music:885822389",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dub_techno",
+        "artist": "Yagya",
+        "song": "Sleepygirl 3",
+        "recordingUrl": "https://music.apple.com/us/album/sleepygirl-3/885822336?i=885822389&uo=4",
+        "recordingId": "apple_music:885822389",
+        "provider": "apple_music",
+        "appleTrackId": "885822389",
+        "releaseTitle": "Sleepygirls",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/e4/39/8ce439aa-050b-74c8-3e7c-6135c4bc8d1e/mzaf_3541340756087534840.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sleepygirl-2/885822336?i=885822388&uo=4",
+        "evidenceLabel": "Sleepygirls",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "885822336",
+        "appleArtistId": "257076297",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sleepygirl-3/885822336",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yagya"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:26.201Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/e4/39/8ce439aa-050b-74c8-3e7c-6135c4bc8d1e/mzaf_3541340756087534840.plus.aac.p.m4a",
+          "sha256": "fcd74a1eed78729a7bdca5f2081aad4de34b4bdd43e60a007d089ee67610b8ee",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1781f616b709b9d1c8cb932926e8a8b82f4c5c51ede6b3bcea66678a01a9ad9e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1596433983311107,
+          "checkedAt": "2026-12-18T03:20:26.201Z",
+          "recordingId": "apple_music:885822389",
+          "artist": "Yagya",
+          "song": "Sleepygirl 3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/e4/39/8ce439aa-050b-74c8-3e7c-6135c4bc8d1e/mzaf_3541340756087534840.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40131773930ace47435f9da792541c509a4fafa1d36eef10669fa244d64c4e5c"
+        },
+        "metadataSha256": "de75f792403402be5f00c935d885b5aea7462ec4dba1cee9f7a23740ba4eda20",
+        "anchorRecordingId": "apple_music:885822388",
+        "anchorArtistName": "Yagya",
+        "anchorTrackName": "Sleepygirl 2"
       }
     }
   ],

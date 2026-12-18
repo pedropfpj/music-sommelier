@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_techno",
-  "checkedAt": "2026-12-10T19:54:06.994Z",
+  "checkedAt": "2026-12-18T03:21:51.862Z",
   "records": [
     {
       "row": {
@@ -1047,6 +1047,374 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_techno",
+        "artist": "Anetha",
+        "song": "Last Evening",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/12/cd/0312cdaf-5234-7147-d945-75e0357ff82b/mzaf_18072818004652938890.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/a9/5d/18a95d0b-2709-bd73-51a5-a186fd3bdb34/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-01",
+        "duration_sec": "443.077",
+        "artist_genre": "hard techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/black-widow/1084459152?i=1084459158&uo=4",
+        "source_url": "https://music.apple.com/gb/album/last-evening/1084459152?i=1084459160&uo=4",
+        "recording_id": "apple_music:1084459160",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_techno",
+        "artist": "Anetha",
+        "song": "Last Evening",
+        "recordingUrl": "https://music.apple.com/gb/album/last-evening/1084459152?i=1084459160&uo=4",
+        "recordingId": "apple_music:1084459160",
+        "provider": "apple_music",
+        "appleTrackId": "1084459160",
+        "releaseTitle": "Ophiuchus - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/12/cd/0312cdaf-5234-7147-d945-75e0357ff82b/mzaf_18072818004652938890.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/black-widow/1084459152?i=1084459158&uo=4",
+        "evidenceLabel": "Ophiuchus - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1084459152",
+        "appleArtistId": "1084459155",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/last-evening/1084459152",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anetha"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:47.959Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/12/cd/0312cdaf-5234-7147-d945-75e0357ff82b/mzaf_18072818004652938890.plus.aac.p.m4a",
+          "sha256": "06d102d9871da3c5346f4ea7a5020f7deb4794e10178dc8abfa25f48ca5cdd25",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21fa7c7e93e4430409bdf913d81beff301eaa283c0371cf7ce7528a2cb5dab03",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1633954246589977,
+          "checkedAt": "2026-12-18T03:21:47.959Z",
+          "recordingId": "apple_music:1084459160",
+          "artist": "Anetha",
+          "song": "Last Evening",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/12/cd/0312cdaf-5234-7147-d945-75e0357ff82b/mzaf_18072818004652938890.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bb0a5d23c355b457cc308b6c5b923d07d4ec8849a8d0822ca1b4fcf7e831039"
+        },
+        "metadataSha256": "b5ae3915042ee6e6c68f568742c75e4a4ce075da391770c2e75d39c9b820e786",
+        "anchorRecordingId": "apple_music:1084459158",
+        "anchorArtistName": "Anetha",
+        "anchorTrackName": "Black Widow"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_techno",
+        "artist": "Alignment",
+        "song": "Dance for Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1b/a2/291ba233-a21f-75cf-41fb-e638f9c89269/mzaf_16046625875094676039.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e8/c6/f4/e8c6f47d-4ecd-9908-e47a-073be52fc120/5061002834807.jpg/600x600bb.jpg",
+        "release_date": "2023-03-31",
+        "duration_sec": "328.88",
+        "artist_genre": "hard techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/close-your-eyes/1681359196?i=1681359203&uo=4",
+        "source_url": "https://music.apple.com/us/album/dance-for-me/1681359196?i=1681359290&uo=4",
+        "recording_id": "apple_music:1681359290",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_techno",
+        "artist": "Alignment",
+        "song": "Dance for Me",
+        "recordingUrl": "https://music.apple.com/us/album/dance-for-me/1681359196?i=1681359290&uo=4",
+        "recordingId": "apple_music:1681359290",
+        "provider": "apple_music",
+        "appleTrackId": "1681359290",
+        "releaseTitle": "Close Your Eyes - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1b/a2/291ba233-a21f-75cf-41fb-e638f9c89269/mzaf_16046625875094676039.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/close-your-eyes/1681359196?i=1681359203&uo=4",
+        "evidenceLabel": "Close Your Eyes - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1681359196",
+        "appleArtistId": "508785908",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/dance-for-me/1681359196",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alignment"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:50.897Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1b/a2/291ba233-a21f-75cf-41fb-e638f9c89269/mzaf_16046625875094676039.plus.aac.p.m4a",
+          "sha256": "16411c09ae478df54a389748381e3b0c989b0012be43887403f190b3c4901768",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c5d638dd1b0e1ee89c74607c30f1e5c93ae0bd7816bb6028774740babcdcfe43",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200325366335298,
+          "checkedAt": "2026-12-18T03:21:50.897Z",
+          "recordingId": "apple_music:1681359290",
+          "artist": "Alignment",
+          "song": "Dance for Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/29/1b/a2/291ba233-a21f-75cf-41fb-e638f9c89269/mzaf_16046625875094676039.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e32d802cdffc7e59d3b48dde6fa3f12940079e51624e1333aaa448b6cced37a2"
+        },
+        "metadataSha256": "50276684a96015e3836a2323b2ec7e55609581e4ad9e6b72d77bbc06c7a319e5",
+        "anchorRecordingId": "apple_music:1681359203",
+        "anchorArtistName": "Alignment",
+        "anchorTrackName": "Close Your Eyes"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_techno",
+        "artist": "Alignment",
+        "song": "Ever Seen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/3a/49/3c3a49d1-b27a-0350-37e7-e2d5876beaba/mzaf_10553076925713207842.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/bb/6e/2bbb6e1c-4d9a-6af1-8ea6-cc1e7bdfbda6/3667007057603_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-18",
+        "duration_sec": "312.285",
+        "artist_genre": "hard techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when-the-bass-is-too-loud/1747688419?i=1747688433&uo=4",
+        "source_url": "https://music.apple.com/us/album/ever-seen/1747688419?i=1747688448&uo=4",
+        "recording_id": "apple_music:1747688448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_techno",
+        "artist": "Alignment",
+        "song": "Ever Seen",
+        "recordingUrl": "https://music.apple.com/us/album/ever-seen/1747688419?i=1747688448&uo=4",
+        "recordingId": "apple_music:1747688448",
+        "provider": "apple_music",
+        "appleTrackId": "1747688448",
+        "releaseTitle": "When the Bass Is Too Loud - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/3a/49/3c3a49d1-b27a-0350-37e7-e2d5876beaba/mzaf_10553076925713207842.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when-the-bass-is-too-loud/1747688419?i=1747688433&uo=4",
+        "evidenceLabel": "When the Bass Is Too Loud - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1747688419",
+        "appleArtistId": "508785908",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ever-seen/1747688419",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alignment"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:50.313Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/3a/49/3c3a49d1-b27a-0350-37e7-e2d5876beaba/mzaf_10553076925713207842.plus.aac.p.m4a",
+          "sha256": "c6571dd7966f8cf451f92ab9d1aee743af309eee5f634b2eeed5e08704673256",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003719,
+            "pcmBytes": 5296752
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f9afcee22323fbfc45df2dce200d2c4fb50b2bfae0909acefa67e161475ad42",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.125072231663652,
+          "checkedAt": "2026-12-18T03:21:50.313Z",
+          "recordingId": "apple_music:1747688448",
+          "artist": "Alignment",
+          "song": "Ever Seen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/3a/49/3c3a49d1-b27a-0350-37e7-e2d5876beaba/mzaf_10553076925713207842.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6018fe74cda95a856912fe7f153b7609b3a7ccb620aad1f9e5d729808d011fa0"
+        },
+        "metadataSha256": "50276684a96015e3836a2323b2ec7e55609581e4ad9e6b72d77bbc06c7a319e5",
+        "anchorRecordingId": "apple_music:1747688433",
+        "anchorArtistName": "Alignment",
+        "anchorTrackName": "When The Bass Is Too Loud"
+      }
+    },
+    {
+      "row": {
+        "style": "hard_techno",
+        "artist": "I Hate Models",
+        "song": "Twin Souls",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/48/3b/fb483b66-7924-b8bb-0178-c5c02f7ae44d/mzaf_3500001479452527509.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/e3/57/2ae3579b-c19e-494b-3159-d6f424b5fffa/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-06",
+        "duration_sec": "449.901",
+        "artist_genre": "hard techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/forever-melancholia/1781893771?i=1781894064&uo=4",
+        "source_url": "https://music.apple.com/gb/album/twin-souls/1781893771?i=1781894066&uo=4",
+        "recording_id": "apple_music:1781894066",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_techno",
+        "artist": "I Hate Models",
+        "song": "Twin Souls",
+        "recordingUrl": "https://music.apple.com/gb/album/twin-souls/1781893771?i=1781894066&uo=4",
+        "recordingId": "apple_music:1781894066",
+        "provider": "apple_music",
+        "appleTrackId": "1781894066",
+        "releaseTitle": "Forever Melancholia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/48/3b/fb483b66-7924-b8bb-0178-c5c02f7ae44d/mzaf_3500001479452527509.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/forever-melancholia/1781893771?i=1781894064&uo=4",
+        "evidenceLabel": "Forever Melancholia",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1781893771",
+        "appleArtistId": "1163791501",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/twin-souls/1781893771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "I Hate Models"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:51.862Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/48/3b/fb483b66-7924-b8bb-0178-c5c02f7ae44d/mzaf_3500001479452527509.plus.aac.p.m4a",
+          "sha256": "a42039e65ffbc9e5c0899e21cbedf3ee4754dabb09e44b4ea98047122defd193",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac1bb34d2540e4f6a9c82f384c029c63c21f1e4a8b057d87388861c2d4894e3f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.135955902661862,
+          "checkedAt": "2026-12-18T03:21:51.862Z",
+          "recordingId": "apple_music:1781894066",
+          "artist": "I Hate Models",
+          "song": "Twin Souls",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/48/3b/fb483b66-7924-b8bb-0178-c5c02f7ae44d/mzaf_3500001479452527509.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1a40334b536b5b3636922ff5cf85ebb1cd3f4738fe2390b44932cfb8a62dade"
+        },
+        "metadataSha256": "5210ac483b5adba1c299ae067d7431f6dd8661bab545db73bb41486381b01b27",
+        "anchorRecordingId": "apple_music:1781894064",
+        "anchorArtistName": "I Hate Models",
+        "anchorTrackName": "Forever Melancholia"
       }
     }
   ],

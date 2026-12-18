@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "industrial_techno",
-  "checkedAt": "2026-12-18T01:14:11.981Z",
+  "checkedAt": "2026-12-18T03:29:29.440Z",
   "records": [
     {
       "row": {
@@ -4824,6 +4824,2122 @@
         "metadataSha256": "1f0a94d5849e7621920240fddfba3fea64db306e474a7c743e28796f17ad1e99",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "UVB",
+        "song": "Rules",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/14/f3/1514f39f-3a96-5bdf-f3f0-036619b17ff7/mzaf_17764745930674536418.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/cf/a9/14/cfa9143f-13c6-996f-ae9f-15b10ad24261/8790001178755.png/600x600bb.jpg",
+        "release_date": "2015-11-23",
+        "duration_sec": "288.51",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/introspection/1061485485?i=1061485488&uo=4",
+        "source_url": "https://music.apple.com/us/album/rules/1061485485?i=1061485492&uo=4",
+        "recording_id": "apple_music:1061485492",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "UVB",
+        "song": "Rules",
+        "recordingUrl": "https://music.apple.com/us/album/rules/1061485485?i=1061485492&uo=4",
+        "recordingId": "apple_music:1061485492",
+        "provider": "apple_music",
+        "appleTrackId": "1061485492",
+        "releaseTitle": "Life",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/14/f3/1514f39f-3a96-5bdf-f3f0-036619b17ff7/mzaf_17764745930674536418.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/introspection/1061485485?i=1061485488&uo=4",
+        "evidenceLabel": "Life",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1061485485",
+        "appleArtistId": "279601781",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/rules/1061485485",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "UVB"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:38.045Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/14/f3/1514f39f-3a96-5bdf-f3f0-036619b17ff7/mzaf_17764745930674536418.plus.aac.p.m4a",
+          "sha256": "293b27bace8b3f59dc63127e418984bb5cf112d6a697b4b7231f75f50d8cd4d3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46781cef284aea0e65cf7e8840ce0e0de2e38ae5051624a014b7979c4dbc44b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1526977703254633,
+          "checkedAt": "2026-12-18T03:19:38.045Z",
+          "recordingId": "apple_music:1061485492",
+          "artist": "UVB",
+          "song": "Rules",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/14/f3/1514f39f-3a96-5bdf-f3f0-036619b17ff7/mzaf_17764745930674536418.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "782c59ff471159c95769110baccd943435e041c2828a3915685f4e4a245369da"
+        },
+        "metadataSha256": "1a3a1a295cfa0729a986a5b2b205004a652db59056b37995b17e5364a6c63d7a",
+        "anchorRecordingId": "apple_music:1061485488",
+        "anchorArtistName": "UVB",
+        "anchorTrackName": "Introspection"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "UVB",
+        "song": "Focus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/40/d0/d240d069-92ee-a92d-9fe3-b87c6564be39/mzaf_12789939820922037153.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/cf/a9/14/cfa9143f-13c6-996f-ae9f-15b10ad24261/8790001178755.png/600x600bb.jpg",
+        "release_date": "2015-11-23",
+        "duration_sec": "400.455",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/introspection/1061485485?i=1061485488&uo=4",
+        "source_url": "https://music.apple.com/us/album/focus/1061485485?i=1061485493&uo=4",
+        "recording_id": "apple_music:1061485493",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "UVB",
+        "song": "Focus",
+        "recordingUrl": "https://music.apple.com/us/album/focus/1061485485?i=1061485493&uo=4",
+        "recordingId": "apple_music:1061485493",
+        "provider": "apple_music",
+        "appleTrackId": "1061485493",
+        "releaseTitle": "Life",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/40/d0/d240d069-92ee-a92d-9fe3-b87c6564be39/mzaf_12789939820922037153.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/introspection/1061485485?i=1061485488&uo=4",
+        "evidenceLabel": "Life",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1061485485",
+        "appleArtistId": "279601781",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/focus/1061485485",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "UVB"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:42.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/40/d0/d240d069-92ee-a92d-9fe3-b87c6564be39/mzaf_12789939820922037153.plus.aac.p.m4a",
+          "sha256": "116f17580e4a8891ead2b7f334a5bbecafe858f267292611ba94349198a0fbb1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46781cef284aea0e65cf7e8840ce0e0de2e38ae5051624a014b7979c4dbc44b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1376300936691908,
+          "checkedAt": "2026-12-18T03:19:42.552Z",
+          "recordingId": "apple_music:1061485493",
+          "artist": "UVB",
+          "song": "Focus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/40/d0/d240d069-92ee-a92d-9fe3-b87c6564be39/mzaf_12789939820922037153.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bdbc612bb2d3ba4c3d5d1205f2eedee781296517a53e3068716262596dbb9a57"
+        },
+        "metadataSha256": "1a3a1a295cfa0729a986a5b2b205004a652db59056b37995b17e5364a6c63d7a",
+        "anchorRecordingId": "apple_music:1061485488",
+        "anchorArtistName": "UVB",
+        "anchorTrackName": "Introspection"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Vatican Shadow",
+        "song": "Luxor Necropolitics",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/a5/c9/1ea5c98b-0581-8d16-3b22-d81aaad93dac/mzaf_10860040989857480833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0b/39/82/0b3982ef-2ad7-3b61-c786-26c59d223c6d/5060165483105.jpg/600x600bb.jpg",
+        "release_date": "2017-08-25",
+        "duration_sec": "309.921",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/egyptian-journalists-syndicate/1274233094?i=1274233102&uo=4",
+        "source_url": "https://music.apple.com/us/album/luxor-necropolitics/1274233094?i=1274233100&uo=4",
+        "recording_id": "apple_music:1274233100",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Vatican Shadow",
+        "song": "Luxor Necropolitics",
+        "recordingUrl": "https://music.apple.com/us/album/luxor-necropolitics/1274233094?i=1274233100&uo=4",
+        "recordingId": "apple_music:1274233100",
+        "provider": "apple_music",
+        "appleTrackId": "1274233100",
+        "releaseTitle": "Luxor Necropolitics - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/a5/c9/1ea5c98b-0581-8d16-3b22-d81aaad93dac/mzaf_10860040989857480833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/egyptian-journalists-syndicate/1274233094?i=1274233102&uo=4",
+        "evidenceLabel": "Luxor Necropolitics - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1274233094",
+        "appleArtistId": "453148798",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/luxor-necropolitics/1274233094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vatican Shadow"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:29.097Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/a5/c9/1ea5c98b-0581-8d16-3b22-d81aaad93dac/mzaf_10860040989857480833.plus.aac.p.m4a",
+          "sha256": "bc23d49cc6b077205d62e62a11bb2846b88e8fd058d2568a215d076ca549af85",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f006bcb67445a21fe2e6725a461067357ee4a7250e3294d81b38d15e8c7d4beb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137071994331896,
+          "checkedAt": "2026-12-18T03:29:29.097Z",
+          "recordingId": "apple_music:1274233100",
+          "artist": "Vatican Shadow",
+          "song": "Luxor Necropolitics",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/a5/c9/1ea5c98b-0581-8d16-3b22-d81aaad93dac/mzaf_10860040989857480833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "574111214d49c33288f7c6bd1aae5e25afba9d96061e197c6a795aca15ffba33"
+        },
+        "metadataSha256": "78b5885051748b8c83f25271278f9142161048dfd127af9afcc692fa35ad7548",
+        "anchorRecordingId": "apple_music:1274233102",
+        "anchorArtistName": "Vatican Shadow",
+        "anchorTrackName": "Egyptian Journalists Syndicate"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Max Durante",
+        "song": "Machine Gun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/05/66/26/05662661-07db-96f9-04fd-4e2537944eae/mzaf_5502707492055200653.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/32/2b/3e/322b3e81-664c-7cb3-998a-2c45791fb11e/8718723108270.jpg/600x600bb.jpg",
+        "release_date": "2018-09-13",
+        "duration_sec": "302.773",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/new-belgian-resistance/1434077836?i=1434077842&uo=4",
+        "source_url": "https://music.apple.com/us/album/machine-gun/1434077836?i=1434077844&uo=4",
+        "recording_id": "apple_music:1434077844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Max Durante",
+        "song": "Machine Gun",
+        "recordingUrl": "https://music.apple.com/us/album/machine-gun/1434077836?i=1434077844&uo=4",
+        "recordingId": "apple_music:1434077844",
+        "provider": "apple_music",
+        "appleTrackId": "1434077844",
+        "releaseTitle": "The Art of Rage - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/05/66/26/05662661-07db-96f9-04fd-4e2537944eae/mzaf_5502707492055200653.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/new-belgian-resistance/1434077836?i=1434077842&uo=4",
+        "evidenceLabel": "The Art of Rage - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434077836",
+        "appleArtistId": "216832392",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/machine-gun/1434077836",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Max Durante"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:53.263Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/05/66/26/05662661-07db-96f9-04fd-4e2537944eae/mzaf_5502707492055200653.plus.aac.p.m4a",
+          "sha256": "54a66915bcce1eb1d9914d5b8fb6b3a2167804c04694f52328ac4527b294cc0d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "938414a2409933e8727786fbb23151d5ef66087c3d01653f77eecfd95895ec56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168914910666002,
+          "checkedAt": "2026-12-18T03:20:53.263Z",
+          "recordingId": "apple_music:1434077844",
+          "artist": "Max Durante",
+          "song": "Machine Gun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/05/66/26/05662661-07db-96f9-04fd-4e2537944eae/mzaf_5502707492055200653.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f1ba0bc6b000aa2b0138d5631c73078c75cad6a04cc121e4943ef80e6cebd80c"
+        },
+        "metadataSha256": "b5f394f2de73069ae4ae09a8dd3d102c547e8b604412bbd55b899197a5276b44",
+        "anchorRecordingId": "apple_music:1434077842",
+        "anchorArtistName": "Max Durante",
+        "anchorTrackName": "New Belgian Resistance"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Max Durante",
+        "song": "Born From Pain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4c/63/c9/4c63c91c-52e2-f2e0-cb55-bc1f03034298/mzaf_7314438908476256942.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/32/2b/3e/322b3e81-664c-7cb3-998a-2c45791fb11e/8718723108270.jpg/600x600bb.jpg",
+        "release_date": "2018-09-13",
+        "duration_sec": "332.32",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/new-belgian-resistance/1434077836?i=1434077842&uo=4",
+        "source_url": "https://music.apple.com/us/album/born-from-pain/1434077836?i=1434077845&uo=4",
+        "recording_id": "apple_music:1434077845",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Max Durante",
+        "song": "Born From Pain",
+        "recordingUrl": "https://music.apple.com/us/album/born-from-pain/1434077836?i=1434077845&uo=4",
+        "recordingId": "apple_music:1434077845",
+        "provider": "apple_music",
+        "appleTrackId": "1434077845",
+        "releaseTitle": "The Art of Rage - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4c/63/c9/4c63c91c-52e2-f2e0-cb55-bc1f03034298/mzaf_7314438908476256942.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/new-belgian-resistance/1434077836?i=1434077842&uo=4",
+        "evidenceLabel": "The Art of Rage - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434077836",
+        "appleArtistId": "216832392",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/born-from-pain/1434077836",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Max Durante"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:51.774Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4c/63/c9/4c63c91c-52e2-f2e0-cb55-bc1f03034298/mzaf_7314438908476256942.plus.aac.p.m4a",
+          "sha256": "1eee09355e8935f04e593612ba24341fd957df800a69832ee4b9123b7bd6500f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "938414a2409933e8727786fbb23151d5ef66087c3d01653f77eecfd95895ec56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128177591998699,
+          "checkedAt": "2026-12-18T03:20:51.774Z",
+          "recordingId": "apple_music:1434077845",
+          "artist": "Max Durante",
+          "song": "Born From Pain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4c/63/c9/4c63c91c-52e2-f2e0-cb55-bc1f03034298/mzaf_7314438908476256942.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5dd85b53ad8675ef55687635b51c3ad60e91f54ca067b5918c631235af8d43b1"
+        },
+        "metadataSha256": "b5f394f2de73069ae4ae09a8dd3d102c547e8b604412bbd55b899197a5276b44",
+        "anchorRecordingId": "apple_music:1434077842",
+        "anchorArtistName": "Max Durante",
+        "anchorTrackName": "New Belgian Resistance"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Tommy Four Seven",
+        "song": "Dead Ocean",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/3e/18/623e18ed-a931-5d8d-c708-dbec1b92f7e5/mzaf_4671238005562420776.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6d/fc/bf/6dfcbf6b-76c1-b8e6-961c-f84bd7ec9d09/4251648403333_3000.jpg/600x600bb.jpg",
+        "release_date": "2019-04-05",
+        "duration_sec": "264.324",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/2084/1456162277?i=1456162530&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dead-ocean/1456162277?i=1456162279&uo=4",
+        "recording_id": "apple_music:1456162279",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Tommy Four Seven",
+        "song": "Dead Ocean",
+        "recordingUrl": "https://music.apple.com/gb/album/dead-ocean/1456162277?i=1456162279&uo=4",
+        "recordingId": "apple_music:1456162279",
+        "provider": "apple_music",
+        "appleTrackId": "1456162279",
+        "releaseTitle": "Veer",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/3e/18/623e18ed-a931-5d8d-c708-dbec1b92f7e5/mzaf_4671238005562420776.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/2084/1456162277?i=1456162530&uo=4",
+        "evidenceLabel": "Veer",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1456162277",
+        "appleArtistId": "140463261",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/gb/album/dead-ocean/1456162277",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tommy Four Seven"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:27.829Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/3e/18/623e18ed-a931-5d8d-c708-dbec1b92f7e5/mzaf_4671238005562420776.plus.aac.p.m4a",
+          "sha256": "8b32f8b5eed8920c4cf1aa786c0577d3564a9000bc4dc16976615725456e88b2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "709d303b03978776beb2382cdae91ebf687fb2abb9a79391f2e6dd07d80c1ec4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1520533013252146,
+          "checkedAt": "2026-12-18T03:29:27.829Z",
+          "recordingId": "apple_music:1456162279",
+          "artist": "Tommy Four Seven",
+          "song": "Dead Ocean",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/3e/18/623e18ed-a931-5d8d-c708-dbec1b92f7e5/mzaf_4671238005562420776.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ca24cb4d835ce2f19ddef0944b5015801ef264b65bd14c38a9a3d2ea455f601"
+        },
+        "metadataSha256": "4ffe75ad6dceeef41c29e13e9e22eef0fdd9229360ff227b1b003de86502735e",
+        "anchorRecordingId": "apple_music:1456162530",
+        "anchorArtistName": "Tommy Four Seven",
+        "anchorTrackName": "2084"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Crystal Geometry",
+        "song": "Krieg : Waging a War Against the State",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/eb/f4/65ebf4c1-0ff4-1bca-257f-b15752922921/mzaf_12358308920274474612.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/5d/73/7b5d7386-b1ae-1371-3185-0e265a2c0552/8718723173513.jpg/600x600bb.jpg",
+        "release_date": "2021-09-13",
+        "duration_sec": "305.055",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-seer/1581487320?i=1581487321&uo=4",
+        "source_url": "https://music.apple.com/us/album/krieg-waging-a-war-against-the-state/1581487320?i=1581487322&uo=4",
+        "recording_id": "apple_music:1581487322",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Crystal Geometry",
+        "song": "Krieg : Waging a War Against the State",
+        "recordingUrl": "https://music.apple.com/us/album/krieg-waging-a-war-against-the-state/1581487320?i=1581487322&uo=4",
+        "recordingId": "apple_music:1581487322",
+        "provider": "apple_music",
+        "appleTrackId": "1581487322",
+        "releaseTitle": "Distressing Visions",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/eb/f4/65ebf4c1-0ff4-1bca-257f-b15752922921/mzaf_12358308920274474612.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-seer/1581487320?i=1581487321&uo=4",
+        "evidenceLabel": "Distressing Visions",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581487320",
+        "appleArtistId": "1217897942",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/krieg-waging-a-war-against-the-state/1581487320",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crystal Geometry"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:29.531Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/eb/f4/65ebf4c1-0ff4-1bca-257f-b15752922921/mzaf_12358308920274474612.plus.aac.p.m4a",
+          "sha256": "5ca480fcc957d16a0b211e03f3a6e3c90133ef2811b131ee0018f06116923ef1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "252c5a04bba8130fada233c22d56c56b01a49d122c4dde9fa66234d10e3ae5ae",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154483881007309,
+          "checkedAt": "2026-12-18T03:22:29.531Z",
+          "recordingId": "apple_music:1581487322",
+          "artist": "Crystal Geometry",
+          "song": "Krieg : Waging a War Against the State",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/eb/f4/65ebf4c1-0ff4-1bca-257f-b15752922921/mzaf_12358308920274474612.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1cf9acf5cb4069e7884c9a06a5b0505c428ed0cde38fce0749c674af29f621da"
+        },
+        "metadataSha256": "702a022fe321810c7c8bf193e0d1b37d5b96e2202e4116f66b3a698510605cc6",
+        "anchorRecordingId": "apple_music:1581487321",
+        "anchorArtistName": "Crystal Geometry",
+        "anchorTrackName": "The Seer"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Crystal Geometry",
+        "song": "The Threshold",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/4b/fa/e34bfa72-311f-c242-7fcb-241a84ea9a0b/mzaf_5408624594201540481.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/5d/73/7b5d7386-b1ae-1371-3185-0e265a2c0552/8718723173513.jpg/600x600bb.jpg",
+        "release_date": "2021-09-13",
+        "duration_sec": "269.361",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-seer/1581487320?i=1581487321&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-threshold/1581487320?i=1581487323&uo=4",
+        "recording_id": "apple_music:1581487323",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Crystal Geometry",
+        "song": "The Threshold",
+        "recordingUrl": "https://music.apple.com/us/album/the-threshold/1581487320?i=1581487323&uo=4",
+        "recordingId": "apple_music:1581487323",
+        "provider": "apple_music",
+        "appleTrackId": "1581487323",
+        "releaseTitle": "Distressing Visions",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/4b/fa/e34bfa72-311f-c242-7fcb-241a84ea9a0b/mzaf_5408624594201540481.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-seer/1581487320?i=1581487321&uo=4",
+        "evidenceLabel": "Distressing Visions",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581487320",
+        "appleArtistId": "1217897942",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-threshold/1581487320",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crystal Geometry"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:33.397Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/4b/fa/e34bfa72-311f-c242-7fcb-241a84ea9a0b/mzaf_5408624594201540481.plus.aac.p.m4a",
+          "sha256": "3080ea87819a04ace17e32f608fad5f8912221fd75f1cccd4dd197cd6f98268d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "252c5a04bba8130fada233c22d56c56b01a49d122c4dde9fa66234d10e3ae5ae",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1490082929963696,
+          "checkedAt": "2026-12-18T03:22:33.397Z",
+          "recordingId": "apple_music:1581487323",
+          "artist": "Crystal Geometry",
+          "song": "The Threshold",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/4b/fa/e34bfa72-311f-c242-7fcb-241a84ea9a0b/mzaf_5408624594201540481.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e5d6145c8bb79905f5d1cabb72e3e1fede4ca66f990d1bdbcddbb139e672d28a"
+        },
+        "metadataSha256": "702a022fe321810c7c8bf193e0d1b37d5b96e2202e4116f66b3a698510605cc6",
+        "anchorRecordingId": "apple_music:1581487321",
+        "anchorArtistName": "Crystal Geometry",
+        "anchorTrackName": "The Seer"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Maedon",
+        "song": "Rave Act Law (Never Forget)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b9/87/da/b987da81-fc2d-d7b2-d5a3-0fca2ba257f6/mzaf_60721265865415821.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/48/c5/f748c59e-1015-1d81-5116-ff1d5a755eff/8718723192521.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "342.301",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sick-society/1605376506?i=1605376507&uo=4",
+        "source_url": "https://music.apple.com/us/album/rave-act-law-never-forget/1605376506?i=1605376509&uo=4",
+        "recording_id": "apple_music:1605376509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Maedon",
+        "song": "Rave Act Law (Never Forget)",
+        "recordingUrl": "https://music.apple.com/us/album/rave-act-law-never-forget/1605376506?i=1605376509&uo=4",
+        "recordingId": "apple_music:1605376509",
+        "provider": "apple_music",
+        "appleTrackId": "1605376509",
+        "releaseTitle": "Now I Am Become Death",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b9/87/da/b987da81-fc2d-d7b2-d5a3-0fca2ba257f6/mzaf_60721265865415821.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sick-society/1605376506?i=1605376507&uo=4",
+        "evidenceLabel": "Now I Am Become Death",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1605376506",
+        "appleArtistId": "1480747020",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/rave-act-law-never-forget/1605376506",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maedon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:49.531Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b9/87/da/b987da81-fc2d-d7b2-d5a3-0fca2ba257f6/mzaf_60721265865415821.plus.aac.p.m4a",
+          "sha256": "a1917ecc59894770555974cc4cf43b8b9abc79a6589671ed51e67305e589166c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0d0062702a9cadd8f5a9100b0a11553a509c77f7879b53ad0f2c76fe94c52120",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1027900420028005,
+          "checkedAt": "2026-12-18T03:20:49.531Z",
+          "recordingId": "apple_music:1605376509",
+          "artist": "Maedon",
+          "song": "Rave Act Law (Never Forget)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b9/87/da/b987da81-fc2d-d7b2-d5a3-0fca2ba257f6/mzaf_60721265865415821.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08d81afbd0246dd29b0c0425f768547e1e929e73bcf3735c5b4d20fcf03e43d8"
+        },
+        "metadataSha256": "069744376ad6c7b418ae3bd2d29058ea14a1e7c6b8291a0671d29303422c5a5e",
+        "anchorRecordingId": "apple_music:1605376507",
+        "anchorArtistName": "Maedon",
+        "anchorTrackName": "Sick Society"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Maedon",
+        "song": "P.T.S.D.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/5d/54/9d5d549a-a0ce-634f-55cf-d93516679b46/mzaf_3528854304838297766.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/48/c5/f748c59e-1015-1d81-5116-ff1d5a755eff/8718723192521.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "352.7",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sick-society/1605376506?i=1605376507&uo=4",
+        "source_url": "https://music.apple.com/us/album/p-t-s-d/1605376506?i=1605376510&uo=4",
+        "recording_id": "apple_music:1605376510",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Maedon",
+        "song": "P.T.S.D.",
+        "recordingUrl": "https://music.apple.com/us/album/p-t-s-d/1605376506?i=1605376510&uo=4",
+        "recordingId": "apple_music:1605376510",
+        "provider": "apple_music",
+        "appleTrackId": "1605376510",
+        "releaseTitle": "Now I Am Become Death",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/5d/54/9d5d549a-a0ce-634f-55cf-d93516679b46/mzaf_3528854304838297766.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sick-society/1605376506?i=1605376507&uo=4",
+        "evidenceLabel": "Now I Am Become Death",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1605376506",
+        "appleArtistId": "1480747020",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/p-t-s-d/1605376506",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maedon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:54.181Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/5d/54/9d5d549a-a0ce-634f-55cf-d93516679b46/mzaf_3528854304838297766.plus.aac.p.m4a",
+          "sha256": "3d4f940f09256423c35c9beb431971a479e474773af1472b06db1c3bbe81d4b8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0d0062702a9cadd8f5a9100b0a11553a509c77f7879b53ad0f2c76fe94c52120",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143294730008744,
+          "checkedAt": "2026-12-18T03:20:54.181Z",
+          "recordingId": "apple_music:1605376510",
+          "artist": "Maedon",
+          "song": "P.T.S.D.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9d/5d/54/9d5d549a-a0ce-634f-55cf-d93516679b46/mzaf_3528854304838297766.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe9bad461d90d07ef63fe0894f6db65e1a5714436d6abd9da6ee3a9c209eda36"
+        },
+        "metadataSha256": "069744376ad6c7b418ae3bd2d29058ea14a1e7c6b8291a0671d29303422c5a5e",
+        "anchorRecordingId": "apple_music:1605376507",
+        "anchorArtistName": "Maedon",
+        "anchorTrackName": "Sick Society"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "JK Flesh",
+        "song": "Brain Wash",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/09/14/5a/09145aeb-2330-c3e9-4567-1a026d7ddd52/mzaf_15537435529452198639.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/2d/01/652d018c-232f-38c3-0901-534a45d8a747/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-02-12",
+        "duration_sec": "333.9",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/others-to-do-your-dirty-work/1609872080?i=1609872083&uo=4",
+        "source_url": "https://music.apple.com/us/album/brain-wash/1609872080?i=1609872081&uo=4",
+        "recording_id": "apple_music:1609872081",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "JK Flesh",
+        "song": "Brain Wash",
+        "recordingUrl": "https://music.apple.com/us/album/brain-wash/1609872080?i=1609872081&uo=4",
+        "recordingId": "apple_music:1609872081",
+        "provider": "apple_music",
+        "appleTrackId": "1609872081",
+        "releaseTitle": "New Religions Old Rules",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/09/14/5a/09145aeb-2330-c3e9-4567-1a026d7ddd52/mzaf_15537435529452198639.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/others-to-do-your-dirty-work/1609872080?i=1609872083&uo=4",
+        "evidenceLabel": "New Religions Old Rules",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1609872080",
+        "appleArtistId": "520883775",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/brain-wash/1609872080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JK Flesh"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:27.305Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/09/14/5a/09145aeb-2330-c3e9-4567-1a026d7ddd52/mzaf_15537435529452198639.plus.aac.p.m4a",
+          "sha256": "88ff0c06734437bc771a1585f863a29892c08017b9502f0ed4aab8e7cd067a99",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b747b5ea2851896f5cb4526926ffa034d1c15d421e1a1f5523d356dada45367",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1393634350001585,
+          "checkedAt": "2026-12-18T03:29:27.305Z",
+          "recordingId": "apple_music:1609872081",
+          "artist": "JK Flesh",
+          "song": "Brain Wash",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/09/14/5a/09145aeb-2330-c3e9-4567-1a026d7ddd52/mzaf_15537435529452198639.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "85b62b0dd9d6841dd15f5a1f1c6458d74b0721a5feead2a1491dced22346af03"
+        },
+        "metadataSha256": "60bbc03c007ba05511aa1f4f9ec001356b817ceea1c1b63a1cd4015d13edd40b",
+        "anchorRecordingId": "apple_music:1609872083",
+        "anchorArtistName": "JK Flesh",
+        "anchorTrackName": "OTHERS TO DO YOUR DIRTY WORK"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Axkan",
+        "song": "Death of a Physician",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/95/f9/ad/95f9ad97-4648-38b5-f8a3-9417be20a173/mzaf_15326033510801341778.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/12/4e/c9124ecc-575a-1369-8957-73e8817cda5b/8718723217972.jpg/600x600bb.jpg",
+        "release_date": "2023-02-27",
+        "duration_sec": "300.0",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hell/1673572925?i=1673572926&uo=4",
+        "source_url": "https://music.apple.com/us/album/death-of-a-physician/1673572925?i=1673572927&uo=4",
+        "recording_id": "apple_music:1673572927",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Axkan",
+        "song": "Death of a Physician",
+        "recordingUrl": "https://music.apple.com/us/album/death-of-a-physician/1673572925?i=1673572927&uo=4",
+        "recordingId": "apple_music:1673572927",
+        "provider": "apple_music",
+        "appleTrackId": "1673572927",
+        "releaseTitle": "Nightmares",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/95/f9/ad/95f9ad97-4648-38b5-f8a3-9417be20a173/mzaf_15326033510801341778.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hell/1673572925?i=1673572926&uo=4",
+        "evidenceLabel": "Nightmares",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1673572925",
+        "appleArtistId": "75879101",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/death-of-a-physician/1673572925",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Axkan"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:30.244Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/95/f9/ad/95f9ad97-4648-38b5-f8a3-9417be20a173/mzaf_15326033510801341778.plus.aac.p.m4a",
+          "sha256": "32ee54b847a4d055ceeb30885894390541c1adb2b94df437227be08f8e94afeb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3815323d935f2b0952463b047c290981aa9ed5b3968bddfa735102b62ea9b86d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1554366956580058,
+          "checkedAt": "2026-12-18T03:22:30.244Z",
+          "recordingId": "apple_music:1673572927",
+          "artist": "Axkan",
+          "song": "Death of a Physician",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/95/f9/ad/95f9ad97-4648-38b5-f8a3-9417be20a173/mzaf_15326033510801341778.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cebd2045346e54ceb267a54aff5e1f098c3595a32a8796b2b99dca7ea59de856"
+        },
+        "metadataSha256": "b9fcf687dbad9ee90a4cd566f5e67e91f8b9522f2d72461b35a94976114acaaa",
+        "anchorRecordingId": "apple_music:1673572926",
+        "anchorArtistName": "Axkan",
+        "anchorTrackName": "Hell"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Axkan",
+        "song": "Tribesmen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/fb/f2/71fbf26b-d281-499d-ede0-20b5153636ad/mzaf_15358672757206604785.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/12/4e/c9124ecc-575a-1369-8957-73e8817cda5b/8718723217972.jpg/600x600bb.jpg",
+        "release_date": "2023-02-27",
+        "duration_sec": "298.614",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hell/1673572925?i=1673572926&uo=4",
+        "source_url": "https://music.apple.com/us/album/tribesmen/1673572925?i=1673572928&uo=4",
+        "recording_id": "apple_music:1673572928",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Axkan",
+        "song": "Tribesmen",
+        "recordingUrl": "https://music.apple.com/us/album/tribesmen/1673572925?i=1673572928&uo=4",
+        "recordingId": "apple_music:1673572928",
+        "provider": "apple_music",
+        "appleTrackId": "1673572928",
+        "releaseTitle": "Nightmares",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/fb/f2/71fbf26b-d281-499d-ede0-20b5153636ad/mzaf_15358672757206604785.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hell/1673572925?i=1673572926&uo=4",
+        "evidenceLabel": "Nightmares",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1673572925",
+        "appleArtistId": "75879101",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tribesmen/1673572925",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Axkan"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:33.562Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/fb/f2/71fbf26b-d281-499d-ede0-20b5153636ad/mzaf_15358672757206604785.plus.aac.p.m4a",
+          "sha256": "f834176fa779cb8899ee4266a9165632078a62981a1d9967e28d92d548ec868f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3815323d935f2b0952463b047c290981aa9ed5b3968bddfa735102b62ea9b86d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151379453009285,
+          "checkedAt": "2026-12-18T03:22:33.562Z",
+          "recordingId": "apple_music:1673572928",
+          "artist": "Axkan",
+          "song": "Tribesmen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/fb/f2/71fbf26b-d281-499d-ede0-20b5153636ad/mzaf_15358672757206604785.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "189e55cb08b1f1b433f903a35af914645824aa6a8a4030528b338fef4dd9d280"
+        },
+        "metadataSha256": "b9fcf687dbad9ee90a4cd566f5e67e91f8b9522f2d72461b35a94976114acaaa",
+        "anchorRecordingId": "apple_music:1673572926",
+        "anchorArtistName": "Axkan",
+        "anchorTrackName": "Hell"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Orphx",
+        "song": "Gateway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/2d/34/9c2d3433-870b-dc03-c6ae-41a7b8310056/mzaf_3428239465943871779.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/f9/c0/47f9c08f-f5ab-0c9e-f0c4-b7ac0ba4e99b/8718723224796.jpg/600x600bb.jpg",
+        "release_date": "2023-04-14",
+        "duration_sec": "365.168",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-presence/1680585567?i=1680585569&uo=4",
+        "source_url": "https://music.apple.com/us/album/gateway/1680585567?i=1680585570&uo=4",
+        "recording_id": "apple_music:1680585570",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Orphx",
+        "song": "Gateway",
+        "recordingUrl": "https://music.apple.com/us/album/gateway/1680585567?i=1680585570&uo=4",
+        "recordingId": "apple_music:1680585570",
+        "provider": "apple_music",
+        "appleTrackId": "1680585570",
+        "releaseTitle": "The Way Through All Things - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/2d/34/9c2d3433-870b-dc03-c6ae-41a7b8310056/mzaf_3428239465943871779.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-presence/1680585567?i=1680585569&uo=4",
+        "evidenceLabel": "The Way Through All Things - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1680585567",
+        "appleArtistId": "159330136",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gateway/1680585567",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Orphx"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:47.548Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/2d/34/9c2d3433-870b-dc03-c6ae-41a7b8310056/mzaf_3428239465943871779.plus.aac.p.m4a",
+          "sha256": "614264f59a1a1de15c03bf95b17d4705f162777949352e6d1b68494dfddeef2f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "831e505f8fa461bc36e8d9a4fd9938cc74cd9f0766ad149d67339d3f44c18369",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172144842340299,
+          "checkedAt": "2026-12-18T03:20:47.548Z",
+          "recordingId": "apple_music:1680585570",
+          "artist": "Orphx",
+          "song": "Gateway",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/2d/34/9c2d3433-870b-dc03-c6ae-41a7b8310056/mzaf_3428239465943871779.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac833ef4fb73eeef346b071211bf451f2a365f35371a78cc6f1c91c2f0698cc0"
+        },
+        "metadataSha256": "1febc08502701b11a770d99c829b88459874e862c08a4f1cdb05ecd794007a8e",
+        "anchorRecordingId": "apple_music:1680585569",
+        "anchorArtistName": "Orphx",
+        "anchorTrackName": "In the Presence"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Orphx",
+        "song": "Sau Zuk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/54/b4/8d/54b48d80-7d86-04b6-98b6-dde8e856c047/mzaf_17497781601134630282.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/f9/c0/47f9c08f-f5ab-0c9e-f0c4-b7ac0ba4e99b/8718723224796.jpg/600x600bb.jpg",
+        "release_date": "2023-04-14",
+        "duration_sec": "394.487",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-presence/1680585567?i=1680585569&uo=4",
+        "source_url": "https://music.apple.com/us/album/sau-zuk/1680585567?i=1680585571&uo=4",
+        "recording_id": "apple_music:1680585571",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Orphx",
+        "song": "Sau Zuk",
+        "recordingUrl": "https://music.apple.com/us/album/sau-zuk/1680585567?i=1680585571&uo=4",
+        "recordingId": "apple_music:1680585571",
+        "provider": "apple_music",
+        "appleTrackId": "1680585571",
+        "releaseTitle": "The Way Through All Things - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/54/b4/8d/54b48d80-7d86-04b6-98b6-dde8e856c047/mzaf_17497781601134630282.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-presence/1680585567?i=1680585569&uo=4",
+        "evidenceLabel": "The Way Through All Things - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1680585567",
+        "appleArtistId": "159330136",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sau-zuk/1680585567",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Orphx"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:55.372Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/54/b4/8d/54b48d80-7d86-04b6-98b6-dde8e856c047/mzaf_17497781601134630282.plus.aac.p.m4a",
+          "sha256": "1f608b396dd9b6aa84ebed515255f086bd68f9f1ca7b9f3dac6ed0a8dd1b951f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "831e505f8fa461bc36e8d9a4fd9938cc74cd9f0766ad149d67339d3f44c18369",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1358346096752556,
+          "checkedAt": "2026-12-18T03:20:55.372Z",
+          "recordingId": "apple_music:1680585571",
+          "artist": "Orphx",
+          "song": "Sau Zuk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/54/b4/8d/54b48d80-7d86-04b6-98b6-dde8e856c047/mzaf_17497781601134630282.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7be4a54d45d459203f4a08fdaee5ba0e6424c9a7bb197f1faa8c06a7bc9562cf"
+        },
+        "metadataSha256": "1febc08502701b11a770d99c829b88459874e862c08a4f1cdb05ecd794007a8e",
+        "anchorRecordingId": "apple_music:1680585569",
+        "anchorArtistName": "Orphx",
+        "anchorTrackName": "In the Presence"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Statiqbloom",
+        "song": "Obsidian Obscura",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/70/a3/18/70a31815-353f-9008-5174-576168000818/mzaf_7902828733739755755.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/04/2d/2a042dc3-c959-82bb-6628-bc9b2e706ea0/8718723251013.jpg/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "278.265",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/face-annihilation/1735025517?i=1735025518&uo=4",
+        "source_url": "https://music.apple.com/us/album/obsidian-obscura/1735025517?i=1735025520&uo=4",
+        "recording_id": "apple_music:1735025520",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Statiqbloom",
+        "song": "Obsidian Obscura",
+        "recordingUrl": "https://music.apple.com/us/album/obsidian-obscura/1735025517?i=1735025520&uo=4",
+        "recordingId": "apple_music:1735025520",
+        "provider": "apple_music",
+        "appleTrackId": "1735025520",
+        "releaseTitle": "Kain",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/70/a3/18/70a31815-353f-9008-5174-576168000818/mzaf_7902828733739755755.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/face-annihilation/1735025517?i=1735025518&uo=4",
+        "evidenceLabel": "Kain",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1735025517",
+        "appleArtistId": "916712955",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/obsidian-obscura/1735025517",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Statiqbloom"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:35.467Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/70/a3/18/70a31815-353f-9008-5174-576168000818/mzaf_7902828733739755755.plus.aac.p.m4a",
+          "sha256": "f7611aaef5e5615b8fdada5b1f66628606b325e66f14e3196fcb9d3cfa31948a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006803,
+            "pcmBytes": 5297296
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8e8d906725cd2f2659aaa0d82aabb757124e2edbd61f2d4c9b66f4aaf5e67584",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1330147903435077,
+          "checkedAt": "2026-12-18T03:21:35.467Z",
+          "recordingId": "apple_music:1735025520",
+          "artist": "Statiqbloom",
+          "song": "Obsidian Obscura",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/70/a3/18/70a31815-353f-9008-5174-576168000818/mzaf_7902828733739755755.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0145e6407789cccd145781d560ef46e7e5a5af3ddc744932c2d14f3333084600"
+        },
+        "metadataSha256": "94072d74ad1398f70142e581a6d1ed444823bcb031c1f045caef9a6c9f7bc72e",
+        "anchorRecordingId": "apple_music:1735025518",
+        "anchorArtistName": "Statiqbloom",
+        "anchorTrackName": "Face Annihilation"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Statiqbloom",
+        "song": "Cessation of Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/db/a8/5c/dba85ceb-fea0-ca88-cc4a-692732a1396d/mzaf_228152045088308547.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/04/2d/2a042dc3-c959-82bb-6628-bc9b2e706ea0/8718723251013.jpg/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "301.36",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/face-annihilation/1735025517?i=1735025518&uo=4",
+        "source_url": "https://music.apple.com/us/album/cessation-of-light/1735025517?i=1735025521&uo=4",
+        "recording_id": "apple_music:1735025521",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Statiqbloom",
+        "song": "Cessation of Light",
+        "recordingUrl": "https://music.apple.com/us/album/cessation-of-light/1735025517?i=1735025521&uo=4",
+        "recordingId": "apple_music:1735025521",
+        "provider": "apple_music",
+        "appleTrackId": "1735025521",
+        "releaseTitle": "Kain",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/db/a8/5c/dba85ceb-fea0-ca88-cc4a-692732a1396d/mzaf_228152045088308547.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/face-annihilation/1735025517?i=1735025518&uo=4",
+        "evidenceLabel": "Kain",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1735025517",
+        "appleArtistId": "916712955",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/cessation-of-light/1735025517",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Statiqbloom"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:43.324Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/db/a8/5c/dba85ceb-fea0-ca88-cc4a-692732a1396d/mzaf_228152045088308547.plus.aac.p.m4a",
+          "sha256": "7874e6c59b8428f846ee155cbac292958fee377b29be03b801cb09051f90d053",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015986,
+            "pcmBytes": 5298916
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8e8d906725cd2f2659aaa0d82aabb757124e2edbd61f2d4c9b66f4aaf5e67584",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1396355549957047,
+          "checkedAt": "2026-12-18T03:21:43.324Z",
+          "recordingId": "apple_music:1735025521",
+          "artist": "Statiqbloom",
+          "song": "Cessation of Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/db/a8/5c/dba85ceb-fea0-ca88-cc4a-692732a1396d/mzaf_228152045088308547.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46b5cf35c7ab3f416f3049e559be921e3ce52ac8a47af658497369f80a074442"
+        },
+        "metadataSha256": "94072d74ad1398f70142e581a6d1ed444823bcb031c1f045caef9a6c9f7bc72e",
+        "anchorRecordingId": "apple_music:1735025518",
+        "anchorArtistName": "Statiqbloom",
+        "anchorTrackName": "Face Annihilation"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Boyd Schidt",
+        "song": "Throphical Shallows",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/8b/22/738b22ef-56cb-dd29-a28e-5d74064d2cf2/mzaf_9595007582684989101.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/df/a4/78dfa475-f92a-d893-ca47-9e9e4307ccd0/8718723256315.jpg/600x600bb.jpg",
+        "release_date": "2024-05-01",
+        "duration_sec": "423.676",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shifting-tectonic-frames/1743001196?i=1743001198&uo=4",
+        "source_url": "https://music.apple.com/us/album/throphical-shallows/1743001196?i=1743001201&uo=4",
+        "recording_id": "apple_music:1743001201",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Boyd Schidt",
+        "song": "Throphical Shallows",
+        "recordingUrl": "https://music.apple.com/us/album/throphical-shallows/1743001196?i=1743001201&uo=4",
+        "recordingId": "apple_music:1743001201",
+        "provider": "apple_music",
+        "appleTrackId": "1743001201",
+        "releaseTitle": "Caustic Sun - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/8b/22/738b22ef-56cb-dd29-a28e-5d74064d2cf2/mzaf_9595007582684989101.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shifting-tectonic-frames/1743001196?i=1743001198&uo=4",
+        "evidenceLabel": "Caustic Sun - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1743001196",
+        "appleArtistId": "409708979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/throphical-shallows/1743001196",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boyd Schidt"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:29.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/8b/22/738b22ef-56cb-dd29-a28e-5d74064d2cf2/mzaf_9595007582684989101.plus.aac.p.m4a",
+          "sha256": "e88a45926fa1d1ca111406080d0464283cfc09bd056f6146e69a6f7cbb5b3f73",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac2ad03117b87f2d5f2cfe64ebe11c41f9ea232f4bf35b4e61fb05efb5f2d8fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150956453008628,
+          "checkedAt": "2026-12-18T03:22:29.552Z",
+          "recordingId": "apple_music:1743001201",
+          "artist": "Boyd Schidt",
+          "song": "Throphical Shallows",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/8b/22/738b22ef-56cb-dd29-a28e-5d74064d2cf2/mzaf_9595007582684989101.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4570ef381b821a967a30154fa1b06f8270155f62a3defa7f98a9053b3bd8376"
+        },
+        "metadataSha256": "23dd1a231a797a928b14749c90da7db906ae31964633ada41eeb26a8a3f18789",
+        "anchorRecordingId": "apple_music:1743001198",
+        "anchorArtistName": "Boyd Schidt",
+        "anchorTrackName": "Shifting Tectonic Frames"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Boyd Schidt",
+        "song": "Caustic Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6b/61/6e6b615e-ad3c-b931-8981-86d66fa6257b/mzaf_15313225994673025863.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/df/a4/78dfa475-f92a-d893-ca47-9e9e4307ccd0/8718723256315.jpg/600x600bb.jpg",
+        "release_date": "2024-05-01",
+        "duration_sec": "343.474",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shifting-tectonic-frames/1743001196?i=1743001198&uo=4",
+        "source_url": "https://music.apple.com/us/album/caustic-sun/1743001196?i=1743001203&uo=4",
+        "recording_id": "apple_music:1743001203",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Boyd Schidt",
+        "song": "Caustic Sun",
+        "recordingUrl": "https://music.apple.com/us/album/caustic-sun/1743001196?i=1743001203&uo=4",
+        "recordingId": "apple_music:1743001203",
+        "provider": "apple_music",
+        "appleTrackId": "1743001203",
+        "releaseTitle": "Caustic Sun - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6b/61/6e6b615e-ad3c-b931-8981-86d66fa6257b/mzaf_15313225994673025863.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shifting-tectonic-frames/1743001196?i=1743001198&uo=4",
+        "evidenceLabel": "Caustic Sun - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1743001196",
+        "appleArtistId": "409708979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/caustic-sun/1743001196",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boyd Schidt"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:33.472Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6b/61/6e6b615e-ad3c-b931-8981-86d66fa6257b/mzaf_15313225994673025863.plus.aac.p.m4a",
+          "sha256": "a219450dd98fc35eb354df9dbe48edd7df4df23c5ed1d06aeb66fd59462d454a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017778,
+            "pcmBytes": 5299232
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac2ad03117b87f2d5f2cfe64ebe11c41f9ea232f4bf35b4e61fb05efb5f2d8fd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1455319929924435,
+          "checkedAt": "2026-12-18T03:22:33.472Z",
+          "recordingId": "apple_music:1743001203",
+          "artist": "Boyd Schidt",
+          "song": "Caustic Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6b/61/6e6b615e-ad3c-b931-8981-86d66fa6257b/mzaf_15313225994673025863.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4616bc24f4652793054914e9a0bc4b37113db51bedf7275390014dbebd0b97f3"
+        },
+        "metadataSha256": "23dd1a231a797a928b14749c90da7db906ae31964633ada41eeb26a8a3f18789",
+        "anchorRecordingId": "apple_music:1743001198",
+        "anchorArtistName": "Boyd Schidt",
+        "anchorTrackName": "Shifting Tectonic Frames"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Keepsakes",
+        "song": "Pray for Hype",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a5/c0/74a5c02e-253e-8fdb-b70d-49c7cb7f841f/mzaf_5503845705573699416.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/12/c1/fa12c130-4968-d9e3-d4bb-6748ceb5701f/TPTDIGI099.jpg/600x600bb.jpg",
+        "release_date": "2024-05-03",
+        "duration_sec": "356.312",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/industry-anthem/1835555203?i=1835555416&uo=4",
+        "source_url": "https://music.apple.com/us/album/pray-for-hype/1835555203?i=1835555417&uo=4",
+        "recording_id": "apple_music:1835555417",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Keepsakes",
+        "song": "Pray for Hype",
+        "recordingUrl": "https://music.apple.com/us/album/pray-for-hype/1835555203?i=1835555417&uo=4",
+        "recordingId": "apple_music:1835555417",
+        "provider": "apple_music",
+        "appleTrackId": "1835555417",
+        "releaseTitle": "Rant 4 Cash - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a5/c0/74a5c02e-253e-8fdb-b70d-49c7cb7f841f/mzaf_5503845705573699416.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/industry-anthem/1835555203?i=1835555416&uo=4",
+        "evidenceLabel": "Rant 4 Cash - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1835555203",
+        "appleArtistId": "425752690",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/pray-for-hype/1835555203",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keepsakes"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:50.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a5/c0/74a5c02e-253e-8fdb-b70d-49c7cb7f841f/mzaf_5503845705573699416.plus.aac.p.m4a",
+          "sha256": "703c9bedde012d1e3be5b7b1a1036fd64cb7577d1830f5654920577fe6045f58",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022766,
+            "pcmBytes": 5300112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6195dc0a22cdd5c3789dcbfd721c7f3bff9428250e017a2b46a13970490c0890",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1578893550014975,
+          "checkedAt": "2026-12-18T03:20:50.623Z",
+          "recordingId": "apple_music:1835555417",
+          "artist": "Keepsakes",
+          "song": "Pray for Hype",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a5/c0/74a5c02e-253e-8fdb-b70d-49c7cb7f841f/mzaf_5503845705573699416.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ccedef899babc78c70d4bf5adf11c70259736c63e77f9423c5005c9647cdb98"
+        },
+        "metadataSha256": "cf40dfbdbc7697194d170298c908eda07fa78563845a0755edd9e33cf369d77c",
+        "anchorRecordingId": "apple_music:1835555416",
+        "anchorArtistName": "Keepsakes",
+        "anchorTrackName": "Industry Anthem"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Ansome",
+        "song": "Chemical Kenny",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/63/57/fa635776-dd2d-1d89-ec22-0b949e55a8ad/mzaf_1078973361412030822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/78/09/6f780969-f7fd-0dc2-456a-d946c15a0ac5/TPTCD007.jpg/600x600bb.jpg",
+        "release_date": "2016-04-15",
+        "duration_sec": "250.984",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stowaway/1835556696?i=1835556700&uo=4",
+        "source_url": "https://music.apple.com/us/album/chemical-kenny/1835556696?i=1835556697&uo=4",
+        "recording_id": "apple_music:1835556697",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Ansome",
+        "song": "Chemical Kenny",
+        "recordingUrl": "https://music.apple.com/us/album/chemical-kenny/1835556696?i=1835556697&uo=4",
+        "recordingId": "apple_music:1835556697",
+        "provider": "apple_music",
+        "appleTrackId": "1835556697",
+        "releaseTitle": "Stowaway",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/63/57/fa635776-dd2d-1d89-ec22-0b949e55a8ad/mzaf_1078973361412030822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stowaway/1835556696?i=1835556700&uo=4",
+        "evidenceLabel": "Stowaway",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1835556696",
+        "appleArtistId": "796902141",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/chemical-kenny/1835556696",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ansome"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:35.167Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/63/57/fa635776-dd2d-1d89-ec22-0b949e55a8ad/mzaf_1078973361412030822.plus.aac.p.m4a",
+          "sha256": "5dfd8262b2e856746144dd87e2f82fd660726064a6e3b0d7baa399b0e3e5e857",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3aa79390386df983afa6950e2d666590aff1dc4d55b1e11e3f9c5833b64ae4cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1746119973346305,
+          "checkedAt": "2026-12-18T03:21:35.167Z",
+          "recordingId": "apple_music:1835556697",
+          "artist": "Ansome",
+          "song": "Chemical Kenny",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/63/57/fa635776-dd2d-1d89-ec22-0b949e55a8ad/mzaf_1078973361412030822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e2280b171bc9ab61c4b0bea0923f17b8f8508d432dc94318b1f1a56105e5ca57"
+        },
+        "metadataSha256": "50276684a96015e3836a2323b2ec7e55609581e4ad9e6b72d77bbc06c7a319e5",
+        "anchorRecordingId": "apple_music:1835556700",
+        "anchorArtistName": "Ansome",
+        "anchorTrackName": "Stowaway"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Ansome",
+        "song": "Blackwater",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/d1/0f/64d10fe1-1df6-b63a-9e74-edd2443b2636/mzaf_10288909335459458694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/78/09/6f780969-f7fd-0dc2-456a-d946c15a0ac5/TPTCD007.jpg/600x600bb.jpg",
+        "release_date": "2016-04-15",
+        "duration_sec": "295.715",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stowaway/1835556696?i=1835556700&uo=4",
+        "source_url": "https://music.apple.com/us/album/blackwater/1835556696?i=1835556698&uo=4",
+        "recording_id": "apple_music:1835556698",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Ansome",
+        "song": "Blackwater",
+        "recordingUrl": "https://music.apple.com/us/album/blackwater/1835556696?i=1835556698&uo=4",
+        "recordingId": "apple_music:1835556698",
+        "provider": "apple_music",
+        "appleTrackId": "1835556698",
+        "releaseTitle": "Stowaway",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/d1/0f/64d10fe1-1df6-b63a-9e74-edd2443b2636/mzaf_10288909335459458694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stowaway/1835556696?i=1835556700&uo=4",
+        "evidenceLabel": "Stowaway",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1835556696",
+        "appleArtistId": "796902141",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/blackwater/1835556696",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ansome"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:38.207Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/d1/0f/64d10fe1-1df6-b63a-9e74-edd2443b2636/mzaf_10288909335459458694.plus.aac.p.m4a",
+          "sha256": "8311ecad6bff56ab10deaf5be73d2268fde8a85814d677f0b030a69f22999206",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008798,
+            "pcmBytes": 5297648
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3aa79390386df983afa6950e2d666590aff1dc4d55b1e11e3f9c5833b64ae4cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1436759786652764,
+          "checkedAt": "2026-12-18T03:21:38.207Z",
+          "recordingId": "apple_music:1835556698",
+          "artist": "Ansome",
+          "song": "Blackwater",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/d1/0f/64d10fe1-1df6-b63a-9e74-edd2443b2636/mzaf_10288909335459458694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58afd1b15c671d0a40bbf82ae6372ca479f30ea66ee4988698670a4766cba157"
+        },
+        "metadataSha256": "50276684a96015e3836a2323b2ec7e55609581e4ad9e6b72d77bbc06c7a319e5",
+        "anchorRecordingId": "apple_music:1835556700",
+        "anchorArtistName": "Ansome",
+        "anchorTrackName": "Stowaway"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_techno",
+        "artist": "Vatican Shadow",
+        "song": "Whitewashed Compound Stealth Helicopter Crash",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/9a/cb/da9acb90-0374-fd49-623a-d04b0c87035c/mzaf_7087632961853682740.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a2/2f/b0/mzi.wnlprnxx.jpg/600x600bb.jpg",
+        "release_date": "2011-10-18",
+        "duration_sec": "582.273",
+        "artist_genre": "industrial techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/staccato-bursts-of-gunfire/470985566?i=470986190&uo=4",
+        "source_url": "https://music.apple.com/gb/album/whitewashed-compound-stealth-helicopter-crash/470985566?i=470986189&uo=4",
+        "recording_id": "apple_music:470986189",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_techno",
+        "artist": "Vatican Shadow",
+        "song": "Whitewashed Compound Stealth Helicopter Crash",
+        "recordingUrl": "https://music.apple.com/gb/album/whitewashed-compound-stealth-helicopter-crash/470985566?i=470986189&uo=4",
+        "recordingId": "apple_music:470986189",
+        "provider": "apple_music",
+        "appleTrackId": "470986189",
+        "releaseTitle": "Pakistan Military Academy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/9a/cb/da9acb90-0374-fd49-623a-d04b0c87035c/mzaf_7087632961853682740.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/staccato-bursts-of-gunfire/470985566?i=470986190&uo=4",
+        "evidenceLabel": "Pakistan Military Academy",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "470985566",
+        "appleArtistId": "453148798",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/whitewashed-compound-stealth-helicopter-crash/470985566",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vatican Shadow"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:29:29.440Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/9a/cb/da9acb90-0374-fd49-623a-d04b0c87035c/mzaf_7087632961853682740.plus.aac.p.m4a",
+          "sha256": "3b8c3f6446f738edadf0409406145c1858d3acadb4fbd66a9fa5d2960feedfe8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9ffcdba49f0dc53175fedcf0634bdef9a710fdb5f342cb6588caf306b54e2246",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142964243671033,
+          "checkedAt": "2026-12-18T03:29:29.440Z",
+          "recordingId": "apple_music:470986189",
+          "artist": "Vatican Shadow",
+          "song": "Whitewashed Compound Stealth Helicopter Crash",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/9a/cb/da9acb90-0374-fd49-623a-d04b0c87035c/mzaf_7087632961853682740.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12e15e11d84946c04fe03cdba29f5a5f4edf66bad3da70ef56cb70af102fc2ec"
+        },
+        "metadataSha256": "4ffe75ad6dceeef41c29e13e9e22eef0fdd9229360ff227b1b003de86502735e",
+        "anchorRecordingId": "apple_music:470986190",
+        "anchorArtistName": "Vatican Shadow",
+        "anchorTrackName": "Staccato Bursts Of Gunfire"
       }
     }
   ],

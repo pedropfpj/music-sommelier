@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "detroit_techno",
-  "checkedAt": "2026-12-10T19:26:49.848Z",
+  "checkedAt": "2026-12-18T03:31:24.536Z",
   "records": [
     {
       "row": {
@@ -1478,6 +1478,742 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Androgenous",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/3e/73/af3e7305-b6ec-aec8-11da-1def1a87ef91/mzaf_11684001085382346825.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "311.853",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/androgenous/1220308685?i=1220309100&uo=4",
+        "recording_id": "apple_music:1220309100",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Androgenous",
+        "recordingUrl": "https://music.apple.com/gb/album/androgenous/1220308685?i=1220309100&uo=4",
+        "recordingId": "apple_music:1220309100",
+        "provider": "apple_music",
+        "appleTrackId": "1220309100",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/3e/73/af3e7305-b6ec-aec8-11da-1def1a87ef91/mzaf_11684001085382346825.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/androgenous/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:22.906Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/3e/73/af3e7305-b6ec-aec8-11da-1def1a87ef91/mzaf_11684001085382346825.plus.aac.p.m4a",
+          "sha256": "f05a6417a0de194c485ee9c99006a658fbd8243c36ba4e32532ff336826e44ee",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138559196996337,
+          "checkedAt": "2026-12-18T03:31:22.906Z",
+          "recordingId": "apple_music:1220309100",
+          "artist": "Kenny Larkin",
+          "song": "Androgenous",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/3e/73/af3e7305-b6ec-aec8-11da-1def1a87ef91/mzaf_11684001085382346825.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a22a41054f0b97d04bfa885db5f3d8c6a821b7b065350e8c15fed8789355724"
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Glob",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/55/ac/a555acce-b7ad-2b8d-53a9-6ec68dde31a9/mzaf_4181620394367048158.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/2f/6b/1f/2f6b1faa-2373-8ed1-8d32-9a95c3fc6cd5/0754091530334_1448.jpg/600x600bb.jpg",
+        "release_date": "2008-08-26",
+        "duration_sec": "457.387",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "source_url": "https://music.apple.com/gb/album/glob/1220308685?i=1220309105&uo=4",
+        "recording_id": "apple_music:1220309105",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Kenny Larkin",
+        "song": "Glob",
+        "recordingUrl": "https://music.apple.com/gb/album/glob/1220308685?i=1220309105&uo=4",
+        "recordingId": "apple_music:1220309105",
+        "provider": "apple_music",
+        "appleTrackId": "1220309105",
+        "releaseTitle": "Keys, Strings, Tambourines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/55/ac/a555acce-b7ad-2b8d-53a9-6ec68dde31a9/mzaf_4181620394367048158.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cirque-de-soul/1220308685?i=1220309299&uo=4",
+        "evidenceLabel": "Keys, Strings, Tambourines",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220308685",
+        "appleArtistId": "42004411",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/glob/1220308685",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kenny Larkin"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:24.536Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/55/ac/a555acce-b7ad-2b8d-53a9-6ec68dde31a9/mzaf_4181620394367048158.plus.aac.p.m4a",
+          "sha256": "a1275e781d258fa4fc5ceb16c48dbf0251a9d0e9b0707ce5a6121b23a9fdc3fc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f027ecc077b00608a1899dc3fe285734e48c740cc473666f840e1286c6e97b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1462605276707256,
+          "checkedAt": "2026-12-18T03:31:24.536Z",
+          "recordingId": "apple_music:1220309105",
+          "artist": "Kenny Larkin",
+          "song": "Glob",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/55/ac/a555acce-b7ad-2b8d-53a9-6ec68dde31a9/mzaf_4181620394367048158.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e27608d440dc80e036ccc7b47c11073f085ee3d4085a09c8f7f41f7a030bb4c2"
+        },
+        "metadataSha256": "f114bed3abbd6c1c76705565650ea5b62ebccbb28a8bc4bcf92fac3d81382207",
+        "anchorRecordingId": "apple_music:1220309299",
+        "anchorArtistName": "Kenny Larkin",
+        "anchorTrackName": "Cirque de Soul"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Zero Is My Country",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/29/f4/ea/29f4eacf-b9cd-44fc-4e95-75fe7c18c121/mzaf_908461092459637745.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "290.093",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/zero-is-my-country/212911294?i=212911301&uo=4",
+        "recording_id": "apple_music:212911301",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Zero Is My Country",
+        "recordingUrl": "https://music.apple.com/us/album/zero-is-my-country/212911294?i=212911301&uo=4",
+        "recordingId": "apple_music:212911301",
+        "provider": "apple_music",
+        "appleTrackId": "212911301",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/29/f4/ea/29f4eacf-b9cd-44fc-4e95-75fe7c18c121/mzaf_908461092459637745.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/zero-is-my-country/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:08.218Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/29/f4/ea/29f4eacf-b9cd-44fc-4e95-75fe7c18c121/mzaf_908461092459637745.plus.aac.p.m4a",
+          "sha256": "fbae72eb0c8ebd8f4dd0ce24e4309ee1a5f0fe4117759efcd3938b9dc4bd786f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1386726096650848,
+          "checkedAt": "2026-12-18T03:30:08.218Z",
+          "recordingId": "apple_music:212911301",
+          "artist": "Underground Resistance",
+          "song": "Zero Is My Country",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/29/f4/ea/29f4eacf-b9cd-44fc-4e95-75fe7c18c121/mzaf_908461092459637745.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d6a38668a712f8750a4e4f37ea35c6880e1b8b44ff05dcc04cf3443a791d3de"
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Maroon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/44/37/60/44376004-418d-8bfd-072e-edd5faa21513/mzaf_5037993317766012111.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/8e/e4/42/mzi.yyajmqfc.jpg/600x600bb.jpg",
+        "release_date": "2001-12-31",
+        "duration_sec": "300.88",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "source_url": "https://music.apple.com/us/album/maroon/212911294?i=212911339&uo=4",
+        "recording_id": "apple_music:212911339",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Underground Resistance",
+        "song": "Maroon",
+        "recordingUrl": "https://music.apple.com/us/album/maroon/212911294?i=212911339&uo=4",
+        "recordingId": "apple_music:212911339",
+        "provider": "apple_music",
+        "appleTrackId": "212911339",
+        "releaseTitle": "Intersteller Fugitives",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/44/37/60/44376004-418d-8bfd-072e-edd5faa21513/mzaf_5037993317766012111.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nannytown/212911294?i=212911502&uo=4",
+        "evidenceLabel": "Intersteller Fugitives",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "212911294",
+        "appleArtistId": "202860333",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/maroon/212911294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Resistance"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:06.652Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/44/37/60/44376004-418d-8bfd-072e-edd5faa21513/mzaf_5037993317766012111.plus.aac.p.m4a",
+          "sha256": "72f6c1cf56687aec4ad9c69defc296c63f146f05e95ade76a61e48ee627192df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cc43b1d9a041f2db455d70b26f5704b4119f0bbd682686a2b5d825f34bcf470e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.108135129333796,
+          "checkedAt": "2026-12-18T03:30:06.652Z",
+          "recordingId": "apple_music:212911339",
+          "artist": "Underground Resistance",
+          "song": "Maroon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/44/37/60/44376004-418d-8bfd-072e-edd5faa21513/mzaf_5037993317766012111.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cfc99795130425ed630aabbcc4892f56acc01a2a5f44c0ce33ee8aa34f30bc5"
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60",
+        "anchorRecordingId": "apple_music:212911502",
+        "anchorArtistName": "Underground Resistance",
+        "anchorTrackName": "Nannytown"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Rhythim Is Rhythim",
+        "song": "The Dance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/4c/46/4f4c46d9-b78e-a7c6-0552-c499de2fa72b/mzaf_6275038538856645641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/97/8c/4c978c98-c4a1-50e2-12e6-b54e66d6a41a/711641056492.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "433.333",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strings-of-life/6832558581?i=6832558583&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-dance/6832558581?i=6832558589&uo=4",
+        "recording_id": "apple_music:6832558589",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Rhythim Is Rhythim",
+        "song": "The Dance",
+        "recordingUrl": "https://music.apple.com/us/album/the-dance/6832558581?i=6832558589&uo=4",
+        "recordingId": "apple_music:6832558589",
+        "provider": "apple_music",
+        "appleTrackId": "6832558589",
+        "releaseTitle": "The Strings Of Life EP - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/4c/46/4f4c46d9-b78e-a7c6-0552-c499de2fa72b/mzaf_6275038538856645641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strings-of-life/6832558581?i=6832558583&uo=4",
+        "evidenceLabel": "The Strings Of Life EP - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6832558581",
+        "appleArtistId": "409591673",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/the-dance/6832558581",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rhythim Is Rhythim"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:08.083Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/4c/46/4f4c46d9-b78e-a7c6-0552-c499de2fa72b/mzaf_6275038538856645641.plus.aac.p.m4a",
+          "sha256": "f28b715bbb862e093611fd6b84c9c8fa015362523f52d2e05ea7bba4aaed287a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ae137378844790c2f85f8a3a5548937487efe9c9d7dce407b4294ae2ed2841c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1748890513377717,
+          "checkedAt": "2026-12-18T03:30:08.083Z",
+          "recordingId": "apple_music:6832558589",
+          "artist": "Rhythim Is Rhythim",
+          "song": "The Dance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/4c/46/4f4c46d9-b78e-a7c6-0552-c499de2fa72b/mzaf_6275038538856645641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "121bb825997ae68e0f9751df7a845700403aa06189b698c2deaee19822a09d6b"
+        },
+        "metadataSha256": "583c517d5531ffbdac45161cec7064149a54354044a55f782e22d7b27f3a520f",
+        "anchorRecordingId": "apple_music:6832558583",
+        "anchorArtistName": "Rhythim Is Rhythim",
+        "anchorTrackName": "Strings of Life"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Rhythim Is Rhythim",
+        "song": "Nude Photo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/f5/f5/14f5f531-5e3c-f00f-d486-17642b6ecb75/mzaf_16499995195680202310.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/97/8c/4c978c98-c4a1-50e2-12e6-b54e66d6a41a/711641056492.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "281.244",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/strings-of-life/6832558581?i=6832558583&uo=4",
+        "source_url": "https://music.apple.com/us/album/nude-photo/6832558581?i=6832558714&uo=4",
+        "recording_id": "apple_music:6832558714",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Rhythim Is Rhythim",
+        "song": "Nude Photo",
+        "recordingUrl": "https://music.apple.com/us/album/nude-photo/6832558581?i=6832558714&uo=4",
+        "recordingId": "apple_music:6832558714",
+        "provider": "apple_music",
+        "appleTrackId": "6832558714",
+        "releaseTitle": "The Strings Of Life EP - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/f5/f5/14f5f531-5e3c-f00f-d486-17642b6ecb75/mzaf_16499995195680202310.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/strings-of-life/6832558581?i=6832558583&uo=4",
+        "evidenceLabel": "The Strings Of Life EP - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6832558581",
+        "appleArtistId": "409591673",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/nude-photo/6832558581",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rhythim Is Rhythim"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:10.905Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/f5/f5/14f5f531-5e3c-f00f-d486-17642b6ecb75/mzaf_16499995195680202310.plus.aac.p.m4a",
+          "sha256": "374d086664c186f991e4913b4254e167e4ab07bea42120ac6f8904a0d13ac5bb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ae137378844790c2f85f8a3a5548937487efe9c9d7dce407b4294ae2ed2841c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1868271746658094,
+          "checkedAt": "2026-12-18T03:30:10.905Z",
+          "recordingId": "apple_music:6832558714",
+          "artist": "Rhythim Is Rhythim",
+          "song": "Nude Photo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/f5/f5/14f5f531-5e3c-f00f-d486-17642b6ecb75/mzaf_16499995195680202310.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a80f284b5c312d5f7eb6cc0045636bc2c3398b9b7991c22105676c9991160b94"
+        },
+        "metadataSha256": "583c517d5531ffbdac45161cec7064149a54354044a55f782e22d7b27f3a520f",
+        "anchorRecordingId": "apple_music:6832558583",
+        "anchorArtistName": "Rhythim Is Rhythim",
+        "anchorTrackName": "Strings of Life"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "Inner City Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ad/f5/73adf577-8e10-52f4-e6ed-4fe2525c2f01/mzaf_1227855477152514916.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/f5/dd/e9f5dda8-612e-e398-5a1f-9393a4edbfe0/00724384245658.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "168.333",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "source_url": "https://music.apple.com/gb/album/inner-city-theme/724913797?i=724914228&uo=4",
+        "recording_id": "apple_music:724914228",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "Inner City Theme",
+        "recordingUrl": "https://music.apple.com/gb/album/inner-city-theme/724913797?i=724914228&uo=4",
+        "recordingId": "apple_music:724914228",
+        "provider": "apple_music",
+        "appleTrackId": "724914228",
+        "releaseTitle": "Paradise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ad/f5/73adf577-8e10-52f4-e6ed-4fe2525c2f01/mzaf_1227855477152514916.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "evidenceLabel": "Paradise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724913797",
+        "appleArtistId": "14570295",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/inner-city-theme/724913797",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inner City"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:05.518Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ad/f5/73adf577-8e10-52f4-e6ed-4fe2525c2f01/mzaf_1227855477152514916.plus.aac.p.m4a",
+          "sha256": "d482418443e6eb9a6a53f2fb7ea57c7d7ff6d8d88dfe8fb129f2e5646a3d63e1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "675245ebe3b61e7f7203457702e775ca11417d29b44447832c881953b3fa21b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.105374611000448,
+          "checkedAt": "2026-12-18T03:30:05.518Z",
+          "recordingId": "apple_music:724914228",
+          "artist": "Inner City",
+          "song": "Inner City Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ad/f5/73adf577-8e10-52f4-e6ed-4fe2525c2f01/mzaf_1227855477152514916.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "51ce0e80ad8b7de14cabbaa6c95689638084f46cf6d1564bf2e4ee1a2c7a5884"
+        },
+        "metadataSha256": "d094414a1ca18637dd5b5ec8b60f77d70f21bbf2786da135c5087e49c33ceff7",
+        "anchorRecordingId": "apple_music:724914318",
+        "anchorArtistName": "Inner City",
+        "anchorTrackName": "Good Life"
+      }
+    },
+    {
+      "row": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "Set Your Body Free",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ff/76/fdff7661-08ae-e774-4bd6-8b46abf86c54/mzaf_1850880444551923503.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/f5/dd/e9f5dda8-612e-e398-5a1f-9393a4edbfe0/00724384245658.jpg/600x600bb.jpg",
+        "release_date": "1989-01-01",
+        "duration_sec": "243.093",
+        "artist_genre": "detroit techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "source_url": "https://music.apple.com/gb/album/set-your-body-free/724913797?i=724914481&uo=4",
+        "recording_id": "apple_music:724914481",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "detroit_techno",
+        "artist": "Inner City",
+        "song": "Set Your Body Free",
+        "recordingUrl": "https://music.apple.com/gb/album/set-your-body-free/724913797?i=724914481&uo=4",
+        "recordingId": "apple_music:724914481",
+        "provider": "apple_music",
+        "appleTrackId": "724914481",
+        "releaseTitle": "Paradise",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ff/76/fdff7661-08ae-e774-4bd6-8b46abf86c54/mzaf_1850880444551923503.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/good-life/724913797?i=724914318&uo=4",
+        "evidenceLabel": "Paradise",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724913797",
+        "appleArtistId": "14570295",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/set-your-body-free/724913797",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inner City"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:12.208Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ff/76/fdff7661-08ae-e774-4bd6-8b46abf86c54/mzaf_1850880444551923503.plus.aac.p.m4a",
+          "sha256": "ac53e4169292f6eb145f90405060872d239fd5198c434bdb7e9fe97cb8eabdc3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "675245ebe3b61e7f7203457702e775ca11417d29b44447832c881953b3fa21b9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198871543656899,
+          "checkedAt": "2026-12-18T03:30:12.208Z",
+          "recordingId": "apple_music:724914481",
+          "artist": "Inner City",
+          "song": "Set Your Body Free",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ff/76/fdff7661-08ae-e774-4bd6-8b46abf86c54/mzaf_1850880444551923503.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8310cbdbbfa9e006f398378c2297a64312583c93881e6d8d5f107473a7166f1"
+        },
+        "metadataSha256": "d094414a1ca18637dd5b5ec8b60f77d70f21bbf2786da135c5087e49c33ceff7",
+        "anchorRecordingId": "apple_music:724914318",
+        "anchorArtistName": "Inner City",
+        "anchorTrackName": "Good Life"
       }
     }
   ],

@@ -821,12 +821,668 @@
           "approvedInputRecordSha256": "53a0854a68e7f8111ceb323e585c050df6187970e8dc062f214ace2a77d18560"
         }
       }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "B.B.C.",
+        "song": "Ngozi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/20/50/a62050d6-8f6c-db71-f507-d706cf428161/mzaf_4608687070977703259.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/c0/6d/mzi.xznztyem.jpg/600x600bb.jpg",
+        "release_date": "2010-07-12",
+        "duration_sec": "324.854",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ngunyuta-dance/378994154?i=378994195&uo=4",
+        "source_url": "https://music.apple.com/us/album/ngozi/378994154?i=378994524&uo=4",
+        "recording_id": "apple_music:378994524",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "B.B.C.",
+        "song": "Ngozi",
+        "recordingUrl": "https://music.apple.com/us/album/ngozi/378994154?i=378994524&uo=4",
+        "recordingId": "apple_music:378994524",
+        "provider": "apple_music",
+        "appleTrackId": "378994524",
+        "releaseTitle": "Shangaan Electro - New Wave Dance Music from South Africa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/20/50/a62050d6-8f6c-db71-f507-d706cf428161/mzaf_4608687070977703259.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ngunyuta-dance/378994154?i=378994195&uo=4",
+        "evidenceLabel": "Shangaan Electro - New Wave Dance Music from South Africa",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "378994154",
+        "appleArtistId": "1479559314",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/ngozi/378994154",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B.B.C."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:13.371Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/20/50/a62050d6-8f6c-db71-f507-d706cf428161/mzaf_4608687070977703259.plus.aac.p.m4a",
+          "sha256": "fae5347b5c97d73b5175b944a613b074b1f111d5738806364d64c0828eb33b19",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "af89a3c9f0f4654b930b25eb08056550be37c85d33d4d35bf6e22c498cfecfbe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1573185660017575,
+          "checkedAt": "2026-12-18T03:23:13.371Z",
+          "recordingId": "apple_music:378994524",
+          "artist": "B.B.C.",
+          "song": "Ngozi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/20/50/a62050d6-8f6c-db71-f507-d706cf428161/mzaf_4608687070977703259.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3add3bfa3918cd5c415b12e71baffff5f055cfe965508bd4d9764c52560ee6ad"
+        },
+        "metadataSha256": "57d525b0a31fededb81e1107da7b0376621ecf16b7cf0d6febd3df27b8914591",
+        "anchorRecordingId": "apple_music:378994195",
+        "anchorArtistName": "B.B.C.",
+        "anchorTrackName": "Ngunyuta Dance"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Tshetsha Boys",
+        "song": "Uya Kwihi Ka Rose",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/6b/4f/696b4fe1-7827-73e5-58dc-8454ef295a60/mzaf_7713444442919888407.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/c0/6d/mzi.xznztyem.jpg/600x600bb.jpg",
+        "release_date": "2010-07-12",
+        "duration_sec": "324.291",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nwampfundla/378994154?i=378994210&uo=4",
+        "source_url": "https://music.apple.com/us/album/uya-kwihi-ka-rose/378994154?i=378994532&uo=4",
+        "recording_id": "apple_music:378994532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Tshetsha Boys",
+        "song": "Uya Kwihi Ka Rose",
+        "recordingUrl": "https://music.apple.com/us/album/uya-kwihi-ka-rose/378994154?i=378994532&uo=4",
+        "recordingId": "apple_music:378994532",
+        "provider": "apple_music",
+        "appleTrackId": "378994532",
+        "releaseTitle": "Shangaan Electro - New Wave Dance Music from South Africa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/6b/4f/696b4fe1-7827-73e5-58dc-8454ef295a60/mzaf_7713444442919888407.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nwampfundla/378994154?i=378994210&uo=4",
+        "evidenceLabel": "Shangaan Electro - New Wave Dance Music from South Africa",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "378994154",
+        "appleArtistId": "378994211",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/uya-kwihi-ka-rose/378994154",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tshetsha Boys"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:14.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/6b/4f/696b4fe1-7827-73e5-58dc-8454ef295a60/mzaf_7713444442919888407.plus.aac.p.m4a",
+          "sha256": "53aa24aafcf3d525f33a7265e03ec100f0a18d78c5b8765265f65293ee0829a7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "af89a3c9f0f4654b930b25eb08056550be37c85d33d4d35bf6e22c498cfecfbe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.112930142655928,
+          "checkedAt": "2026-12-18T03:23:14.605Z",
+          "recordingId": "apple_music:378994532",
+          "artist": "Tshetsha Boys",
+          "song": "Uya Kwihi Ka Rose",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/6b/4f/696b4fe1-7827-73e5-58dc-8454ef295a60/mzaf_7713444442919888407.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "748b7e60f8881e411eb2493600b1608cc78b18c97dfc62dbbdebbacce2bad68e"
+        },
+        "metadataSha256": "57d525b0a31fededb81e1107da7b0376621ecf16b7cf0d6febd3df27b8914591",
+        "anchorRecordingId": "apple_music:378994210",
+        "anchorArtistName": "Tshetsha Boys",
+        "anchorTrackName": "Nwampfundla"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "George Maluleke Navan & Navan'Wanati Sisters No. 27",
+        "song": "Kuteka",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/c9/13/dcc91329-b685-0b70-3466-226f4f6ee26a/mzaf_12193263348110595809.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/32/04/00/mzi.mfdeuael.jpg/600x600bb.jpg",
+        "release_date": "2011-12-09",
+        "duration_sec": "347.693",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/mw/playlist/shangaan-electro-essentials/pl.71275a0d4db0498187591645c3e7cdd1",
+        "source_url": "https://music.apple.com/us/album/kuteka/486373748?i=486373918&uo=4",
+        "recording_id": "apple_music:486373918",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "George Maluleke Navan & Navan'Wanati Sisters No. 27",
+        "song": "Kuteka",
+        "recordingUrl": "https://music.apple.com/us/album/kuteka/486373748?i=486373918&uo=4",
+        "recordingId": "apple_music:486373918",
+        "provider": "apple_music",
+        "appleTrackId": "486373918",
+        "releaseTitle": "Magolongwani",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/c9/13/dcc91329-b685-0b70-3466-226f4f6ee26a/mzaf_12193263348110595809.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/mw/playlist/shangaan-electro-essentials/pl.71275a0d4db0498187591645c3e7cdd1",
+        "evidenceLabel": "Apple Music · Shangaan Electro Essentials · Kuteka",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "486373748",
+        "appleArtistId": "490740394",
+        "applePrimaryGenre": "Singer/Songwriter",
+        "metadataUrl": "https://music.apple.com/us/album/kuteka/486373748",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "George Maluleke Navan & Navan'Wanati Sisters No. 27"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:20.343Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/c9/13/dcc91329-b685-0b70-3466-226f4f6ee26a/mzaf_12193263348110595809.plus.aac.p.m4a",
+          "sha256": "3697ad26e88716708e3259c616d5ae6836b6215238a7ae4b9c8826dd77199e2f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9956cae1ee15da9b861439600034530a17fe8e45783904848028d5c12848d93d",
+          "width": 600,
+          "height": 595,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.177536826998168,
+          "checkedAt": "2026-12-18T03:24:20.343Z",
+          "recordingId": "apple_music:486373918",
+          "artist": "George Maluleke Navan & Navan'Wanati Sisters No. 27",
+          "song": "Kuteka",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/c9/13/dcc91329-b685-0b70-3466-226f4f6ee26a/mzaf_12193263348110595809.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6030f63d7244dd30258f2198fe20e91617a3c91a2fd5694f776cd30360f6ad5f"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Shangaan Electro Essentials",
+          "position": 5,
+          "url": "https://music.apple.com/mw/song/kuteka/486373918",
+          "observedAt": "2026-12-18T03:19:00.675Z",
+          "sha256": "741d08e5301985fbbaf5ba0fc7fc3bfe59685b77120be49c3d318fd3ad74b422"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Sunglen Chabalala",
+        "song": "Vodacom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/8c/b0/0d8cb073-6211-4417-5a0b-e2d87bf21cb6/mzaf_15335844677749244420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c7/ad/63/c7ad63f3-1ab3-d5db-9350-b970e77b9e18/6001212227135_Cover.jpg/600x600bb.jpg",
+        "release_date": "1993-08-13",
+        "duration_sec": "307.573",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/mw/playlist/shangaan-electro-essentials/pl.71275a0d4db0498187591645c3e7cdd1",
+        "source_url": "https://music.apple.com/us/album/vodacom/714555158?i=714555268&uo=4",
+        "recording_id": "apple_music:714555268",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Sunglen Chabalala",
+        "song": "Vodacom",
+        "recordingUrl": "https://music.apple.com/us/album/vodacom/714555158?i=714555268&uo=4",
+        "recordingId": "apple_music:714555268",
+        "provider": "apple_music",
+        "appleTrackId": "714555268",
+        "releaseTitle": "Hiya Kaya",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/8c/b0/0d8cb073-6211-4417-5a0b-e2d87bf21cb6/mzaf_15335844677749244420.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/mw/playlist/shangaan-electro-essentials/pl.71275a0d4db0498187591645c3e7cdd1",
+        "evidenceLabel": "Apple Music · Shangaan Electro Essentials · Vodacom",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "714555158",
+        "appleArtistId": "714555258",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/vodacom/714555158",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunglen Chabalala"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:18.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/8c/b0/0d8cb073-6211-4417-5a0b-e2d87bf21cb6/mzaf_15335844677749244420.plus.aac.p.m4a",
+          "sha256": "501c9e9eadad2e015a0fcdfcd0f135d9e32929a1832d40b7ed1db233b2e2edca",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b05bb216da48401636dba8aca99d13e2fd208a059fe6cd968412be23c320f8d3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.192409965664697,
+          "checkedAt": "2026-12-18T03:24:18.992Z",
+          "recordingId": "apple_music:714555268",
+          "artist": "Sunglen Chabalala",
+          "song": "Vodacom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/8c/b0/0d8cb073-6211-4417-5a0b-e2d87bf21cb6/mzaf_15335844677749244420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "923ffadbecbe2537a847d93f531bed7d02ffd71d02deb770aaf365fa024330de"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Shangaan Electro Essentials",
+          "position": 17,
+          "url": "https://music.apple.com/mw/song/vodacom/714555268",
+          "observedAt": "2026-12-18T03:19:00.675Z",
+          "sha256": "741d08e5301985fbbaf5ba0fc7fc3bfe59685b77120be49c3d318fd3ad74b422"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Joe Shirimani Na Vana va Ndoda",
+        "song": "Kekele Heke",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/e2/10/79e21021-9aca-7c3b-837a-e42c802c14e3/mzaf_459477862588626843.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/d5/1d/93d51d46-c0f2-b84a-79f5-ac62d200bce5/6008106019654_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-12-13",
+        "duration_sec": "304.373",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/mw/playlist/shangaan-electro-essentials/pl.71275a0d4db0498187591645c3e7cdd1",
+        "source_url": "https://music.apple.com/us/album/kekele-heke/914165740?i=914165773&uo=4",
+        "recording_id": "apple_music:914165773",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Joe Shirimani Na Vana va Ndoda",
+        "song": "Kekele Heke",
+        "recordingUrl": "https://music.apple.com/us/album/kekele-heke/914165740?i=914165773&uo=4",
+        "recordingId": "apple_music:914165773",
+        "provider": "apple_music",
+        "appleTrackId": "914165773",
+        "releaseTitle": "Ka Tika",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/e2/10/79e21021-9aca-7c3b-837a-e42c802c14e3/mzaf_459477862588626843.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/mw/playlist/shangaan-electro-essentials/pl.71275a0d4db0498187591645c3e7cdd1",
+        "evidenceLabel": "Apple Music · Shangaan Electro Essentials · Kekele Heke",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "914165740",
+        "appleArtistId": "674220177",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/kekele-heke/914165740",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joe Shirimani Na Vana va Ndoda"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:18.625Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/e2/10/79e21021-9aca-7c3b-837a-e42c802c14e3/mzaf_459477862588626843.plus.aac.p.m4a",
+          "sha256": "4f7ebb85202819791fdbdf8dee668c739d90536afd18338a66627e8082b8e05a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60fcbdb1d81de1580300de16aff5486572870857174f59b6e775c21ccec43ce",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.156836528334943,
+          "checkedAt": "2026-12-18T03:24:18.625Z",
+          "recordingId": "apple_music:914165773",
+          "artist": "Joe Shirimani Na Vana va Ndoda",
+          "song": "Kekele Heke",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/e2/10/79e21021-9aca-7c3b-837a-e42c802c14e3/mzaf_459477862588626843.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e6a739b35cf7f9798f42f89f36ef7a30c34f334b0486e9f3ad93747b4eb98f57"
+        },
+        "metadataSha256": "29bdf4b673fad30b3b62f7dac572e04da123010a26db1ea582445e69b5f4a068",
+        "playlist": {
+          "name": "Shangaan Electro Essentials",
+          "position": 1,
+          "url": "https://music.apple.com/mw/song/kekele-heke/914165773",
+          "observedAt": "2026-12-18T03:19:00.675Z",
+          "sha256": "741d08e5301985fbbaf5ba0fc7fc3bfe59685b77120be49c3d318fd3ad74b422"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Mitshetsho We Zindaba",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/28/3e/c3283e01-80fa-a3d9-498d-f08435115a0a/mzaf_835519760371833496.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/81/8e/bb818e8a-93db-1b35-a421-2f309951d75b/WARP252_Packshot_1400.jpg/600x600bb.jpg",
+        "release_date": "2015-06-01",
+        "duration_sec": "228.303",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "source_url": "https://music.apple.com/us/album/mitshetsho-we-zindaba/978757392?i=978757408&uo=4",
+        "recording_id": "apple_music:978757408",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Mitshetsho We Zindaba",
+        "recordingUrl": "https://music.apple.com/us/album/mitshetsho-we-zindaba/978757392?i=978757408&uo=4",
+        "recordingId": "apple_music:978757408",
+        "provider": "apple_music",
+        "appleTrackId": "978757408",
+        "releaseTitle": "Nozinja Lodge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/28/3e/c3283e01-80fa-a3d9-498d-f08435115a0a/mzaf_835519760371833496.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "evidenceLabel": "Nozinja Lodge",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978757392",
+        "appleArtistId": "393564888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mitshetsho-we-zindaba/978757392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nozinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:08.577Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/28/3e/c3283e01-80fa-a3d9-498d-f08435115a0a/mzaf_835519760371833496.plus.aac.p.m4a",
+          "sha256": "6a2c91412b8d37a24e5d02243b1b7c196f7936fcbf101aeaf062e75dba8fcbc9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cb5ccc11739053963cf42535d6c8957ba97aa75799a8b06fdb1b35b70ad1c7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1289440863351072,
+          "checkedAt": "2026-12-18T03:20:08.577Z",
+          "recordingId": "apple_music:978757408",
+          "artist": "Nozinja",
+          "song": "Mitshetsho We Zindaba",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/28/3e/c3283e01-80fa-a3d9-498d-f08435115a0a/mzaf_835519760371833496.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f4a7e81b1ed982602d4e5c41d6b5bf6f57e08a4a01521b814f15c01355e9c85b"
+        },
+        "metadataSha256": "d2e9f16c7129443856603e242a55fa0f6a1359bf1ad4f9ae60ca6b53f3cc94d8",
+        "anchorRecordingId": "apple_music:978757411",
+        "anchorArtistName": "Nozinja",
+        "anchorTrackName": "Xihukwani"
+      }
+    },
+    {
+      "row": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Baby Do U Feel Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/df/68/7edf68b2-c82f-731f-94fc-3ff4e297452a/mzaf_11848392928302667448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/81/8e/bb818e8a-93db-1b35-a421-2f309951d75b/WARP252_Packshot_1400.jpg/600x600bb.jpg",
+        "release_date": "2015-06-01",
+        "duration_sec": "225.51",
+        "artist_genre": "shangaan electro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "source_url": "https://music.apple.com/za/album/baby-do-u-feel-me/978757392?i=978757410&uo=4",
+        "recording_id": "apple_music:978757410",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "shangaan_electro",
+        "artist": "Nozinja",
+        "song": "Baby Do U Feel Me",
+        "recordingUrl": "https://music.apple.com/za/album/baby-do-u-feel-me/978757392?i=978757410&uo=4",
+        "recordingId": "apple_music:978757410",
+        "provider": "apple_music",
+        "appleTrackId": "978757410",
+        "releaseTitle": "Nozinja Lodge",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/df/68/7edf68b2-c82f-731f-94fc-3ff4e297452a/mzaf_11848392928302667448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xihukwani/978757392?i=978757411&uo=4",
+        "evidenceLabel": "Nozinja Lodge",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "978757392",
+        "appleArtistId": "393564888",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/za/album/baby-do-u-feel-me/978757392",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nozinja"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:09.144Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/df/68/7edf68b2-c82f-731f-94fc-3ff4e297452a/mzaf_11848392928302667448.plus.aac.p.m4a",
+          "sha256": "0ae463bde1f02e2e1c3c17d6457b754572ae2fdd32b1c7a94a3b711444166ccc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3cb5ccc11739053963cf42535d6c8957ba97aa75799a8b06fdb1b35b70ad1c7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1044437580042357,
+          "checkedAt": "2026-12-18T03:20:09.144Z",
+          "recordingId": "apple_music:978757410",
+          "artist": "Nozinja",
+          "song": "Baby Do U Feel Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/df/68/7edf68b2-c82f-731f-94fc-3ff4e297452a/mzaf_11848392928302667448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10d3a2fd214aa2b339caa39ea1f89548273db6496dced2de1c7aca22e37df538"
+        },
+        "metadataSha256": "f4046981769457afcd921a4583c15510df4ed8fe638547907665dca7444f5a7a",
+        "anchorRecordingId": "apple_music:978757411",
+        "anchorArtistName": "Nozinja",
+        "anchorTrackName": "Xihukwani"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:06:24.107Z",
+  "checkedAt": "2026-12-18T03:24:20.343Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6842479766",

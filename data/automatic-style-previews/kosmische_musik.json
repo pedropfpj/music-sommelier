@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kosmische_musik",
-  "checkedAt": "2026-12-18T01:13:33.405Z",
+  "checkedAt": "2026-12-18T03:18:13.399Z",
   "records": [
     {
       "row": {
@@ -1392,6 +1392,184 @@
         "metadataSha256": "c853c62e405bb47dc9a461385cb9752495312e441e78168e217a71efcb8baeab",
         "matchBasis": "normalized artist and title, curated style, release review",
         "priorDurationSec": null
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Elektroklänge",
+        "song": "Mondfahrt",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/84/9e/41/849e4137-2095-e81f-24cf-a715b62bc0d4/mzaf_15684918735602953805.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/dc/23/80/dc238009-d0f6-15d3-585f-54923a2a0090/882951343906.jpg/600x600bb.jpg",
+        "release_date": "2022-10-21",
+        "duration_sec": "326.041",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mondfahrt/1648147676",
+        "source_url": "https://music.apple.com/us/album/mondfahrt/1648147676?i=1648148007&uo=4",
+        "recording_id": "apple_music:1648148007",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Elektroklänge",
+        "song": "Mondfahrt",
+        "recordingUrl": "https://music.apple.com/us/album/mondfahrt/1648147676?i=1648148007&uo=4",
+        "recordingId": "apple_music:1648148007",
+        "provider": "apple_music",
+        "appleTrackId": "1648148007",
+        "releaseTitle": "Kosmische Musik - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/84/9e/41/849e4137-2095-e81f-24cf-a715b62bc0d4/mzaf_15684918735602953805.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mondfahrt/1648147676",
+        "evidenceLabel": "Apple Music · Kosmische Musik - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1648147676",
+        "appleArtistId": "982069404",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mondfahrt/1648147676",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Elektroklänge"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:10.740Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/84/9e/41/849e4137-2095-e81f-24cf-a715b62bc0d4/mzaf_15684918735602953805.plus.aac.p.m4a",
+          "sha256": "52c51008319fbd1cc3bf3ebf2e3a06aa550fccfb99a4203e6c522ad505982cd5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b18d7f54902fa39422d1343e99476a1abbf8e8719f27afc3bd9db97412e4e1b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.103573588999527,
+          "checkedAt": "2026-12-18T03:18:10.740Z",
+          "recordingId": "apple_music:1648148007",
+          "artist": "Elektroklänge",
+          "song": "Mondfahrt",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/84/9e/41/849e4137-2095-e81f-24cf-a715b62bc0d4/mzaf_15684918735602953805.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7bfc105c834ceb5fc5764b552aee7b4333a9ba1f820bd20582a7511c61e17fdc"
+        },
+        "metadataSha256": "f47fd23411e770d121dbacf8acf4eb0196ec688bad6e70213c9f43e19659522f"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Conrad Schnitzler",
+        "song": "Elektroklang",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/08/f9/85/08f985d0-1275-e9c1-6a34-bcd58120b5d3/mzaf_3406698608690026249.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/6a/ee/106aeeeb-4159-08fb-b392-4431c4c5161b/4015698649017.jpg/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "230.667",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/elektroklang/1677274159",
+        "source_url": "https://music.apple.com/us/album/elektroklang/1677274159?i=1677274173&uo=4",
+        "recording_id": "apple_music:1677274173",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Conrad Schnitzler",
+        "song": "Elektroklang",
+        "recordingUrl": "https://music.apple.com/us/album/elektroklang/1677274159?i=1677274173&uo=4",
+        "recordingId": "apple_music:1677274173",
+        "provider": "apple_music",
+        "appleTrackId": "1677274173",
+        "releaseTitle": "Silberland, Vol. 2 - The Driving Side of Kosmische Musik 1974-1984",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/08/f9/85/08f985d0-1275-e9c1-6a34-bcd58120b5d3/mzaf_3406698608690026249.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/elektroklang/1677274159",
+        "evidenceLabel": "Apple Music · Silberland, Vol. 2 - The Driving Side of Kosmische Musik 1974-1984",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1677274159",
+        "appleArtistId": "147717255",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/elektroklang/1677274159",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Conrad Schnitzler"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:18:13.399Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/08/f9/85/08f985d0-1275-e9c1-6a34-bcd58120b5d3/mzaf_3406698608690026249.plus.aac.p.m4a",
+          "sha256": "992b29a0344d8c50e03c18762c68732507fff9eb374b4310257f124bef5ae9a5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f008c0290ce803fd9bec85c2b6094973f367b9ddb2c752dca3698b3067b2d2c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.180027302997762,
+          "checkedAt": "2026-12-18T03:18:13.399Z",
+          "recordingId": "apple_music:1677274173",
+          "artist": "Conrad Schnitzler",
+          "song": "Elektroklang",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/08/f9/85/08f985d0-1275-e9c1-6a34-bcd58120b5d3/mzaf_3406698608690026249.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3584d6d13a5aeb5f63c9d393bfc59d4d063a2dea8d732199acb3577ed76471e"
+        },
+        "metadataSha256": "f47fd23411e770d121dbacf8acf4eb0196ec688bad6e70213c9f43e19659522f"
       }
     }
   ],

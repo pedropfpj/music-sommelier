@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "terrorcore",
-  "checkedAt": "2026-12-15T01:03:05.107Z",
+  "checkedAt": "2026-12-18T03:30:38.811Z",
   "records": [
     {
       "row": {
@@ -903,6 +903,374 @@
           "receiptSha256": "1e9de8bd2c225a2b916dd4672665a81804bfad063a36f770603e272d1a8f63b5",
           "approvedInputRecordSha256": "a29d8614eeefd27fca4912926e1909599ab83529d8c53f6a50fcc24d05402b1c"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Cazador",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/19/7e/4a/197e4a1a-e684-0962-dab4-046c78bb0262/mzaf_5584207035594892232.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/ce/98/44ce9857-d217-dfc6-1ce5-6a233ceb8022/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-08-12",
+        "duration_sec": "304.0",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "source_url": "https://music.apple.com/us/album/cazador/1622331400?i=1622331403&uo=4",
+        "recording_id": "apple_music:1622331403",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Cazador",
+        "recordingUrl": "https://music.apple.com/us/album/cazador/1622331400?i=1622331403&uo=4",
+        "recordingId": "apple_music:1622331403",
+        "provider": "apple_music",
+        "appleTrackId": "1622331403",
+        "releaseTitle": "Industrial Death Terrorcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/19/7e/4a/197e4a1a-e684-0962-dab4-046c78bb0262/mzaf_5584207035594892232.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "evidenceLabel": "Industrial Death Terrorcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1622331400",
+        "appleArtistId": "1621894250",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/cazador/1622331400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypervuur"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:36.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/19/7e/4a/197e4a1a-e684-0962-dab4-046c78bb0262/mzaf_5584207035594892232.plus.aac.p.m4a",
+          "sha256": "41c84a3cf729166d77fe39f679edfac6828fe822a9fe982750036774322db892",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c134d130b9600ac1b59c31fcc615e47867da9672aaa119401934edd3e0fd3ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172360814008635,
+          "checkedAt": "2026-12-18T03:24:36.605Z",
+          "recordingId": "apple_music:1622331403",
+          "artist": "Hypervuur",
+          "song": "Cazador",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/19/7e/4a/197e4a1a-e684-0962-dab4-046c78bb0262/mzaf_5584207035594892232.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ae4312ad7d47ecc6484733650c7e22dd40b9cad9a5a18c2fd010a9c4b000c8d"
+        },
+        "metadataSha256": "dcddbd921e4b1791cd98dd8748a2b1e8a7ed3860dff864076f580d431bed934c",
+        "anchorRecordingId": "apple_music:1622331402",
+        "anchorArtistName": "Hypervuur",
+        "anchorTrackName": "Industrial Death Terrorcore"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Muerte Lenta",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/b6/48/5fb6481b-29f6-649d-6fb9-0e9697f369e0/mzaf_15733337372775428796.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/ce/98/44ce9857-d217-dfc6-1ce5-6a233ceb8022/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-08-12",
+        "duration_sec": "202.462",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "source_url": "https://music.apple.com/us/album/muerte-lenta/1622331400?i=1622331404&uo=4",
+        "recording_id": "apple_music:1622331404",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Muerte Lenta",
+        "recordingUrl": "https://music.apple.com/us/album/muerte-lenta/1622331400?i=1622331404&uo=4",
+        "recordingId": "apple_music:1622331404",
+        "provider": "apple_music",
+        "appleTrackId": "1622331404",
+        "releaseTitle": "Industrial Death Terrorcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/b6/48/5fb6481b-29f6-649d-6fb9-0e9697f369e0/mzaf_15733337372775428796.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "evidenceLabel": "Industrial Death Terrorcore",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1622331400",
+        "appleArtistId": "1621894250",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/muerte-lenta/1622331400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypervuur"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:37.303Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/b6/48/5fb6481b-29f6-649d-6fb9-0e9697f369e0/mzaf_15733337372775428796.plus.aac.p.m4a",
+          "sha256": "fbab56584d7bc9a358c75babc461dbfa7e05d8a44f10ce8db02559241ef10ab5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c134d130b9600ac1b59c31fcc615e47867da9672aaa119401934edd3e0fd3ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136823257658815,
+          "checkedAt": "2026-12-18T03:24:37.303Z",
+          "recordingId": "apple_music:1622331404",
+          "artist": "Hypervuur",
+          "song": "Muerte Lenta",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/b6/48/5fb6481b-29f6-649d-6fb9-0e9697f369e0/mzaf_15733337372775428796.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "115b1bc4fcd7b504bad806cce46f8e333d77bbb6ef12410ca2d2d5dafaf6e04b"
+        },
+        "metadataSha256": "dcddbd921e4b1791cd98dd8748a2b1e8a7ed3860dff864076f580d431bed934c",
+        "anchorRecordingId": "apple_music:1622331402",
+        "anchorArtistName": "Hypervuur",
+        "anchorTrackName": "Industrial Death Terrorcore"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Drokz",
+        "song": "Donker in me kop early terror",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/c9/2b/f0c92bbd-b93b-3129-8203-b803a9533d45/mzaf_11959813622139820701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/e2/a6/5ce2a6a3-f8e1-552b-1c26-8e9b26b1b0b2/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-04-10",
+        "duration_sec": "171.13",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/attention-radio-edit/1890584015?i=1890584016&uo=4",
+        "source_url": "https://music.apple.com/gb/album/donker-in-me-kop-early-terror/1890584015?i=1890584017&uo=4",
+        "recording_id": "apple_music:1890584017",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Drokz",
+        "song": "Donker in me kop early terror",
+        "recordingUrl": "https://music.apple.com/gb/album/donker-in-me-kop-early-terror/1890584015?i=1890584017&uo=4",
+        "recordingId": "apple_music:1890584017",
+        "provider": "apple_music",
+        "appleTrackId": "1890584017",
+        "releaseTitle": "DROKZ043 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/c9/2b/f0c92bbd-b93b-3129-8203-b803a9533d45/mzaf_11959813622139820701.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/attention-radio-edit/1890584015?i=1890584016&uo=4",
+        "evidenceLabel": "DROKZ043 - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1890584015",
+        "appleArtistId": "204023584",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/donker-in-me-kop-early-terror/1890584015",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drokz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:37.092Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/c9/2b/f0c92bbd-b93b-3129-8203-b803a9533d45/mzaf_11959813622139820701.plus.aac.p.m4a",
+          "sha256": "e2037a7379536a0664e4bdcbcb506e14803723682a2cb56c18b317716a0b386d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ed6c3fb9712983ab5bde78f6a62ed1f147a6b4e3a5d550e6557ff11690e68728",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1682440660120967,
+          "checkedAt": "2026-12-18T03:30:37.092Z",
+          "recordingId": "apple_music:1890584017",
+          "artist": "Drokz",
+          "song": "Donker in me kop early terror",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/c9/2b/f0c92bbd-b93b-3129-8203-b803a9533d45/mzaf_11959813622139820701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be722ee718268f8d2f3a5ca7cc0832210f038ca01a5c870951bc0f69122a5c87"
+        },
+        "metadataSha256": "62a89a869573783c1a2f21064d73099600e1eed4486124714b06a762df24c7f7",
+        "anchorRecordingId": "apple_music:1890584016",
+        "anchorArtistName": "Drokz",
+        "anchorTrackName": "Attention (Radio Edit)"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Noisekick",
+        "song": "They All Suck",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/6c/70/156c70b3-4ffa-661e-9ac3-5e05ea4fa630/mzaf_8069683843919072346.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/af/49/23/af4923c0-68b3-050c-a88d-74c0f23aca2a/NP00082007.jpg/600x600bb.jpg",
+        "release_date": "2013-09-10",
+        "duration_sec": "187.618",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ik-schiet-je-kapot/702795324?i=702795358&uo=4",
+        "source_url": "https://music.apple.com/gb/album/they-all-suck/702795324?i=702795366&uo=4",
+        "recording_id": "apple_music:702795366",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Noisekick",
+        "song": "They All Suck",
+        "recordingUrl": "https://music.apple.com/gb/album/they-all-suck/702795324?i=702795366&uo=4",
+        "recordingId": "apple_music:702795366",
+        "provider": "apple_music",
+        "appleTrackId": "702795366",
+        "releaseTitle": "Noisekick Records 005 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/6c/70/156c70b3-4ffa-661e-9ac3-5e05ea4fa630/mzaf_8069683843919072346.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ik-schiet-je-kapot/702795324?i=702795358&uo=4",
+        "evidenceLabel": "Noisekick Records 005 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "702795324",
+        "appleArtistId": "206394086",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/they-all-suck/702795324",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noisekick"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:38.811Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/6c/70/156c70b3-4ffa-661e-9ac3-5e05ea4fa630/mzaf_8069683843919072346.plus.aac.p.m4a",
+          "sha256": "0990e91086fb0f5c9e6b5d966987cf9d4cad83f0e2dfb30d9594e89f8525fe48",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "080c758215dc88c0a12e12b192614065e4d84ee359beaf8a455f0ef14df149b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1754294966680945,
+          "checkedAt": "2026-12-18T03:30:38.811Z",
+          "recordingId": "apple_music:702795366",
+          "artist": "Noisekick",
+          "song": "They All Suck",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/6c/70/156c70b3-4ffa-661e-9ac3-5e05ea4fa630/mzaf_8069683843919072346.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "925333acb28135c77e16dfb798b9c2a3fbad66ef17ede0bf1d09f4116e92c3c2"
+        },
+        "metadataSha256": "8fcbd3026e786a67bed25fb46c56b7efaea4b567c7d8c9dca2556093235b9077",
+        "anchorRecordingId": "apple_music:702795358",
+        "anchorArtistName": "Noisekick",
+        "anchorTrackName": "Ik Schiet Je Kapot"
       }
     }
   ],

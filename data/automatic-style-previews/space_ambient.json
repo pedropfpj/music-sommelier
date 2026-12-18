@@ -1007,12 +1007,1015 @@
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 1728
       }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Carbon Based Lifeforms",
+        "song": "Rise to Tomorrow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/57/cb/f857cb89-f2d4-df3d-da4f-0641baf67afc/mzaf_7987664179957503510.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4d/9b/9f/4d9b9fbf-9b8e-d005-9ca0-6e77c803fc97/0885014956280_cover.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "395.347",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/or-plan-b/1490476132?i=1490476922&uo=4",
+        "source_url": "https://music.apple.com/us/album/rise-to-tomorrow/1490476132?i=1490476361&uo=4",
+        "recording_id": "apple_music:1490476361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Carbon Based Lifeforms",
+        "song": "Rise to Tomorrow",
+        "recordingUrl": "https://music.apple.com/us/album/rise-to-tomorrow/1490476132?i=1490476361&uo=4",
+        "recordingId": "apple_music:1490476361",
+        "provider": "apple_music",
+        "appleTrackId": "1490476361",
+        "releaseTitle": "The Path",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/57/cb/f857cb89-f2d4-df3d-da4f-0641baf67afc/mzaf_7987664179957503510.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/or-plan-b/1490476132?i=1490476922&uo=4",
+        "evidenceLabel": "The Path",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1490476132",
+        "appleArtistId": "26115139",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rise-to-tomorrow/1490476132",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Carbon Based Lifeforms"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:41.516Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/57/cb/f857cb89-f2d4-df3d-da4f-0641baf67afc/mzaf_7987664179957503510.plus.aac.p.m4a",
+          "sha256": "5caed3a29bfe9d3268b19984ce9b91ac3fef2d2aab0008f0df5b1e246600b52e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0f6b9b25c8848e52952e69ab9f8bcc4c300ed38876bc6da1a2929a8ade78a673",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1454525443303725,
+          "checkedAt": "2026-12-18T03:31:41.516Z",
+          "recordingId": "apple_music:1490476361",
+          "artist": "Carbon Based Lifeforms",
+          "song": "Rise to Tomorrow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/57/cb/f857cb89-f2d4-df3d-da4f-0641baf67afc/mzaf_7987664179957503510.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "112cb287957bba7a835cb4737a4b1ac1ede80188fe611e4c56cf721336e85e48"
+        },
+        "metadataSha256": "3604becbe7976bc0ad4abb8a58dc9983f2ec99456294a504eedfa6737cdae111",
+        "anchorRecordingId": "apple_music:1490476922",
+        "anchorArtistName": "Carbon Based Lifeforms",
+        "anchorTrackName": "Or Plan B"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Carbon Based Lifeforms",
+        "song": "Machinery",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/73/b5/3573b523-dd40-6f5e-ae18-b61c9d0ee1a8/mzaf_11426258882858117179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4d/9b/9f/4d9b9fbf-9b8e-d005-9ca0-6e77c803fc97/0885014956280_cover.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "471.0",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/or-plan-b/1490476132?i=1490476922&uo=4",
+        "source_url": "https://music.apple.com/us/album/machinery/1490476132?i=1490476380&uo=4",
+        "recording_id": "apple_music:1490476380",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Carbon Based Lifeforms",
+        "song": "Machinery",
+        "recordingUrl": "https://music.apple.com/us/album/machinery/1490476132?i=1490476380&uo=4",
+        "recordingId": "apple_music:1490476380",
+        "provider": "apple_music",
+        "appleTrackId": "1490476380",
+        "releaseTitle": "The Path",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/73/b5/3573b523-dd40-6f5e-ae18-b61c9d0ee1a8/mzaf_11426258882858117179.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/or-plan-b/1490476132?i=1490476922&uo=4",
+        "evidenceLabel": "The Path",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1490476132",
+        "appleArtistId": "26115139",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/machinery/1490476132",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Carbon Based Lifeforms"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:44.185Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/73/b5/3573b523-dd40-6f5e-ae18-b61c9d0ee1a8/mzaf_11426258882858117179.plus.aac.p.m4a",
+          "sha256": "c60845c8a5b79ce66a300bb53736efd488d8fb49e889b3a85f1d1bdda287acd3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0f6b9b25c8848e52952e69ab9f8bcc4c300ed38876bc6da1a2929a8ade78a673",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168298241003983,
+          "checkedAt": "2026-12-18T03:31:44.185Z",
+          "recordingId": "apple_music:1490476380",
+          "artist": "Carbon Based Lifeforms",
+          "song": "Machinery",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/73/b5/3573b523-dd40-6f5e-ae18-b61c9d0ee1a8/mzaf_11426258882858117179.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d32a1fe2d666163e4a87deebd154c3145d2070a5dde6aa2d2d7659d91fe4323d"
+        },
+        "metadataSha256": "3604becbe7976bc0ad4abb8a58dc9983f2ec99456294a504eedfa6737cdae111",
+        "anchorRecordingId": "apple_music:1490476922",
+        "anchorArtistName": "Carbon Based Lifeforms",
+        "anchorTrackName": "Or Plan B"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Robert Rich",
+        "song": "Filaments",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/58/29/6b5829f1-6c15-a431-905e-baa0a700a030/mzaf_4132729765666588315.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/fe/65/c2fe65bc-3f3b-df2e-ae95-94d7703f65be/666449880322_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-01-15",
+        "duration_sec": "298.08",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/majorana/1851005394?i=1851005396&uo=4",
+        "source_url": "https://music.apple.com/br/album/filaments/1851005394?i=1851005395&uo=4",
+        "recording_id": "apple_music:1851005395",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Robert Rich",
+        "song": "Filaments",
+        "recordingUrl": "https://music.apple.com/br/album/filaments/1851005394?i=1851005395&uo=4",
+        "recordingId": "apple_music:1851005395",
+        "provider": "apple_music",
+        "appleTrackId": "1851005395",
+        "releaseTitle": "Filaments",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/58/29/6b5829f1-6c15-a431-905e-baa0a700a030/mzaf_4132729765666588315.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/majorana/1851005394?i=1851005396&uo=4",
+        "evidenceLabel": "Filaments",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1851005394",
+        "appleArtistId": "65016362",
+        "applePrimaryGenre": "Ambiente",
+        "metadataUrl": "https://music.apple.com/br/album/filaments/1851005394",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Rich"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:47.581Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/58/29/6b5829f1-6c15-a431-905e-baa0a700a030/mzaf_4132729765666588315.plus.aac.p.m4a",
+          "sha256": "04704dadaa29645dfd344e93f0cbfea37c777e03a6bfb7add180c8337a408346",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8efcbabf8d7deb8ee5fc6a4274de3c3a458e8750be8e5235d7d779298d99426d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157736754334418,
+          "checkedAt": "2026-12-18T03:30:47.581Z",
+          "recordingId": "apple_music:1851005395",
+          "artist": "Robert Rich",
+          "song": "Filaments",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/58/29/6b5829f1-6c15-a431-905e-baa0a700a030/mzaf_4132729765666588315.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "714b79cf28c2f747fc1c88cffae47f07ecf41439cef94e7bf24f0ba053c3b2be"
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:1851005396",
+        "anchorArtistName": "Robert Rich",
+        "anchorTrackName": "Majorana"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Robert Rich",
+        "song": "Scintilla",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/52/cd/9a52cd74-48b9-d46b-9cc3-1a4903bca5f5/mzaf_7332259085139620656.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/fe/65/c2fe65bc-3f3b-df2e-ae95-94d7703f65be/666449880322_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-01-15",
+        "duration_sec": "227.467",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/majorana/1851005394?i=1851005396&uo=4",
+        "source_url": "https://music.apple.com/br/album/scintilla/1851005394?i=1851005397&uo=4",
+        "recording_id": "apple_music:1851005397",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Robert Rich",
+        "song": "Scintilla",
+        "recordingUrl": "https://music.apple.com/br/album/scintilla/1851005394?i=1851005397&uo=4",
+        "recordingId": "apple_music:1851005397",
+        "provider": "apple_music",
+        "appleTrackId": "1851005397",
+        "releaseTitle": "Filaments",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/52/cd/9a52cd74-48b9-d46b-9cc3-1a4903bca5f5/mzaf_7332259085139620656.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/majorana/1851005394?i=1851005396&uo=4",
+        "evidenceLabel": "Filaments",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1851005394",
+        "appleArtistId": "65016362",
+        "applePrimaryGenre": "Ambiente",
+        "metadataUrl": "https://music.apple.com/br/album/scintilla/1851005394",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Rich"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:30:53.924Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/52/cd/9a52cd74-48b9-d46b-9cc3-1a4903bca5f5/mzaf_7332259085139620656.plus.aac.p.m4a",
+          "sha256": "f60374ae48eaabe310977aca7ad7c8aead64be4450d5212c88f6df6361d92cd5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8efcbabf8d7deb8ee5fc6a4274de3c3a458e8750be8e5235d7d779298d99426d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.100684046334624,
+          "checkedAt": "2026-12-18T03:30:53.924Z",
+          "recordingId": "apple_music:1851005397",
+          "artist": "Robert Rich",
+          "song": "Scintilla",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/52/cd/9a52cd74-48b9-d46b-9cc3-1a4903bca5f5/mzaf_7332259085139620656.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfe772f6b184cf554ba7f2217dfa28ae0a4636be07e9f94f6db2191b2ff7d9cd"
+        },
+        "metadataSha256": "d521e8b5a4bb5b233710f7902e700aece72fe725471552a948520f1a2db67965",
+        "anchorRecordingId": "apple_music:1851005396",
+        "anchorArtistName": "Robert Rich",
+        "anchorTrackName": "Majorana"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Jonn Serrie",
+        "song": "Fantasy Passages",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/81/ef/1d81ef10-94c4-1a98-bf11-fa92cf73f737/mzaf_13431243658273907312.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/ff/73/75ff7346-1666-8bda-450e-a3f69130066c/And_The_Stars_Go_With_You.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "469.0",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gentle-the-night/1861578733?i=1861578734&uo=4",
+        "source_url": "https://music.apple.com/us/album/fantasy-passages/1861578733?i=1861579065&uo=4",
+        "recording_id": "apple_music:1861579065",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Jonn Serrie",
+        "song": "Fantasy Passages",
+        "recordingUrl": "https://music.apple.com/us/album/fantasy-passages/1861578733?i=1861579065&uo=4",
+        "recordingId": "apple_music:1861579065",
+        "provider": "apple_music",
+        "appleTrackId": "1861579065",
+        "releaseTitle": "And The Stars Go With You",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/81/ef/1d81ef10-94c4-1a98-bf11-fa92cf73f737/mzaf_13431243658273907312.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gentle-the-night/1861578733?i=1861578734&uo=4",
+        "evidenceLabel": "And The Stars Go With You",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861578733",
+        "appleArtistId": "5297212",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/fantasy-passages/1861578733",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jonn Serrie"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:09.434Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/81/ef/1d81ef10-94c4-1a98-bf11-fa92cf73f737/mzaf_13431243658273907312.plus.aac.p.m4a",
+          "sha256": "23fa773e1d3892103752be5a8c40853543fc2fd3fa1c7776adbb0c8879f8e845",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "522f0d665a8de36efcc12856e29515eae665eae8b3503a43cdbcd7e452e803f8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1941402040017977,
+          "checkedAt": "2026-12-18T03:22:09.434Z",
+          "recordingId": "apple_music:1861579065",
+          "artist": "Jonn Serrie",
+          "song": "Fantasy Passages",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/81/ef/1d81ef10-94c4-1a98-bf11-fa92cf73f737/mzaf_13431243658273907312.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "856eccdb78e6db438b1b7ae3927c4e000781f5bed06d362146f32c08498372c9"
+        },
+        "metadataSha256": "29955aee3d6e2076322d9b8d8b51f0ca15d0b161c8c5a609ecbf68f1138fc701",
+        "anchorRecordingId": "apple_music:1861578734",
+        "anchorArtistName": "Jonn Serrie",
+        "anchorTrackName": "Gentle, The Night"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Jonn Serrie",
+        "song": "And With You 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/6e/d6/146ed645-33f8-aedd-a942-8881e9d3ea5e/mzaf_3847403856479852108.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/ff/73/75ff7346-1666-8bda-450e-a3f69130066c/And_The_Stars_Go_With_You.jpg/600x600bb.jpg",
+        "release_date": "1987-01-01",
+        "duration_sec": "337.0",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gentle-the-night/1861578733?i=1861578734&uo=4",
+        "source_url": "https://music.apple.com/us/album/and-with-you-2/1861578733?i=1861579067&uo=4",
+        "recording_id": "apple_music:1861579067",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Jonn Serrie",
+        "song": "And With You 2",
+        "recordingUrl": "https://music.apple.com/us/album/and-with-you-2/1861578733?i=1861579067&uo=4",
+        "recordingId": "apple_music:1861579067",
+        "provider": "apple_music",
+        "appleTrackId": "1861579067",
+        "releaseTitle": "And The Stars Go With You",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/6e/d6/146ed645-33f8-aedd-a942-8881e9d3ea5e/mzaf_3847403856479852108.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gentle-the-night/1861578733?i=1861578734&uo=4",
+        "evidenceLabel": "And The Stars Go With You",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861578733",
+        "appleArtistId": "5297212",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/and-with-you-2/1861578733",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jonn Serrie"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:22:10.469Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/6e/d6/146ed645-33f8-aedd-a942-8881e9d3ea5e/mzaf_3847403856479852108.plus.aac.p.m4a",
+          "sha256": "cda4196b3829b3438d9d69f7f22738f721e454213f0003925963532f423bc147",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "522f0d665a8de36efcc12856e29515eae665eae8b3503a43cdbcd7e452e803f8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1986629503300903,
+          "checkedAt": "2026-12-18T03:22:10.469Z",
+          "recordingId": "apple_music:1861579067",
+          "artist": "Jonn Serrie",
+          "song": "And With You 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/6e/d6/146ed645-33f8-aedd-a942-8881e9d3ea5e/mzaf_3847403856479852108.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49304faba0ad3d73efe0c9b2be57dcbce707f91200bc7e2fbb1cbcf6b48c106c"
+        },
+        "metadataSha256": "29955aee3d6e2076322d9b8d8b51f0ca15d0b161c8c5a609ecbf68f1138fc701",
+        "anchorRecordingId": "apple_music:1861578734",
+        "anchorArtistName": "Jonn Serrie",
+        "anchorTrackName": "Gentle, The Night"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Lauge",
+        "song": "Pathfinder V",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/17/31/a717312c-82d6-24af-e36c-c4c796a6ae0b/mzaf_2245706710165471739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/7a/7d/287a7d6f-c71c-02af-500b-7fa5fdc86c20/616908054900.png/600x600bb.jpg",
+        "release_date": "2023-05-19",
+        "duration_sec": "431.592",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pathfinder-v/1884919795",
+        "source_url": "https://music.apple.com/us/album/pathfinder-v/1884919795?i=1884919797&uo=4",
+        "recording_id": "apple_music:1884919797",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Lauge",
+        "song": "Pathfinder V",
+        "recordingUrl": "https://music.apple.com/us/album/pathfinder-v/1884919795?i=1884919797&uo=4",
+        "recordingId": "apple_music:1884919797",
+        "provider": "apple_music",
+        "appleTrackId": "1884919797",
+        "releaseTitle": "Space Ambient",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/17/31/a717312c-82d6-24af-e36c-c4c796a6ae0b/mzaf_2245706710165471739.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pathfinder-v/1884919795",
+        "evidenceLabel": "Apple Music · Space Ambient",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1884919795",
+        "appleArtistId": "190942825",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pathfinder-v/1884919795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lauge"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:38.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/17/31/a717312c-82d6-24af-e36c-c4c796a6ae0b/mzaf_2245706710165471739.plus.aac.p.m4a",
+          "sha256": "ecde4eba75da833b43868b598f35fbb995b038f677a518fb10e753b15aaf65d9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8d8748c2780c3da388daa3b3eadce4ea1478b060978c3247805b11e67f4dd9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1825340080074107,
+          "checkedAt": "2026-12-18T03:17:38.077Z",
+          "recordingId": "apple_music:1884919797",
+          "artist": "Lauge",
+          "song": "Pathfinder V",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/17/31/a717312c-82d6-24af-e36c-c4c796a6ae0b/mzaf_2245706710165471739.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9abe1ed695c08684d6bf2a422bb14f2b2541e07c97bd958d811e7a85ae058b7b"
+        },
+        "metadataSha256": "be14d980147e9b1d80874983678820cdc1212f67184c7091ed4e3feb5f51af92"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Saros Sky",
+        "song": "Lonely Satellite",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/0f/0a590f8e-c02e-ab7a-646d-5859411cbe7b/mzaf_18003263650228162107.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/7a/7d/287a7d6f-c71c-02af-500b-7fa5fdc86c20/616908054900.png/600x600bb.jpg",
+        "release_date": "2021-01-08",
+        "duration_sec": "259.583",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lonely-satellite/1884919795",
+        "source_url": "https://music.apple.com/us/album/lonely-satellite/1884919795?i=1884920073&uo=4",
+        "recording_id": "apple_music:1884920073",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Saros Sky",
+        "song": "Lonely Satellite",
+        "recordingUrl": "https://music.apple.com/us/album/lonely-satellite/1884919795?i=1884920073&uo=4",
+        "recordingId": "apple_music:1884920073",
+        "provider": "apple_music",
+        "appleTrackId": "1884920073",
+        "releaseTitle": "Space Ambient",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/0f/0a590f8e-c02e-ab7a-646d-5859411cbe7b/mzaf_18003263650228162107.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lonely-satellite/1884919795",
+        "evidenceLabel": "Apple Music · Space Ambient",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1884919795",
+        "appleArtistId": "1545362796",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/lonely-satellite/1884919795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Saros Sky"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:40.479Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/0f/0a590f8e-c02e-ab7a-646d-5859411cbe7b/mzaf_18003263650228162107.plus.aac.p.m4a",
+          "sha256": "e8306e572eebed4e952c3c7a1280bade4706c4b205d7345a9a306d0572c36952",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8d8748c2780c3da388daa3b3eadce4ea1478b060978c3247805b11e67f4dd9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19156497198683,
+          "checkedAt": "2026-12-18T03:17:40.479Z",
+          "recordingId": "apple_music:1884920073",
+          "artist": "Saros Sky",
+          "song": "Lonely Satellite",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/0f/0a590f8e-c02e-ab7a-646d-5859411cbe7b/mzaf_18003263650228162107.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa7a490f940c12ab2b976305fb6be08e60f9d752056cfabc2e0b0865fbb1cc71"
+        },
+        "metadataSha256": "be14d980147e9b1d80874983678820cdc1212f67184c7091ed4e3feb5f51af92"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Applefish",
+        "song": "Space Walk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/d5/b6/1ed5b67a-b232-7455-eb0a-02baf8518823/mzaf_890275548691082360.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/7a/7d/287a7d6f-c71c-02af-500b-7fa5fdc86c20/616908054900.png/600x600bb.jpg",
+        "release_date": "2023-05-19",
+        "duration_sec": "294.629",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/space-walk/1884919795",
+        "source_url": "https://music.apple.com/us/album/space-walk/1884919795?i=1884920078&uo=4",
+        "recording_id": "apple_music:1884920078",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Applefish",
+        "song": "Space Walk",
+        "recordingUrl": "https://music.apple.com/us/album/space-walk/1884919795?i=1884920078&uo=4",
+        "recordingId": "apple_music:1884920078",
+        "provider": "apple_music",
+        "appleTrackId": "1884920078",
+        "releaseTitle": "Space Ambient",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/d5/b6/1ed5b67a-b232-7455-eb0a-02baf8518823/mzaf_890275548691082360.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/space-walk/1884919795",
+        "evidenceLabel": "Apple Music · Space Ambient",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1884919795",
+        "appleArtistId": "1455636281",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/space-walk/1884919795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Applefish"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:37.460Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/d5/b6/1ed5b67a-b232-7455-eb0a-02baf8518823/mzaf_890275548691082360.plus.aac.p.m4a",
+          "sha256": "3f63ad9d3c0d22ba1c0a4e72eda54f43a6ff2dfaeb68d35e8ea83dcf63cc4f69",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8d8748c2780c3da388daa3b3eadce4ea1478b060978c3247805b11e67f4dd9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182333561339399,
+          "checkedAt": "2026-12-18T03:17:37.460Z",
+          "recordingId": "apple_music:1884920078",
+          "artist": "Applefish",
+          "song": "Space Walk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/d5/b6/1ed5b67a-b232-7455-eb0a-02baf8518823/mzaf_890275548691082360.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c8821fd8e1a79807151284c5a74729052712ea60ef994313bf084bf5b8f075fe"
+        },
+        "metadataSha256": "be14d980147e9b1d80874983678820cdc1212f67184c7091ed4e3feb5f51af92"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Max Corbacho",
+        "song": "This Luminous Space",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/65/ede36562-e73d-54cc-e92e-6ff573ed6aa6/mzaf_10385313475892675467.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d4/1e/46/d41e4674-7148-e19c-be72-d3cb7c3829cf/mzi.jzqjrqut.jpg/600x600bb.jpg",
+        "release_date": "2008-11-25",
+        "duration_sec": "364.173",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/temple-of-dissolution/300815853?i=300815871&uo=4",
+        "source_url": "https://music.apple.com/us/album/this-luminous-space/300815853?i=300815854&uo=4",
+        "recording_id": "apple_music:300815854",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Max Corbacho",
+        "song": "This Luminous Space",
+        "recordingUrl": "https://music.apple.com/us/album/this-luminous-space/300815853?i=300815854&uo=4",
+        "recordingId": "apple_music:300815854",
+        "provider": "apple_music",
+        "appleTrackId": "300815854",
+        "releaseTitle": "BreathStream",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/65/ede36562-e73d-54cc-e92e-6ff573ed6aa6/mzaf_10385313475892675467.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/temple-of-dissolution/300815853?i=300815871&uo=4",
+        "evidenceLabel": "BreathStream",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "300815853",
+        "appleArtistId": "4074447",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/this-luminous-space/300815853",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Max Corbacho"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:58.503Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/65/ede36562-e73d-54cc-e92e-6ff573ed6aa6/mzaf_10385313475892675467.plus.aac.p.m4a",
+          "sha256": "1cb78948323ddb0242d74b78de5c95dbcff5725e7d6c958e4717ce8dba9ef6a6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "92b0912210e7730f6658af304d2c5c77ddac527c584ab09076b8230e197ecbc5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1481282226712053,
+          "checkedAt": "2026-12-18T03:25:58.503Z",
+          "recordingId": "apple_music:300815854",
+          "artist": "Max Corbacho",
+          "song": "This Luminous Space",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/65/ede36562-e73d-54cc-e92e-6ff573ed6aa6/mzaf_10385313475892675467.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31b00bcb21bd57efed888198ab42b2d7068d2b84bba5308a46251d656e964575"
+        },
+        "metadataSha256": "a8ede9ec715ed9a8fab068c9bdc42151d69f868ee03d39573a4e1bfdfdfa7a27",
+        "anchorRecordingId": "apple_music:300815871",
+        "anchorArtistName": "Max Corbacho",
+        "anchorTrackName": "Temple of Dissolution"
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Max Corbacho",
+        "song": "Act of Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/c0/74/c0c0744a-7b37-8a88-aeab-7a7da891cabe/mzaf_7214357217106448138.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d4/1e/46/d41e4674-7148-e19c-be72-d3cb7c3829cf/mzi.jzqjrqut.jpg/600x600bb.jpg",
+        "release_date": "2008-11-25",
+        "duration_sec": "508.16",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/temple-of-dissolution/300815853?i=300815871&uo=4",
+        "source_url": "https://music.apple.com/us/album/act-of-light/300815853?i=300815855&uo=4",
+        "recording_id": "apple_music:300815855",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Max Corbacho",
+        "song": "Act of Light",
+        "recordingUrl": "https://music.apple.com/us/album/act-of-light/300815853?i=300815855&uo=4",
+        "recordingId": "apple_music:300815855",
+        "provider": "apple_music",
+        "appleTrackId": "300815855",
+        "releaseTitle": "BreathStream",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/c0/74/c0c0744a-7b37-8a88-aeab-7a7da891cabe/mzaf_7214357217106448138.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/temple-of-dissolution/300815853?i=300815871&uo=4",
+        "evidenceLabel": "BreathStream",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "300815853",
+        "appleArtistId": "4074447",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/act-of-light/300815853",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Max Corbacho"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:26:03.115Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/c0/74/c0c0744a-7b37-8a88-aeab-7a7da891cabe/mzaf_7214357217106448138.plus.aac.p.m4a",
+          "sha256": "929921dbbe403db24748827a5c6b2bf0f05daaf848b0b77ad8cd409b0e4153a3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "92b0912210e7730f6658af304d2c5c77ddac527c584ab09076b8230e197ecbc5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1968887483418267,
+          "checkedAt": "2026-12-18T03:26:03.115Z",
+          "recordingId": "apple_music:300815855",
+          "artist": "Max Corbacho",
+          "song": "Act of Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/c0/74/c0c0744a-7b37-8a88-aeab-7a7da891cabe/mzaf_7214357217106448138.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3885ecbaa166df58d2c7a8b928bf804cbbc5a4b8074d1ea212c4b33e911eb6ad"
+        },
+        "metadataSha256": "a8ede9ec715ed9a8fab068c9bdc42151d69f868ee03d39573a4e1bfdfdfa7a27",
+        "anchorRecordingId": "apple_music:300815871",
+        "anchorArtistName": "Max Corbacho",
+        "anchorTrackName": "Temple of Dissolution"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T01:13:12.458Z",
+  "checkedAt": "2026-12-18T03:31:44.185Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1757843378",

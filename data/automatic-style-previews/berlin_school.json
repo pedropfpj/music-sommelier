@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "berlin_school",
-  "checkedAt": "2026-12-18T01:13:29.820Z",
+  "checkedAt": "2026-12-18T03:31:41.088Z",
   "records": [
     {
       "row": {
@@ -1275,6 +1275,2303 @@
         "metadataSha256": "62a89a869573783c1a2f21064d73099600e1eed4486124714b06a762df24c7f7",
         "matchBasis": "normalized artist and title, curated style, release review, duration within 2.1s",
         "priorDurationSec": 818
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Tangerine Dream",
+        "song": "Bois de Boulogne (Paris)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/2c/67/872c67c5-bdcf-ae7c-0686-0e1799ee9644/mzaf_2612349583691418174.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ce/8a/05/ce8a053a-fba9-4d26-8ae9-20af6bb6dc3d/5013929035522.jpg/600x600bb.jpg",
+        "release_date": "1985-05-01",
+        "duration_sec": "324.986",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/le-parc-l-a-streethawk/1494960795?i=1494960825&uo=4",
+        "source_url": "https://music.apple.com/br/album/bois-de-boulogne-paris/1494960795?i=1494960805&uo=4",
+        "recording_id": "apple_music:1494960805",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Tangerine Dream",
+        "song": "Bois de Boulogne (Paris)",
+        "recordingUrl": "https://music.apple.com/br/album/bois-de-boulogne-paris/1494960795?i=1494960805&uo=4",
+        "recordingId": "apple_music:1494960805",
+        "provider": "apple_music",
+        "appleTrackId": "1494960805",
+        "releaseTitle": "Le Parc",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/2c/67/872c67c5-bdcf-ae7c-0686-0e1799ee9644/mzaf_2612349583691418174.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/le-parc-l-a-streethawk/1494960795?i=1494960825&uo=4",
+        "evidenceLabel": "Le Parc",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1494960795",
+        "appleArtistId": "10507",
+        "applePrimaryGenre": "Eletrônica",
+        "metadataUrl": "https://music.apple.com/br/album/bois-de-boulogne-paris/1494960795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tangerine Dream"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:41.683Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/2c/67/872c67c5-bdcf-ae7c-0686-0e1799ee9644/mzaf_2612349583691418174.plus.aac.p.m4a",
+          "sha256": "f345a33c287dea046dfb1e5557c8bbd09600e4af94b0957f5ec61aeab075e34b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "27fbf7729f0551b61f41628ae957742f446fd7ec5bebf904b003fb956b2a44f8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.126184505001211,
+          "checkedAt": "2026-12-18T03:24:41.683Z",
+          "recordingId": "apple_music:1494960805",
+          "artist": "Tangerine Dream",
+          "song": "Bois de Boulogne (Paris)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/2c/67/872c67c5-bdcf-ae7c-0686-0e1799ee9644/mzaf_2612349583691418174.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc641d3e4c29b2b2de8842c9bf2f54edaecb9f17c301a993552dbbf6768a8183"
+        },
+        "metadataSha256": "fe62b12c30514aa3af17089e6ffbcda1601a01acc9c4343f2f849d3076533b11",
+        "anchorRecordingId": "apple_music:1494960825",
+        "anchorArtistName": "Tangerine Dream",
+        "anchorTrackName": "Le Parc"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Klaus Schulze",
+        "song": "Osiris - Pt. 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/30/3e/80/303e80ec-75c5-59f9-d37e-237275487414/mzaf_15754903267442744212.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a6/8d/77/a68d777b-d01e-e982-522b-2b42b66038c6/4001617098066.jpg/600x600bb.jpg",
+        "release_date": "2022-06-10",
+        "duration_sec": "384.094",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/seth-pt-3/1615801836?i=1615802127&uo=4",
+        "source_url": "https://music.apple.com/gb/album/osiris-pt-1/1615801836?i=1615801855&uo=4",
+        "recording_id": "apple_music:1615801855",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Klaus Schulze",
+        "song": "Osiris - Pt. 1",
+        "recordingUrl": "https://music.apple.com/gb/album/osiris-pt-1/1615801836?i=1615801855&uo=4",
+        "recordingId": "apple_music:1615801855",
+        "provider": "apple_music",
+        "appleTrackId": "1615801855",
+        "releaseTitle": "Deus Arrakis",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/30/3e/80/303e80ec-75c5-59f9-d37e-237275487414/mzaf_15754903267442744212.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/seth-pt-3/1615801836?i=1615802127&uo=4",
+        "evidenceLabel": "Deus Arrakis",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1615801836",
+        "appleArtistId": "4076183",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/osiris-pt-1/1615801836",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Klaus Schulze"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:12.850Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/30/3e/80/303e80ec-75c5-59f9-d37e-237275487414/mzaf_15754903267442744212.plus.aac.p.m4a",
+          "sha256": "0885fa3b9c5d36b6f49eb02404421131004fc71d2cad90dc37403fb0758a9843",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3a2cbf63b8c16aef461a5ed441756e7723c1a756fdfe06edcce43ee92c00db0d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139892500669565,
+          "checkedAt": "2026-12-18T03:20:12.850Z",
+          "recordingId": "apple_music:1615801855",
+          "artist": "Klaus Schulze",
+          "song": "Osiris - Pt. 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/30/3e/80/303e80ec-75c5-59f9-d37e-237275487414/mzaf_15754903267442744212.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "250b50897279320f47691145e6d9441fb6d1e9cf4c5a943ea33171860c95a0d6"
+        },
+        "metadataSha256": "62a89a869573783c1a2f21064d73099600e1eed4486124714b06a762df24c7f7",
+        "anchorRecordingId": "apple_music:1615802127",
+        "anchorArtistName": "Klaus Schulze",
+        "anchorTrackName": "Seth - Pt. 3"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Boris S.G",
+        "song": "Cold Sky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/b4/c6/2db4c630-db9b-28e8-2621-55747404e734/mzaf_17069917841389212534.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/79/3c/b8/793cb8ae-7ca5-b089-e7e4-8291576bb6cc/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-12",
+        "duration_sec": "1100.472",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cold-sky/1661775774",
+        "source_url": "https://music.apple.com/us/album/cold-sky/1661775774?i=1661775778&uo=4",
+        "recording_id": "apple_music:1661775778",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Boris S.G",
+        "song": "Cold Sky",
+        "recordingUrl": "https://music.apple.com/us/album/cold-sky/1661775774?i=1661775778&uo=4",
+        "recordingId": "apple_music:1661775778",
+        "provider": "apple_music",
+        "appleTrackId": "1661775778",
+        "releaseTitle": "Berlin School 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/b4/c6/2db4c630-db9b-28e8-2621-55747404e734/mzaf_17069917841389212534.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cold-sky/1661775774",
+        "evidenceLabel": "Apple Music · Berlin School 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1661775774",
+        "appleArtistId": "1148324022",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/cold-sky/1661775774",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boris S.G"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:46.834Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/b4/c6/2db4c630-db9b-28e8-2621-55747404e734/mzaf_17069917841389212534.plus.aac.p.m4a",
+          "sha256": "1daec36c263cbc343461501de05035213cd0720adc15715af63bbb47b5c87761",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "815a6fc52c803dfb95ede30844464cc7c1b967e00b6a1c92bd6ee0e0d7dda2cd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1391508936618586,
+          "checkedAt": "2026-12-18T03:17:46.834Z",
+          "recordingId": "apple_music:1661775778",
+          "artist": "Boris S.G",
+          "song": "Cold Sky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/b4/c6/2db4c630-db9b-28e8-2621-55747404e734/mzaf_17069917841389212534.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dee0947e9c0d50941d53f76443b889c8aa36c574aaf59bb49cfb3776d3137e5d"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Magmar Internationell C",
+        "song": "Split Vision",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/8b/97/738b979d-b314-fd6c-f643-63a7bcaac828/mzaf_14041377949890065913.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/77/18/55/771855c4-f7c5-5b5f-b79c-afb4bcdaddfc/735910316773_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-02-20",
+        "duration_sec": "294.066",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/visitors/1729387682?i=1729387684&uo=4",
+        "source_url": "https://music.apple.com/us/album/split-vision/1729387682?i=1729387686&uo=4",
+        "recording_id": "apple_music:1729387686",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Magmar Internationell C",
+        "song": "Split Vision",
+        "recordingUrl": "https://music.apple.com/us/album/split-vision/1729387682?i=1729387686&uo=4",
+        "recordingId": "apple_music:1729387686",
+        "provider": "apple_music",
+        "appleTrackId": "1729387686",
+        "releaseTitle": "Berlin School",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/8b/97/738b979d-b314-fd6c-f643-63a7bcaac828/mzaf_14041377949890065913.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/visitors/1729387682?i=1729387684&uo=4",
+        "evidenceLabel": "Berlin School",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729387682",
+        "appleArtistId": "1620771054",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/split-vision/1729387682",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magmar Internationell C"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:47.071Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/8b/97/738b979d-b314-fd6c-f643-63a7bcaac828/mzaf_14041377949890065913.plus.aac.p.m4a",
+          "sha256": "0c2d5eec81ed15f7d923eaaf07949a70ff54f86d1609ac4839e468f78e25f3d4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c05ec92623ecb93cc68f7dcf004621d6388d3afed817bbb3f9cee9229db34c83",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139551307668445,
+          "checkedAt": "2026-12-18T03:24:47.071Z",
+          "recordingId": "apple_music:1729387686",
+          "artist": "Magmar Internationell C",
+          "song": "Split Vision",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/73/8b/97/738b979d-b314-fd6c-f643-63a7bcaac828/mzaf_14041377949890065913.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8758505aa0ae13a9e2cf55038a6e023cdda4d129646f0aabe9bfddba1169bead"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1729387684",
+        "anchorArtistName": "Magmar Internationell C",
+        "anchorTrackName": "Visitors"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Magmar Internationell C",
+        "song": "Elysium Vocal Yan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/72/4b/d8/724bd837-f89e-6181-41c1-57bf96f88d2e/mzaf_17543377708336670585.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/77/18/55/771855c4-f7c5-5b5f-b79c-afb4bcdaddfc/735910316773_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-02-20",
+        "duration_sec": "380.875",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/visitors/1729387682?i=1729387684&uo=4",
+        "source_url": "https://music.apple.com/us/album/elysium-vocal-yan/1729387682?i=1729387687&uo=4",
+        "recording_id": "apple_music:1729387687",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Magmar Internationell C",
+        "song": "Elysium Vocal Yan",
+        "recordingUrl": "https://music.apple.com/us/album/elysium-vocal-yan/1729387682?i=1729387687&uo=4",
+        "recordingId": "apple_music:1729387687",
+        "provider": "apple_music",
+        "appleTrackId": "1729387687",
+        "releaseTitle": "Berlin School",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/72/4b/d8/724bd837-f89e-6181-41c1-57bf96f88d2e/mzaf_17543377708336670585.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/visitors/1729387682?i=1729387684&uo=4",
+        "evidenceLabel": "Berlin School",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729387682",
+        "appleArtistId": "1620771054",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/elysium-vocal-yan/1729387682",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magmar Internationell C"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:53.224Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/72/4b/d8/724bd837-f89e-6181-41c1-57bf96f88d2e/mzaf_17543377708336670585.plus.aac.p.m4a",
+          "sha256": "659203a3a7f0ad714755c061a11b43f9528785099fe766cefc6223e85faefe9f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c05ec92623ecb93cc68f7dcf004621d6388d3afed817bbb3f9cee9229db34c83",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1509425369982145,
+          "checkedAt": "2026-12-18T03:24:53.224Z",
+          "recordingId": "apple_music:1729387687",
+          "artist": "Magmar Internationell C",
+          "song": "Elysium Vocal Yan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/72/4b/d8/724bd837-f89e-6181-41c1-57bf96f88d2e/mzaf_17543377708336670585.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "640e2c4c2101e5bd7dae9c0c76438328deeaa5ccbe7b185f46fb056540fa6a71"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1729387684",
+        "anchorArtistName": "Magmar Internationell C",
+        "anchorTrackName": "Visitors"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Kurtz Mindfields",
+        "song": "Movements for the Great Visionary",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/14/a2/cc14a259-765b-5255-9ca5-20df166fffaa/mzaf_15443930727239724680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/f8/86/dff88645-8439-2073-af2f-d98f27f6a1cf/859790946391_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-08-09",
+        "duration_sec": "759.897",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783?i=1756782789&uo=4",
+        "source_url": "https://music.apple.com/us/album/movements-for-the-great-visionary/1756782783?i=1756782786&uo=4",
+        "recording_id": "apple_music:1756782786",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Kurtz Mindfields",
+        "song": "Movements for the Great Visionary",
+        "recordingUrl": "https://music.apple.com/us/album/movements-for-the-great-visionary/1756782783?i=1756782786&uo=4",
+        "recordingId": "apple_music:1756782786",
+        "provider": "apple_music",
+        "appleTrackId": "1756782786",
+        "releaseTitle": "Terpsichore, Ultimate Berlin School Tape",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/14/a2/cc14a259-765b-5255-9ca5-20df166fffaa/mzaf_15443930727239724680.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783?i=1756782789&uo=4",
+        "evidenceLabel": "Terpsichore, Ultimate Berlin School Tape",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1756782783",
+        "appleArtistId": "567416513",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/movements-for-the-great-visionary/1756782783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kurtz Mindfields"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:40.536Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/14/a2/cc14a259-765b-5255-9ca5-20df166fffaa/mzaf_15443930727239724680.plus.aac.p.m4a",
+          "sha256": "73ebb377f47c9e2d6aea577aa3878cdbb22b9c4266ff7a280f80c3d66d70eb4a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "932e480a75b0a516624005917b58db069f53ee6b9641462b4ca74c26f29a9a47",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1469576506717205,
+          "checkedAt": "2026-12-18T03:24:40.536Z",
+          "recordingId": "apple_music:1756782786",
+          "artist": "Kurtz Mindfields",
+          "song": "Movements for the Great Visionary",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/14/a2/cc14a259-765b-5255-9ca5-20df166fffaa/mzaf_15443930727239724680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8df9cbee7a67f62162a1f571f1502bdb7cab8161282033dcb4fef1082c002c2e"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1756782789",
+        "anchorArtistName": "Kurtz Mindfields",
+        "anchorTrackName": "Shipton Manor Mysterious Gate"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Kurtz Mindfields",
+        "song": "Thru Metamorphic Cosmic Transe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b9/48/6cb94890-cf08-4d6b-2796-17e08b2fe67c/mzaf_1326252792079804378.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/f8/86/dff88645-8439-2073-af2f-d98f27f6a1cf/859790946391_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-08-09",
+        "duration_sec": "751.06",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783?i=1756782789&uo=4",
+        "source_url": "https://music.apple.com/us/album/thru-metamorphic-cosmic-transe/1756782783?i=1756782795&uo=4",
+        "recording_id": "apple_music:1756782795",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Kurtz Mindfields",
+        "song": "Thru Metamorphic Cosmic Transe",
+        "recordingUrl": "https://music.apple.com/us/album/thru-metamorphic-cosmic-transe/1756782783?i=1756782795&uo=4",
+        "recordingId": "apple_music:1756782795",
+        "provider": "apple_music",
+        "appleTrackId": "1756782795",
+        "releaseTitle": "Terpsichore, Ultimate Berlin School Tape",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b9/48/6cb94890-cf08-4d6b-2796-17e08b2fe67c/mzaf_1326252792079804378.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783?i=1756782789&uo=4",
+        "evidenceLabel": "Terpsichore, Ultimate Berlin School Tape",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1756782783",
+        "appleArtistId": "567416513",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/thru-metamorphic-cosmic-transe/1756782783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kurtz Mindfields"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:49.390Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b9/48/6cb94890-cf08-4d6b-2796-17e08b2fe67c/mzaf_1326252792079804378.plus.aac.p.m4a",
+          "sha256": "47a87a11d914bf71e7f167edac35276b06a38c7e7105928e817c4d8340238e3a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "932e480a75b0a516624005917b58db069f53ee6b9641462b4ca74c26f29a9a47",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152773981007212,
+          "checkedAt": "2026-12-18T03:24:49.390Z",
+          "recordingId": "apple_music:1756782795",
+          "artist": "Kurtz Mindfields",
+          "song": "Thru Metamorphic Cosmic Transe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b9/48/6cb94890-cf08-4d6b-2796-17e08b2fe67c/mzaf_1326252792079804378.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb8d3d69fd22fa21b3d946fe7f5451514ccd4e720686ff7b84f301c4cbea1e8b"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1756782789",
+        "anchorArtistName": "Kurtz Mindfields",
+        "anchorTrackName": "Shipton Manor Mysterious Gate"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Stellarium",
+        "song": "Telestar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2f/2b/092f2bca-0a3a-28d9-79bf-a009673ab272/mzaf_4262115677785990358.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/37/11/923711de-be67-ade3-cfad-91b8d78dc96d/198999580471.jpg/600x600bb.jpg",
+        "release_date": "2024-12-17",
+        "duration_sec": "638.0",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sidereal-trailblazers/1785907732?i=1785907733&uo=4",
+        "source_url": "https://music.apple.com/us/album/telestar/1785907732?i=1785907736&uo=4",
+        "recording_id": "apple_music:1785907736",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Stellarium",
+        "song": "Telestar",
+        "recordingUrl": "https://music.apple.com/us/album/telestar/1785907732?i=1785907736&uo=4",
+        "recordingId": "apple_music:1785907736",
+        "provider": "apple_music",
+        "appleTrackId": "1785907736",
+        "releaseTitle": "Infinite Vector",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2f/2b/092f2bca-0a3a-28d9-79bf-a009673ab272/mzaf_4262115677785990358.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sidereal-trailblazers/1785907732?i=1785907733&uo=4",
+        "evidenceLabel": "Infinite Vector",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1785907732",
+        "appleArtistId": "1677045563",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/telestar/1785907732",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stellarium"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:43.801Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2f/2b/092f2bca-0a3a-28d9-79bf-a009673ab272/mzaf_4262115677785990358.plus.aac.p.m4a",
+          "sha256": "c808bb984b74808a88e6f206604ce337b1c567f0d95c8492eafae3985f976c6c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "533dd9ba576ef9904ce4754493c2cac3bed52b0d14ddadb676d831610c6e588e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1039919126755295,
+          "checkedAt": "2026-12-18T03:24:43.801Z",
+          "recordingId": "apple_music:1785907736",
+          "artist": "Stellarium",
+          "song": "Telestar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/2f/2b/092f2bca-0a3a-28d9-79bf-a009673ab272/mzaf_4262115677785990358.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "172d916bbb99b1beda0642de6d0dd856c8a4173d65f6891ee47fd286ea60c655"
+        },
+        "metadataSha256": "610d4d8e7a44d2968e57c341062569bc04e53dfd4575b50bae46bfd9f5694e81",
+        "anchorRecordingId": "apple_music:1785907733",
+        "anchorArtistName": "Stellarium",
+        "anchorTrackName": "Sidereal Trailblazers"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Stellarium",
+        "song": "Passage to Circinus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/f7/5b/03f75bee-14c7-7469-a599-43c2293ad708/mzaf_10509255535324030280.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/37/11/923711de-be67-ade3-cfad-91b8d78dc96d/198999580471.jpg/600x600bb.jpg",
+        "release_date": "2024-12-17",
+        "duration_sec": "550.37",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sidereal-trailblazers/1785907732?i=1785907733&uo=4",
+        "source_url": "https://music.apple.com/us/album/passage-to-circinus/1785907732?i=1785907737&uo=4",
+        "recording_id": "apple_music:1785907737",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Stellarium",
+        "song": "Passage to Circinus",
+        "recordingUrl": "https://music.apple.com/us/album/passage-to-circinus/1785907732?i=1785907737&uo=4",
+        "recordingId": "apple_music:1785907737",
+        "provider": "apple_music",
+        "appleTrackId": "1785907737",
+        "releaseTitle": "Infinite Vector",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/f7/5b/03f75bee-14c7-7469-a599-43c2293ad708/mzaf_10509255535324030280.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sidereal-trailblazers/1785907732?i=1785907733&uo=4",
+        "evidenceLabel": "Infinite Vector",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1785907732",
+        "appleArtistId": "1677045563",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/passage-to-circinus/1785907732",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stellarium"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:49.639Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/f7/5b/03f75bee-14c7-7469-a599-43c2293ad708/mzaf_10509255535324030280.plus.aac.p.m4a",
+          "sha256": "dbc47bb1854ee477e9ea31a38e3f73704073449290c721adf8cc06804e0cc936",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "533dd9ba576ef9904ce4754493c2cac3bed52b0d14ddadb676d831610c6e588e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147371596662842,
+          "checkedAt": "2026-12-18T03:24:49.639Z",
+          "recordingId": "apple_music:1785907737",
+          "artist": "Stellarium",
+          "song": "Passage to Circinus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/f7/5b/03f75bee-14c7-7469-a599-43c2293ad708/mzaf_10509255535324030280.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "459fc7b07de70fbb6080967a663cb8102587d935ad6393c43d522d25aa008852"
+        },
+        "metadataSha256": "610d4d8e7a44d2968e57c341062569bc04e53dfd4575b50bae46bfd9f5694e81",
+        "anchorRecordingId": "apple_music:1785907733",
+        "anchorArtistName": "Stellarium",
+        "anchorTrackName": "Sidereal Trailblazers"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Alba Ecstasy",
+        "song": "Reverie One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/70/7c/88707cf0-58cd-7734-b78d-555f94b053c4/mzaf_571151649481601774.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/1b/b4/e21bb4ca-7fc9-8262-1c5c-eb6c955b27f4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-02-20",
+        "duration_sec": "760.92",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reverie-zero/1798069059?i=1798069061&uo=4",
+        "source_url": "https://music.apple.com/us/album/reverie-one/1798069059?i=1798069063&uo=4",
+        "recording_id": "apple_music:1798069063",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Alba Ecstasy",
+        "song": "Reverie One",
+        "recordingUrl": "https://music.apple.com/us/album/reverie-one/1798069059?i=1798069063&uo=4",
+        "recordingId": "apple_music:1798069063",
+        "provider": "apple_music",
+        "appleTrackId": "1798069063",
+        "releaseTitle": "Berlin School Reveries, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/70/7c/88707cf0-58cd-7734-b78d-555f94b053c4/mzaf_571151649481601774.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reverie-zero/1798069059?i=1798069061&uo=4",
+        "evidenceLabel": "Berlin School Reveries, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798069059",
+        "appleArtistId": "1081740908",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/reverie-one/1798069059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alba Ecstasy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:45.762Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/70/7c/88707cf0-58cd-7734-b78d-555f94b053c4/mzaf_571151649481601774.plus.aac.p.m4a",
+          "sha256": "7def82fce38af69b81b1c7ddea1c7d19cdd4b9960e9f9fc6122a6158154eed16",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b9cc0ea5d01c0458691f4eaa42fa8d3e4b563c67354e3151c2fd220907533e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1957536313233046,
+          "checkedAt": "2026-12-18T03:24:45.762Z",
+          "recordingId": "apple_music:1798069063",
+          "artist": "Alba Ecstasy",
+          "song": "Reverie One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/70/7c/88707cf0-58cd-7734-b78d-555f94b053c4/mzaf_571151649481601774.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b06d469a26ccd3c02951375f4187c13d0f5e37565def66b4864d10dd32712bd4"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1798069061",
+        "anchorArtistName": "Alba Ecstasy",
+        "anchorTrackName": "Reverie Zero"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Alba Ecstasy",
+        "song": "Reverie Three",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/62/86/8f6286c7-2d89-a1eb-07ae-bf46dabd9838/mzaf_13268844595722991265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/1b/b4/e21bb4ca-7fc9-8262-1c5c-eb6c955b27f4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-02-20",
+        "duration_sec": "891.575",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reverie-zero/1798069059?i=1798069061&uo=4",
+        "source_url": "https://music.apple.com/us/album/reverie-three/1798069059?i=1798069065&uo=4",
+        "recording_id": "apple_music:1798069065",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Alba Ecstasy",
+        "song": "Reverie Three",
+        "recordingUrl": "https://music.apple.com/us/album/reverie-three/1798069059?i=1798069065&uo=4",
+        "recordingId": "apple_music:1798069065",
+        "provider": "apple_music",
+        "appleTrackId": "1798069065",
+        "releaseTitle": "Berlin School Reveries, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/62/86/8f6286c7-2d89-a1eb-07ae-bf46dabd9838/mzaf_13268844595722991265.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reverie-zero/1798069059?i=1798069061&uo=4",
+        "evidenceLabel": "Berlin School Reveries, Vol. 1",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798069059",
+        "appleArtistId": "1081740908",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/reverie-three/1798069059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alba Ecstasy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:51.694Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/62/86/8f6286c7-2d89-a1eb-07ae-bf46dabd9838/mzaf_13268844595722991265.plus.aac.p.m4a",
+          "sha256": "4895538df98e2003b30da65b62dfb140dba0ff446ea3fe47f7cda819f684f118",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b9cc0ea5d01c0458691f4eaa42fa8d3e4b563c67354e3151c2fd220907533e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1520077666583615,
+          "checkedAt": "2026-12-18T03:24:51.694Z",
+          "recordingId": "apple_music:1798069065",
+          "artist": "Alba Ecstasy",
+          "song": "Reverie Three",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/62/86/8f6286c7-2d89-a1eb-07ae-bf46dabd9838/mzaf_13268844595722991265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cfece7b18ea0bd06c3070b05e79cce18a767473383b31fa6e1516f8b05da199"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1798069061",
+        "anchorArtistName": "Alba Ecstasy",
+        "anchorTrackName": "Reverie Zero"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Martin Stürtzer",
+        "song": "Supernova Shell",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ac/68/eeac686f-8a4f-afb0-b0c0-74f8b6a53d7f/mzaf_13703937469962067603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/fc/98/f9fc9886-36ed-caf5-5ffd-26013cf1073d/199800545085.jpg/600x600bb.jpg",
+        "release_date": "2025-09-02",
+        "duration_sec": "426.0",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/interstellar-medium/1840096188?i=1840096189&uo=4",
+        "source_url": "https://music.apple.com/us/album/supernova-shell/1840096188?i=1840096191&uo=4",
+        "recording_id": "apple_music:1840096191",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Martin Stürtzer",
+        "song": "Supernova Shell",
+        "recordingUrl": "https://music.apple.com/us/album/supernova-shell/1840096188?i=1840096191&uo=4",
+        "recordingId": "apple_music:1840096191",
+        "provider": "apple_music",
+        "appleTrackId": "1840096191",
+        "releaseTitle": "Protostar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ac/68/eeac686f-8a4f-afb0-b0c0-74f8b6a53d7f/mzaf_13703937469962067603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/interstellar-medium/1840096188?i=1840096189&uo=4",
+        "evidenceLabel": "Protostar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840096188",
+        "appleArtistId": "1482053224",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/supernova-shell/1840096188",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Stürtzer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:45.303Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ac/68/eeac686f-8a4f-afb0-b0c0-74f8b6a53d7f/mzaf_13703937469962067603.plus.aac.p.m4a",
+          "sha256": "93fb489cbb71691987a8ca1f3ef79e61b42587736507db1cada969452a7dede7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6be8c3d7af9a8487a08a6c3a8068dc36e32e5504e833402de57cc4504e768e53",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.155397045670399,
+          "checkedAt": "2026-12-18T03:24:45.303Z",
+          "recordingId": "apple_music:1840096191",
+          "artist": "Martin Stürtzer",
+          "song": "Supernova Shell",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ac/68/eeac686f-8a4f-afb0-b0c0-74f8b6a53d7f/mzaf_13703937469962067603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45e86998f3a61defa3829df915b5bf1d76fe72a4b5235d244d872a27482eecf2"
+        },
+        "metadataSha256": "b098c7a114c1ca44a2d20259d88cb9d8aa277fb86420dc23cf487298ee873d61",
+        "anchorRecordingId": "apple_music:1840096189",
+        "anchorArtistName": "Martin Stürtzer",
+        "anchorTrackName": "Interstellar Medium"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Martin Stürtzer",
+        "song": "Heliosphere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/8d/50/848d50ad-8544-213f-6724-a4fc9ed880ef/mzaf_17631614288649687843.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/fc/98/f9fc9886-36ed-caf5-5ffd-26013cf1073d/199800545085.jpg/600x600bb.jpg",
+        "release_date": "2025-09-02",
+        "duration_sec": "486.0",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/interstellar-medium/1840096188?i=1840096189&uo=4",
+        "source_url": "https://music.apple.com/us/album/heliosphere/1840096188?i=1840096192&uo=4",
+        "recording_id": "apple_music:1840096192",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Martin Stürtzer",
+        "song": "Heliosphere",
+        "recordingUrl": "https://music.apple.com/us/album/heliosphere/1840096188?i=1840096192&uo=4",
+        "recordingId": "apple_music:1840096192",
+        "provider": "apple_music",
+        "appleTrackId": "1840096192",
+        "releaseTitle": "Protostar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/8d/50/848d50ad-8544-213f-6724-a4fc9ed880ef/mzaf_17631614288649687843.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/interstellar-medium/1840096188?i=1840096189&uo=4",
+        "evidenceLabel": "Protostar",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840096188",
+        "appleArtistId": "1482053224",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/heliosphere/1840096188",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Stürtzer"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:51.099Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/8d/50/848d50ad-8544-213f-6724-a4fc9ed880ef/mzaf_17631614288649687843.plus.aac.p.m4a",
+          "sha256": "fcb911939e67f2dee46266f1213708a3eca5e716940e4819f882d9d140d18f77",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6be8c3d7af9a8487a08a6c3a8068dc36e32e5504e833402de57cc4504e768e53",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1349370946693735,
+          "checkedAt": "2026-12-18T03:24:51.099Z",
+          "recordingId": "apple_music:1840096192",
+          "artist": "Martin Stürtzer",
+          "song": "Heliosphere",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/8d/50/848d50ad-8544-213f-6724-a4fc9ed880ef/mzaf_17631614288649687843.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ff5ec3d16c78f4e2767b70b85ef4afff67d8a68ad762210eab1ac08c9fd062c"
+        },
+        "metadataSha256": "b098c7a114c1ca44a2d20259d88cb9d8aa277fb86420dc23cf487298ee873d61",
+        "anchorRecordingId": "apple_music:1840096189",
+        "anchorArtistName": "Martin Stürtzer",
+        "anchorTrackName": "Interstellar Medium"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "AstroCycle",
+        "song": "Event Horizon Dreams",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/cc/58/e9cc580d-a7ba-d1e1-b45f-3eb13a08fed0/mzaf_17840963096359824152.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/95/ca/f495cae1-29f8-cef2-978f-99e44f6019b3/199502463663_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-09-24",
+        "duration_sec": "251.0",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nebular-drift/1840702095?i=1840702346&uo=4",
+        "source_url": "https://music.apple.com/us/album/event-horizon-dreams/1840702095?i=1840702096&uo=4",
+        "recording_id": "apple_music:1840702096",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "AstroCycle",
+        "song": "Event Horizon Dreams",
+        "recordingUrl": "https://music.apple.com/us/album/event-horizon-dreams/1840702095?i=1840702096&uo=4",
+        "recordingId": "apple_music:1840702096",
+        "provider": "apple_music",
+        "appleTrackId": "1840702096",
+        "releaseTitle": "Cosmic Currents (Berlin School Journeys)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/cc/58/e9cc580d-a7ba-d1e1-b45f-3eb13a08fed0/mzaf_17840963096359824152.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nebular-drift/1840702095?i=1840702346&uo=4",
+        "evidenceLabel": "Cosmic Currents (Berlin School Journeys)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840702095",
+        "appleArtistId": "1815632346",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/event-horizon-dreams/1840702095",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AstroCycle"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:44.124Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/cc/58/e9cc580d-a7ba-d1e1-b45f-3eb13a08fed0/mzaf_17840963096359824152.plus.aac.p.m4a",
+          "sha256": "6ee200d97aa8aaaa21ff9dce6062c141de9bdc42cd9676b66917f9378607f08c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "da96608aa561d89b2414cfefc6fe9abb9d1438973219fa1525e7c3d6d28a7b57",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1546618623347262,
+          "checkedAt": "2026-12-18T03:24:44.124Z",
+          "recordingId": "apple_music:1840702096",
+          "artist": "AstroCycle",
+          "song": "Event Horizon Dreams",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/cc/58/e9cc580d-a7ba-d1e1-b45f-3eb13a08fed0/mzaf_17840963096359824152.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c1470626222fbdf0c11bfa42f3c427f95e42524df5f86346e668402b238ad6f2"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1840702346",
+        "anchorArtistName": "AstroCycle",
+        "anchorTrackName": "Nebular Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "AstroCycle",
+        "song": "Stellar Reflections",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/67/a3/e667a306-c1d6-ac9e-92e1-d9958c184eca/mzaf_7028511383915002253.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/95/ca/f495cae1-29f8-cef2-978f-99e44f6019b3/199502463663_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-09-24",
+        "duration_sec": "258.72",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nebular-drift/1840702095?i=1840702346&uo=4",
+        "source_url": "https://music.apple.com/us/album/stellar-reflections/1840702095?i=1840702097&uo=4",
+        "recording_id": "apple_music:1840702097",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "AstroCycle",
+        "song": "Stellar Reflections",
+        "recordingUrl": "https://music.apple.com/us/album/stellar-reflections/1840702095?i=1840702097&uo=4",
+        "recordingId": "apple_music:1840702097",
+        "provider": "apple_music",
+        "appleTrackId": "1840702097",
+        "releaseTitle": "Cosmic Currents (Berlin School Journeys)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/67/a3/e667a306-c1d6-ac9e-92e1-d9958c184eca/mzaf_7028511383915002253.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nebular-drift/1840702095?i=1840702346&uo=4",
+        "evidenceLabel": "Cosmic Currents (Berlin School Journeys)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840702095",
+        "appleArtistId": "1815632346",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/stellar-reflections/1840702095",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AstroCycle"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:46.080Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/67/a3/e667a306-c1d6-ac9e-92e1-d9958c184eca/mzaf_7028511383915002253.plus.aac.p.m4a",
+          "sha256": "5619dfc301407fb629faac876be295f4222e0e13de6ccf4694dfb897bc53a1c5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "da96608aa561d89b2414cfefc6fe9abb9d1438973219fa1525e7c3d6d28a7b57",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1750253283333665,
+          "checkedAt": "2026-12-18T03:24:46.080Z",
+          "recordingId": "apple_music:1840702097",
+          "artist": "AstroCycle",
+          "song": "Stellar Reflections",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/67/a3/e667a306-c1d6-ac9e-92e1-d9958c184eca/mzaf_7028511383915002253.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ab12af19c474bc200a7abfba214b28cc4d86e9f59ae573b50fe1c55e8449607"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1840702346",
+        "anchorArtistName": "AstroCycle",
+        "anchorTrackName": "Nebular Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "MHG",
+        "song": "Still, It Begins",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/eb/0d/98eb0d4a-7a6c-d135-87f2-91a12a63d51d/mzaf_11694464915528236897.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/be/31/97be3159-275c-eadc-7a3f-ec5adc62467a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-06",
+        "duration_sec": "385.0",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/watch-out/1864552166?i=1864552171&uo=4",
+        "source_url": "https://music.apple.com/us/album/still-it-begins/1864552166?i=1864552167&uo=4",
+        "recording_id": "apple_music:1864552167",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "MHG",
+        "song": "Still, It Begins",
+        "recordingUrl": "https://music.apple.com/us/album/still-it-begins/1864552166?i=1864552167&uo=4",
+        "recordingId": "apple_music:1864552167",
+        "provider": "apple_music",
+        "appleTrackId": "1864552167",
+        "releaseTitle": "Tree : Berlin School in Seoul",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/eb/0d/98eb0d4a-7a6c-d135-87f2-91a12a63d51d/mzaf_11694464915528236897.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/watch-out/1864552166?i=1864552171&uo=4",
+        "evidenceLabel": "Tree : Berlin School in Seoul",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1864552166",
+        "appleArtistId": "1863217250",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/still-it-begins/1864552166",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MHG"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:43.498Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/eb/0d/98eb0d4a-7a6c-d135-87f2-91a12a63d51d/mzaf_11694464915528236897.plus.aac.p.m4a",
+          "sha256": "a305c74156ddb7d719473d053001f2f812084e5671a05790d22bde2eac321859",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2c114e0f9f9d8b2a2ed36d4196f938f2312133e6a728621d902479f8b3c1d740",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1815581016778505,
+          "checkedAt": "2026-12-18T03:24:43.498Z",
+          "recordingId": "apple_music:1864552167",
+          "artist": "MHG",
+          "song": "Still, It Begins",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/eb/0d/98eb0d4a-7a6c-d135-87f2-91a12a63d51d/mzaf_11694464915528236897.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8618bc4ee307911efbf48e8afe4c14313e3e5e9ae42b0239588f8ce965469af6"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1864552171",
+        "anchorArtistName": "MHG",
+        "anchorTrackName": "Watch Out"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "MHG",
+        "song": "Somewhere over the cloud",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/a4/69/43a469db-6a1c-075c-a932-0983292e4e3e/mzaf_9862860520160372593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/be/31/97be3159-275c-eadc-7a3f-ec5adc62467a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-06",
+        "duration_sec": "361.44",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/watch-out/1864552166?i=1864552171&uo=4",
+        "source_url": "https://music.apple.com/us/album/somewhere-over-the-cloud/1864552166?i=1864552168&uo=4",
+        "recording_id": "apple_music:1864552168",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "MHG",
+        "song": "Somewhere over the cloud",
+        "recordingUrl": "https://music.apple.com/us/album/somewhere-over-the-cloud/1864552166?i=1864552168&uo=4",
+        "recordingId": "apple_music:1864552168",
+        "provider": "apple_music",
+        "appleTrackId": "1864552168",
+        "releaseTitle": "Tree : Berlin School in Seoul",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/a4/69/43a469db-6a1c-075c-a932-0983292e4e3e/mzaf_9862860520160372593.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/watch-out/1864552166?i=1864552171&uo=4",
+        "evidenceLabel": "Tree : Berlin School in Seoul",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1864552166",
+        "appleArtistId": "1863217250",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/somewhere-over-the-cloud/1864552166",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MHG"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:48.116Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/a4/69/43a469db-6a1c-075c-a932-0983292e4e3e/mzaf_9862860520160372593.plus.aac.p.m4a",
+          "sha256": "2d8fd0e05b8be4422685a66819f598c49b2676002c194526944cfd9fbf9b7eb6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2c114e0f9f9d8b2a2ed36d4196f938f2312133e6a728621d902479f8b3c1d740",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157038688662027,
+          "checkedAt": "2026-12-18T03:24:48.116Z",
+          "recordingId": "apple_music:1864552168",
+          "artist": "MHG",
+          "song": "Somewhere over the cloud",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/a4/69/43a469db-6a1c-075c-a932-0983292e4e3e/mzaf_9862860520160372593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0966bde8eeba3aa66e8f371b988a6b9e380a391fd08789b5bc183333c36ee71f"
+        },
+        "metadataSha256": "f0b541e5a20b07b06e6a3dbd8cd6b51a5f3e48eeee375e2abc28f9b25d18856f",
+        "anchorRecordingId": "apple_music:1864552171",
+        "anchorArtistName": "MHG",
+        "anchorTrackName": "Watch Out"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Steve Roach",
+        "song": "Seeking",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/52/e9/2252e97d-9868-e94e-3998-d2a86742b980/mzaf_16166351738359909626.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/bc/a9/16/bca9164d-dd33-b961-eba5-b039a8bd4380/617026021829.jpg/600x600bb.jpg",
+        "release_date": "1986-01-01",
+        "duration_sec": "334.733",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/arrival/616155037?i=616155529&uo=4",
+        "source_url": "https://music.apple.com/gb/album/seeking/616155037?i=616155530&uo=4",
+        "recording_id": "apple_music:616155530",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Steve Roach",
+        "song": "Seeking",
+        "recordingUrl": "https://music.apple.com/gb/album/seeking/616155037?i=616155530&uo=4",
+        "recordingId": "apple_music:616155530",
+        "provider": "apple_music",
+        "appleTrackId": "616155530",
+        "releaseTitle": "Empetus (Deluxe)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/52/e9/2252e97d-9868-e94e-3998-d2a86742b980/mzaf_16166351738359909626.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/arrival/616155037?i=616155529&uo=4",
+        "evidenceLabel": "Empetus (Deluxe)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "616155037",
+        "appleArtistId": "65072137",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/seeking/616155037",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Roach"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:42.411Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/52/e9/2252e97d-9868-e94e-3998-d2a86742b980/mzaf_16166351738359909626.plus.aac.p.m4a",
+          "sha256": "0ad29d6f41853f5bb158a92affba45cb22e1abea1642857bbc5c0d0cc673347b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c3ec5c6b692530c27bae77b23172af6e656aa844929f6c4cf2894a4a4569631",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.156049248662925,
+          "checkedAt": "2026-12-18T03:24:42.411Z",
+          "recordingId": "apple_music:616155530",
+          "artist": "Steve Roach",
+          "song": "Seeking",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/52/e9/2252e97d-9868-e94e-3998-d2a86742b980/mzaf_16166351738359909626.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "acd9b10c8519375d4eb1841310fb50bccd867c21489c99388f7c872c2d054384"
+        },
+        "metadataSha256": "7657dd2793ef46b2f5c04a91181587cad90d0e129145f9b0a9dde0aa25cec013",
+        "anchorRecordingId": "apple_music:616155529",
+        "anchorArtistName": "Steve Roach",
+        "anchorTrackName": "Arrival"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Steve Roach",
+        "song": "Twilight Heat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/45/8a/25458a3a-8d38-35c8-4bd9-06482badd880/mzaf_7565022816231532797.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/bc/a9/16/bca9164d-dd33-b961-eba5-b039a8bd4380/617026021829.jpg/600x600bb.jpg",
+        "release_date": "1986-01-01",
+        "duration_sec": "195.467",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/arrival/616155037?i=616155529&uo=4",
+        "source_url": "https://music.apple.com/gb/album/twilight-heat/616155037?i=616155533&uo=4",
+        "recording_id": "apple_music:616155533",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Steve Roach",
+        "song": "Twilight Heat",
+        "recordingUrl": "https://music.apple.com/gb/album/twilight-heat/616155037?i=616155533&uo=4",
+        "recordingId": "apple_music:616155533",
+        "provider": "apple_music",
+        "appleTrackId": "616155533",
+        "releaseTitle": "Empetus (Deluxe)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/45/8a/25458a3a-8d38-35c8-4bd9-06482badd880/mzaf_7565022816231532797.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/arrival/616155037?i=616155529&uo=4",
+        "evidenceLabel": "Empetus (Deluxe)",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "616155037",
+        "appleArtistId": "65072137",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/twilight-heat/616155037",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Roach"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:52.416Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/45/8a/25458a3a-8d38-35c8-4bd9-06482badd880/mzaf_7565022816231532797.plus.aac.p.m4a",
+          "sha256": "24b0e8bf4186f7418051fb90f751a466d6a2697697b347dcd2c6d8fe9047e0fb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c3ec5c6b692530c27bae77b23172af6e656aa844929f6c4cf2894a4a4569631",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1961851703326176,
+          "checkedAt": "2026-12-18T03:24:52.416Z",
+          "recordingId": "apple_music:616155533",
+          "artist": "Steve Roach",
+          "song": "Twilight Heat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/45/8a/25458a3a-8d38-35c8-4bd9-06482badd880/mzaf_7565022816231532797.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e8ea24ff1f1a5ac99a59f43a6040791cc2b2997c408ffb2186bbf290fc1b02f"
+        },
+        "metadataSha256": "7657dd2793ef46b2f5c04a91181587cad90d0e129145f9b0a9dde0aa25cec013",
+        "anchorRecordingId": "apple_music:616155529",
+        "anchorArtistName": "Steve Roach",
+        "anchorTrackName": "Arrival"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Sylvain Carel",
+        "song": "Rites beneath the Silver Moon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/5a/21/1e5a2136-45f8-496d-dfd6-9fb1c689630c/mzaf_2677852051273544277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/64/e3/6564e320-ef07-d82f-d767-edc248cb9891/5064030032948_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-21",
+        "duration_sec": "320.201",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gateway-to-the-other-world/6796362644?i=6796362645&uo=4",
+        "source_url": "https://music.apple.com/us/album/rites-beneath-the-silver-moon/6796362644?i=6796362646&uo=4",
+        "recording_id": "apple_music:6796362646",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Sylvain Carel",
+        "song": "Rites beneath the Silver Moon",
+        "recordingUrl": "https://music.apple.com/us/album/rites-beneath-the-silver-moon/6796362644?i=6796362646&uo=4",
+        "recordingId": "apple_music:6796362646",
+        "provider": "apple_music",
+        "appleTrackId": "6796362646",
+        "releaseTitle": "Naharim, the lost city",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/5a/21/1e5a2136-45f8-496d-dfd6-9fb1c689630c/mzaf_2677852051273544277.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gateway-to-the-other-world/6796362644?i=6796362645&uo=4",
+        "evidenceLabel": "Naharim, the lost city",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6796362644",
+        "appleArtistId": "429878018",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rites-beneath-the-silver-moon/6796362644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvain Carel"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:43.779Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/5a/21/1e5a2136-45f8-496d-dfd6-9fb1c689630c/mzaf_2677852051273544277.plus.aac.p.m4a",
+          "sha256": "637f062837a53afeb00cad31d8640c690fd05c8c3644c7e7c2352732f3e65f37",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e387e4136ed84fb4980dd3c57c1d0caa5f525255e2bfc1b5742072c207424274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171005835988974,
+          "checkedAt": "2026-12-18T03:24:43.779Z",
+          "recordingId": "apple_music:6796362646",
+          "artist": "Sylvain Carel",
+          "song": "Rites beneath the Silver Moon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/5a/21/1e5a2136-45f8-496d-dfd6-9fb1c689630c/mzaf_2677852051273544277.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a1cc7afc4ed3a1a5cd4a3633ab0b7a068baeba1692f2a9f7b7dc8efc2740c22e"
+        },
+        "metadataSha256": "bf8dc651047df1f6dcbc501219c61af4a8023a937ca22fb1ea8bc1c65d0dea2d",
+        "anchorRecordingId": "apple_music:6796362645",
+        "anchorArtistName": "Sylvain Carel",
+        "anchorTrackName": "Gateway to the Other World"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Sylvain Carel",
+        "song": "A World Beyond",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/08/75/1e087580-b4b1-6828-2a4a-a39dff3460b2/mzaf_12268036193667391502.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/64/e3/6564e320-ef07-d82f-d767-edc248cb9891/5064030032948_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-21",
+        "duration_sec": "399.842",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gateway-to-the-other-world/6796362644?i=6796362645&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-world-beyond/6796362644?i=6796362647&uo=4",
+        "recording_id": "apple_music:6796362647",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Sylvain Carel",
+        "song": "A World Beyond",
+        "recordingUrl": "https://music.apple.com/us/album/a-world-beyond/6796362644?i=6796362647&uo=4",
+        "recordingId": "apple_music:6796362647",
+        "provider": "apple_music",
+        "appleTrackId": "6796362647",
+        "releaseTitle": "Naharim, the lost city",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/08/75/1e087580-b4b1-6828-2a4a-a39dff3460b2/mzaf_12268036193667391502.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gateway-to-the-other-world/6796362644?i=6796362645&uo=4",
+        "evidenceLabel": "Naharim, the lost city",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6796362644",
+        "appleArtistId": "429878018",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/a-world-beyond/6796362644",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sylvain Carel"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:49.087Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/08/75/1e087580-b4b1-6828-2a4a-a39dff3460b2/mzaf_12268036193667391502.plus.aac.p.m4a",
+          "sha256": "9eb088e90460d88e739355cc2f23a5b76fa30a8d8d7b146addbb547349e3cb0b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e387e4136ed84fb4980dd3c57c1d0caa5f525255e2bfc1b5742072c207424274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149172693673802,
+          "checkedAt": "2026-12-18T03:24:49.087Z",
+          "recordingId": "apple_music:6796362647",
+          "artist": "Sylvain Carel",
+          "song": "A World Beyond",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/08/75/1e087580-b4b1-6828-2a4a-a39dff3460b2/mzaf_12268036193667391502.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a73b0dcedf98eca3938ab0a15e4ae269151cdc3997438d9752975853985f644e"
+        },
+        "metadataSha256": "bf8dc651047df1f6dcbc501219c61af4a8023a937ca22fb1ea8bc1c65d0dea2d",
+        "anchorRecordingId": "apple_music:6796362645",
+        "anchorArtistName": "Sylvain Carel",
+        "anchorTrackName": "Gateway to the Other World"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Apoptygma Berzerk",
+        "song": "For Now We See Through A Glass, Darkly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/a6/90/f5a69081-963b-fc66-3f68-cec0259be357/mzaf_8340419471054266319.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/92/1f/22921fb3-86bb-7bb1-d0ee-92d55c9736b0/4260497330134.jpg/600x600bb.jpg",
+        "release_date": "2016-10-07",
+        "duration_sec": "510.067",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-genesis-6-experiment/6812398561?i=6812398562&uo=4",
+        "source_url": "https://music.apple.com/gb/album/for-now-we-see-through-a-glass-darkly/6812398561?i=6812398572&uo=4",
+        "recording_id": "apple_music:6812398572",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Apoptygma Berzerk",
+        "song": "For Now We See Through A Glass, Darkly",
+        "recordingUrl": "https://music.apple.com/gb/album/for-now-we-see-through-a-glass-darkly/6812398561?i=6812398572&uo=4",
+        "recordingId": "apple_music:6812398572",
+        "provider": "apple_music",
+        "appleTrackId": "6812398572",
+        "releaseTitle": "Exit Popularity Contest",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/a6/90/f5a69081-963b-fc66-3f68-cec0259be357/mzaf_8340419471054266319.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-genesis-6-experiment/6812398561?i=6812398562&uo=4",
+        "evidenceLabel": "Exit Popularity Contest",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6812398561",
+        "appleArtistId": "30737639",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/for-now-we-see-through-a-glass-darkly/6812398561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Apoptygma Berzerk"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:41.088Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/a6/90/f5a69081-963b-fc66-3f68-cec0259be357/mzaf_8340419471054266319.plus.aac.p.m4a",
+          "sha256": "51d4e0c6a08ee5bbc199986b3518666fa5c6331e41433c7a1cb80b304f6a1792",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003447,
+            "pcmBytes": 5296704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c16aec5a7204929d801d58b29a48ebec0b4b6f0ca4b92da58bb1a11bd6cd419",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144652864003433,
+          "checkedAt": "2026-12-18T03:31:41.088Z",
+          "recordingId": "apple_music:6812398572",
+          "artist": "Apoptygma Berzerk",
+          "song": "For Now We See Through A Glass, Darkly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/a6/90/f5a69081-963b-fc66-3f68-cec0259be357/mzaf_8340419471054266319.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f546f938978d2c85c0cf4f91308d0a990630b6815e1cd3251f65f439dff6014e"
+        },
+        "metadataSha256": "21561b48efe743b935c1ef09b81a421a66bad0702076cadabcb2218b9dfde302",
+        "anchorRecordingId": "apple_music:6812398562",
+        "anchorArtistName": "Apoptygma Berzerk",
+        "anchorTrackName": "The Genesis 6 Experiment"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Edgar Froese",
+        "song": "Metropolis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/84/ee/9a84eedb-e93b-ca70-6bf5-011e47e7998e/mzaf_9528411714832987828.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/fd/a4/33/fda433a5-db32-edef-20fd-2b1e2c73188d/05099926683256.jpg/600x600bb.jpg",
+        "release_date": "1978-01-01",
+        "duration_sec": "672.227",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nights-of-automatic-women/714454570?i=714455266&uo=4",
+        "source_url": "https://music.apple.com/us/album/metropolis/714454570?i=714455212&uo=4",
+        "recording_id": "apple_music:714455212",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Edgar Froese",
+        "song": "Metropolis",
+        "recordingUrl": "https://music.apple.com/us/album/metropolis/714454570?i=714455212&uo=4",
+        "recordingId": "apple_music:714455212",
+        "provider": "apple_music",
+        "appleTrackId": "714455212",
+        "releaseTitle": "Ages",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/84/ee/9a84eedb-e93b-ca70-6bf5-011e47e7998e/mzaf_9528411714832987828.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nights-of-automatic-women/714454570?i=714455266&uo=4",
+        "evidenceLabel": "Ages",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "714454570",
+        "appleArtistId": "10519",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/metropolis/714454570",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Edgar Froese"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:03.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/84/ee/9a84eedb-e93b-ca70-6bf5-011e47e7998e/mzaf_9528411714832987828.plus.aac.p.m4a",
+          "sha256": "8bb1e5e3f045225c490a5e6360c6f3cc45dad2b5d7a0d37988ee700f027637ba",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1e44ab9eac8996a869a87aef7e84881c0159f50913bf696993c07eb426576bf6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.156087575675093,
+          "checkedAt": "2026-12-18T03:21:03.319Z",
+          "recordingId": "apple_music:714455212",
+          "artist": "Edgar Froese",
+          "song": "Metropolis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/84/ee/9a84eedb-e93b-ca70-6bf5-011e47e7998e/mzaf_9528411714832987828.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "65e523c589fb5b36e962096784eb242a3ad1ea68266e0ca72d9cc2e68e8f3a06"
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:714455266",
+        "anchorArtistName": "Edgar Froese",
+        "anchorTrackName": "Nights Of Automatic Women"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Edgar Froese",
+        "song": "Icarus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/76/92/937692f4-e382-2867-ad18-721d72101426/mzaf_15074396086761619672.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/fd/a4/33/fda433a5-db32-edef-20fd-2b1e2c73188d/05099926683256.jpg/600x600bb.jpg",
+        "release_date": "1978-01-01",
+        "duration_sec": "554.0",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nights-of-automatic-women/714454570?i=714455266&uo=4",
+        "source_url": "https://music.apple.com/us/album/icarus/714454570?i=714455271&uo=4",
+        "recording_id": "apple_music:714455271",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Edgar Froese",
+        "song": "Icarus",
+        "recordingUrl": "https://music.apple.com/us/album/icarus/714454570?i=714455271&uo=4",
+        "recordingId": "apple_music:714455271",
+        "provider": "apple_music",
+        "appleTrackId": "714455271",
+        "releaseTitle": "Ages",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/76/92/937692f4-e382-2867-ad18-721d72101426/mzaf_15074396086761619672.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nights-of-automatic-women/714454570?i=714455266&uo=4",
+        "evidenceLabel": "Ages",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "714454570",
+        "appleArtistId": "10519",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/icarus/714454570",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Edgar Froese"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:21:03.964Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/76/92/937692f4-e382-2867-ad18-721d72101426/mzaf_15074396086761619672.plus.aac.p.m4a",
+          "sha256": "9193e1f9392ce4970c7d9328f5fb3a5da9b923a72fa160264bd8e2aaea30db1f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1e44ab9eac8996a869a87aef7e84881c0159f50913bf696993c07eb426576bf6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198678818003459,
+          "checkedAt": "2026-12-18T03:21:03.964Z",
+          "recordingId": "apple_music:714455271",
+          "artist": "Edgar Froese",
+          "song": "Icarus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/76/92/937692f4-e382-2867-ad18-721d72101426/mzaf_15074396086761619672.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "add53a4d2810cbf9245069b81dfc9611a0beacb860a321c4c1d7c6c5a33b650c"
+        },
+        "metadataSha256": "61f83fd006de8f45d6875f15d9c082e7bbf0bd77fdfde9e57f8147c3c63d4c32",
+        "anchorRecordingId": "apple_music:714455266",
+        "anchorArtistName": "Edgar Froese",
+        "anchorTrackName": "Nights Of Automatic Women"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Tangerine Dream",
+        "song": "The Dream Is Always the Same",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/61/63/3f616380-7619-b59c-d2df-33c235633f88/mzaf_17192166387115030740.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/40/24/85402471-3a5a-6179-17ad-74587eadd38c/00077778672654.jpg/600x600bb.jpg",
+        "release_date": "1985-01-01",
+        "duration_sec": "223.293",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/choronzon/724168925?i=724168965&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-dream-is-always-the-same/724168925?i=724168946&uo=4",
+        "recording_id": "apple_music:724168946",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Tangerine Dream",
+        "song": "The Dream Is Always the Same",
+        "recordingUrl": "https://music.apple.com/gb/album/the-dream-is-always-the-same/724168925?i=724168946&uo=4",
+        "recordingId": "apple_music:724168946",
+        "provider": "apple_music",
+        "appleTrackId": "724168946",
+        "releaseTitle": "Dream Sequence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/61/63/3f616380-7619-b59c-d2df-33c235633f88/mzaf_17192166387115030740.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/choronzon/724168925?i=724168965&uo=4",
+        "evidenceLabel": "Dream Sequence",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724168925",
+        "appleArtistId": "10507",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/the-dream-is-always-the-same/724168925",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tangerine Dream"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:41.037Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/61/63/3f616380-7619-b59c-d2df-33c235633f88/mzaf_17192166387115030740.plus.aac.p.m4a",
+          "sha256": "7e443487b9466c2d4221b3abb2bd946a21d15ce958b3b22471235968235fba06",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "335c00a617766e95d159f93008bfbc1ea1dce1b3bdc1347b20c28967ee521c67",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1610953653311658,
+          "checkedAt": "2026-12-18T03:24:41.037Z",
+          "recordingId": "apple_music:724168946",
+          "artist": "Tangerine Dream",
+          "song": "The Dream Is Always the Same",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/61/63/3f616380-7619-b59c-d2df-33c235633f88/mzaf_17192166387115030740.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9a2daf026af7439558f83276e855c9456864a578a4000f9aae7714537b40474"
+        },
+        "metadataSha256": "62a89a869573783c1a2f21064d73099600e1eed4486124714b06a762df24c7f7",
+        "anchorRecordingId": "apple_music:724168965",
+        "anchorArtistName": "Tangerine Dream",
+        "anchorTrackName": "Choronzon"
       }
     }
   ],

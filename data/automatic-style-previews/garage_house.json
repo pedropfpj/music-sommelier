@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "garage_house",
-  "checkedAt": "2026-12-15T01:07:22.660Z",
+  "checkedAt": "2026-12-18T03:31:01.047Z",
   "records": [
     {
       "row": {
@@ -605,6 +605,460 @@
           "receiptSha256": "a6fc838204d99aa5c9c2f6183272c7cd56e4c23bbf2b540d1cf4ca6bb6ebaf53",
           "approvedInputRecordSha256": "7b6dd2f3efbbbe2da724d202ccd075335968fa99144ebeaddbeeb5f2d7c787c2"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Danny J Lewis",
+        "song": "A Definition of Garage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/9d/e3/b29de3ba-65b1-86bf-2cd2-90b183c0c261/mzaf_7964995513340946116.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/20/fb/7d20fbf5-738a-112a-b194-c07ba1d04b33/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-21",
+        "duration_sec": "307.166",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-definition-of-garage/1429369103",
+        "source_url": "https://music.apple.com/us/album/a-definition-of-garage/1429369103?i=1429369118&uo=4",
+        "recording_id": "apple_music:1429369118",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Danny J Lewis",
+        "song": "A Definition of Garage",
+        "recordingUrl": "https://music.apple.com/us/album/a-definition-of-garage/1429369103?i=1429369118&uo=4",
+        "recordingId": "apple_music:1429369118",
+        "provider": "apple_music",
+        "appleTrackId": "1429369118",
+        "releaseTitle": "Garage House, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/9d/e3/b29de3ba-65b1-86bf-2cd2-90b183c0c261/mzaf_7964995513340946116.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-definition-of-garage/1429369103",
+        "evidenceLabel": "Apple Music · Garage House, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1429369103",
+        "appleArtistId": "152232776",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/a-definition-of-garage/1429369103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Danny J Lewis"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:27.026Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/9d/e3/b29de3ba-65b1-86bf-2cd2-90b183c0c261/mzaf_7964995513340946116.plus.aac.p.m4a",
+          "sha256": "486e5a25a356b24a592a0d40c420b56660c9d5ca7d0108c5e9530917cd56290b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1cd915f489433fb04f98a4fe3ac399b45e10cef0f5f92e0c92b7978c89a66749",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1501024513314553,
+          "checkedAt": "2026-12-18T03:17:27.026Z",
+          "recordingId": "apple_music:1429369118",
+          "artist": "Danny J Lewis",
+          "song": "A Definition of Garage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/9d/e3/b29de3ba-65b1-86bf-2cd2-90b183c0c261/mzaf_7964995513340946116.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "819b567d42273d3fa56d81fa3cfec4904ac896e59b928ba4197e1b8bb455bf29"
+        },
+        "metadataSha256": "2ee278047b06c13701ed8535adf34e8b41cade4ca25357860b318e08757cdc7d"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Grant Nelson",
+        "song": "Switch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/0d/6d/0d/0d6d0d7d-8907-907f-4c75-c79c429deae7/mzaf_6099900096865274201.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/4a/3a/7a4a3a4b-a25d-6e1f-6800-6b9dce9a8fbf/cover_10176984.jpg/600x600bb.jpg",
+        "release_date": "2002-03-18",
+        "duration_sec": "401.948",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/free/1524445971?i=1524445973&uo=4",
+        "source_url": "https://music.apple.com/us/album/switch/1524445971?i=1524445974&uo=4",
+        "recording_id": "apple_music:1524445974",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Grant Nelson",
+        "song": "Switch",
+        "recordingUrl": "https://music.apple.com/us/album/switch/1524445971?i=1524445974&uo=4",
+        "recordingId": "apple_music:1524445974",
+        "provider": "apple_music",
+        "appleTrackId": "1524445974",
+        "releaseTitle": "Free & Switch - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/0d/6d/0d/0d6d0d7d-8907-907f-4c75-c79c429deae7/mzaf_6099900096865274201.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/free/1524445971?i=1524445973&uo=4",
+        "evidenceLabel": "Free & Switch - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1524445971",
+        "appleArtistId": "21137333",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/switch/1524445971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grant Nelson"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:31:01.047Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/0d/6d/0d/0d6d0d7d-8907-907f-4c75-c79c429deae7/mzaf_6099900096865274201.plus.aac.p.m4a",
+          "sha256": "d3f3f690d9ecaf1a4104ed78ef65539a847f5d1fe95c568a1e2ff39828923f60",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0f0fbf8d7afd46f0161f96e87fb81684cbf6eb9b8169e8e318169b490bac4d8c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1458055240058522,
+          "checkedAt": "2026-12-18T03:31:01.047Z",
+          "recordingId": "apple_music:1524445974",
+          "artist": "Grant Nelson",
+          "song": "Switch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/0d/6d/0d/0d6d0d7d-8907-907f-4c75-c79c429deae7/mzaf_6099900096865274201.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a837218e91ec6a5a2f64b6cae63b57d1d6a1d2e7eaaab34aa62c218248aa8c33"
+        },
+        "metadataSha256": "35af706922024c3929a903b193a5aec1b9779ab0ad2f29b12dac6bf0600719e7",
+        "anchorRecordingId": "apple_music:1524445973",
+        "anchorArtistName": "Grant Nelson",
+        "anchorTrackName": "Free"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Eric Martin, Taylor & Justin Stride",
+        "song": "You Got Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/6a/7f/196a7fed-9e3b-b3c9-948d-4f6e92a84dd2/mzaf_9965566629981773538.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d5/80/8e/d5808ed3-d5cd-561d-4bb5-4d88c094a3de/197189951107.jpg/600x600bb.jpg",
+        "release_date": "2023-10-12",
+        "duration_sec": "158.095",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/you-got-me/1712308641",
+        "source_url": "https://music.apple.com/us/album/you-got-me/1712308641?i=1712308911&uo=4",
+        "recording_id": "apple_music:1712308911",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Eric Martin, Taylor & Justin Stride",
+        "song": "You Got Me",
+        "recordingUrl": "https://music.apple.com/us/album/you-got-me/1712308641?i=1712308911&uo=4",
+        "recordingId": "apple_music:1712308911",
+        "provider": "apple_music",
+        "appleTrackId": "1712308911",
+        "releaseTitle": "Garage House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/6a/7f/196a7fed-9e3b-b3c9-948d-4f6e92a84dd2/mzaf_9965566629981773538.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/you-got-me/1712308641",
+        "evidenceLabel": "Apple Music · Garage House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1712308641",
+        "appleArtistId": "1976766",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/you-got-me/1712308641",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eric Martin, Taylor & Justin Stride"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:17:27.303Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/6a/7f/196a7fed-9e3b-b3c9-948d-4f6e92a84dd2/mzaf_9965566629981773538.plus.aac.p.m4a",
+          "sha256": "1e42e8ad1f41a409e44cb0d05b143d44b2d775c2f725ac665df947f9f7f82f1c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "184fda8697d928dd519c5717411a9c8a1eb536cee06d7dda232020589f692062",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150025138332386,
+          "checkedAt": "2026-12-18T03:17:27.303Z",
+          "recordingId": "apple_music:1712308911",
+          "artist": "Eric Martin, Taylor & Justin Stride",
+          "song": "You Got Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/6a/7f/196a7fed-9e3b-b3c9-948d-4f6e92a84dd2/mzaf_9965566629981773538.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2fee0846e422192caa4d6a7bb5e8ed31f3f267d0a4f12549e56c41b61e7cef27"
+        },
+        "metadataSha256": "2ee278047b06c13701ed8535adf34e8b41cade4ca25357860b318e08757cdc7d"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Forgiven",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/bf/30/7abf3095-e67f-9872-395f-162597f6f127/mzaf_5865906852011831847.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/d8/49/8bd849de-9c6f-cbb9-a1c8-36a2746a9eb1/826194519797.png/600x600bb.jpg",
+        "release_date": "1996-04-01",
+        "duration_sec": "400.463",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "source_url": "https://music.apple.com/br/album/forgiven/1783951298?i=1783951299&uo=4",
+        "recording_id": "apple_music:1783951299",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Forgiven",
+        "recordingUrl": "https://music.apple.com/br/album/forgiven/1783951298?i=1783951299&uo=4",
+        "recordingId": "apple_music:1783951299",
+        "provider": "apple_music",
+        "appleTrackId": "1783951299",
+        "releaseTitle": "Prima Edizione",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/bf/30/7abf3095-e67f-9872-395f-162597f6f127/mzaf_5865906852011831847.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "evidenceLabel": "Prima Edizione",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783951298",
+        "appleArtistId": "14142460",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/forgiven/1783951298",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Todd Edwards"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:34.742Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/bf/30/7abf3095-e67f-9872-395f-162597f6f127/mzaf_5865906852011831847.plus.aac.p.m4a",
+          "sha256": "1661ecdd135490f178b55214f5b0daaca3969a4009d3f5b1a5f00810c5cb9f25",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e8ed5a9adc0af9d7b2b80d7f81ea621f7cf539983b53e3197cef08881a7d060",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1551116423385457,
+          "checkedAt": "2026-12-18T03:27:34.742Z",
+          "recordingId": "apple_music:1783951299",
+          "artist": "Todd Edwards",
+          "song": "Forgiven",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/bf/30/7abf3095-e67f-9872-395f-162597f6f127/mzaf_5865906852011831847.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c88443b62ced160109e35935d73bc96d644e22fe8a5ad1e470ce05785cd27914"
+        },
+        "metadataSha256": "49639a6768e6d71a6d019c76946940cdcc812342da6c863e2e5a4c3de6e95459",
+        "anchorRecordingId": "apple_music:1783951304",
+        "anchorArtistName": "Todd Edwards",
+        "anchorTrackName": "Stronger"
+      }
+    },
+    {
+      "row": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Fly Away (Vocal)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/88/13/5088135d-76cc-22b4-eb38-fd44f7a9f1d9/mzaf_10445502953191141829.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/d8/49/8bd849de-9c6f-cbb9-a1c8-36a2746a9eb1/826194519797.png/600x600bb.jpg",
+        "release_date": "1995-02-24",
+        "duration_sec": "464.827",
+        "artist_genre": "garage house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "source_url": "https://music.apple.com/us/album/fly-away-vocal/1783951298?i=1783951301&uo=4",
+        "recording_id": "apple_music:1783951301",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "garage_house",
+        "artist": "Todd Edwards",
+        "song": "Fly Away (Vocal)",
+        "recordingUrl": "https://music.apple.com/us/album/fly-away-vocal/1783951298?i=1783951301&uo=4",
+        "recordingId": "apple_music:1783951301",
+        "provider": "apple_music",
+        "appleTrackId": "1783951301",
+        "releaseTitle": "Prima Edizione",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/88/13/5088135d-76cc-22b4-eb38-fd44f7a9f1d9/mzaf_10445502953191141829.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/stronger/1783951298?i=1783951304&uo=4",
+        "evidenceLabel": "Prima Edizione",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783951298",
+        "appleArtistId": "14142460",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fly-away-vocal/1783951298",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Todd Edwards"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:39.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/88/13/5088135d-76cc-22b4-eb38-fd44f7a9f1d9/mzaf_10445502953191141829.plus.aac.p.m4a",
+          "sha256": "b144c134238ef70c08dda690929a44b6f2e9cc3d11c3502eb35635462bc6bced",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e8ed5a9adc0af9d7b2b80d7f81ea621f7cf539983b53e3197cef08881a7d060",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1276677839970084,
+          "checkedAt": "2026-12-18T03:27:39.923Z",
+          "recordingId": "apple_music:1783951301",
+          "artist": "Todd Edwards",
+          "song": "Fly Away (Vocal)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/88/13/5088135d-76cc-22b4-eb38-fd44f7a9f1d9/mzaf_10445502953191141829.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbccc5b1ed44803e407849249d59775258583a6a29e4da1e201533106550b2d2"
+        },
+        "metadataSha256": "35af706922024c3929a903b193a5aec1b9779ab0ad2f29b12dac6bf0600719e7",
+        "anchorRecordingId": "apple_music:1783951304",
+        "anchorArtistName": "Todd Edwards",
+        "anchorTrackName": "Stronger"
       }
     }
   ],

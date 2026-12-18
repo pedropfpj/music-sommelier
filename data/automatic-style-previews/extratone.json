@@ -909,6 +909,650 @@
           "approvedInputRecordSha256": "7faf6c3f5b5d010a27c127c9c6bf686b6f700e7354c9fb7e97e7baeeb05b455c"
         }
       }
+    },
+    {
+      "row": {
+        "style": "extratone",
+        "artist": "GP&PLS",
+        "song": "Peter Ka Ik Li",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/d9/89/ead98985-71e5-6334-e82e-818b25dec111/mzaf_8395969176681716106.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/56/83/86/56838634-f060-f212-1e9d-10678c649355/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-24",
+        "duration_sec": "161.239",
+        "artist_genre": "extratone",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pro-monarkistisk-extratone/1278955698?i=1278955713&uo=4",
+        "source_url": "https://music.apple.com/us/album/peter-ka-ik-li/1278955698?i=1278955702&uo=4",
+        "recording_id": "apple_music:1278955702",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "extratone",
+        "artist": "GP&PLS",
+        "song": "Peter Ka Ik Li",
+        "recordingUrl": "https://music.apple.com/us/album/peter-ka-ik-li/1278955698?i=1278955702&uo=4",
+        "recordingId": "apple_music:1278955702",
+        "provider": "apple_music",
+        "appleTrackId": "1278955702",
+        "releaseTitle": "Pro Monarkistisk Extratone",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/d9/89/ead98985-71e5-6334-e82e-818b25dec111/mzaf_8395969176681716106.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pro-monarkistisk-extratone/1278955698?i=1278955713&uo=4",
+        "evidenceLabel": "Pro Monarkistisk Extratone",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278955698",
+        "appleArtistId": "1278955699",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/peter-ka-ik-li/1278955698",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GP&PLS"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:53.925Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/d9/89/ead98985-71e5-6334-e82e-818b25dec111/mzaf_8395969176681716106.plus.aac.p.m4a",
+          "sha256": "a42b1bf10d55cefa081b18d107d11d54bbd7cfe0d6f6b50ce1523c9350f4046c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c0e286bd30d75249d078a33ee1aa2155ceefaf21696ad24e0a3ac8c0d056396",
+          "width": 600,
+          "height": 592,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171438038657988,
+          "checkedAt": "2026-12-18T03:23:53.925Z",
+          "recordingId": "apple_music:1278955702",
+          "artist": "GP&PLS",
+          "song": "Peter Ka Ik Li",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ea/d9/89/ead98985-71e5-6334-e82e-818b25dec111/mzaf_8395969176681716106.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7be24b8793fe12a14948a33d1e34e6f6237625d8a17dc1239f28ea8695d5c39"
+        },
+        "metadataSha256": "ec8746143ccb327e8fcae7a9beba04e1e0a91be20fb990d8e82aec7b8e1cba71",
+        "anchorRecordingId": "apple_music:1278955713",
+        "anchorArtistName": "GP&PLS",
+        "anchorTrackName": "Pro Monarkistisk Extratone"
+      }
+    },
+    {
+      "row": {
+        "style": "extratone",
+        "artist": "GP&PLS",
+        "song": "Destroy System",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/c0/a8/d6c0a8f1-7fea-137a-34a4-2f630481a0c5/mzaf_717571003321764660.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/56/83/86/56838634-f060-f212-1e9d-10678c649355/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-24",
+        "duration_sec": "152.323",
+        "artist_genre": "extratone",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pro-monarkistisk-extratone/1278955698?i=1278955713&uo=4",
+        "source_url": "https://music.apple.com/us/album/destroy-system/1278955698?i=1278955705&uo=4",
+        "recording_id": "apple_music:1278955705",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "extratone",
+        "artist": "GP&PLS",
+        "song": "Destroy System",
+        "recordingUrl": "https://music.apple.com/us/album/destroy-system/1278955698?i=1278955705&uo=4",
+        "recordingId": "apple_music:1278955705",
+        "provider": "apple_music",
+        "appleTrackId": "1278955705",
+        "releaseTitle": "Pro Monarkistisk Extratone",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/c0/a8/d6c0a8f1-7fea-137a-34a4-2f630481a0c5/mzaf_717571003321764660.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pro-monarkistisk-extratone/1278955698?i=1278955713&uo=4",
+        "evidenceLabel": "Pro Monarkistisk Extratone",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278955698",
+        "appleArtistId": "1278955699",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/destroy-system/1278955698",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GP&PLS"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:01.937Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/c0/a8/d6c0a8f1-7fea-137a-34a4-2f630481a0c5/mzaf_717571003321764660.plus.aac.p.m4a",
+          "sha256": "3240e2efeba18468baceb9240bcc2b65a393127f06185521ee4298f52be5d282",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8c0e286bd30d75249d078a33ee1aa2155ceefaf21696ad24e0a3ac8c0d056396",
+          "width": 600,
+          "height": 592,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1416902533403133,
+          "checkedAt": "2026-12-18T03:24:01.937Z",
+          "recordingId": "apple_music:1278955705",
+          "artist": "GP&PLS",
+          "song": "Destroy System",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/d6/c0/a8/d6c0a8f1-7fea-137a-34a4-2f630481a0c5/mzaf_717571003321764660.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb3d874a1d14792bab7bca7898cfe7f66b01d9b248fb16afa0b86887fd233e4d"
+        },
+        "metadataSha256": "ec8746143ccb327e8fcae7a9beba04e1e0a91be20fb990d8e82aec7b8e1cba71",
+        "anchorRecordingId": "apple_music:1278955713",
+        "anchorArtistName": "GP&PLS",
+        "anchorTrackName": "Pro Monarkistisk Extratone"
+      }
+    },
+    {
+      "row": {
+        "style": "extratone",
+        "artist": "Seventh rasto",
+        "song": "Dancing Hats",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/57/00/f1/5700f116-3e18-0b2d-726a-754c8a67cab0/mzaf_10738713302198753779.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/34/92/7334920c-2417-47fd-3155-842053d224be/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-04-21",
+        "duration_sec": "174.057",
+        "artist_genre": "extratone",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/genre-for-loli/1685860480?i=1685860481&uo=4",
+        "source_url": "https://music.apple.com/us/album/dancing-hats/1685860480?i=1685860483&uo=4",
+        "recording_id": "apple_music:1685860483",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "extratone",
+        "artist": "Seventh rasto",
+        "song": "Dancing Hats",
+        "recordingUrl": "https://music.apple.com/us/album/dancing-hats/1685860480?i=1685860483&uo=4",
+        "recordingId": "apple_music:1685860483",
+        "provider": "apple_music",
+        "appleTrackId": "1685860483",
+        "releaseTitle": "Switch to Extratone - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/57/00/f1/5700f116-3e18-0b2d-726a-754c8a67cab0/mzaf_10738713302198753779.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/genre-for-loli/1685860480?i=1685860481&uo=4",
+        "evidenceLabel": "Switch to Extratone - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1685860480",
+        "appleArtistId": "1663663825",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dancing-hats/1685860480",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Seventh rasto"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:12.508Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/57/00/f1/5700f116-3e18-0b2d-726a-754c8a67cab0/mzaf_10738713302198753779.plus.aac.p.m4a",
+          "sha256": "19a64aae0cb846958624ea9da4ea355b72266d33733b96b170819f65d3f16fff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7747d63bd6227d2e195b9938cbfb5f8e86f4a163f7e5ce81b59682218ad5abd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.158394148322882,
+          "checkedAt": "2026-12-18T03:24:12.508Z",
+          "recordingId": "apple_music:1685860483",
+          "artist": "Seventh rasto",
+          "song": "Dancing Hats",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/57/00/f1/5700f116-3e18-0b2d-726a-754c8a67cab0/mzaf_10738713302198753779.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9df13bb861bccc37a4249bee78da8fed6c20d1f3237e6826f590859f6ed8be5d"
+        },
+        "metadataSha256": "ec8746143ccb327e8fcae7a9beba04e1e0a91be20fb990d8e82aec7b8e1cba71",
+        "anchorRecordingId": "apple_music:1685860481",
+        "anchorArtistName": "Seventh rasto",
+        "anchorTrackName": "Genre for Loli"
+      }
+    },
+    {
+      "row": {
+        "style": "extratone",
+        "artist": "Seventh rasto",
+        "song": "Bastich",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/08/82/9108823e-9d78-7725-b65e-6f96fdcc3e56/mzaf_3009077136494618135.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/34/92/7334920c-2417-47fd-3155-842053d224be/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-04-21",
+        "duration_sec": "113.685",
+        "artist_genre": "extratone",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/genre-for-loli/1685860480?i=1685860481&uo=4",
+        "source_url": "https://music.apple.com/us/album/bastich/1685860480?i=1685860484&uo=4",
+        "recording_id": "apple_music:1685860484",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "extratone",
+        "artist": "Seventh rasto",
+        "song": "Bastich",
+        "recordingUrl": "https://music.apple.com/us/album/bastich/1685860480?i=1685860484&uo=4",
+        "recordingId": "apple_music:1685860484",
+        "provider": "apple_music",
+        "appleTrackId": "1685860484",
+        "releaseTitle": "Switch to Extratone - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/08/82/9108823e-9d78-7725-b65e-6f96fdcc3e56/mzaf_3009077136494618135.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/genre-for-loli/1685860480?i=1685860481&uo=4",
+        "evidenceLabel": "Switch to Extratone - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1685860480",
+        "appleArtistId": "1663663825",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bastich/1685860480",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Seventh rasto"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:17.127Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/08/82/9108823e-9d78-7725-b65e-6f96fdcc3e56/mzaf_3009077136494618135.plus.aac.p.m4a",
+          "sha256": "6bcb8680030e9c858bddaa5ed18ab1743da4e67a980248f830050cb4a57888c1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7747d63bd6227d2e195b9938cbfb5f8e86f4a163f7e5ce81b59682218ad5abd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1664887626777256,
+          "checkedAt": "2026-12-18T03:24:17.127Z",
+          "recordingId": "apple_music:1685860484",
+          "artist": "Seventh rasto",
+          "song": "Bastich",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/91/08/82/9108823e-9d78-7725-b65e-6f96fdcc3e56/mzaf_3009077136494618135.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29866f56586ad97b31459700ff58e7624a13c7fbbb1d344525a0c56c71114a51"
+        },
+        "metadataSha256": "ec8746143ccb327e8fcae7a9beba04e1e0a91be20fb990d8e82aec7b8e1cba71",
+        "anchorRecordingId": "apple_music:1685860481",
+        "anchorArtistName": "Seventh rasto",
+        "anchorTrackName": "Genre for Loli"
+      }
+    },
+    {
+      "row": {
+        "style": "extratone",
+        "artist": "OMEGA ZERO PROJECTION",
+        "song": "MIDI KEYBORD CRUSHER",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/ff/0f/97ff0f9b-5b81-880e-f67b-6d4337def4e1/mzaf_8520262549694183749.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b3/9b/51/mzi.oimmjnze.jpg/600x600bb.jpg",
+        "release_date": "2009-04-10",
+        "duration_sec": "333.1",
+        "artist_genre": "extratone",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stoic-extratone-breakore-mix/420128916?i=420128924&uo=4",
+        "source_url": "https://music.apple.com/us/album/midi-keybord-crusher/420128916?i=420128929&uo=4",
+        "recording_id": "apple_music:420128929",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "extratone",
+        "artist": "OMEGA ZERO PROJECTION",
+        "song": "MIDI KEYBORD CRUSHER",
+        "recordingUrl": "https://music.apple.com/us/album/midi-keybord-crusher/420128916?i=420128929&uo=4",
+        "recordingId": "apple_music:420128929",
+        "provider": "apple_music",
+        "appleTrackId": "420128929",
+        "releaseTitle": "The Extratone Ultimate speed core EXIT TR is Fuck up!-Strong Break core mix-",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/ff/0f/97ff0f9b-5b81-880e-f67b-6d4337def4e1/mzaf_8520262549694183749.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stoic-extratone-breakore-mix/420128916?i=420128924&uo=4",
+        "evidenceLabel": "The Extratone Ultimate speed core EXIT TR is Fuck up!-Strong Break core mix-",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "420128916",
+        "appleArtistId": "278812645",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/midi-keybord-crusher/420128916",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "OMEGA ZERO PROJECTION"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:19.065Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/ff/0f/97ff0f9b-5b81-880e-f67b-6d4337def4e1/mzaf_8520262549694183749.plus.aac.p.m4a",
+          "sha256": "28b670552d5157d9fc60100d5b0a48e71fb38cc617f86132cd384fd20008f22f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f856900199574b8c14faf2d92baa06ffd83e08c75f4da8e5726323239dc32f9e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1463211536537403,
+          "checkedAt": "2026-12-18T03:24:19.065Z",
+          "recordingId": "apple_music:420128929",
+          "artist": "OMEGA ZERO PROJECTION",
+          "song": "MIDI KEYBORD CRUSHER",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/ff/0f/97ff0f9b-5b81-880e-f67b-6d4337def4e1/mzaf_8520262549694183749.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6236bbd9fe1f6b820f1955f8de43d5577879e5c526f5dff023bf009c436e5394"
+        },
+        "metadataSha256": "ec8746143ccb327e8fcae7a9beba04e1e0a91be20fb990d8e82aec7b8e1cba71",
+        "anchorRecordingId": "apple_music:420128924",
+        "anchorArtistName": "OMEGA ZERO PROJECTION",
+        "anchorTrackName": "STOIC EXTRATONE (breakore mix)"
+      }
+    },
+    {
+      "row": {
+        "style": "extratone",
+        "artist": "SYSTAIME",
+        "song": "LIMOGES IS BURNING",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/14/61/8d1461b9-4df0-3a90-861a-a8045d058d2b/mzaf_1431698483100892369.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/32/92/44329203-a83f-83a5-75a6-34df3549ca61/859750022448_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "227.16",
+        "artist_genre": "extratone",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gravity/6829389267?i=6829389272&uo=4",
+        "source_url": "https://music.apple.com/us/album/limoges-is-burning/6829389267?i=6829389273&uo=4",
+        "recording_id": "apple_music:6829389273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "extratone",
+        "artist": "SYSTAIME",
+        "song": "LIMOGES IS BURNING",
+        "recordingUrl": "https://music.apple.com/us/album/limoges-is-burning/6829389267?i=6829389273&uo=4",
+        "recordingId": "apple_music:6829389273",
+        "provider": "apple_music",
+        "appleTrackId": "6829389273",
+        "releaseTitle": "MY LIFE IS EXTRATONE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/14/61/8d1461b9-4df0-3a90-861a-a8045d058d2b/mzaf_1431698483100892369.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gravity/6829389267?i=6829389272&uo=4",
+        "evidenceLabel": "MY LIFE IS EXTRATONE",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6829389267",
+        "appleArtistId": "1355977247",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/limoges-is-burning/6829389267",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SYSTAIME"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:03.712Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/14/61/8d1461b9-4df0-3a90-861a-a8045d058d2b/mzaf_1431698483100892369.plus.aac.p.m4a",
+          "sha256": "79331c727c8f464e92565d1df15d620f822dd1e4054a38dd7e8f582354d139da",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "34e037044d8a6bb44125afa4eb22513b1fb68615506cf821a00ce7f05cd0cc5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14353704267345,
+          "checkedAt": "2026-12-18T03:24:03.712Z",
+          "recordingId": "apple_music:6829389273",
+          "artist": "SYSTAIME",
+          "song": "LIMOGES IS BURNING",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/14/61/8d1461b9-4df0-3a90-861a-a8045d058d2b/mzaf_1431698483100892369.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9628605996db5dfb544a3961bfc6369aca0f74d8221a1539666d038bcf3279eb"
+        },
+        "metadataSha256": "ec8746143ccb327e8fcae7a9beba04e1e0a91be20fb990d8e82aec7b8e1cba71",
+        "anchorRecordingId": "apple_music:6829389272",
+        "anchorArtistName": "SYSTAIME",
+        "anchorTrackName": "GRAVITY"
+      }
+    },
+    {
+      "row": {
+        "style": "extratone",
+        "artist": "SYSTAIME",
+        "song": "COEUR DE METAL",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/9c/4b/349c4bb7-57f3-dd73-da3e-ae25637fe902/mzaf_9236044285685470056.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/32/92/44329203-a83f-83a5-75a6-34df3549ca61/859750022448_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-10-30",
+        "duration_sec": "217.16",
+        "artist_genre": "extratone",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gravity/6829389267?i=6829389272&uo=4",
+        "source_url": "https://music.apple.com/us/album/coeur-de-metal/6829389267?i=6829389276&uo=4",
+        "recording_id": "apple_music:6829389276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "extratone",
+        "artist": "SYSTAIME",
+        "song": "COEUR DE METAL",
+        "recordingUrl": "https://music.apple.com/us/album/coeur-de-metal/6829389267?i=6829389276&uo=4",
+        "recordingId": "apple_music:6829389276",
+        "provider": "apple_music",
+        "appleTrackId": "6829389276",
+        "releaseTitle": "MY LIFE IS EXTRATONE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/9c/4b/349c4bb7-57f3-dd73-da3e-ae25637fe902/mzaf_9236044285685470056.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gravity/6829389267?i=6829389272&uo=4",
+        "evidenceLabel": "MY LIFE IS EXTRATONE",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6829389267",
+        "appleArtistId": "1355977247",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/coeur-de-metal/6829389267",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SYSTAIME"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:11.658Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/9c/4b/349c4bb7-57f3-dd73-da3e-ae25637fe902/mzaf_9236044285685470056.plus.aac.p.m4a",
+          "sha256": "6f744b90c443903a4c2d60a88a8aa020cdca6f73bcd1bd15ef2df6650be1ac42",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "34e037044d8a6bb44125afa4eb22513b1fb68615506cf821a00ce7f05cd0cc5f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153908453999201,
+          "checkedAt": "2026-12-18T03:24:11.658Z",
+          "recordingId": "apple_music:6829389276",
+          "artist": "SYSTAIME",
+          "song": "COEUR DE METAL",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/9c/4b/349c4bb7-57f3-dd73-da3e-ae25637fe902/mzaf_9236044285685470056.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4de1b237493c9b979934f838c6cd66d00c343974be007473f81e041c0cd908c8"
+        },
+        "metadataSha256": "ec8746143ccb327e8fcae7a9beba04e1e0a91be20fb990d8e82aec7b8e1cba71",
+        "anchorRecordingId": "apple_music:6829389272",
+        "anchorArtistName": "SYSTAIME",
+        "anchorTrackName": "GRAVITY"
+      }
     }
   ],
   "identityAliases": [],
@@ -923,7 +1567,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T00:55:32.228Z",
+  "checkedAt": "2026-12-18T03:24:19.065Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1278955713",

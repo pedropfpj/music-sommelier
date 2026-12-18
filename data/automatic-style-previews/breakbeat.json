@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "breakbeat",
-  "checkedAt": "2026-12-17T20:09:54.184Z",
+  "checkedAt": "2026-12-18T03:27:29.365Z",
   "records": [
     {
       "row": {
@@ -1745,6 +1745,831 @@
           "extraPlayCalls": 0,
           "receiptSha256": "ed4ce8819680f3a5086f26a11449322e2ae20a40a88564be21d1bb2b91a32849"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Aquasky",
+        "song": "Living Legends",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/f6/91/73f6912f-16db-ebf2-0ffc-c545f7bf3e65/mzaf_4789404598738608062.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/6b/e4/da6be41b-073d-868b-ab80-49043c5c229c/4050486050705_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-11-26",
+        "duration_sec": "291.41",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/living-legends/1282890607",
+        "source_url": "https://music.apple.com/gb/album/living-legends/1282890607?i=1282891720&uo=4",
+        "recording_id": "apple_music:1282891720",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Aquasky",
+        "song": "Living Legends",
+        "recordingUrl": "https://music.apple.com/gb/album/living-legends/1282890607?i=1282891720&uo=4",
+        "recordingId": "apple_music:1282891720",
+        "provider": "apple_music",
+        "appleTrackId": "1282891720",
+        "releaseTitle": "Ultimate Breakbeat Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/f6/91/73f6912f-16db-ebf2-0ffc-c545f7bf3e65/mzaf_4789404598738608062.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/living-legends/1282890607",
+        "evidenceLabel": "Apple Music · Ultimate Breakbeat Bass",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1282890607",
+        "appleArtistId": "18283502",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/living-legends/1282890607",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aquasky"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:19:00.434Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/f6/91/73f6912f-16db-ebf2-0ffc-c545f7bf3e65/mzaf_4789404598738608062.plus.aac.p.m4a",
+          "sha256": "afb6707cca7a3b15990fdfc523e9648f41829bc78920e57c6c91a5a8ea168b85",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7d459c49789440c20a19764a70f8f7e0d67f34a9a39321f3eb21edb51413fe73",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1794393769891736,
+          "checkedAt": "2026-12-18T03:19:00.434Z",
+          "recordingId": "apple_music:1282891720",
+          "artist": "Aquasky",
+          "song": "Living Legends",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/73/f6/91/73f6912f-16db-ebf2-0ffc-c545f7bf3e65/mzaf_4789404598738608062.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee51a09f19d040e3b4230dd537a9f313cf21cf26c0551307848be1d768be18e7"
+        },
+        "metadataSha256": "4923d655cef17b21ac7c00dee0d935cc8bb5bbf571aea8634d8015cc418d7b18"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Bicep",
+        "song": "Cazenove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/9a/dd/429addce-c6b4-bcd3-daaf-0d29a9f49d1a/mzaf_2171015513411263504.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/69/12/b0/6912b05d-b728-f9f6-cb2b-ba99082c9123/5054429139228.png/600x600bb.jpg",
+        "release_date": "2021-01-22",
+        "duration_sec": "262.947",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lido/1531704818?i=1531704824&uo=4",
+        "source_url": "https://music.apple.com/us/album/cazenove/1531704818?i=1531704821&uo=4",
+        "recording_id": "apple_music:1531704821",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Bicep",
+        "song": "Cazenove",
+        "recordingUrl": "https://music.apple.com/us/album/cazenove/1531704818?i=1531704821&uo=4",
+        "recordingId": "apple_music:1531704821",
+        "provider": "apple_music",
+        "appleTrackId": "1531704821",
+        "releaseTitle": "Isles",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/9a/dd/429addce-c6b4-bcd3-daaf-0d29a9f49d1a/mzaf_2171015513411263504.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lido/1531704818?i=1531704824&uo=4",
+        "evidenceLabel": "Isles",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1531704818",
+        "appleArtistId": "406148755",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cazenove/1531704818",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bicep"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:15.885Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/9a/dd/429addce-c6b4-bcd3-daaf-0d29a9f49d1a/mzaf_2171015513411263504.plus.aac.p.m4a",
+          "sha256": "1bc0cdc43431dd9a7c0f0af27c1711b85be4e93606f5cd8c4088a4f7386e9c27",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aa7c602c709c469057fd946c444f5d44c300bb59bac0051c8e5f7b4ba6ad7bd8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1026674680046447,
+          "checkedAt": "2026-12-18T03:20:15.885Z",
+          "recordingId": "apple_music:1531704821",
+          "artist": "Bicep",
+          "song": "Cazenove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/9a/dd/429addce-c6b4-bcd3-daaf-0d29a9f49d1a/mzaf_2171015513411263504.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd5c365b426ea004734feec8601f2dd2b164cbd5187843bc062b8b463f6a657d"
+        },
+        "metadataSha256": "5878fd97b5fd0fe7b05f2e27856863057a0a36a96f076764b6900d355e12db99",
+        "anchorRecordingId": "apple_music:1531704824",
+        "anchorArtistName": "Bicep",
+        "anchorTrackName": "Lido"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Bicep",
+        "song": "Sundial",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/30/71/d630711e-dff8-d090-086a-71ea7d62ea90/mzaf_17501558942540413615.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/69/12/b0/6912b05d-b728-f9f6-cb2b-ba99082c9123/5054429139228.png/600x600bb.jpg",
+        "release_date": "2021-01-12",
+        "duration_sec": "275.8",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lido/1531704818?i=1531704824&uo=4",
+        "source_url": "https://music.apple.com/us/album/sundial/1531704818?i=1531704827&uo=4",
+        "recording_id": "apple_music:1531704827",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Bicep",
+        "song": "Sundial",
+        "recordingUrl": "https://music.apple.com/us/album/sundial/1531704818?i=1531704827&uo=4",
+        "recordingId": "apple_music:1531704827",
+        "provider": "apple_music",
+        "appleTrackId": "1531704827",
+        "releaseTitle": "Isles",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/30/71/d630711e-dff8-d090-086a-71ea7d62ea90/mzaf_17501558942540413615.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lido/1531704818?i=1531704824&uo=4",
+        "evidenceLabel": "Isles",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1531704818",
+        "appleArtistId": "406148755",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sundial/1531704818",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bicep"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:20:15.016Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/30/71/d630711e-dff8-d090-086a-71ea7d62ea90/mzaf_17501558942540413615.plus.aac.p.m4a",
+          "sha256": "c27875192c2f7ea4de85aea2026b21eed9dacadb6a790bdf7ef4da6b7144f9aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.020952,
+            "pcmBytes": 5299792
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aa7c602c709c469057fd946c444f5d44c300bb59bac0051c8e5f7b4ba6ad7bd8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174113681998459,
+          "checkedAt": "2026-12-18T03:20:15.016Z",
+          "recordingId": "apple_music:1531704827",
+          "artist": "Bicep",
+          "song": "Sundial",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/30/71/d630711e-dff8-d090-086a-71ea7d62ea90/mzaf_17501558942540413615.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b59945a6cb5cccd62f5ed138a7e48c418e1b73fe721a3fcf7fb6e61a0b1f89e"
+        },
+        "metadataSha256": "5878fd97b5fd0fe7b05f2e27856863057a0a36a96f076764b6900d355e12db99",
+        "anchorRecordingId": "apple_music:1531704824",
+        "anchorArtistName": "Bicep",
+        "anchorTrackName": "Lido"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "COY RIDDLE",
+        "song": "Something Funky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/a7/f0/2ea7f0a4-51c7-f684-3f44-dbd00d258513/mzaf_6500841597145878165.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fd/93/01/fd93015f-b0f8-7ceb-b586-0e38ce7d506c/752470465086_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-21",
+        "duration_sec": "277.316",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bass-track/1605009081?i=1605009085&uo=4",
+        "source_url": "https://music.apple.com/us/album/something-funky/1605009081?i=1605009086&uo=4",
+        "recording_id": "apple_music:1605009086",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "COY RIDDLE",
+        "song": "Something Funky",
+        "recordingUrl": "https://music.apple.com/us/album/something-funky/1605009081?i=1605009086&uo=4",
+        "recordingId": "apple_music:1605009086",
+        "provider": "apple_music",
+        "appleTrackId": "1605009086",
+        "releaseTitle": "Florida Flavor Breakbeat - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/a7/f0/2ea7f0a4-51c7-f684-3f44-dbd00d258513/mzaf_6500841597145878165.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bass-track/1605009081?i=1605009085&uo=4",
+        "evidenceLabel": "Florida Flavor Breakbeat - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1605009081",
+        "appleArtistId": "1605006517",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/something-funky/1605009081",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "COY RIDDLE"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:27.672Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/a7/f0/2ea7f0a4-51c7-f684-3f44-dbd00d258513/mzaf_6500841597145878165.plus.aac.p.m4a",
+          "sha256": "6cf662d20115da1cdde6d525178f09b30bdcb14b12689e7f4b360e8bf296c8ca",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad5fb43e7e102176c8f983e609857046e97a28dc474914d1214866482357a38a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144751636323117,
+          "checkedAt": "2026-12-18T03:27:27.672Z",
+          "recordingId": "apple_music:1605009086",
+          "artist": "COY RIDDLE",
+          "song": "Something Funky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/a7/f0/2ea7f0a4-51c7-f684-3f44-dbd00d258513/mzaf_6500841597145878165.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1278fb27b6ff6f82720957e787d34e1c6d7700ff92ae4e639b21288a4b663c11"
+        },
+        "metadataSha256": "3dc2c39a03ce49e648a4cdae9f577293dc18533edf9d52b7b10db954c8eddbba",
+        "anchorRecordingId": "apple_music:1605009085",
+        "anchorArtistName": "COY RIDDLE",
+        "anchorTrackName": "Bass Track"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "COY RIDDLE",
+        "song": "Unmistakable",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/e6/a3/ece6a36e-a04b-78b8-ea96-3f8b7c77392b/mzaf_11399204451290313122.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fd/93/01/fd93015f-b0f8-7ceb-b586-0e38ce7d506c/752470465086_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-21",
+        "duration_sec": "303.097",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bass-track/1605009081?i=1605009085&uo=4",
+        "source_url": "https://music.apple.com/us/album/unmistakable/1605009081?i=1605009087&uo=4",
+        "recording_id": "apple_music:1605009087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "COY RIDDLE",
+        "song": "Unmistakable",
+        "recordingUrl": "https://music.apple.com/us/album/unmistakable/1605009081?i=1605009087&uo=4",
+        "recordingId": "apple_music:1605009087",
+        "provider": "apple_music",
+        "appleTrackId": "1605009087",
+        "releaseTitle": "Florida Flavor Breakbeat - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/e6/a3/ece6a36e-a04b-78b8-ea96-3f8b7c77392b/mzaf_11399204451290313122.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bass-track/1605009081?i=1605009085&uo=4",
+        "evidenceLabel": "Florida Flavor Breakbeat - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1605009081",
+        "appleArtistId": "1605006517",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/unmistakable/1605009081",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "COY RIDDLE"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:29.365Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/e6/a3/ece6a36e-a04b-78b8-ea96-3f8b7c77392b/mzaf_11399204451290313122.plus.aac.p.m4a",
+          "sha256": "2a89d7c28c160b0728b3246498490ce9433109b9b8e1c6e5bda0fe046c824ff4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad5fb43e7e102176c8f983e609857046e97a28dc474914d1214866482357a38a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1513871453291755,
+          "checkedAt": "2026-12-18T03:27:29.365Z",
+          "recordingId": "apple_music:1605009087",
+          "artist": "COY RIDDLE",
+          "song": "Unmistakable",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/e6/a3/ece6a36e-a04b-78b8-ea96-3f8b7c77392b/mzaf_11399204451290313122.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "89179784b42c9ccd5b2e11cdde5815592ef5778db185006bd765a106d4f8bd6c"
+        },
+        "metadataSha256": "3dc2c39a03ce49e648a4cdae9f577293dc18533edf9d52b7b10db954c8eddbba",
+        "anchorRecordingId": "apple_music:1605009085",
+        "anchorArtistName": "COY RIDDLE",
+        "anchorTrackName": "Bass Track"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Mia Koden",
+        "song": "Slink",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/58/52/fa5852bb-4610-ec19-7199-5f6be4878331/mzaf_8725426777705730316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/22/4e/75224e4b-f7bb-25ee-ea10-472ee8b5dc9f/885288694062.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "262.273",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/a-killa-rift/6817655596?i=6817655600&uo=4",
+        "source_url": "https://music.apple.com/gb/album/slink/6817655596?i=6817655602&uo=4",
+        "recording_id": "apple_music:6817655602",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Mia Koden",
+        "song": "Slink",
+        "recordingUrl": "https://music.apple.com/gb/album/slink/6817655596?i=6817655602&uo=4",
+        "recordingId": "apple_music:6817655602",
+        "provider": "apple_music",
+        "appleTrackId": "6817655602",
+        "releaseTitle": "Decode, Vol. 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/58/52/fa5852bb-4610-ec19-7199-5f6be4878331/mzaf_8725426777705730316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/a-killa-rift/6817655596?i=6817655600&uo=4",
+        "evidenceLabel": "Decode, Vol. 2 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817655596",
+        "appleArtistId": "1678461616",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/slink/6817655596",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mia Koden"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:17.987Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/58/52/fa5852bb-4610-ec19-7199-5f6be4878331/mzaf_8725426777705730316.plus.aac.p.m4a",
+          "sha256": "4af18e7cee2c69e2d6bfc584379c608f6b7033aa5aa25323c96a480f459476cf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d83e0bd82097694bf7553e3be9ddfcc2a212e67f5f56d7400e5d0827f8524fd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1451273689998045,
+          "checkedAt": "2026-12-18T03:27:17.987Z",
+          "recordingId": "apple_music:6817655602",
+          "artist": "Mia Koden",
+          "song": "Slink",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/58/52/fa5852bb-4610-ec19-7199-5f6be4878331/mzaf_8725426777705730316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c95919948c83ceeae1d96fc580a6db1193e9cfa619d720ed35beda389b807b4a"
+        },
+        "metadataSha256": "a27103b916f084fa276e24dad86724d36db3a27bf1d6c22ecb5416232c69331a",
+        "anchorRecordingId": "apple_music:6817655600",
+        "anchorArtistName": "Mia Koden",
+        "anchorTrackName": "A-killa Rift"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Mia Koden",
+        "song": "Earshotta",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/7c/4e/1a7c4e62-61c4-2a48-6b39-d4010ce7135a/mzaf_17345050423509793593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/22/4e/75224e4b-f7bb-25ee-ea10-472ee8b5dc9f/885288694062.jpg/600x600bb.jpg",
+        "release_date": "2026-10-15",
+        "duration_sec": "272.265",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/a-killa-rift/6817655596?i=6817655600&uo=4",
+        "source_url": "https://music.apple.com/gb/album/earshotta/6817655596?i=6817655696&uo=4",
+        "recording_id": "apple_music:6817655696",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Mia Koden",
+        "song": "Earshotta",
+        "recordingUrl": "https://music.apple.com/gb/album/earshotta/6817655596?i=6817655696&uo=4",
+        "recordingId": "apple_music:6817655696",
+        "provider": "apple_music",
+        "appleTrackId": "6817655696",
+        "releaseTitle": "Decode, Vol. 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/7c/4e/1a7c4e62-61c4-2a48-6b39-d4010ce7135a/mzaf_17345050423509793593.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/a-killa-rift/6817655596?i=6817655600&uo=4",
+        "evidenceLabel": "Decode, Vol. 2 - EP",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6817655596",
+        "appleArtistId": "1678461616",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/earshotta/6817655596",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mia Koden"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:23.813Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/7c/4e/1a7c4e62-61c4-2a48-6b39-d4010ce7135a/mzaf_17345050423509793593.plus.aac.p.m4a",
+          "sha256": "48abf870b8525af4d5f91b9e37585c49653edafdffdb5b2dcb14cd98aa502183",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d83e0bd82097694bf7553e3be9ddfcc2a212e67f5f56d7400e5d0827f8524fd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1415551396602224,
+          "checkedAt": "2026-12-18T03:27:23.813Z",
+          "recordingId": "apple_music:6817655696",
+          "artist": "Mia Koden",
+          "song": "Earshotta",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/7c/4e/1a7c4e62-61c4-2a48-6b39-d4010ce7135a/mzaf_17345050423509793593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4a8335cb8ff282bed625044cd11dd72ef64fa25d46f2d7ed3dad31a96f5d7cb"
+        },
+        "metadataSha256": "a27103b916f084fa276e24dad86724d36db3a27bf1d6c22ecb5416232c69331a",
+        "anchorRecordingId": "apple_music:6817655600",
+        "anchorArtistName": "Mia Koden",
+        "anchorTrackName": "A-killa Rift"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Atrice",
+        "song": "I have a bad case",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/82/88/888288b6-7dce-3bf2-fd8e-bb78ed236da6/mzaf_12707807774269174585.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/b0/d2/4cb0d229-9045-103c-107b-d70057747cb2/885288751840.jpg/600x600bb.jpg",
+        "release_date": "2026-10-29",
+        "duration_sec": "361.295",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bath-tube/6818485029?i=6818485032&uo=4",
+        "source_url": "https://music.apple.com/gb/album/i-have-a-bad-case/6818485029?i=6818485035&uo=4",
+        "recording_id": "apple_music:6818485035",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Atrice",
+        "song": "I have a bad case",
+        "recordingUrl": "https://music.apple.com/gb/album/i-have-a-bad-case/6818485029?i=6818485035&uo=4",
+        "recordingId": "apple_music:6818485035",
+        "provider": "apple_music",
+        "appleTrackId": "6818485035",
+        "releaseTitle": "Default Settings",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/82/88/888288b6-7dce-3bf2-fd8e-bb78ed236da6/mzaf_12707807774269174585.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bath-tube/6818485029?i=6818485032&uo=4",
+        "evidenceLabel": "Default Settings",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6818485029",
+        "appleArtistId": "159257630",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/i-have-a-bad-case/6818485029",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atrice"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:14.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/82/88/888288b6-7dce-3bf2-fd8e-bb78ed236da6/mzaf_12707807774269174585.plus.aac.p.m4a",
+          "sha256": "e71270d902d96c017f969a8517e5e539e41976ab7b5499482c6e5f0b4494301f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "360f553f14a96824c62e6d1d3cced30c273c4f2d9e4f949e5b32f4624d894518",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1708609976773157,
+          "checkedAt": "2026-12-18T03:27:14.171Z",
+          "recordingId": "apple_music:6818485035",
+          "artist": "Atrice",
+          "song": "I have a bad case",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/82/88/888288b6-7dce-3bf2-fd8e-bb78ed236da6/mzaf_12707807774269174585.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7aa66b4dd6ddbf62887f710e4bbaa4243d0dabba8b4a776229880df7a3d1cd8"
+        },
+        "metadataSha256": "7c4b4e5c305b48ab8c0f31d64ca742c5bf1a864ddfc8ff814d51fde4ce225f79",
+        "anchorRecordingId": "apple_music:6818485032",
+        "anchorArtistName": "Atrice",
+        "anchorTrackName": "Bath Tube"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Atrice",
+        "song": "Eyefax",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/d5/89/61d589b3-ef0b-595e-76fa-068db7262050/mzaf_13977013394358772543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/b0/d2/4cb0d229-9045-103c-107b-d70057747cb2/885288751840.jpg/600x600bb.jpg",
+        "release_date": "2026-10-29",
+        "duration_sec": "395.964",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bath-tube/6818485029?i=6818485032&uo=4",
+        "source_url": "https://music.apple.com/gb/album/eyefax/6818485029?i=6818485042&uo=4",
+        "recording_id": "apple_music:6818485042",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Atrice",
+        "song": "Eyefax",
+        "recordingUrl": "https://music.apple.com/gb/album/eyefax/6818485029?i=6818485042&uo=4",
+        "recordingId": "apple_music:6818485042",
+        "provider": "apple_music",
+        "appleTrackId": "6818485042",
+        "releaseTitle": "Default Settings",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/d5/89/61d589b3-ef0b-595e-76fa-068db7262050/mzaf_13977013394358772543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bath-tube/6818485029?i=6818485032&uo=4",
+        "evidenceLabel": "Default Settings",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6818485029",
+        "appleArtistId": "159257630",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/eyefax/6818485029",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atrice"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:27:24.073Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/d5/89/61d589b3-ef0b-595e-76fa-068db7262050/mzaf_13977013394358772543.plus.aac.p.m4a",
+          "sha256": "57b63f3f322b4f3e402d247fa13ff6074607ee98543dec822fa02525d1d0df32",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "360f553f14a96824c62e6d1d3cced30c273c4f2d9e4f949e5b32f4624d894518",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1514393626697803,
+          "checkedAt": "2026-12-18T03:27:24.073Z",
+          "recordingId": "apple_music:6818485042",
+          "artist": "Atrice",
+          "song": "Eyefax",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/d5/89/61d589b3-ef0b-595e-76fa-068db7262050/mzaf_13977013394358772543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11ccee833f28f214597daa409cbea0c400944d6d7379eff2c8239229be595a1c"
+        },
+        "metadataSha256": "7c4b4e5c305b48ab8c0f31d64ca742c5bf1a864ddfc8ff814d51fde4ce225f79",
+        "anchorRecordingId": "apple_music:6818485032",
+        "anchorArtistName": "Atrice",
+        "anchorTrackName": "Bath Tube"
       }
     }
   ],

@@ -5013,7 +5013,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261217previews46";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261218discovery47";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5111,7 +5111,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261217previews46";
+const SONIC_APP_BUILD_ID = "20261218discovery47";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -15665,6 +15665,17 @@ const PSYTRANCE_RECORDING_QUARANTINE = [{
   identifyingCredits: ["braincell", "undercover babas"]
 }];
 
+// Provider artist-name collisions, film soundtrack and incompatible releases.
+// Restrict by recording AND style, never by the performer's display name.
+const WEB_INCOMPATIBLE_RECORDINGS = new Map([
+  ["freeform", new Set(["apple_music:1746984514", "apple_music:1782523377"])],
+  ["future_garage", new Set(["apple_music:1855797196"])],
+  ["dub_techno", new Set(["apple_music:1536772490"])],
+  ["downtempo", new Set(["apple_music:1275771963", "apple_music:1726496796", "apple_music:1726496957"])],
+  ["psycore", new Set(["apple_music:1798838463", "apple_music:1798838314", "apple_music:282955202"])],
+  ["psytrance", new Set(["apple_music:1480229069", "apple_music:83428268"])]
+]);
+
 const TRACK_STYLE_BLOCKLIST = [
   {
     style: "speedcore",
@@ -19674,7 +19685,14 @@ function reviewedCatalogArtistKeys(track) {
 }
 
 function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
-  const existingKeys = new Set(catalog.map((track) => normalize(`${track.artist}::${track.song}`)));
+  // This synchronous merge only appends or replaces a row in place.
+  // Keep first occurrences to match Array.findIndex, without scanning the
+  // entire catalog again for every recording shared by the two sources.
+  const existingKeys = new Map();
+  for (let i = 0; i < catalog.length; i++) {
+    const key = recommendationTrackKey(catalog[i]);
+    if (!existingKeys.has(key)) existingKeys.set(key, i);
+  }
   const seededArtistKeys = new Set();
   const importedArtistKeys = new Set();
   let tracksImported = 0;
@@ -19876,7 +19894,7 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     }
     if (bio) {
       const trackKey = normalize(`${artist}::${resolvedSong}`);
-      const importedTrack = catalog.find((track) => recommendationTrackKey(track) === trackKey);
+      const importedTrack = catalog[existingKeys.get(trackKey)];
       if (importedTrack) importedTrack.artistBio = bio;
     }
   });
@@ -20039,6 +20057,20 @@ function finalizeExternalDatasetRuntimeMerge(merged = {}) {
   return merged;
 }
 
+// Some reviewed recordings also ship verbatim in the playback shard.
+// Only skip an exact copy after its independently fetched proof has passed.
+// Keep all alternate editions, corrections, and rows with richer metadata.
+function mergeReviewedStyleRows(reviewedRows, shardRows) {
+  const byId = new Map(reviewedRows.map(row => [row.recording_id, row]));
+  const result = reviewedRows.slice();
+  for (const row of shardRows) {
+    const verified = byId.get(row?.recording_id);
+    if (verified && JSON.stringify(verified) === JSON.stringify(row)) continue;
+    result.push(row);
+  }
+  return result;
+}
+
 async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTERNAL_DATASET_FETCH_TIMEOUT_MS) {
   const runtime = typeof window !== "undefined" ? window.SonicCatalogRuntime : null;
   const cleanStyle = normalizeDatasetStyle(style || "");
@@ -20066,7 +20098,11 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
   }
   const [legacyRows, payload] = await Promise.all([loadRows(), reviewedRequest]);
   const reviewedRows = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? registerReviewedStyleCatalog(cleanStyle, payload);
-  return [...reviewedRows, ...registerAppleCatalogReviews(cleanStyle, legacyRows)];
+  const shardRows = registerAppleCatalogReviews(cleanStyle, legacyRows);
+  if (ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[cleanStyle] && isWebVisualRefreshEnabled()) {
+    return mergeReviewedStyleRows(reviewedRows, shardRows);
+  }
+  return [...reviewedRows, ...shardRows];
 }
 
 async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeoutMs } = {}) {
@@ -22359,6 +22395,8 @@ function trackBlockedForStyle(style, trackLike = {}) {
   const cleanStyle = normalizeDatasetStyle(style || trackLike?.style || "");
   if (!cleanStyle || !trackLike) return false;
   if (psytranceRecordingIsQuarantined(cleanStyle, trackLike)) return true;
+  const exclusions = WEB_INCOMPATIBLE_RECORDINGS.get(cleanStyle);
+  if (exclusions?.has(catalogTrackMetadataText(trackLike, "recording_id")) && isWebVisualRefreshEnabled()) return true;
   const trackArtist = String(trackLike.artist || "").trim();
   const trackSong = String(trackLike.song || trackLike.title || "").trim();
   if (trackArtist && isCuratorBlockedArtistName(trackArtist)) return true;
@@ -25734,7 +25772,7 @@ function addDynamicTrackToCatalog({
   label = curatedInput.label || label;
   artistGenre = curatedInput.artistGenre || artistGenre;
   artistProfileHint = curatedInput.artistProfileHint || artistProfileHint;
-  if (trackBlockedForStyle(style, { artist: artistName, song: songName })) return false;
+  if (trackBlockedForStyle(style, { artist: artistName, song: songName, catalogMetadata })) return false;
   if (!reviewed && hasTrackStyleSignalConflict(style, {
     artist: artistName,
     song: songName,
@@ -25772,7 +25810,13 @@ function addDynamicTrackToCatalog({
   let reviewedReplacementIndex = -1;
   let preferredCatalogTrack = null;
   if (existingKeys.has(key)) {
-    const exactIndex = catalog.findIndex(track => recommendationTrackKey(track) === key && canonicalArtistIdentity(track.artist) === canonicalArtistIdentity(artistName) && normalize(track.song) === normalize(songName));
+    const exact = track => recommendationTrackKey(track) === key &&
+      canonicalArtistIdentity(track.artist) === canonicalArtistIdentity(artistName) &&
+      normalize(track.song) === normalize(songName);
+    // Other importers pass a Set. Fall back for them and for normalized
+    // key collisions where the first row is a different recording.
+    const index = existingKeys instanceof Map ? existingKeys.get(key) : undefined;
+    const exactIndex = index != null && exact(catalog[index]) ? index : catalog.findIndex(exact);
     const existing = catalog[exactIndex];
     const canReplacePreview = incomingPlaybackRepair && existing?.style === style;
     if (reviewedCrossStyleCatalogMembership(recordingIdentity, existing) ||
@@ -25907,7 +25951,9 @@ function addDynamicTrackToCatalog({
     retainAlternateCatalogRecording(catalog[reviewedReplacementIndex], hydratedTrack);
     catalog.splice(reviewedReplacementIndex, 1, hydratedTrack);
   } else catalog.push(hydratedTrack);
-  existingKeys.add(key);
+  if (existingKeys instanceof Map) {
+    if (!existingKeys.has(key)) existingKeys.set(key, catalog.length - 1);
+  } else existingKeys.add(key);
   TRACK_METADATA[`${songName}|${artistName}`] = {
     releaseDate,
     duration: publisherCheckedRecording && !duration ? "—" : durationText,
@@ -58842,7 +58888,10 @@ function preparedSwipeReaction(style, sourceStyle, positive, reason, taste, expl
   const neighbor = STYLE_SIMILAR_FALLBACKS[sourceStyle]?.includes(style);
   if (!sibling && !neighbor) return novelty;
   const branch = spread || taste.rotate || swipeStyleExposureCounts.get(sourceStyle) > 1;
-  return novelty + (neighbor ? 3 : 1.5) + (branch ? 5 / (1 + exposures) : 0);
+  // Give an unheard sibling a chance against a style already offered in
+  // this session, once two likes have established the family.
+  const fresh = spread && sibling && !exposures ? 4.5 : 0;
+  return novelty + fresh + (neighbor ? 3 : 1.5) + (branch ? 5 / (1 + exposures) : 0);
 }
 
 function preparedSwipeFeatures(track, prefs) {
@@ -58888,15 +58937,27 @@ function preparedSwipeBranches(sourceStyle, taste, styles, favorite, best) {
   const family = familyOf(anchor);
   const exploreFamily = family !== "outros" && (taste.families.get(family) || 0) > 0.25 &&
     (taste.styles.get(anchor) || 0) > 0.2 && !styleStronglyDisliked(anchor);
-  const pool = exploreFamily ? catalogTracksByStyle.keys() : currentProfileMusicStyles();
-  if (!pool) return [];
-
+  const profile = exploreFamily ? null : currentProfileMusicStyles();
+  const pool = exploreFamily ? catalogTracksByStyle.keys() : profile || [];
+  const unplayed = style => style !== sourceStyle && !styles.has(style) &&
+    !swipeStyleExposureCounts.has(style) && catalogTracksByStyle.has(style) &&
+    (taste.styles.get(style) || 0) >= 0 && !styleStronglyDisliked(style);
   const fresh = [];
   for (const style of pool) {
-    if (style === sourceStyle || styles.has(style) || swipeStyleExposureCounts.has(style)) continue;
-    if (exploreFamily ? familyOf(style) !== family : !catalogTracksByStyle.has(style)) continue;
-    if ((taste.styles.get(style) || 0) < 0 || styleStronglyDisliked(style)) continue;
-    fresh.push(style);
+    if (exploreFamily && familyOf(style) !== family) continue;
+    if (unplayed(style)) fresh.push(style);
+  }
+  // If recent votes give no direction and explicit choices have already
+  // been offered, reserve one try for a previously confirmed preference.
+  // Read only the current account's style histogram, never the full catalog.
+  if (!fresh.length && !exploreFamily && !favorite && !(taste.styles.get(sourceStyle) > 0)) {
+    const prior = [];
+    for (const [style, likes] of taste.model.likedStyles) {
+      const net = Number(likes) - (taste.model.dislikedStyles.get(style) || 0);
+      if (!(net >= 2) || !unplayed(style) || (taste.families.get(familyOf(style)) || 0) < 0) continue;
+      prior.push({ style, net });
+    }
+    return prior.sort((a, b) => b.net - a.net).slice(0, 3).map(entry => entry.style);
   }
   if (!fresh.length) return [];
   // Randomize ties, then prefer direct or reciprocal curated neighbors.
@@ -58972,6 +59033,61 @@ function* preparedSwipeSeeds(sourceStyle, taste, styles) {
   }
 }
 
+// In small filtered pools a joint release can consume two independent
+// recommendations. Defer it only when two eligible, mutually disjoint
+// alternatives exist. Preserve order otherwise, including joint acts and
+// aliases. Work in background slices; never change the release-time checks.
+function* preparedSwipeSharedCredits(pool, prefs, source, constraints, defer) {
+  const entries = [], byArtist = new Map();
+  for (const track of pool) {
+    if (track !== source) {
+      const row = { track, keys: reviewedCatalogArtistKeys(track) };
+      if (Array.from(row.keys).some(key => constraints.blockedArtists.has(key))) {
+        yield;
+        continue;
+      }
+      if (row.keys.size > 1) entries.push(row);
+      for (const key of row.keys) {
+        if (!byArtist.has(key)) byArtist.set(key, []);
+        byArtist.get(key).push(row);
+      }
+    }
+    yield;
+  }
+  const overlaps = (a, b) => {
+    for (const key of a) if (b.has(key)) return true;
+    return false;
+  };
+  const ids = row => row.ids ??= new Set([recommendationTrackKey(row.track), ...recordingIdentityKeys(row.track)]);
+  for (const row of entries) {
+    const options = new Set();
+    for (const key of row.keys) for (const other of byArtist.get(key)) {
+      if (row !== other) options.add(other);
+    }
+    const previous = [];
+    let compared = 0;
+    for (const other of options) {
+      for (const a of previous) {
+        if (++compared % 32 === 0) yield;
+        if (overlaps(a.keys, other.keys)) continue;
+        for (const item of [a, other]) {
+          if (item.allowed === undefined) {
+            item.allowed = preparedSwipeAllowed(item.track, prefs, source, constraints);
+            yield;
+          }
+        }
+        if (a.allowed && other.allowed && !overlaps(ids(a), ids(other))) {
+          defer.add(row.track);
+          break;
+        }
+      }
+      if (defer.has(row.track)) break;
+      previous.push(other);
+    }
+    yield;
+  }
+}
+
 function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
   if (!isWebVisualRefreshEnabled() || !currentRecommendation) return;
   const source = currentRecommendation;
@@ -58986,6 +59102,7 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
   // Rebuild in slices without exposing a half-empty ranking window to a
   // quick follow-up gesture. Both old and new candidates are checked at release.
   const nextDeck = [];
+  let scan, defer;
   const styles = new Map(), families = new Map(), warmRanks = [];
   let warmed = false, predictions;
   let pool, constraints, seeds, outcomes, reserves, cursor = 0, start = 0, stride = 1;
@@ -59042,9 +59159,28 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
       ].map(outcome => ({ ...outcome, count: 0, high: -Infinity, best: null }));
       pool = prefs.style ? catalogTracksForStyle(prefs.style) : catalog;
       if (!prefs.style) seeds = preparedSwipeSeeds(source.style, taste, styles);
+      else if (pool.length <= 96) {
+        defer = new Set();
+        scan = preparedSwipeSharedCredits(pool, prefs, source, constraints, defer);
+      }
       start = Math.floor(Math.random() * pool.length);
       // Visit all rows once, interleaving style clusters without shuffling the catalog.
       stride = pool.length % 31 === 0 ? 1 : 31;
+    }
+    while (scan) {
+      if (scan.next().done) {
+        scan = null;
+        if (defer.size) {
+          const pending = new Set(reserves);
+          for (let i = 0; i < pool.length; i++) pending.add(pool[(start + i * stride) % pool.length]);
+          reserves = Array.from(pending).sort((a, b) => Number(defer.has(a)) - Number(defer.has(b)));
+          pool = [];
+        }
+      }
+      if (performance.now() - started >= 4) {
+        window.setTimeout(run, 12);
+        return;
+      }
     }
     const limit = reserves.length + pool.length;
     for (let n = 0; n < 40 && cursor < limit && nextDeck.length < 16; n++) {

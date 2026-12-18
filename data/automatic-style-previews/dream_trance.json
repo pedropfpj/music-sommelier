@@ -1431,12 +1431,380 @@
           "receiptSha256": "d712cd3de48f439469ad6c6246ff2d87ecf8493ce567a6d47a1af0b565fa88b7"
         }
       }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Andrey Gaydukov",
+        "song": "No Memory Remains",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/4e/9e/18/4e9e1865-b6a5-0327-b176-0dcfecb9d3de/mzaf_6340984505697587619.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/30/41/f4/3041f408-2649-ab54-e711-20b766e722fe/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-01",
+        "duration_sec": "385.352",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gentle-embraces/1358363709?i=1358363710&uo=4",
+        "source_url": "https://music.apple.com/us/album/no-memory-remains/1358363709?i=1358364581&uo=4",
+        "recording_id": "apple_music:1358364581",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Andrey Gaydukov",
+        "song": "No Memory Remains",
+        "recordingUrl": "https://music.apple.com/us/album/no-memory-remains/1358363709?i=1358364581&uo=4",
+        "recordingId": "apple_music:1358364581",
+        "provider": "apple_music",
+        "appleTrackId": "1358364581",
+        "releaseTitle": "Dream Trance - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/4e/9e/18/4e9e1865-b6a5-0327-b176-0dcfecb9d3de/mzaf_6340984505697587619.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gentle-embraces/1358363709?i=1358363710&uo=4",
+        "evidenceLabel": "Dream Trance - Single",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1358363709",
+        "appleArtistId": "1299790752",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/no-memory-remains/1358363709",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrey Gaydukov"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:11.313Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/4e/9e/18/4e9e1865-b6a5-0327-b176-0dcfecb9d3de/mzaf_6340984505697587619.plus.aac.p.m4a",
+          "sha256": "7790f67dd6f609c700e43a4d16107dbb7e7c9ed45a3d120de41059a4b10b193e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "abcdc1f05ab768de15eb1b4c56cd7cc240f6de3a56176fb4d8ac65426898162a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141814437002035,
+          "checkedAt": "2026-12-18T03:25:11.313Z",
+          "recordingId": "apple_music:1358364581",
+          "artist": "Andrey Gaydukov",
+          "song": "No Memory Remains",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/4e/9e/18/4e9e1865-b6a5-0327-b176-0dcfecb9d3de/mzaf_6340984505697587619.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71b47055c50485f67e602ec4dec0621f260acd6cc19b4db56ccaef4ee39a536d"
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1358363710",
+        "anchorArtistName": "Andrey Gaydukov",
+        "anchorTrackName": "Gentle Embraces"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "David Surok",
+        "song": "Ocean Trance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/9e/d7/42/9ed742df-2e00-3f3d-14fe-b153d903236b/mzaf_8166371593405547829.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/16/8c/ba/168cba5d-a69a-b599-1a94-71421d15115b/4059473185253_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-12",
+        "duration_sec": "576.13",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/out-of-the-sky/1458083096?i=1458083113&uo=4",
+        "source_url": "https://music.apple.com/us/album/ocean-trance/1458083096?i=1458083114&uo=4",
+        "recording_id": "apple_music:1458083114",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "David Surok",
+        "song": "Ocean Trance",
+        "recordingUrl": "https://music.apple.com/us/album/ocean-trance/1458083096?i=1458083114&uo=4",
+        "recordingId": "apple_music:1458083114",
+        "provider": "apple_music",
+        "appleTrackId": "1458083114",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/9e/d7/42/9ed742df-2e00-3f3d-14fe-b153d903236b/mzaf_8166371593405547829.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/out-of-the-sky/1458083096?i=1458083113&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458083096",
+        "appleArtistId": "572215814",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ocean-trance/1458083096",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "David Surok"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:26.761Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/9e/d7/42/9ed742df-2e00-3f3d-14fe-b153d903236b/mzaf_8166371593405547829.plus.aac.p.m4a",
+          "sha256": "2b6d9ccb8542f0448b7607f92637153a1880fba3c79ddcdff5fe3c06c1d15216",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b58c980c7f17d5da8690ba6b09c4d246386dbad091f2afcd74dd387b291773de",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146450346330242,
+          "checkedAt": "2026-12-18T03:25:26.761Z",
+          "recordingId": "apple_music:1458083114",
+          "artist": "David Surok",
+          "song": "Ocean Trance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/9e/d7/42/9ed742df-2e00-3f3d-14fe-b153d903236b/mzaf_8166371593405547829.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac4fcbe16709832a52fface97b9d2781f474bf48c079d966d91857373ada2cc4"
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1458083113",
+        "anchorArtistName": "David Surok",
+        "anchorTrackName": "Out of the Sky"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Veins of Starlight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/e2/c4/01e2c408-acdc-8163-a4f2-a3357a2d3a27/mzaf_14007051660578417268.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "214.96",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/veins-of-starlight/1868805955?i=1868805956&uo=4",
+        "recording_id": "apple_music:1868805956",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Veins of Starlight",
+        "recordingUrl": "https://music.apple.com/us/album/veins-of-starlight/1868805955?i=1868805956&uo=4",
+        "recordingId": "apple_music:1868805956",
+        "provider": "apple_music",
+        "appleTrackId": "1868805956",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/e2/c4/01e2c408-acdc-8163-a4f2-a3357a2d3a27/mzaf_14007051660578417268.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/veins-of-starlight/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:02.211Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/e2/c4/01e2c408-acdc-8163-a4f2-a3357a2d3a27/mzaf_14007051660578417268.plus.aac.p.m4a",
+          "sha256": "021659d87e9a00b2fd7812eac1bfdd046dc9f315199933d8c49fdc7a1995bd12",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1761534383329306,
+          "checkedAt": "2026-12-18T03:25:02.211Z",
+          "recordingId": "apple_music:1868805956",
+          "artist": "DJ Xeltor",
+          "song": "Veins of Starlight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/e2/c4/01e2c408-acdc-8163-a4f2-a3357a2d3a27/mzaf_14007051660578417268.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba92bb9c5b7df510ce2bf85daa7fbd6e647e2a64b0f39667954623f60de7d4e0"
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Silent Orbit Falling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/1a/ff/011affb8-1a21-bdeb-922e-c4c5fcb08fb0/mzaf_10726760659609377224.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "130.52",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "source_url": "https://music.apple.com/us/album/silent-orbit-falling/1868805955?i=1868805957&uo=4",
+        "recording_id": "apple_music:1868805957",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Silent Orbit Falling",
+        "recordingUrl": "https://music.apple.com/us/album/silent-orbit-falling/1868805955?i=1868805957&uo=4",
+        "recordingId": "apple_music:1868805957",
+        "provider": "apple_music",
+        "appleTrackId": "1868805957",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/1a/ff/011affb8-1a21-bdeb-922e-c4c5fcb08fb0/mzaf_10726760659609377224.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "evidenceLabel": "Dream Trance",
+        "evidenceKind": "same_artist_release",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/silent-orbit-falling/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:25:09.432Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/1a/ff/011affb8-1a21-bdeb-922e-c4c5fcb08fb0/mzaf_10726760659609377224.plus.aac.p.m4a",
+          "sha256": "f5cdff0e739872923bda5f30d56e6cb63ff033d15d99a63cf2195d3b37d72c59",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1436775373381955,
+          "checkedAt": "2026-12-18T03:25:09.432Z",
+          "recordingId": "apple_music:1868805957",
+          "artist": "DJ Xeltor",
+          "song": "Silent Orbit Falling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/1a/ff/011affb8-1a21-bdeb-922e-c4c5fcb08fb0/mzaf_10726760659609377224.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3c4cd7a6027992d953a3c7b282c76094456ddc02b38a61acbd3ac1b3b942ab97"
+        },
+        "metadataSha256": "a4e53077611acdc4dddb471e0974d9974c439dce8960831ed2b0c55c171217bf",
+        "anchorRecordingId": "apple_music:1868805960",
+        "anchorArtistName": "DJ Xeltor",
+        "anchorTrackName": "Luminary Drift"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:10:00.671Z",
+  "checkedAt": "2026-12-18T03:25:26.761Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1458083099",

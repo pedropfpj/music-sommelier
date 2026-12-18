@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "schranz",
-  "checkedAt": "2026-12-17T20:04:19.451Z",
+  "checkedAt": "2026-12-18T03:24:01.472Z",
   "records": [
     {
       "row": {
@@ -1880,6 +1880,2502 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "b4abcb9572286647d3521ad1b9072a6f21ef23793ed8c8221c61e2b4269711ce"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "SveTec",
+        "song": "Dibby Sound",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/be/25/10be2540-7433-9f1e-3afe-7d254e042359/mzaf_12299887587853046022.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2d/eb/ec/2debec04-2816-4667-a807-35daafa67ac3/8790001217850.png/600x600bb.jpg",
+        "release_date": "2017-08-11",
+        "duration_sec": "330.613",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/dibby-sound/1266210610?i=1266210763&uo=4",
+        "recording_id": "apple_music:1266210763",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "SveTec",
+        "song": "Dibby Sound",
+        "recordingUrl": "https://music.apple.com/us/album/dibby-sound/1266210610?i=1266210763&uo=4",
+        "recordingId": "apple_music:1266210763",
+        "provider": "apple_music",
+        "appleTrackId": "1266210763",
+        "releaseTitle": "Man Versus Man - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/be/25/10be2540-7433-9f1e-3afe-7d254e042359/mzaf_12299887587853046022.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Dibby Sound",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1266210610",
+        "appleArtistId": "269774186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dibby-sound/1266210610",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SveTec"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:48.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/be/25/10be2540-7433-9f1e-3afe-7d254e042359/mzaf_12299887587853046022.plus.aac.p.m4a",
+          "sha256": "1b55959e398727aae79b48ef6702f1d3ac0ea6752340344d3e46daca3b51f1c8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bb57982702cfcb2b25eb028ed59fbf77b7f4f43796450a1bf166c0db9b2a104e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157297944331953,
+          "checkedAt": "2026-12-18T03:23:48.931Z",
+          "recordingId": "apple_music:1266210763",
+          "artist": "SveTec",
+          "song": "Dibby Sound",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/be/25/10be2540-7433-9f1e-3afe-7d254e042359/mzaf_12299887587853046022.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64d6bc16e9904a59a3ed5a075acddb1cb3c76772d51145baf1ccdf629198d651"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 24,
+          "url": "https://music.apple.com/gw/song/dibby-sound/1266210763",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "TRIPTYKH",
+        "song": "Bass Keeps Going",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/fd/06/a8fd060c-283a-3089-635b-c50e7174df4b/mzaf_7423357949233188549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/44/ae/3c/44ae3c97-61b5-58ef-0098-f41f611d615b/owd001.jpg/600x600bb.jpg",
+        "release_date": "2023-05-19",
+        "duration_sec": "315.794",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/bass-keeps-going/1685843124?i=1685843125&uo=4",
+        "recording_id": "apple_music:1685843125",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "TRIPTYKH",
+        "song": "Bass Keeps Going",
+        "recordingUrl": "https://music.apple.com/us/album/bass-keeps-going/1685843124?i=1685843125&uo=4",
+        "recordingId": "apple_music:1685843125",
+        "provider": "apple_music",
+        "appleTrackId": "1685843125",
+        "releaseTitle": "Unholy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/fd/06/a8fd060c-283a-3089-635b-c50e7174df4b/mzaf_7423357949233188549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Bass Keeps Going",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1685843124",
+        "appleArtistId": "1664948182",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bass-keeps-going/1685843124",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TRIPTYKH"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:47.903Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/fd/06/a8fd060c-283a-3089-635b-c50e7174df4b/mzaf_7423357949233188549.plus.aac.p.m4a",
+          "sha256": "e8bd72bee63962e6d3d930f1d8f3cdd09c7139c67ba507d1d88d6aed6bb95c99",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015964,
+            "pcmBytes": 5298912
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4d84efd2063d5c767e99356f6e3ac1d0b55d1b6f9e6f3dcda9aa0463ebb352a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1481689383306115,
+          "checkedAt": "2026-12-18T03:23:47.903Z",
+          "recordingId": "apple_music:1685843125",
+          "artist": "TRIPTYKH",
+          "song": "Bass Keeps Going",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/fd/06/a8fd060c-283a-3089-635b-c50e7174df4b/mzaf_7423357949233188549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b79380e57ae07f75e2e3e66011c92b0e14cf9ad73cb02f8f7ceb1c5803c7fe35"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 13,
+          "url": "https://music.apple.com/gw/song/bass-keeps-going/1685843125",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Osmos",
+        "song": "Abyss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/56/b1/2056b1c9-754b-509d-e0d1-25f7cd4e1d15/mzaf_4524575820212630154.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/1e/78/de1e7833-d995-21ad-63b6-985ed279d343/8721253011149.png/600x600bb.jpg",
+        "release_date": "2024-11-11",
+        "duration_sec": "310.198",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/abyss/1770906817?i=1770906818&uo=4",
+        "recording_id": "apple_music:1770906818",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Osmos",
+        "song": "Abyss",
+        "recordingUrl": "https://music.apple.com/us/album/abyss/1770906817?i=1770906818&uo=4",
+        "recordingId": "apple_music:1770906818",
+        "provider": "apple_music",
+        "appleTrackId": "1770906818",
+        "releaseTitle": "Illusion - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/56/b1/2056b1c9-754b-509d-e0d1-25f7cd4e1d15/mzaf_4524575820212630154.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Abyss",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1770906817",
+        "appleArtistId": "1296664773",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/abyss/1770906817",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Osmos"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:51.012Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/56/b1/2056b1c9-754b-509d-e0d1-25f7cd4e1d15/mzaf_4524575820212630154.plus.aac.p.m4a",
+          "sha256": "1900be2b0a7cb7fe046c4c4473f8e8149bb6868017f276b87c104ec30a6f0561",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "87d9c2eeb072e79e77ae753f8046a8c14c21477629ea7594779a146b7ad2d815",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1971232296670564,
+          "checkedAt": "2026-12-18T03:23:51.012Z",
+          "recordingId": "apple_music:1770906818",
+          "artist": "Osmos",
+          "song": "Abyss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/56/b1/2056b1c9-754b-509d-e0d1-25f7cd4e1d15/mzaf_4524575820212630154.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fda88115fcae0f0b3cf4b9804cef6e464ad9af4e26e2d8dea6fdae1a5bb06a53"
+        },
+        "metadataSha256": "68a43198eaeb48315e130e5664e409d33feeda077db415a03ca7b37860b08cfd",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 44,
+          "url": "https://music.apple.com/gw/song/abyss/1770906818",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "In Verruf",
+        "song": "Fassade",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/3d/85/a43d85f4-25d7-a61f-95ff-53389ae856aa/mzaf_15345289391862116952.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/1a/09/a71a098a-4d97-b1c5-d31c-579901848603/199350180996.jpg/600x600bb.jpg",
+        "release_date": "2025-04-04",
+        "duration_sec": "277.161",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/fassade/1804662545?i=1804662557&uo=4",
+        "recording_id": "apple_music:1804662557",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "In Verruf",
+        "song": "Fassade",
+        "recordingUrl": "https://music.apple.com/us/album/fassade/1804662545?i=1804662557&uo=4",
+        "recordingId": "apple_music:1804662557",
+        "provider": "apple_music",
+        "appleTrackId": "1804662557",
+        "releaseTitle": "44012 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/3d/85/a43d85f4-25d7-a61f-95ff-53389ae856aa/mzaf_15345289391862116952.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Fassade",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1804662545",
+        "appleArtistId": "1494479236",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fassade/1804662545",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "In Verruf"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:48.976Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/3d/85/a43d85f4-25d7-a61f-95ff-53389ae856aa/mzaf_15345289391862116952.plus.aac.p.m4a",
+          "sha256": "a1b6d377c06ddf61de613e1f3f9dc6ba903f426cf3ed494e724c4bdf0fe5de01",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.019501,
+            "pcmBytes": 5299536
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53a0bf10c497db9bb0760398eabc332a5749128ab6cf2d7cb16434b718d9e8e2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1035153709949235,
+          "checkedAt": "2026-12-18T03:23:48.976Z",
+          "recordingId": "apple_music:1804662557",
+          "artist": "In Verruf",
+          "song": "Fassade",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/3d/85/a43d85f4-25d7-a61f-95ff-53389ae856aa/mzaf_15345289391862116952.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "304fa5c1f493af47b05e69eeabc61850e9b439802378d90a6f7d31f3e537c9a6"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 23,
+          "url": "https://music.apple.com/gw/song/fassade/1804662557",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "GNRØ",
+        "song": "TEST 97",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/03/a3/ea03a3b9-c76b-3bae-9c43-9879940cbdf3/mzaf_13296282808553005049.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/c6/52/77c65294-50e9-d864-6edc-035712b34a0d/8715576218774_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-11",
+        "duration_sec": "291.75",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/test-97/1822853678?i=1822853681&uo=4",
+        "recording_id": "apple_music:1822853681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "GNRØ",
+        "song": "TEST 97",
+        "recordingUrl": "https://music.apple.com/us/album/test-97/1822853678?i=1822853681&uo=4",
+        "recordingId": "apple_music:1822853681",
+        "provider": "apple_music",
+        "appleTrackId": "1822853681",
+        "releaseTitle": "TEST 97 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/03/a3/ea03a3b9-c76b-3bae-9c43-9879940cbdf3/mzaf_13296282808553005049.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · TEST 97",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822853678",
+        "appleArtistId": "1552900675",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/test-97/1822853678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GNRØ"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:50.543Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/03/a3/ea03a3b9-c76b-3bae-9c43-9879940cbdf3/mzaf_13296282808553005049.plus.aac.p.m4a",
+          "sha256": "d85d2f75280fda6e76b2db2de427e9a389cc827aa54ebb6a75f197c009010161",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003719,
+            "pcmBytes": 5296752
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "150f6a6e8d00060bb01e3cfe3e55567f8bb195ef257c280d00f661967d30b35f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1562819723365947,
+          "checkedAt": "2026-12-18T03:23:50.543Z",
+          "recordingId": "apple_music:1822853681",
+          "artist": "GNRØ",
+          "song": "TEST 97",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/03/a3/ea03a3b9-c76b-3bae-9c43-9879940cbdf3/mzaf_13296282808553005049.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12615c38efd41785a306ed487e6ffc9471db8011647c759221bc75848ae73e1c"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 31,
+          "url": "https://music.apple.com/gw/song/test-97/1822853681",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Ben Techy",
+        "song": "Kein Vorbei",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/b0/f7/29b0f7b7-ba65-deef-a0b2-eb2b01dacbea/mzaf_862924616218988681.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/bd/e3/6dbde3aa-0722-8393-6b3a-3662d773b782/4065328709956.png/600x600bb.jpg",
+        "release_date": "2025-07-11",
+        "duration_sec": "250.625",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/kein-vorbei/1825386481?i=1825386482&uo=4",
+        "recording_id": "apple_music:1825386482",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Ben Techy",
+        "song": "Kein Vorbei",
+        "recordingUrl": "https://music.apple.com/us/album/kein-vorbei/1825386481?i=1825386482&uo=4",
+        "recordingId": "apple_music:1825386482",
+        "provider": "apple_music",
+        "appleTrackId": "1825386482",
+        "releaseTitle": "Kein Vorbei - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/b0/f7/29b0f7b7-ba65-deef-a0b2-eb2b01dacbea/mzaf_862924616218988681.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Kein Vorbei",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1825386481",
+        "appleArtistId": "989025721",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/kein-vorbei/1825386481",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ben Techy"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:50.451Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/b0/f7/29b0f7b7-ba65-deef-a0b2-eb2b01dacbea/mzaf_862924616218988681.plus.aac.p.m4a",
+          "sha256": "3c62aa637928ddb2215706e1ecc09ef416b7508efa68ce3f24dc149d5efcfd5d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "981ad9b7c2feb45c903da44f8f9860c26115066825299e2180be7cf7c5469c69",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1438871413273324,
+          "checkedAt": "2026-12-18T03:23:50.451Z",
+          "recordingId": "apple_music:1825386482",
+          "artist": "Ben Techy",
+          "song": "Kein Vorbei",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/b0/f7/29b0f7b7-ba65-deef-a0b2-eb2b01dacbea/mzaf_862924616218988681.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02958a1895094e8df6f7ea6177314ff4a205a45654cb6f9c76e61626e4001df2"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 28,
+          "url": "https://music.apple.com/gw/song/kein-vorbei/1825386482",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "NZGÛL",
+        "song": "IN THE SHADOWS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/65/a5/1065a5f8-21c5-966a-e833-791fe727bf22/mzaf_12934773079537614691.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/31/c6/3331c64e-0a98-3b1c-03a2-f7cef5b7d30d/8715576219528_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-20",
+        "duration_sec": "222.968",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/in-the-shadows/1827954943?i=1827955099&uo=4",
+        "recording_id": "apple_music:1827955099",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "NZGÛL",
+        "song": "IN THE SHADOWS",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-shadows/1827954943?i=1827955099&uo=4",
+        "recordingId": "apple_music:1827955099",
+        "provider": "apple_music",
+        "appleTrackId": "1827955099",
+        "releaseTitle": "IN THE SHADOWS - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/65/a5/1065a5f8-21c5-966a-e833-791fe727bf22/mzaf_12934773079537614691.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · IN THE SHADOWS",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1827954943",
+        "appleArtistId": "1712071652",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/in-the-shadows/1827954943",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NZGÛL"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:47.135Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/65/a5/1065a5f8-21c5-966a-e833-791fe727bf22/mzaf_12934773079537614691.plus.aac.p.m4a",
+          "sha256": "e19b0d7f4be9bd4b0af3c8f2bba65e1b587d23b7d466af760f2c2819ada8a3bb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2bc02d8822771d86dc0f53d5f2a343a144b6c1c21421f2ae85c0c5b7b2dd0769",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1488772499879207,
+          "checkedAt": "2026-12-18T03:23:47.135Z",
+          "recordingId": "apple_music:1827955099",
+          "artist": "NZGÛL",
+          "song": "IN THE SHADOWS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/65/a5/1065a5f8-21c5-966a-e833-791fe727bf22/mzaf_12934773079537614691.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b37af8cbea9f9ee303ceb6539ccb7fdad2d4c3c540f5bbad5d898aa8844a9f2"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 15,
+          "url": "https://music.apple.com/gw/song/in-the-shadows/1827955099",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Drakk & ÖTAK",
+        "song": "Gangstas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/62/6f/f9626f7d-c0a9-5b08-fabb-46c973218a1d/mzaf_3071569846771360397.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/5b/e0/855be03e-1b97-faf2-1054-3b515b122c13/199538516814.jpg/600x600bb.jpg",
+        "release_date": "2025-08-22",
+        "duration_sec": "305.25",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/gangstas/1833196832?i=1833196837&uo=4",
+        "recording_id": "apple_music:1833196837",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Drakk & ÖTAK",
+        "song": "Gangstas",
+        "recordingUrl": "https://music.apple.com/us/album/gangstas/1833196832?i=1833196837&uo=4",
+        "recordingId": "apple_music:1833196837",
+        "provider": "apple_music",
+        "appleTrackId": "1833196837",
+        "releaseTitle": "Gangstas - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/62/6f/f9626f7d-c0a9-5b08-fabb-46c973218a1d/mzaf_3071569846771360397.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Gangstas",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1833196832",
+        "appleArtistId": "1330266312",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gangstas/1833196832",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drakk & ÖTAK"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:56.948Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/62/6f/f9626f7d-c0a9-5b08-fabb-46c973218a1d/mzaf_3071569846771360397.plus.aac.p.m4a",
+          "sha256": "62c8664f8feef3943d8762f398e32535ece72c73c79f313dc62fbc57a39eef09",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001451,
+            "pcmBytes": 5296352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f6e36f43070e4915290888f66a49c7e5bf1eba0345eae2b5e2bdbcfc2aecd60",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1559258243306703,
+          "checkedAt": "2026-12-18T03:23:56.948Z",
+          "recordingId": "apple_music:1833196837",
+          "artist": "Drakk & ÖTAK",
+          "song": "Gangstas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/62/6f/f9626f7d-c0a9-5b08-fabb-46c973218a1d/mzaf_3071569846771360397.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22aec7130ad91aed29f00344f8859061e527344a5fba98452c0324f4d73f2374"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 32,
+          "url": "https://music.apple.com/gw/song/gangstas/1833196837",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Stoltenhoff",
+        "song": "Groovemeister",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/6f/11/476f11a5-84db-07e4-712c-601698e1f2ae/mzaf_8587463459782699850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/dc/ac/6cdcac08-4924-0da2-d0ed-db946122c22f/4065328770512.png/600x600bb.jpg",
+        "release_date": "2025-10-31",
+        "duration_sec": "275.597",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/groovemeister/1846556269?i=1846556273&uo=4",
+        "recording_id": "apple_music:1846556273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Stoltenhoff",
+        "song": "Groovemeister",
+        "recordingUrl": "https://music.apple.com/us/album/groovemeister/1846556269?i=1846556273&uo=4",
+        "recordingId": "apple_music:1846556273",
+        "provider": "apple_music",
+        "appleTrackId": "1846556273",
+        "releaseTitle": "Fever Dream - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/6f/11/476f11a5-84db-07e4-712c-601698e1f2ae/mzaf_8587463459782699850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Groovemeister",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1846556269",
+        "appleArtistId": "720983458",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/groovemeister/1846556269",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stoltenhoff"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:53.230Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/6f/11/476f11a5-84db-07e4-712c-601698e1f2ae/mzaf_8587463459782699850.plus.aac.p.m4a",
+          "sha256": "f20e87877eae319ce377014c864d11b335533ef30530b49af41197d0efb4a776",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000635,
+            "pcmBytes": 5296208
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "01d1018f4ce5a51284b9fa42bd49fd0cd7c5ee4dd3bf70eee9c928b76f9c71cc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1053890036607372,
+          "checkedAt": "2026-12-18T03:23:53.230Z",
+          "recordingId": "apple_music:1846556273",
+          "artist": "Stoltenhoff",
+          "song": "Groovemeister",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/6f/11/476f11a5-84db-07e4-712c-601698e1f2ae/mzaf_8587463459782699850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab80012163426eca608cf1dd9137fcfaf3713e62e4822072aa825e9fdb2b52f6"
+        },
+        "metadataSha256": "68a43198eaeb48315e130e5664e409d33feeda077db415a03ca7b37860b08cfd",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 55,
+          "url": "https://music.apple.com/gw/song/groovemeister/1846556273",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Fatima Hajji",
+        "song": "Desespera",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/f9/63/bbf963ef-7216-f6bd-0078-2edd1da204d3/mzaf_18213828527039509323.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/c7/5b/fbc75b28-e4e9-bbe8-ef34-e86528ac7acd/8715576221835_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-11-28",
+        "duration_sec": "326.4",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/desespera/1851246621?i=1851246628&uo=4",
+        "recording_id": "apple_music:1851246628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Fatima Hajji",
+        "song": "Desespera",
+        "recordingUrl": "https://music.apple.com/us/album/desespera/1851246621?i=1851246628&uo=4",
+        "recordingId": "apple_music:1851246628",
+        "provider": "apple_music",
+        "appleTrackId": "1851246628",
+        "releaseTitle": "Desespera - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/f9/63/bbf963ef-7216-f6bd-0078-2edd1da204d3/mzaf_18213828527039509323.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Desespera",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1851246621",
+        "appleArtistId": "301303719",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/desespera/1851246621",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fatima Hajji"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:01.472Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/f9/63/bbf963ef-7216-f6bd-0078-2edd1da204d3/mzaf_18213828527039509323.plus.aac.p.m4a",
+          "sha256": "4e609b6e2cc209530d96a8f9f617697d6601b9f8443e7a028ea36417740f1707",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.004989,
+            "pcmBytes": 5296976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11ef8b14df108a5fa51dfd8743572ddc32324768bcb5d5eac71f97b70f4a45a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1446830059894304,
+          "checkedAt": "2026-12-18T03:24:01.472Z",
+          "recordingId": "apple_music:1851246628",
+          "artist": "Fatima Hajji",
+          "song": "Desespera",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/f9/63/bbf963ef-7216-f6bd-0078-2edd1da204d3/mzaf_18213828527039509323.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "702b0c340fb85ad7a3046230447d5d146a4de47718e10a897106b0bcb03a5cf8"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 11,
+          "url": "https://music.apple.com/gw/song/desespera/1851246628",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Noise Not War, Death of Mars & TURRO",
+        "song": "Du Und Ich",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f7/6e/16f76e00-25fd-8dba-c22d-fd162c1bda70/mzaf_7053184340122340797.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/42/7e/42427e58-6d3e-25be-af41-512e1ae078cc/4065328785530.png/600x600bb.jpg",
+        "release_date": "2025-12-05",
+        "duration_sec": "322.065",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/du-und-ich/1851941406?i=1851941408&uo=4",
+        "recording_id": "apple_music:1851941408",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Noise Not War, Death of Mars & TURRO",
+        "song": "Du Und Ich",
+        "recordingUrl": "https://music.apple.com/us/album/du-und-ich/1851941406?i=1851941408&uo=4",
+        "recordingId": "apple_music:1851941408",
+        "provider": "apple_music",
+        "appleTrackId": "1851941408",
+        "releaseTitle": "Warriors 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f7/6e/16f76e00-25fd-8dba-c22d-fd162c1bda70/mzaf_7053184340122340797.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Du Und Ich",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1851941406",
+        "appleArtistId": "1666337870",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/du-und-ich/1851941406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noise Not War, Death of Mars & TURRO"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:58.567Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f7/6e/16f76e00-25fd-8dba-c22d-fd162c1bda70/mzaf_7053184340122340797.plus.aac.p.m4a",
+          "sha256": "f58ab24774c5b99b2321d70a70fbd9aa79c6112a393f08a41ef7ea3ff1ec769d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014966,
+            "pcmBytes": 5298736
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "09d917b866ba543783e2778b1d7110347f145452ebc6b3098fd80bd5f0b63c5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136401681340905,
+          "checkedAt": "2026-12-18T03:23:58.567Z",
+          "recordingId": "apple_music:1851941408",
+          "artist": "Noise Not War, Death of Mars & TURRO",
+          "song": "Du Und Ich",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f7/6e/16f76e00-25fd-8dba-c22d-fd162c1bda70/mzaf_7053184340122340797.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "73c8e130d72de5eadd2a4599495b3413828e212488e17080c3ab575bd2fbc78d"
+        },
+        "metadataSha256": "68a43198eaeb48315e130e5664e409d33feeda077db415a03ca7b37860b08cfd",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 51,
+          "url": "https://music.apple.com/gw/song/du-und-ich/1851941408",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "M.I.T.",
+        "song": "Rats Are Racing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/4d/de/8e4dde22-5244-8b3f-1737-b04b3aacadeb/mzaf_3690645105151272981.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/cd/8c/8dcd8cf6-d426-75e3-4a4a-f3f54ab35b96/4065328790312.png/600x600bb.jpg",
+        "release_date": "2025-12-12",
+        "duration_sec": "269.053",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/rats-are-racing/1854353256?i=1854353258&uo=4",
+        "recording_id": "apple_music:1854353258",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "M.I.T.",
+        "song": "Rats Are Racing",
+        "recordingUrl": "https://music.apple.com/us/album/rats-are-racing/1854353256?i=1854353258&uo=4",
+        "recordingId": "apple_music:1854353258",
+        "provider": "apple_music",
+        "appleTrackId": "1854353258",
+        "releaseTitle": "Let Them Flourish - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/4d/de/8e4dde22-5244-8b3f-1737-b04b3aacadeb/mzaf_3690645105151272981.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Rats Are Racing",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1854353256",
+        "appleArtistId": "446264118",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rats-are-racing/1854353256",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "M.I.T."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:52.891Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/4d/de/8e4dde22-5244-8b3f-1737-b04b3aacadeb/mzaf_3690645105151272981.plus.aac.p.m4a",
+          "sha256": "62bcdaddace4ea49d17d38343647a8762baaa76c56e35b18149b600fb55e9ece",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003991,
+            "pcmBytes": 5296800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ce244b8fecf24a939c973d5762506cdf194efa5092a2b371c6d2a73b0ac7f0e8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1834545286778204,
+          "checkedAt": "2026-12-18T03:23:52.891Z",
+          "recordingId": "apple_music:1854353258",
+          "artist": "M.I.T.",
+          "song": "Rats Are Racing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/4d/de/8e4dde22-5244-8b3f-1737-b04b3aacadeb/mzaf_3690645105151272981.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e192c93a6e68d1348e38d929274f6afc74193480609338f09b13ff66d3497f35"
+        },
+        "metadataSha256": "68a43198eaeb48315e130e5664e409d33feeda077db415a03ca7b37860b08cfd",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 52,
+          "url": "https://music.apple.com/gw/song/rats-are-racing/1854353258",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "O.B.I.",
+        "song": "Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/de/72/4ade726d-a0f5-2d14-be34-107fedcbd69f/mzaf_9511295423183091463.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/fe/15/7dfe15e0-a3f7-7fc6-ed0c-bbca81fde4d7/4065328797724.png/600x600bb.jpg",
+        "release_date": "2025-11-28",
+        "duration_sec": "263.226",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/underground/1856893843?i=1856893849&uo=4",
+        "recording_id": "apple_music:1856893849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "O.B.I.",
+        "song": "Underground",
+        "recordingUrl": "https://music.apple.com/us/album/underground/1856893843?i=1856893849&uo=4",
+        "recordingId": "apple_music:1856893849",
+        "provider": "apple_music",
+        "appleTrackId": "1856893849",
+        "releaseTitle": "Der Abgrund - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/de/72/4ade726d-a0f5-2d14-be34-107fedcbd69f/mzaf_9511295423183091463.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Underground",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1856893843",
+        "appleArtistId": "206770952",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/underground/1856893843",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "O.B.I."
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:46.631Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/de/72/4ade726d-a0f5-2d14-be34-107fedcbd69f/mzaf_9511295423183091463.plus.aac.p.m4a",
+          "sha256": "a0d84519f172ecd4c7ed2ef2ea1a8a654b94b3b20d39d584982e41f7e1686a5e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15055247a1653531db219332f445c9eb600c754d811245bff4a2b05bacabb886",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154564164673662,
+          "checkedAt": "2026-12-18T03:23:46.631Z",
+          "recordingId": "apple_music:1856893849",
+          "artist": "O.B.I.",
+          "song": "Underground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/de/72/4ade726d-a0f5-2d14-be34-107fedcbd69f/mzaf_9511295423183091463.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bcac88b1c8a3e9050198612c04fee0f30fdf647def9d1d2e6e0efb5a4f9cd5ab"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 9,
+          "url": "https://music.apple.com/gw/song/underground/1856893849",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "DREY",
+        "song": "The Point of No Return",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9a/ba/c59aba48-df3e-1ebc-db25-d1e6d36cbcb0/mzaf_494933740006515908.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/cc/01/44cc0148-c68f-c0c1-2f2c-28fa19fb5797/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-12-18",
+        "duration_sec": "187.875",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/the-point-of-no-return/1858001320?i=1858001568&uo=4",
+        "recording_id": "apple_music:1858001568",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "DREY",
+        "song": "The Point of No Return",
+        "recordingUrl": "https://music.apple.com/us/album/the-point-of-no-return/1858001320?i=1858001568&uo=4",
+        "recordingId": "apple_music:1858001568",
+        "provider": "apple_music",
+        "appleTrackId": "1858001568",
+        "releaseTitle": "The Point of No Return - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9a/ba/c59aba48-df3e-1ebc-db25-d1e6d36cbcb0/mzaf_494933740006515908.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · The Point of No Return",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1858001320",
+        "appleArtistId": "1576203741",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-point-of-no-return/1858001320",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DREY"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:53.646Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9a/ba/c59aba48-df3e-1ebc-db25-d1e6d36cbcb0/mzaf_494933740006515908.plus.aac.p.m4a",
+          "sha256": "564249acaafd7d1849e9f8fb57593b035b3396b926df31d94ce78752f86e6c56",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006984,
+            "pcmBytes": 5297328
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b5b0f0eb17c528a0babcfa76f34f60cfd7b4a3d0f5acbb9e299443e2fda3c56",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188879387669988,
+          "checkedAt": "2026-12-18T03:23:53.646Z",
+          "recordingId": "apple_music:1858001568",
+          "artist": "DREY",
+          "song": "The Point of No Return",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9a/ba/c59aba48-df3e-1ebc-db25-d1e6d36cbcb0/mzaf_494933740006515908.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "512b08adb8e1b3acdc47f8035e9f790d479a7263d0131550fed4b0999efaab07"
+        },
+        "metadataSha256": "68a43198eaeb48315e130e5664e409d33feeda077db415a03ca7b37860b08cfd",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 69,
+          "url": "https://music.apple.com/gw/song/the-point-of-no-return/1858001568",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "JGMZ",
+        "song": "Cyberpunk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/94/09/3f9409c7-e399-e6e4-6863-92bbde9b7898/mzaf_15121771345503552649.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/ce/ef/7dceef1f-5200-3583-69a9-0e4a997f7c43/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-12-18",
+        "duration_sec": "192.484",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/cyberpunk/1859372118?i=1859372122&uo=4",
+        "recording_id": "apple_music:1859372122",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "JGMZ",
+        "song": "Cyberpunk",
+        "recordingUrl": "https://music.apple.com/us/album/cyberpunk/1859372118?i=1859372122&uo=4",
+        "recordingId": "apple_music:1859372122",
+        "provider": "apple_music",
+        "appleTrackId": "1859372122",
+        "releaseTitle": "NEXT WAVE III",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/94/09/3f9409c7-e399-e6e4-6863-92bbde9b7898/mzaf_15121771345503552649.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Cyberpunk",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1859372118",
+        "appleArtistId": "1620213209",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/cyberpunk/1859372118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JGMZ"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:51.531Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/94/09/3f9409c7-e399-e6e4-6863-92bbde9b7898/mzaf_15121771345503552649.plus.aac.p.m4a",
+          "sha256": "b7432e14c2ffe90d13431b61825cf0615fd77fe2559664b79009d97b2402fd21",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60a28eeb7459e0ccce1742f7fdc18fc65e000cb6786060c4f22482431e73a88c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1071900113323094,
+          "checkedAt": "2026-12-18T03:23:51.531Z",
+          "recordingId": "apple_music:1859372122",
+          "artist": "JGMZ",
+          "song": "Cyberpunk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/94/09/3f9409c7-e399-e6e4-6863-92bbde9b7898/mzaf_15121771345503552649.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a27337538f76e60813b8703edf450f63f9103969b12db11de8549d943b8e04cd"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 39,
+          "url": "https://music.apple.com/gw/song/cyberpunk/1859372122",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Luca Maier & Gona",
+        "song": "Metal Clash",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/f9/01/8bf9013e-8a9e-70fb-ba89-e4096fc3f670/mzaf_14298488810849921484.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/ce/ef/7dceef1f-5200-3583-69a9-0e4a997f7c43/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-12-18",
+        "duration_sec": "192.0",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/metal-clash/1859372118?i=1859372125&uo=4",
+        "recording_id": "apple_music:1859372125",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Luca Maier & Gona",
+        "song": "Metal Clash",
+        "recordingUrl": "https://music.apple.com/us/album/metal-clash/1859372118?i=1859372125&uo=4",
+        "recordingId": "apple_music:1859372125",
+        "provider": "apple_music",
+        "appleTrackId": "1859372125",
+        "releaseTitle": "NEXT WAVE III",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/f9/01/8bf9013e-8a9e-70fb-ba89-e4096fc3f670/mzaf_14298488810849921484.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Metal Clash",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1859372118",
+        "appleArtistId": "1478824034",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/metal-clash/1859372118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luca Maier & Gona"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:58.199Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/f9/01/8bf9013e-8a9e-70fb-ba89-e4096fc3f670/mzaf_14298488810849921484.plus.aac.p.m4a",
+          "sha256": "7255aa1e5f14b8a676797c7e1cf49025703e2980e6b8d3c56ade24dade8b1738",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "60a28eeb7459e0ccce1742f7fdc18fc65e000cb6786060c4f22482431e73a88c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1757549733231945,
+          "checkedAt": "2026-12-18T03:23:58.199Z",
+          "recordingId": "apple_music:1859372125",
+          "artist": "Luca Maier & Gona",
+          "song": "Metal Clash",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/f9/01/8bf9013e-8a9e-70fb-ba89-e4096fc3f670/mzaf_14298488810849921484.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64bd68ec87f3501131dcbbc4aefb211c171f68bd432ed90ffd6fca1762da280d"
+        },
+        "metadataSha256": "68a43198eaeb48315e130e5664e409d33feeda077db415a03ca7b37860b08cfd",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 57,
+          "url": "https://music.apple.com/gw/song/metal-clash/1859372125",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Luciid",
+        "song": "Hard Truths",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bf/4c/7dbf4ca5-8996-f573-845e-6fe652b4ca35/mzaf_10330611061732513284.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/4b/13/f74b135b-99e1-d97a-c78f-a590efed49a1/8715576222832_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-02-20",
+        "duration_sec": "264.5",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/hard-truths/1872089749?i=1872089753&uo=4",
+        "recording_id": "apple_music:1872089753",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Luciid",
+        "song": "Hard Truths",
+        "recordingUrl": "https://music.apple.com/us/album/hard-truths/1872089749?i=1872089753&uo=4",
+        "recordingId": "apple_music:1872089753",
+        "provider": "apple_music",
+        "appleTrackId": "1872089753",
+        "releaseTitle": "Rebirth - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bf/4c/7dbf4ca5-8996-f573-845e-6fe652b4ca35/mzaf_10330611061732513284.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Hard Truths",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872089749",
+        "appleArtistId": "1297107083",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/hard-truths/1872089749",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luciid"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:00.229Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bf/4c/7dbf4ca5-8996-f573-845e-6fe652b4ca35/mzaf_10330611061732513284.plus.aac.p.m4a",
+          "sha256": "09cf770b723d247c895bf9e4279c6978dca2f9797a04caac73f76c194a12de01",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.005986,
+            "pcmBytes": 5297152
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "73cb320a9aa93ce9ab5ae5be063e33f9ccfa9807efc70123304541c2ef23b271",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1975872226696684,
+          "checkedAt": "2026-12-18T03:24:00.229Z",
+          "recordingId": "apple_music:1872089753",
+          "artist": "Luciid",
+          "song": "Hard Truths",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bf/4c/7dbf4ca5-8996-f573-845e-6fe652b4ca35/mzaf_10330611061732513284.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "acb6e372875adc8a5e3c91a4fa64671c130cabf1240f34702909d458e8a3fc73"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 5,
+          "url": "https://music.apple.com/gw/song/hard-truths/1872089753",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Dana Vicci",
+        "song": "Everything We Felt",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/80/2a/72802a72-8f84-1fd4-c473-b630ca2ec814/mzaf_8397012731765949158.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/34/af/e234afe7-1352-acd4-4d17-9c27e99656bb/8715576224003_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-01",
+        "duration_sec": "173.419",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/everything-we-felt/1889124231?i=1889124233&uo=4",
+        "recording_id": "apple_music:1889124233",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Dana Vicci",
+        "song": "Everything We Felt",
+        "recordingUrl": "https://music.apple.com/us/album/everything-we-felt/1889124231?i=1889124233&uo=4",
+        "recordingId": "apple_music:1889124233",
+        "provider": "apple_music",
+        "appleTrackId": "1889124233",
+        "releaseTitle": "Everything We Felt - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/80/2a/72802a72-8f84-1fd4-c473-b630ca2ec814/mzaf_8397012731765949158.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Everything We Felt",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1889124231",
+        "appleArtistId": "1643669871",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/everything-we-felt/1889124231",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dana Vicci"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:24:00.835Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/80/2a/72802a72-8f84-1fd4-c473-b630ca2ec814/mzaf_8397012731765949158.plus.aac.p.m4a",
+          "sha256": "e67dcade84740e45e92cb26096cf74aa51caa67d3b692275010196244c7a69b9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.008526,
+            "pcmBytes": 5297600
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6859a1681cbcc94b82faa6b48e20596f3c73067ed7879d9d7c14ab1b63aa55f5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1895768283240784,
+          "checkedAt": "2026-12-18T03:24:00.835Z",
+          "recordingId": "apple_music:1889124233",
+          "artist": "Dana Vicci",
+          "song": "Everything We Felt",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/80/2a/72802a72-8f84-1fd4-c473-b630ca2ec814/mzaf_8397012731765949158.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aac57865256ad3d878124375ce779415108bfa8b5712ec4dceb406a3a45322f0"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 7,
+          "url": "https://music.apple.com/gw/song/everything-we-felt/1889124233",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "88 MPH",
+        "song": "Boom, Clap, Slap!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/ff/92/31ff92e4-7b0a-f840-ac46-28fc19f207d6/mzaf_12494255649287079523.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/c5/0c/e1c50c43-d765-8360-1d56-4c78fbafea28/8715576224157_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-15",
+        "duration_sec": "263.226",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/boom-clap-slap/1893887658?i=1893887660&uo=4",
+        "recording_id": "apple_music:1893887660",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "88 MPH",
+        "song": "Boom, Clap, Slap!",
+        "recordingUrl": "https://music.apple.com/us/album/boom-clap-slap/1893887658?i=1893887660&uo=4",
+        "recordingId": "apple_music:1893887660",
+        "provider": "apple_music",
+        "appleTrackId": "1893887660",
+        "releaseTitle": "Boom, Clap, Slap! - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/ff/92/31ff92e4-7b0a-f840-ac46-28fc19f207d6/mzaf_12494255649287079523.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Boom, Clap, Slap!",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1893887658",
+        "appleArtistId": "1684565769",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/boom-clap-slap/1893887658",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "88 MPH"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:46.718Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/ff/92/31ff92e4-7b0a-f840-ac46-28fc19f207d6/mzaf_12494255649287079523.plus.aac.p.m4a",
+          "sha256": "4139edda6be715d86614507d81e1041c407ff12acc6faa303723abf92622e5a9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.011995,
+            "pcmBytes": 5298212
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b936b99b9884ff98d7991e31ee4bc551451c501e0056c62f1d1434ce233840a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152046915667889,
+          "checkedAt": "2026-12-18T03:23:46.718Z",
+          "recordingId": "apple_music:1893887660",
+          "artist": "88 MPH",
+          "song": "Boom, Clap, Slap!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/ff/92/31ff92e4-7b0a-f840-ac46-28fc19f207d6/mzaf_12494255649287079523.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a34c4bc5708ce3982dccdf44dd321606d2c41adf007065f2ef8e39cec079745"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 10,
+          "url": "https://music.apple.com/gw/song/boom-clap-slap/1893887660",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "TELETECH & NIKOLINA (DE)",
+        "song": "No More Lies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/6a/14/a36a1453-f600-58d4-d020-02a197b345b6/mzaf_8608280807006973739.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/fe/5e/30fe5e54-55c1-377f-6837-d2b0517bcef2/9995.jpg/600x600bb.jpg",
+        "release_date": "2025-12-19",
+        "duration_sec": "314.615",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/no-more-lies/6766491943?i=6766492360&uo=4",
+        "recording_id": "apple_music:6766492360",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "TELETECH & NIKOLINA (DE)",
+        "song": "No More Lies",
+        "recordingUrl": "https://music.apple.com/us/album/no-more-lies/6766491943?i=6766492360&uo=4",
+        "recordingId": "apple_music:6766492360",
+        "provider": "apple_music",
+        "appleTrackId": "6766492360",
+        "releaseTitle": "No More Lies - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/6a/14/a36a1453-f600-58d4-d020-02a197b345b6/mzaf_8608280807006973739.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · No More Lies",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6766491943",
+        "appleArtistId": "1689176974",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/no-more-lies/6766491943",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TELETECH & NIKOLINA (DE)"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:55.868Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/6a/14/a36a1453-f600-58d4-d020-02a197b345b6/mzaf_8608280807006973739.plus.aac.p.m4a",
+          "sha256": "6c4b728a9ae7093bc11aa9aceea460a30047386e7688e177165d569b2a38496b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba3a6a302eb00bcd52cd6cf24c76060066901182ccfacdd5b1e3fd91ef131c1a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1879424089961033,
+          "checkedAt": "2026-12-18T03:23:55.868Z",
+          "recordingId": "apple_music:6766492360",
+          "artist": "TELETECH & NIKOLINA (DE)",
+          "song": "No More Lies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/6a/14/a36a1453-f600-58d4-d020-02a197b345b6/mzaf_8608280807006973739.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f886de9de16447887230c45e71f19fa81261aaa7ed80d985a3c10186a555d7a9"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 29,
+          "url": "https://music.apple.com/gw/song/no-more-lies/6766492360",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Marcel Woods & Vlace",
+        "song": "Cherry Blossom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/81/0b/4e810bc5-a9a3-b535-e974-d96fc7bb1520/mzaf_5864352235024079828.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/6f/7c/2d6f7c3a-063e-4d93-1571-8ba39b7860be/8715576224553_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-12",
+        "duration_sec": "223.5",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/cherry-blossom/6770501326?i=6770501330&uo=4",
+        "recording_id": "apple_music:6770501330",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Marcel Woods & Vlace",
+        "song": "Cherry Blossom",
+        "recordingUrl": "https://music.apple.com/us/album/cherry-blossom/6770501326?i=6770501330&uo=4",
+        "recordingId": "apple_music:6770501330",
+        "provider": "apple_music",
+        "appleTrackId": "6770501330",
+        "releaseTitle": "Cherry Blossom - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/81/0b/4e810bc5-a9a3-b535-e974-d96fc7bb1520/mzaf_5864352235024079828.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Cherry Blossom",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6770501326",
+        "appleArtistId": "78809833",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/cherry-blossom/6770501326",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marcel Woods & Vlace"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:55.178Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/81/0b/4e810bc5-a9a3-b535-e974-d96fc7bb1520/mzaf_5864352235024079828.plus.aac.p.m4a",
+          "sha256": "cb3aa3bf9272601d81372229fe578ff093d6830134e133faeb7829365f0ac693",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022766,
+            "pcmBytes": 5300112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b4e9c49e424bd5e7f4ce3c6ec1c8de8491b4f1c32360dae8e06796de79fb5ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1799700893329206,
+          "checkedAt": "2026-12-18T03:23:55.178Z",
+          "recordingId": "apple_music:6770501330",
+          "artist": "Marcel Woods & Vlace",
+          "song": "Cherry Blossom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/81/0b/4e810bc5-a9a3-b535-e974-d96fc7bb1520/mzaf_5864352235024079828.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "40a94fa060d388da016f2de78d4b81f66cca7fcd8b33f5d1689d4c6a05f3a826"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 6,
+          "url": "https://music.apple.com/gw/song/cherry-blossom/6770501330",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "HOEHENANGST & JOTIS",
+        "song": "Chaos of Creation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/59/31/725931e3-8d03-ce64-e773-56497510e982/mzaf_6524773953307976606.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/9f/89/e69f89c0-3c96-6cc6-56ef-a0b098d6c0f3/8715576225161_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-17",
+        "duration_sec": "235.355",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/chaos-of-creation/6778372417?i=6778372554&uo=4",
+        "recording_id": "apple_music:6778372554",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "HOEHENANGST & JOTIS",
+        "song": "Chaos of Creation",
+        "recordingUrl": "https://music.apple.com/us/album/chaos-of-creation/6778372417?i=6778372554&uo=4",
+        "recordingId": "apple_music:6778372554",
+        "provider": "apple_music",
+        "appleTrackId": "6778372554",
+        "releaseTitle": "Chaos of Creation - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/59/31/725931e3-8d03-ce64-e773-56497510e982/mzaf_6524773953307976606.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Chaos of Creation",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6778372417",
+        "appleArtistId": "1692526734",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/chaos-of-creation/6778372417",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "HOEHENANGST & JOTIS"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:54.869Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/59/31/725931e3-8d03-ce64-e773-56497510e982/mzaf_6524773953307976606.plus.aac.p.m4a",
+          "sha256": "c9124706d014082192fe35393d12e6fb05925bde300e8ed4b5e35832f357a2bf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022676,
+            "pcmBytes": 5300096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d758feedd6fc77e002906093aef88a893cb8ed9dcff7ab5dad69382a93b968a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1215380383308213,
+          "checkedAt": "2026-12-18T03:23:54.869Z",
+          "recordingId": "apple_music:6778372554",
+          "artist": "HOEHENANGST & JOTIS",
+          "song": "Chaos of Creation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/59/31/725931e3-8d03-ce64-e773-56497510e982/mzaf_6524773953307976606.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f39ac60953dc4758d48bbb1cbd230025535bd703811a9748dd56dc67cbdfc9d"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 2,
+          "url": "https://music.apple.com/gw/song/chaos-of-creation/6778372554",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Marco Leckbert",
+        "song": "Out Of Your Rank",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/62/df/dc62df8d-1c02-9b55-cdc7-447caf9893da/mzaf_14000995148886642917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/fc/fd/7ffcfd31-8edd-6461-cc96-adaa97fc4d7a/8715576225505_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-08-07",
+        "duration_sec": "204.0",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/out-of-your-rank/6789514118?i=6789514123&uo=4",
+        "recording_id": "apple_music:6789514123",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Marco Leckbert",
+        "song": "Out Of Your Rank",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-your-rank/6789514118?i=6789514123&uo=4",
+        "recordingId": "apple_music:6789514123",
+        "provider": "apple_music",
+        "appleTrackId": "6789514123",
+        "releaseTitle": "Out Of Your Rank EP - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/62/df/dc62df8d-1c02-9b55-cdc7-447caf9893da/mzaf_14000995148886642917.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Out Of Your Rank",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6789514118",
+        "appleArtistId": "1343360683",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/out-of-your-rank/6789514118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marco Leckbert"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:45.409Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/62/df/dc62df8d-1c02-9b55-cdc7-447caf9893da/mzaf_14000995148886642917.plus.aac.p.m4a",
+          "sha256": "14786b5a9304f9d574f7b87303c88514b37dfe055f6fd909ccf838d91004652e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014875,
+            "pcmBytes": 5298720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ebdcb1c0dd276bd9d153cc499795ad2d46ad080c874d814a63d928b1541f353",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1552959106650893,
+          "checkedAt": "2026-12-18T03:23:45.409Z",
+          "recordingId": "apple_music:6789514123",
+          "artist": "Marco Leckbert",
+          "song": "Out Of Your Rank",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/62/df/dc62df8d-1c02-9b55-cdc7-447caf9893da/mzaf_14000995148886642917.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d04ff42e73755ced9a8c6709ad9faf8fccf4a0b06d83b23b4b7874853527e44"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 3,
+          "url": "https://music.apple.com/gw/song/out-of-your-rank/6789514123",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Pupa Nas T, Golpe & Denise Belfon",
+        "song": "Master At Work",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/ca/bd/a0cabd42-44d1-f6f1-5276-a2b386b67cc8/mzaf_1815400570614932023.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/91/14/93911465-cfd9-4d67-bfa5-b2c898d8c1bc/823375328216_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-23",
+        "duration_sec": "377.556",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/master-at-work/6793725586?i=6793725771&uo=4",
+        "recording_id": "apple_music:6793725771",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Pupa Nas T, Golpe & Denise Belfon",
+        "song": "Master At Work",
+        "recordingUrl": "https://music.apple.com/us/album/master-at-work/6793725586?i=6793725771&uo=4",
+        "recordingId": "apple_music:6793725771",
+        "provider": "apple_music",
+        "appleTrackId": "6793725771",
+        "releaseTitle": "Master At Work - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/ca/bd/a0cabd42-44d1-f6f1-5276-a2b386b67cc8/mzaf_1815400570614932023.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Master At Work",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6793725586",
+        "appleArtistId": "1462007376",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/master-at-work/6793725586",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pupa Nas T, Golpe & Denise Belfon"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:59.577Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/ca/bd/a0cabd42-44d1-f6f1-5276-a2b386b67cc8/mzaf_1815400570614932023.plus.aac.p.m4a",
+          "sha256": "e42e8d5ccc23cc546ab3411ba4396b23917681dd1719029ba12959587d487977",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2d3dc1fc76132de1ba6a25ce0233e3365df5177edeb5b0a24c2165fe85a853c1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1419669396559167,
+          "checkedAt": "2026-12-18T03:23:59.577Z",
+          "recordingId": "apple_music:6793725771",
+          "artist": "Pupa Nas T, Golpe & Denise Belfon",
+          "song": "Master At Work",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/ca/bd/a0cabd42-44d1-f6f1-5276-a2b386b67cc8/mzaf_1815400570614932023.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87c47afc472610d75f4546525731e4b4d7abc3a57eb30a3c361d86a91eacbe34"
+        },
+        "metadataSha256": "68a43198eaeb48315e130e5664e409d33feeda077db415a03ca7b37860b08cfd",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 65,
+          "url": "https://music.apple.com/gw/song/master-at-work/6793725771",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Nusha & Akoriz",
+        "song": "Black Eyes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/d4/1d/90d41d86-c57c-4562-7e6a-6f4c80ecdf74/mzaf_13544960677753023852.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/47/82/0547829d-a253-8249-7ef7-0df0c9ac1233/8715576225802_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-08-14",
+        "duration_sec": "195.484",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/black-eyes/6796782834?i=6796782836&uo=4",
+        "recording_id": "apple_music:6796782836",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Nusha & Akoriz",
+        "song": "Black Eyes",
+        "recordingUrl": "https://music.apple.com/us/album/black-eyes/6796782834?i=6796782836&uo=4",
+        "recordingId": "apple_music:6796782836",
+        "provider": "apple_music",
+        "appleTrackId": "6796782836",
+        "releaseTitle": "Black Eyes - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/d4/1d/90d41d86-c57c-4562-7e6a-6f4c80ecdf74/mzaf_13544960677753023852.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · Black Eyes",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6796782834",
+        "appleArtistId": "548441541",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/black-eyes/6796782834",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nusha & Akoriz"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:55.946Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/d4/1d/90d41d86-c57c-4562-7e6a-6f4c80ecdf74/mzaf_13544960677753023852.plus.aac.p.m4a",
+          "sha256": "b58a2a73dfce25da070d5c47ee2bd978233e6fc44b93ec97ccc449d99e0deecf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.014785,
+            "pcmBytes": 5298704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "318e71c5e9316f74b7d6afbe7ae0a13bbe6f049cc7cf55a4645dec6ac0245c8a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.100217488997981,
+          "checkedAt": "2026-12-18T03:23:55.946Z",
+          "recordingId": "apple_music:6796782836",
+          "artist": "Nusha & Akoriz",
+          "song": "Black Eyes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/d4/1d/90d41d86-c57c-4562-7e6a-6f4c80ecdf74/mzaf_13544960677753023852.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4354615afaf3280da70a3ebf623bb0ac883c9b75f09cf2e9696ef89c294effd3"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 4,
+          "url": "https://music.apple.com/gw/song/black-eyes/6796782836",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "Per Pleks",
+        "song": "BUST IT",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/7f/93/b07f932c-f1e2-658d-e884-992103385189/mzaf_15919770779848742415.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/72/5c/84725ce5-5c1a-737a-19a3-27e96bd31d01/8715576226953_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-11-27",
+        "duration_sec": "153.507",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "source_url": "https://music.apple.com/us/album/bust-it/6828789417?i=6828789424&uo=4",
+        "recording_id": "apple_music:6828789424",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "Per Pleks",
+        "song": "BUST IT",
+        "recordingUrl": "https://music.apple.com/us/album/bust-it/6828789417?i=6828789424&uo=4",
+        "recordingId": "apple_music:6828789424",
+        "provider": "apple_music",
+        "appleTrackId": "6828789424",
+        "releaseTitle": "BUST IT - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/7f/93/b07f932c-f1e2-658d-e884-992103385189/mzaf_15919770779848742415.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gw/playlist/verknipt-schranz-melodic-schranz-emotional-schranz/pl.c7e86b97af6f4dc1835ea5b73dc2d79a",
+        "evidenceLabel": "Be Yourself Music · VERKNIPT - Schranz · BUST IT",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6828789417",
+        "appleArtistId": "1587138032",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/bust-it/6828789417",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Per Pleks"
+          }
+        ],
+        "checkedAt": "2026-12-18T03:23:44.186Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/7f/93/b07f932c-f1e2-658d-e884-992103385189/mzaf_15919770779848742415.plus.aac.p.m4a",
+          "sha256": "247eb30d7c7ed3e09e2da0f90120768b53f8b4a2b8f18f886734c9774eb69192",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "40ccd0d618ae96590a3fa738f725f87e01c955183f373e78e65ae717b6f2fe0a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1769208986678077,
+          "checkedAt": "2026-12-18T03:23:44.186Z",
+          "recordingId": "apple_music:6828789424",
+          "artist": "Per Pleks",
+          "song": "BUST IT",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/7f/93/b07f932c-f1e2-658d-e884-992103385189/mzaf_15919770779848742415.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d52760b903a25e0da92cbd2360582257500dedff3172faff9bb39d3045371f75"
+        },
+        "metadataSha256": "2f0a526f30a047a1093c32a6587e6b69ff61c53c1b4e165c2178fd537c5bef44",
+        "playlist": {
+          "name": "VERKNIPT - Schranz / Melodic Schranz / Emotional Schranz",
+          "position": 1,
+          "url": "https://music.apple.com/gw/song/bust-it/6828789424",
+          "observedAt": "2026-12-18T03:20:30.513Z",
+          "sha256": "4ce43fb0dce8ae2d9a2ebfc08f6dd4864200875b735e6b4a3cd9c0fc2f777811"
         }
       }
     }
