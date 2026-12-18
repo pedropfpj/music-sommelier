@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "drumfunk",
-  "checkedAt": "2026-12-18T05:12:25.995Z",
+  "checkedAt": "2026-12-18T06:18:46.080Z",
   "records": [
     {
       "row": {
@@ -1565,6 +1565,1122 @@
           "playbackRate": 3
         },
         "metadataSha256": "952b61d8d9729fff383e6a765a59320305a7e0ced7e87d24b074581563feeaaf"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Jonny Faith",
+        "song": "Slumber (Jonny's Drumfunk Dub)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/34/21/7e342168-b938-9f52-00ea-1eda3b43b22f/mzaf_12477348047957632573.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2b/10/81/2b1081d7-e52c-fe49-c76f-e4692dfe495e/5060609664695.png/600x600bb.jpg",
+        "release_date": "2022-01-07",
+        "duration_sec": "319.688",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/slumber-jonnys-drumfunk-dub/1597610553?i=1597610738&uo=4",
+        "source_url": "https://music.apple.com/us/album/slumber-jonnys-drumfunk-dub/1597610553?i=1597610738&uo=4",
+        "recording_id": "apple_music:1597610738",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Jonny Faith",
+        "song": "Slumber (Jonny's Drumfunk Dub)",
+        "recordingUrl": "https://music.apple.com/us/album/slumber-jonnys-drumfunk-dub/1597610553?i=1597610738&uo=4",
+        "recordingId": "apple_music:1597610738",
+        "provider": "apple_music",
+        "appleTrackId": "1597610738",
+        "releaseTitle": "First Foot - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/34/21/7e342168-b938-9f52-00ea-1eda3b43b22f/mzaf_12477348047957632573.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/slumber-jonnys-drumfunk-dub/1597610553?i=1597610738&uo=4",
+        "evidenceLabel": "Apple Music · First Foot - EP · Slumber (Jonny's Drumfunk Dub)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1597610553",
+        "appleArtistId": "270773097",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/slumber-jonnys-drumfunk-dub/1597610553",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jonny Faith"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:02.327Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/34/21/7e342168-b938-9f52-00ea-1eda3b43b22f/mzaf_12477348047957632573.plus.aac.p.m4a",
+          "sha256": "b05e63b156bdbb6f0aa2b52d0b14a8c9fb4d149a46d5795952b2a0ffdc4a62e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36dcc5d856ec74fce98a33e6c84cf54094770f08259ceedfa2aa4889b9c0d20e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1294877919809245,
+          "checkedAt": "2026-12-18T06:04:02.327Z",
+          "recordingId": "apple_music:1597610738",
+          "artist": "Jonny Faith",
+          "song": "Slumber (Jonny's Drumfunk Dub)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7e/34/21/7e342168-b938-9f52-00ea-1eda3b43b22f/mzaf_12477348047957632573.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0aaa5bf8e5c403535d2527b85733de8e92095c65b64bba7be1a37f9d284ee7ad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0faa62ad8c964c20578e6abfeccde7c81b14a61859668f2bed609bbd9b9065d5"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Fada",
+        "song": "The Cold Constant",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/b8/ed/feb8ed6a-4846-1880-13ed-1c902e1badd2/mzaf_3525803579066407886.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/4c/16/e14c16aa-6f2f-6950-09ef-cbd9d74a59b9/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "429.457",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "source_url": "https://music.apple.com/us/album/the-cold-constant/1840659580?i=1840659584&uo=4",
+        "recording_id": "apple_music:1840659584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Fada",
+        "song": "The Cold Constant",
+        "recordingUrl": "https://music.apple.com/us/album/the-cold-constant/1840659580?i=1840659584&uo=4",
+        "recordingId": "apple_music:1840659584",
+        "provider": "apple_music",
+        "appleTrackId": "1840659584",
+        "releaseTitle": "The Drumming Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/b8/ed/feb8ed6a-4846-1880-13ed-1c902e1badd2/mzaf_3525803579066407886.plus.aac.p.m4a",
+        "evidenceUrl": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "evidenceLabel": "Bandcamp · [PCMSV028] The Drumming Space · drumfunk · Fada — The Cold Constant",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840659580",
+        "appleArtistId": "132644468",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/the-cold-constant/1840659580",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fada"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:40.192Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/b8/ed/feb8ed6a-4846-1880-13ed-1c902e1badd2/mzaf_3525803579066407886.plus.aac.p.m4a",
+          "sha256": "5f1554d10d86b74d7d76cd6dc505452e6c0f6e9eb508fc1cbe489412104aec11",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016689,
+            "pcmBytes": 10589888
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b5fba545db996119c0caadf14bd7a259bdf86e318c42bfd9e7be1ced2918284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1875259020156603,
+          "checkedAt": "2026-12-18T06:18:40.192Z",
+          "recordingId": "apple_music:1840659584",
+          "artist": "Fada",
+          "song": "The Cold Constant",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/b8/ed/feb8ed6a-4846-1880-13ed-1c902e1badd2/mzaf_3525803579066407886.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81356ece8f86916088728c8e81e09a8ade0a9137417a292dbd07860c097b1420",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d4aee4b79ee88b31b2f533c48726d191b1d8824ecc6e868848d36cb9a4d2260b",
+        "publisherSha256": "32bfdab68e61fc576fb275ac9043a1086878740678178e5eacab41d344e38706",
+        "publisherCredit": "Fada",
+        "publisherSeconds": 429,
+        "publisherTrackUrl": "https://pineconemoonshine.bandcamp.com/track/the-cold-constant"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Opius",
+        "song": "Street Science",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/7f/6e/5b7f6e98-7ea0-4129-1510-e8dd32d540c4/mzaf_8425020209917595052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/4c/16/e14c16aa-6f2f-6950-09ef-cbd9d74a59b9/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "303.115",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "source_url": "https://music.apple.com/us/album/street-science/1840659580?i=1840659585&uo=4",
+        "recording_id": "apple_music:1840659585",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Opius",
+        "song": "Street Science",
+        "recordingUrl": "https://music.apple.com/us/album/street-science/1840659580?i=1840659585&uo=4",
+        "recordingId": "apple_music:1840659585",
+        "provider": "apple_music",
+        "appleTrackId": "1840659585",
+        "releaseTitle": "The Drumming Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/7f/6e/5b7f6e98-7ea0-4129-1510-e8dd32d540c4/mzaf_8425020209917595052.plus.aac.p.m4a",
+        "evidenceUrl": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "evidenceLabel": "Bandcamp · [PCMSV028] The Drumming Space · drumfunk · Opius — Street Science",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840659580",
+        "appleArtistId": "265864351",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/street-science/1840659580",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opius"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:40.781Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/7f/6e/5b7f6e98-7ea0-4129-1510-e8dd32d540c4/mzaf_8425020209917595052.plus.aac.p.m4a",
+          "sha256": "8c954441dd2527579fbae7ea5dee3cef71dbcbcb81dafa600a3bd9d5207ce6a7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020952,
+            "pcmBytes": 10591392
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b5fba545db996119c0caadf14bd7a259bdf86e318c42bfd9e7be1ced2918284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159580748995471,
+          "checkedAt": "2026-12-18T06:18:40.781Z",
+          "recordingId": "apple_music:1840659585",
+          "artist": "Opius",
+          "song": "Street Science",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/7f/6e/5b7f6e98-7ea0-4129-1510-e8dd32d540c4/mzaf_8425020209917595052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e00cceff9e092278930b0b695aab47169f6e02e7426bf401e4c02d647b836577",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d4aee4b79ee88b31b2f533c48726d191b1d8824ecc6e868848d36cb9a4d2260b",
+        "publisherSha256": "32bfdab68e61fc576fb275ac9043a1086878740678178e5eacab41d344e38706",
+        "publisherCredit": "Opius",
+        "publisherSeconds": 303,
+        "publisherTrackUrl": "https://pineconemoonshine.bandcamp.com/track/street-science"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Dacamera",
+        "song": "Improvisation en Bleu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/42/30/a84230e0-03e6-a277-f29a-6b2105bc162e/mzaf_14512779599825317284.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/4c/16/e14c16aa-6f2f-6950-09ef-cbd9d74a59b9/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "538.121",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "source_url": "https://music.apple.com/us/album/improvisation-en-bleu/1840659580?i=1840659587&uo=4",
+        "recording_id": "apple_music:1840659587",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Dacamera",
+        "song": "Improvisation en Bleu",
+        "recordingUrl": "https://music.apple.com/us/album/improvisation-en-bleu/1840659580?i=1840659587&uo=4",
+        "recordingId": "apple_music:1840659587",
+        "provider": "apple_music",
+        "appleTrackId": "1840659587",
+        "releaseTitle": "The Drumming Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/42/30/a84230e0-03e6-a277-f29a-6b2105bc162e/mzaf_14512779599825317284.plus.aac.p.m4a",
+        "evidenceUrl": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "evidenceLabel": "Bandcamp · [PCMSV028] The Drumming Space · drumfunk · Dacamera — Improvisation en Bleu",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840659580",
+        "appleArtistId": "1671580826",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/improvisation-en-bleu/1840659580",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dacamera"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:42.980Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/42/30/a84230e0-03e6-a277-f29a-6b2105bc162e/mzaf_14512779599825317284.plus.aac.p.m4a",
+          "sha256": "24f659f06304531a7d3eea7ca3e0ab42a360ccdafa4735c84b9f496598412cb7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.002993,
+            "pcmBytes": 10585056
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b5fba545db996119c0caadf14bd7a259bdf86e318c42bfd9e7be1ced2918284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3477832050367993,
+          "checkedAt": "2026-12-18T06:18:42.980Z",
+          "recordingId": "apple_music:1840659587",
+          "artist": "Dacamera",
+          "song": "Improvisation en Bleu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/42/30/a84230e0-03e6-a277-f29a-6b2105bc162e/mzaf_14512779599825317284.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce4e29bd9599e612f7af2094f5e673b9f6523207c01e90b5158e14a486151b03",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d4aee4b79ee88b31b2f533c48726d191b1d8824ecc6e868848d36cb9a4d2260b",
+        "publisherSha256": "32bfdab68e61fc576fb275ac9043a1086878740678178e5eacab41d344e38706",
+        "publisherCredit": "Dacamera",
+        "publisherSeconds": 538,
+        "publisherTrackUrl": "https://pineconemoonshine.bandcamp.com/track/improvisation-en-bleu"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Parallel",
+        "song": "Cold Night Wet Pavement",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/2f/9f/c72f9fca-7e80-02c0-ac67-ee38b771b8da/mzaf_10395997279438850688.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/4c/16/e14c16aa-6f2f-6950-09ef-cbd9d74a59b9/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "277.59",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "source_url": "https://music.apple.com/us/album/cold-night-wet-pavement/1840659580?i=1840659589&uo=4",
+        "recording_id": "apple_music:1840659589",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Parallel",
+        "song": "Cold Night Wet Pavement",
+        "recordingUrl": "https://music.apple.com/us/album/cold-night-wet-pavement/1840659580?i=1840659589&uo=4",
+        "recordingId": "apple_music:1840659589",
+        "provider": "apple_music",
+        "appleTrackId": "1840659589",
+        "releaseTitle": "The Drumming Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/2f/9f/c72f9fca-7e80-02c0-ac67-ee38b771b8da/mzaf_10395997279438850688.plus.aac.p.m4a",
+        "evidenceUrl": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "evidenceLabel": "Bandcamp · [PCMSV028] The Drumming Space · drumfunk · Parallel — Cold Night Wet Pavement",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840659580",
+        "appleArtistId": "479234438",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/cold-night-wet-pavement/1840659580",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Parallel"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:44.063Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/2f/9f/c72f9fca-7e80-02c0-ac67-ee38b771b8da/mzaf_10395997279438850688.plus.aac.p.m4a",
+          "sha256": "06daae07c7704f89e080a598624ddcc9ada5562decfeafe992938915d2f14f68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017778,
+            "pcmBytes": 10590272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b5fba545db996119c0caadf14bd7a259bdf86e318c42bfd9e7be1ced2918284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2805820670303127,
+          "checkedAt": "2026-12-18T06:18:44.063Z",
+          "recordingId": "apple_music:1840659589",
+          "artist": "Parallel",
+          "song": "Cold Night Wet Pavement",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/2f/9f/c72f9fca-7e80-02c0-ac67-ee38b771b8da/mzaf_10395997279438850688.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c46bb7755cc8b2ae6a2cde2466476900aac9159258546f065d1c0f485cd3bc5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d4aee4b79ee88b31b2f533c48726d191b1d8824ecc6e868848d36cb9a4d2260b",
+        "publisherSha256": "32bfdab68e61fc576fb275ac9043a1086878740678178e5eacab41d344e38706",
+        "publisherCredit": "Parallel",
+        "publisherSeconds": 277,
+        "publisherTrackUrl": "https://pineconemoonshine.bandcamp.com/track/cold-night-wet-pavement"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Dr...um",
+        "song": "Deathchimes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/1d/8c/911d8cbb-3c55-e914-df79-1006c87b1027/mzaf_521914696074487701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/4c/16/e14c16aa-6f2f-6950-09ef-cbd9d74a59b9/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "558.182",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "source_url": "https://music.apple.com/us/album/deathchimes/1840659580?i=1840659590&uo=4",
+        "recording_id": "apple_music:1840659590",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Dr...um",
+        "song": "Deathchimes",
+        "recordingUrl": "https://music.apple.com/us/album/deathchimes/1840659580?i=1840659590&uo=4",
+        "recordingId": "apple_music:1840659590",
+        "provider": "apple_music",
+        "appleTrackId": "1840659590",
+        "releaseTitle": "The Drumming Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/1d/8c/911d8cbb-3c55-e914-df79-1006c87b1027/mzaf_521914696074487701.plus.aac.p.m4a",
+        "evidenceUrl": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "evidenceLabel": "Bandcamp · [PCMSV028] The Drumming Space · drumfunk · Dr...um — Deathchimes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840659580",
+        "appleArtistId": "1194601226",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/deathchimes/1840659580",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dr...um"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:43.420Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/1d/8c/911d8cbb-3c55-e914-df79-1006c87b1027/mzaf_521914696074487701.plus.aac.p.m4a",
+          "sha256": "45871bfce79e17e7c8c601c3fed0f91f351c14d12efb5eeb1273c57d3f5c46e3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010884,
+            "pcmBytes": 10587840
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b5fba545db996119c0caadf14bd7a259bdf86e318c42bfd9e7be1ced2918284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143009899003483,
+          "checkedAt": "2026-12-18T06:18:43.420Z",
+          "recordingId": "apple_music:1840659590",
+          "artist": "Dr...um",
+          "song": "Deathchimes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/1d/8c/911d8cbb-3c55-e914-df79-1006c87b1027/mzaf_521914696074487701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31d028c14b4fdb972d4385161c7a92b815adde4dabceee1dabd7da2c0139dd6f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d4aee4b79ee88b31b2f533c48726d191b1d8824ecc6e868848d36cb9a4d2260b",
+        "publisherSha256": "32bfdab68e61fc576fb275ac9043a1086878740678178e5eacab41d344e38706",
+        "publisherCredit": "Dr...um",
+        "publisherSeconds": 558,
+        "publisherTrackUrl": "https://pineconemoonshine.bandcamp.com/track/deathchimes"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "This Sloth Is Giant",
+        "song": "Runout Funk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/f6/83/cef68390-5979-993c-a711-6878732d8619/mzaf_7175910225734316619.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/4c/16/e14c16aa-6f2f-6950-09ef-cbd9d74a59b9/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "137.131",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "source_url": "https://music.apple.com/us/album/runout-funk/1840659580?i=1840659594&uo=4",
+        "recording_id": "apple_music:1840659594",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "This Sloth Is Giant",
+        "song": "Runout Funk",
+        "recordingUrl": "https://music.apple.com/us/album/runout-funk/1840659580?i=1840659594&uo=4",
+        "recordingId": "apple_music:1840659594",
+        "provider": "apple_music",
+        "appleTrackId": "1840659594",
+        "releaseTitle": "The Drumming Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/f6/83/cef68390-5979-993c-a711-6878732d8619/mzaf_7175910225734316619.plus.aac.p.m4a",
+        "evidenceUrl": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "evidenceLabel": "Bandcamp · [PCMSV028] The Drumming Space · drumfunk · This Sloth is Giant — Runout Funk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840659580",
+        "appleArtistId": "701605192",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/runout-funk/1840659580",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "This Sloth Is Giant"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:44.468Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/f6/83/cef68390-5979-993c-a711-6878732d8619/mzaf_7175910225734316619.plus.aac.p.m4a",
+          "sha256": "2c5b77e87e4978de9effd76b3cfb3b353de3a7ca62a076b2517813730231d360",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.009615,
+            "pcmBytes": 10587392
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b5fba545db996119c0caadf14bd7a259bdf86e318c42bfd9e7be1ced2918284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2155825490209193,
+          "checkedAt": "2026-12-18T06:18:44.468Z",
+          "recordingId": "apple_music:1840659594",
+          "artist": "This Sloth Is Giant",
+          "song": "Runout Funk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/f6/83/cef68390-5979-993c-a711-6878732d8619/mzaf_7175910225734316619.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a9f0cb6351cf623c925a363b4f09b4556b3895fecb1a2646591401120487236d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d4aee4b79ee88b31b2f533c48726d191b1d8824ecc6e868848d36cb9a4d2260b",
+        "publisherSha256": "32bfdab68e61fc576fb275ac9043a1086878740678178e5eacab41d344e38706",
+        "publisherCredit": "This Sloth is Giant",
+        "publisherSeconds": 137,
+        "publisherTrackUrl": "https://pineconemoonshine.bandcamp.com/track/runout-funk"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Profane",
+        "song": "Static",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/49/04/4c4904fa-3ed5-af64-bc15-98a589a993ef/mzaf_8479577127392635832.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/4c/16/e14c16aa-6f2f-6950-09ef-cbd9d74a59b9/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "321.019",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "source_url": "https://music.apple.com/us/album/static/1840659580?i=1840659597&uo=4",
+        "recording_id": "apple_music:1840659597",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Profane",
+        "song": "Static",
+        "recordingUrl": "https://music.apple.com/us/album/static/1840659580?i=1840659597&uo=4",
+        "recordingId": "apple_music:1840659597",
+        "provider": "apple_music",
+        "appleTrackId": "1840659597",
+        "releaseTitle": "The Drumming Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/49/04/4c4904fa-3ed5-af64-bc15-98a589a993ef/mzaf_8479577127392635832.plus.aac.p.m4a",
+        "evidenceUrl": "https://pineconemoonshine.bandcamp.com/album/pcmsv028-the-drumming-space",
+        "evidenceLabel": "Bandcamp · [PCMSV028] The Drumming Space · drumfunk · Profane — Static",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840659580",
+        "appleArtistId": "1470049968",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/static/1840659580",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Profane"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:43.592Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/49/04/4c4904fa-3ed5-af64-bc15-98a589a993ef/mzaf_8479577127392635832.plus.aac.p.m4a",
+          "sha256": "5efe403816713fbaf30d8ea944f8fb279706e506c43165f343e5d26f8cc4b121",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.006984,
+            "pcmBytes": 10586464
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b5fba545db996119c0caadf14bd7a259bdf86e318c42bfd9e7be1ced2918284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1475803779955873,
+          "checkedAt": "2026-12-18T06:18:43.592Z",
+          "recordingId": "apple_music:1840659597",
+          "artist": "Profane",
+          "song": "Static",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/49/04/4c4904fa-3ed5-af64-bc15-98a589a993ef/mzaf_8479577127392635832.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e3ffbbfe3ee7ab8accc40273f85b04ee9aedd19619060e373df4c9af26d133e8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d4aee4b79ee88b31b2f533c48726d191b1d8824ecc6e868848d36cb9a4d2260b",
+        "publisherSha256": "32bfdab68e61fc576fb275ac9043a1086878740678178e5eacab41d344e38706",
+        "publisherCredit": "Profane",
+        "publisherSeconds": 321,
+        "publisherTrackUrl": "https://pineconemoonshine.bandcamp.com/track/static"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Breakage",
+        "song": "Clarendon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/ee/5b/54ee5bc2-b586-8f45-00c3-8371b4f4d0f9/mzaf_4665625081301519730.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/cb/19/66cb19bb-6185-aede-4492-1a5ad3845270/6263.jpg/600x600bb.jpg",
+        "release_date": "2007-02-01",
+        "duration_sec": "443.782",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://amajunglist.com/genres/drumfunk",
+        "source_url": "https://music.apple.com/gb/album/clarendon/1875089503?i=1875089504&uo=4",
+        "recording_id": "apple_music:1875089504",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Breakage",
+        "song": "Clarendon",
+        "recordingUrl": "https://music.apple.com/gb/album/clarendon/1875089503?i=1875089504&uo=4",
+        "recordingId": "apple_music:1875089504",
+        "provider": "apple_music",
+        "appleTrackId": "1875089504",
+        "releaseTitle": "Clarendon / The Shroud - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/ee/5b/54ee5bc2-b586-8f45-00c3-8371b4f4d0f9/mzaf_4665625081301519730.plus.aac.p.m4a",
+        "evidenceUrl": "https://amajunglist.com/genres/drumfunk",
+        "evidenceLabel": "amajunglist · drumfunk · Top tracks · Breakage — Clarendon",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1875089503",
+        "appleArtistId": "186123199",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/clarendon/1875089503",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Breakage"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:46.080Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/ee/5b/54ee5bc2-b586-8f45-00c3-8371b4f4d0f9/mzaf_4665625081301519730.plus.aac.p.m4a",
+          "sha256": "c1d7bc2ce12e8283dda1525c2ac9fb5f1f879812cae795d142e067b280968246",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "037a408a44e96de9aa8d6afbfa8c69362f40c27de8409863159eab22868ec403",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187553631992609,
+          "checkedAt": "2026-12-18T06:18:46.080Z",
+          "recordingId": "apple_music:1875089504",
+          "artist": "Breakage",
+          "song": "Clarendon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/ee/5b/54ee5bc2-b586-8f45-00c3-8371b4f4d0f9/mzaf_4665625081301519730.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d1ca3f3039a58c472a53726f572e0ffcfc3ce45c266ccce9b0de05cbf74c42ec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7572244120ccac89ea918c3a3df0a6cecbdd7f0f99b2f0dcad4fe8e11dbbea92"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Alpha Omega",
+        "song": "Impulse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/c6/7a/03c67ace-e140-ad09-37b1-9f5a1b58ac58/mzaf_13502756719551885344.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/05/b8/b9/mzi.nescllsx.jpg/600x600bb.jpg",
+        "release_date": "2011-10-17",
+        "duration_sec": "475.595",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://subtleaudio.bandcamp.com/album/subtle004cd-various-subtle-audio-vol-ii-3xcd-version",
+        "source_url": "https://music.apple.com/gb/album/impulse/473381673?i=473381677&uo=4",
+        "recording_id": "apple_music:473381677",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Alpha Omega",
+        "song": "Impulse",
+        "recordingUrl": "https://music.apple.com/gb/album/impulse/473381673?i=473381677&uo=4",
+        "recordingId": "apple_music:473381677",
+        "provider": "apple_music",
+        "appleTrackId": "473381677",
+        "releaseTitle": "Subtle Audio, Vol. II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/c6/7a/03c67ace-e140-ad09-37b1-9f5a1b58ac58/mzaf_13502756719551885344.plus.aac.p.m4a",
+        "evidenceUrl": "https://subtleaudio.bandcamp.com/album/subtle004cd-various-subtle-audio-vol-ii-3xcd-version",
+        "evidenceLabel": "Bandcamp · SUBTLE004CD :: Various - Subtle Audio Vol II (3XCD Version) · drumfunk · Alpha Omega — Impulse",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "473381673",
+        "appleArtistId": "129897166",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/impulse/473381673",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alpha Omega"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:46.624Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/c6/7a/03c67ace-e140-ad09-37b1-9f5a1b58ac58/mzaf_13502756719551885344.plus.aac.p.m4a",
+          "sha256": "5cc0e8f7f317a15f016dbe33da4d7fe2b84de0f65001541b05d3ea779c965374",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "616b30c76bb201d908946989261df9bb10aec2a16eeedb0f4112522fb6a4400c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1844687859625376,
+          "checkedAt": "2026-12-18T06:11:46.624Z",
+          "recordingId": "apple_music:473381677",
+          "artist": "Alpha Omega",
+          "song": "Impulse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/c6/7a/03c67ace-e140-ad09-37b1-9f5a1b58ac58/mzaf_13502756719551885344.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "326c6333e27ccc714341cdeccae11446aef4388dfcb278b9bd84a63cc3215660",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6323b4e0ebb9acab361f97f45d84c741adc605655ae81b0d6517a347560f9d10",
+        "publisherSha256": "63ab4e0c7ad75efd3303b0bee7760a557ab9fe094abb2f4db004400d7d170226",
+        "publisherCredit": "Alpha Omega",
+        "publisherSeconds": 475,
+        "publisherTrackUrl": "https://subtleaudio.bandcamp.com/track/alpha-omega-impulse"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "S_R",
+        "song": "Atmosphere Drumfunk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/e7/23/5be723f0-c27d-dff6-f641-9a8246d452da/mzaf_2670165595147637770.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/74/0a/0e740a12-45df-13cd-4413-6fdee49ff5cf/4580789765971.png/600x600bb.jpg",
+        "release_date": "2026-04-04",
+        "duration_sec": "155.521",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/atmosphere-drumfunk/6770877098?i=6770877104&uo=4",
+        "source_url": "https://music.apple.com/us/album/atmosphere-drumfunk/6770877098?i=6770877104&uo=4",
+        "recording_id": "apple_music:6770877104",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "S_R",
+        "song": "Atmosphere Drumfunk",
+        "recordingUrl": "https://music.apple.com/us/album/atmosphere-drumfunk/6770877098?i=6770877104&uo=4",
+        "recordingId": "apple_music:6770877104",
+        "provider": "apple_music",
+        "appleTrackId": "6770877104",
+        "releaseTitle": "Drum'n'Bass, Vol. 33 -Instrumental BGM- by Audiostock",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/e7/23/5be723f0-c27d-dff6-f641-9a8246d452da/mzaf_2670165595147637770.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/atmosphere-drumfunk/6770877098?i=6770877104&uo=4",
+        "evidenceLabel": "Apple Music · Drum'n'Bass, Vol. 33 -Instrumental BGM- by Audiostock · Atmosphere Drumfunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6770877098",
+        "appleArtistId": "1533059484",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/atmosphere-drumfunk/6770877098",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "S_R"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:03.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/e7/23/5be723f0-c27d-dff6-f641-9a8246d452da/mzaf_2670165595147637770.plus.aac.p.m4a",
+          "sha256": "c66e79071550b3faaa5b5c198ba8eb11a1faab2b461fc7a647ccb3719a37706f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2a9e0b76343b7c2b9aa45b5533562136261ab7a23a089d01fd16e0086c36526e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3706076239990397,
+          "checkedAt": "2026-12-18T06:04:03.886Z",
+          "recordingId": "apple_music:6770877104",
+          "artist": "S_R",
+          "song": "Atmosphere Drumfunk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/e7/23/5be723f0-c27d-dff6-f641-9a8246d452da/mzaf_2670165595147637770.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d8ab7c3a2a8b376a28844038f8d52b243bbd6d6c9f606f82e0c10dfba987ec2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0faa62ad8c964c20578e6abfeccde7c81b14a61859668f2bed609bbd9b9065d5"
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Dgohn",
+        "song": "4.37445 Yards",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/38/9d/39389def-2321-4268-2b92-3aa4e70a97d9/mzaf_8957737217245963613.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/cb/58/b3/cb58b361-1889-2556-7239-82ce9e0f549e/030955224725.jpg/600x600bb.jpg",
+        "release_date": "2013-05-27",
+        "duration_sec": "334.999",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://subtleaudio.bandcamp.com/album/subtle008cd-various-our-atmosphere-3xcd-version-2",
+        "source_url": "https://music.apple.com/us/album/4-37445-yards/708267520?i=708268174&uo=4",
+        "recording_id": "apple_music:708268174",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Dgohn",
+        "song": "4.37445 Yards",
+        "recordingUrl": "https://music.apple.com/us/album/4-37445-yards/708267520?i=708268174&uo=4",
+        "recordingId": "apple_music:708268174",
+        "provider": "apple_music",
+        "appleTrackId": "708268174",
+        "releaseTitle": "Subtle Audio (Deviant D&B, Vol. 6)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/38/9d/39389def-2321-4268-2b92-3aa4e70a97d9/mzaf_8957737217245963613.plus.aac.p.m4a",
+        "evidenceUrl": "https://subtleaudio.bandcamp.com/album/subtle008cd-various-our-atmosphere-3xcd-version-2",
+        "evidenceLabel": "Bandcamp · SUBTLE008CD :: Various - Our Atmosphere (3xCD Version) · drumfunk · dgoHn — 4.37445 Yards",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "708267520",
+        "appleArtistId": "291932287",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/4-37445-yards/708267520",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dgohn"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:36.799Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/38/9d/39389def-2321-4268-2b92-3aa4e70a97d9/mzaf_8957737217245963613.plus.aac.p.m4a",
+          "sha256": "48d21d5a040f0dc0f82f97362dc9837b2f989761951dedc3a2328965f474a498",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d2e70d40bb51d359bfcb9964374443b9cd2e63b7f9a1a6bdaf9535b2b49e7593",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2063592540007377,
+          "checkedAt": "2026-12-18T06:12:36.799Z",
+          "recordingId": "apple_music:708268174",
+          "artist": "Dgohn",
+          "song": "4.37445 Yards",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/39/38/9d/39389def-2321-4268-2b92-3aa4e70a97d9/mzaf_8957737217245963613.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5135da33922bd11a98cc33fe76c42679a16e07b23c8eb3d31e719876d3f59a8b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4e9a6c3768c61b2e50005d846c976d2f793a7885ae19fd13422bcf70197570f0",
+        "publisherSha256": "e5ee145a567eaa457a6d948b37216c4b0ad9dbf6891f8c4bde24867a4ad59639",
+        "publisherCredit": "dgoHn",
+        "publisherSeconds": 334,
+        "publisherTrackUrl": "https://subtleaudio.bandcamp.com/track/437445-yards-2"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "darkstep",
-  "checkedAt": "2026-12-18T05:19:25.206Z",
+  "checkedAt": "2026-12-18T06:18:40.480Z",
   "records": [
     {
       "row": {
@@ -3708,6 +3708,1270 @@
         "anchorRecordingId": "apple_music:698009128",
         "anchorArtistName": "Technical Itch",
         "anchorTrackName": "Oblivion Survival"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Usual Suspects",
+        "song": "Killa Bees",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/a4/b6/cba4b680-092c-c978-c32c-cec271e77b5c/mzaf_18277139040179734566.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/69/b8/c1/69b8c1c0-d0e0-bc38-c731-b191fab8a53e/5029651000332_cover.jpg/600x600bb.jpg",
+        "release_date": "1999-01-25",
+        "duration_sec": "401.2",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://amajunglist.com/genres/darkstep",
+        "source_url": "https://music.apple.com/gb/album/killa-bees/1284142021?i=1284142497&uo=4",
+        "recording_id": "apple_music:1284142497",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Usual Suspects",
+        "song": "Killa Bees",
+        "recordingUrl": "https://music.apple.com/gb/album/killa-bees/1284142021?i=1284142497&uo=4",
+        "recordingId": "apple_music:1284142497",
+        "provider": "apple_music",
+        "appleTrackId": "1284142497",
+        "releaseTitle": "Killa Bees / Contortion - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/a4/b6/cba4b680-092c-c978-c32c-cec271e77b5c/mzaf_18277139040179734566.plus.aac.p.m4a",
+        "evidenceUrl": "https://amajunglist.com/genres/darkstep",
+        "evidenceLabel": "amajunglist · darkstep · Top tracks · Usual Suspects — Killa Bees",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1284142021",
+        "appleArtistId": "39343181",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/killa-bees/1284142021",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Usual Suspects"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:40.162Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/a4/b6/cba4b680-092c-c978-c32c-cec271e77b5c/mzaf_18277139040179734566.plus.aac.p.m4a",
+          "sha256": "1bcdfb196ffaaacc3b37740dfff1493e7bf0c64d7c1a26a76620383f4b9ef3a7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1532fd15f943fbce142dc5813b8bccfa71d8ac922c4710f043815639efc5f6be",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3454481669904252,
+          "checkedAt": "2026-12-18T06:18:40.162Z",
+          "recordingId": "apple_music:1284142497",
+          "artist": "Usual Suspects",
+          "song": "Killa Bees",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/a4/b6/cba4b680-092c-c978-c32c-cec271e77b5c/mzaf_18277139040179734566.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d1836d88a7c5afd56603d2f1c021c9515b55a85ee7f8c0ce15282a0e3db33bea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7572244120ccac89ea918c3a3df0a6cecbdd7f0f99b2f0dcad4fe8e11dbbea92"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Future Cut",
+        "song": "The Specialist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/22/19/49221911-8016-e7ba-fa07-be7ae37f7cbb/mzaf_2508954343581320115.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5b/2f/af/5b2faf5c-51e8-4e52-4eb2-5e3eada405b6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-10-13",
+        "duration_sec": "404.899",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://amajunglist.com/genres/darkstep",
+        "source_url": "https://music.apple.com/us/album/the-specialist/1287263622?i=1287263641&uo=4",
+        "recording_id": "apple_music:1287263641",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Future Cut",
+        "song": "The Specialist",
+        "recordingUrl": "https://music.apple.com/us/album/the-specialist/1287263622?i=1287263641&uo=4",
+        "recordingId": "apple_music:1287263641",
+        "provider": "apple_music",
+        "appleTrackId": "1287263641",
+        "releaseTitle": "The Specialist - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/22/19/49221911-8016-e7ba-fa07-be7ae37f7cbb/mzaf_2508954343581320115.plus.aac.p.m4a",
+        "evidenceUrl": "https://amajunglist.com/genres/darkstep",
+        "evidenceLabel": "amajunglist · darkstep · Top tracks · Future Cut — The Specialist",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1287263622",
+        "appleArtistId": "157064081",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/the-specialist/1287263622",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Future Cut"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:40.480Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/22/19/49221911-8016-e7ba-fa07-be7ae37f7cbb/mzaf_2508954343581320115.plus.aac.p.m4a",
+          "sha256": "88cebeeb913ea28229650a5512c43a1ef67011d8a91c03add987ad5f7e881194",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3662c442ebd896d55c991dcb51b78a6fe2fcd5c3af082577685bf6f9226727e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.281813882973181,
+          "checkedAt": "2026-12-18T06:18:40.480Z",
+          "recordingId": "apple_music:1287263641",
+          "artist": "Future Cut",
+          "song": "The Specialist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/22/19/49221911-8016-e7ba-fa07-be7ae37f7cbb/mzaf_2508954343581320115.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b8dd0efa5210c02d22aea2098aea8fe978e04585e053fd061eaf6c9bbe115b6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "101fb8c2989d780dba5fcccf277e57c6841081979e2a3eb28ab4af3fcf582393"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Bad Ethos",
+        "song": "In the Gully",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5d/aa/61/5daa6148-38ee-ad01-e6ef-64626d6f9349/mzaf_8074367284004999671.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/60/4d/2a/604d2a59-cea3-6817-18f7-c76b92c61b9b/195039294343_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-01",
+        "duration_sec": "309.29",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/in-the-gully/1504944372?i=1504944379&uo=4",
+        "source_url": "https://music.apple.com/gb/album/in-the-gully/1504944372?i=1504944379&uo=4",
+        "recording_id": "apple_music:1504944379",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Bad Ethos",
+        "song": "In the Gully",
+        "recordingUrl": "https://music.apple.com/gb/album/in-the-gully/1504944372?i=1504944379&uo=4",
+        "recordingId": "apple_music:1504944379",
+        "provider": "apple_music",
+        "appleTrackId": "1504944379",
+        "releaseTitle": "Dark Step - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5d/aa/61/5daa6148-38ee-ad01-e6ef-64626d6f9349/mzaf_8074367284004999671.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/in-the-gully/1504944372?i=1504944379&uo=4",
+        "evidenceLabel": "Apple Music · Dark Step - EP · In the Gully",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504944372",
+        "appleArtistId": "1441973688",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/in-the-gully/1504944372",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bad Ethos"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:51.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5d/aa/61/5daa6148-38ee-ad01-e6ef-64626d6f9349/mzaf_8074367284004999671.plus.aac.p.m4a",
+          "sha256": "ddd5d24a8be8f8462b273d44ed8c3d537da0c7def65779b918ffaf95011bef07",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ee89fec3f37abdf203f7dae8b29ef2f9245f219cf184622e04c62cf4eca73b98",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2424196830072476,
+          "checkedAt": "2026-12-18T06:03:51.272Z",
+          "recordingId": "apple_music:1504944379",
+          "artist": "Bad Ethos",
+          "song": "In the Gully",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5d/aa/61/5daa6148-38ee-ad01-e6ef-64626d6f9349/mzaf_8074367284004999671.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25cca3e6b416be2b78a6d419a8b703a4051c54adb6c0e3686cc548025411af32",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3e771d35ef1a09cf6838bfe13fdf8be24a71d0d05b655bdeac615df05b4fd4cc"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "AG",
+        "song": "Orange Exciter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/92/44/f9/9244f9be-5aaa-5514-b7c1-5ae86d1ddee3/mzaf_6754378630852846630.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "184.029",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/orange-exciter/1706371809?i=1706371810&uo=4",
+        "source_url": "https://music.apple.com/us/album/orange-exciter/1706371809?i=1706371810&uo=4",
+        "recording_id": "apple_music:1706371810",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "AG",
+        "song": "Orange Exciter",
+        "recordingUrl": "https://music.apple.com/us/album/orange-exciter/1706371809?i=1706371810&uo=4",
+        "recordingId": "apple_music:1706371810",
+        "provider": "apple_music",
+        "appleTrackId": "1706371810",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/92/44/f9/9244f9be-5aaa-5514-b7c1-5ae86d1ddee3/mzaf_6754378630852846630.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/orange-exciter/1706371809?i=1706371810&uo=4",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation · Orange Exciter",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "1386259578",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/orange-exciter/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AG"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:12.176Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/92/44/f9/9244f9be-5aaa-5514-b7c1-5ae86d1ddee3/mzaf_6754378630852846630.plus.aac.p.m4a",
+          "sha256": "1fa85d9215867ee94c7f44f4eb14ce927bcdee81a7e7ae99f144c3141e23ca63",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48708979b97f66a1d7183a754ddb2ea1e195fa2e686f2e2387b166e91c278cc3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181218695017952,
+          "checkedAt": "2026-12-18T06:12:12.176Z",
+          "recordingId": "apple_music:1706371810",
+          "artist": "AG",
+          "song": "Orange Exciter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/92/44/f9/9244f9be-5aaa-5514-b7c1-5ae86d1ddee3/mzaf_6754378630852846630.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c04166ff1b52b6074404ac2bd462d750269d27d3e3f0a0ac4297bc318bb5028",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93f567ab33e529773ddcd19448ce07e4bb16f5938139137c7a6633c781522076"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Ar.T-H",
+        "song": "Come On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/2d/8f/ce2d8f0c-5e14-89bb-da10-fe2153634e19/mzaf_3629470387044453455.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "294.014",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/come-on/1706371809?i=1706371814&uo=4",
+        "source_url": "https://music.apple.com/us/album/come-on/1706371809?i=1706371814&uo=4",
+        "recording_id": "apple_music:1706371814",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Ar.T-H",
+        "song": "Come On",
+        "recordingUrl": "https://music.apple.com/us/album/come-on/1706371809?i=1706371814&uo=4",
+        "recordingId": "apple_music:1706371814",
+        "provider": "apple_music",
+        "appleTrackId": "1706371814",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/2d/8f/ce2d8f0c-5e14-89bb-da10-fe2153634e19/mzaf_3629470387044453455.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/come-on/1706371809?i=1706371814&uo=4",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation · Come On",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "1624119920",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/come-on/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ar.T-H"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:12.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/2d/8f/ce2d8f0c-5e14-89bb-da10-fe2153634e19/mzaf_3629470387044453455.plus.aac.p.m4a",
+          "sha256": "1daae48a430565a00392c36a650de14e7e97dc5e998542a79bcd9fc833bbdb04",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48708979b97f66a1d7183a754ddb2ea1e195fa2e686f2e2387b166e91c278cc3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.233422541999461,
+          "checkedAt": "2026-12-18T06:12:12.272Z",
+          "recordingId": "apple_music:1706371814",
+          "artist": "Ar.T-H",
+          "song": "Come On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/2d/8f/ce2d8f0c-5e14-89bb-da10-fe2153634e19/mzaf_3629470387044453455.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "929e0ead726d04c7288be4a8b1e9aeda48f98908c9b9911b462fce75672496da",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93f567ab33e529773ddcd19448ce07e4bb16f5938139137c7a6633c781522076"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Paranoiac Del",
+        "song": "Fussion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9b/02/b9/9b02b979-39ae-2968-f33b-6a5bd0c12ca4/mzaf_3694941983827054547.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "291.554",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/fussion/1706371809?i=1706371815&uo=4",
+        "source_url": "https://music.apple.com/gb/album/fussion/1706371809?i=1706371815&uo=4",
+        "recording_id": "apple_music:1706371815",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Paranoiac Del",
+        "song": "Fussion",
+        "recordingUrl": "https://music.apple.com/gb/album/fussion/1706371809?i=1706371815&uo=4",
+        "recordingId": "apple_music:1706371815",
+        "provider": "apple_music",
+        "appleTrackId": "1706371815",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9b/02/b9/9b02b979-39ae-2968-f33b-6a5bd0c12ca4/mzaf_3694941983827054547.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/fussion/1706371809?i=1706371815&uo=4",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation · Fussion",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "343700398",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/fussion/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paranoiac Del"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:51.166Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9b/02/b9/9b02b979-39ae-2968-f33b-6a5bd0c12ca4/mzaf_3694941983827054547.plus.aac.p.m4a",
+          "sha256": "5f25bf61982620ba2b6bfb751f2fde9ab1f9ffbca863c950f9b5280bd5d09c5a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48708979b97f66a1d7183a754ddb2ea1e195fa2e686f2e2387b166e91c278cc3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.183787896984009,
+          "checkedAt": "2026-12-18T06:03:51.166Z",
+          "recordingId": "apple_music:1706371815",
+          "artist": "Paranoiac Del",
+          "song": "Fussion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9b/02/b9/9b02b979-39ae-2968-f33b-6a5bd0c12ca4/mzaf_3694941983827054547.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "75463aaa9787681366627d03f449974d1a850cd851c02e2b5574421cfa6a20b1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3e771d35ef1a09cf6838bfe13fdf8be24a71d0d05b655bdeac615df05b4fd4cc"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Fog area",
+        "song": "Cat Woman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8b/2c/06/8b2c0610-d407-0c56-27a6-5e68ef9853e9/mzaf_11083370120269807890.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "341.157",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cat-woman/1706371809?i=1706371907&uo=4",
+        "source_url": "https://music.apple.com/us/album/cat-woman/1706371809?i=1706371907&uo=4",
+        "recording_id": "apple_music:1706371907",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Fog area",
+        "song": "Cat Woman",
+        "recordingUrl": "https://music.apple.com/us/album/cat-woman/1706371809?i=1706371907&uo=4",
+        "recordingId": "apple_music:1706371907",
+        "provider": "apple_music",
+        "appleTrackId": "1706371907",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8b/2c/06/8b2c0610-d407-0c56-27a6-5e68ef9853e9/mzaf_11083370120269807890.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cat-woman/1706371809?i=1706371907&uo=4",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation · Cat Woman",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "1555936897",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/cat-woman/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fog area"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:12.173Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8b/2c/06/8b2c0610-d407-0c56-27a6-5e68ef9853e9/mzaf_11083370120269807890.plus.aac.p.m4a",
+          "sha256": "5a4c8c3ad0d311446f8cff99ea90013e7c295a230410d4be01bbe023a8c9d658",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48708979b97f66a1d7183a754ddb2ea1e195fa2e686f2e2387b166e91c278cc3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4084653699954814,
+          "checkedAt": "2026-12-18T06:12:12.173Z",
+          "recordingId": "apple_music:1706371907",
+          "artist": "Fog area",
+          "song": "Cat Woman",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8b/2c/06/8b2c0610-d407-0c56-27a6-5e68ef9853e9/mzaf_11083370120269807890.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cdedc7977407a9df4f72bb2067fce789ad118407863da5d5d3b402664669598c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93f567ab33e529773ddcd19448ce07e4bb16f5938139137c7a6633c781522076"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Okrozhka",
+        "song": "Shkval",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/57/da/1257da32-a6bb-9217-f837-6c1d0bed4c7e/mzaf_1313364638660714935.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "214.643",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shkval/1706371809?i=1706371909&uo=4",
+        "source_url": "https://music.apple.com/us/album/shkval/1706371809?i=1706371909&uo=4",
+        "recording_id": "apple_music:1706371909",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Okrozhka",
+        "song": "Shkval",
+        "recordingUrl": "https://music.apple.com/us/album/shkval/1706371809?i=1706371909&uo=4",
+        "recordingId": "apple_music:1706371909",
+        "provider": "apple_music",
+        "appleTrackId": "1706371909",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/57/da/1257da32-a6bb-9217-f837-6c1d0bed4c7e/mzaf_1313364638660714935.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shkval/1706371809?i=1706371909&uo=4",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation · Shkval",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "1127955015",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/shkval/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Okrozhka"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:12.432Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/57/da/1257da32-a6bb-9217-f837-6c1d0bed4c7e/mzaf_1313364638660714935.plus.aac.p.m4a",
+          "sha256": "50ab81a5766c7e7a5e9443718ecb2b9f41f7af0052d0f3da8cba4f5bf7cc072d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48708979b97f66a1d7183a754ddb2ea1e195fa2e686f2e2387b166e91c278cc3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20032512202841,
+          "checkedAt": "2026-12-18T06:12:12.432Z",
+          "recordingId": "apple_music:1706371909",
+          "artist": "Okrozhka",
+          "song": "Shkval",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/57/da/1257da32-a6bb-9217-f837-6c1d0bed4c7e/mzaf_1313364638660714935.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59ae285b3960eddf5afca19a96dc405898e536a79cd46571ea26a7176d575341",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93f567ab33e529773ddcd19448ce07e4bb16f5938139137c7a6633c781522076"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Death",
+        "song": "Enigma",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c8/08/d1/c808d1db-a13f-d90d-f20d-0ac64649e67b/mzaf_3803057544621334828.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "263.314",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/enigma/1706371809?i=1706371910&uo=4",
+        "source_url": "https://music.apple.com/us/album/enigma/1706371809?i=1706371910&uo=4",
+        "recording_id": "apple_music:1706371910",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Death",
+        "song": "Enigma",
+        "recordingUrl": "https://music.apple.com/us/album/enigma/1706371809?i=1706371910&uo=4",
+        "recordingId": "apple_music:1706371910",
+        "provider": "apple_music",
+        "appleTrackId": "1706371910",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c8/08/d1/c808d1db-a13f-d90d-f20d-0ac64649e67b/mzaf_3803057544621334828.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/enigma/1706371809?i=1706371910&uo=4",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation · Enigma",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "1209684444",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/enigma/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Death"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:12.345Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c8/08/d1/c808d1db-a13f-d90d-f20d-0ac64649e67b/mzaf_3803057544621334828.plus.aac.p.m4a",
+          "sha256": "4ff097ab15d27369b40da40be1dca63a7127fe3cfcf476de4402fa9a2cc353cc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48708979b97f66a1d7183a754ddb2ea1e195fa2e686f2e2387b166e91c278cc3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1909961800055786,
+          "checkedAt": "2026-12-18T06:12:12.345Z",
+          "recordingId": "apple_music:1706371910",
+          "artist": "Death",
+          "song": "Enigma",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c8/08/d1/c808d1db-a13f-d90d-f20d-0ac64649e67b/mzaf_3803057544621334828.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45fc02812267e814fb059fb996d2b23eb4e563c80afd3323f5fa4b4e46bfa783",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93f567ab33e529773ddcd19448ce07e4bb16f5938139137c7a6633c781522076"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Distimia",
+        "song": "Rip Et Demergat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a0/6f/32/a06f3209-8510-7aec-aaef-215e07ef4e2c/mzaf_9208614491739420431.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "274.094",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rip-et-demergat/1706371809?i=1706371918&uo=4",
+        "source_url": "https://music.apple.com/us/album/rip-et-demergat/1706371809?i=1706371918&uo=4",
+        "recording_id": "apple_music:1706371918",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Distimia",
+        "song": "Rip Et Demergat",
+        "recordingUrl": "https://music.apple.com/us/album/rip-et-demergat/1706371809?i=1706371918&uo=4",
+        "recordingId": "apple_music:1706371918",
+        "provider": "apple_music",
+        "appleTrackId": "1706371918",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a0/6f/32/a06f3209-8510-7aec-aaef-215e07ef4e2c/mzaf_9208614491739420431.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rip-et-demergat/1706371809?i=1706371918&uo=4",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation · Rip Et Demergat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "1121186560",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/rip-et-demergat/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Distimia"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:15.056Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a0/6f/32/a06f3209-8510-7aec-aaef-215e07ef4e2c/mzaf_9208614491739420431.plus.aac.p.m4a",
+          "sha256": "eb8ed0f82be5c425b8f622f91afbd2636465fe76a5f614adc9f9a82cd6cff023",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48708979b97f66a1d7183a754ddb2ea1e195fa2e686f2e2387b166e91c278cc3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.354965483006575,
+          "checkedAt": "2026-12-18T06:12:15.056Z",
+          "recordingId": "apple_music:1706371918",
+          "artist": "Distimia",
+          "song": "Rip Et Demergat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a0/6f/32/a06f3209-8510-7aec-aaef-215e07ef4e2c/mzaf_9208614491739420431.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf4e85731359ce00ff24e25534fcfd6407ad3e9d6f2a3466e9638923e905a5c0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93f567ab33e529773ddcd19448ce07e4bb16f5938139137c7a6633c781522076"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Visceral",
+        "song": "Brain Splatter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/f7/14/edf71452-f1b6-4d7e-6c74-b751379b4dc1/mzaf_5481388808268417033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/d8/03/85d803a2-e35b-905c-6b6e-9068b383b1a2/bigup13690032.jpg/600x600bb.jpg",
+        "release_date": "2023-10-09",
+        "duration_sec": "226.162",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "source_url": "https://music.apple.com/us/album/brain-splatter/1709055360?i=1709055367&uo=4",
+        "recording_id": "apple_music:1709055367",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Visceral",
+        "song": "Brain Splatter",
+        "recordingUrl": "https://music.apple.com/us/album/brain-splatter/1709055360?i=1709055367&uo=4",
+        "recordingId": "apple_music:1709055367",
+        "provider": "apple_music",
+        "appleTrackId": "1709055367",
+        "releaseTitle": "CLANG-O-RAMA",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/f7/14/edf71452-f1b6-4d7e-6c74-b751379b4dc1/mzaf_5481388808268417033.plus.aac.p.m4a",
+        "evidenceUrl": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "evidenceLabel": "Bandcamp · CLANG-O-RAMA · darkstep · Visceral — Brain Splatter",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709055360",
+        "appleArtistId": "252051484",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brain-splatter/1709055360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Visceral"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:22.000Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/f7/14/edf71452-f1b6-4d7e-6c74-b751379b4dc1/mzaf_5481388808268417033.plus.aac.p.m4a",
+          "sha256": "b1215a32b348692c69ee1308f0345920518ff6cc39a16352a756f5419f1861e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64dde66a8d76f3ed44f2fdf3bd559ef0f734ca906410f0e9ec0fa03525fe96e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.184683074003516,
+          "checkedAt": "2026-12-18T06:16:22.000Z",
+          "recordingId": "apple_music:1709055367",
+          "artist": "Visceral",
+          "song": "Brain Splatter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/f7/14/edf71452-f1b6-4d7e-6c74-b751379b4dc1/mzaf_5481388808268417033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd5cab2fab427f596995c8605398405c73bd334b1c46be70e44fd28728d1f2d8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "567ef8c366e060d6c59cc0a1ae816c4fd959df523612badd1b2cb9261d5145e1",
+        "publisherSha256": "6ade10ae02d6e17823ae4629789f85d6189c395215623656a279108932ad4bb6",
+        "publisherCredit": "Visceral",
+        "publisherSeconds": 226,
+        "publisherTrackUrl": "https://aggressionaudio.bandcamp.com/track/brain-splatter"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "DJKurara",
+        "song": "Jamaica Darkstep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8c/65/4d/8c654db6-7958-13bf-2f84-4e9e7f326423/mzaf_7555187986055132181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/32/9b/18/329b18a2-fded-f628-5cc3-f770bfa863d7/bigup13728779.jpg/600x600bb.jpg",
+        "release_date": "2023-12-13",
+        "duration_sec": "331.339",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/jamaica-darkstep/1718708241?i=1718708246&uo=4",
+        "source_url": "https://music.apple.com/gb/album/jamaica-darkstep/1718708241?i=1718708246&uo=4",
+        "recording_id": "apple_music:1718708246",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "DJKurara",
+        "song": "Jamaica Darkstep",
+        "recordingUrl": "https://music.apple.com/gb/album/jamaica-darkstep/1718708241?i=1718708246&uo=4",
+        "recordingId": "apple_music:1718708246",
+        "provider": "apple_music",
+        "appleTrackId": "1718708246",
+        "releaseTitle": "Inexplicable Dead Factors",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8c/65/4d/8c654db6-7958-13bf-2f84-4e9e7f326423/mzaf_7555187986055132181.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/jamaica-darkstep/1718708241?i=1718708246&uo=4",
+        "evidenceLabel": "Apple Music · Inexplicable Dead Factors · Jamaica Darkstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718708241",
+        "appleArtistId": "929920213",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/jamaica-darkstep/1718708241",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJKurara"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:51.378Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8c/65/4d/8c654db6-7958-13bf-2f84-4e9e7f326423/mzaf_7555187986055132181.plus.aac.p.m4a",
+          "sha256": "8a5a93558721bc74ae03eca5edd4d35a9834dbd1260ec7b48ce9fea5011342da",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4ab40719f2adcb0f1887844b477dcac62ba7a9aa27866b9e40502e55ae7d8420",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.299026264998554,
+          "checkedAt": "2026-12-18T06:03:51.378Z",
+          "recordingId": "apple_music:1718708246",
+          "artist": "DJKurara",
+          "song": "Jamaica Darkstep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8c/65/4d/8c654db6-7958-13bf-2f84-4e9e7f326423/mzaf_7555187986055132181.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0ed2b69248dfdf38b0fdb696e8b2f785756e8d3eb0896760d405b4d7bb663aa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3e771d35ef1a09cf6838bfe13fdf8be24a71d0d05b655bdeac615df05b4fd4cc"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Nanao Studio",
+        "song": "Neon Alley Chase – Darkstep Drum & Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/ed/1f/a3ed1fee-0f76-0a4f-2439-6282a0d8e520/mzaf_7333443168702908188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/08/2b/90082ba3-f270-7b2e-b332-13e9cfbfbc82/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-02-24",
+        "duration_sec": "239.8",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neon-alley-chase-darkstep-drum-bass/1838028910?i=1838028923&uo=4",
+        "source_url": "https://music.apple.com/us/album/neon-alley-chase-darkstep-drum-bass/1838028910?i=1838028923&uo=4",
+        "recording_id": "apple_music:1838028923",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Nanao Studio",
+        "song": "Neon Alley Chase – Darkstep Drum & Bass",
+        "recordingUrl": "https://music.apple.com/us/album/neon-alley-chase-darkstep-drum-bass/1838028910?i=1838028923&uo=4",
+        "recordingId": "apple_music:1838028923",
+        "provider": "apple_music",
+        "appleTrackId": "1838028923",
+        "releaseTitle": "Tokyo Drift: Drum and Bass Inspired by the Neon City",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/ed/1f/a3ed1fee-0f76-0a4f-2439-6282a0d8e520/mzaf_7333443168702908188.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neon-alley-chase-darkstep-drum-bass/1838028910?i=1838028923&uo=4",
+        "evidenceLabel": "Apple Music · Tokyo Drift: Drum and Bass Inspired by the Neon City · Neon Alley Chase – Darkstep Drum & Bass",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1838028910",
+        "appleArtistId": "1836035023",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/neon-alley-chase-darkstep-drum-bass/1838028910",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nanao Studio"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:51.116Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/ed/1f/a3ed1fee-0f76-0a4f-2439-6282a0d8e520/mzaf_7333443168702908188.plus.aac.p.m4a",
+          "sha256": "49f691ea4982af5853b7f4a858e4930e470a1473255860e1d44da845a2d899d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "96e7ddf16fff7066a0f5cc577ae28264fc06b7ff3e5e3919b4f1dcc9567ac40e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1282476910172017,
+          "checkedAt": "2026-12-18T06:03:51.116Z",
+          "recordingId": "apple_music:1838028923",
+          "artist": "Nanao Studio",
+          "song": "Neon Alley Chase – Darkstep Drum & Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/ed/1f/a3ed1fee-0f76-0a4f-2439-6282a0d8e520/mzaf_7333443168702908188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "60a8364e58d300799339288e81cfebcbb94efae6f6a10bfa7afb83a6d46389fa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "20ad4c86fd9480c3b0c0de04980b4ccb1cb48af09a27249aa97713be019a0be1"
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "BEAT ETERNAL",
+        "song": "Darkstep archives",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c5/9e/17c59edb-b6fc-351e-f831-0c30dc867a80/mzaf_4996460457599029111.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a0/82/79a08245-2ec9-259f-9cef-eaa5a3e277b0/7300349339810.jpg/600x600bb.jpg",
+        "release_date": "2026-03-24",
+        "duration_sec": "267.281",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/darkstep-archives/1887566405?i=1887566810&uo=4",
+        "source_url": "https://music.apple.com/gb/album/darkstep-archives/1887566405?i=1887566810&uo=4",
+        "recording_id": "apple_music:1887566810",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "BEAT ETERNAL",
+        "song": "Darkstep archives",
+        "recordingUrl": "https://music.apple.com/gb/album/darkstep-archives/1887566405?i=1887566810&uo=4",
+        "recordingId": "apple_music:1887566810",
+        "provider": "apple_music",
+        "appleTrackId": "1887566810",
+        "releaseTitle": "DARK STEPS OF THE ELECTRONIC DEVIL",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c5/9e/17c59edb-b6fc-351e-f831-0c30dc867a80/mzaf_4996460457599029111.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/darkstep-archives/1887566405?i=1887566810&uo=4",
+        "evidenceLabel": "Apple Music · DARK STEPS OF THE ELECTRONIC DEVIL · Darkstep archives",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1887566405",
+        "appleArtistId": "1861410255",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/darkstep-archives/1887566405",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BEAT ETERNAL"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:51.098Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c5/9e/17c59edb-b6fc-351e-f831-0c30dc867a80/mzaf_4996460457599029111.plus.aac.p.m4a",
+          "sha256": "56e8051723964b867e0b43275066f19e5776a1a9964c3f512063de39c10e6f8e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a2731c2a152616fea3385c76e37bf0c8c8c00e670fd1a2fdafe05ae3180934a4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2159644090049975,
+          "checkedAt": "2026-12-18T06:03:51.098Z",
+          "recordingId": "apple_music:1887566810",
+          "artist": "BEAT ETERNAL",
+          "song": "Darkstep archives",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/c5/9e/17c59edb-b6fc-351e-f831-0c30dc867a80/mzaf_4996460457599029111.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c4757cbc7c97f8c21bef142fd949e0ab7ef740ca9f2a73a601a2585b1dfa795",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3e771d35ef1a09cf6838bfe13fdf8be24a71d0d05b655bdeac615df05b4fd4cc"
       }
     }
   ],

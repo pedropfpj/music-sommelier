@@ -4500,12 +4500,1002 @@
         "anchorArtistName": "Nitzer Ebb",
         "anchorTrackName": "Come Alive"
       }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Clock DVA",
+        "song": "The Hacker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ec/58/06ec585a-c2dc-91dc-fea1-a3f1f146d988/mzaf_1538915413135714549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/34/0c/17340cd6-3732-0a3f-b369-0b6b5b27a9d7/burieddreams.jpg/600x600bb.jpg",
+        "release_date": "1988-01-01",
+        "duration_sec": "446.015",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/the-hacker/1424748546?i=1424748727&uo=4",
+        "recording_id": "apple_music:1424748727",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Clock DVA",
+        "song": "The Hacker",
+        "recordingUrl": "https://music.apple.com/us/album/the-hacker/1424748546?i=1424748727&uo=4",
+        "recordingId": "apple_music:1424748727",
+        "provider": "apple_music",
+        "appleTrackId": "1424748727",
+        "releaseTitle": "Buried Dreams",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ec/58/06ec585a-c2dc-91dc-fea1-a3f1f146d988/mzaf_1538915413135714549.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · Clock DVA · Buried Dreams",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1424748546",
+        "appleArtistId": "1422819524",
+        "applePrimaryGenre": "Industrial",
+        "metadataUrl": "https://music.apple.com/us/album/the-hacker/1424748546",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clock DVA"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:38.116Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ec/58/06ec585a-c2dc-91dc-fea1-a3f1f146d988/mzaf_1538915413135714549.plus.aac.p.m4a",
+          "sha256": "43b349f7c0a355ba2b3960ab0bf1b44a305498886e74d3742fad3fdb2784ac6f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018957,
+            "pcmBytes": 10590688
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c96e1595ac0bef0b0d2b83234dfedace334361a0d81b73f328de163286c63b7c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193711635031203,
+          "checkedAt": "2026-12-18T06:17:38.116Z",
+          "recordingId": "apple_music:1424748727",
+          "artist": "Clock DVA",
+          "song": "The Hacker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ec/58/06ec585a-c2dc-91dc-fea1-a3f1f146d988/mzaf_1538915413135714549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c1e3f8d87457a33751d1326fb0a83a7241ecf9f01051e7a3c87714803e838bc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "2b83752ee65f90cfdad68de3655037800259002dcd7ef42a8ff0b03212373453"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Nine Inch Nails",
+        "song": "Sin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/2b/25/ca2b25f2-202b-49e8-d70f-c2ce98a3c20c/mzaf_2989220119535805094.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ca/12/6a/ca126ae1-0019-7c93-c5d4-6fbd49230e6b/14CMGIM00979.rgb.jpg/600x600bb.jpg",
+        "release_date": "1989-10-20",
+        "duration_sec": "246.307",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/sin/1440934840?i=1440934948&uo=4",
+        "recording_id": "apple_music:1440934948",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Nine Inch Nails",
+        "song": "Sin",
+        "recordingUrl": "https://music.apple.com/us/album/sin/1440934840?i=1440934948&uo=4",
+        "recordingId": "apple_music:1440934948",
+        "provider": "apple_music",
+        "appleTrackId": "1440934948",
+        "releaseTitle": "Pretty Hate Machine",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/2b/25/ca2b25f2-202b-49e8-d70f-c2ce98a3c20c/mzaf_2989220119535805094.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · Nine Inch Nails · Pretty Hate Machine",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440934840",
+        "appleArtistId": "107917",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/sin/1440934840",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nine Inch Nails"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:38.875Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/2b/25/ca2b25f2-202b-49e8-d70f-c2ce98a3c20c/mzaf_2989220119535805094.plus.aac.p.m4a",
+          "sha256": "d9c207b7f2c50fd73faf98a9a04a363b4a734ede72daaad2c2985ac2cfa28d42",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ca77a92f5815f19675cb3bfd332a3e58441805040e6ac8c15e1ffe769727ae2c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1682441650286317,
+          "checkedAt": "2026-12-18T06:17:38.875Z",
+          "recordingId": "apple_music:1440934948",
+          "artist": "Nine Inch Nails",
+          "song": "Sin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/2b/25/ca2b25f2-202b-49e8-d70f-c2ce98a3c20c/mzaf_2989220119535805094.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df22110420b9b629dffc947d2afe9d9c30521e1fc0ea6c26019f7c052711186c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84e9128586fbc3b2187b9f0f31a40ecf80138faaf1eba8f1bbd56a384058297a"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "My Life With the Thrill Kill Kult",
+        "song": "Ride the Mindway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/7b/4b/d27b4ba7-95ef-78dd-518a-ad5695c8c6ee/mzaf_17444894890041640144.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/32/0e/65/320e65ee-f5b5-afb7-f15a-ad2cf10b35b5/artwork.jpg/600x600bb.jpg",
+        "release_date": "1990-07-12",
+        "duration_sec": "430.5",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.mixcloud.com/Subculture_Videocast/subculture-18-september-2020-wax-trax-special/",
+        "source_url": "https://music.apple.com/us/album/ride-the-mindway/1473857276?i=1473857282&uo=4",
+        "recording_id": "apple_music:1473857282",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "My Life With the Thrill Kill Kult",
+        "song": "Ride the Mindway",
+        "recordingUrl": "https://music.apple.com/us/album/ride-the-mindway/1473857276?i=1473857282&uo=4",
+        "recordingId": "apple_music:1473857282",
+        "provider": "apple_music",
+        "appleTrackId": "1473857282",
+        "releaseTitle": "Confessions of a Knife",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/7b/4b/d27b4ba7-95ef-78dd-518a-ad5695c8c6ee/mzaf_17444894890041640144.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.mixcloud.com/Subculture_Videocast/subculture-18-september-2020-wax-trax-special/",
+        "evidenceLabel": "Subculture · Wax Trax Industrial Dance · My Life With the Thrill Kill Kult · Confessions of a Knife",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1473857276",
+        "appleArtistId": "15151045",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/ride-the-mindway/1473857276",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "My Life With the Thrill Kill Kult"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:39.135Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/7b/4b/d27b4ba7-95ef-78dd-518a-ad5695c8c6ee/mzaf_17444894890041640144.plus.aac.p.m4a",
+          "sha256": "99ed5e6918ffd172cbaf2208eeffcf86a8427d7e2a821d5aff433861eb6eb57d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c5f262a9f099fbd9ba32cee36569ce928860b16e4148fe42293067490f87e276",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1802894449797083,
+          "checkedAt": "2026-12-18T06:17:39.135Z",
+          "recordingId": "apple_music:1473857282",
+          "artist": "My Life With the Thrill Kill Kult",
+          "song": "Ride the Mindway",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/7b/4b/d27b4ba7-95ef-78dd-518a-ad5695c8c6ee/mzaf_17444894890041640144.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "833b3e977f0de676d750686f189ccde3d89d47cd7ebc711ea388952f046dcf11",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84e9128586fbc3b2187b9f0f31a40ecf80138faaf1eba8f1bbd56a384058297a"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Abortive Gasp",
+        "song": "Count On You (Reimagined)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/6c/b2/8c6cb232-0ffe-6f70-43d1-d304c3aa6e3c/mzaf_1042593748041924500.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/63/df/b763df49-0ce8-8c09-dd57-51e8a55d4f11/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-11-11",
+        "duration_sec": "275.091",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/count-on-you-reimagined/1777796648",
+        "source_url": "https://music.apple.com/us/album/count-on-you-reimagined/1777796648?i=1777796649&uo=4",
+        "recording_id": "apple_music:1777796649",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Abortive Gasp",
+        "song": "Count On You (Reimagined)",
+        "recordingUrl": "https://music.apple.com/us/album/count-on-you-reimagined/1777796648?i=1777796649&uo=4",
+        "recordingId": "apple_music:1777796649",
+        "provider": "apple_music",
+        "appleTrackId": "1777796649",
+        "releaseTitle": "Industrial Dance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/6c/b2/8c6cb232-0ffe-6f70-43d1-d304c3aa6e3c/mzaf_1042593748041924500.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/count-on-you-reimagined/1777796648",
+        "evidenceLabel": "Industrial Dance · Abortive Gasp — Count On You (Reimagined)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1777796648",
+        "appleArtistId": "1776208803",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/count-on-you-reimagined/1777796648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Abortive Gasp"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:00.916Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/6c/b2/8c6cb232-0ffe-6f70-43d1-d304c3aa6e3c/mzaf_1042593748041924500.plus.aac.p.m4a",
+          "sha256": "f78d0c625908733e19b5ac318e9cddb5e79e24672df376a2fbfeb417920e9422",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c82758a1b9c344e453d3a4e11dd4c694f5b432a2b5ccfbd3c87dcad6779379bd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3484749089870247,
+          "checkedAt": "2026-12-18T06:09:00.916Z",
+          "recordingId": "apple_music:1777796649",
+          "artist": "Abortive Gasp",
+          "song": "Count On You (Reimagined)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/6c/b2/8c6cb232-0ffe-6f70-43d1-d304c3aa6e3c/mzaf_1042593748041924500.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa69928260e639d4e714958a4fecf2454d0332c76ddafe2ec1f857357371c721",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ab7005f8ff211cd2bd0bc140900c24c59cc5b4cbfe98e643466b00890c707097"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Psychic TV",
+        "song": "Infinite Beat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f0/d6/11f0d62d-dbd6-b5be-5fa1-43f9564d06e5/mzaf_13540392501669527148.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b3/49/22/mzi.ckzgrjos.tif/600x600bb.jpg",
+        "release_date": "1998-03-24",
+        "duration_sec": "396.307",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/infinite-beat/219910468?i=219910485&uo=4",
+        "recording_id": "apple_music:219910485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Psychic TV",
+        "song": "Infinite Beat",
+        "recordingUrl": "https://music.apple.com/us/album/infinite-beat/219910468?i=219910485&uo=4",
+        "recordingId": "apple_music:219910485",
+        "provider": "apple_music",
+        "appleTrackId": "219910485",
+        "releaseTitle": "Origin of the Species",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f0/d6/11f0d62d-dbd6-b5be-5fa1-43f9564d06e5/mzaf_13540392501669527148.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · Psychic TV · Origin of the Species",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "219910468",
+        "appleArtistId": "15984296",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/infinite-beat/219910468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psychic TV"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:34.780Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f0/d6/11f0d62d-dbd6-b5be-5fa1-43f9564d06e5/mzaf_13540392501669527148.plus.aac.p.m4a",
+          "sha256": "89325a3af8d21dbab99ede45dd402ddec411eb62162060b79b493a61441a087f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "76a1daa5ea6842bfe8fa09e6867d9f84209769d7c85dee0ba36c20641607140d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1974265910171504,
+          "checkedAt": "2026-12-18T06:20:34.780Z",
+          "recordingId": "apple_music:219910485",
+          "artist": "Psychic TV",
+          "song": "Infinite Beat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/11/f0/d6/11f0d62d-dbd6-b5be-5fa1-43f9564d06e5/mzaf_13540392501669527148.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbab6da1d8fa9d5dfb42238aff9e015c9f76ff4ac436b4590214e41f0a47a255",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bd1d99c373cc699a40cedf1af39c81dca9afa15a1ad98dc011d46dd0dc551b19"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Sister Machine Gun",
+        "song": "Sins of the Flesh",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/2d/eb/e12debe4-986d-ab19-a6a8-b07083c9b2e1/mzaf_8315929005117599028.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/88/8d/bd/888dbd17-861e-77c7-aa3c-09f84d19339d/dj.osskzawq.jpg/600x600bb.jpg",
+        "release_date": "1993-02-18",
+        "duration_sec": "306.427",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.mixcloud.com/Subculture_Videocast/subculture-18-september-2020-wax-trax-special/",
+        "source_url": "https://music.apple.com/us/album/sins-of-the-flesh/311289671?i=311289731&uo=4",
+        "recording_id": "apple_music:311289731",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Sister Machine Gun",
+        "song": "Sins of the Flesh",
+        "recordingUrl": "https://music.apple.com/us/album/sins-of-the-flesh/311289671?i=311289731&uo=4",
+        "recordingId": "apple_music:311289731",
+        "provider": "apple_music",
+        "appleTrackId": "311289731",
+        "releaseTitle": "Sins Of The Flesh",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/2d/eb/e12debe4-986d-ab19-a6a8-b07083c9b2e1/mzaf_8315929005117599028.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.mixcloud.com/Subculture_Videocast/subculture-18-september-2020-wax-trax-special/",
+        "evidenceLabel": "Subculture · Wax Trax Industrial Dance · Sister Machine Gun · Sins Of The Flesh",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "311289671",
+        "appleArtistId": "6354558",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sins-of-the-flesh/311289671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sister Machine Gun"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:38.968Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/2d/eb/e12debe4-986d-ab19-a6a8-b07083c9b2e1/mzaf_8315929005117599028.plus.aac.p.m4a",
+          "sha256": "b7c6c87ad22c4817316dc94309f381e490e802ea86799c6c58428bd70967c64f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3a6fcd633816ae3b3255336647d415ce892f9a10858f5a91c6c31a66c8a9adc1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.189643827975664,
+          "checkedAt": "2026-12-18T06:17:38.968Z",
+          "recordingId": "apple_music:311289731",
+          "artist": "Sister Machine Gun",
+          "song": "Sins of the Flesh",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/2d/eb/e12debe4-986d-ab19-a6a8-b07083c9b2e1/mzaf_8315929005117599028.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6cf00129ddb7c6f85bd7b7054606e8ed4fd7a90a80e18c761fa07f4a1c8d1fbd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "84e9128586fbc3b2187b9f0f31a40ecf80138faaf1eba8f1bbd56a384058297a"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Mindless Self Indulgence",
+        "song": "Straight To Video",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/db/de/b0dbde6e-0c2a-764d-fbea-749d4c9c8788/mzaf_3578950510179126474.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3f/0c/0c/3f0c0c4f-eaf6-936d-fc3f-bf88999ed08d/782388052566_Cover.jpg/600x600bb.jpg",
+        "release_date": "2005-04-12",
+        "duration_sec": "223.427",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/straight-to-video/411940499?i=411940862&uo=4",
+        "recording_id": "apple_music:411940862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Mindless Self Indulgence",
+        "song": "Straight To Video",
+        "recordingUrl": "https://music.apple.com/us/album/straight-to-video/411940499?i=411940862&uo=4",
+        "recordingId": "apple_music:411940862",
+        "provider": "apple_music",
+        "appleTrackId": "411940862",
+        "releaseTitle": "You'll Rebel To Anything (Expanded and Remastered)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/db/de/b0dbde6e-0c2a-764d-fbea-749d4c9c8788/mzaf_3578950510179126474.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · Mindless Self Indulgence · You'll Rebel To Anything (Expanded and Remastered)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "411940499",
+        "appleArtistId": "774261",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/straight-to-video/411940499",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mindless Self Indulgence"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:34.181Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/db/de/b0dbde6e-0c2a-764d-fbea-749d4c9c8788/mzaf_3578950510179126474.plus.aac.p.m4a",
+          "sha256": "2fd466698fa0434f939f292ee3d50c2deb056edaea8d3dfae764c85829663c22",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.02059,
+            "pcmBytes": 10591264
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "924804ad9e38c826cbb9cd5096c7eb5940e5e8b658b40bffa2721036f29194cf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1922713180204507,
+          "checkedAt": "2026-12-18T06:20:34.181Z",
+          "recordingId": "apple_music:411940862",
+          "artist": "Mindless Self Indulgence",
+          "song": "Straight To Video",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/db/de/b0dbde6e-0c2a-764d-fbea-749d4c9c8788/mzaf_3578950510179126474.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b45cb728ef5678368eeee0a4fcc891f41019db27bd47a5dca8be491d631c35b1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bd1d99c373cc699a40cedf1af39c81dca9afa15a1ad98dc011d46dd0dc551b19"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Luxt",
+        "song": "User",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/e6/8b/cde68b95-6e56-2877-3389-8747d6112bf7/mzaf_13929280699402745174.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m01/d08/h09/s05.jmwxycuv.jpg/600x600bb.jpg",
+        "release_date": "2000-04-18",
+        "duration_sec": "286.07",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/user/4922612?i=4922590&uo=4",
+        "recording_id": "apple_music:4922590",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Luxt",
+        "song": "User",
+        "recordingUrl": "https://music.apple.com/us/album/user/4922612?i=4922590&uo=4",
+        "recordingId": "apple_music:4922590",
+        "provider": "apple_music",
+        "appleTrackId": "4922590",
+        "releaseTitle": "Chromasex Monkeydrive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/e6/8b/cde68b95-6e56-2877-3389-8747d6112bf7/mzaf_13929280699402745174.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · Luxt · Chromasex Monkeydrive",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "4922612",
+        "appleArtistId": "4922577",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/user/4922612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luxt"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:33.120Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/e6/8b/cde68b95-6e56-2877-3389-8747d6112bf7/mzaf_13929280699402745174.plus.aac.p.m4a",
+          "sha256": "fba93e3593f694070e17122e85ec28958d4b37a2dcb6a0aa90255a631eb62169",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4cbe83cbee789c7ebd02cd6131335e340c58a933e5cfee01448132d4f5ab30ed",
+          "width": 352,
+          "height": 350,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.339426976009205,
+          "checkedAt": "2026-12-18T06:20:33.120Z",
+          "recordingId": "apple_music:4922590",
+          "artist": "Luxt",
+          "song": "User",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/e6/8b/cde68b95-6e56-2877-3389-8747d6112bf7/mzaf_13929280699402745174.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "86540eace763e45b265597a44c1ee6dc98df692cbde037f1141835d5ec186626",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0b6ca8edf6ccd353db99ebd3791d2b3b7775cbba9eb24fdacfb977643f25595d"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "Assemblage 23",
+        "song": "The Noise Inside My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/11/b1/0b11b1bf-e9ec-8e23-1858-d98d4d33dbac/mzaf_3258506882942102666.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/83/c4/5583c4b8-f0f4-2448-ef45-d4c0daacbbc1/782388080460_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-06-08",
+        "duration_sec": "254.268",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/the-noise-inside-my-head/522722178?i=522722332&uo=4",
+        "recording_id": "apple_music:522722332",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "Assemblage 23",
+        "song": "The Noise Inside My Head",
+        "recordingUrl": "https://music.apple.com/us/album/the-noise-inside-my-head/522722178?i=522722332&uo=4",
+        "recordingId": "apple_music:522722332",
+        "provider": "apple_music",
+        "appleTrackId": "522722332",
+        "releaseTitle": "Bruise (Deluxe Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/11/b1/0b11b1bf-e9ec-8e23-1858-d98d4d33dbac/mzaf_3258506882942102666.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · Assemblage 23 · Bruise (Deluxe Version)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "522722178",
+        "appleArtistId": "54627594",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-noise-inside-my-head/522722178",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Assemblage 23"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:29.811Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/11/b1/0b11b1bf-e9ec-8e23-1858-d98d4d33dbac/mzaf_3258506882942102666.plus.aac.p.m4a",
+          "sha256": "8bba14020c193fadad6857326ad9e576d2eaf14d26d3f5ba2d61d2ac95874fc6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2fa4b65784602fa4e3be34d3865792378719554d5842e8037db87278f9467641",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2536189490141916,
+          "checkedAt": "2026-12-18T06:18:29.811Z",
+          "recordingId": "apple_music:522722332",
+          "artist": "Assemblage 23",
+          "song": "The Noise Inside My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/11/b1/0b11b1bf-e9ec-8e23-1858-d98d4d33dbac/mzaf_3258506882942102666.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "35e4955f332311a0f3feaddbd9643c104780f6d9d4c9165d97b467c24c3fc43a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9e8e09ed59ec01e7edb5ffc97ac43dcc31737d6851bbb3a32e4c656161004bc7"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "The Crüxshadows",
+        "song": "Birthday",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/bb/0f/40bb0fa4-7e94-568d-4163-77bb590fb825/mzaf_3826819301005202600.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/d3/48/f0d3486c-7f77-1218-26a6-3e56b155f48a/859708162158_cover.tif/600x600bb.jpg",
+        "release_date": "2007-01-16",
+        "duration_sec": "345.28",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/birthday/527472599?i=527472656&uo=4",
+        "recording_id": "apple_music:527472656",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "The Crüxshadows",
+        "song": "Birthday",
+        "recordingUrl": "https://music.apple.com/us/album/birthday/527472599?i=527472656&uo=4",
+        "recordingId": "apple_music:527472656",
+        "provider": "apple_music",
+        "appleTrackId": "527472656",
+        "releaseTitle": "Dreamcypher",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/bb/0f/40bb0fa4-7e94-568d-4163-77bb590fb825/mzaf_3826819301005202600.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · The Crüxshadows · Dreamcypher",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "527472599",
+        "appleArtistId": "15661235",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/birthday/527472599",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Crüxshadows"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:31.937Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/bb/0f/40bb0fa4-7e94-568d-4163-77bb590fb825/mzaf_3826819301005202600.plus.aac.p.m4a",
+          "sha256": "536a4986f56b2c479c0541d746033404f22fdada0040b59a93c337e9c1fbebee",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bab87c8f7687b1ee08df6275b6b6414167456398239c4450d2472507c5dbb0f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.372844597972665,
+          "checkedAt": "2026-12-18T06:20:31.937Z",
+          "recordingId": "apple_music:527472656",
+          "artist": "The Crüxshadows",
+          "song": "Birthday",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/bb/0f/40bb0fa4-7e94-568d-4163-77bb590fb825/mzaf_3826819301005202600.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0d01a39e5178b2c899f784d68a613410a9139349d00cbfdc6f1c778e6c20a1a2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bd1d99c373cc699a40cedf1af39c81dca9afa15a1ad98dc011d46dd0dc551b19"
+      }
+    },
+    {
+      "row": {
+        "style": "industrial_dance",
+        "artist": "VNV Nation",
+        "song": "Control",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/cb/9c/85cb9c72-022d-4446-1fc8-0addc940dbbb/mzaf_12171967571949971512.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/dc/d1/0c/dcd10c45-25b2-90f7-d3f1-8e36d278f1eb/cover.jpg/600x600bb.jpg",
+        "release_date": "2011-09-16",
+        "duration_sec": "350.093",
+        "artist_genre": "industrial dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "source_url": "https://music.apple.com/us/album/control/996097202?i=996097891&uo=4",
+        "recording_id": "apple_music:996097891",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "industrial_dance",
+        "artist": "VNV Nation",
+        "song": "Control",
+        "recordingUrl": "https://music.apple.com/us/album/control/996097202?i=996097891&uo=4",
+        "recordingId": "apple_music:996097891",
+        "provider": "apple_music",
+        "appleTrackId": "996097891",
+        "releaseTitle": "Automatic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/cb/9c/85cb9c72-022d-4446-1fc8-0addc940dbbb/mzaf_12171967571949971512.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/industrial-dance-ma0000012077/artists",
+        "evidenceLabel": "AllMusic · Industrial Dance artists · VNV Nation · Automatic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "996097202",
+        "appleArtistId": "49251259",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/control/996097202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VNV Nation"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:39.612Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/cb/9c/85cb9c72-022d-4446-1fc8-0addc940dbbb/mzaf_12171967571949971512.plus.aac.p.m4a",
+          "sha256": "7376db9d087299dfbdcbc3b7823f71082bc1556c62426f3dd76e11d1ea0a64cb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dd334aa4784a8986721c07a1c2c3a532e28fc8bfac47e65e43af0632a076cb97",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.329163745971061,
+          "checkedAt": "2026-12-18T06:17:39.612Z",
+          "recordingId": "apple_music:996097891",
+          "artist": "VNV Nation",
+          "song": "Control",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/cb/9c/85cb9c72-022d-4446-1fc8-0addc940dbbb/mzaf_12171967571949971512.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "146414305dcce52fec7ac3e604a0db50e8d8b8368e63d8d8a4cea3605f092104",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cfde59e48ed1e8e4dfa4112ec202b75831e943f6ff96a46acc9587d50f83b61c"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:19:31.969Z",
+  "checkedAt": "2026-12-18T06:20:34.780Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:61336107",

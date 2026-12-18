@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "big_room_techno",
-  "checkedAt": "2026-12-18T05:01:31.047Z",
+  "checkedAt": "2026-12-18T06:10:55.530Z",
   "records": [
     {
       "row": {
@@ -2324,6 +2324,491 @@
           "playbackRate": 3
         },
         "metadataSha256": "38523aa6d90dceecc82fc6efdc3156cafde5e3194d3991b3af9d88dafc9cbc1f"
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Corti Organ",
+        "song": "Rewind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/84/e6/4884e6e4-3f20-3fe2-8031-e97bc9b70da6/mzaf_5100168880253216738.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/55/e7/7a55e7ce-4706-c511-bc2f-aaf217f7345d/8721416031090.png/600x600bb.jpg",
+        "release_date": "2025-09-26",
+        "duration_sec": "144.982",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/rewind/1835994723?i=1835994724&uo=4",
+        "recording_id": "apple_music:1835994724",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Corti Organ",
+        "song": "Rewind",
+        "recordingUrl": "https://music.apple.com/us/album/rewind/1835994723?i=1835994724&uo=4",
+        "recordingId": "apple_music:1835994724",
+        "provider": "apple_music",
+        "appleTrackId": "1835994724",
+        "releaseTitle": "Rewind - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/84/e6/4884e6e4-3f20-3fe2-8031-e97bc9b70da6/mzaf_5100168880253216738.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Revealed Recordings · Big Room Techno 🤖 Bigroom Techno · Rewind",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1835994723",
+        "appleArtistId": "379001020",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/rewind/1835994723",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Corti Organ"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:55.530Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/84/e6/4884e6e4-3f20-3fe2-8031-e97bc9b70da6/mzaf_5100168880253216738.plus.aac.p.m4a",
+          "sha256": "fbe8dd14da5517f13180f6aaecec0e04d560c236f01ed6aec9ea3e1f88214db0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011701,
+            "pcmBytes": 10588128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "11ce00f31c5c869e2adbe32fdafa6a3aee9eae9050877842b7f79425c664849e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.329017168008093,
+          "checkedAt": "2026-12-18T06:10:55.530Z",
+          "recordingId": "apple_music:1835994724",
+          "artist": "Corti Organ",
+          "song": "Rewind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/84/e6/4884e6e4-3f20-3fe2-8031-e97bc9b70da6/mzaf_5100168880253216738.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38cf1362da9067acf63dd9afe4f48497ebb0cec2e33c3b739da8479886063273",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d05274ac5479c5a95af5bce4fc839160fae0a6a17fa1a94070a4ee3885ece0de",
+        "playlist": {
+          "name": "Big Room Techno 🤖 Bigroom Techno",
+          "url": "https://music.apple.com/us/song/rewind/1835994724",
+          "sha256": "3d77bdfd62ddb927c068f9aef1261291f046d65398f295fe97917022fee568e8",
+          "position": 221,
+          "observedAt": "2026-12-18T06:00:10.342Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "DALJAE",
+        "song": "Free Your Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/a1/10/2fa11036-ec70-1d19-7818-0306f12b4b0c/mzaf_8788252680462407160.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/f1/e1/40f1e17a-2f9e-4a2e-e74b-2bb7b6e48ddb/8721416176418.png/600x600bb.jpg",
+        "release_date": "2025-09-26",
+        "duration_sec": "198.261",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/free-your-mind/1837147060?i=1837147064&uo=4",
+        "recording_id": "apple_music:1837147064",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "DALJAE",
+        "song": "Free Your Mind",
+        "recordingUrl": "https://music.apple.com/us/album/free-your-mind/1837147060?i=1837147064&uo=4",
+        "recordingId": "apple_music:1837147064",
+        "provider": "apple_music",
+        "appleTrackId": "1837147064",
+        "releaseTitle": "Kurai Presents: Noir Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/a1/10/2fa11036-ec70-1d19-7818-0306f12b4b0c/mzaf_8788252680462407160.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Revealed Recordings · Big Room Techno 🤖 Bigroom Techno · Free Your Mind",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1837147060",
+        "appleArtistId": "1761747909",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/free-your-mind/1837147060",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DALJAE"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:52.155Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/a1/10/2fa11036-ec70-1d19-7818-0306f12b4b0c/mzaf_8788252680462407160.plus.aac.p.m4a",
+          "sha256": "49c57d89b70bf37571c8cf8870c767ba231257a90a2091b5b73892f915b02167",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003991,
+            "pcmBytes": 10585408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c8fa56f3fe9b575c9dceaf7350903d961e962e966567eb61f695d60d4da16bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1839381319703066,
+          "checkedAt": "2026-12-18T06:10:52.155Z",
+          "recordingId": "apple_music:1837147064",
+          "artist": "DALJAE",
+          "song": "Free Your Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/a1/10/2fa11036-ec70-1d19-7818-0306f12b4b0c/mzaf_8788252680462407160.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe0b1f4a845b837a0516c625e21dcd4855ef5cf8568361cfb755066fb02894d5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d05274ac5479c5a95af5bce4fc839160fae0a6a17fa1a94070a4ee3885ece0de",
+        "playlist": {
+          "name": "Big Room Techno 🤖 Bigroom Techno",
+          "url": "https://music.apple.com/us/song/free-your-mind/1837147064",
+          "sha256": "3d77bdfd62ddb927c068f9aef1261291f046d65398f295fe97917022fee568e8",
+          "position": 228,
+          "observedAt": "2026-12-18T06:00:10.342Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Gelida",
+        "song": "Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/0a/90/850a90bb-f80b-c3cb-6817-4aedaf61141d/mzaf_16597207159549820488.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/23/7f/97237f5d-9d40-496d-d415-cf464222ed8e/8721416765667.png/600x600bb.jpg",
+        "release_date": "2025-12-12",
+        "duration_sec": "147.941",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/party/1853096108?i=1853096109&uo=4",
+        "recording_id": "apple_music:1853096109",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Gelida",
+        "song": "Party",
+        "recordingUrl": "https://music.apple.com/us/album/party/1853096108?i=1853096109&uo=4",
+        "recordingId": "apple_music:1853096109",
+        "provider": "apple_music",
+        "appleTrackId": "1853096109",
+        "releaseTitle": "Party - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/0a/90/850a90bb-f80b-c3cb-6817-4aedaf61141d/mzaf_16597207159549820488.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Revealed Recordings · Big Room Techno 🤖 Bigroom Techno · Party",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1853096108",
+        "appleArtistId": "1434158409",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/party/1853096108",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gelida"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:52.522Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/0a/90/850a90bb-f80b-c3cb-6817-4aedaf61141d/mzaf_16597207159549820488.plus.aac.p.m4a",
+          "sha256": "2634123747550e166511fb1dd6ae750d48de01d9db71f0f37f4a8ccf5fcb84bb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013991,
+            "pcmBytes": 10588936
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "720698ebf9b617313495b0440c3ab25580305d5ada709e11c37c9644a1539294",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.288690673978926,
+          "checkedAt": "2026-12-18T06:10:52.522Z",
+          "recordingId": "apple_music:1853096109",
+          "artist": "Gelida",
+          "song": "Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/0a/90/850a90bb-f80b-c3cb-6817-4aedaf61141d/mzaf_16597207159549820488.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a26c1443580824c16f1eacc146b64adaaceaf8b2ce743a7233c5b2e4af70e34",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d05274ac5479c5a95af5bce4fc839160fae0a6a17fa1a94070a4ee3885ece0de",
+        "playlist": {
+          "name": "Big Room Techno 🤖 Bigroom Techno",
+          "url": "https://music.apple.com/us/song/party/1853096109",
+          "sha256": "3d77bdfd62ddb927c068f9aef1261291f046d65398f295fe97917022fee568e8",
+          "position": 143,
+          "observedAt": "2026-12-18T06:00:10.342Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Vivid",
+        "song": "Wtf",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/bf/74/7ebf7442-1a1c-1c44-665d-e9bf4f661b6c/mzaf_10497245451679938609.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/7b/ac/e97bac1b-5e4a-6f5c-fded-971df65c78f3/8721465411690.png/600x600bb.jpg",
+        "release_date": "2026-02-06",
+        "duration_sec": "162.601",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/wtf/1867298030?i=1867298241&uo=4",
+        "recording_id": "apple_music:1867298241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Vivid",
+        "song": "Wtf",
+        "recordingUrl": "https://music.apple.com/us/album/wtf/1867298030?i=1867298241&uo=4",
+        "recordingId": "apple_music:1867298241",
+        "provider": "apple_music",
+        "appleTrackId": "1867298241",
+        "releaseTitle": "Wtf - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/bf/74/7ebf7442-1a1c-1c44-665d-e9bf4f661b6c/mzaf_10497245451679938609.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Revealed Recordings · Big Room Techno 🤖 Bigroom Techno · Wtf",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1867298030",
+        "appleArtistId": "781942171",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/wtf/1867298030",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vivid"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:52.260Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/bf/74/7ebf7442-1a1c-1c44-665d-e9bf4f661b6c/mzaf_10497245451679938609.plus.aac.p.m4a",
+          "sha256": "957c9325d12e6f0620707fe6fc37983800634d825a3b91cdfca905cc4e09946c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01,
+            "pcmBytes": 10587528
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "06fc8911ee6427284e2b9fbce8d3b1ee71f06af88846b92e1a5c8c61e8782e3c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.264870242005653,
+          "checkedAt": "2026-12-18T06:10:52.260Z",
+          "recordingId": "apple_music:1867298241",
+          "artist": "Vivid",
+          "song": "Wtf",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/bf/74/7ebf7442-1a1c-1c44-665d-e9bf4f661b6c/mzaf_10497245451679938609.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5448585d1693018d37bc76a4b4ab9ed94336d01e4f52b35305164614a6915568",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f174d31c11b7dc6f1c73b0468f326784d12de01078d024552af56dcb6847fe9",
+        "playlist": {
+          "name": "Big Room Techno 🤖 Bigroom Techno",
+          "url": "https://music.apple.com/us/song/wtf/1867298241",
+          "sha256": "3d77bdfd62ddb927c068f9aef1261291f046d65398f295fe97917022fee568e8",
+          "position": 89,
+          "observedAt": "2026-12-18T06:00:10.342Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "FBSJ",
+        "song": "Dizko",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c5/90/6ac59004-6ac1-7bfe-dcce-ea2ed022a509/mzaf_2862543238624194505.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/a9/53/6fa95366-f9ef-269f-3c69-c165192f71f9/8721466721323.png/600x600bb.jpg",
+        "release_date": "2026-05-06",
+        "duration_sec": "240.0",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/dizko/1894846869?i=1894846931&uo=4",
+        "recording_id": "apple_music:1894846931",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "FBSJ",
+        "song": "Dizko",
+        "recordingUrl": "https://music.apple.com/us/album/dizko/1894846869?i=1894846931&uo=4",
+        "recordingId": "apple_music:1894846931",
+        "provider": "apple_music",
+        "appleTrackId": "1894846931",
+        "releaseTitle": "Dizko - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c5/90/6ac59004-6ac1-7bfe-dcce-ea2ed022a509/mzaf_2862543238624194505.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Revealed Recordings · Big Room Techno 🤖 Bigroom Techno · Dizko",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1894846869",
+        "appleArtistId": "1752089045",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dizko/1894846869",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FBSJ"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:52.321Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c5/90/6ac59004-6ac1-7bfe-dcce-ea2ed022a509/mzaf_2862543238624194505.plus.aac.p.m4a",
+          "sha256": "263af758c9215875d193b13c6644b5d17d5d395fd1a262522481f17380fc1645",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b82d790503c72ad5cb50811aa4c8f45105fe2f23f3875d6fa76e6569c59c200",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1993419029773604,
+          "checkedAt": "2026-12-18T06:10:52.321Z",
+          "recordingId": "apple_music:1894846931",
+          "artist": "FBSJ",
+          "song": "Dizko",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c5/90/6ac59004-6ac1-7bfe-dcce-ea2ed022a509/mzaf_2862543238624194505.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "16352304a535edab04e409017744518e0a51217996b9626f172dbcb39fb3e3a5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "79de28a3aaab86aef73a133d7c4310f5b5e703759162216df4a04f3708da57de",
+        "playlist": {
+          "name": "Big Room Techno 🤖 Bigroom Techno",
+          "url": "https://music.apple.com/us/song/dizko/1894846931",
+          "sha256": "3d77bdfd62ddb927c068f9aef1261291f046d65398f295fe97917022fee568e8",
+          "position": 36,
+          "observedAt": "2026-12-18T06:00:10.342Z"
+        }
       }
     }
   ],

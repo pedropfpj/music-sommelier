@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_experimental",
-  "checkedAt": "2026-12-18T05:16:00.602Z",
+  "checkedAt": "2026-12-18T06:11:22.112Z",
   "records": [
     {
       "row": {
@@ -4628,6 +4628,1040 @@
         "anchorRecordingId": "apple_music:1852640069",
         "anchorArtistName": "Hyperekplexia",
         "anchorTrackName": "The Past Will Haunt Us"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Mjosa666",
+        "song": "Saksaksalim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d0/0e/2e/d00e2e55-90e4-4d8b-70d4-f2c40d6c8450/mzaf_2007547601086456112.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "376.697",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/saksaksalim/1703899787?i=1703899794&uo=4",
+        "recording_id": "apple_music:1703899794",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Mjosa666",
+        "song": "Saksaksalim",
+        "recordingUrl": "https://music.apple.com/us/album/saksaksalim/1703899787?i=1703899794&uo=4",
+        "recordingId": "apple_music:1703899794",
+        "provider": "apple_music",
+        "appleTrackId": "1703899794",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d0/0e/2e/d00e2e55-90e4-4d8b-70d4-f2c40d6c8450/mzaf_2007547601086456112.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · Mjosa666 — Saksaksalim (6:16)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1668854574",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/saksaksalim/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mjosa666"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:17.379Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d0/0e/2e/d00e2e55-90e4-4d8b-70d4-f2c40d6c8450/mzaf_2007547601086456112.plus.aac.p.m4a",
+          "sha256": "b06deb1b14a18038055e201871ecb5e51b29c9c2c849becb47f072096a34faf9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3115884069795416,
+          "checkedAt": "2026-12-18T06:11:17.379Z",
+          "recordingId": "apple_music:1703899794",
+          "artist": "Mjosa666",
+          "song": "Saksaksalim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d0/0e/2e/d00e2e55-90e4-4d8b-70d4-f2c40d6c8450/mzaf_2007547601086456112.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f89ff37d802ad01567862253da4e6f91cdd84f29607ddbe389edb5396c2689cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 376,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/saksaksalim-79-158-bpm",
+        "publisherCredit": "1. MJOSA666 Saksaksalim (79-158 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "VUGA",
+        "song": "Everybody Tracks",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/69/dc/19/69dc1978-2052-6523-c51f-fdb95b134eef/mzaf_16648046235101668355.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "418.765",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/everybody-tracks/1703899787?i=1703899795&uo=4",
+        "recording_id": "apple_music:1703899795",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "VUGA",
+        "song": "Everybody Tracks",
+        "recordingUrl": "https://music.apple.com/us/album/everybody-tracks/1703899787?i=1703899795&uo=4",
+        "recordingId": "apple_music:1703899795",
+        "provider": "apple_music",
+        "appleTrackId": "1703899795",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/69/dc/19/69dc1978-2052-6523-c51f-fdb95b134eef/mzaf_16648046235101668355.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · VUGA — Everybody Tracks (6:59)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1614330532",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/everybody-tracks/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VUGA"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:17.386Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/69/dc/19/69dc1978-2052-6523-c51f-fdb95b134eef/mzaf_16648046235101668355.plus.aac.p.m4a",
+          "sha256": "988354c1fcec0cc1d3573fc15af750b9e29dbc99436bfc7f9126a65efe5673ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.218377318024667,
+          "checkedAt": "2026-12-18T06:11:17.386Z",
+          "recordingId": "apple_music:1703899795",
+          "artist": "VUGA",
+          "song": "Everybody Tracks",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/69/dc/19/69dc1978-2052-6523-c51f-fdb95b134eef/mzaf_16648046235101668355.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5a7da7d41664c8a3fb5d1e901f98ed1c4ac46db9760d9a733ca57fce34e64133",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 419,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/everybody-tracks-190-bpm",
+        "publisherCredit": "2. VUGA Everybody Tracks (190 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "ILa Nova",
+        "song": "Insect Wisdom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8a/c4/d5/8ac4d5bf-30e3-1043-a35b-d6a2522c5739/mzaf_5172935638358192944.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "486.316",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/insect-wisdom/1703899787?i=1703899809&uo=4",
+        "recording_id": "apple_music:1703899809",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "ILa Nova",
+        "song": "Insect Wisdom",
+        "recordingUrl": "https://music.apple.com/us/album/insect-wisdom/1703899787?i=1703899809&uo=4",
+        "recordingId": "apple_music:1703899809",
+        "provider": "apple_music",
+        "appleTrackId": "1703899809",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8a/c4/d5/8ac4d5bf-30e3-1043-a35b-d6a2522c5739/mzaf_5172935638358192944.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · ILa Nova — Insect Wisdom (8:06)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1703315368",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/insect-wisdom/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ILa Nova"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:20.439Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8a/c4/d5/8ac4d5bf-30e3-1043-a35b-d6a2522c5739/mzaf_5172935638358192944.plus.aac.p.m4a",
+          "sha256": "c436be29f2ee17c2891e6f0f8a6ed3599e98a8bbdd1a3a12652ef03cc58c6a70",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2115653129926685,
+          "checkedAt": "2026-12-18T06:11:20.439Z",
+          "recordingId": "apple_music:1703899809",
+          "artist": "ILa Nova",
+          "song": "Insect Wisdom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8a/c4/d5/8ac4d5bf-30e3-1043-a35b-d6a2522c5739/mzaf_5172935638358192944.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "21840ca0ca1596f958525716306bab6267dc8c54e3878b1c2cc5e4e9c40d390e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 486,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/insect-wisdom-190-bpm",
+        "publisherCredit": "3. ILA NOVA Insect Wisdom (190 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "VallaK",
+        "song": "Delusion of a Schizophrenic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/39/bf/7439bfaa-f6e4-4088-cab4-b9d3f0bb62cc/mzaf_2186303183078243715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "416.736",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/delusion-of-a-schizophrenic/1703899787?i=1703899966&uo=4",
+        "recording_id": "apple_music:1703899966",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "VallaK",
+        "song": "Delusion of a Schizophrenic",
+        "recordingUrl": "https://music.apple.com/us/album/delusion-of-a-schizophrenic/1703899787?i=1703899966&uo=4",
+        "recordingId": "apple_music:1703899966",
+        "provider": "apple_music",
+        "appleTrackId": "1703899966",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/39/bf/7439bfaa-f6e4-4088-cab4-b9d3f0bb62cc/mzaf_2186303183078243715.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · VallaK — Delusion of a Schizophrenic (6:56)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1629336162",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/delusion-of-a-schizophrenic/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VallaK"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:20.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/39/bf/7439bfaa-f6e4-4088-cab4-b9d3f0bb62cc/mzaf_2186303183078243715.plus.aac.p.m4a",
+          "sha256": "304ea5d0d3505b705bd9da31c67a8326beee20678afc4b57eea6193384a32a4e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1963539240087844,
+          "checkedAt": "2026-12-18T06:11:20.519Z",
+          "recordingId": "apple_music:1703899966",
+          "artist": "VallaK",
+          "song": "Delusion of a Schizophrenic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/74/39/bf/7439bfaa-f6e4-4088-cab4-b9d3f0bb62cc/mzaf_2186303183078243715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e355180bb3bbea6a9ef25e17834ee8a9bc7e277e24b007b7d5979b4ddb85a9e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 416,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/delusion-of-a-schizophrenic-163-230190-bpm",
+        "publisherCredit": "5. VALLAK Delusion of a Schizophrenic (163, 230,190 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "FLXGR",
+        "song": "Endless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/95/1e/3c951e5d-baff-4b01-07bc-c4ee36c08330/mzaf_6730383468966868068.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "455.011",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/endless/1703899787?i=1703899970&uo=4",
+        "recording_id": "apple_music:1703899970",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "FLXGR",
+        "song": "Endless",
+        "recordingUrl": "https://music.apple.com/us/album/endless/1703899787?i=1703899970&uo=4",
+        "recordingId": "apple_music:1703899970",
+        "provider": "apple_music",
+        "appleTrackId": "1703899970",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/95/1e/3c951e5d-baff-4b01-07bc-c4ee36c08330/mzaf_6730383468966868068.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · FLXGR — Endless (7:35)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1607561741",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/endless/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FLXGR"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:20.948Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/95/1e/3c951e5d-baff-4b01-07bc-c4ee36c08330/mzaf_6730383468966868068.plus.aac.p.m4a",
+          "sha256": "b1c352faea0857157787fc37ee69f7f8b9e1fc5fb5f6fccf9fcf2d1f3a7367d8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.214285599981908,
+          "checkedAt": "2026-12-18T06:11:20.948Z",
+          "recordingId": "apple_music:1703899970",
+          "artist": "FLXGR",
+          "song": "Endless",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/95/1e/3c951e5d-baff-4b01-07bc-c4ee36c08330/mzaf_6730383468966868068.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b61945402e97106e68fc651bd419b1b42776bb57fa7362c2ce9d43a824361b2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 455,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/endless-200-bpm",
+        "publisherCredit": "6. FLXGR Endless (200 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Rysavy",
+        "song": "Psytrance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/7b/10/5c7b1072-daeb-1c5a-8902-de4227eb6526/mzaf_18370287453383663214.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "350.13",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/psytrance/1703899787?i=1703899975&uo=4",
+        "recording_id": "apple_music:1703899975",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Rysavy",
+        "song": "Psytrance",
+        "recordingUrl": "https://music.apple.com/us/album/psytrance/1703899787?i=1703899975&uo=4",
+        "recordingId": "apple_music:1703899975",
+        "provider": "apple_music",
+        "appleTrackId": "1703899975",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/7b/10/5c7b1072-daeb-1c5a-8902-de4227eb6526/mzaf_18370287453383663214.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · Rysavy — Psytrance (5:50)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1476172137",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/psytrance/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rysavy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:17.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/7b/10/5c7b1072-daeb-1c5a-8902-de4227eb6526/mzaf_18370287453383663214.plus.aac.p.m4a",
+          "sha256": "2149bcd7524165969c386e14aea0ac7e2b5d47e7424adc5ccad9a1dceeb94d5b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3470808140163064,
+          "checkedAt": "2026-12-18T06:11:17.583Z",
+          "recordingId": "apple_music:1703899975",
+          "artist": "Rysavy",
+          "song": "Psytrance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/7b/10/5c7b1072-daeb-1c5a-8902-de4227eb6526/mzaf_18370287453383663214.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "652b7506b187549230cc76fd77fc9db78bd8a7797353b75e36b278bd4b309a0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 350,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/psytrance-197-bpm",
+        "publisherCredit": "7. RYSAVY Psytrance (197 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Breakoacoustique",
+        "song": "No Drama",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/96/8d/00968d5c-639a-a2f4-75a9-cb4e98a3dcf5/mzaf_2041456658694240933.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "761.893",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/no-drama/1703899787?i=1703899983&uo=4",
+        "recording_id": "apple_music:1703899983",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Breakoacoustique",
+        "song": "No Drama",
+        "recordingUrl": "https://music.apple.com/us/album/no-drama/1703899787?i=1703899983&uo=4",
+        "recordingId": "apple_music:1703899983",
+        "provider": "apple_music",
+        "appleTrackId": "1703899983",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/96/8d/00968d5c-639a-a2f4-75a9-cb4e98a3dcf5/mzaf_2041456658694240933.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · Breakoacoustique — No Drama (12:41)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1597020327",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/no-drama/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Breakoacoustique"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:17.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/96/8d/00968d5c-639a-a2f4-75a9-cb4e98a3dcf5/mzaf_2041456658694240933.plus.aac.p.m4a",
+          "sha256": "b60eca9093616a1b5f6e858337a261520f71dc8631f992d55f30f5fad3616f00",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2687541899845076,
+          "checkedAt": "2026-12-18T06:11:17.475Z",
+          "recordingId": "apple_music:1703899983",
+          "artist": "Breakoacoustique",
+          "song": "No Drama",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/96/8d/00968d5c-639a-a2f4-75a9-cb4e98a3dcf5/mzaf_2041456658694240933.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46d8e91d2fd5dd09101b3d5e90105590e72b19c8a85ceb718bd6e8bca3ac2ca1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 761,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/no-drama-217-bpm",
+        "publisherCredit": "9. BREAKOACOUSTIQUE No Drama (217 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "KERAMIK",
+        "song": "Psymoon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/30/7b/48/307b4870-2a49-43c7-f639-1ef7f05264e5/mzaf_14816041821721651529.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "576.0",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/psymoon/1703899787?i=1703899985&uo=4",
+        "recording_id": "apple_music:1703899985",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "KERAMIK",
+        "song": "Psymoon",
+        "recordingUrl": "https://music.apple.com/us/album/psymoon/1703899787?i=1703899985&uo=4",
+        "recordingId": "apple_music:1703899985",
+        "provider": "apple_music",
+        "appleTrackId": "1703899985",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/30/7b/48/307b4870-2a49-43c7-f639-1ef7f05264e5/mzaf_14816041821721651529.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · KERAMIK — Psymoon (9:36)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1160257271",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/psymoon/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KERAMIK"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:20.195Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/30/7b/48/307b4870-2a49-43c7-f639-1ef7f05264e5/mzaf_14816041821721651529.plus.aac.p.m4a",
+          "sha256": "6b4f5e6250aa6e244103247a613721718ba3ef4f2f4e17eee68f6aa6a1890283",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2518977439822145,
+          "checkedAt": "2026-12-18T06:11:20.195Z",
+          "recordingId": "apple_music:1703899985",
+          "artist": "KERAMIK",
+          "song": "Psymoon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/30/7b/48/307b4870-2a49-43c7-f639-1ef7f05264e5/mzaf_14816041821721651529.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d3512eefb1d38b9a6d2cd9f41b36a94cc45fb74016f27fcfa0a84676b928725",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 576,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/psymoon-220-bpm",
+        "publisherCredit": "10. KERAMIK Psymoon (220 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Okklumentim",
+        "song": "Face Yourself",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/39/94/ed399419-c38d-e4a1-00a2-0c2af2d7e25c/mzaf_16459931778260986565.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "467.027",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/face-yourself/1703899787?i=1703899988&uo=4",
+        "recording_id": "apple_music:1703899988",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Okklumentim",
+        "song": "Face Yourself",
+        "recordingUrl": "https://music.apple.com/us/album/face-yourself/1703899787?i=1703899988&uo=4",
+        "recordingId": "apple_music:1703899988",
+        "provider": "apple_music",
+        "appleTrackId": "1703899988",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/39/94/ed399419-c38d-e4a1-00a2-0c2af2d7e25c/mzaf_16459931778260986565.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · Okklumentim — Face Yourself (7:47)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1629946246",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/face-yourself/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Okklumentim"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:22.112Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/39/94/ed399419-c38d-e4a1-00a2-0c2af2d7e25c/mzaf_16459931778260986565.plus.aac.p.m4a",
+          "sha256": "7cd121a1bbdb1f87d89dc4952e2851496d94bbf3dae2aef84d361a5dac2356e4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.206788732004539,
+          "checkedAt": "2026-12-18T06:11:22.112Z",
+          "recordingId": "apple_music:1703899988",
+          "artist": "Okklumentim",
+          "song": "Face Yourself",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/39/94/ed399419-c38d-e4a1-00a2-0c2af2d7e25c/mzaf_16459931778260986565.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e737a0afddf3dd90a6e9da9a37b6e38aaf793f0fe083d8ba8e8aa2f85477489",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 467,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/face-yourself-222-bpm",
+        "publisherCredit": "11. OKKLUMENTİM Face Yourself (222 BPM)"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Oxomo",
+        "song": "Twisted Toy Box",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/9b/49/e19b497b-2bb7-175c-7b1a-d6842bd7649a/mzaf_14151188653908656686.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "508.304",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/twisted-toy-box/1703899787?i=1703899994&uo=4",
+        "recording_id": "apple_music:1703899994",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Oxomo",
+        "song": "Twisted Toy Box",
+        "recordingUrl": "https://music.apple.com/us/album/twisted-toy-box/1703899787?i=1703899994&uo=4",
+        "recordingId": "apple_music:1703899994",
+        "provider": "apple_music",
+        "appleTrackId": "1703899994",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/9b/49/e19b497b-2bb7-175c-7b1a-d6842bd7649a/mzaf_14151188653908656686.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · Oxomo — Twisted Toy Box (8:28)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1614341201",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/twisted-toy-box/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oxomo"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:15.799Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/9b/49/e19b497b-2bb7-175c-7b1a-d6842bd7649a/mzaf_14151188653908656686.plus.aac.p.m4a",
+          "sha256": "8c645bb46164e5353c86be8a195be939e621e9f9177fcb5ce1007dcb8e9681f9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.8644961310107147,
+          "checkedAt": "2026-12-18T06:11:15.799Z",
+          "recordingId": "apple_music:1703899994",
+          "artist": "Oxomo",
+          "song": "Twisted Toy Box",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e1/9b/49/e19b497b-2bb7-175c-7b1a-d6842bd7649a/mzaf_14151188653908656686.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4af27dd63225baa668388ff2ac3babfbc853fc68e2b008c4b89f95529c94d242",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 508,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/twisted-toy-box",
+        "publisherCredit": "12. OXOMO Twisted Toy Box"
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Plena Triticum",
+        "song": "Qavidadarille",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/f9/10/9cf910cc-50af-318c-9229-7ad8cd7dd72f/mzaf_6280912662457279427.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/30/62/2430625a-9002-0fae-9f95-b286599d6512/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-27",
+        "duration_sec": "397.791",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "source_url": "https://music.apple.com/us/album/qavidadarille/1703899787?i=1703900311&uo=4",
+        "recording_id": "apple_music:1703900311",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Plena Triticum",
+        "song": "Qavidadarille",
+        "recordingUrl": "https://music.apple.com/us/album/qavidadarille/1703899787?i=1703900311&uo=4",
+        "recordingId": "apple_music:1703900311",
+        "provider": "apple_music",
+        "appleTrackId": "1703900311",
+        "releaseTitle": "VA Coreoscope",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/f9/10/9cf910cc-50af-318c-9229-7ad8cd7dd72f/mzaf_6280912662457279427.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-coreoscope",
+        "evidenceLabel": "VA COREOSCOPE · Experimental · Dark · Psycore · Plena Triticum — Qavidadarille (6:37)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703899787",
+        "appleArtistId": "1577835266",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/qavidadarille/1703899787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plena Triticum"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:19.457Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/f9/10/9cf910cc-50af-318c-9229-7ad8cd7dd72f/mzaf_6280912662457279427.plus.aac.p.m4a",
+          "sha256": "5027bf1a1935b4a9296c98832072db349c08929a868e8d78a2ea1cb37900ae29",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3929d130e0bd7f8ff7ae56a3db93c64fcc34051b0722e50b7411e9e7be4ae985",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3368368919761338,
+          "checkedAt": "2026-12-18T06:11:19.457Z",
+          "recordingId": "apple_music:1703900311",
+          "artist": "Plena Triticum",
+          "song": "Qavidadarille",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9c/f9/10/9cf910cc-50af-318c-9229-7ad8cd7dd72f/mzaf_6280912662457279427.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71d9d1f5956e6a019e4573d136add9c6f863868b52b1e56c878c49f514a9f68a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "efa1e7e7c9cf8051577edc388c228313d9fd38893d47e1724c4bdbc21f1612b3",
+        "publisherSeconds": 397,
+        "publisherSha256": "8dcf5c009ba61372bbd7c52eec18a96fcacfaa1251eeb676f38ba8f3e7aa49b7",
+        "publisherTrackUrl": "https://metacortexrecords.bandcamp.com/track/qavidadarille-266",
+        "publisherCredit": "14. PLENA TRITICUM Qavidadarille (266)"
       }
     }
   ],

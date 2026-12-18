@@ -1874,12 +1874,462 @@
         },
         "metadataSha256": "d9e2608ddd832a187c19e50ca04e1b42568079fa0df39611203815e305d0d0e2"
       }
+    },
+    {
+      "row": {
+        "style": "ragga_jungle",
+        "artist": "Bellota Dubs",
+        "song": "Woman Power",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c2/6a/3e/c26a3e07-5e04-6f3f-c2ff-4cdf423d73bc/mzaf_10994762714827724295.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/be/e1/efbee1b5-2e5d-bfe0-b42d-473e407bbaf5/5056686065739.png/600x600bb.jpg",
+        "release_date": "2019-12-18",
+        "duration_sec": "263.486",
+        "artist_genre": "ragga jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/woman-power/1720017631?i=1720017903&uo=4",
+        "source_url": "https://music.apple.com/gb/album/woman-power/1720017631?i=1720017903&uo=4",
+        "recording_id": "apple_music:1720017903",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ragga_jungle",
+        "artist": "Bellota Dubs",
+        "song": "Woman Power",
+        "recordingUrl": "https://music.apple.com/gb/album/woman-power/1720017631?i=1720017903&uo=4",
+        "recordingId": "apple_music:1720017903",
+        "provider": "apple_music",
+        "appleTrackId": "1720017903",
+        "releaseTitle": "South Yard Compilation Vol.1 - Best Raggajungle Tracks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c2/6a/3e/c26a3e07-5e04-6f3f-c2ff-4cdf423d73bc/mzaf_10994762714827724295.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/woman-power/1720017631?i=1720017903&uo=4",
+        "evidenceLabel": "Apple Music · South Yard Compilation Vol.1 - Best Raggajungle Tracks · Woman Power",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1720017631",
+        "appleArtistId": "1303672908",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/woman-power/1720017631",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bellota Dubs"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:18.707Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c2/6a/3e/c26a3e07-5e04-6f3f-c2ff-4cdf423d73bc/mzaf_10994762714827724295.plus.aac.p.m4a",
+          "sha256": "d4a9efb41d03f61dcd2aea9dfa9d82b790e721e45967637bdd3467c3a5718493",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d20ea87662e22251085a1f12292bd2dec00a424b94fb6ac75e60a8ff86548aa9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3309399289941783,
+          "checkedAt": "2026-12-18T06:12:18.707Z",
+          "recordingId": "apple_music:1720017903",
+          "artist": "Bellota Dubs",
+          "song": "Woman Power",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c2/6a/3e/c26a3e07-5e04-6f3f-c2ff-4cdf423d73bc/mzaf_10994762714827724295.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e6dd9e8f3ee522616b59d8ce1cf9f1495a2e6855539f36ceac67b5334d907616",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e8d63bf7b3951c229f73cd5078f804849500a4d83e36412e8e26af965720920e"
+      }
+    },
+    {
+      "row": {
+        "style": "ragga_jungle",
+        "artist": "Rudzy B",
+        "song": "Hooka",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/21/da/c821da12-1112-3c62-fa90-d458b03c0c07/mzaf_2338426817803323143.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/a3/78/4fa3788c-ccd7-faee-27bb-5fe35387cb37/5056686265757.png/600x600bb.jpg",
+        "release_date": "2024-01-19",
+        "duration_sec": "291.236",
+        "artist_genre": "ragga jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/hooka/1794662234?i=1794662485&uo=4",
+        "source_url": "https://music.apple.com/gb/album/hooka/1794662234?i=1794662485&uo=4",
+        "recording_id": "apple_music:1794662485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ragga_jungle",
+        "artist": "Rudzy B",
+        "song": "Hooka",
+        "recordingUrl": "https://music.apple.com/gb/album/hooka/1794662234?i=1794662485&uo=4",
+        "recordingId": "apple_music:1794662485",
+        "provider": "apple_music",
+        "appleTrackId": "1794662485",
+        "releaseTitle": "Strictly Ragga Jungle Compilation Album Vol 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/21/da/c821da12-1112-3c62-fa90-d458b03c0c07/mzaf_2338426817803323143.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/hooka/1794662234?i=1794662485&uo=4",
+        "evidenceLabel": "Apple Music · Strictly Ragga Jungle Compilation Album Vol 4 · Hooka",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1794662234",
+        "appleArtistId": "1648341447",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/hooka/1794662234",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rudzy B"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:23.626Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/21/da/c821da12-1112-3c62-fa90-d458b03c0c07/mzaf_2338426817803323143.plus.aac.p.m4a",
+          "sha256": "0153aac3054ad57ae43a905a0cd46775d0f43d23423a0a4bf5137b69d388fb57",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcb9d7f04ca8fec40ce1e48df338cdbdbf0daf88dbf325706472281ecc355c6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.270912499008127,
+          "checkedAt": "2026-12-18T06:08:23.626Z",
+          "recordingId": "apple_music:1794662485",
+          "artist": "Rudzy B",
+          "song": "Hooka",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/21/da/c821da12-1112-3c62-fa90-d458b03c0c07/mzaf_2338426817803323143.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54d3875a1ade27180bc12db4d9a8fd75aded0e39d5bdb4460d095f930cecaf5c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f87ca0d0d0367a62f81bae1a55aec4fc8e769e16ab56f3b852ac56b75c76326c"
+      }
+    },
+    {
+      "row": {
+        "style": "ragga_jungle",
+        "artist": "Wink The DJ",
+        "song": "Bullseye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/f1/a4/28f1a4e1-1e1c-3d4e-f727-9d0becb8a9fc/mzaf_1438410825279928438.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/a3/78/4fa3788c-ccd7-faee-27bb-5fe35387cb37/5056686265757.png/600x600bb.jpg",
+        "release_date": "2024-06-22",
+        "duration_sec": "316.235",
+        "artist_genre": "ragga jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bullseye/1794662234?i=1794662501&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bullseye/1794662234?i=1794662501&uo=4",
+        "recording_id": "apple_music:1794662501",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ragga_jungle",
+        "artist": "Wink The DJ",
+        "song": "Bullseye",
+        "recordingUrl": "https://music.apple.com/gb/album/bullseye/1794662234?i=1794662501&uo=4",
+        "recordingId": "apple_music:1794662501",
+        "provider": "apple_music",
+        "appleTrackId": "1794662501",
+        "releaseTitle": "Strictly Ragga Jungle Compilation Album Vol 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/f1/a4/28f1a4e1-1e1c-3d4e-f727-9d0becb8a9fc/mzaf_1438410825279928438.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bullseye/1794662234?i=1794662501&uo=4",
+        "evidenceLabel": "Apple Music · Strictly Ragga Jungle Compilation Album Vol 4 · Bullseye",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1794662234",
+        "appleArtistId": "1749127866",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/bullseye/1794662234",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wink The DJ"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:23.724Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/f1/a4/28f1a4e1-1e1c-3d4e-f727-9d0becb8a9fc/mzaf_1438410825279928438.plus.aac.p.m4a",
+          "sha256": "cc618ff0ea3128b6c7c39ced197f101ae9d58e16c0c3bc7fa89e38ffd85423f7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcb9d7f04ca8fec40ce1e48df338cdbdbf0daf88dbf325706472281ecc355c6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2611125699792285,
+          "checkedAt": "2026-12-18T06:08:23.724Z",
+          "recordingId": "apple_music:1794662501",
+          "artist": "Wink The DJ",
+          "song": "Bullseye",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/f1/a4/28f1a4e1-1e1c-3d4e-f727-9d0becb8a9fc/mzaf_1438410825279928438.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e88d975f5a6117841dcddd1ca9ccfd4654ae2257131e4d2e1fbe998bdfed015c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f87ca0d0d0367a62f81bae1a55aec4fc8e769e16ab56f3b852ac56b75c76326c"
+      }
+    },
+    {
+      "row": {
+        "style": "ragga_jungle",
+        "artist": "DJ Amen System",
+        "song": "Frozen Ragga Jungle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/ce/b5/1aceb5d6-a10e-6c3c-149b-a35a0d0bf65c/mzaf_7694344526635819002.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/7e/b4/087eb4c3-6ce4-a2ee-0a3e-85099eda7375/5064009279183.jpg/600x600bb.jpg",
+        "release_date": "2026-12-08",
+        "duration_sec": "203.374",
+        "artist_genre": "ragga jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/frozen-ragga-jungle/6845613582?i=6845613587&uo=4",
+        "source_url": "https://music.apple.com/us/album/frozen-ragga-jungle/6845613582?i=6845613587&uo=4",
+        "recording_id": "apple_music:6845613587",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ragga_jungle",
+        "artist": "DJ Amen System",
+        "song": "Frozen Ragga Jungle",
+        "recordingUrl": "https://music.apple.com/us/album/frozen-ragga-jungle/6845613582?i=6845613587&uo=4",
+        "recordingId": "apple_music:6845613587",
+        "provider": "apple_music",
+        "appleTrackId": "6845613587",
+        "releaseTitle": "Snow Vibes Breakcore - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/ce/b5/1aceb5d6-a10e-6c3c-149b-a35a0d0bf65c/mzaf_7694344526635819002.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/frozen-ragga-jungle/6845613582?i=6845613587&uo=4",
+        "evidenceLabel": "Apple Music · Snow Vibes Breakcore - EP · Frozen Ragga Jungle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6845613582",
+        "appleArtistId": "6842498837",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/frozen-ragga-jungle/6845613582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Amen System"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:10.681Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/ce/b5/1aceb5d6-a10e-6c3c-149b-a35a0d0bf65c/mzaf_7694344526635819002.plus.aac.p.m4a",
+          "sha256": "61e3925a8272096be762339ef616fc4235f15379b03f62f126ab21ac8bd3bb00",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "014848ef359a9d7bf3a2d6cd65e94e541eea3a020d6a560686d8379140f6e6b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3641837129881953,
+          "checkedAt": "2026-12-18T06:04:10.681Z",
+          "recordingId": "apple_music:6845613587",
+          "artist": "DJ Amen System",
+          "song": "Frozen Ragga Jungle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/ce/b5/1aceb5d6-a10e-6c3c-149b-a35a0d0bf65c/mzaf_7694344526635819002.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "307e52cf9a4cef6eb5b474daf7292e0f330cf43de7d6e04179b8a086565c629f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e2608ddd832a187c19e50ca04e1b42568079fa0df39611203815e305d0d0e2"
+      }
+    },
+    {
+      "row": {
+        "style": "ragga_jungle",
+        "artist": "JEEK",
+        "song": "Ragga (Jungle Dub)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/d1/de/12d1dec0-2d9b-2884-6792-68fb524678ef/mzaf_3317595098424859734.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/6e/15/15/6e151576-0d41-b1f9-2ce0-504443cd6f13/829415800926.png/600x600bb.jpg",
+        "release_date": "2014-07-15",
+        "duration_sec": "170.098",
+        "artist_genre": "ragga jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ragga-jungle-dub/896857896?i=896857917&uo=4",
+        "source_url": "https://music.apple.com/us/album/ragga-jungle-dub/896857896?i=896857917&uo=4",
+        "recording_id": "apple_music:896857917",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ragga_jungle",
+        "artist": "JEEK",
+        "song": "Ragga (Jungle Dub)",
+        "recordingUrl": "https://music.apple.com/us/album/ragga-jungle-dub/896857896?i=896857917&uo=4",
+        "recordingId": "apple_music:896857917",
+        "provider": "apple_music",
+        "appleTrackId": "896857917",
+        "releaseTitle": "Fwd//Rev (feat. The Carry Nation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/d1/de/12d1dec0-2d9b-2884-6792-68fb524678ef/mzaf_3317595098424859734.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ragga-jungle-dub/896857896?i=896857917&uo=4",
+        "evidenceLabel": "Apple Music · Fwd//Rev (feat. The Carry Nation) · Ragga (Jungle Dub)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "896857896",
+        "appleArtistId": "1672099788",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ragga-jungle-dub/896857896",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JEEK"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:19.771Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/d1/de/12d1dec0-2d9b-2884-6792-68fb524678ef/mzaf_3317595098424859734.plus.aac.p.m4a",
+          "sha256": "c4249d45d71da24639e07981ac5ef50ec60f8468274e8dc0e45657804987fa56",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "40c67ca96a94dea0809c1329767bd59b6b3df848f9e1f4dfa1f2367d42f3003e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2032702249728744,
+          "checkedAt": "2026-12-18T06:12:19.771Z",
+          "recordingId": "apple_music:896857917",
+          "artist": "JEEK",
+          "song": "Ragga (Jungle Dub)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/d1/de/12d1dec0-2d9b-2884-6792-68fb524678ef/mzaf_3317595098424859734.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da21ae479d70619a0a71ce96a4bbda37c32226e84976832ef742d47a9ce4f337",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d9e2608ddd832a187c19e50ca04e1b42568079fa0df39611203815e305d0d0e2"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:14:28.302Z",
+  "checkedAt": "2026-12-18T06:12:19.771Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6774849952",

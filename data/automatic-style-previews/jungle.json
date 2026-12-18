@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jungle",
-  "checkedAt": "2026-12-18T03:29:12.505Z",
+  "checkedAt": "2026-12-18T06:08:23.437Z",
   "records": [
     {
       "row": {
@@ -2623,6 +2623,366 @@
           "receiptSha256": "6b651d7a9e07589164859a2a9aa007ebd89ca340330864523dc2e601d88f1db7"
         },
         "metadataSha256": "2680fe612eb8a03bc76e88d414f0dc3dc81ef855e7811d286377e71edc278c3f"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Seba",
+        "song": "Cloudless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/c1/7c/eac17c3c-dce6-54ee-2479-a74b47dbb685/mzaf_16795836545997914957.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/33/0e/1f/330e1fb5-e5d5-4dc5-3740-f3debbc8786f/mzm.bqpcsmzx.png/600x600bb.jpg",
+        "release_date": "2015-11-23",
+        "duration_sec": "374.4",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cloudless/1060306015?i=1060306343&uo=4",
+        "source_url": "https://music.apple.com/us/album/cloudless/1060306015?i=1060306343&uo=4",
+        "recording_id": "apple_music:1060306343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Seba",
+        "song": "Cloudless",
+        "recordingUrl": "https://music.apple.com/us/album/cloudless/1060306015?i=1060306343&uo=4",
+        "recordingId": "apple_music:1060306343",
+        "provider": "apple_music",
+        "appleTrackId": "1060306343",
+        "releaseTitle": "Jungle Music - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/c1/7c/eac17c3c-dce6-54ee-2479-a74b47dbb685/mzaf_16795836545997914957.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cloudless/1060306015?i=1060306343&uo=4",
+        "evidenceLabel": "Apple Music · Jungle Music - Single · Cloudless",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1060306015",
+        "appleArtistId": "1718766700",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cloudless/1060306015",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Seba"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:11.781Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/c1/7c/eac17c3c-dce6-54ee-2479-a74b47dbb685/mzaf_16795836545997914957.plus.aac.p.m4a",
+          "sha256": "55e99172d0c0e53ef84b269abaea4d0f4b11674488b572e598b5a4b05aa71d87",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3f45b71041ed65a774a282a7ca0f6df36846c22fff863ab5bfc320356e4727ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2927178380180386,
+          "checkedAt": "2026-12-18T06:04:11.781Z",
+          "recordingId": "apple_music:1060306343",
+          "artist": "Seba",
+          "song": "Cloudless",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/c1/7c/eac17c3c-dce6-54ee-2479-a74b47dbb685/mzaf_16795836545997914957.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5bc399fa82c58b9eeb02cb6995865575f5322073c751359bab236045f5f8ceed",
+          "playbackRate": 3
+        },
+        "metadataSha256": "36fff676bc00dfd851d7bc8c6eed067a613af6bc7ad4a62494e273ad65e87c3d"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Nectax",
+        "song": "Paradox",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/06/a2/a606a28a-1296-05be-f535-613965bfa7be/mzaf_4894135549594112963.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/ac/8d/78ac8d32-b8c0-3033-a38d-8ad959de029b/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-07",
+        "duration_sec": "318.175",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/paradox/1813211711?i=1813211995&uo=4",
+        "source_url": "https://music.apple.com/us/album/paradox/1813211711?i=1813211995&uo=4",
+        "recording_id": "apple_music:1813211995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Nectax",
+        "song": "Paradox",
+        "recordingUrl": "https://music.apple.com/us/album/paradox/1813211711?i=1813211995&uo=4",
+        "recordingId": "apple_music:1813211995",
+        "provider": "apple_music",
+        "appleTrackId": "1813211995",
+        "releaseTitle": "DJ Hybrid Presents: Welcome to the Jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/06/a2/a606a28a-1296-05be-f535-613965bfa7be/mzaf_4894135549594112963.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/paradox/1813211711?i=1813211995&uo=4",
+        "evidenceLabel": "Apple Music · DJ Hybrid Presents: Welcome to the Jungle · Paradox",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1813211711",
+        "appleArtistId": "1236357582",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/paradox/1813211711",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nectax"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:12.324Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/06/a2/a606a28a-1296-05be-f535-613965bfa7be/mzaf_4894135549594112963.plus.aac.p.m4a",
+          "sha256": "d4d0f256e16d632b14feb8f0c6c8c234934e614259031a292d1ea83b74e21c6f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01,
+            "pcmBytes": 10587528
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c1a0107944b937919a84fcac79eef07fc5d537ba7889da8cfa320f636efd2d32",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153227256987049,
+          "checkedAt": "2026-12-18T06:04:12.324Z",
+          "recordingId": "apple_music:1813211995",
+          "artist": "Nectax",
+          "song": "Paradox",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/06/a2/a606a28a-1296-05be-f535-613965bfa7be/mzaf_4894135549594112963.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f1bd624b4eb7b411dad592e5335cefd9dc8fecd959045fcdda4f3ec12a2ab69c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "81cf65f6f81561e4a7792115fcd98b9f66b8d37f9b74cbdb18453713d53fafa7"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "Logistics",
+        "song": "Toy Town",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c9/75/99/c97599a9-6274-3616-2ff7-89de1d6f0238/mzaf_4520687277049674116.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c0/8b/5b/mzi.fkltlgpg.jpg/600x600bb.jpg",
+        "release_date": "2009-03-30",
+        "duration_sec": "367.24",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/toy-town/305333286?i=305333292&uo=4",
+        "source_url": "https://music.apple.com/gb/album/toy-town/305333286?i=305333292&uo=4",
+        "recording_id": "apple_music:305333292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "Logistics",
+        "song": "Toy Town",
+        "recordingUrl": "https://music.apple.com/gb/album/toy-town/305333286?i=305333292&uo=4",
+        "recordingId": "apple_music:305333292",
+        "provider": "apple_music",
+        "appleTrackId": "305333292",
+        "releaseTitle": "Jungle Music - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c9/75/99/c97599a9-6274-3616-2ff7-89de1d6f0238/mzaf_4520687277049674116.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/toy-town/305333286?i=305333292&uo=4",
+        "evidenceLabel": "Apple Music · Jungle Music - Single · Toy Town",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "305333286",
+        "appleArtistId": "6908894",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/toy-town/305333286",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Logistics"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:11.812Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c9/75/99/c97599a9-6274-3616-2ff7-89de1d6f0238/mzaf_4520687277049674116.plus.aac.p.m4a",
+          "sha256": "510ae0a7258c313c6d5f6f8478f01b9b3b5a4e348180a406013591a7379a5af2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7782218e769fe208774d3b3e15802db9da241af55dbe4c4efffb7311ef7271d0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1762001389980283,
+          "checkedAt": "2026-12-18T06:04:11.812Z",
+          "recordingId": "apple_music:305333292",
+          "artist": "Logistics",
+          "song": "Toy Town",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c9/75/99/c97599a9-6274-3616-2ff7-89de1d6f0238/mzaf_4520687277049674116.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a892a45f5399b4dfc862ab3c3a797bba5b9409eb8a581255c558718222334817",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9e896f64751478fa09a537c277c9c7f07e9cc000575d7a3ecc3a5350b0aa524b"
+      }
+    },
+    {
+      "row": {
+        "style": "jungle",
+        "artist": "JUNGLIST FREQUENCY",
+        "song": "Jungle Massive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/97/8f/9b978f16-1ee0-1a39-0049-95fd97838522/mzaf_18233484068280416568.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/ee/3a/06ee3ad1-fa7e-0651-4f61-6b41ffe3738a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-11-12",
+        "duration_sec": "169.12",
+        "artist_genre": "jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/jungle-massive/6834139583?i=6834139584&uo=4",
+        "source_url": "https://music.apple.com/gb/album/jungle-massive/6834139583?i=6834139584&uo=4",
+        "recording_id": "apple_music:6834139584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jungle",
+        "artist": "JUNGLIST FREQUENCY",
+        "song": "Jungle Massive",
+        "recordingUrl": "https://music.apple.com/gb/album/jungle-massive/6834139583?i=6834139584&uo=4",
+        "recordingId": "apple_music:6834139584",
+        "provider": "apple_music",
+        "appleTrackId": "6834139584",
+        "releaseTitle": "Jungle Massive - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/97/8f/9b978f16-1ee0-1a39-0049-95fd97838522/mzaf_18233484068280416568.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/jungle-massive/6834139583?i=6834139584&uo=4",
+        "evidenceLabel": "Apple Music · Jungle Massive - Single · Jungle Massive",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6834139583",
+        "appleArtistId": "6831942616",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/jungle-massive/6834139583",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "JUNGLIST FREQUENCY"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:23.437Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/97/8f/9b978f16-1ee0-1a39-0049-95fd97838522/mzaf_18233484068280416568.plus.aac.p.m4a",
+          "sha256": "5cf2899f24969ee29a8de7ce6d4b3fa8ef233b50931cbfa925920322ef85be83",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "999722dfb9f51ba73c25e1ed171d52f91330c646ec9147348b490acb349f9e41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1227937219813344,
+          "checkedAt": "2026-12-18T06:08:23.437Z",
+          "recordingId": "apple_music:6834139584",
+          "artist": "JUNGLIST FREQUENCY",
+          "song": "Jungle Massive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/97/8f/9b978f16-1ee0-1a39-0049-95fd97838522/mzaf_18233484068280416568.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "caca5fb1227f936408d268983b81f73d9ab76a944294497f5bc12c2fe15023f4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "59cd38d56066a53d5e32428aa6dcf840fecb35448879cf1428e53440b8157b63"
       }
     }
   ],

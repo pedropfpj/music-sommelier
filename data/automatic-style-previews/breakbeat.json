@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "breakbeat",
-  "checkedAt": "2026-12-18T05:19:02.100Z",
+  "checkedAt": "2026-12-18T06:08:03.065Z",
   "records": [
     {
       "row": {
@@ -5444,6 +5444,186 @@
         "anchorRecordingId": "apple_music:6818485032",
         "anchorArtistName": "Atrice",
         "anchorTrackName": "Bath Tube"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Deetron",
+        "song": "The Body Breakbeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/08/b7/4f/08b74fe0-6c10-7a40-b57a-192bdbdf4c14/mzaf_8150680619967883321.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/99/c8/4f/99c84fda-8cac-8493-10a8-d6724e2905a8/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-07",
+        "duration_sec": "371.154",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-body-breakbeat/1506575765?i=1506580372&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-body-breakbeat/1506575765?i=1506580372&uo=4",
+        "recording_id": "apple_music:1506580372",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Deetron",
+        "song": "The Body Breakbeat",
+        "recordingUrl": "https://music.apple.com/gb/album/the-body-breakbeat/1506575765?i=1506580372&uo=4",
+        "recordingId": "apple_music:1506580372",
+        "provider": "apple_music",
+        "appleTrackId": "1506580372",
+        "releaseTitle": "Make Some Room",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/08/b7/4f/08b74fe0-6c10-7a40-b57a-192bdbdf4c14/mzaf_8150680619967883321.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-body-breakbeat/1506575765?i=1506580372&uo=4",
+        "evidenceLabel": "Apple Music · Make Some Room · The Body Breakbeat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506575765",
+        "appleArtistId": "199916966",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/gb/album/the-body-breakbeat/1506575765",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deetron"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:03.065Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/08/b7/4f/08b74fe0-6c10-7a40-b57a-192bdbdf4c14/mzaf_8150680619967883321.plus.aac.p.m4a",
+          "sha256": "785d1ff8d2647808b1fadad0b92fa1f9c3102f4bc38fa565d29b725f463ee431",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75b80bd32b6ba476c4f6f5bcb08cf9b33e1fe99e3da91e05095261a5899ff373",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1653470959812813,
+          "checkedAt": "2026-12-18T06:08:03.065Z",
+          "recordingId": "apple_music:1506580372",
+          "artist": "Deetron",
+          "song": "The Body Breakbeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/08/b7/4f/08b74fe0-6c10-7a40-b57a-192bdbdf4c14/mzaf_8150680619967883321.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0da6ddc2bb05a9df029e932392f05ce1e0bded805b19c65635116edbd9fe8272",
+          "playbackRate": 3
+        },
+        "metadataSha256": "858277f1086af9b74624b6e2825a24e77fbf60ee7b6486859808d29755080b09"
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Darkstep",
+        "song": "Breakbeat Sonic Drive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/3a/13/163a1337-a3d1-d0d7-e86c-70a41a9dc195/mzaf_8299782436568398977.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/d5/47/e6d547f7-1097-6ffd-35e6-6436dbb3131c/cover_10315306.jpg/600x600bb.jpg",
+        "release_date": "2024-08-23",
+        "duration_sec": "120.0",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/breakbeat-sonic-drive/1763759382?i=1763759869&uo=4",
+        "source_url": "https://music.apple.com/us/album/breakbeat-sonic-drive/1763759382?i=1763759869&uo=4",
+        "recording_id": "apple_music:1763759869",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Darkstep",
+        "song": "Breakbeat Sonic Drive",
+        "recordingUrl": "https://music.apple.com/us/album/breakbeat-sonic-drive/1763759382?i=1763759869&uo=4",
+        "recordingId": "apple_music:1763759869",
+        "provider": "apple_music",
+        "appleTrackId": "1763759869",
+        "releaseTitle": "Vortex of Sound: Drum N Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/3a/13/163a1337-a3d1-d0d7-e86c-70a41a9dc195/mzaf_8299782436568398977.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/breakbeat-sonic-drive/1763759382?i=1763759869&uo=4",
+        "evidenceLabel": "Apple Music · Vortex of Sound: Drum N Bass · Breakbeat Sonic Drive",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1763759382",
+        "appleArtistId": "1747671614",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/breakbeat-sonic-drive/1763759382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Darkstep"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:02.784Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/3a/13/163a1337-a3d1-d0d7-e86c-70a41a9dc195/mzaf_8299782436568398977.plus.aac.p.m4a",
+          "sha256": "4862572e279f8053b957ac7334fb3f2e28036ce1d6c1560776f49b207c3e4a97",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cf66a2b5dfe2d8d7d7f05d8f16822c74387fd34e03be3ab672b2bdd8e404354b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1322239489664256,
+          "checkedAt": "2026-12-18T06:08:02.784Z",
+          "recordingId": "apple_music:1763759869",
+          "artist": "Darkstep",
+          "song": "Breakbeat Sonic Drive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/3a/13/163a1337-a3d1-d0d7-e86c-70a41a9dc195/mzaf_8299782436568398977.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31162e263fb98cbe0df389475d04792d6d77fdf764ad3af1245f41d4dec12156",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3e6fa76e111593a8423eb37f8a7343172f650e49c95758537a531a9c02cd928a"
       }
     }
   ],

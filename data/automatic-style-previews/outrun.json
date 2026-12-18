@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "outrun",
-  "checkedAt": "2026-12-18T05:19:30.370Z",
+  "checkedAt": "2026-12-18T06:20:20.509Z",
   "records": [
     {
       "row": {
@@ -3553,6 +3553,1114 @@
         "anchorRecordingId": "apple_music:885134881",
         "anchorArtistName": "mitch murder",
         "anchorTrackName": "Interceptor"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Swimware",
+        "song": "Speedboat Night Sweat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/77/6d/79776dff-c892-8d6f-bfaf-bb77e1e3135d/mzaf_1012245675886535140.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7c/ef/a0/7cefa002-8fd6-380c-54a9-9c8adbadf41f/5054526137653_1.jpg/600x600bb.jpg",
+        "release_date": "2016-09-16",
+        "duration_sec": "231.401",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/retrowave-outrun-synthwave/pl.cb70083b86b5465baeabd9d2fcb3a212",
+        "source_url": "https://music.apple.com/us/album/speedboat-night-sweat/1185487488?i=1185487568&uo=4",
+        "recording_id": "apple_music:1185487568",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Swimware",
+        "song": "Speedboat Night Sweat",
+        "recordingUrl": "https://music.apple.com/us/album/speedboat-night-sweat/1185487488?i=1185487568&uo=4",
+        "recordingId": "apple_music:1185487568",
+        "provider": "apple_music",
+        "appleTrackId": "1185487568",
+        "releaseTitle": "Speedboat Night Sweat - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/77/6d/79776dff-c892-8d6f-bfaf-bb77e1e3135d/mzaf_1012245675886535140.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/retrowave-outrun-synthwave/pl.cb70083b86b5465baeabd9d2fcb3a212",
+        "evidenceLabel": "inSquamous · Retrowave | Outrun | Synthwave · Speedboat Night Sweat",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1185487488",
+        "appleArtistId": "1185487562",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/speedboat-night-sweat/1185487488",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Swimware"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:30.777Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/77/6d/79776dff-c892-8d6f-bfaf-bb77e1e3135d/mzaf_1012245675886535140.plus.aac.p.m4a",
+          "sha256": "1d0f916381be3de3c3b4a1e7a80e57916439f94f57a195304a97236c6237206a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ebc010370c9d1b518e1a21fe3a167bf192406b39d7ee4752d89c99f85f668f6f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3315160960149637,
+          "checkedAt": "2026-12-18T06:10:30.777Z",
+          "recordingId": "apple_music:1185487568",
+          "artist": "Swimware",
+          "song": "Speedboat Night Sweat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/77/6d/79776dff-c892-8d6f-bfaf-bb77e1e3135d/mzaf_1012245675886535140.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a477dafad6c14f32beaabe4d5bc0f3170e1b1f73c1978fc25c31aafc0dc200f3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "79de28a3aaab86aef73a133d7c4310f5b5e703759162216df4a04f3708da57de",
+        "playlist": {
+          "name": "Retrowave | Outrun | Synthwave",
+          "url": "https://music.apple.com/us/song/speedboat-night-sweat/1185487568",
+          "sha256": "33a7a5fd3b248760ae9d40dbd485430a201d310465296b42a37aadbcb92ebab0",
+          "position": 12,
+          "observedAt": "2026-12-18T06:00:00.269Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Das Mörtal",
+        "song": "Hotline Miami II",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/cd/91/3ccd9135-5e55-1852-7c74-aa0e5b496f95/mzaf_1963669017725968626.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/05/13/26/051326ad-3cf1-f7f7-8495-935b4a89cfd2/3615938003398.jpg/600x600bb.jpg",
+        "release_date": "2014-07-07",
+        "duration_sec": "228.922",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave/pl.2a44895f3de045d29c2413b4a9816d3a",
+        "source_url": "https://music.apple.com/us/album/hotline-miami-ii/1678967212?i=1678967213&uo=4",
+        "recording_id": "apple_music:1678967213",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Das Mörtal",
+        "song": "Hotline Miami II",
+        "recordingUrl": "https://music.apple.com/us/album/hotline-miami-ii/1678967212?i=1678967213&uo=4",
+        "recordingId": "apple_music:1678967213",
+        "provider": "apple_music",
+        "appleTrackId": "1678967213",
+        "releaseTitle": "Hotline Miami II EP (Deluxe Edition) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/cd/91/3ccd9135-5e55-1852-7c74-aa0e5b496f95/mzaf_1963669017725968626.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave/pl.2a44895f3de045d29c2413b4a9816d3a",
+        "evidenceLabel": "Platoon · Synthwave · Hotline Miami II",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678967212",
+        "appleArtistId": "841407146",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hotline-miami-ii/1678967212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Das Mörtal"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:16.810Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/cd/91/3ccd9135-5e55-1852-7c74-aa0e5b496f95/mzaf_1963669017725968626.plus.aac.p.m4a",
+          "sha256": "40b9c2551afa8c1cd0282cc7513c9ddac1ba2a875eaf67706e6323b8be02e957",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c898a32850d05c7887f3a73227b27534e40651045331a0e9e7404af218f303c4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1832534899763667,
+          "checkedAt": "2026-12-18T06:20:16.810Z",
+          "recordingId": "apple_music:1678967213",
+          "artist": "Das Mörtal",
+          "song": "Hotline Miami II",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3c/cd/91/3ccd9135-5e55-1852-7c74-aa0e5b496f95/mzaf_1963669017725968626.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a692040409621f9c1b88bb9baf4a68d0660858dbffb48c047ad79c1890c6443",
+          "playbackRate": 3
+        },
+        "metadataSha256": "57f275e49ed20879a499816af6fc05735d6561f7c4b450b00e9d8f784d718549",
+        "playlist": {
+          "name": "Synthwave",
+          "url": "https://music.apple.com/us/song/hotline-miami-ii/1678967213",
+          "sha256": "5fb0ced4262150eac6bcc9991630ce4d2eb2b44004cacc59920e4c901fd0d229",
+          "position": 14,
+          "observedAt": "2026-12-18T06:17:47.329Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Joe Maamah",
+        "song": "Gone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/8c/59/118c59b2-b279-06fc-d743-93f6278e148d/mzaf_15425830591117034242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/22/72/812272fb-b836-46be-114b-23803cfe710b/198026957337.jpg/600x600bb.jpg",
+        "release_date": "2023-07-10",
+        "duration_sec": "172.053",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gone/1725053547?i=1725053548&uo=4",
+        "source_url": "https://music.apple.com/us/album/gone/1725053547?i=1725053548&uo=4",
+        "recording_id": "apple_music:1725053548",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Joe Maamah",
+        "song": "Gone",
+        "recordingUrl": "https://music.apple.com/us/album/gone/1725053547?i=1725053548&uo=4",
+        "recordingId": "apple_music:1725053548",
+        "provider": "apple_music",
+        "appleTrackId": "1725053548",
+        "releaseTitle": "Outrun Synthwave - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/8c/59/118c59b2-b279-06fc-d743-93f6278e148d/mzaf_15425830591117034242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gone/1725053547?i=1725053548&uo=4",
+        "evidenceLabel": "Apple Music · Outrun Synthwave - Single · Gone",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1725053547",
+        "appleArtistId": "1723967211",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gone/1725053547",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joe Maamah"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:28.220Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/8c/59/118c59b2-b279-06fc-d743-93f6278e148d/mzaf_15425830591117034242.plus.aac.p.m4a",
+          "sha256": "055726601bb5a24622dace2be207023cbcd9da2fa053e2165c4777d0dfb390c8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c098900896d65d672703501616ca75762e2e07b2a0b98d25e4f148ed8323a2b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2233751159868405,
+          "checkedAt": "2026-12-18T06:07:28.220Z",
+          "recordingId": "apple_music:1725053548",
+          "artist": "Joe Maamah",
+          "song": "Gone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/8c/59/118c59b2-b279-06fc-d743-93f6278e148d/mzaf_15425830591117034242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de0fb8f80d4b0234d760e2e3fa3bc36ffafd19561536051e168cdabdf8c87861",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Pavel Prakapovich",
+        "song": "Starlit Journey (Outrun SynthWave)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/61/d7/3061d756-ab54-0dc5-bc7e-6c671f51e306/mzaf_10062886786926016092.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/8e/cf/2f8ecf85-d106-7416-747a-f680a429d50e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-11-16",
+        "duration_sec": "102.654",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/starlit-journey-outrun-synthwave/1780753298?i=1780753300&uo=4",
+        "source_url": "https://music.apple.com/us/album/starlit-journey-outrun-synthwave/1780753298?i=1780753300&uo=4",
+        "recording_id": "apple_music:1780753300",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Pavel Prakapovich",
+        "song": "Starlit Journey (Outrun SynthWave)",
+        "recordingUrl": "https://music.apple.com/us/album/starlit-journey-outrun-synthwave/1780753298?i=1780753300&uo=4",
+        "recordingId": "apple_music:1780753300",
+        "provider": "apple_music",
+        "appleTrackId": "1780753300",
+        "releaseTitle": "Starlit Journey (Outrun SynthWave) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/61/d7/3061d756-ab54-0dc5-bc7e-6c671f51e306/mzaf_10062886786926016092.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/starlit-journey-outrun-synthwave/1780753298?i=1780753300&uo=4",
+        "evidenceLabel": "Apple Music · Starlit Journey (Outrun SynthWave) - Single · Starlit Journey (Outrun SynthWave)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1780753298",
+        "appleArtistId": "1660298833",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/starlit-journey-outrun-synthwave/1780753298",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pavel Prakapovich"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:20.509Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/61/d7/3061d756-ab54-0dc5-bc7e-6c671f51e306/mzaf_10062886786926016092.plus.aac.p.m4a",
+          "sha256": "53d23d0e630cee936768ce5763c57d7de541a670815e41cb4589d199ab1adb77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "173d8d8c317ffa6ac3bf4a6c2b12f7ddcbc900f52de41cd9287dacf9f9f22a79",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.275761921975741,
+          "checkedAt": "2026-12-18T06:20:20.509Z",
+          "recordingId": "apple_music:1780753300",
+          "artist": "Pavel Prakapovich",
+          "song": "Starlit Journey (Outrun SynthWave)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/61/d7/3061d756-ab54-0dc5-bc7e-6c671f51e306/mzaf_10062886786926016092.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b0a8c60fb83a04736f0fe701813f052adceaaf3467df8437757eb61b557bc490",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Dark Mech",
+        "song": "Scavenger's Find",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/6b/02/7d6b02fc-fba3-dc32-94b5-0d6ab30fb60e/mzaf_3443537708100565240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/59/5b/db595bca-df66-e9e7-ee18-7d1844a0564e/199199183486.jpg/600x600bb.jpg",
+        "release_date": "2025-03-28",
+        "duration_sec": "137.56",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scavengers-find/1802021732?i=1802021733&uo=4",
+        "source_url": "https://music.apple.com/us/album/scavengers-find/1802021732?i=1802021733&uo=4",
+        "recording_id": "apple_music:1802021733",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Dark Mech",
+        "song": "Scavenger's Find",
+        "recordingUrl": "https://music.apple.com/us/album/scavengers-find/1802021732?i=1802021733&uo=4",
+        "recordingId": "apple_music:1802021733",
+        "provider": "apple_music",
+        "appleTrackId": "1802021733",
+        "releaseTitle": "Story 3: The Spark Ignites (Outrun Synthwave)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/6b/02/7d6b02fc-fba3-dc32-94b5-0d6ab30fb60e/mzaf_3443537708100565240.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scavengers-find/1802021732?i=1802021733&uo=4",
+        "evidenceLabel": "Apple Music · Story 3: The Spark Ignites (Outrun Synthwave) · Scavenger's Find",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1802021732",
+        "appleArtistId": "1799036871",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/scavengers-find/1802021732",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Mech"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:29.786Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/6b/02/7d6b02fc-fba3-dc32-94b5-0d6ab30fb60e/mzaf_3443537708100565240.plus.aac.p.m4a",
+          "sha256": "350d7446dd20d53a51a921952dd1da03aec849963b98ea96267fe0260e9a85c9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b790c3c858e5ff0c140403d75e0d7f766bf331072c17ebf427d9632c092db23",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2717837770134297,
+          "checkedAt": "2026-12-18T06:07:29.786Z",
+          "recordingId": "apple_music:1802021733",
+          "artist": "Dark Mech",
+          "song": "Scavenger's Find",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/6b/02/7d6b02fc-fba3-dc32-94b5-0d6ab30fb60e/mzaf_3443537708100565240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d38f649e72cb362690075c5c9540d357bb3628528f724f6c097f5e2d940f5a3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Synth.J",
+        "song": "Neon Outrun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/2c/c0/822cc0e4-1ff3-c408-6efe-79a1886af16d/mzaf_910084151149988173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/16/e6/0516e6bb-aea6-f107-4996-b076671c47cc/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "286.96",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neon-outrun/1809963461?i=1809963654&uo=4",
+        "source_url": "https://music.apple.com/us/album/neon-outrun/1809963461?i=1809963654&uo=4",
+        "recording_id": "apple_music:1809963654",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Synth.J",
+        "song": "Neon Outrun",
+        "recordingUrl": "https://music.apple.com/us/album/neon-outrun/1809963461?i=1809963654&uo=4",
+        "recordingId": "apple_music:1809963654",
+        "provider": "apple_music",
+        "appleTrackId": "1809963654",
+        "releaseTitle": "OUTRUN Synthwave Retro Electro Music Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/2c/c0/822cc0e4-1ff3-c408-6efe-79a1886af16d/mzaf_910084151149988173.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neon-outrun/1809963461?i=1809963654&uo=4",
+        "evidenceLabel": "Apple Music · OUTRUN Synthwave Retro Electro Music Mix · Neon Outrun",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1809963461",
+        "appleArtistId": "1769194403",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/neon-outrun/1809963461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Synth.J"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:27.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/2c/c0/822cc0e4-1ff3-c408-6efe-79a1886af16d/mzaf_910084151149988173.plus.aac.p.m4a",
+          "sha256": "292fd8b6d42676de9975ba2a9eb92e23514ba62642ce384798aed1556c4ac8ef",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8eaea5dc85c34897843aa41687df6c42ea1bd7b13de12422a946fa57dad3c587",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.194048712005859,
+          "checkedAt": "2026-12-18T06:07:27.319Z",
+          "recordingId": "apple_music:1809963654",
+          "artist": "Synth.J",
+          "song": "Neon Outrun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/2c/c0/822cc0e4-1ff3-c408-6efe-79a1886af16d/mzaf_910084151149988173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "956a91af22b648bc18d6d605f05baae5e12009c27b3f7011207b9606c4bbcaf1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "REXBOHEM",
+        "song": "Victory Lap '86 (Outrun Synthwave Drive)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/b0/6d/f2b06d8f-a8e9-1c14-5ad8-97115bc7f616/mzaf_14109540708329596568.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/ea/bb/34eabb4c-5daa-68ab-485f-c2e31ed8e31a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-02-18",
+        "duration_sec": "214.738",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/victory-lap-86-outrun-synthwave-drive/1879517344?i=1879517345&uo=4",
+        "source_url": "https://music.apple.com/us/album/victory-lap-86-outrun-synthwave-drive/1879517344?i=1879517345&uo=4",
+        "recording_id": "apple_music:1879517345",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "REXBOHEM",
+        "song": "Victory Lap '86 (Outrun Synthwave Drive)",
+        "recordingUrl": "https://music.apple.com/us/album/victory-lap-86-outrun-synthwave-drive/1879517344?i=1879517345&uo=4",
+        "recordingId": "apple_music:1879517345",
+        "provider": "apple_music",
+        "appleTrackId": "1879517345",
+        "releaseTitle": "Miami 1985 Synthwave Ride",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/b0/6d/f2b06d8f-a8e9-1c14-5ad8-97115bc7f616/mzaf_14109540708329596568.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/victory-lap-86-outrun-synthwave-drive/1879517344?i=1879517345&uo=4",
+        "evidenceLabel": "Apple Music · Miami 1985 Synthwave Ride · Victory Lap '86 (Outrun Synthwave Drive)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1879517344",
+        "appleArtistId": "1874439007",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/victory-lap-86-outrun-synthwave-drive/1879517344",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "REXBOHEM"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:27.987Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/b0/6d/f2b06d8f-a8e9-1c14-5ad8-97115bc7f616/mzaf_14109540708329596568.plus.aac.p.m4a",
+          "sha256": "3ab464c06af9edf8e1ea777b3cda92e535529df3665363bbec51a2b7e9e0e8f7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2efa8756ea6d8039f4c020e87d1a7b0fe6d63612254f564b0614f5c1042d2be0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1489901960116966,
+          "checkedAt": "2026-12-18T06:07:27.987Z",
+          "recordingId": "apple_music:1879517345",
+          "artist": "REXBOHEM",
+          "song": "Victory Lap '86 (Outrun Synthwave Drive)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/b0/6d/f2b06d8f-a8e9-1c14-5ad8-97115bc7f616/mzaf_14109540708329596568.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d26e150e50d81c78fc1abeac4020fcb044959a09e648e354a0a16b2c2b97a25b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Murcenza",
+        "song": "Chrome and Neon — Outrun Synthwave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/47/a8/ca47a80d-a5e5-125c-64a3-8333bdc19437/mzaf_5155102896104756822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/36/81/a7368177-3b4c-9970-9bba-ee71d363a69e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-18",
+        "duration_sec": "203.52",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chrome-and-neon-outrun-synthwave/1886769760?i=1886769950&uo=4",
+        "source_url": "https://music.apple.com/us/album/chrome-and-neon-outrun-synthwave/1886769760?i=1886769950&uo=4",
+        "recording_id": "apple_music:1886769950",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Murcenza",
+        "song": "Chrome and Neon — Outrun Synthwave",
+        "recordingUrl": "https://music.apple.com/us/album/chrome-and-neon-outrun-synthwave/1886769760?i=1886769950&uo=4",
+        "recordingId": "apple_music:1886769950",
+        "provider": "apple_music",
+        "appleTrackId": "1886769950",
+        "releaseTitle": "Night Drive: The Synthwave Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/47/a8/ca47a80d-a5e5-125c-64a3-8333bdc19437/mzaf_5155102896104756822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chrome-and-neon-outrun-synthwave/1886769760?i=1886769950&uo=4",
+        "evidenceLabel": "Apple Music · Night Drive: The Synthwave Collection · Chrome and Neon — Outrun Synthwave",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1886769760",
+        "appleArtistId": "1877944804",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/chrome-and-neon-outrun-synthwave/1886769760",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Murcenza"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:27.571Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/47/a8/ca47a80d-a5e5-125c-64a3-8333bdc19437/mzaf_5155102896104756822.plus.aac.p.m4a",
+          "sha256": "2095d1e98620ace4db5dc658b6438d7cde13e4cf3e1f1f9bb7ec4147179ff804",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85dbfda1158390cc37b0055966e5b9120ccf41ad266bb3083f804d6848d70f9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1701495930078876,
+          "checkedAt": "2026-12-18T06:07:27.571Z",
+          "recordingId": "apple_music:1886769950",
+          "artist": "Murcenza",
+          "song": "Chrome and Neon — Outrun Synthwave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/47/a8/ca47a80d-a5e5-125c-64a3-8333bdc19437/mzaf_5155102896104756822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "53a4ab1cec35c2e4cd34a25796ddd449866612ac6bd61097b18222617667698e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "CircuitsFM",
+        "song": "Night Ignition",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/5d/14/895d1446-eab6-abbd-79a5-9da62c052fbb/mzaf_16866995987494747990.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/83/e7/3583e797-2f4d-0b57-4bea-2d73bc5368d5/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-30",
+        "duration_sec": "186.56",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/night-ignition/1892670510?i=1892670512&uo=4",
+        "source_url": "https://music.apple.com/us/album/night-ignition/1892670510?i=1892670512&uo=4",
+        "recording_id": "apple_music:1892670512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "CircuitsFM",
+        "song": "Night Ignition",
+        "recordingUrl": "https://music.apple.com/us/album/night-ignition/1892670510?i=1892670512&uo=4",
+        "recordingId": "apple_music:1892670512",
+        "provider": "apple_music",
+        "appleTrackId": "1892670512",
+        "releaseTitle": "Night Drive 1982 | Dark Outrun Synthwave",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/5d/14/895d1446-eab6-abbd-79a5-9da62c052fbb/mzaf_16866995987494747990.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/night-ignition/1892670510?i=1892670512&uo=4",
+        "evidenceLabel": "Apple Music · Night Drive 1982 | Dark Outrun Synthwave · Night Ignition",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1892670510",
+        "appleArtistId": "1864605654",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/night-ignition/1892670510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CircuitsFM"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:30.930Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/5d/14/895d1446-eab6-abbd-79a5-9da62c052fbb/mzaf_16866995987494747990.plus.aac.p.m4a",
+          "sha256": "99eaab47eb5c1a6c7a03a8700423b89f1d3c38812fa6f61dfe2513b15e2d755d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1eee45aa718bd5788b592b772ebaff8a79a453fbd327d419b5cd0c712e19be30",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.266226449035627,
+          "checkedAt": "2026-12-18T06:07:30.930Z",
+          "recordingId": "apple_music:1892670512",
+          "artist": "CircuitsFM",
+          "song": "Night Ignition",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/5d/14/895d1446-eab6-abbd-79a5-9da62c052fbb/mzaf_16866995987494747990.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fdb6bf8076345b5ad179221875af3e3e9058b0d0337a29427b034b23d0ddeed3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Miami Breeze",
+        "song": "VHS",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/8c/83/5b8c8337-cf75-27f4-7f0c-7e26bb42454a/mzaf_2166160477559015220.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/79/d2/0e79d284-4d37-ae1b-df27-598d4bef2c1c/8721465894059.png/600x600bb.jpg",
+        "release_date": "2026-07-10",
+        "duration_sec": "142.763",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave/pl.2a44895f3de045d29c2413b4a9816d3a",
+        "source_url": "https://music.apple.com/us/album/vhs/6780517180?i=6780517181&uo=4",
+        "recording_id": "apple_music:6780517181",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Miami Breeze",
+        "song": "VHS",
+        "recordingUrl": "https://music.apple.com/us/album/vhs/6780517180?i=6780517181&uo=4",
+        "recordingId": "apple_music:6780517181",
+        "provider": "apple_music",
+        "appleTrackId": "6780517181",
+        "releaseTitle": "VHS - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/8c/83/5b8c8337-cf75-27f4-7f0c-7e26bb42454a/mzaf_2166160477559015220.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave/pl.2a44895f3de045d29c2413b4a9816d3a",
+        "evidenceLabel": "Platoon · Synthwave · VHS",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6780517180",
+        "appleArtistId": "1746519364",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vhs/6780517180",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miami Breeze"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:16.628Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/8c/83/5b8c8337-cf75-27f4-7f0c-7e26bb42454a/mzaf_2166160477559015220.plus.aac.p.m4a",
+          "sha256": "76eb32da62e83c1ead2c060dd64989007d0115a833d9d13dd2815a9a28774f89",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d0f7a269880dad0cd7938df16aabd3c9679e04cf49d9462ead52a194b3476292",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3998020639936977,
+          "checkedAt": "2026-12-18T06:20:16.628Z",
+          "recordingId": "apple_music:6780517181",
+          "artist": "Miami Breeze",
+          "song": "VHS",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/8c/83/5b8c8337-cf75-27f4-7f0c-7e26bb42454a/mzaf_2166160477559015220.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b4122fc34e16cadcca0bebc3efc4b09b75b3040fecbc666c9323c093401df74",
+          "playbackRate": 3
+        },
+        "metadataSha256": "57f275e49ed20879a499816af6fc05735d6561f7c4b450b00e9d8f784d718549",
+        "playlist": {
+          "name": "Synthwave",
+          "url": "https://music.apple.com/us/song/vhs/6780517181",
+          "sha256": "5fb0ced4262150eac6bcc9991630ce4d2eb2b44004cacc59920e4c901fd0d229",
+          "position": 70,
+          "observedAt": "2026-12-18T06:17:47.329Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Arcade Pulse",
+        "song": "Velocity Theory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/11/91/1a1191f4-2102-55cd-58ea-9f6f521cd184/mzaf_14083749549902821549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/67/37/80673711-0edd-cf16-eb7e-6dbc45eb20f5/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-17",
+        "duration_sec": "209.76",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/velocity-theory/6824550872?i=6824550873&uo=4",
+        "source_url": "https://music.apple.com/us/album/velocity-theory/6824550872?i=6824550873&uo=4",
+        "recording_id": "apple_music:6824550873",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Arcade Pulse",
+        "song": "Velocity Theory",
+        "recordingUrl": "https://music.apple.com/us/album/velocity-theory/6824550872?i=6824550873&uo=4",
+        "recordingId": "apple_music:6824550873",
+        "provider": "apple_music",
+        "appleTrackId": "6824550873",
+        "releaseTitle": "RETRO FUTURE DRIVE — Vol. 3: Velocity Theory | Outrun Synthwave - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/11/91/1a1191f4-2102-55cd-58ea-9f6f521cd184/mzaf_14083749549902821549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/velocity-theory/6824550872?i=6824550873&uo=4",
+        "evidenceLabel": "Apple Music · RETRO FUTURE DRIVE — Vol. 3: Velocity Theory | Outrun Synthwave - EP · Velocity Theory",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6824550872",
+        "appleArtistId": "1831189034",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/velocity-theory/6824550872",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Arcade Pulse"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:31.034Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/11/91/1a1191f4-2102-55cd-58ea-9f6f521cd184/mzaf_14083749549902821549.plus.aac.p.m4a",
+          "sha256": "dabc322a1f875d3db50866d09efd7b67334279b55ed10106b5b07a3256bbc17a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1e878c6c9285e976a82f11ca89f8a98e8b0374fc5dc6235774d78b074184f242",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.331579690003813,
+          "checkedAt": "2026-12-18T06:07:31.034Z",
+          "recordingId": "apple_music:6824550873",
+          "artist": "Arcade Pulse",
+          "song": "Velocity Theory",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/11/91/1a1191f4-2102-55cd-58ea-9f6f521cd184/mzaf_14083749549902821549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05ce2c56f9fcd17e29fa399c9150e04b164c39479cffe583363367916711de5a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b94350890506ae960368968d0f87077295ba1147f6ad1cc5dc1c5f82d7065dea"
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Electric Youth & College",
+        "song": "A Real Hero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/40/ed/c440ed42-2029-22ea-4842-8c79a59db0c2/mzaf_2825956722850366742.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/2c/bb/392cbb44-0cea-2e8b-2b6b-dfdbcf3462c8/68409.jpg/600x600bb.jpg",
+        "release_date": "2010-01-11",
+        "duration_sec": "267.693",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/retrowave-outrun-synthwave/pl.cb70083b86b5465baeabd9d2fcb3a212",
+        "source_url": "https://music.apple.com/us/album/a-real-hero/890597506?i=890597641&uo=4",
+        "recording_id": "apple_music:890597641",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Electric Youth & College",
+        "song": "A Real Hero",
+        "recordingUrl": "https://music.apple.com/us/album/a-real-hero/890597506?i=890597641&uo=4",
+        "recordingId": "apple_music:890597641",
+        "provider": "apple_music",
+        "appleTrackId": "890597641",
+        "releaseTitle": "Innerworld (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/40/ed/c440ed42-2029-22ea-4842-8c79a59db0c2/mzaf_2825956722850366742.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/retrowave-outrun-synthwave/pl.cb70083b86b5465baeabd9d2fcb3a212",
+        "evidenceLabel": "inSquamous · Retrowave | Outrun | Synthwave · A Real Hero",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "890597506",
+        "appleArtistId": "313962807",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/a-real-hero/890597506",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Electric Youth & College"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:03.723Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/40/ed/c440ed42-2029-22ea-4842-8c79a59db0c2/mzaf_2825956722850366742.plus.aac.p.m4a",
+          "sha256": "4d6dc15057d0847668d8f3ce53df64485b406cc4c92a397901fbbbeda09cc1e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d83163e7125dcd534311605f5529cc57a45347089e719a98c21937fb7293f358",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1694179369889843,
+          "checkedAt": "2026-12-18T06:17:03.723Z",
+          "recordingId": "apple_music:890597641",
+          "artist": "Electric Youth & College",
+          "song": "A Real Hero",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/40/ed/c440ed42-2029-22ea-4842-8c79a59db0c2/mzaf_2825956722850366742.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ec703df4313417d7426d1551226463c48dbeba41063b28088366e6c75beee01d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "79de28a3aaab86aef73a133d7c4310f5b5e703759162216df4a04f3708da57de",
+        "playlist": {
+          "name": "Retrowave | Outrun | Synthwave",
+          "url": "https://music.apple.com/us/song/a-real-hero/890597641",
+          "sha256": "33a7a5fd3b248760ae9d40dbd485430a201d310465296b42a37aadbcb92ebab0",
+          "position": 14,
+          "observedAt": "2026-12-18T06:00:00.269Z"
+        }
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ballroom_vogue_beats",
-  "checkedAt": "2026-12-18T05:19:15.293Z",
+  "checkedAt": "2026-12-18T06:16:39.154Z",
   "records": [
     {
       "row": {
@@ -5884,6 +5884,491 @@
         "anchorRecordingId": "apple_music:6769992970",
         "anchorArtistName": "PUMPDABEAT",
         "anchorTrackName": "COME FROM BEHIND"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Zebra Katz & Herve",
+        "song": "Tear the House Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/c6/e5/ccc6e5b2-bef3-c240-5413-a349bea43665/mzaf_15053710144176862199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9c/26/75/9c267517-9dd9-8e96-7c07-334b3d751493/854349005321_1.jpg/600x600bb.jpg",
+        "release_date": "2014-05-30",
+        "duration_sec": "280.645",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/tear-the-house-up/1491994486?i=1491994489&uo=4",
+        "recording_id": "apple_music:1491994489",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Zebra Katz & Herve",
+        "song": "Tear the House Up",
+        "recordingUrl": "https://music.apple.com/us/album/tear-the-house-up/1491994486?i=1491994489&uo=4",
+        "recordingId": "apple_music:1491994489",
+        "provider": "apple_music",
+        "appleTrackId": "1491994489",
+        "releaseTitle": "Tear the House Up - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/c6/e5/ccc6e5b2-bef3-c240-5413-a349bea43665/mzaf_15053710144176862199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music · The Ball · Tear the House Up",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1491994486",
+        "appleArtistId": "508035448",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tear-the-house-up/1491994486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zebra Katz & Herve"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:39.154Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/c6/e5/ccc6e5b2-bef3-c240-5413-a349bea43665/mzaf_15053710144176862199.plus.aac.p.m4a",
+          "sha256": "e9da8270a11e9af84e8c6d8e4626c875c67d3f93631c4e604a91a69741fc6535",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f2adfee3153a7efe109a3183e9c0e9254de16367ea28a562d5cf135c4f14d82",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1922955389765892,
+          "checkedAt": "2026-12-18T06:16:39.154Z",
+          "recordingId": "apple_music:1491994489",
+          "artist": "Zebra Katz & Herve",
+          "song": "Tear the House Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/c6/e5/ccc6e5b2-bef3-c240-5413-a349bea43665/mzaf_15053710144176862199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c49b651f25a1bbfb1b01ac3dae1dd3590ae17118eb42931e5c19703ac3f673b3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "The Ball",
+          "url": "https://music.apple.com/us/song/tear-the-house-up/1491994489",
+          "sha256": "3ac1977a2a51f031360b122bcb77122c5717d01a50c798bf3b7d83a2b4b822c2",
+          "position": 102,
+          "observedAt": "2026-12-18T06:00:03.147Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Kevin Aviance",
+        "song": "Dance for Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/f5/aa/51f5aace-f141-2ddc-f1ba-69c6761d0cf9/mzaf_14166115621317476312.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a6/75/76/mzi.haimozti.jpg/600x600bb.jpg",
+        "release_date": "1999-10-12",
+        "duration_sec": "485.16",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/dance-for-love/160395946?i=160396005&uo=4",
+        "recording_id": "apple_music:160396005",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Kevin Aviance",
+        "song": "Dance for Love",
+        "recordingUrl": "https://music.apple.com/us/album/dance-for-love/160395946?i=160396005&uo=4",
+        "recordingId": "apple_music:160396005",
+        "provider": "apple_music",
+        "appleTrackId": "160396005",
+        "releaseTitle": "Box of Chocolates",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/f5/aa/51f5aace-f141-2ddc-f1ba-69c6761d0cf9/mzaf_14166115621317476312.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music · The Ball · Dance for Love",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "160395946",
+        "appleArtistId": "18748887",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dance-for-love/160395946",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kevin Aviance"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:49.836Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/f5/aa/51f5aace-f141-2ddc-f1ba-69c6761d0cf9/mzaf_14166115621317476312.plus.aac.p.m4a",
+          "sha256": "06fb399550d500b138fae9c616d3f4d8571ec6c1f73832624c63b00bedc43f2c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "583cfdc502abaf416a19aade6cb5abf3a34aaecf750da67d1328c338a1a51b41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1669978110319517,
+          "checkedAt": "2026-12-18T06:10:49.836Z",
+          "recordingId": "apple_music:160396005",
+          "artist": "Kevin Aviance",
+          "song": "Dance for Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/f5/aa/51f5aace-f141-2ddc-f1ba-69c6761d0cf9/mzaf_14166115621317476312.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "003568a44f165c1752c9d5aaead2617b22a5b396a73597899014646b2b82a401",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "The Ball",
+          "url": "https://music.apple.com/us/song/dance-for-love/160396005",
+          "sha256": "3ac1977a2a51f031360b122bcb77122c5717d01a50c798bf3b7d83a2b4b822c2",
+          "position": 41,
+          "observedAt": "2026-12-18T06:00:03.147Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Karnage Kills & KDA",
+        "song": "Darkskin Queen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a3/21/91a3215d-1a88-bcfe-3b86-acf42240e614/mzaf_390328448405932204.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2e/79/f5/2e79f504-b4e6-ad96-279f-6b72a2b1e558/197189462269.jpg/600x600bb.jpg",
+        "release_date": "2023-06-30",
+        "duration_sec": "192.187",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/darkskin-queen/1698347800?i=1698348124&uo=4",
+        "recording_id": "apple_music:1698348124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Karnage Kills & KDA",
+        "song": "Darkskin Queen",
+        "recordingUrl": "https://music.apple.com/us/album/darkskin-queen/1698347800?i=1698348124&uo=4",
+        "recordingId": "apple_music:1698348124",
+        "provider": "apple_music",
+        "appleTrackId": "1698348124",
+        "releaseTitle": "Darkskin Queen - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a3/21/91a3215d-1a88-bcfe-3b86-acf42240e614/mzaf_390328448405932204.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music · The Ball · Darkskin Queen",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1698347800",
+        "appleArtistId": "1255181224",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/darkskin-queen/1698347800",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Karnage Kills & KDA"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:38.598Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a3/21/91a3215d-1a88-bcfe-3b86-acf42240e614/mzaf_390328448405932204.plus.aac.p.m4a",
+          "sha256": "1e1a37be290a6859dfa22a4693bd339163de7b4d9e4d9714b2ea344782818439",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2a4d93900f78034a4ea8415777485d35480072cf5ed2c99dc10cdf07e376d3a4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.316659311000937,
+          "checkedAt": "2026-12-18T06:16:38.598Z",
+          "recordingId": "apple_music:1698348124",
+          "artist": "Karnage Kills & KDA",
+          "song": "Darkskin Queen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/a3/21/91a3215d-1a88-bcfe-3b86-acf42240e614/mzaf_390328448405932204.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3c6fb62e07b157b2db99cc75aa7ac77049bde56531fe29501913f756a984d8e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "The Ball",
+          "url": "https://music.apple.com/us/song/darkskin-queen/1698348124",
+          "sha256": "3ac1977a2a51f031360b122bcb77122c5717d01a50c798bf3b7d83a2b4b822c2",
+          "position": 17,
+          "observedAt": "2026-12-18T06:00:03.147Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Cakes da Killa & Proper Villains",
+        "song": "Don Dada",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/67/0c/8a670ca0-a192-f802-13df-fd294a8e64ef/mzaf_17590300984385484541.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/0a/6d/7a0a6d11-2516-ac92-6efb-36598259b8fd/826194525194.png/600x600bb.jpg",
+        "release_date": "2020-10-09",
+        "duration_sec": "185.435",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/don-dada/1790432530?i=1790432531&uo=4",
+        "recording_id": "apple_music:1790432531",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Cakes da Killa & Proper Villains",
+        "song": "Don Dada",
+        "recordingUrl": "https://music.apple.com/us/album/don-dada/1790432530?i=1790432531&uo=4",
+        "recordingId": "apple_music:1790432531",
+        "provider": "apple_music",
+        "appleTrackId": "1790432531",
+        "releaseTitle": "Don Dada - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/67/0c/8a670ca0-a192-f802-13df-fd294a8e64ef/mzaf_17590300984385484541.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music · The Ball · Don Dada",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1790432530",
+        "appleArtistId": "689468419",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/don-dada/1790432530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cakes da Killa & Proper Villains"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:37.684Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/67/0c/8a670ca0-a192-f802-13df-fd294a8e64ef/mzaf_17590300984385484541.plus.aac.p.m4a",
+          "sha256": "75072efe42d911dc1c44d3592303cad0ef93a8b9de405136abb7d422a35d2faf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "29b65bdf88ce81ccbef811713fd4753bf558cb733d56741ed5aa823fe7b0b466",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128863303015746,
+          "checkedAt": "2026-12-18T06:16:37.684Z",
+          "recordingId": "apple_music:1790432531",
+          "artist": "Cakes da Killa & Proper Villains",
+          "song": "Don Dada",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/67/0c/8a670ca0-a192-f802-13df-fd294a8e64ef/mzaf_17590300984385484541.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0bf64867b7998beea6f0fa29b02afd40ffc108ce17a54efaf6cae0f9e2b586fa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "The Ball",
+          "url": "https://music.apple.com/us/song/don-dada/1790432531",
+          "sha256": "3ac1977a2a51f031360b122bcb77122c5717d01a50c798bf3b7d83a2b4b822c2",
+          "position": 110,
+          "observedAt": "2026-12-18T06:00:03.147Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Bumforhire",
+        "song": "Saturday",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/ca/18/45ca180a-1f11-b111-435c-5144a037b53f/mzaf_17016511064023881157.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/03/1d/mzi.jofxiiwa.tif/600x600bb.jpg",
+        "release_date": "1997-05-01",
+        "duration_sec": "83.44",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/saturday/202156730?i=202156773&uo=4",
+        "recording_id": "apple_music:202156773",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Bumforhire",
+        "song": "Saturday",
+        "recordingUrl": "https://music.apple.com/us/album/saturday/202156730?i=202156773&uo=4",
+        "recordingId": "apple_music:202156773",
+        "provider": "apple_music",
+        "appleTrackId": "202156773",
+        "releaseTitle": "The House of Cutting",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/ca/18/45ca180a-1f11-b111-435c-5144a037b53f/mzaf_17016511064023881157.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music · The Ball · Saturday",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "202156730",
+        "appleArtistId": "202156776",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/saturday/202156730",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bumforhire"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:36.967Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/ca/18/45ca180a-1f11-b111-435c-5144a037b53f/mzaf_17016511064023881157.plus.aac.p.m4a",
+          "sha256": "27c9e1a023c0f6257ee7bd9085d89db6da676762a5800f3e57a9908ba541138d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16fe5c09f91cba36522350bf3717b967ed7103ed6883f9064671d68e7ca04c68",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2750666339722923,
+          "checkedAt": "2026-12-18T06:16:36.967Z",
+          "recordingId": "apple_music:202156773",
+          "artist": "Bumforhire",
+          "song": "Saturday",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/ca/18/45ca180a-1f11-b111-435c-5144a037b53f/mzaf_17016511064023881157.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8700582645ee74255dbacf23e13b339791804aa02519e3930528f8751eaf76e6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "The Ball",
+          "url": "https://music.apple.com/us/song/saturday/202156773",
+          "sha256": "3ac1977a2a51f031360b122bcb77122c5717d01a50c798bf3b7d83a2b4b822c2",
+          "position": 27,
+          "observedAt": "2026-12-18T06:00:03.147Z"
+        }
       }
     }
   ],

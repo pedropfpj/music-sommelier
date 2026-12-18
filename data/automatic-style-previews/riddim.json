@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "riddim",
-  "checkedAt": "2026-12-18T05:19:23.484Z",
+  "checkedAt": "2026-12-18T06:23:54.033Z",
   "records": [
     {
       "row": {
@@ -3450,6 +3450,1176 @@
           "playbackRate": 3
         },
         "metadataSha256": "eb3eea389650d26b6eae7829382771d5b9c44e0e9d17a3d54893546c93a1745d"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Myztical Ninjah",
+        "song": "Devastation Riddim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9a/b1/0b/9ab10be6-c542-dc8a-7f76-15b756160088/mzaf_4118875905765124999.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ad/49/15/ad49156e-9109-25bf-b544-9b9754f57f9b/SECTION8DUBCOMP01.jpg/600x600bb.jpg",
+        "release_date": "2011-03-29",
+        "duration_sec": "274.377",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/devastation-riddim/1161538591",
+        "source_url": "https://music.apple.com/gb/album/devastation-riddim/1161538591?i=1161538789&uo=4",
+        "recording_id": "apple_music:1161538789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Myztical Ninjah",
+        "song": "Devastation Riddim",
+        "recordingUrl": "https://music.apple.com/gb/album/devastation-riddim/1161538591?i=1161538789&uo=4",
+        "recordingId": "apple_music:1161538789",
+        "provider": "apple_music",
+        "appleTrackId": "1161538789",
+        "releaseTitle": "Dubstep Compilation 01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9a/b1/0b/9ab10be6-c542-dc8a-7f76-15b756160088/mzaf_4118875905765124999.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/devastation-riddim/1161538591",
+        "evidenceLabel": "Apple Music · Dubstep Compilation 01",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1161538591",
+        "appleArtistId": "548340671",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/devastation-riddim/1161538591",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Myztical Ninjah"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:33.319Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9a/b1/0b/9ab10be6-c542-dc8a-7f76-15b756160088/mzaf_4118875905765124999.plus.aac.p.m4a",
+          "sha256": "7798abd4d5342241e8ff80fc04bf10944b28f3ed629acc5e619663ef52eb5271",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c755ab171b737fdf194e0f9ad738c276d456b30252ce1ae59e426ac8d9ff6601",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.289598545003187,
+          "checkedAt": "2026-12-18T06:23:33.319Z",
+          "recordingId": "apple_music:1161538789",
+          "artist": "Myztical Ninjah",
+          "song": "Devastation Riddim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9a/b1/0b/9ab10be6-c542-dc8a-7f76-15b756160088/mzaf_4118875905765124999.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af32d6552bf4a9a0fe3a735627a8eb4bc9e341bcb05036708c9b1d5157599564",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a5bc9b5f2e6538b1ba0b0d74e39ccecb53566e84fc41654979ad9f5dc434fd00"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Grimez",
+        "song": "Riddim Walk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/7c/a8/d77ca81b-4f40-d8dd-6adf-74f5056be1a4/mzaf_668225107963919147.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/41/31/2e/41312e1a-9b65-55d1-47d2-a5563f3fd5d6/8790001228962.png/600x600bb.jpg",
+        "release_date": "2018-03-12",
+        "duration_sec": "279.429",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/riddim-walk/1357457496?i=1357457501&uo=4",
+        "source_url": "https://music.apple.com/us/album/riddim-walk/1357457496?i=1357457501&uo=4",
+        "recording_id": "apple_music:1357457501",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Grimez",
+        "song": "Riddim Walk",
+        "recordingUrl": "https://music.apple.com/us/album/riddim-walk/1357457496?i=1357457501&uo=4",
+        "recordingId": "apple_music:1357457501",
+        "provider": "apple_music",
+        "appleTrackId": "1357457501",
+        "releaseTitle": "Riddim Walk - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/7c/a8/d77ca81b-4f40-d8dd-6adf-74f5056be1a4/mzaf_668225107963919147.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/riddim-walk/1357457496?i=1357457501&uo=4",
+        "evidenceLabel": "Apple Music · Riddim Walk - EP · Riddim Walk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1357457496",
+        "appleArtistId": "271206687",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/riddim-walk/1357457496",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grimez"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:54.033Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/7c/a8/d77ca81b-4f40-d8dd-6adf-74f5056be1a4/mzaf_668225107963919147.plus.aac.p.m4a",
+          "sha256": "bc3e785bb9f915ddb96533ce70d9d6e07f0dec014a3c3b656138973987e26122",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b232eaeefd76b3e08a396025fcbabefaa1855fbc324078f02272fee1c1847704",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.220167265989356,
+          "checkedAt": "2026-12-18T06:23:54.033Z",
+          "recordingId": "apple_music:1357457501",
+          "artist": "Grimez",
+          "song": "Riddim Walk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/7c/a8/d77ca81b-4f40-d8dd-6adf-74f5056be1a4/mzaf_668225107963919147.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9302d5ac4b0c9dfdcc903023af00d0e0fd4aaf85bf9b2aa0f79b26fca9952465",
+          "playbackRate": 3
+        },
+        "metadataSha256": "343512ab8d15a13c81f561ca12069e811d75084461913195e1d063664d8a9781"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Angel Beats",
+        "song": "Riddim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/de/39/19/de3919f3-14bc-7663-22f2-2f44cf828990/mzaf_4078799123726649220.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/98/7f/9e/987f9eed-a805-de0a-544d-f4273197d414/artwork.jpg/600x600bb.jpg",
+        "release_date": "2019-02-02",
+        "duration_sec": "256.47",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/riddim/1451623479?i=1451623482&uo=4",
+        "source_url": "https://music.apple.com/us/album/riddim/1451623479?i=1451623482&uo=4",
+        "recording_id": "apple_music:1451623482",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Angel Beats",
+        "song": "Riddim",
+        "recordingUrl": "https://music.apple.com/us/album/riddim/1451623479?i=1451623482&uo=4",
+        "recordingId": "apple_music:1451623482",
+        "provider": "apple_music",
+        "appleTrackId": "1451623482",
+        "releaseTitle": "Riddim - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/de/39/19/de3919f3-14bc-7663-22f2-2f44cf828990/mzaf_4078799123726649220.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/riddim/1451623479?i=1451623482&uo=4",
+        "evidenceLabel": "Apple Music · Riddim - Single · Riddim",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1451623479",
+        "appleArtistId": "1435681818",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/riddim/1451623479",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Angel Beats"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:16.530Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/de/39/19/de3919f3-14bc-7663-22f2-2f44cf828990/mzaf_4078799123726649220.plus.aac.p.m4a",
+          "sha256": "78b0b3de46c49afc21d1c8941ad2131a3d6a62a78e65b3950664b85210ae85c8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "820fbd95955dc927ec8be43f7e317c3d05888d2431989cbf65b0f444a3e8c662",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200300836977395,
+          "checkedAt": "2026-12-18T06:12:16.530Z",
+          "recordingId": "apple_music:1451623482",
+          "artist": "Angel Beats",
+          "song": "Riddim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/de/39/19/de3919f3-14bc-7663-22f2-2f44cf828990/mzaf_4078799123726649220.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f69c8b61a7396efa42c77837ec9a1f75beb5c13967d9502d4a59f224ed60023",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb3eea389650d26b6eae7829382771d5b9c44e0e9d17a3d54893546c93a1745d"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "SKREENhit",
+        "song": "Reverse Card Riddim Flip Night on Bald Mountain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/27/2e/55272e75-ab6c-8360-d381-75f2e3d7490c/mzaf_18341704230900200053.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2e/ee/f7/2eeef7ac-d4bd-045c-a7b1-d19dcbf5a7cf/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-05-16",
+        "duration_sec": "279.562",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reverse-card-riddim-flip-night-on-bald-mountain/1513759498?i=1513759871&uo=4",
+        "source_url": "https://music.apple.com/us/album/reverse-card-riddim-flip-night-on-bald-mountain/1513759498?i=1513759871&uo=4",
+        "recording_id": "apple_music:1513759871",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "SKREENhit",
+        "song": "Reverse Card Riddim Flip Night on Bald Mountain",
+        "recordingUrl": "https://music.apple.com/us/album/reverse-card-riddim-flip-night-on-bald-mountain/1513759498?i=1513759871&uo=4",
+        "recordingId": "apple_music:1513759871",
+        "provider": "apple_music",
+        "appleTrackId": "1513759871",
+        "releaseTitle": "THE Lost Horizon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/27/2e/55272e75-ab6c-8360-d381-75f2e3d7490c/mzaf_18341704230900200053.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reverse-card-riddim-flip-night-on-bald-mountain/1513759498?i=1513759871&uo=4",
+        "evidenceLabel": "Apple Music · THE Lost Horizon · Reverse Card Riddim Flip Night on Bald Mountain",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1513759498",
+        "appleArtistId": "1513748240",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/reverse-card-riddim-flip-night-on-bald-mountain/1513759498",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SKREENhit"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:15.427Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/27/2e/55272e75-ab6c-8360-d381-75f2e3d7490c/mzaf_18341704230900200053.plus.aac.p.m4a",
+          "sha256": "4aaba710754391c311d3f19db16dfdd6964f24f9af280ad34e62ed6d0bb63f52",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2bd7b3ea4f1b48c11fc3e9fe6c0004e344033702c552cbb257a0105bea1f076c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.228454488021572,
+          "checkedAt": "2026-12-18T06:12:15.427Z",
+          "recordingId": "apple_music:1513759871",
+          "artist": "SKREENhit",
+          "song": "Reverse Card Riddim Flip Night on Bald Mountain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/27/2e/55272e75-ab6c-8360-d381-75f2e3d7490c/mzaf_18341704230900200053.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ade17bbec665bb3a8f1ff3d3e0591b1f32b5f6583d6eb662996b9ebd355dfad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f4cc22a191dde9ce882ddf43b6d73c89a8e786a0c94f5f14670e6f97261fe46"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Low Boy",
+        "song": "Riddim Kawai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/32/21/473221b3-95f1-7935-3155-f4b540787259/mzaf_748829159658621086.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0d/a8/0e/0da80eac-82d0-bc7e-99da-cc84527eb0aa/193872559094_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-06-28",
+        "duration_sec": "117.505",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/riddim-kawai/1574216573?i=1574216574&uo=4",
+        "source_url": "https://music.apple.com/us/album/riddim-kawai/1574216573?i=1574216574&uo=4",
+        "recording_id": "apple_music:1574216574",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Low Boy",
+        "song": "Riddim Kawai",
+        "recordingUrl": "https://music.apple.com/us/album/riddim-kawai/1574216573?i=1574216574&uo=4",
+        "recordingId": "apple_music:1574216574",
+        "provider": "apple_music",
+        "appleTrackId": "1574216574",
+        "releaseTitle": "Violet Horizon - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/32/21/473221b3-95f1-7935-3155-f4b540787259/mzaf_748829159658621086.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/riddim-kawai/1574216573?i=1574216574&uo=4",
+        "evidenceLabel": "Apple Music · Violet Horizon - EP · Riddim Kawai",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1574216573",
+        "appleArtistId": "1052606936",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/riddim-kawai/1574216573",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Low Boy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:18.184Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/32/21/473221b3-95f1-7935-3155-f4b540787259/mzaf_748829159658621086.plus.aac.p.m4a",
+          "sha256": "7a5e7a0d41bdaf1849d56b27e74922ed5b3d43fb1e9c2dbada31c54912f48d39",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0d628b0cb8859775508142817904c27ce932220d10b56ba4e0c251d5ac2bc3e0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3060395390091846,
+          "checkedAt": "2026-12-18T06:12:18.184Z",
+          "recordingId": "apple_music:1574216574",
+          "artist": "Low Boy",
+          "song": "Riddim Kawai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/32/21/473221b3-95f1-7935-3155-f4b540787259/mzaf_748829159658621086.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e42999f76cf4fe52cb23a60f3f1e687383358e21566e6a39e2c821a24e17d6f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f4cc22a191dde9ce882ddf43b6d73c89a8e786a0c94f5f14670e6f97261fe46"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Zenshi",
+        "song": "Expired",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/44/c9/ff/44c9ffbf-57e3-fa73-4ad1-1807acac82a1/mzaf_4851405575661735213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/52/91/02529194-34a0-d43f-67d2-83e03cd5c594/197999010254_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-10-20",
+        "duration_sec": "193.625",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/expired/1710214831?i=1710214997&uo=4",
+        "source_url": "https://music.apple.com/us/album/expired/1710214831?i=1710214997&uo=4",
+        "recording_id": "apple_music:1710214997",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Zenshi",
+        "song": "Expired",
+        "recordingUrl": "https://music.apple.com/us/album/expired/1710214831?i=1710214997&uo=4",
+        "recordingId": "apple_music:1710214997",
+        "provider": "apple_music",
+        "appleTrackId": "1710214997",
+        "releaseTitle": "Gods of Riddim, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/44/c9/ff/44c9ffbf-57e3-fa73-4ad1-1807acac82a1/mzaf_4851405575661735213.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/expired/1710214831?i=1710214997&uo=4",
+        "evidenceLabel": "Apple Music · Gods of Riddim, Vol. 1 · Expired",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1710214831",
+        "appleArtistId": "1479790346",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/expired/1710214831",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zenshi"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:53.933Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/44/c9/ff/44c9ffbf-57e3-fa73-4ad1-1807acac82a1/mzaf_4851405575661735213.plus.aac.p.m4a",
+          "sha256": "cb852a3c2d0db0b045dfbcde23500708d38dc8055c557e18a3c56f14f160050a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dd6a632341d9fd2082ae67c6be5b1f842723958b90f81801dd145ca67030e21b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1733996229923016,
+          "checkedAt": "2026-12-18T06:23:53.933Z",
+          "recordingId": "apple_music:1710214997",
+          "artist": "Zenshi",
+          "song": "Expired",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/44/c9/ff/44c9ffbf-57e3-fa73-4ad1-1807acac82a1/mzaf_4851405575661735213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df71199a74c0ab48938ced393c3e9bb162de5c07dc8752f200e0e6c0527dc0f4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "343512ab8d15a13c81f561ca12069e811d75084461913195e1d063664d8a9781"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Phrva",
+        "song": "Quintuplet Riddim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/b7/c5/5fb7c557-44c1-1bae-9514-9adfab918be5/mzaf_9414772781675344713.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/04/6f/ae046fe6-9876-6caf-8d6c-07f4d9818a4d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-04-09",
+        "duration_sec": "185.143",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/quintuplet-riddim/1801410421?i=1801410422&uo=4",
+        "source_url": "https://music.apple.com/us/album/quintuplet-riddim/1801410421?i=1801410422&uo=4",
+        "recording_id": "apple_music:1801410422",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Phrva",
+        "song": "Quintuplet Riddim",
+        "recordingUrl": "https://music.apple.com/us/album/quintuplet-riddim/1801410421?i=1801410422&uo=4",
+        "recordingId": "apple_music:1801410422",
+        "provider": "apple_music",
+        "appleTrackId": "1801410422",
+        "releaseTitle": "Quintuplet Riddim - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/b7/c5/5fb7c557-44c1-1bae-9514-9adfab918be5/mzaf_9414772781675344713.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/quintuplet-riddim/1801410421?i=1801410422&uo=4",
+        "evidenceLabel": "Apple Music · Quintuplet Riddim - Single · Quintuplet Riddim",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1801410421",
+        "appleArtistId": "1742286359",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/quintuplet-riddim/1801410421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phrva"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:58.756Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/b7/c5/5fb7c557-44c1-1bae-9514-9adfab918be5/mzaf_9414772781675344713.plus.aac.p.m4a",
+          "sha256": "c3e0a9f311eb3ad38b2fe50d2e12671cbc77c85482d5cfc0ca5163700b166717",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015782,
+            "pcmBytes": 10589568
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a0849b1956113b1ffd0effef393dcdaa84b7c7b9e52dd4c114c04e247d28430",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1526635949941997,
+          "checkedAt": "2026-12-18T06:03:58.756Z",
+          "recordingId": "apple_music:1801410422",
+          "artist": "Phrva",
+          "song": "Quintuplet Riddim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/b7/c5/5fb7c557-44c1-1bae-9514-9adfab918be5/mzaf_9414772781675344713.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf247291716e6bd42d9a713cad4573dfe9dfd8834ec5ee39fee8c94852cfe602",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0050164e850222c8bda3a3679d4291a90e9dc318502918877dcdcc3448480b19"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Dubstructionz",
+        "song": "Tough Guy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/af/ca/6dafcaf2-dc1a-5460-687c-a87de8584777/mzaf_10611979480355470703.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/59/b8/5559b83a-4d7d-7c5a-c38e-95add6875dff/8058365267349_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-07-22",
+        "duration_sec": "267.455",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tough-guy/1826119008?i=1826119012&uo=4",
+        "source_url": "https://music.apple.com/us/album/tough-guy/1826119008?i=1826119012&uo=4",
+        "recording_id": "apple_music:1826119012",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Dubstructionz",
+        "song": "Tough Guy",
+        "recordingUrl": "https://music.apple.com/us/album/tough-guy/1826119008?i=1826119012&uo=4",
+        "recordingId": "apple_music:1826119012",
+        "provider": "apple_music",
+        "appleTrackId": "1826119012",
+        "releaseTitle": "Riddim Clasics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/af/ca/6dafcaf2-dc1a-5460-687c-a87de8584777/mzaf_10611979480355470703.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tough-guy/1826119008?i=1826119012&uo=4",
+        "evidenceLabel": "Apple Music · Riddim Clasics · Tough Guy",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1826119008",
+        "appleArtistId": "895216848",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/tough-guy/1826119008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dubstructionz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:53.912Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/af/ca/6dafcaf2-dc1a-5460-687c-a87de8584777/mzaf_10611979480355470703.plus.aac.p.m4a",
+          "sha256": "95cb94b808032daa5947d79685be15582012c402e355683ec83a51d1c346943b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2fbd451e589d7734f9451974c57b5a6daaf48130bab0463761e1d3975305976f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.360454375984936,
+          "checkedAt": "2026-12-18T06:23:53.912Z",
+          "recordingId": "apple_music:1826119012",
+          "artist": "Dubstructionz",
+          "song": "Tough Guy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/af/ca/6dafcaf2-dc1a-5460-687c-a87de8584777/mzaf_10611979480355470703.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "425e8e8115a038863ebf472bea733c5cad99bf57bba7a85b7b51753152fb415a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "343512ab8d15a13c81f561ca12069e811d75084461913195e1d063664d8a9781"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Cryomorph",
+        "song": "Junkyard Skank",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/3c/51/cf3c5127-14e2-f39d-6c78-e92c29bb1939/mzaf_693913897413376484.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/59/b8/5559b83a-4d7d-7c5a-c38e-95add6875dff/8058365267349_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-03-20",
+        "duration_sec": "198.871",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/junkyard-skank/1826119008?i=1826119015&uo=4",
+        "source_url": "https://music.apple.com/us/album/junkyard-skank/1826119008?i=1826119015&uo=4",
+        "recording_id": "apple_music:1826119015",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Cryomorph",
+        "song": "Junkyard Skank",
+        "recordingUrl": "https://music.apple.com/us/album/junkyard-skank/1826119008?i=1826119015&uo=4",
+        "recordingId": "apple_music:1826119015",
+        "provider": "apple_music",
+        "appleTrackId": "1826119015",
+        "releaseTitle": "Riddim Clasics",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/3c/51/cf3c5127-14e2-f39d-6c78-e92c29bb1939/mzaf_693913897413376484.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/junkyard-skank/1826119008?i=1826119015&uo=4",
+        "evidenceLabel": "Apple Music · Riddim Clasics · Junkyard Skank",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1826119008",
+        "appleArtistId": "604893757",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/junkyard-skank/1826119008",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cryomorph"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:53.810Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/3c/51/cf3c5127-14e2-f39d-6c78-e92c29bb1939/mzaf_693913897413376484.plus.aac.p.m4a",
+          "sha256": "6c4c301f7bca859cc278242f34f28b2221a59e87c63a422ba4b6d247b50c2958",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2fbd451e589d7734f9451974c57b5a6daaf48130bab0463761e1d3975305976f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2944049629690046,
+          "checkedAt": "2026-12-18T06:23:53.810Z",
+          "recordingId": "apple_music:1826119015",
+          "artist": "Cryomorph",
+          "song": "Junkyard Skank",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/3c/51/cf3c5127-14e2-f39d-6c78-e92c29bb1939/mzaf_693913897413376484.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d04166f52b7042f47bb9b449629c63812eb21f4707ed3ca7df1461f103c2511",
+          "playbackRate": 3
+        },
+        "metadataSha256": "343512ab8d15a13c81f561ca12069e811d75084461913195e1d063664d8a9781"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Hertz",
+        "song": "Rimshot Riddim",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/98/8e/90988e81-6d54-cf45-eaa3-32943dea2e4a/mzaf_10264906247121971776.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/c4/15/d6c41578-d793-48f0-772e-cb9830a3f73c/8721215889069.png/600x600bb.jpg",
+        "release_date": "2020-09-30",
+        "duration_sec": "253.714",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rimshot-riddim/1827005973?i=1827005987&uo=4",
+        "source_url": "https://music.apple.com/us/album/rimshot-riddim/1827005973?i=1827005987&uo=4",
+        "recording_id": "apple_music:1827005987",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Hertz",
+        "song": "Rimshot Riddim",
+        "recordingUrl": "https://music.apple.com/us/album/rimshot-riddim/1827005973?i=1827005987&uo=4",
+        "recordingId": "apple_music:1827005987",
+        "provider": "apple_music",
+        "appleTrackId": "1827005987",
+        "releaseTitle": "The Widdfam 2020 Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/98/8e/90988e81-6d54-cf45-eaa3-32943dea2e4a/mzaf_10264906247121971776.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rimshot-riddim/1827005973?i=1827005987&uo=4",
+        "evidenceLabel": "Apple Music · The Widdfam 2020 Compilation · Rimshot Riddim",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1827005973",
+        "appleArtistId": "251584860",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/rimshot-riddim/1827005973",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hertz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:01.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/98/8e/90988e81-6d54-cf45-eaa3-32943dea2e4a/mzaf_10264906247121971776.plus.aac.p.m4a",
+          "sha256": "6d33377cff9b10298259fa64389296dbd0d199313070f293c0e1315eec9f68d1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "63bf085cbf2e00a84ef6c3cadad3b67040cf177a08acc63d1674955d3e58d986",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3211059919765846,
+          "checkedAt": "2026-12-18T06:04:01.620Z",
+          "recordingId": "apple_music:1827005987",
+          "artist": "Hertz",
+          "song": "Rimshot Riddim",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/98/8e/90988e81-6d54-cf45-eaa3-32943dea2e4a/mzaf_10264906247121971776.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa188a2376dccb323b1477abf5145f02d7170e24a902254de463ddf3b746d500",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f5af80c24394668bae0fada445422a1ef1257bf8843c09623b87a1c3e249e746"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "ANKU",
+        "song": "RIDDIM SCIENCE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/65/9e/b0659e13-6c97-de31-6899-fc3fe4cf7567/mzaf_6591840008941380594.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/d3/e2/04d3e260-5061-504d-f3ca-c3be8ac71838/199348901534_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-31",
+        "duration_sec": "280.004",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/riddim-science/1830370188?i=1830370192&uo=4",
+        "source_url": "https://music.apple.com/gb/album/riddim-science/1830370188?i=1830370192&uo=4",
+        "recording_id": "apple_music:1830370192",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "ANKU",
+        "song": "RIDDIM SCIENCE",
+        "recordingUrl": "https://music.apple.com/gb/album/riddim-science/1830370188?i=1830370192&uo=4",
+        "recordingId": "apple_music:1830370192",
+        "provider": "apple_music",
+        "appleTrackId": "1830370192",
+        "releaseTitle": "DEADLIEST - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/65/9e/b0659e13-6c97-de31-6899-fc3fe4cf7567/mzaf_6591840008941380594.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/riddim-science/1830370188?i=1830370192&uo=4",
+        "evidenceLabel": "Apple Music · DEADLIEST - EP · RIDDIM SCIENCE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1830370188",
+        "appleArtistId": "1532752797",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/riddim-science/1830370188",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ANKU"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:16.643Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/65/9e/b0659e13-6c97-de31-6899-fc3fe4cf7567/mzaf_6591840008941380594.plus.aac.p.m4a",
+          "sha256": "e1ddd156cd7142a701ef42cef7d9233dc0c764570aac049e807615767500c198",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c5e964832c7c64c14cae9acde73e829ba3af96a812157caaf070ce6f7dcc913d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2909026590196806,
+          "checkedAt": "2026-12-18T06:12:16.643Z",
+          "recordingId": "apple_music:1830370192",
+          "artist": "ANKU",
+          "song": "RIDDIM SCIENCE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/65/9e/b0659e13-6c97-de31-6899-fc3fe4cf7567/mzaf_6591840008941380594.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2c61c4b93afa8f2a792e69bcd5f6bda28fe46d0a4f2949588158339e8c3cc907",
+          "playbackRate": 3
+        },
+        "metadataSha256": "66e1025537160d8cd8942898ed015d5e8cf415b0d9a375a53297dbb1e1451ef4"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Adillex",
+        "song": "Riddim Dubstep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/7a/12/0d7a123f-00f3-409b-d098-18223bd1472b/mzaf_14276173187503623287.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/ea/6b/d1ea6b1d-5f8b-1d3c-0514-e2902d5dc1d0/7300347141224.jpg/600x600bb.jpg",
+        "release_date": "2025-11-20",
+        "duration_sec": "189.92",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/riddim-dubstep/1854570066?i=1854570071&uo=4",
+        "source_url": "https://music.apple.com/us/album/riddim-dubstep/1854570066?i=1854570071&uo=4",
+        "recording_id": "apple_music:1854570071",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Adillex",
+        "song": "Riddim Dubstep",
+        "recordingUrl": "https://music.apple.com/us/album/riddim-dubstep/1854570066?i=1854570071&uo=4",
+        "recordingId": "apple_music:1854570071",
+        "provider": "apple_music",
+        "appleTrackId": "1854570071",
+        "releaseTitle": "Cognitive Havoc",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/7a/12/0d7a123f-00f3-409b-d098-18223bd1472b/mzaf_14276173187503623287.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/riddim-dubstep/1854570066?i=1854570071&uo=4",
+        "evidenceLabel": "Apple Music · Cognitive Havoc · Riddim Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1854570066",
+        "appleArtistId": "1534850404",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/riddim-dubstep/1854570066",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adillex"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:01.728Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/7a/12/0d7a123f-00f3-409b-d098-18223bd1472b/mzaf_14276173187503623287.plus.aac.p.m4a",
+          "sha256": "c227a86349c9d1ca634d54ec19a0df56a64946e06d8b7bb4f9a9ddb10440940a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fca516d664362d81d13b81e23a47043b2f1a13b093a1f24cf4c197febfd499bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.378880550016005,
+          "checkedAt": "2026-12-18T06:04:01.728Z",
+          "recordingId": "apple_music:1854570071",
+          "artist": "Adillex",
+          "song": "Riddim Dubstep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/7a/12/0d7a123f-00f3-409b-d098-18223bd1472b/mzaf_14276173187503623287.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "317472ab2c469e59abeaf1b8fb473f700a96f386a59a2b583b62153d992aa6c1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eb3eea389650d26b6eae7829382771d5b9c44e0e9d17a3d54893546c93a1745d"
+      }
+    },
+    {
+      "row": {
+        "style": "riddim",
+        "artist": "Morbid Fox",
+        "song": "Deep horizon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/3f/99/613f9945-7373-8408-4e74-eefd03b24216/mzaf_4644256630845955954.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/9e/fc/469efca2-abfb-b357-ad8b-f62ab333abe3/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-15",
+        "duration_sec": "198.8",
+        "artist_genre": "riddim",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-horizon/6770748886?i=6770748890&uo=4",
+        "source_url": "https://music.apple.com/us/album/deep-horizon/6770748886?i=6770748890&uo=4",
+        "recording_id": "apple_music:6770748890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "riddim",
+        "artist": "Morbid Fox",
+        "song": "Deep horizon",
+        "recordingUrl": "https://music.apple.com/us/album/deep-horizon/6770748886?i=6770748890&uo=4",
+        "recordingId": "apple_music:6770748890",
+        "provider": "apple_music",
+        "appleTrackId": "6770748890",
+        "releaseTitle": "Sandstorm Riddim",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/3f/99/613f9945-7373-8408-4e74-eefd03b24216/mzaf_4644256630845955954.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-horizon/6770748886?i=6770748890&uo=4",
+        "evidenceLabel": "Apple Music · Sandstorm Riddim · Deep horizon",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6770748886",
+        "appleArtistId": "1888884613",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/deep-horizon/6770748886",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Morbid Fox"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:16.293Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/3f/99/613f9945-7373-8408-4e74-eefd03b24216/mzaf_4644256630845955954.plus.aac.p.m4a",
+          "sha256": "e3b02a888ccf56aa932b575687b627e695bc3080081bd7c7d1343a3eb4a96634",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ebfd0265c05d05c0320e1391f27ad040abe1f040174581c2b79b00c83683dbd9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2502595829878573,
+          "checkedAt": "2026-12-18T06:12:16.293Z",
+          "recordingId": "apple_music:6770748890",
+          "artist": "Morbid Fox",
+          "song": "Deep horizon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/3f/99/613f9945-7373-8408-4e74-eefd03b24216/mzaf_4644256630845955954.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "72947518785632f387d35a728db65521472c3968a8f396a7344543f62aa5ce55",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f4cc22a191dde9ce882ddf43b6d73c89a8e786a0c94f5f14670e6f97261fe46"
       }
     }
   ],

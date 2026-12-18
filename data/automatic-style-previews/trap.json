@@ -2504,12 +2504,912 @@
         "anchorArtistName": "Baauer",
         "anchorTrackName": "One Touch (feat. AlunaGeorge and Rae Sremmurd)"
       }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Keny Nvils",
+        "song": "Blackout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/ee/f2/86eef2e4-fedc-e9db-76e9-81f24d2f1870/mzaf_10792368407690848705.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-28",
+        "duration_sec": "185.849",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blackout/1100315588?i=1100315725&uo=4",
+        "source_url": "https://music.apple.com/us/album/blackout/1100315588?i=1100315725&uo=4",
+        "recording_id": "apple_music:1100315725",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Keny Nvils",
+        "song": "Blackout",
+        "recordingUrl": "https://music.apple.com/us/album/blackout/1100315588?i=1100315725&uo=4",
+        "recordingId": "apple_music:1100315725",
+        "provider": "apple_music",
+        "appleTrackId": "1100315725",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/ee/f2/86eef2e4-fedc-e9db-76e9-81f24d2f1870/mzaf_10792368407690848705.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blackout/1100315588?i=1100315725&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Blackout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "931784464",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/blackout/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keny Nvils"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:59.839Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/ee/f2/86eef2e4-fedc-e9db-76e9-81f24d2f1870/mzaf_10792368407690848705.plus.aac.p.m4a",
+          "sha256": "739cdc68dcca6c0ad8628451566a547de633ea1211592b1a2887c9ff33249342",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2943810499781296,
+          "checkedAt": "2026-12-18T06:16:59.839Z",
+          "recordingId": "apple_music:1100315725",
+          "artist": "Keny Nvils",
+          "song": "Blackout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/ee/f2/86eef2e4-fedc-e9db-76e9-81f24d2f1870/mzaf_10792368407690848705.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d704fb1feab03de442a5d20c7725d097a6f6129cc0790cf35f3fce15a4fdb555",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "DeFreight",
+        "song": "Black Horror",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/60/6f/83606f42-093b-415b-f766-c3387e1b1591/mzaf_999908631513899733.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-09",
+        "duration_sec": "312.278",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/black-horror/1100315588?i=1100315726&uo=4",
+        "source_url": "https://music.apple.com/us/album/black-horror/1100315588?i=1100315726&uo=4",
+        "recording_id": "apple_music:1100315726",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "DeFreight",
+        "song": "Black Horror",
+        "recordingUrl": "https://music.apple.com/us/album/black-horror/1100315588?i=1100315726&uo=4",
+        "recordingId": "apple_music:1100315726",
+        "provider": "apple_music",
+        "appleTrackId": "1100315726",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/60/6f/83606f42-093b-415b-f766-c3387e1b1591/mzaf_999908631513899733.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/black-horror/1100315588?i=1100315726&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Black Horror",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "834856180",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/black-horror/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DeFreight"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:00.599Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/60/6f/83606f42-093b-415b-f766-c3387e1b1591/mzaf_999908631513899733.plus.aac.p.m4a",
+          "sha256": "b9fb9dea1e9d855c98029df60ed79ce3b2a092ec415793293f3e09361d545cc6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2699957919738867,
+          "checkedAt": "2026-12-18T06:17:00.599Z",
+          "recordingId": "apple_music:1100315726",
+          "artist": "DeFreight",
+          "song": "Black Horror",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/60/6f/83606f42-093b-415b-f766-c3387e1b1591/mzaf_999908631513899733.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "13a12964c75ab3be7be2b44cff7ae2930d654bcb73151fb1da66cada07bb3fb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Nuar",
+        "song": "Krd",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/d1/77/2ad177d5-b996-da5a-0e0f-8ad4e96ccf6e/mzaf_4185075410402901851.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-07",
+        "duration_sec": "166.596",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/krd/1100315588?i=1100315732&uo=4",
+        "source_url": "https://music.apple.com/us/album/krd/1100315588?i=1100315732&uo=4",
+        "recording_id": "apple_music:1100315732",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Nuar",
+        "song": "Krd",
+        "recordingUrl": "https://music.apple.com/us/album/krd/1100315588?i=1100315732&uo=4",
+        "recordingId": "apple_music:1100315732",
+        "provider": "apple_music",
+        "appleTrackId": "1100315732",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/d1/77/2ad177d5-b996-da5a-0e0f-8ad4e96ccf6e/mzaf_4185075410402901851.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/krd/1100315588?i=1100315732&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Krd",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "1452588007",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/krd/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nuar"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:43.612Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/d1/77/2ad177d5-b996-da5a-0e0f-8ad4e96ccf6e/mzaf_4185075410402901851.plus.aac.p.m4a",
+          "sha256": "04cf074f69a0f5f71e6f6455c2293ccf0cfc8c4920a3500b5eee0f89c97a8ed8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141054148002737,
+          "checkedAt": "2026-12-18T06:07:43.612Z",
+          "recordingId": "apple_music:1100315732",
+          "artist": "Nuar",
+          "song": "Krd",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/d1/77/2ad177d5-b996-da5a-0e0f-8ad4e96ccf6e/mzaf_4185075410402901851.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb7fc296374509031bb366115e0319df46bb396e75ceb06dc4580f4a23d6ba21",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Legbore",
+        "song": "Thicket",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/ac/ed/22acedfd-d576-b00c-a1d2-05dd2aa0aaa9/mzaf_3538368096578844806.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-11-23",
+        "duration_sec": "185.7",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/thicket/1100315588?i=1100315733&uo=4",
+        "source_url": "https://music.apple.com/us/album/thicket/1100315588?i=1100315733&uo=4",
+        "recording_id": "apple_music:1100315733",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Legbore",
+        "song": "Thicket",
+        "recordingUrl": "https://music.apple.com/us/album/thicket/1100315588?i=1100315733&uo=4",
+        "recordingId": "apple_music:1100315733",
+        "provider": "apple_music",
+        "appleTrackId": "1100315733",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/ac/ed/22acedfd-d576-b00c-a1d2-05dd2aa0aaa9/mzaf_3538368096578844806.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/thicket/1100315588?i=1100315733&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Thicket",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "1055373911",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/thicket/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Legbore"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:00.107Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/ac/ed/22acedfd-d576-b00c-a1d2-05dd2aa0aaa9/mzaf_3538368096578844806.plus.aac.p.m4a",
+          "sha256": "9d77c1583e2a9a850824be7f64a0d82a5e1fe56b9df2284df49ca250257096ed",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3303067349889357,
+          "checkedAt": "2026-12-18T06:17:00.107Z",
+          "recordingId": "apple_music:1100315733",
+          "artist": "Legbore",
+          "song": "Thicket",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/22/ac/ed/22acedfd-d576-b00c-a1d2-05dd2aa0aaa9/mzaf_3538368096578844806.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "88c3009305ef74ee4bedb015c4fe78f4f087dd0b57ecf26e0f24e49ec32b193d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Recvst",
+        "song": "Domination",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/0c/fc/150cfcb4-ec8f-25ee-a175-135767eaa8d5/mzaf_1782240391783562291.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-04",
+        "duration_sec": "160.5",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/domination/1100315588?i=1100315734&uo=4",
+        "source_url": "https://music.apple.com/us/album/domination/1100315588?i=1100315734&uo=4",
+        "recording_id": "apple_music:1100315734",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Recvst",
+        "song": "Domination",
+        "recordingUrl": "https://music.apple.com/us/album/domination/1100315588?i=1100315734&uo=4",
+        "recordingId": "apple_music:1100315734",
+        "provider": "apple_music",
+        "appleTrackId": "1100315734",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/0c/fc/150cfcb4-ec8f-25ee-a175-135767eaa8d5/mzaf_1782240391783562291.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/domination/1100315588?i=1100315734&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Domination",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "957391380",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/domination/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Recvst"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:02.274Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/0c/fc/150cfcb4-ec8f-25ee-a175-135767eaa8d5/mzaf_1782240391783562291.plus.aac.p.m4a",
+          "sha256": "f2c145602a2354cce562cfa24c943eea9f0f73f38ad73249d625caba80a9f074",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1752088390257818,
+          "checkedAt": "2026-12-18T06:17:02.274Z",
+          "recordingId": "apple_music:1100315734",
+          "artist": "Recvst",
+          "song": "Domination",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/0c/fc/150cfcb4-ec8f-25ee-a175-135767eaa8d5/mzaf_1782240391783562291.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "677ca81e70e3aa6d7521c92d5680085f57f9983dc121fed045628bf19f60d77e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Liko",
+        "song": "Red",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/7c/e2/987ce256-bece-3364-c485-21594d45810b/mzaf_1815678430091790426.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-01",
+        "duration_sec": "185.152",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/red/1100315588?i=1100315735&uo=4",
+        "source_url": "https://music.apple.com/us/album/red/1100315588?i=1100315735&uo=4",
+        "recording_id": "apple_music:1100315735",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Liko",
+        "song": "Red",
+        "recordingUrl": "https://music.apple.com/us/album/red/1100315588?i=1100315735&uo=4",
+        "recordingId": "apple_music:1100315735",
+        "provider": "apple_music",
+        "appleTrackId": "1100315735",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/7c/e2/987ce256-bece-3364-c485-21594d45810b/mzaf_1815678430091790426.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/red/1100315588?i=1100315735&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Red",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "1526836508",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/red/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Liko"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:02.671Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/7c/e2/987ce256-bece-3364-c485-21594d45810b/mzaf_1815678430091790426.plus.aac.p.m4a",
+          "sha256": "42730baef286072a40a71ce71036724ad59ee86db7e74e4c60fa8e89e96f2c75",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.342285476016491,
+          "checkedAt": "2026-12-18T06:17:02.671Z",
+          "recordingId": "apple_music:1100315735",
+          "artist": "Liko",
+          "song": "Red",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/7c/e2/987ce256-bece-3364-c485-21594d45810b/mzaf_1815678430091790426.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "820f199e837b99d2b317b079342f1b27d957dcf4e9330f76558030fcc0787699",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Nextro",
+        "song": "Want It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/5d/d2/ab5dd27b-3ae1-357f-a364-bad29eb5e2d3/mzaf_9582291618940910506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-21",
+        "duration_sec": "236.356",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/want-it/1100315588?i=1100315893&uo=4",
+        "source_url": "https://music.apple.com/us/album/want-it/1100315588?i=1100315893&uo=4",
+        "recording_id": "apple_music:1100315893",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Nextro",
+        "song": "Want It",
+        "recordingUrl": "https://music.apple.com/us/album/want-it/1100315588?i=1100315893&uo=4",
+        "recordingId": "apple_music:1100315893",
+        "provider": "apple_music",
+        "appleTrackId": "1100315893",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/5d/d2/ab5dd27b-3ae1-357f-a364-bad29eb5e2d3/mzaf_9582291618940910506.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/want-it/1100315588?i=1100315893&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Want It",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "770923241",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/want-it/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nextro"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:01.831Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/5d/d2/ab5dd27b-3ae1-357f-a364-bad29eb5e2d3/mzaf_9582291618940910506.plus.aac.p.m4a",
+          "sha256": "76b41a5d1c466995fce0e132c681b2b204e86e0d8526a310269b3ae22287e04b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3819401939644385,
+          "checkedAt": "2026-12-18T06:17:01.831Z",
+          "recordingId": "apple_music:1100315893",
+          "artist": "Nextro",
+          "song": "Want It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/5d/d2/ab5dd27b-3ae1-357f-a364-bad29eb5e2d3/mzaf_9582291618940910506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29593561467107b81b10a1ce3b2b643705707e104e7d28f295e0cb713aa0e8cd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Kastyell",
+        "song": "Desert Storm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/2c/1f/172c1f6a-7f19-afbe-e53f-b9dbe1e9e432/mzaf_16469808252393179419.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-08",
+        "duration_sec": "212.01",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/desert-storm/1100315588?i=1100315913&uo=4",
+        "source_url": "https://music.apple.com/us/album/desert-storm/1100315588?i=1100315913&uo=4",
+        "recording_id": "apple_music:1100315913",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Kastyell",
+        "song": "Desert Storm",
+        "recordingUrl": "https://music.apple.com/us/album/desert-storm/1100315588?i=1100315913&uo=4",
+        "recordingId": "apple_music:1100315913",
+        "provider": "apple_music",
+        "appleTrackId": "1100315913",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/2c/1f/172c1f6a-7f19-afbe-e53f-b9dbe1e9e432/mzaf_16469808252393179419.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/desert-storm/1100315588?i=1100315913&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Desert Storm",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "536313410",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/desert-storm/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kastyell"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:03.299Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/2c/1f/172c1f6a-7f19-afbe-e53f-b9dbe1e9e432/mzaf_16469808252393179419.plus.aac.p.m4a",
+          "sha256": "2f87df1bb3455f37bd934eeee9a7caec6d35ad6c79da2af616234b150146691b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1785609539763433,
+          "checkedAt": "2026-12-18T06:17:03.299Z",
+          "recordingId": "apple_music:1100315913",
+          "artist": "Kastyell",
+          "song": "Desert Storm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/2c/1f/172c1f6a-7f19-afbe-e53f-b9dbe1e9e432/mzaf_16469808252393179419.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "709a5ed7e58ea2cf3cc42a170865f9c6defe98f9db643c8373f3d83c14bf38c1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Mat Frankland",
+        "song": "Dirty Dose",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f9/bc/d2/f9bcd268-996a-8e53-f57c-66e433dec406/mzaf_13418946340354759235.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-15",
+        "duration_sec": "144.391",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dirty-dose/1100315588?i=1100315914&uo=4",
+        "source_url": "https://music.apple.com/us/album/dirty-dose/1100315588?i=1100315914&uo=4",
+        "recording_id": "apple_music:1100315914",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Mat Frankland",
+        "song": "Dirty Dose",
+        "recordingUrl": "https://music.apple.com/us/album/dirty-dose/1100315588?i=1100315914&uo=4",
+        "recordingId": "apple_music:1100315914",
+        "provider": "apple_music",
+        "appleTrackId": "1100315914",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f9/bc/d2/f9bcd268-996a-8e53-f57c-66e433dec406/mzaf_13418946340354759235.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dirty-dose/1100315588?i=1100315914&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Dirty Dose",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "1010807001",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/dirty-dose/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mat Frankland"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:03.420Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f9/bc/d2/f9bcd268-996a-8e53-f57c-66e433dec406/mzaf_13418946340354759235.plus.aac.p.m4a",
+          "sha256": "c716893592aee696c61f6ef3c7005d211d3d03ff6305f25ac37905d2687fb135",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2815603939749445,
+          "checkedAt": "2026-12-18T06:17:03.420Z",
+          "recordingId": "apple_music:1100315914",
+          "artist": "Mat Frankland",
+          "song": "Dirty Dose",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f9/bc/d2/f9bcd268-996a-8e53-f57c-66e433dec406/mzaf_13418946340354759235.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a5323c8a4f638e0a7244138a9c2433af581f0e258f73239d0c06e71f1890308",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
+    },
+    {
+      "row": {
+        "style": "trap",
+        "artist": "Biz",
+        "song": "Black Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/96/6f/e6966f9d-89ae-13eb-f4dd-217853ffee17/mzaf_4148683931457736646.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/17/14/60/171460c1-086d-7363-6bd1-ea2bfed50f23/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-03-27",
+        "duration_sec": "188.761",
+        "artist_genre": "trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/black-night/1100315588?i=1100315919&uo=4",
+        "source_url": "https://music.apple.com/us/album/black-night/1100315588?i=1100315919&uo=4",
+        "recording_id": "apple_music:1100315919",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trap",
+        "artist": "Biz",
+        "song": "Black Night",
+        "recordingUrl": "https://music.apple.com/us/album/black-night/1100315588?i=1100315919&uo=4",
+        "recordingId": "apple_music:1100315919",
+        "provider": "apple_music",
+        "appleTrackId": "1100315919",
+        "releaseTitle": "Top 25 Festival Trap & Bass 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/96/6f/e6966f9d-89ae-13eb-f4dd-217853ffee17/mzaf_4148683931457736646.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/black-night/1100315588?i=1100315919&uo=4",
+        "evidenceLabel": "Apple Music · Top 25 Festival Trap & Bass 2016 · Black Night",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1100315588",
+        "appleArtistId": "6785879759",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/black-night/1100315588",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Biz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:45.472Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/96/6f/e6966f9d-89ae-13eb-f4dd-217853ffee17/mzaf_4148683931457736646.plus.aac.p.m4a",
+          "sha256": "58dc0cab6ce37613c9fdb1d3794929a66f27c5ebf2f861994defc4487116de2d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2deff40f8fdfb6d7ce478a6e6a26fc38faf9848318924de4fd8887484cf496d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.364137187002413,
+          "checkedAt": "2026-12-18T06:07:45.472Z",
+          "recordingId": "apple_music:1100315919",
+          "artist": "Biz",
+          "song": "Black Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/96/6f/e6966f9d-89ae-13eb-f4dd-217853ffee17/mzaf_4148683931457736646.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "169c9c3093024faaaa627237ad3010f0668a7a060f4f47185951ee254b4cf24b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d62fd6bf10cc83a56ae789dad1d39fff809946d4c36856e293519e86bb4af434"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:18:09.543Z",
+  "checkedAt": "2026-12-18T06:17:03.420Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:731824188",

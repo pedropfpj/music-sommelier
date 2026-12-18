@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "electronic_dance_pop",
-  "checkedAt": "2026-12-18T04:59:48.804Z",
+  "checkedAt": "2026-12-18T06:16:36.548Z",
   "records": [
     {
       "row": {
@@ -2334,6 +2334,477 @@
           "url": "https://music.apple.com/us/song/get-lucky/617154366",
           "observedAt": "2026-12-18T04:27:59.793Z",
           "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Avicii & Nicky Romero",
+        "song": "I Could Be the One (Avicii vs. Nicky Romero) [Nicktim Radio Edit]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ef/ad/fdefad1d-175b-05d1-27cd-7afc909c759e/mzaf_8811650898082097773.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/d6/ef/c2d6ef4c-c928-f29d-61cd-4c18d75694b4/12UMGIM64887.rgb.jpg/600x600bb.jpg",
+        "release_date": "2012-12-26",
+        "duration_sec": "208.32",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/i-could-be-the-one-avicii-vs-nicky-romero-nicktim-radio-edit/1445300194?i=1445300197&uo=4",
+        "recording_id": "apple_music:1445300197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Avicii & Nicky Romero",
+        "song": "I Could Be the One (Avicii vs. Nicky Romero) [Nicktim Radio Edit]",
+        "recordingUrl": "https://music.apple.com/us/album/i-could-be-the-one-avicii-vs-nicky-romero-nicktim-radio-edit/1445300194?i=1445300197&uo=4",
+        "recordingId": "apple_music:1445300197",
+        "provider": "apple_music",
+        "appleTrackId": "1445300197",
+        "releaseTitle": "I Could Be the One (Avicii vs. Nicky Romero) [Nicktim Radio Edit] - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ef/ad/fdefad1d-175b-05d1-27cd-7afc909c759e/mzaf_8811650898082097773.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · I Could Be the One (Avicii vs. Nicky Romero) [Nicktim Radio Edit]",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445300194",
+        "appleArtistId": "298496035",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-could-be-the-one-avicii-vs-nicky-romero-nicktim-radio-edit/1445300194",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Avicii & Nicky Romero"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:36.463Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ef/ad/fdefad1d-175b-05d1-27cd-7afc909c759e/mzaf_8811650898082097773.plus.aac.p.m4a",
+          "sha256": "340290eb60f49d5e6ada87a4867a88ffda35d30812ca3e072ad69a3aa468cdb0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011429,
+            "pcmBytes": 10588032
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "95a8f764f047f236fea14fc5bea725af09228da2d8b350de204b1ffcabacdd9b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3082020020037195,
+          "checkedAt": "2026-12-18T06:16:36.463Z",
+          "recordingId": "apple_music:1445300197",
+          "artist": "Avicii & Nicky Romero",
+          "song": "I Could Be the One (Avicii vs. Nicky Romero) [Nicktim Radio Edit]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ef/ad/fdefad1d-175b-05d1-27cd-7afc909c759e/mzaf_8811650898082097773.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef03d0749e4d7ea839afe6348f56d4492ababdee0721160105508715c350ca8a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "url": "https://music.apple.com/us/song/i-could-be-the-one-avicii-vs-nicky-romero-nicktim-radio-edit/1445300197",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534",
+          "position": 33,
+          "observedAt": "2026-12-18T06:00:04.756Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Alexandra Stan",
+        "song": "Mr. Saxobeat (Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/24/2a/a6242a60-46aa-4a00-027d-2a834eef15f3/mzaf_13184925957896492294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/c6/4c/81c64c19-75dc-fa0f-79ca-1662d6091cc3/0617465281853.jpg/600x600bb.jpg",
+        "release_date": "2005-08-29",
+        "duration_sec": "195.105",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/mr-saxobeat-radio-edit/1711625278?i=1711625279&uo=4",
+        "recording_id": "apple_music:1711625279",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Alexandra Stan",
+        "song": "Mr. Saxobeat (Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/mr-saxobeat-radio-edit/1711625278?i=1711625279&uo=4",
+        "recordingId": "apple_music:1711625279",
+        "provider": "apple_music",
+        "appleTrackId": "1711625279",
+        "releaseTitle": "Mr. Saxobeat (Radio Edit) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/24/2a/a6242a60-46aa-4a00-027d-2a834eef15f3/mzaf_13184925957896492294.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · Mr. Saxobeat (Radio Edit)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1711625278",
+        "appleArtistId": "404748613",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/mr-saxobeat-radio-edit/1711625278",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alexandra Stan"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:34.204Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/24/2a/a6242a60-46aa-4a00-027d-2a834eef15f3/mzaf_13184925957896492294.plus.aac.p.m4a",
+          "sha256": "d2b9f7c6a332528472e5dac6a7b2af5b5d145e15d956aa436eda8ce95b72cc21",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b27ab52a6d128857c5f9f23cb1b46b6b3d3cab07cad9a6b0b5970c70052f5e2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.184521638011786,
+          "checkedAt": "2026-12-18T06:16:34.204Z",
+          "recordingId": "apple_music:1711625279",
+          "artist": "Alexandra Stan",
+          "song": "Mr. Saxobeat (Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/24/2a/a6242a60-46aa-4a00-027d-2a834eef15f3/mzaf_13184925957896492294.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02dce4ca8b71d734c059758e1158dff9a38398a769b6ff428e1638e70d78f68c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "url": "https://music.apple.com/us/song/mr-saxobeat-radio-edit/1711625279",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534",
+          "position": 34,
+          "observedAt": "2026-12-18T06:00:04.756Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Charli xcx",
+        "song": "Club classics",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/bb/db/a5bbdb33-3887-5abb-81d5-de75e72c6abc/mzaf_8271755484089764888.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/4e/63/884e6321-ad41-aab1-f6f0-20efcafcfd55/075679666130.jpg/600x600bb.jpg",
+        "release_date": "2024-04-03",
+        "duration_sec": "153.527",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/club-classics/1739079974?i=1739080339&uo=4",
+        "source_url": "https://music.apple.com/us/album/club-classics/1739079974?i=1739080339&uo=4",
+        "recording_id": "apple_music:1739080339",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Charli xcx",
+        "song": "Club classics",
+        "recordingUrl": "https://music.apple.com/us/album/club-classics/1739079974?i=1739080339&uo=4",
+        "recordingId": "apple_music:1739080339",
+        "provider": "apple_music",
+        "appleTrackId": "1739080339",
+        "releaseTitle": "BRAT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/bb/db/a5bbdb33-3887-5abb-81d5-de75e72c6abc/mzaf_8271755484089764888.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/club-classics/1739079974?i=1739080339&uo=4",
+        "evidenceLabel": "Apple Music · BRAT · Club classics",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1739079974",
+        "appleArtistId": "432942256",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/club-classics/1739079974",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Charli xcx"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:36.548Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/bb/db/a5bbdb33-3887-5abb-81d5-de75e72c6abc/mzaf_8271755484089764888.plus.aac.p.m4a",
+          "sha256": "a4d8fc4f1f3b1646d03a5f119bf481f50805774ddb16ec86a395d8c6c412b185",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004898,
+            "pcmBytes": 10585728
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a14b6d0cbf1018a35ddd415599b136d76287eb556c68a128d9a0ba908992a5a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3041729059846006,
+          "checkedAt": "2026-12-18T06:16:36.548Z",
+          "recordingId": "apple_music:1739080339",
+          "artist": "Charli xcx",
+          "song": "Club classics",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/bb/db/a5bbdb33-3887-5abb-81d5-de75e72c6abc/mzaf_8271755484089764888.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ded98162704b9ded83ec82af7b3475d811beb5cbf19c5698c44e058c312e3f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "8cb764386d4f3942fe137428a59ffe31f5ccc5ac2aef4e97007f7928030ee9f1"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Gala",
+        "song": "Freed from Desire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/a6/ed/8aa6edd7-c6b8-a99a-d5ee-d092e1460e9d/mzaf_12498017299340318780.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a3/33/70a333a9-29d8-bfde-fe2d-79d2a9a72518/mzi.hroawrfd.tif/600x600bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "213.368",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/freed-from-desire/287591338?i=287592533&uo=4",
+        "source_url": "https://music.apple.com/us/album/freed-from-desire/287591338?i=287592533&uo=4",
+        "recording_id": "apple_music:287592533",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Gala",
+        "song": "Freed from Desire",
+        "recordingUrl": "https://music.apple.com/us/album/freed-from-desire/287591338?i=287592533&uo=4",
+        "recordingId": "apple_music:287592533",
+        "provider": "apple_music",
+        "appleTrackId": "287592533",
+        "releaseTitle": "Come Into My Life (10th Anniversary)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/a6/ed/8aa6edd7-c6b8-a99a-d5ee-d092e1460e9d/mzaf_12498017299340318780.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/freed-from-desire/287591338?i=287592533&uo=4",
+        "evidenceLabel": "Apple Music · Come Into My Life (10th Anniversary) · Freed from Desire",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287591338",
+        "appleArtistId": "1082893764",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/freed-from-desire/287591338",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gala"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:35.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/a6/ed/8aa6edd7-c6b8-a99a-d5ee-d092e1460e9d/mzaf_12498017299340318780.plus.aac.p.m4a",
+          "sha256": "799e2566e7c901577c6cf0ee0cd4cc47889045e13dfb03111f75c8a5b12c3ddd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4afab7cb2584493cfa41406e137aeb02795d469f5f4d7f40b7967cc8134f79b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1883641119735375,
+          "checkedAt": "2026-12-18T06:16:35.654Z",
+          "recordingId": "apple_music:287592533",
+          "artist": "Gala",
+          "song": "Freed from Desire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/a6/ed/8aa6edd7-c6b8-a99a-d5ee-d092e1460e9d/mzaf_12498017299340318780.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a5b0b415862ad629a9d0f27ee909784bd731bfb8c629e4adc80e042d410e62c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f8d5f6ae675cb242c1244532e37b37e2ff7551b4410f7b4253aff89b47998895"
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Martin Solveig & Dragonette",
+        "song": "Hello (Single Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/94/12/779412ac-c10e-3aad-54bd-6df0528c1268/mzaf_17047587221554994421.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/60/3a/94603a92-8571-e3df-aedc-f113e11825fd/075679960184.jpg/600x600bb.jpg",
+        "release_date": "2010-09-06",
+        "duration_sec": "281.43",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/hello-single-edit/551901355?i=551901361&uo=4",
+        "recording_id": "apple_music:551901361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Martin Solveig & Dragonette",
+        "song": "Hello (Single Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/hello-single-edit/551901355?i=551901361&uo=4",
+        "recordingId": "apple_music:551901361",
+        "provider": "apple_music",
+        "appleTrackId": "551901361",
+        "releaseTitle": "Smash (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/94/12/779412ac-c10e-3aad-54bd-6df0528c1268/mzaf_17047587221554994421.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Apple Music Dance · Dance Pop Essentials · Hello (Single Edit)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "551901355",
+        "appleArtistId": "15201848",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hello-single-edit/551901355",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Solveig & Dragonette"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:35.734Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/94/12/779412ac-c10e-3aad-54bd-6df0528c1268/mzaf_17047587221554994421.plus.aac.p.m4a",
+          "sha256": "1c5222ec3362a13665990281fbabf56ce0b6e48a8732b4499b652d0a0cd44d22",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2502289674a56da753cf6f6c56bc2bd7759f457b183b38d31b0e17b6d566eacc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171687884995826,
+          "checkedAt": "2026-12-18T06:16:35.734Z",
+          "recordingId": "apple_music:551901361",
+          "artist": "Martin Solveig & Dragonette",
+          "song": "Hello (Single Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/94/12/779412ac-c10e-3aad-54bd-6df0528c1268/mzaf_17047587221554994421.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7f67e737dbffb39948997f65e223eca78211e9fdedf0caa3fd4a1395f1e705c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Dance Pop Essentials",
+          "url": "https://music.apple.com/us/song/hello-single-edit/551901361",
+          "sha256": "06f6dca4d863d03682193c4424fe48f3f651f6d61b6aea8d58ba9c34abbd4534",
+          "position": 4,
+          "observedAt": "2026-12-18T06:00:04.756Z"
         }
       }
     }

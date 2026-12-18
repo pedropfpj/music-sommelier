@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "twilight_psy",
-  "checkedAt": "2026-12-18T05:10:59.087Z",
+  "checkedAt": "2026-12-18T06:10:08.201Z",
   "records": [
     {
       "row": {
@@ -2835,6 +2835,1322 @@
         "anchorRecordingId": "apple_music:1798677098",
         "anchorArtistName": "Sequoya",
         "anchorTrackName": "Petrichor"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Demosys",
+        "song": "The Way Back Here",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/d9/3d/e2d93d23-c8f8-d693-908b-bb848aac4174/mzaf_9261397578439157523.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/b8/b3/28b8b365-d464-e28e-2845-3f6d2240282e/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-06",
+        "duration_sec": "558.367",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "source_url": "https://music.apple.com/us/album/the-way-back-here/1760196551?i=1760196555&uo=4",
+        "recording_id": "apple_music:1760196555",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Demosys",
+        "song": "The Way Back Here",
+        "recordingUrl": "https://music.apple.com/us/album/the-way-back-here/1760196551?i=1760196555&uo=4",
+        "recordingId": "apple_music:1760196555",
+        "provider": "apple_music",
+        "appleTrackId": "1760196555",
+        "releaseTitle": "Echoes of Noisse compiled by Mad Noisse",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/d9/3d/e2d93d23-c8f8-d693-908b-bb848aac4174/mzaf_9261397578439157523.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "evidenceLabel": "Echoes of Noisse compiled by Mad Noisse · Twilight Psytrance · Demosys — The Way Back Here (9:18)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760196551",
+        "appleArtistId": "499644011",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-way-back-here/1760196551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Demosys"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:05.652Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/d9/3d/e2d93d23-c8f8-d693-908b-bb848aac4174/mzaf_9261397578439157523.plus.aac.p.m4a",
+          "sha256": "6f7b562ef50f91ae860b4639a27b053fdcca400c2adf08b815e8be566263f7e1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010884,
+            "pcmBytes": 10587840
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17b0a6db69e495962274959fe2d69e6aa3bb755021659896b93e4b0a92512d48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1798025740120357,
+          "checkedAt": "2026-12-18T06:10:05.652Z",
+          "recordingId": "apple_music:1760196555",
+          "artist": "Demosys",
+          "song": "The Way Back Here",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/d9/3d/e2d93d23-c8f8-d693-908b-bb848aac4174/mzaf_9261397578439157523.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae14c565ea55113526238e02184c21b34629234acded7a9b67e3caaeb01a8356",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d22ede7293811edb7860fe54f322bc59c1f1af7ffca5b098fb2b63db2ddd7486",
+        "publisherSeconds": 558,
+        "publisherSha256": "dbdebd61ab7ec4fa4eeeb532888f5577e22d114fbc9b4ecf8653a96dad17d156",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/the-way-back-here",
+        "publisherCredit": "Demosys The Way Back Here"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Tetrikal",
+        "song": "Wonderland",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/78/e8/8e78e8e8-0fd4-7c60-563b-2443fa864120/mzaf_383031237132662240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/b8/b3/28b8b365-d464-e28e-2845-3f6d2240282e/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-06",
+        "duration_sec": "401.633",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "source_url": "https://music.apple.com/us/album/wonderland/1760196551?i=1760196556&uo=4",
+        "recording_id": "apple_music:1760196556",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Tetrikal",
+        "song": "Wonderland",
+        "recordingUrl": "https://music.apple.com/us/album/wonderland/1760196551?i=1760196556&uo=4",
+        "recordingId": "apple_music:1760196556",
+        "provider": "apple_music",
+        "appleTrackId": "1760196556",
+        "releaseTitle": "Echoes of Noisse compiled by Mad Noisse",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/78/e8/8e78e8e8-0fd4-7c60-563b-2443fa864120/mzaf_383031237132662240.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "evidenceLabel": "Echoes of Noisse compiled by Mad Noisse · Twilight Psytrance · Tetrikal — Wonderland (6:41)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760196551",
+        "appleArtistId": "1076048813",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/wonderland/1760196551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetrikal"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:07.572Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/78/e8/8e78e8e8-0fd4-7c60-563b-2443fa864120/mzaf_383031237132662240.plus.aac.p.m4a",
+          "sha256": "7fb8f5c6d9a62a5f52b9b8808a8eee23d36affed6e9f6641b3a3f1da1822fb7e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014989,
+            "pcmBytes": 10589288
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17b0a6db69e495962274959fe2d69e6aa3bb755021659896b93e4b0a92512d48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2933348089761236,
+          "checkedAt": "2026-12-18T06:10:07.572Z",
+          "recordingId": "apple_music:1760196556",
+          "artist": "Tetrikal",
+          "song": "Wonderland",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/78/e8/8e78e8e8-0fd4-7c60-563b-2443fa864120/mzaf_383031237132662240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b74807e3c4ab8ba2779302751b372e663e2f10166fe72d6b46a0ee8774e7d8c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d22ede7293811edb7860fe54f322bc59c1f1af7ffca5b098fb2b63db2ddd7486",
+        "publisherSeconds": 401,
+        "publisherSha256": "dbdebd61ab7ec4fa4eeeb532888f5577e22d114fbc9b4ecf8653a96dad17d156",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/wonderland",
+        "publisherCredit": "Tetrikal Wonderland"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Mega",
+        "song": "Serial Killer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/b9/e2/61b9e2ec-0466-2702-43ea-738b8bf62e73/mzaf_15518401399214594023.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/b8/b3/28b8b365-d464-e28e-2845-3f6d2240282e/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-06",
+        "duration_sec": "421.622",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "source_url": "https://music.apple.com/us/album/serial-killer/1760196551?i=1760196558&uo=4",
+        "recording_id": "apple_music:1760196558",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Mega",
+        "song": "Serial Killer",
+        "recordingUrl": "https://music.apple.com/us/album/serial-killer/1760196551?i=1760196558&uo=4",
+        "recordingId": "apple_music:1760196558",
+        "provider": "apple_music",
+        "appleTrackId": "1760196558",
+        "releaseTitle": "Echoes of Noisse compiled by Mad Noisse",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/b9/e2/61b9e2ec-0466-2702-43ea-738b8bf62e73/mzaf_15518401399214594023.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "evidenceLabel": "Echoes of Noisse compiled by Mad Noisse · Twilight Psytrance · Mega — Serial Killer (7:01)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760196551",
+        "appleArtistId": "1589246554",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/serial-killer/1760196551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mega"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:07.653Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/b9/e2/61b9e2ec-0466-2702-43ea-738b8bf62e73/mzaf_15518401399214594023.plus.aac.p.m4a",
+          "sha256": "853d2813959773286c21bbda27250d1b16d3b3c420b1cfd1ce0af16dfb790040",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022857,
+            "pcmBytes": 10592064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17b0a6db69e495962274959fe2d69e6aa3bb755021659896b93e4b0a92512d48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.288506152003743,
+          "checkedAt": "2026-12-18T06:10:07.653Z",
+          "recordingId": "apple_music:1760196558",
+          "artist": "Mega",
+          "song": "Serial Killer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/b9/e2/61b9e2ec-0466-2702-43ea-738b8bf62e73/mzaf_15518401399214594023.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e865a15c75e9c700a28eb64d1fbb676023a2cce12b2cdd6a4f62eaacc0bc7e1b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d22ede7293811edb7860fe54f322bc59c1f1af7ffca5b098fb2b63db2ddd7486",
+        "publisherSeconds": 421,
+        "publisherSha256": "dbdebd61ab7ec4fa4eeeb532888f5577e22d114fbc9b4ecf8653a96dad17d156",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/serial-killer",
+        "publisherCredit": "Mega Serial Killer"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Dagar",
+        "song": "Unethical Framework",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/6e/2a/f66e2ae0-fb35-304f-9430-69c2202144d0/mzaf_5438901755462279580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/b8/b3/28b8b365-d464-e28e-2845-3f6d2240282e/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-06",
+        "duration_sec": "431.02",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "source_url": "https://music.apple.com/us/album/unethical-framework/1760196551?i=1760196679&uo=4",
+        "recording_id": "apple_music:1760196679",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Dagar",
+        "song": "Unethical Framework",
+        "recordingUrl": "https://music.apple.com/us/album/unethical-framework/1760196551?i=1760196679&uo=4",
+        "recordingId": "apple_music:1760196679",
+        "provider": "apple_music",
+        "appleTrackId": "1760196679",
+        "releaseTitle": "Echoes of Noisse compiled by Mad Noisse",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/6e/2a/f66e2ae0-fb35-304f-9430-69c2202144d0/mzaf_5438901755462279580.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "evidenceLabel": "Echoes of Noisse compiled by Mad Noisse · Twilight Psytrance · Dagar — Unethical Framework (7:11)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760196551",
+        "appleArtistId": "538497853",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/unethical-framework/1760196551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dagar"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:07.450Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/6e/2a/f66e2ae0-fb35-304f-9430-69c2202144d0/mzaf_5438901755462279580.plus.aac.p.m4a",
+          "sha256": "e583f1cdcc1080064a977f410baddd104db78dc34e49e6551f2917deb2bc1267",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.014989,
+            "pcmBytes": 10589288
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17b0a6db69e495962274959fe2d69e6aa3bb755021659896b93e4b0a92512d48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1887450160243485,
+          "checkedAt": "2026-12-18T06:10:07.450Z",
+          "recordingId": "apple_music:1760196679",
+          "artist": "Dagar",
+          "song": "Unethical Framework",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/6e/2a/f66e2ae0-fb35-304f-9430-69c2202144d0/mzaf_5438901755462279580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e816dd5f004fe07c3152bd30176548fa70645df08113abbc83c35c5a2d4dc18",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d22ede7293811edb7860fe54f322bc59c1f1af7ffca5b098fb2b63db2ddd7486",
+        "publisherSeconds": 431,
+        "publisherSha256": "dbdebd61ab7ec4fa4eeeb532888f5577e22d114fbc9b4ecf8653a96dad17d156",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/unethical-framework",
+        "publisherCredit": "Dagar Unethical Framework"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "China Rose",
+        "song": "Labyrinth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/7c/53/397c538a-a334-ae8c-982e-78c76b4a377b/mzaf_9476670432429645385.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/b8/b3/28b8b365-d464-e28e-2845-3f6d2240282e/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-06",
+        "duration_sec": "473.7",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "source_url": "https://music.apple.com/us/album/labyrinth/1760196551?i=1760196680&uo=4",
+        "recording_id": "apple_music:1760196680",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "China Rose",
+        "song": "Labyrinth",
+        "recordingUrl": "https://music.apple.com/us/album/labyrinth/1760196551?i=1760196680&uo=4",
+        "recordingId": "apple_music:1760196680",
+        "provider": "apple_music",
+        "appleTrackId": "1760196680",
+        "releaseTitle": "Echoes of Noisse compiled by Mad Noisse",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/7c/53/397c538a-a334-ae8c-982e-78c76b4a377b/mzaf_9476670432429645385.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "evidenceLabel": "Echoes of Noisse compiled by Mad Noisse · Twilight Psytrance · China Rose — Labyrinth (7:53)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760196551",
+        "appleArtistId": "1212147062",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/labyrinth/1760196551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "China Rose"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:07.763Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/7c/53/397c538a-a334-ae8c-982e-78c76b4a377b/mzaf_9476670432429645385.plus.aac.p.m4a",
+          "sha256": "84201e005f6e537a9caa2d3beb3297cc961ce0320b98ea136ab6d6516e1f1f6e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.005986,
+            "pcmBytes": 10586112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17b0a6db69e495962274959fe2d69e6aa3bb755021659896b93e4b0a92512d48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.342487513992421,
+          "checkedAt": "2026-12-18T06:10:07.763Z",
+          "recordingId": "apple_music:1760196680",
+          "artist": "China Rose",
+          "song": "Labyrinth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/7c/53/397c538a-a334-ae8c-982e-78c76b4a377b/mzaf_9476670432429645385.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd01ae54d54e528ff65aa13f0838edb4b41e9779df12b58a4a8a137d3748972c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d22ede7293811edb7860fe54f322bc59c1f1af7ffca5b098fb2b63db2ddd7486",
+        "publisherSeconds": 473,
+        "publisherSha256": "dbdebd61ab7ec4fa4eeeb532888f5577e22d114fbc9b4ecf8653a96dad17d156",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/labyrinth",
+        "publisherCredit": "China Rose Labyrinth"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Tryambaka",
+        "song": "Transubstantiate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/6a/068e6aab-59a0-e9b1-85a2-20e510667780/mzaf_536934000788816350.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/b8/b3/28b8b365-d464-e28e-2845-3f6d2240282e/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-06",
+        "duration_sec": "509.589",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "source_url": "https://music.apple.com/us/album/transubstantiate/1760196551?i=1760196681&uo=4",
+        "recording_id": "apple_music:1760196681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Tryambaka",
+        "song": "Transubstantiate",
+        "recordingUrl": "https://music.apple.com/us/album/transubstantiate/1760196551?i=1760196681&uo=4",
+        "recordingId": "apple_music:1760196681",
+        "provider": "apple_music",
+        "appleTrackId": "1760196681",
+        "releaseTitle": "Echoes of Noisse compiled by Mad Noisse",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/6a/068e6aab-59a0-e9b1-85a2-20e510667780/mzaf_536934000788816350.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "evidenceLabel": "Echoes of Noisse compiled by Mad Noisse · Twilight Psytrance · Tryambaka — Transubstantiate (8:29)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760196551",
+        "appleArtistId": "212935884",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/transubstantiate/1760196551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tryambaka"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:05.544Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/6a/068e6aab-59a0-e9b1-85a2-20e510667780/mzaf_536934000788816350.plus.aac.p.m4a",
+          "sha256": "19b034b3b2c1a70ba99dc26ae27d4e82c3fe279006d15cbfd04d7b8d2c6ba42d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001451,
+            "pcmBytes": 10584512
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17b0a6db69e495962274959fe2d69e6aa3bb755021659896b93e4b0a92512d48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3741700400212182,
+          "checkedAt": "2026-12-18T06:10:05.544Z",
+          "recordingId": "apple_music:1760196681",
+          "artist": "Tryambaka",
+          "song": "Transubstantiate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/8e/6a/068e6aab-59a0-e9b1-85a2-20e510667780/mzaf_536934000788816350.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af2200675abf00aef308228f2a473f4fbad82cf234c5ce2d52e438192a8c4fc2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d22ede7293811edb7860fe54f322bc59c1f1af7ffca5b098fb2b63db2ddd7486",
+        "publisherSeconds": 509,
+        "publisherSha256": "dbdebd61ab7ec4fa4eeeb532888f5577e22d114fbc9b4ecf8653a96dad17d156",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/transubstantiate",
+        "publisherCredit": "Tryambaka Transubstantiate"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Infektion",
+        "song": "Slingshot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/7a/62/277a6229-f2e9-dfb9-81cf-9f078f55b4a2/mzaf_11777724991414828230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/b8/b3/28b8b365-d464-e28e-2845-3f6d2240282e/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-06",
+        "duration_sec": "509.793",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "source_url": "https://music.apple.com/us/album/slingshot/1760196551?i=1760196682&uo=4",
+        "recording_id": "apple_music:1760196682",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Infektion",
+        "song": "Slingshot",
+        "recordingUrl": "https://music.apple.com/us/album/slingshot/1760196551?i=1760196682&uo=4",
+        "recordingId": "apple_music:1760196682",
+        "provider": "apple_music",
+        "appleTrackId": "1760196682",
+        "releaseTitle": "Echoes of Noisse compiled by Mad Noisse",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/7a/62/277a6229-f2e9-dfb9-81cf-9f078f55b4a2/mzaf_11777724991414828230.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/echoes-of-noisse-compiled-by-mad-noisse",
+        "evidenceLabel": "Echoes of Noisse compiled by Mad Noisse · Twilight Psytrance · Infektion — Slingshot (8:29)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760196551",
+        "appleArtistId": "499644084",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/slingshot/1760196551",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Infektion"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:08.201Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/7a/62/277a6229-f2e9-dfb9-81cf-9f078f55b4a2/mzaf_11777724991414828230.plus.aac.p.m4a",
+          "sha256": "87a07eef233eb35f5411b612afc6c23c0d44cfb33f74c1c40d9493781dab44f9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001451,
+            "pcmBytes": 10584512
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "17b0a6db69e495962274959fe2d69e6aa3bb755021659896b93e4b0a92512d48",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3847969539980407,
+          "checkedAt": "2026-12-18T06:10:08.201Z",
+          "recordingId": "apple_music:1760196682",
+          "artist": "Infektion",
+          "song": "Slingshot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/7a/62/277a6229-f2e9-dfb9-81cf-9f078f55b4a2/mzaf_11777724991414828230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b3c3b4b627dd061cdc9c5d890c1837e6675ac9cf87021f57299f823ca7e559b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d22ede7293811edb7860fe54f322bc59c1f1af7ffca5b098fb2b63db2ddd7486",
+        "publisherSeconds": 509,
+        "publisherSha256": "dbdebd61ab7ec4fa4eeeb532888f5577e22d114fbc9b4ecf8653a96dad17d156",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/slingshot",
+        "publisherCredit": "Infektion Slingshot"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Ionkhe",
+        "song": "Puppet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/d5/b869d5d9-a667-9e05-23fa-2d5dea795c56/mzaf_17302782612010373093.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/46/35/534635dd-23b5-240a-df8b-298d7927a094/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-01",
+        "duration_sec": "422.808",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "source_url": "https://music.apple.com/us/album/puppet/1822449502?i=1822449503&uo=4",
+        "recording_id": "apple_music:1822449503",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Ionkhe",
+        "song": "Puppet",
+        "recordingUrl": "https://music.apple.com/us/album/puppet/1822449502?i=1822449503&uo=4",
+        "recordingId": "apple_music:1822449503",
+        "provider": "apple_music",
+        "appleTrackId": "1822449503",
+        "releaseTitle": "Twilight Realities compiled by Ishikawa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/d5/b869d5d9-a667-9e05-23fa-2d5dea795c56/mzaf_17302782612010373093.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "evidenceLabel": "Twilight Realities Compiled by Ishikawa (16 Bit) · Twilight Psytrance · Ionkhe — Puppet (7:02)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822449502",
+        "appleArtistId": "1293853568",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/puppet/1822449502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ionkhe"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:03.186Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/d5/b869d5d9-a667-9e05-23fa-2d5dea795c56/mzaf_17302782612010373093.plus.aac.p.m4a",
+          "sha256": "a992b93a3dc90e77711bd571e0e5b75660520882045afc363cb54a96ab09ed58",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020998,
+            "pcmBytes": 10591408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b772147f677cf5266fc21355c96f13a191d74db30cb3e27dd859d6f064d48063",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1247507469743363,
+          "checkedAt": "2026-12-18T06:10:03.186Z",
+          "recordingId": "apple_music:1822449503",
+          "artist": "Ionkhe",
+          "song": "Puppet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/69/d5/b869d5d9-a667-9e05-23fa-2d5dea795c56/mzaf_17302782612010373093.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "857e4f205c3ab2d90b9b988cf93513cdcd09a3b9f189b5179642e9ab9cd457ad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "401ee645c168ebf2cef43825239cee00b59423fc4c41fa821f0dcc3ef1be97bd",
+        "publisherSeconds": 422,
+        "publisherSha256": "0abf00109a41c703fe80b4ade8747a31f29cdde0ec5110df5e4b7ea14ce2ff2a",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/puppet-16-bit",
+        "publisherCredit": "Ionkhe Puppet (16 Bit)"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "MoaiacT",
+        "song": "Peak to Peak",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9c/09/c59c09e0-0f59-fc10-3b58-f8bba417c469/mzaf_2651237784294385287.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/46/35/534635dd-23b5-240a-df8b-298d7927a094/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-01",
+        "duration_sec": "404.898",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "source_url": "https://music.apple.com/us/album/peak-to-peak/1822449502?i=1822449504&uo=4",
+        "recording_id": "apple_music:1822449504",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "MoaiacT",
+        "song": "Peak to Peak",
+        "recordingUrl": "https://music.apple.com/us/album/peak-to-peak/1822449502?i=1822449504&uo=4",
+        "recordingId": "apple_music:1822449504",
+        "provider": "apple_music",
+        "appleTrackId": "1822449504",
+        "releaseTitle": "Twilight Realities compiled by Ishikawa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9c/09/c59c09e0-0f59-fc10-3b58-f8bba417c469/mzaf_2651237784294385287.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "evidenceLabel": "Twilight Realities Compiled by Ishikawa (16 Bit) · Twilight Psytrance · MoaiacT — Peak to Peak (6:44)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822449502",
+        "appleArtistId": "286235181",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/peak-to-peak/1822449502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MoaiacT"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:05.326Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9c/09/c59c09e0-0f59-fc10-3b58-f8bba417c469/mzaf_2651237784294385287.plus.aac.p.m4a",
+          "sha256": "fbe7608bc9596740ddf3d2d79b192a7018ab37f90798aa7bfe85813cbc68413f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011973,
+            "pcmBytes": 10588224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b772147f677cf5266fc21355c96f13a191d74db30cb3e27dd859d6f064d48063",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2066121310217865,
+          "checkedAt": "2026-12-18T06:10:05.326Z",
+          "recordingId": "apple_music:1822449504",
+          "artist": "MoaiacT",
+          "song": "Peak to Peak",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/9c/09/c59c09e0-0f59-fc10-3b58-f8bba417c469/mzaf_2651237784294385287.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2acccfd3a836e203b1c6e64d6185491ddc8b076eb1d0a70e094dd85232d2d6f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "401ee645c168ebf2cef43825239cee00b59423fc4c41fa821f0dcc3ef1be97bd",
+        "publisherSeconds": 404,
+        "publisherSha256": "0abf00109a41c703fe80b4ade8747a31f29cdde0ec5110df5e4b7ea14ce2ff2a",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/peak-to-peak-16-bit",
+        "publisherCredit": "Moaiact Peak to Peak (16 Bit)"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Random",
+        "song": "Oddness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/66/91/7c6691ec-b5a9-34fd-3f45-35f7cb12bc05/mzaf_7418522139297370250.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/46/35/534635dd-23b5-240a-df8b-298d7927a094/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-01",
+        "duration_sec": "451.355",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "source_url": "https://music.apple.com/us/album/oddness/1822449502?i=1822449505&uo=4",
+        "recording_id": "apple_music:1822449505",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Random",
+        "song": "Oddness",
+        "recordingUrl": "https://music.apple.com/us/album/oddness/1822449502?i=1822449505&uo=4",
+        "recordingId": "apple_music:1822449505",
+        "provider": "apple_music",
+        "appleTrackId": "1822449505",
+        "releaseTitle": "Twilight Realities compiled by Ishikawa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/66/91/7c6691ec-b5a9-34fd-3f45-35f7cb12bc05/mzaf_7418522139297370250.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "evidenceLabel": "Twilight Realities Compiled by Ishikawa (16 Bit) · Twilight Psytrance · Random — Oddness (7:31)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822449502",
+        "appleArtistId": "1462912357",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/oddness/1822449502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Random"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:05.546Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/66/91/7c6691ec-b5a9-34fd-3f45-35f7cb12bc05/mzaf_7418522139297370250.plus.aac.p.m4a",
+          "sha256": "081394f131c855bb0f629250663e757d4fa9ed6a7ebd18a58d8dce02c6fe7e69",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022948,
+            "pcmBytes": 10592096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b772147f677cf5266fc21355c96f13a191d74db30cb3e27dd859d6f064d48063",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.118995581015491,
+          "checkedAt": "2026-12-18T06:10:05.546Z",
+          "recordingId": "apple_music:1822449505",
+          "artist": "Random",
+          "song": "Oddness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/66/91/7c6691ec-b5a9-34fd-3f45-35f7cb12bc05/mzaf_7418522139297370250.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2cde1cd087eeb1fb1e5a24d8f76728d83a12a2c092ad1cca0c1c104907d73ca6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "401ee645c168ebf2cef43825239cee00b59423fc4c41fa821f0dcc3ef1be97bd",
+        "publisherSeconds": 451,
+        "publisherSha256": "0abf00109a41c703fe80b4ade8747a31f29cdde0ec5110df5e4b7ea14ce2ff2a",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/oddness-16-bit",
+        "publisherCredit": "Random Oddness (16 Bit)"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Billuminati",
+        "song": "Bro His",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/9e/85/269e8594-03ee-7859-7478-04616ba47d06/mzaf_5525647337892562952.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/46/35/534635dd-23b5-240a-df8b-298d7927a094/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-01",
+        "duration_sec": "519.507",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "source_url": "https://music.apple.com/us/album/bro-his/1822449502?i=1822449506&uo=4",
+        "recording_id": "apple_music:1822449506",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Billuminati",
+        "song": "Bro His",
+        "recordingUrl": "https://music.apple.com/us/album/bro-his/1822449502?i=1822449506&uo=4",
+        "recordingId": "apple_music:1822449506",
+        "provider": "apple_music",
+        "appleTrackId": "1822449506",
+        "releaseTitle": "Twilight Realities compiled by Ishikawa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/9e/85/269e8594-03ee-7859-7478-04616ba47d06/mzaf_5525647337892562952.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "evidenceLabel": "Twilight Realities Compiled by Ishikawa (16 Bit) · Twilight Psytrance · Billuminati — Bro His (8:39)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822449502",
+        "appleArtistId": "1686470964",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/bro-his/1822449502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Billuminati"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:03.393Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/9e/85/269e8594-03ee-7859-7478-04616ba47d06/mzaf_5525647337892562952.plus.aac.p.m4a",
+          "sha256": "f260b23f7f6676bd326c360ae20040e5ca3440562afcb401d259fc6ca5889810",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016961,
+            "pcmBytes": 10589984
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b772147f677cf5266fc21355c96f13a191d74db30cb3e27dd859d6f064d48063",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.284400960015554,
+          "checkedAt": "2026-12-18T06:10:03.393Z",
+          "recordingId": "apple_music:1822449506",
+          "artist": "Billuminati",
+          "song": "Bro His",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/9e/85/269e8594-03ee-7859-7478-04616ba47d06/mzaf_5525647337892562952.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b65e5d15c517f46ebb69c28f3fd577f78b73d8bddf65c95831f3999aefaeca03",
+          "playbackRate": 3
+        },
+        "metadataSha256": "401ee645c168ebf2cef43825239cee00b59423fc4c41fa821f0dcc3ef1be97bd",
+        "publisherSeconds": 519,
+        "publisherSha256": "0abf00109a41c703fe80b4ade8747a31f29cdde0ec5110df5e4b7ea14ce2ff2a",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/bro-his-16-bit",
+        "publisherCredit": "Billuminati Bro His (16 Bit)"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Eeriegeist",
+        "song": "Saucer Glide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/26/bc/a826bc0c-6658-fb62-28c6-ca0d6b86328a/mzaf_16979327646657661236.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/46/35/534635dd-23b5-240a-df8b-298d7927a094/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-01",
+        "duration_sec": "442.162",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "source_url": "https://music.apple.com/us/album/saucer-glide/1822449502?i=1822449508&uo=4",
+        "recording_id": "apple_music:1822449508",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Eeriegeist",
+        "song": "Saucer Glide",
+        "recordingUrl": "https://music.apple.com/us/album/saucer-glide/1822449502?i=1822449508&uo=4",
+        "recordingId": "apple_music:1822449508",
+        "provider": "apple_music",
+        "appleTrackId": "1822449508",
+        "releaseTitle": "Twilight Realities compiled by Ishikawa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/26/bc/a826bc0c-6658-fb62-28c6-ca0d6b86328a/mzaf_16979327646657661236.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "evidenceLabel": "Twilight Realities Compiled by Ishikawa (16 Bit) · Twilight Psytrance · Eeriegeist — Saucer Glide (7:22)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822449502",
+        "appleArtistId": "1270583288",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/saucer-glide/1822449502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eeriegeist"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:03.459Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/26/bc/a826bc0c-6658-fb62-28c6-ca0d6b86328a/mzaf_16979327646657661236.plus.aac.p.m4a",
+          "sha256": "3ff90099791eddddccfca9fa79dbbf464e4c1579785e7e9670a716cbb59dfb65",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007438,
+            "pcmBytes": 10586624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b772147f677cf5266fc21355c96f13a191d74db30cb3e27dd859d6f064d48063",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.255810863990889,
+          "checkedAt": "2026-12-18T06:10:03.459Z",
+          "recordingId": "apple_music:1822449508",
+          "artist": "Eeriegeist",
+          "song": "Saucer Glide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/26/bc/a826bc0c-6658-fb62-28c6-ca0d6b86328a/mzaf_16979327646657661236.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b63837266960120094493243ef4318c7621caf0c9f12fc642be159e3349a32a3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "401ee645c168ebf2cef43825239cee00b59423fc4c41fa821f0dcc3ef1be97bd",
+        "publisherSeconds": 442,
+        "publisherSha256": "0abf00109a41c703fe80b4ade8747a31f29cdde0ec5110df5e4b7ea14ce2ff2a",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/saucer-glide-16-bit",
+        "publisherCredit": "Eeriegeist Saucer Glide (16 Bit)"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Akromode",
+        "song": "Magical Vision",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/fb/94/29fb9491-73ba-66e3-861d-11e5d30cefac/mzaf_10571549429025641783.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/46/35/534635dd-23b5-240a-df8b-298d7927a094/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-01",
+        "duration_sec": "450.493",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "source_url": "https://music.apple.com/us/album/magical-vision/1822449502?i=1822449509&uo=4",
+        "recording_id": "apple_music:1822449509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Akromode",
+        "song": "Magical Vision",
+        "recordingUrl": "https://music.apple.com/us/album/magical-vision/1822449502?i=1822449509&uo=4",
+        "recordingId": "apple_music:1822449509",
+        "provider": "apple_music",
+        "appleTrackId": "1822449509",
+        "releaseTitle": "Twilight Realities compiled by Ishikawa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/fb/94/29fb9491-73ba-66e3-861d-11e5d30cefac/mzaf_10571549429025641783.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/twilight-realities-compiled-by-ishikawa-16-bit",
+        "evidenceLabel": "Twilight Realities Compiled by Ishikawa (16 Bit) · Twilight Psytrance · Akromode — Magical Vision (7:30)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822449502",
+        "appleArtistId": "1435134948",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/magical-vision/1822449502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Akromode"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:05.409Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/fb/94/29fb9491-73ba-66e3-861d-11e5d30cefac/mzaf_10571549429025641783.plus.aac.p.m4a",
+          "sha256": "55db1f8a8ead20e73d958f5d4d301cf2a329c960968a0923763067fbb53600a8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b772147f677cf5266fc21355c96f13a191d74db30cb3e27dd859d6f064d48063",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2128680830005347,
+          "checkedAt": "2026-12-18T06:10:05.409Z",
+          "recordingId": "apple_music:1822449509",
+          "artist": "Akromode",
+          "song": "Magical Vision",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/fb/94/29fb9491-73ba-66e3-861d-11e5d30cefac/mzaf_10571549429025641783.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f666ced9c5f9572e626ce471c4fa01adf0dd6eeb4431088351a7e5060330043",
+          "playbackRate": 3
+        },
+        "metadataSha256": "401ee645c168ebf2cef43825239cee00b59423fc4c41fa821f0dcc3ef1be97bd",
+        "publisherSeconds": 450,
+        "publisherSha256": "0abf00109a41c703fe80b4ade8747a31f29cdde0ec5110df5e4b7ea14ce2ff2a",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/magical-vision-16-bit",
+        "publisherCredit": "Akromode Magical Vision (16 Bit)"
+      }
+    },
+    {
+      "row": {
+        "style": "twilight_psy",
+        "artist": "Thrillseeker",
+        "song": "Intoxicated",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/1c/8d/7a/1c8d7acc-e39c-f3ac-90fd-f00b264536bb/mzaf_3247351863313274292.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b4/dd/58/b4dd5845-bb00-1d10-f228-2ab603606a57/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-11-15",
+        "duration_sec": "480.0",
+        "artist_genre": "twilight psy",
+        "confidence": "high",
+        "genre_evidence_url": "https://phonixrecords.bandcamp.com/album/the-twilight-core-compiled-by-ishikawa",
+        "source_url": "https://music.apple.com/us/album/intoxicated/726725879?i=726725937&uo=4",
+        "recording_id": "apple_music:726725937",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "twilight_psy",
+        "artist": "Thrillseeker",
+        "song": "Intoxicated",
+        "recordingUrl": "https://music.apple.com/us/album/intoxicated/726725879?i=726725937&uo=4",
+        "recordingId": "apple_music:726725937",
+        "provider": "apple_music",
+        "appleTrackId": "726725937",
+        "releaseTitle": "The Twilight Core",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/1c/8d/7a/1c8d7acc-e39c-f3ac-90fd-f00b264536bb/mzaf_3247351863313274292.plus.aac.p.m4a",
+        "evidenceUrl": "https://phonixrecords.bandcamp.com/album/the-twilight-core-compiled-by-ishikawa",
+        "evidenceLabel": "The Twilight Core compiled by Ishikawa · Twilight Psytrance · Thrillseeker — Intoxicated (8:00)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "726725879",
+        "appleArtistId": "581550590",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/intoxicated/726725879",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thrillseeker"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:03.537Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/1c/8d/7a/1c8d7acc-e39c-f3ac-90fd-f00b264536bb/mzaf_3247351863313274292.plus.aac.p.m4a",
+          "sha256": "120976ae1c30c3bf65bf1a8e0999bca114876b2dbc5d5a3fb80abd8975100b75",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6a9128dec0ad57e1573dc35ce0d38ce108633f2b24bfc3829fd6e86bef4981e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2072978009937665,
+          "checkedAt": "2026-12-18T06:10:03.537Z",
+          "recordingId": "apple_music:726725937",
+          "artist": "Thrillseeker",
+          "song": "Intoxicated",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/1c/8d/7a/1c8d7acc-e39c-f3ac-90fd-f00b264536bb/mzaf_3247351863313274292.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d3d0378f96d74b2d47a8b978a1c1aeb2a246a89f209b017b4d78d23d120babb5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "14e3e267b7a62d0c2d6482f3c45a94163ac4b59d2f43e7a677f4e481f8e5fc71",
+        "publisherSeconds": 480,
+        "publisherSha256": "8c98fd6f7afd7f38bb01f109760cb8913a1428edcb935ebd92a22e7c99aa833a",
+        "publisherTrackUrl": "https://phonixrecords.bandcamp.com/track/intoxicated",
+        "publisherCredit": "Thrillseeker Intoxicated"
       }
     }
   ],

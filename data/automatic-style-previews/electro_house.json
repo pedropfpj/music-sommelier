@@ -2669,12 +2669,282 @@
         },
         "metadataSha256": "fd220c069b71b3588b77c69b8ba2ecf8ed1d38967d9e9c1e9bb639e89fd835c7"
       }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "EC Twins",
+        "song": "Behemoth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2a/a3/65/2aa365e4-f28d-4a97-a8d6-ad283d9c652b/mzaf_7800223281908192737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bf/de/42/bfde42fa-57b1-4365-8278-25a8092dc5c5/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-04-04",
+        "duration_sec": "240.0",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/behemoth/1154268117?i=1154268972&uo=4",
+        "source_url": "https://music.apple.com/us/album/behemoth/1154268117?i=1154268972&uo=4",
+        "recording_id": "apple_music:1154268972",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "EC Twins",
+        "song": "Behemoth",
+        "recordingUrl": "https://music.apple.com/us/album/behemoth/1154268117?i=1154268972&uo=4",
+        "recordingId": "apple_music:1154268972",
+        "provider": "apple_music",
+        "appleTrackId": "1154268972",
+        "releaseTitle": "Loud & Dirty (The Electro House Collection)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2a/a3/65/2aa365e4-f28d-4a97-a8d6-ad283d9c652b/mzaf_7800223281908192737.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/behemoth/1154268117?i=1154268972&uo=4",
+        "evidenceLabel": "Apple Music · Loud & Dirty (The Electro House Collection) · Behemoth",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1154268117",
+        "appleArtistId": "448920980",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/behemoth/1154268117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "EC Twins"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:25.127Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2a/a3/65/2aa365e4-f28d-4a97-a8d6-ad283d9c652b/mzaf_7800223281908192737.plus.aac.p.m4a",
+          "sha256": "1334bc6dd14f539ea367862cb78ca9e5511d6bbd8fcacd789ba887eed613dae7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0776c4b9e7b129bbd902d0432233927201ac2fc7eeefed5d5d041c33cb8e9a1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1865698320393503,
+          "checkedAt": "2026-12-18T06:25:25.127Z",
+          "recordingId": "apple_music:1154268972",
+          "artist": "EC Twins",
+          "song": "Behemoth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2a/a3/65/2aa365e4-f28d-4a97-a8d6-ad283d9c652b/mzaf_7800223281908192737.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd24f36198ef903c8187b0a06c3c612cfddbd93410eb615b2494a15d83d78550",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f2eadc2b3e6dc55ca0f7772639557df666caa2547efae2a35a06fd185a848c2"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "STVW",
+        "song": "Make It Bounce",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9b/71/4e/9b714e2c-df39-b7c2-a9a4-881336d5a858/mzaf_2567028305187712970.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bf/de/42/bfde42fa-57b1-4365-8278-25a8092dc5c5/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-10-09",
+        "duration_sec": "253.125",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/make-it-bounce/1154268117?i=1154268982&uo=4",
+        "source_url": "https://music.apple.com/us/album/make-it-bounce/1154268117?i=1154268982&uo=4",
+        "recording_id": "apple_music:1154268982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "STVW",
+        "song": "Make It Bounce",
+        "recordingUrl": "https://music.apple.com/us/album/make-it-bounce/1154268117?i=1154268982&uo=4",
+        "recordingId": "apple_music:1154268982",
+        "provider": "apple_music",
+        "appleTrackId": "1154268982",
+        "releaseTitle": "Loud & Dirty (The Electro House Collection)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9b/71/4e/9b714e2c-df39-b7c2-a9a4-881336d5a858/mzaf_2567028305187712970.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/make-it-bounce/1154268117?i=1154268982&uo=4",
+        "evidenceLabel": "Apple Music · Loud & Dirty (The Electro House Collection) · Make It Bounce",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1154268117",
+        "appleArtistId": "1034704144",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/make-it-bounce/1154268117",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "STVW"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:26.583Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9b/71/4e/9b714e2c-df39-b7c2-a9a4-881336d5a858/mzaf_2567028305187712970.plus.aac.p.m4a",
+          "sha256": "0ca7bf0d8d69df6ec080bfc198f699d20169f1caf8e287dd1dda2b360ee37ba7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0776c4b9e7b129bbd902d0432233927201ac2fc7eeefed5d5d041c33cb8e9a1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2049801080007887,
+          "checkedAt": "2026-12-18T06:25:26.583Z",
+          "recordingId": "apple_music:1154268982",
+          "artist": "STVW",
+          "song": "Make It Bounce",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/9b/71/4e/9b714e2c-df39-b7c2-a9a4-881336d5a858/mzaf_2567028305187712970.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08f86a8cdffe7a6182a007a32dca02f0a63e30dc044cf45a42491bcf07290ddd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f2eadc2b3e6dc55ca0f7772639557df666caa2547efae2a35a06fd185a848c2"
+      }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Quintin",
+        "song": "Toy Story (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/39/e4/e039e414-aab3-87ba-48b2-035824310897/mzaf_16036784779833343294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d5/ec/77/d5ec77be-5b39-3059-84c4-3f2fe5e9ab7e/V4HttpAssetRepositoryClient-ticket.rbeelrji.jpg-516771174955162397.jpg/600x600bb.jpg",
+        "release_date": "2012-04-16",
+        "duration_sec": "367.501",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/toy-story-original-mix/533379181?i=533379188&uo=4",
+        "source_url": "https://music.apple.com/us/album/toy-story-original-mix/533379181?i=533379188&uo=4",
+        "recording_id": "apple_music:533379188",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Quintin",
+        "song": "Toy Story (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/toy-story-original-mix/533379181?i=533379188&uo=4",
+        "recordingId": "apple_music:533379188",
+        "provider": "apple_music",
+        "appleTrackId": "533379188",
+        "releaseTitle": "Electro House 2012",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/39/e4/e039e414-aab3-87ba-48b2-035824310897/mzaf_16036784779833343294.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/toy-story-original-mix/533379181?i=533379188&uo=4",
+        "evidenceLabel": "Apple Music · Electro House 2012 · Toy Story (Original Mix)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "533379181",
+        "appleArtistId": "1509078354",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/toy-story-original-mix/533379181",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Quintin"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:23.997Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/39/e4/e039e414-aab3-87ba-48b2-035824310897/mzaf_16036784779833343294.plus.aac.p.m4a",
+          "sha256": "e6f8de0e70fdb155302997cfbdbeab25fe5915a49b66f62f55038b9f25569027",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c5e2db99816b3ca987a1d844262bfbf9fb45ff4482b20073631ccc3ed5fd0e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1310389710074262,
+          "checkedAt": "2026-12-18T06:25:23.997Z",
+          "recordingId": "apple_music:533379188",
+          "artist": "Quintin",
+          "song": "Toy Story (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/39/e4/e039e414-aab3-87ba-48b2-035824310897/mzaf_16036784779833343294.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a27cb0f441be2292690c2f29648881a9c60c87ed864afea3944eb65c119c0fbe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7f2eadc2b3e6dc55ca0f7772639557df666caa2547efae2a35a06fd185a848c2"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:14:43.982Z",
+  "checkedAt": "2026-12-18T06:25:26.583Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:590419082",

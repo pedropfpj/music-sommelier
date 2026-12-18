@@ -2717,12 +2717,732 @@
         "anchorArtistName": "Veak",
         "anchorTrackName": "Face the Storm"
       }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Decrypt",
+        "song": "Cartoons",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0e/f1/9d/0ef19d14-5238-a8f4-9b8a-5adff077f00e/mzaf_18314001356192189209.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/45/af/54/45af549c-a29d-ff69-f6c0-78961e3ef76d/cover_10114685.jpg/600x600bb.jpg",
+        "release_date": "2016-12-12",
+        "duration_sec": "258.333",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cartoons/1174284362?i=1174285300&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cartoons/1174284362?i=1174285300&uo=4",
+        "recording_id": "apple_music:1174285300",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Decrypt",
+        "song": "Cartoons",
+        "recordingUrl": "https://music.apple.com/gb/album/cartoons/1174284362?i=1174285300&uo=4",
+        "recordingId": "apple_music:1174285300",
+        "provider": "apple_music",
+        "appleTrackId": "1174285300",
+        "releaseTitle": "Jump up Injection, Vol. 28",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0e/f1/9d/0ef19d14-5238-a8f4-9b8a-5adff077f00e/mzaf_18314001356192189209.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cartoons/1174284362?i=1174285300&uo=4",
+        "evidenceLabel": "Apple Music · Jump up Injection, Vol. 28 · Cartoons",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1174284362",
+        "appleArtistId": "373442361",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/cartoons/1174284362",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Decrypt"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:08.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0e/f1/9d/0ef19d14-5238-a8f4-9b8a-5adff077f00e/mzaf_18314001356192189209.plus.aac.p.m4a",
+          "sha256": "3b4a59a5f765d5fb16d0d868b512142d7c55d2e23746660e572081bebc458266",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cee110966b92eaadbc2ff72caa4be0d365f3349c9cf5a6810e2b2c0b57676e96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2717908190138423,
+          "checkedAt": "2026-12-18T06:04:08.721Z",
+          "recordingId": "apple_music:1174285300",
+          "artist": "Decrypt",
+          "song": "Cartoons",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0e/f1/9d/0ef19d14-5238-a8f4-9b8a-5adff077f00e/mzaf_18314001356192189209.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4efec2cb95967613b95424b565bb2f790dec64c3b574ab295412d0d05634bdd5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Bass Shock",
+        "song": "Golden City",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f3/d7/2a/f3d72ab1-d6c0-b03c-8b33-9c5a43f4c5ee/mzaf_1030981566387054503.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/85/7b/50/857b505c-c245-730d-c0af-8e8964508aac/cover_10113589.jpg/600x600bb.jpg",
+        "release_date": "2016-11-07",
+        "duration_sec": "263.329",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/golden-city/1174290187?i=1174290865&uo=4",
+        "source_url": "https://music.apple.com/gb/album/golden-city/1174290187?i=1174290865&uo=4",
+        "recording_id": "apple_music:1174290865",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Bass Shock",
+        "song": "Golden City",
+        "recordingUrl": "https://music.apple.com/gb/album/golden-city/1174290187?i=1174290865&uo=4",
+        "recordingId": "apple_music:1174290865",
+        "provider": "apple_music",
+        "appleTrackId": "1174290865",
+        "releaseTitle": "Jump up Injection, Vol. 27",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f3/d7/2a/f3d72ab1-d6c0-b03c-8b33-9c5a43f4c5ee/mzaf_1030981566387054503.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/golden-city/1174290187?i=1174290865&uo=4",
+        "evidenceLabel": "Apple Music · Jump up Injection, Vol. 27 · Golden City",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1174290187",
+        "appleArtistId": "208341105",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/golden-city/1174290187",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bass Shock"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:05.097Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f3/d7/2a/f3d72ab1-d6c0-b03c-8b33-9c5a43f4c5ee/mzaf_1030981566387054503.plus.aac.p.m4a",
+          "sha256": "1d56be5f0cd84b9041efdb867a50601c55e45f941b64a03f90de4da687d1c7e4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36625aa40e1085b4160ce8ab040e6326902ccc81370923b8beccaff448cbccc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2537392489917614,
+          "checkedAt": "2026-12-18T06:04:05.097Z",
+          "recordingId": "apple_music:1174290865",
+          "artist": "Bass Shock",
+          "song": "Golden City",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f3/d7/2a/f3d72ab1-d6c0-b03c-8b33-9c5a43f4c5ee/mzaf_1030981566387054503.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "18b309c615951cc267c6a3faa9123f0f41ddda59183209fa3bf99a89cb782810",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Fretman",
+        "song": "Grasshopper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7e/f6/c7/7ef6c7b7-a1e2-5da3-0f3c-aefb87c0e0e0/mzaf_6974104622634056162.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/85/7b/50/857b505c-c245-730d-c0af-8e8964508aac/cover_10113589.jpg/600x600bb.jpg",
+        "release_date": "2016-10-31",
+        "duration_sec": "274.635",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/grasshopper/1174290187?i=1174290868&uo=4",
+        "source_url": "https://music.apple.com/gb/album/grasshopper/1174290187?i=1174290868&uo=4",
+        "recording_id": "apple_music:1174290868",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Fretman",
+        "song": "Grasshopper",
+        "recordingUrl": "https://music.apple.com/gb/album/grasshopper/1174290187?i=1174290868&uo=4",
+        "recordingId": "apple_music:1174290868",
+        "provider": "apple_music",
+        "appleTrackId": "1174290868",
+        "releaseTitle": "Jump up Injection, Vol. 27",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7e/f6/c7/7ef6c7b7-a1e2-5da3-0f3c-aefb87c0e0e0/mzaf_6974104622634056162.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/grasshopper/1174290187?i=1174290868&uo=4",
+        "evidenceLabel": "Apple Music · Jump up Injection, Vol. 27 · Grasshopper",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1174290187",
+        "appleArtistId": "388361245",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/grasshopper/1174290187",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fretman"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:06.918Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7e/f6/c7/7ef6c7b7-a1e2-5da3-0f3c-aefb87c0e0e0/mzaf_6974104622634056162.plus.aac.p.m4a",
+          "sha256": "99671f18a80d889c018332e790e3a30c233ef923ca8add89d741f660fbae8af7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36625aa40e1085b4160ce8ab040e6326902ccc81370923b8beccaff448cbccc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.213013404969274,
+          "checkedAt": "2026-12-18T06:04:06.918Z",
+          "recordingId": "apple_music:1174290868",
+          "artist": "Fretman",
+          "song": "Grasshopper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/7e/f6/c7/7ef6c7b7-a1e2-5da3-0f3c-aefb87c0e0e0/mzaf_6974104622634056162.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "403a815185d28c07f16b4d8502687c56ecf1cddb9572ebb7f9799d0e9385dcb3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "R3dX",
+        "song": "Double Dip",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b5/66/66/b56666b2-c1a3-cbfa-1a32-924f90edc139/mzaf_5760149225546356908.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/85/7b/50/857b505c-c245-730d-c0af-8e8964508aac/cover_10113589.jpg/600x600bb.jpg",
+        "release_date": "2016-12-26",
+        "duration_sec": "263.314",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/double-dip/1174290187?i=1174290873&uo=4",
+        "source_url": "https://music.apple.com/gb/album/double-dip/1174290187?i=1174290873&uo=4",
+        "recording_id": "apple_music:1174290873",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "R3dX",
+        "song": "Double Dip",
+        "recordingUrl": "https://music.apple.com/gb/album/double-dip/1174290187?i=1174290873&uo=4",
+        "recordingId": "apple_music:1174290873",
+        "provider": "apple_music",
+        "appleTrackId": "1174290873",
+        "releaseTitle": "Jump up Injection, Vol. 27",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b5/66/66/b56666b2-c1a3-cbfa-1a32-924f90edc139/mzaf_5760149225546356908.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/double-dip/1174290187?i=1174290873&uo=4",
+        "evidenceLabel": "Apple Music · Jump up Injection, Vol. 27 · Double Dip",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1174290187",
+        "appleArtistId": "1054471124",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/double-dip/1174290187",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "R3dX"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:10.582Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b5/66/66/b56666b2-c1a3-cbfa-1a32-924f90edc139/mzaf_5760149225546356908.plus.aac.p.m4a",
+          "sha256": "4edb8f78a69c936cfc662fece6408527177910e4c88aff1094fbea5c0b1e9991",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36625aa40e1085b4160ce8ab040e6326902ccc81370923b8beccaff448cbccc9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3003985120204034,
+          "checkedAt": "2026-12-18T06:04:10.582Z",
+          "recordingId": "apple_music:1174290873",
+          "artist": "R3dX",
+          "song": "Double Dip",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/b5/66/66/b56666b2-c1a3-cbfa-1a32-924f90edc139/mzaf_5760149225546356908.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bbf157da77d05584ebc1446467432c7e7be76fdeda73f08751dc0b0dc292365",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Aliman",
+        "song": "Bass Bad",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/4a/9e/10/4a9e1081-1d71-fe02-01a3-cc8ac745c46b/mzaf_7343670470529779817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/c3/51/9ec3516b-22de-57a1-6361-42fbbfad83a8/cover_10116755.jpg/600x600bb.jpg",
+        "release_date": "2017-02-27",
+        "duration_sec": "264.003",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bass-bad/1205884116?i=1205884881&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bass-bad/1205884116?i=1205884881&uo=4",
+        "recording_id": "apple_music:1205884881",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Aliman",
+        "song": "Bass Bad",
+        "recordingUrl": "https://music.apple.com/gb/album/bass-bad/1205884116?i=1205884881&uo=4",
+        "recordingId": "apple_music:1205884881",
+        "provider": "apple_music",
+        "appleTrackId": "1205884881",
+        "releaseTitle": "Jump up Injection, Vol. 29",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/4a/9e/10/4a9e1081-1d71-fe02-01a3-cc8ac745c46b/mzaf_7343670470529779817.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bass-bad/1205884116?i=1205884881&uo=4",
+        "evidenceLabel": "Apple Music · Jump up Injection, Vol. 29 · Bass Bad",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1205884116",
+        "appleArtistId": "385097201",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/bass-bad/1205884116",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aliman"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:07.164Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/4a/9e/10/4a9e1081-1d71-fe02-01a3-cc8ac745c46b/mzaf_7343670470529779817.plus.aac.p.m4a",
+          "sha256": "c76f5f3d2c07d167d757a565c4f5de6693a7a3dd3b2e6ffdfb1671400eafb78b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a05ab0539b64da2e594b75d3c00001844e5a3ab4600872ae1c77466b3c715b07",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3003219760000913,
+          "checkedAt": "2026-12-18T06:04:07.164Z",
+          "recordingId": "apple_music:1205884881",
+          "artist": "Aliman",
+          "song": "Bass Bad",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview82/v4/4a/9e/10/4a9e1081-1d71-fe02-01a3-cc8ac745c46b/mzaf_7343670470529779817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bc4a569e62b71834e1268c93196ed98e7101cc7bc45c1b6826a27cee7e9a1ac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Exploid",
+        "song": "Highly Addictive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/22/65/2c/22652c0b-e698-a6cb-0605-7768e4339726/mzaf_8358013496142379760.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/c3/51/9ec3516b-22de-57a1-6361-42fbbfad83a8/cover_10116755.jpg/600x600bb.jpg",
+        "release_date": "2017-01-30",
+        "duration_sec": "279.775",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/highly-addictive/1205884116?i=1205884895&uo=4",
+        "source_url": "https://music.apple.com/gb/album/highly-addictive/1205884116?i=1205884895&uo=4",
+        "recording_id": "apple_music:1205884895",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Exploid",
+        "song": "Highly Addictive",
+        "recordingUrl": "https://music.apple.com/gb/album/highly-addictive/1205884116?i=1205884895&uo=4",
+        "recordingId": "apple_music:1205884895",
+        "provider": "apple_music",
+        "appleTrackId": "1205884895",
+        "releaseTitle": "Jump up Injection, Vol. 29",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/22/65/2c/22652c0b-e698-a6cb-0605-7768e4339726/mzaf_8358013496142379760.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/highly-addictive/1205884116?i=1205884895&uo=4",
+        "evidenceLabel": "Apple Music · Jump up Injection, Vol. 29 · Highly Addictive",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1205884116",
+        "appleArtistId": "740848617",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/highly-addictive/1205884116",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Exploid"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:05.203Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/22/65/2c/22652c0b-e698-a6cb-0605-7768e4339726/mzaf_8358013496142379760.plus.aac.p.m4a",
+          "sha256": "3493bc1c12d3a61080527ca86a34390806fd40978fb3f26d3f7057e9fc339bf4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a05ab0539b64da2e594b75d3c00001844e5a3ab4600872ae1c77466b3c715b07",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309063731017413,
+          "checkedAt": "2026-12-18T06:04:05.203Z",
+          "recordingId": "apple_music:1205884895",
+          "artist": "Exploid",
+          "song": "Highly Addictive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/22/65/2c/22652c0b-e698-a6cb-0605-7768e4339726/mzaf_8358013496142379760.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "65c173d11eb761a3ee5ee2e29b5e0f03253b4b2557bcdf3a1fc0dddd23fa3bec",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Dotronix",
+        "song": "Motion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/40/5f/77/405f77fa-ebba-9f17-0e99-d96b778742c9/mzaf_4497758659135848499.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/f1/4f/a3f14fc6-c55b-7d01-f982-6d2a75a2ca85/cover_10124318.jpg/600x600bb.jpg",
+        "release_date": "2017-07-24",
+        "duration_sec": "318.171",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/motion/1263463111?i=1263463199&uo=4",
+        "source_url": "https://music.apple.com/gb/album/motion/1263463111?i=1263463199&uo=4",
+        "recording_id": "apple_music:1263463199",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Dotronix",
+        "song": "Motion",
+        "recordingUrl": "https://music.apple.com/gb/album/motion/1263463111?i=1263463199&uo=4",
+        "recordingId": "apple_music:1263463199",
+        "provider": "apple_music",
+        "appleTrackId": "1263463199",
+        "releaseTitle": "Jump Up Injection, Vol. 32",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/40/5f/77/405f77fa-ebba-9f17-0e99-d96b778742c9/mzaf_4497758659135848499.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/motion/1263463111?i=1263463199&uo=4",
+        "evidenceLabel": "Apple Music · Jump Up Injection, Vol. 32 · Motion",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1263463111",
+        "appleArtistId": "1121226563",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/motion/1263463111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dotronix"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:08.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/40/5f/77/405f77fa-ebba-9f17-0e99-d96b778742c9/mzaf_4497758659135848499.plus.aac.p.m4a",
+          "sha256": "846029031bed1e9750327e87acf2b5da3a9e957a14dc07641eb99f4aed4fb271",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b97d1dc68806aac56090518ee84859d2969060282dd42fb77407cb9b788b1cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.393490042996377,
+          "checkedAt": "2026-12-18T06:04:08.817Z",
+          "recordingId": "apple_music:1263463199",
+          "artist": "Dotronix",
+          "song": "Motion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/40/5f/77/405f77fa-ebba-9f17-0e99-d96b778742c9/mzaf_4497758659135848499.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bac8a0f65fd9e2205c6461f30f43ac996207191aa40031d3700f19e8cebdf2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Handcutz",
+        "song": "Cyclops",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6d/b3/ab/6db3abd2-a0af-0584-9d77-307f601e38a9/mzaf_5360272031562058690.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/f1/4f/a3f14fc6-c55b-7d01-f982-6d2a75a2ca85/cover_10124318.jpg/600x600bb.jpg",
+        "release_date": "2017-09-04",
+        "duration_sec": "258.667",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cyclops/1263463111?i=1263463200&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cyclops/1263463111?i=1263463200&uo=4",
+        "recording_id": "apple_music:1263463200",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Handcutz",
+        "song": "Cyclops",
+        "recordingUrl": "https://music.apple.com/gb/album/cyclops/1263463111?i=1263463200&uo=4",
+        "recordingId": "apple_music:1263463200",
+        "provider": "apple_music",
+        "appleTrackId": "1263463200",
+        "releaseTitle": "Jump Up Injection, Vol. 32",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6d/b3/ab/6db3abd2-a0af-0584-9d77-307f601e38a9/mzaf_5360272031562058690.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cyclops/1263463111?i=1263463200&uo=4",
+        "evidenceLabel": "Apple Music · Jump Up Injection, Vol. 32 · Cyclops",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1263463111",
+        "appleArtistId": "808840392",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/cyclops/1263463111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Handcutz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:08.831Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6d/b3/ab/6db3abd2-a0af-0584-9d77-307f601e38a9/mzaf_5360272031562058690.plus.aac.p.m4a",
+          "sha256": "1686b65d46b30f023554cb0c56325c62a2c0fba295d48962d1ab7561d284b036",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b97d1dc68806aac56090518ee84859d2969060282dd42fb77407cb9b788b1cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186233699999402,
+          "checkedAt": "2026-12-18T06:04:08.831Z",
+          "recordingId": "apple_music:1263463200",
+          "artist": "Handcutz",
+          "song": "Cyclops",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/6d/b3/ab/6db3abd2-a0af-0584-9d77-307f601e38a9/mzaf_5360272031562058690.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "033a3254eb2d50a3184f1d507210c3be7fe5b1cbc1a433b7b11e434bdbda2c55",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6109c9313dc8200f429a5af7dc424a7d50f816f6c73dcb89bc5b688aaba2e7d5"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T04:57:36.540Z",
+  "checkedAt": "2026-12-18T06:04:10.582Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1205899819",

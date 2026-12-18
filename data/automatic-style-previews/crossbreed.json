@@ -2551,12 +2551,858 @@
         "anchorArtistName": "The Outside Agency",
         "anchorTrackName": "Forest Children"
       }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Lucio De Rimanez",
+        "song": "Rising of Rhinos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/22/23/c1/2223c13b-f013-59f3-f4c4-0e86a563da15/mzaf_6424404815624455649.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/ce/e6/abcee6f3-5130-b36a-8d6f-ac0da7ff4ab0/8790001189614.png/600x600bb.jpg",
+        "release_date": "2010-01-18",
+        "duration_sec": "448.632",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://futuresicknessrecords.bandcamp.com/album/sick008-lucio-de-rimanez",
+        "source_url": "https://music.apple.com/us/album/rising-of-rhinos/1126365352?i=1126365493&uo=4",
+        "recording_id": "apple_music:1126365493",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Lucio De Rimanez",
+        "song": "Rising of Rhinos",
+        "recordingUrl": "https://music.apple.com/us/album/rising-of-rhinos/1126365352?i=1126365493&uo=4",
+        "recordingId": "apple_music:1126365493",
+        "provider": "apple_music",
+        "appleTrackId": "1126365493",
+        "releaseTitle": "Best of 10 Years Future Sickness Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/22/23/c1/2223c13b-f013-59f3-f4c4-0e86a563da15/mzaf_6424404815624455649.plus.aac.p.m4a",
+        "evidenceUrl": "https://futuresicknessrecords.bandcamp.com/album/sick008-lucio-de-rimanez",
+        "evidenceLabel": "Bandcamp · SICK008 - Lucio De Rimanez · crossbreed · Lucio De Rimanez — Rising Of Rhinos",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1126365352",
+        "appleArtistId": "279692641",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rising-of-rhinos/1126365352",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lucio De Rimanez"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:07.743Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/22/23/c1/2223c13b-f013-59f3-f4c4-0e86a563da15/mzaf_6424404815624455649.plus.aac.p.m4a",
+          "sha256": "059124fb3df714009ca768ec48469ba45624a390c4f8c9cca214378ed2c3d599",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4da9ee5c90e831ed9def5ca8bafaf437b9e5adb42c7ef7f490588d466b648239",
+          "width": 583,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.25886255599429,
+          "checkedAt": "2026-12-18T06:21:07.743Z",
+          "recordingId": "apple_music:1126365493",
+          "artist": "Lucio De Rimanez",
+          "song": "Rising of Rhinos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/22/23/c1/2223c13b-f013-59f3-f4c4-0e86a563da15/mzaf_6424404815624455649.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b39fac3f7821d8f4adaeef8a699d328a3b05ba431f0ee4de3a662a331ae0cb8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3c4c6230fc31d56cf46993fca500f89c863e98d580208f09db21df5a7d33ccf2",
+        "publisherSha256": "aeaadd73b555127d260ac6b9493ae1e720b43d88d716791b5a588ea4169c178d",
+        "publisherCredit": "Lucio De Rimanez",
+        "publisherSeconds": 448,
+        "publisherTrackUrl": "https://futuresicknessrecords.bandcamp.com/track/lucio-de-rimanez-rising-of-rhinos"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Damage Inc",
+        "song": "Blackball",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/54/d8/1b/54d81bbb-9a35-d2d0-3d80-359b08b238c9/mzaf_6765195638178703331.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/ce/e6/abcee6f3-5130-b36a-8d6f-ac0da7ff4ab0/8790001189614.png/600x600bb.jpg",
+        "release_date": "2016-02-19",
+        "duration_sec": "263.182",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://futuresicknessrecords.bandcamp.com/album/best-of-10-years-future-sickness-records",
+        "source_url": "https://music.apple.com/us/album/blackball/1126365352?i=1126365496&uo=4",
+        "recording_id": "apple_music:1126365496",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Damage Inc",
+        "song": "Blackball",
+        "recordingUrl": "https://music.apple.com/us/album/blackball/1126365352?i=1126365496&uo=4",
+        "recordingId": "apple_music:1126365496",
+        "provider": "apple_music",
+        "appleTrackId": "1126365496",
+        "releaseTitle": "Best of 10 Years Future Sickness Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/54/d8/1b/54d81bbb-9a35-d2d0-3d80-359b08b238c9/mzaf_6765195638178703331.plus.aac.p.m4a",
+        "evidenceUrl": "https://futuresicknessrecords.bandcamp.com/album/best-of-10-years-future-sickness-records",
+        "evidenceLabel": "Bandcamp · Best of 10 years Future Sickness Records · crossbreed · Damage Inc — Blackball",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1126365352",
+        "appleArtistId": "422032984",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/blackball/1126365352",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Damage Inc"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:06.209Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/54/d8/1b/54d81bbb-9a35-d2d0-3d80-359b08b238c9/mzaf_6765195638178703331.plus.aac.p.m4a",
+          "sha256": "f6d9526726f093bbead17424f23c560d105bbaf99776a57697d50565cf6750b6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4da9ee5c90e831ed9def5ca8bafaf437b9e5adb42c7ef7f490588d466b648239",
+          "width": 583,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2653151310027995,
+          "checkedAt": "2026-12-18T06:21:06.209Z",
+          "recordingId": "apple_music:1126365496",
+          "artist": "Damage Inc",
+          "song": "Blackball",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/54/d8/1b/54d81bbb-9a35-d2d0-3d80-359b08b238c9/mzaf_6765195638178703331.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bd9ef20d3acc7b7ba20f26861e2943e7766d00f6d7cbe5055121d2cf69b371a4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3c4c6230fc31d56cf46993fca500f89c863e98d580208f09db21df5a7d33ccf2",
+        "publisherSha256": "cdfc8c19539aae58fbc2ac92a69176a7d39e42a8f5362a5957f65d7870e311ed",
+        "publisherCredit": "Damage Inc",
+        "publisherSeconds": 263,
+        "publisherTrackUrl": "https://futuresicknessrecords.bandcamp.com/track/damage-inc-blackball"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Shmidoo",
+        "song": "Autopsy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/6c/e5/7b6ce566-54fe-8498-f0de-0239374d8505/mzaf_1183633690629330570.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/ce/e6/abcee6f3-5130-b36a-8d6f-ac0da7ff4ab0/8790001189614.png/600x600bb.jpg",
+        "release_date": "2015-08-10",
+        "duration_sec": "368.244",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://futuresicknessrecords.bandcamp.com/album/sickdig044-shmidoo",
+        "source_url": "https://music.apple.com/us/album/autopsy/1126365352?i=1126365506&uo=4",
+        "recording_id": "apple_music:1126365506",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Shmidoo",
+        "song": "Autopsy",
+        "recordingUrl": "https://music.apple.com/us/album/autopsy/1126365352?i=1126365506&uo=4",
+        "recordingId": "apple_music:1126365506",
+        "provider": "apple_music",
+        "appleTrackId": "1126365506",
+        "releaseTitle": "Best of 10 Years Future Sickness Records",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/6c/e5/7b6ce566-54fe-8498-f0de-0239374d8505/mzaf_1183633690629330570.plus.aac.p.m4a",
+        "evidenceUrl": "https://futuresicknessrecords.bandcamp.com/album/sickdig044-shmidoo",
+        "evidenceLabel": "Bandcamp · SICKDIG044 - Shmidoo · crossbreed · Shmidoo — Autopsy",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1126365352",
+        "appleArtistId": "638259048",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/autopsy/1126365352",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shmidoo"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:06.106Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/6c/e5/7b6ce566-54fe-8498-f0de-0239374d8505/mzaf_1183633690629330570.plus.aac.p.m4a",
+          "sha256": "544af03e75b39d9a97e2a473e89386950d81e9307d98afc5dcda425606deb686",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4da9ee5c90e831ed9def5ca8bafaf437b9e5adb42c7ef7f490588d466b648239",
+          "width": 583,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.211487617987428,
+          "checkedAt": "2026-12-18T06:21:06.106Z",
+          "recordingId": "apple_music:1126365506",
+          "artist": "Shmidoo",
+          "song": "Autopsy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/6c/e5/7b6ce566-54fe-8498-f0de-0239374d8505/mzaf_1183633690629330570.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8525e00619a98323542736f013433e23ad99dc7636f5709ef2d5f77ae1830e50",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3c4c6230fc31d56cf46993fca500f89c863e98d580208f09db21df5a7d33ccf2",
+        "publisherSha256": "475dacd8d0ee4973bddd9cda690df60f2f7223802f172b501d8e695c90089278",
+        "publisherCredit": "Shmidoo",
+        "publisherSeconds": 368,
+        "publisherTrackUrl": "https://futuresicknessrecords.bandcamp.com/track/shmidoo-autopsy"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "AGONETIK",
+        "song": "Carbine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/04/48/7204486f-c479-f3fb-66d0-95f47b367aa8/mzaf_12972207339187858727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/d8/03/85d803a2-e35b-905c-6b6e-9068b383b1a2/bigup13690032.jpg/600x600bb.jpg",
+        "release_date": "2023-10-09",
+        "duration_sec": "256.72",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "source_url": "https://music.apple.com/us/album/carbine/1709055360?i=1709055361&uo=4",
+        "recording_id": "apple_music:1709055361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "AGONETIK",
+        "song": "Carbine",
+        "recordingUrl": "https://music.apple.com/us/album/carbine/1709055360?i=1709055361&uo=4",
+        "recordingId": "apple_music:1709055361",
+        "provider": "apple_music",
+        "appleTrackId": "1709055361",
+        "releaseTitle": "CLANG-O-RAMA",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/04/48/7204486f-c479-f3fb-66d0-95f47b367aa8/mzaf_12972207339187858727.plus.aac.p.m4a",
+        "evidenceUrl": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "evidenceLabel": "Bandcamp · CLANG-O-RAMA · crossbreed · AGONETIK — Carbine",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709055360",
+        "appleArtistId": "1663884346",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/carbine/1709055360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AGONETIK"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:18.867Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/04/48/7204486f-c479-f3fb-66d0-95f47b367aa8/mzaf_12972207339187858727.plus.aac.p.m4a",
+          "sha256": "04ed7bb99c5bebfea944926395cb751a6795d1f4516bf80772c86fef0fad678f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64dde66a8d76f3ed44f2fdf3bd559ef0f734ca906410f0e9ec0fa03525fe96e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2606302679706074,
+          "checkedAt": "2026-12-18T06:16:18.867Z",
+          "recordingId": "apple_music:1709055361",
+          "artist": "AGONETIK",
+          "song": "Carbine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/04/48/7204486f-c479-f3fb-66d0-95f47b367aa8/mzaf_12972207339187858727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "01fc27dce1f62fa296eca8d3ece1303dda3c7592f4493408343a0390efa297cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "567ef8c366e060d6c59cc0a1ae816c4fd959df523612badd1b2cb9261d5145e1",
+        "publisherSha256": "6ade10ae02d6e17823ae4629789f85d6189c395215623656a279108932ad4bb6",
+        "publisherCredit": "AGONETIK",
+        "publisherSeconds": 256,
+        "publisherTrackUrl": "https://aggressionaudio.bandcamp.com/track/carbine"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Holly",
+        "song": "Raise your fist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a6/8b/44/a68b445d-0de2-798c-4d3f-d0f0c002c17b/mzaf_7571446788411987717.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/d8/03/85d803a2-e35b-905c-6b6e-9068b383b1a2/bigup13690032.jpg/600x600bb.jpg",
+        "release_date": "2023-10-09",
+        "duration_sec": "295.166",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "source_url": "https://music.apple.com/us/album/raise-your-fist/1709055360?i=1709055362&uo=4",
+        "recording_id": "apple_music:1709055362",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Holly",
+        "song": "Raise your fist",
+        "recordingUrl": "https://music.apple.com/us/album/raise-your-fist/1709055360?i=1709055362&uo=4",
+        "recordingId": "apple_music:1709055362",
+        "provider": "apple_music",
+        "appleTrackId": "1709055362",
+        "releaseTitle": "CLANG-O-RAMA",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a6/8b/44/a68b445d-0de2-798c-4d3f-d0f0c002c17b/mzaf_7571446788411987717.plus.aac.p.m4a",
+        "evidenceUrl": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "evidenceLabel": "Bandcamp · CLANG-O-RAMA · crossbreed · Holly — Raise your fist",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709055360",
+        "appleArtistId": "1414994112",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raise-your-fist/1709055360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Holly"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:18.635Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a6/8b/44/a68b445d-0de2-798c-4d3f-d0f0c002c17b/mzaf_7571446788411987717.plus.aac.p.m4a",
+          "sha256": "ec65e2acbdf8dc674e7c57e916a8c3b8248ff23a60c8a182ad441e64cd4b2e64",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64dde66a8d76f3ed44f2fdf3bd559ef0f734ca906410f0e9ec0fa03525fe96e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3220623529991684,
+          "checkedAt": "2026-12-18T06:16:18.635Z",
+          "recordingId": "apple_music:1709055362",
+          "artist": "Holly",
+          "song": "Raise your fist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a6/8b/44/a68b445d-0de2-798c-4d3f-d0f0c002c17b/mzaf_7571446788411987717.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c2e7add66e2a5b081f083c3136872a7e0e1d009f21633dd3292e7edb92788ba5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "567ef8c366e060d6c59cc0a1ae816c4fd959df523612badd1b2cb9261d5145e1",
+        "publisherSha256": "6ade10ae02d6e17823ae4629789f85d6189c395215623656a279108932ad4bb6",
+        "publisherCredit": "Holly",
+        "publisherSeconds": 295,
+        "publisherTrackUrl": "https://aggressionaudio.bandcamp.com/track/raise-your-fist"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Sunkt8",
+        "song": "Garden",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/3c/69/de3c6957-edf9-2b00-8fff-406b31e3ff47/mzaf_3997916855499334501.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/d8/03/85d803a2-e35b-905c-6b6e-9068b383b1a2/bigup13690032.jpg/600x600bb.jpg",
+        "release_date": "2023-10-09",
+        "duration_sec": "226.97",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "source_url": "https://music.apple.com/us/album/garden/1709055360?i=1709055363&uo=4",
+        "recording_id": "apple_music:1709055363",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Sunkt8",
+        "song": "Garden",
+        "recordingUrl": "https://music.apple.com/us/album/garden/1709055360?i=1709055363&uo=4",
+        "recordingId": "apple_music:1709055363",
+        "provider": "apple_music",
+        "appleTrackId": "1709055363",
+        "releaseTitle": "CLANG-O-RAMA",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/3c/69/de3c6957-edf9-2b00-8fff-406b31e3ff47/mzaf_3997916855499334501.plus.aac.p.m4a",
+        "evidenceUrl": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "evidenceLabel": "Bandcamp · CLANG-O-RAMA · crossbreed · Sunkt8 — Garden",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709055360",
+        "appleArtistId": "1502191524",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/garden/1709055360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunkt8"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:18.675Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/3c/69/de3c6957-edf9-2b00-8fff-406b31e3ff47/mzaf_3997916855499334501.plus.aac.p.m4a",
+          "sha256": "7fd1a4dd2add16b9317d60a576fc7087080945b6e11fe56b026d692556e8f780",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64dde66a8d76f3ed44f2fdf3bd559ef0f734ca906410f0e9ec0fa03525fe96e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1950712110356565,
+          "checkedAt": "2026-12-18T06:16:18.675Z",
+          "recordingId": "apple_music:1709055363",
+          "artist": "Sunkt8",
+          "song": "Garden",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/3c/69/de3c6957-edf9-2b00-8fff-406b31e3ff47/mzaf_3997916855499334501.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62be2433820525978fa6e66d9fbaa9cf861e4607b217459d85fe6d8806602884",
+          "playbackRate": 3
+        },
+        "metadataSha256": "567ef8c366e060d6c59cc0a1ae816c4fd959df523612badd1b2cb9261d5145e1",
+        "publisherSha256": "6ade10ae02d6e17823ae4629789f85d6189c395215623656a279108932ad4bb6",
+        "publisherCredit": "Sunkt8",
+        "publisherSeconds": 226,
+        "publisherTrackUrl": "https://aggressionaudio.bandcamp.com/track/garden"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Cement Tea",
+        "song": "Self-Consumption",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/4f/96/904f964a-ece6-b58c-be89-ec2751592920/mzaf_1180932813657375672.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/d8/03/85d803a2-e35b-905c-6b6e-9068b383b1a2/bigup13690032.jpg/600x600bb.jpg",
+        "release_date": "2023-10-09",
+        "duration_sec": "273.284",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "source_url": "https://music.apple.com/us/album/self-consumption/1709055360?i=1709055364&uo=4",
+        "recording_id": "apple_music:1709055364",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Cement Tea",
+        "song": "Self-Consumption",
+        "recordingUrl": "https://music.apple.com/us/album/self-consumption/1709055360?i=1709055364&uo=4",
+        "recordingId": "apple_music:1709055364",
+        "provider": "apple_music",
+        "appleTrackId": "1709055364",
+        "releaseTitle": "CLANG-O-RAMA",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/4f/96/904f964a-ece6-b58c-be89-ec2751592920/mzaf_1180932813657375672.plus.aac.p.m4a",
+        "evidenceUrl": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "evidenceLabel": "Bandcamp · CLANG-O-RAMA · crossbreed · Cement Tea — Self-Consumption",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709055360",
+        "appleArtistId": "1606522130",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/self-consumption/1709055360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cement Tea"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:18.763Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/4f/96/904f964a-ece6-b58c-be89-ec2751592920/mzaf_1180932813657375672.plus.aac.p.m4a",
+          "sha256": "8124b0ca7fed2498c4e7ba50575760be588cd9f02c7d26fd6fda5e9cc83267c5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64dde66a8d76f3ed44f2fdf3bd559ef0f734ca906410f0e9ec0fa03525fe96e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2045680869965487,
+          "checkedAt": "2026-12-18T06:16:18.763Z",
+          "recordingId": "apple_music:1709055364",
+          "artist": "Cement Tea",
+          "song": "Self-Consumption",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/90/4f/96/904f964a-ece6-b58c-be89-ec2751592920/mzaf_1180932813657375672.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c1b4bfc7a5c5120fabdf768c00a7b7bc37aa33fd3ccd56e1eae69f4c1ca7e84c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "567ef8c366e060d6c59cc0a1ae816c4fd959df523612badd1b2cb9261d5145e1",
+        "publisherSha256": "6ade10ae02d6e17823ae4629789f85d6189c395215623656a279108932ad4bb6",
+        "publisherCredit": "Cement Tea",
+        "publisherSeconds": 273,
+        "publisherTrackUrl": "https://aggressionaudio.bandcamp.com/track/self-consumption"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Deficit",
+        "song": "Frosty Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/02/1c/4b021cda-b428-22ce-8d61-3edf677c9dbf/mzaf_1798504243141598795.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/d8/03/85d803a2-e35b-905c-6b6e-9068b383b1a2/bigup13690032.jpg/600x600bb.jpg",
+        "release_date": "2023-10-09",
+        "duration_sec": "247.952",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "source_url": "https://music.apple.com/us/album/frosty-love/1709055360?i=1709055365&uo=4",
+        "recording_id": "apple_music:1709055365",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Deficit",
+        "song": "Frosty Love",
+        "recordingUrl": "https://music.apple.com/us/album/frosty-love/1709055360?i=1709055365&uo=4",
+        "recordingId": "apple_music:1709055365",
+        "provider": "apple_music",
+        "appleTrackId": "1709055365",
+        "releaseTitle": "CLANG-O-RAMA",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/02/1c/4b021cda-b428-22ce-8d61-3edf677c9dbf/mzaf_1798504243141598795.plus.aac.p.m4a",
+        "evidenceUrl": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "evidenceLabel": "Bandcamp · CLANG-O-RAMA · crossbreed · Deficit — Frosty Love",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709055360",
+        "appleArtistId": "266587310",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/frosty-love/1709055360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deficit"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:19.897Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/02/1c/4b021cda-b428-22ce-8d61-3edf677c9dbf/mzaf_1798504243141598795.plus.aac.p.m4a",
+          "sha256": "417e653e8d62ad355b17117f099554306f8ce82330654c509912e92dab35d37b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64dde66a8d76f3ed44f2fdf3bd559ef0f734ca906410f0e9ec0fa03525fe96e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.272718512958711,
+          "checkedAt": "2026-12-18T06:16:19.897Z",
+          "recordingId": "apple_music:1709055365",
+          "artist": "Deficit",
+          "song": "Frosty Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/02/1c/4b021cda-b428-22ce-8d61-3edf677c9dbf/mzaf_1798504243141598795.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7386265d0b423470c558ff26afa68dfcb1038592508e4104901b961a160f8a2a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "567ef8c366e060d6c59cc0a1ae816c4fd959df523612badd1b2cb9261d5145e1",
+        "publisherSha256": "6ade10ae02d6e17823ae4629789f85d6189c395215623656a279108932ad4bb6",
+        "publisherCredit": "Deficit",
+        "publisherSeconds": 247,
+        "publisherTrackUrl": "https://aggressionaudio.bandcamp.com/track/frosty-love"
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Milou",
+        "song": "Indigo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/bd/be/12bdbed5-dd32-f237-6ed5-ed63b9627a45/mzaf_2817076221344123266.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/d8/03/85d803a2-e35b-905c-6b6e-9068b383b1a2/bigup13690032.jpg/600x600bb.jpg",
+        "release_date": "2023-10-09",
+        "duration_sec": "288.405",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "source_url": "https://music.apple.com/us/album/indigo/1709055360?i=1709055366&uo=4",
+        "recording_id": "apple_music:1709055366",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Milou",
+        "song": "Indigo",
+        "recordingUrl": "https://music.apple.com/us/album/indigo/1709055360?i=1709055366&uo=4",
+        "recordingId": "apple_music:1709055366",
+        "provider": "apple_music",
+        "appleTrackId": "1709055366",
+        "releaseTitle": "CLANG-O-RAMA",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/bd/be/12bdbed5-dd32-f237-6ed5-ed63b9627a45/mzaf_2817076221344123266.plus.aac.p.m4a",
+        "evidenceUrl": "https://aggressionaudio.bandcamp.com/album/clang-o-rama",
+        "evidenceLabel": "Bandcamp · CLANG-O-RAMA · crossbreed · Milou — Indigo",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1709055360",
+        "appleArtistId": "98722584",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/indigo/1709055360",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Milou"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:21.960Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/bd/be/12bdbed5-dd32-f237-6ed5-ed63b9627a45/mzaf_2817076221344123266.plus.aac.p.m4a",
+          "sha256": "902458b8d69051eeb08720cf5616735b442842b358f8c6a8cee2c70efecbd07b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c64dde66a8d76f3ed44f2fdf3bd559ef0f734ca906410f0e9ec0fa03525fe96e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3206618229801146,
+          "checkedAt": "2026-12-18T06:16:21.960Z",
+          "recordingId": "apple_music:1709055366",
+          "artist": "Milou",
+          "song": "Indigo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/12/bd/be/12bdbed5-dd32-f237-6ed5-ed63b9627a45/mzaf_2817076221344123266.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6557721fcc6a68d41c60eb3d702f9674f0fc70041d38793a502bfbfdeeaf5e59",
+          "playbackRate": 3
+        },
+        "metadataSha256": "567ef8c366e060d6c59cc0a1ae816c4fd959df523612badd1b2cb9261d5145e1",
+        "publisherSha256": "6ade10ae02d6e17823ae4629789f85d6189c395215623656a279108932ad4bb6",
+        "publisherCredit": "Milou",
+        "publisherSeconds": 288,
+        "publisherTrackUrl": "https://aggressionaudio.bandcamp.com/track/indigo"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:19:36.330Z",
+  "checkedAt": "2026-12-18T06:21:07.743Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1710777227",

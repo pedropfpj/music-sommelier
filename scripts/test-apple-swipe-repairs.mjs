@@ -123,7 +123,8 @@ test('all published bindings have verified provider URLs and preserve the bundle
       const title = token(track.artist) + '::' + token(track.song);
       expanded.add(title);
       const tags = track.source_tags?.split(';') || [];
-      if (tags.includes('automatic_variety_20261218b') || tags.includes('rock_editorial_20261218b')) {
+      if (tags.includes('automatic_variety_20261218c') ||
+          tags.includes('automatic_variety_20261218b') || tags.includes('rock_editorial_20261218b')) {
         assert.ok(!tags.includes('apple_swipe_audio_verified'));
         assert.ok(track.recording_id && !depthIds.has(track.recording_id), track.recording_id);
         depthIds.add(track.recording_id);
@@ -167,7 +168,7 @@ test('all published bindings have verified provider URLs and preserve the bundle
   assert.equal(prior.size, 12995);
   assert.equal(previousCatalog.size, 14242);
   assert.equal(releaseIds.size, 1587);
-  assert.equal(depthIds.size, 3642);
+  assert.equal(depthIds.size, 3642 + 774);
   for (const id of depthIds) assert.ok(!releaseIds.has(id), id);
   assert.equal(expanded.size, previousCatalog.size + releaseIds.size + depthIds.size);
   assert.equal(manifest.catalogSummary.titleCount, expanded.size);

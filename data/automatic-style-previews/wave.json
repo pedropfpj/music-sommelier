@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "wave",
-  "checkedAt": "2026-12-18T05:17:31.464Z",
+  "checkedAt": "2026-12-18T06:10:30.682Z",
   "records": [
     {
       "row": {
@@ -5779,6 +5779,996 @@
         "anchorRecordingId": "apple_music:6817385993",
         "anchorArtistName": "Skaen",
         "anchorTrackName": "Vigilance"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Just Connor",
+        "song": "Winter Wave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b1/17/b8b117c7-959d-668a-5bab-c58122361b5d/mzaf_9124304317469619293.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2d/7d/67/2d7d6764-7354-f82f-d37b-8a07e9203797/TERR055.jpg/600x600bb.jpg",
+        "release_date": "2017-08-22",
+        "duration_sec": "200.0",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/winter-wave/1265455386?i=1265455724&uo=4",
+        "source_url": "https://music.apple.com/us/album/winter-wave/1265455386?i=1265455724&uo=4",
+        "recording_id": "apple_music:1265455724",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Just Connor",
+        "song": "Winter Wave",
+        "recordingUrl": "https://music.apple.com/us/album/winter-wave/1265455386?i=1265455724&uo=4",
+        "recordingId": "apple_music:1265455724",
+        "provider": "apple_music",
+        "appleTrackId": "1265455724",
+        "releaseTitle": "Plastician Presents: Wavepool 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b1/17/b8b117c7-959d-668a-5bab-c58122361b5d/mzaf_9124304317469619293.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/winter-wave/1265455386?i=1265455724&uo=4",
+        "evidenceLabel": "Apple Music · Plastician Presents: Wavepool 2 · Winter Wave",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1265455386",
+        "appleArtistId": "1248660672",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/winter-wave/1265455386",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Just Connor"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:31.241Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b1/17/b8b117c7-959d-668a-5bab-c58122361b5d/mzaf_9124304317469619293.plus.aac.p.m4a",
+          "sha256": "7d337153f87fe79859da6b4fbae1c950ea9a23ce09785aa255b7210b7b0afef9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "458395cc646c08ee17941ce82d2631bc0ed58be1fe04ad4a3d5aad06023826f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.189957022992974,
+          "checkedAt": "2026-12-18T06:07:31.241Z",
+          "recordingId": "apple_music:1265455724",
+          "artist": "Just Connor",
+          "song": "Winter Wave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b1/17/b8b117c7-959d-668a-5bab-c58122361b5d/mzaf_9124304317469619293.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "07eb7b208ba54966276f5bd9b1aadaf629dd14da3575f8928e846a0ae9054104",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94215c101e6dbcb3623d6423c6c5bfb957a1c9084da8459a874a52b848d1f2b3"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Plastician",
+        "song": "Wave Machine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/5f/fa/fe5ffa28-b282-8319-e97a-f44fea42ef59/mzaf_15592246984137558000.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f3/f6/b6/f3f6b6fd-19dd-aff8-3b97-4719acf1e03d/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-08-14",
+        "duration_sec": "246.18",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wave-machine/1526904805?i=1526904811&uo=4",
+        "source_url": "https://music.apple.com/us/album/wave-machine/1526904805?i=1526904811&uo=4",
+        "recording_id": "apple_music:1526904811",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Plastician",
+        "song": "Wave Machine",
+        "recordingUrl": "https://music.apple.com/us/album/wave-machine/1526904805?i=1526904811&uo=4",
+        "recordingId": "apple_music:1526904811",
+        "provider": "apple_music",
+        "appleTrackId": "1526904811",
+        "releaseTitle": "Plastician Presents - Wavepool 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/5f/fa/fe5ffa28-b282-8319-e97a-f44fea42ef59/mzaf_15592246984137558000.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wave-machine/1526904805?i=1526904811&uo=4",
+        "evidenceLabel": "Apple Music · Plastician Presents - Wavepool 3 · Wave Machine",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1526904805",
+        "appleArtistId": "282070374",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wave-machine/1526904805",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plastician"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:31.353Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/5f/fa/fe5ffa28-b282-8319-e97a-f44fea42ef59/mzaf_15592246984137558000.plus.aac.p.m4a",
+          "sha256": "89b0cf88ae499bca470bec82e36ac5a490733c5e64a0f6533d6de72f63bb8f5a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e52dc1a5c28d376dff0713d6d132d8c763b04e7602452f90f4061ff74c037d0b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2690905670011996,
+          "checkedAt": "2026-12-18T06:07:31.353Z",
+          "recordingId": "apple_music:1526904811",
+          "artist": "Plastician",
+          "song": "Wave Machine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/5f/fa/fe5ffa28-b282-8319-e97a-f44fea42ef59/mzaf_15592246984137558000.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b06c57c4f5b63648edd69d38d4b27fb2f1279ba0ffcba016b8c2ace3f88f8c6c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94215c101e6dbcb3623d6423c6c5bfb957a1c9084da8459a874a52b848d1f2b3"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Downstate",
+        "song": "Forget U",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d5/c3/31/d5c33165-ee85-e403-1dcb-5ad5dc7670a1/mzaf_4018176848466811380.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e7/40/92/e740927e-ee0c-4b55-b575-354c720c73fe/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-04-27",
+        "duration_sec": "204.706",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/forget-u/1713626100?i=1713626316&uo=4",
+        "source_url": "https://music.apple.com/us/album/forget-u/1713626100?i=1713626316&uo=4",
+        "recording_id": "apple_music:1713626316",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Downstate",
+        "song": "Forget U",
+        "recordingUrl": "https://music.apple.com/us/album/forget-u/1713626100?i=1713626316&uo=4",
+        "recordingId": "apple_music:1713626316",
+        "provider": "apple_music",
+        "appleTrackId": "1713626316",
+        "releaseTitle": "Liquid Ritual, Vol. 01",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d5/c3/31/d5c33165-ee85-e403-1dcb-5ad5dc7670a1/mzaf_4018176848466811380.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/forget-u/1713626100?i=1713626316&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual, Vol. 01 · Forget U",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713626100",
+        "appleArtistId": "207780000",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/forget-u/1713626100",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Downstate"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:35.094Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d5/c3/31/d5c33165-ee85-e403-1dcb-5ad5dc7670a1/mzaf_4018176848466811380.plus.aac.p.m4a",
+          "sha256": "1929a86dd08676a595efda2377e07bca2f26eeb49bb329c92d7fbf8b1d599c6c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3fb1a4f0bde3f0d266bfd4d222d47df5a8827b9dc680efa523e7f46f7bf2881f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.20079410698508,
+          "checkedAt": "2026-12-18T06:07:35.094Z",
+          "recordingId": "apple_music:1713626316",
+          "artist": "Downstate",
+          "song": "Forget U",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d5/c3/31/d5c33165-ee85-e403-1dcb-5ad5dc7670a1/mzaf_4018176848466811380.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc3a854f356c5001f40dd0a219d65baf756dc8767f705ef40eb6f4a452a64f22",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "vowl.",
+        "song": "Let Me Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f4/ae/c5/f4aec5b8-f28c-3064-88d4-8b526151095d/mzaf_2017303397022708095.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/3a/41/293a4171-8835-d608-1d75-21447707d5db/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-05-26",
+        "duration_sec": "152.246",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/let-me-go/1714309071?i=1714309073&uo=4",
+        "source_url": "https://music.apple.com/us/album/let-me-go/1714309071?i=1714309073&uo=4",
+        "recording_id": "apple_music:1714309073",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "vowl.",
+        "song": "Let Me Go",
+        "recordingUrl": "https://music.apple.com/us/album/let-me-go/1714309071?i=1714309073&uo=4",
+        "recordingId": "apple_music:1714309073",
+        "provider": "apple_music",
+        "appleTrackId": "1714309073",
+        "releaseTitle": "Liquid Ritual: Volume 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f4/ae/c5/f4aec5b8-f28c-3064-88d4-8b526151095d/mzaf_2017303397022708095.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/let-me-go/1714309071?i=1714309073&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Volume 3 · Let Me Go",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714309071",
+        "appleArtistId": "1187358477",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/let-me-go/1714309071",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "vowl."
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:37.591Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f4/ae/c5/f4aec5b8-f28c-3064-88d4-8b526151095d/mzaf_2017303397022708095.plus.aac.p.m4a",
+          "sha256": "030b36c56a430b2b240f6eb6e3b3f612697336e9eb556c479bd00449cdda9032",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8cedaf278425a7a42dde9e4f0d735a502cc55cc0e65531197e3ca4f53da7030b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.400414395020256,
+          "checkedAt": "2026-12-18T06:07:37.591Z",
+          "recordingId": "apple_music:1714309073",
+          "artist": "vowl.",
+          "song": "Let Me Go",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f4/ae/c5/f4aec5b8-f28c-3064-88d4-8b526151095d/mzaf_2017303397022708095.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1aec801b3c9cba97f33220470c37fcc5e239dca923c012b18bd11a93a7e59564",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Remnant.Exe",
+        "song": "Subterranea",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/63/82/73/638273ef-86be-5fec-186d-7cebac043725/mzaf_14659059134381019573.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/3a/41/293a4171-8835-d608-1d75-21447707d5db/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-06-09",
+        "duration_sec": "170.769",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/subterranea/1714309071?i=1714309080&uo=4",
+        "source_url": "https://music.apple.com/us/album/subterranea/1714309071?i=1714309080&uo=4",
+        "recording_id": "apple_music:1714309080",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Remnant.Exe",
+        "song": "Subterranea",
+        "recordingUrl": "https://music.apple.com/us/album/subterranea/1714309071?i=1714309080&uo=4",
+        "recordingId": "apple_music:1714309080",
+        "provider": "apple_music",
+        "appleTrackId": "1714309080",
+        "releaseTitle": "Liquid Ritual: Volume 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/63/82/73/638273ef-86be-5fec-186d-7cebac043725/mzaf_14659059134381019573.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/subterranea/1714309071?i=1714309080&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Volume 3 · Subterranea",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714309071",
+        "appleArtistId": "1493206149",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/subterranea/1714309071",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Remnant.Exe"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:37.597Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/63/82/73/638273ef-86be-5fec-186d-7cebac043725/mzaf_14659059134381019573.plus.aac.p.m4a",
+          "sha256": "1906f72d98fe86b9dfdcd3d341b23dbd8deacda86a256acec21e2ac5b439fd06",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8cedaf278425a7a42dde9e4f0d735a502cc55cc0e65531197e3ca4f53da7030b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4837880109831403,
+          "checkedAt": "2026-12-18T06:07:37.597Z",
+          "recordingId": "apple_music:1714309080",
+          "artist": "Remnant.Exe",
+          "song": "Subterranea",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/63/82/73/638273ef-86be-5fec-186d-7cebac043725/mzaf_14659059134381019573.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d4e089ec305156dc7b14023a56cbbd7ac384d9cd64fffeb430f2a28aa559a07",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Floatinurboat",
+        "song": "Take My Hand",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d8/0d/f2/d80df205-0a09-f0fe-f892-3c4fecae23d6/mzaf_11663218560456137841.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/3a/41/293a4171-8835-d608-1d75-21447707d5db/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "120.0",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/take-my-hand/1714309071?i=1714309082&uo=4",
+        "source_url": "https://music.apple.com/us/album/take-my-hand/1714309071?i=1714309082&uo=4",
+        "recording_id": "apple_music:1714309082",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Floatinurboat",
+        "song": "Take My Hand",
+        "recordingUrl": "https://music.apple.com/us/album/take-my-hand/1714309071?i=1714309082&uo=4",
+        "recordingId": "apple_music:1714309082",
+        "provider": "apple_music",
+        "appleTrackId": "1714309082",
+        "releaseTitle": "Liquid Ritual: Volume 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d8/0d/f2/d80df205-0a09-f0fe-f892-3c4fecae23d6/mzaf_11663218560456137841.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/take-my-hand/1714309071?i=1714309082&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Volume 3 · Take My Hand",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714309071",
+        "appleArtistId": "1179885433",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/take-my-hand/1714309071",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floatinurboat"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:30.682Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d8/0d/f2/d80df205-0a09-f0fe-f892-3c4fecae23d6/mzaf_11663218560456137841.plus.aac.p.m4a",
+          "sha256": "1157b8f32d447064dc2f18dc64f88a483eb360acd359e1a3ba5ca132dd33fe9a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8cedaf278425a7a42dde9e4f0d735a502cc55cc0e65531197e3ca4f53da7030b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.280158581982739,
+          "checkedAt": "2026-12-18T06:10:30.682Z",
+          "recordingId": "apple_music:1714309082",
+          "artist": "Floatinurboat",
+          "song": "Take My Hand",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d8/0d/f2/d80df205-0a09-f0fe-f892-3c4fecae23d6/mzaf_11663218560456137841.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70f2ee7b514bbfe8999c6dcd99c6613acfbfc2a61861e9e9eb41d628b9a850bb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Meddus",
+        "song": "Neural",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/6e/02/4b6e0203-3400-37ea-5b72-e17b403c278f/mzaf_8092340833767660549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/3a/41/293a4171-8835-d608-1d75-21447707d5db/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "170.182",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neural/1714309071?i=1714309095&uo=4",
+        "source_url": "https://music.apple.com/us/album/neural/1714309071?i=1714309095&uo=4",
+        "recording_id": "apple_music:1714309095",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Meddus",
+        "song": "Neural",
+        "recordingUrl": "https://music.apple.com/us/album/neural/1714309071?i=1714309095&uo=4",
+        "recordingId": "apple_music:1714309095",
+        "provider": "apple_music",
+        "appleTrackId": "1714309095",
+        "releaseTitle": "Liquid Ritual: Volume 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/6e/02/4b6e0203-3400-37ea-5b72-e17b403c278f/mzaf_8092340833767660549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neural/1714309071?i=1714309095&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Volume 3 · Neural",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714309071",
+        "appleArtistId": "1508819108",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/neural/1714309071",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Meddus"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:30.606Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/6e/02/4b6e0203-3400-37ea-5b72-e17b403c278f/mzaf_8092340833767660549.plus.aac.p.m4a",
+          "sha256": "a95c7338c5a329b71cd95cc74e492d221da253dffcf1d0b78b00d9b3182831f0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8cedaf278425a7a42dde9e4f0d735a502cc55cc0e65531197e3ca4f53da7030b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2474282320118624,
+          "checkedAt": "2026-12-18T06:10:30.606Z",
+          "recordingId": "apple_music:1714309095",
+          "artist": "Meddus",
+          "song": "Neural",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/6e/02/4b6e0203-3400-37ea-5b72-e17b403c278f/mzaf_8092340833767660549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1648f9ce773b67e1db5c80881d3c7d0e06f15c5338afda533e3bca25f9b9be69",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Outsidr",
+        "song": "Succubus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/cb/1b/67cb1b5b-1165-fa93-d0b8-0b407b0001bd/mzaf_5658189507502619.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/f8/c8/28f8c8b4-3e18-85a3-4d11-53c1e45ccaf1/723277772219.jpg/600x600bb.jpg",
+        "release_date": "2019-05-15",
+        "duration_sec": "226.286",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/succubus/1765216883?i=1765216887&uo=4",
+        "source_url": "https://music.apple.com/us/album/succubus/1765216883?i=1765216887&uo=4",
+        "recording_id": "apple_music:1765216887",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Outsidr",
+        "song": "Succubus",
+        "recordingUrl": "https://music.apple.com/us/album/succubus/1765216883?i=1765216887&uo=4",
+        "recordingId": "apple_music:1765216887",
+        "provider": "apple_music",
+        "appleTrackId": "1765216887",
+        "releaseTitle": "Liquid Ritual: Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/cb/1b/67cb1b5b-1165-fa93-d0b8-0b407b0001bd/mzaf_5658189507502619.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/succubus/1765216883?i=1765216887&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Vol. 2 · Succubus",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1765216883",
+        "appleArtistId": "1327650275",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/succubus/1765216883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Outsidr"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:33.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/cb/1b/67cb1b5b-1165-fa93-d0b8-0b407b0001bd/mzaf_5658189507502619.plus.aac.p.m4a",
+          "sha256": "03b906cd459bc8962aa73c81571017cbb8daf9a48ee2e421d4517ce8679e1e11",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e846c460d80aeab46d4484c549f86c63f8f3e1652a151b9b9b37392a2e152510",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1634385970168943,
+          "checkedAt": "2026-12-18T06:07:33.806Z",
+          "recordingId": "apple_music:1765216887",
+          "artist": "Outsidr",
+          "song": "Succubus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/cb/1b/67cb1b5b-1165-fa93-d0b8-0b407b0001bd/mzaf_5658189507502619.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1754ffe24f51108a669b1c06cb1387aa1dd57d2fa55140e7e47fc03f86637c35",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Reflektion",
+        "song": "Thank You Michael",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/c7/0b/26c70b65-0532-ce0e-851f-f49347b27216/mzaf_85435237992003437.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/f8/c8/28f8c8b4-3e18-85a3-4d11-53c1e45ccaf1/723277772219.jpg/600x600bb.jpg",
+        "release_date": "2019-05-29",
+        "duration_sec": "262.792",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/thank-you-michael/1765216883?i=1765216894&uo=4",
+        "source_url": "https://music.apple.com/us/album/thank-you-michael/1765216883?i=1765216894&uo=4",
+        "recording_id": "apple_music:1765216894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Reflektion",
+        "song": "Thank You Michael",
+        "recordingUrl": "https://music.apple.com/us/album/thank-you-michael/1765216883?i=1765216894&uo=4",
+        "recordingId": "apple_music:1765216894",
+        "provider": "apple_music",
+        "appleTrackId": "1765216894",
+        "releaseTitle": "Liquid Ritual: Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/c7/0b/26c70b65-0532-ce0e-851f-f49347b27216/mzaf_85435237992003437.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/thank-you-michael/1765216883?i=1765216894&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Vol. 2 · Thank You Michael",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1765216883",
+        "appleArtistId": "285250729",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/thank-you-michael/1765216883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reflektion"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:34.441Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/c7/0b/26c70b65-0532-ce0e-851f-f49347b27216/mzaf_85435237992003437.plus.aac.p.m4a",
+          "sha256": "6a1eaafb0658e775509dfa964dcf52b008aa0657758bcfad2ca6bb11a33bc2ff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e846c460d80aeab46d4484c549f86c63f8f3e1652a151b9b9b37392a2e152510",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2831790789677706,
+          "checkedAt": "2026-12-18T06:07:34.441Z",
+          "recordingId": "apple_music:1765216894",
+          "artist": "Reflektion",
+          "song": "Thank You Michael",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/c7/0b/26c70b65-0532-ce0e-851f-f49347b27216/mzaf_85435237992003437.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c9387d17d6a10fb730de3632551e2ebc584a57ba976935cef8480080b517262",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Isorin",
+        "song": "Nucleus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/48/e6/9848e650-b1ba-481a-fbc1-b9d0dbc9c22a/mzaf_17664894085519845722.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/f8/c8/28f8c8b4-3e18-85a3-4d11-53c1e45ccaf1/723277772219.jpg/600x600bb.jpg",
+        "release_date": "2019-05-29",
+        "duration_sec": "211.478",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nucleus/1765216883?i=1765217077&uo=4",
+        "source_url": "https://music.apple.com/us/album/nucleus/1765216883?i=1765217077&uo=4",
+        "recording_id": "apple_music:1765217077",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Isorin",
+        "song": "Nucleus",
+        "recordingUrl": "https://music.apple.com/us/album/nucleus/1765216883?i=1765217077&uo=4",
+        "recordingId": "apple_music:1765217077",
+        "provider": "apple_music",
+        "appleTrackId": "1765217077",
+        "releaseTitle": "Liquid Ritual: Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/48/e6/9848e650-b1ba-481a-fbc1-b9d0dbc9c22a/mzaf_17664894085519845722.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nucleus/1765216883?i=1765217077&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Vol. 2 · Nucleus",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1765216883",
+        "appleArtistId": "1361866392",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nucleus/1765216883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Isorin"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:34.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/48/e6/9848e650-b1ba-481a-fbc1-b9d0dbc9c22a/mzaf_17664894085519845722.plus.aac.p.m4a",
+          "sha256": "6b0f35950677111fff0c3a09d0ea237abfa79cd450e3825a6e1b0a1ae69677d2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e846c460d80aeab46d4484c549f86c63f8f3e1652a151b9b9b37392a2e152510",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3856022719749364,
+          "checkedAt": "2026-12-18T06:07:34.552Z",
+          "recordingId": "apple_music:1765217077",
+          "artist": "Isorin",
+          "song": "Nucleus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/48/e6/9848e650-b1ba-481a-fbc1-b9d0dbc9c22a/mzaf_17664894085519845722.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e117c9d7b77a4a974d2f569d0e946e8985859d5fbc644ebc194787789e3c436c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
+      }
+    },
+    {
+      "row": {
+        "style": "wave",
+        "artist": "Elaksi",
+        "song": "Must Be Dreaming",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/49/46/8c49463a-70a0-0b97-2073-43b7c7cd743f/mzaf_2825466733929535233.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/f8/c8/28f8c8b4-3e18-85a3-4d11-53c1e45ccaf1/723277772219.jpg/600x600bb.jpg",
+        "release_date": "2019-05-29",
+        "duration_sec": "249.6",
+        "artist_genre": "wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/must-be-dreaming/1765216883?i=1765217307&uo=4",
+        "source_url": "https://music.apple.com/us/album/must-be-dreaming/1765216883?i=1765217307&uo=4",
+        "recording_id": "apple_music:1765217307",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "wave",
+        "artist": "Elaksi",
+        "song": "Must Be Dreaming",
+        "recordingUrl": "https://music.apple.com/us/album/must-be-dreaming/1765216883?i=1765217307&uo=4",
+        "recordingId": "apple_music:1765217307",
+        "provider": "apple_music",
+        "appleTrackId": "1765217307",
+        "releaseTitle": "Liquid Ritual: Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/49/46/8c49463a-70a0-0b97-2073-43b7c7cd743f/mzaf_2825466733929535233.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/must-be-dreaming/1765216883?i=1765217307&uo=4",
+        "evidenceLabel": "Apple Music · Liquid Ritual: Vol. 2 · Must Be Dreaming",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1765216883",
+        "appleArtistId": "1065958583",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/must-be-dreaming/1765216883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Elaksi"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:34.605Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/49/46/8c49463a-70a0-0b97-2073-43b7c7cd743f/mzaf_2825466733929535233.plus.aac.p.m4a",
+          "sha256": "d240d6cac93068f31404bf696a40a80dff03f735d3ed01f14ae754862bb5e8a6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e846c460d80aeab46d4484c549f86c63f8f3e1652a151b9b9b37392a2e152510",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2744179700067315,
+          "checkedAt": "2026-12-18T06:07:34.605Z",
+          "recordingId": "apple_music:1765217307",
+          "artist": "Elaksi",
+          "song": "Must Be Dreaming",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/49/46/8c49463a-70a0-0b97-2073-43b7c7cd743f/mzaf_2825466733929535233.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2986323cbfdb2498bc4712ae5951abcf9c683d03d457e77849581adf2aa229d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "30ec274d91e4658510ab5fa0722bc68def1bbcbd2057da3e9ab574b2ed2d0911"
       }
     }
   ],

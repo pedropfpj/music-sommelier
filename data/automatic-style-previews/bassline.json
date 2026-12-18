@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "bassline",
-  "checkedAt": "2026-12-18T05:13:09.183Z",
+  "checkedAt": "2026-12-18T06:20:21.215Z",
   "records": [
     {
       "row": {
@@ -3197,6 +3197,456 @@
         "anchorRecordingId": "apple_music:6823018144",
         "anchorArtistName": "lukeattack",
         "anchorTrackName": "Stroob gang <3"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Tai Jason",
+        "song": "Filthy UK Bassline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/1e/4e/601e4e70-441f-888e-b812-42cfafaee3e0/mzaf_18332403951704268382.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/20/5d/05205d0d-a6df-5599-05a4-d81559a3d8e4/4251383982391.jpg/600x600bb.jpg",
+        "release_date": "2024-11-01",
+        "duration_sec": "206.194",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/filthy-uk-bassline/1772644547?i=1772644725&uo=4",
+        "source_url": "https://music.apple.com/us/album/filthy-uk-bassline/1772644547?i=1772644725&uo=4",
+        "recording_id": "apple_music:1772644725",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Tai Jason",
+        "song": "Filthy UK Bassline",
+        "recordingUrl": "https://music.apple.com/us/album/filthy-uk-bassline/1772644547?i=1772644725&uo=4",
+        "recordingId": "apple_music:1772644725",
+        "provider": "apple_music",
+        "appleTrackId": "1772644725",
+        "releaseTitle": "Born In The UK - Drum 'N' Bass & Garage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/1e/4e/601e4e70-441f-888e-b812-42cfafaee3e0/mzaf_18332403951704268382.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/filthy-uk-bassline/1772644547?i=1772644725&uo=4",
+        "evidenceLabel": "Apple Music · Born In The UK - Drum 'N' Bass & Garage · Filthy UK Bassline",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1772644547",
+        "appleArtistId": "19597472",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/filthy-uk-bassline/1772644547",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tai Jason"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:21.215Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/1e/4e/601e4e70-441f-888e-b812-42cfafaee3e0/mzaf_18332403951704268382.plus.aac.p.m4a",
+          "sha256": "80ed73b168c488671a562ecddef868713c3e9c093af3590452f2cc9c18f5e10d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba5190763424617f4f4c7c40967e8f3725637eedc592630e2399efc72462e374",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3394389609635184,
+          "checkedAt": "2026-12-18T06:20:21.215Z",
+          "recordingId": "apple_music:1772644725",
+          "artist": "Tai Jason",
+          "song": "Filthy UK Bassline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/1e/4e/601e4e70-441f-888e-b812-42cfafaee3e0/mzaf_18332403951704268382.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a10ecf74c65b0a0db8cca238dff5c8b7561d389efddf5ebed5f2fbbc23500e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eee67e821ce389dd01e2f37e0e30b0d5e237d3c9a570b37458ef84e95b58de7e"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Funky Jack",
+        "song": "Bassline House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/df/6d/15df6db0-a7ef-eef4-570f-669afef5c1ff/mzaf_13696804252755328584.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/f9/bb/05f9bb75-d23f-f62a-bbec-0c081c6cf111/859799138605_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-16",
+        "duration_sec": "240.0",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bassline-house/1785854583?i=1785854584&uo=4",
+        "source_url": "https://music.apple.com/gb/album/bassline-house/1785854583?i=1785854584&uo=4",
+        "recording_id": "apple_music:1785854584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Funky Jack",
+        "song": "Bassline House",
+        "recordingUrl": "https://music.apple.com/gb/album/bassline-house/1785854583?i=1785854584&uo=4",
+        "recordingId": "apple_music:1785854584",
+        "provider": "apple_music",
+        "appleTrackId": "1785854584",
+        "releaseTitle": "Bassline House - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/df/6d/15df6db0-a7ef-eef4-570f-669afef5c1ff/mzaf_13696804252755328584.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bassline-house/1785854583?i=1785854584&uo=4",
+        "evidenceLabel": "Apple Music · Bassline House - Single · Bassline House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1785854583",
+        "appleArtistId": "1785354289",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/bassline-house/1785854583",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Funky Jack"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:57.002Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/df/6d/15df6db0-a7ef-eef4-570f-669afef5c1ff/mzaf_13696804252755328584.plus.aac.p.m4a",
+          "sha256": "f1972eb2e57fae75ca93d49b7c70f3612763634f620a1618736d3bb749734ba7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5c271954872d29817223d71e69c8292789d3c3510b5e9379d67bd46e46eebf27",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.389418334025941,
+          "checkedAt": "2026-12-18T06:07:57.002Z",
+          "recordingId": "apple_music:1785854584",
+          "artist": "Funky Jack",
+          "song": "Bassline House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/df/6d/15df6db0-a7ef-eef4-570f-669afef5c1ff/mzaf_13696804252755328584.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f1342453154637ae5922e9acf5f2c157ff765d21c3f4b2cc1ccb9a6810d31abc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7e306a7527598349010684a7f666f947e274db684166071b4d9a87d8a682e4d1"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Winter Surfa",
+        "song": "Made Ya Look",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/56/b6/3b56b683-c49e-c90c-3996-5dd03523561c/mzaf_13289658248927458557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/bb/b8/b5bbb8e2-bbcf-07fa-d6e4-0ceb9dc15f2a/198704683466_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-13",
+        "duration_sec": "135.111",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/made-ya-look/1834297439?i=1834297440&uo=4",
+        "source_url": "https://music.apple.com/us/album/made-ya-look/1834297439?i=1834297440&uo=4",
+        "recording_id": "apple_music:1834297440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Winter Surfa",
+        "song": "Made Ya Look",
+        "recordingUrl": "https://music.apple.com/us/album/made-ya-look/1834297439?i=1834297440&uo=4",
+        "recordingId": "apple_music:1834297440",
+        "provider": "apple_music",
+        "appleTrackId": "1834297440",
+        "releaseTitle": "Proper Wobbler - UK Bassline",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/56/b6/3b56b683-c49e-c90c-3996-5dd03523561c/mzaf_13289658248927458557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/made-ya-look/1834297439?i=1834297440&uo=4",
+        "evidenceLabel": "Apple Music · Proper Wobbler - UK Bassline · Made Ya Look",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1834297439",
+        "appleArtistId": "1787388238",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/made-ya-look/1834297439",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Winter Surfa"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:20.182Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/56/b6/3b56b683-c49e-c90c-3996-5dd03523561c/mzaf_13289658248927458557.plus.aac.p.m4a",
+          "sha256": "099949b35513f38935e1fc538526f3a010acc194df2e334bcc540f717a11a005",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba6157ed2d143e96907740e764a3d6c01390603e9a950ab2a7829271a39dd2d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3154292789763797,
+          "checkedAt": "2026-12-18T06:20:20.182Z",
+          "recordingId": "apple_music:1834297440",
+          "artist": "Winter Surfa",
+          "song": "Made Ya Look",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/56/b6/3b56b683-c49e-c90c-3996-5dd03523561c/mzaf_13289658248927458557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ea58bee183b613734ee596d03cbaf6521d7294b62189c450b578b01f8851a92",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ca91ffc238a6c09510e64ee4ea307d94e6e28033f8b536199ceb5ac6c302a2f"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Diver Dan",
+        "song": "All You Gotta Do",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/59/2a/2a592abd-c39e-e856-6c11-fa2d0d73fe02/mzaf_14007635564713891582.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/bb/b8/b5bbb8e2-bbcf-07fa-d6e4-0ceb9dc15f2a/198704683466_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-13",
+        "duration_sec": "127.273",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-you-gotta-do/1834297439?i=1834297452&uo=4",
+        "source_url": "https://music.apple.com/us/album/all-you-gotta-do/1834297439?i=1834297452&uo=4",
+        "recording_id": "apple_music:1834297452",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Diver Dan",
+        "song": "All You Gotta Do",
+        "recordingUrl": "https://music.apple.com/us/album/all-you-gotta-do/1834297439?i=1834297452&uo=4",
+        "recordingId": "apple_music:1834297452",
+        "provider": "apple_music",
+        "appleTrackId": "1834297452",
+        "releaseTitle": "Proper Wobbler - UK Bassline",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/59/2a/2a592abd-c39e-e856-6c11-fa2d0d73fe02/mzaf_14007635564713891582.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-you-gotta-do/1834297439?i=1834297452&uo=4",
+        "evidenceLabel": "Apple Music · Proper Wobbler - UK Bassline · All You Gotta Do",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1834297439",
+        "appleArtistId": "1784659073",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/all-you-gotta-do/1834297439",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Diver Dan"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:19.723Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/59/2a/2a592abd-c39e-e856-6c11-fa2d0d73fe02/mzaf_14007635564713891582.plus.aac.p.m4a",
+          "sha256": "01504ef9c78c19342be1649cdfcdff30a4cf55cbc53547ea20422de003caf406",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba6157ed2d143e96907740e764a3d6c01390603e9a950ab2a7829271a39dd2d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.201694390988853,
+          "checkedAt": "2026-12-18T06:20:19.723Z",
+          "recordingId": "apple_music:1834297452",
+          "artist": "Diver Dan",
+          "song": "All You Gotta Do",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/59/2a/2a592abd-c39e-e856-6c11-fa2d0d73fe02/mzaf_14007635564713891582.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d1b78db3128989c95af0ece0a5f932290a897a1bc480e94cbe6865dc4035208d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4ca91ffc238a6c09510e64ee4ea307d94e6e28033f8b536199ceb5ac6c302a2f"
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Patriot Frequency",
+        "song": "Raise The Colours (UK Bassline Garage)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/cf/87/73cf8763-c9bb-fd5f-2fa4-87b22ab541b6/mzaf_11980464473197407555.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/6c/d3/ad6cd368-2a70-4593-87a2-03f7975225a0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-12-20",
+        "duration_sec": "165.92",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/raise-the-colours-uk-bassline-garage/1863164437?i=1863164438&uo=4",
+        "source_url": "https://music.apple.com/us/album/raise-the-colours-uk-bassline-garage/1863164437?i=1863164438&uo=4",
+        "recording_id": "apple_music:1863164438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Patriot Frequency",
+        "song": "Raise The Colours (UK Bassline Garage)",
+        "recordingUrl": "https://music.apple.com/us/album/raise-the-colours-uk-bassline-garage/1863164437?i=1863164438&uo=4",
+        "recordingId": "apple_music:1863164438",
+        "provider": "apple_music",
+        "appleTrackId": "1863164438",
+        "releaseTitle": "Raise The Colours (UK Bassline Garage) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/cf/87/73cf8763-c9bb-fd5f-2fa4-87b22ab541b6/mzaf_11980464473197407555.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/raise-the-colours-uk-bassline-garage/1863164437?i=1863164438&uo=4",
+        "evidenceLabel": "Apple Music · Raise The Colours (UK Bassline Garage) - Single · Raise The Colours (UK Bassline Garage)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1863164437",
+        "appleArtistId": "1863032522",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/raise-the-colours-uk-bassline-garage/1863164437",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Patriot Frequency"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:20.649Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/cf/87/73cf8763-c9bb-fd5f-2fa4-87b22ab541b6/mzaf_11980464473197407555.plus.aac.p.m4a",
+          "sha256": "cd57c30fe718e7f4b05e6ccc8c0a60ed11a4527a83d82f983dbd3db2294c7643",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "09739545c1907066f6b53bed2b1aed57fef37129fb2151d0ade5d6e29787d356",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1812579490251056,
+          "checkedAt": "2026-12-18T06:20:20.649Z",
+          "recordingId": "apple_music:1863164438",
+          "artist": "Patriot Frequency",
+          "song": "Raise The Colours (UK Bassline Garage)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/cf/87/73cf8763-c9bb-fd5f-2fa4-87b22ab541b6/mzaf_11980464473197407555.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25a0b8832290d45e9edde72651fb9cef198dbb40dbf668b0fdbdc7c5fa678958",
+          "playbackRate": 3
+        },
+        "metadataSha256": "eee67e821ce389dd01e2f37e0e30b0d5e237d3c9a570b37458ef84e95b58de7e"
       }
     }
   ],

@@ -6387,6 +6387,98 @@
         },
         "metadataSha256": "d5c08f8d29aeed995ec02b488f82fb9eec7458dd6acab01c6bdab8a9b44861c5"
       }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ ADAMM",
+        "song": "ANGELICO",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fb/c5/85/fbc5851f-0390-d9a4-7bf4-c7f370886280/mzaf_10313380526006739600.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/26/41/542641a1-b2c9-caed-ab2b-36c723fed383/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-11-10",
+        "duration_sec": "181.622",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://djadamm.bandcamp.com/album/ritual-dance",
+        "source_url": "https://music.apple.com/us/album/angelico/1715298888?i=1715298906&uo=4",
+        "recording_id": "apple_music:1715298906",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ ADAMM",
+        "song": "ANGELICO",
+        "recordingUrl": "https://music.apple.com/us/album/angelico/1715298888?i=1715298906&uo=4",
+        "recordingId": "apple_music:1715298906",
+        "provider": "apple_music",
+        "appleTrackId": "1715298906",
+        "releaseTitle": "RITUAL DANCE - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fb/c5/85/fbc5851f-0390-d9a4-7bf4-c7f370886280/mzaf_10313380526006739600.plus.aac.p.m4a",
+        "evidenceUrl": "https://djadamm.bandcamp.com/album/ritual-dance",
+        "evidenceLabel": "DJ ADAMM · Ritual Dance · ANGELICO · batida, Lisbon",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1715298888",
+        "appleArtistId": "1467021776",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/angelico/1715298888",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ ADAMM"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:21.433Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fb/c5/85/fbc5851f-0390-d9a4-7bf4-c7f370886280/mzaf_10313380526006739600.plus.aac.p.m4a",
+          "sha256": "4f41a39e4b4db6cd062ba33952270bfc620fce9d10072549ea4c32d261f18211",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8bd7bd615cc7d03643094e4ed8070c84be7ad459cbb5dff37a5664c68dce93ed",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.376651859967414,
+          "checkedAt": "2026-12-18T06:25:21.433Z",
+          "recordingId": "apple_music:1715298906",
+          "artist": "DJ ADAMM",
+          "song": "ANGELICO",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fb/c5/85/fbc5851f-0390-d9a4-7bf4-c7f370886280/mzaf_10313380526006739600.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d3398e49fa930d3cf8f198b91fd6a75a4dbf18ff046d6b1aa5ae199598b427f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd5088c04a8f63d8bb42335c572a2971159691b1a347010a1783edfc0cd2a0dd",
+        "publisherRelease": "RITUAL DANCE - EP",
+        "corroborationUrl": "https://music.apple.com/us/album/angelico/1715298888?i=1715298906&uo=4"
+      }
     }
   ],
   "identityAliases": [
@@ -6744,7 +6836,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-18T05:29:11.735Z",
+  "checkedAt": "2026-12-18T06:25:21.433Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1441629856",

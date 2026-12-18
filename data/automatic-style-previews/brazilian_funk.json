@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brazilian_funk",
-  "checkedAt": "2026-12-18T04:59:18.494Z",
+  "checkedAt": "2026-12-18T06:16:57.324Z",
   "records": [
     {
       "row": {
@@ -2860,6 +2860,394 @@
           "url": "https://music.apple.com/us/song/tremendo-vacil%C3%A3o/977383769",
           "observedAt": "2026-12-18T04:27:53.390Z",
           "sha256": "56aba506da4caad007ec6be5545e4768cab558a63d9ebfd053946efd7e815b0b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Claudinho & Buchecha",
+        "song": "Quero Te Encontrar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/10/50/2e10503a-0a43-96aa-9245-93ff768adf11/mzaf_3082260316750884694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/bd/89/5abd89c7-3212-83d9-6136-31af2b3269e4/06UMGIM43459.rgb.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "230.627",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/quero-te-encontrar/1443740864?i=1443740888&uo=4",
+        "recording_id": "apple_music:1443740888",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Claudinho & Buchecha",
+        "song": "Quero Te Encontrar",
+        "recordingUrl": "https://music.apple.com/us/album/quero-te-encontrar/1443740864?i=1443740888&uo=4",
+        "recordingId": "apple_music:1443740888",
+        "provider": "apple_music",
+        "appleTrackId": "1443740888",
+        "releaseTitle": "A Forma",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/10/50/2e10503a-0a43-96aa-9245-93ff768adf11/mzaf_3082260316750884694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Quero Te Encontrar",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1443740864",
+        "appleArtistId": "42890907",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/quero-te-encontrar/1443740864",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Claudinho & Buchecha"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:57.217Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/10/50/2e10503a-0a43-96aa-9245-93ff768adf11/mzaf_3082260316750884694.plus.aac.p.m4a",
+          "sha256": "44a5456ce7b156447dcce65c64c557d13aa035b8c6785d0e67863232e09482aa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6da44b10c684768d05f4d43081930d3ece626903dafca1a55d1c4bf52783f3c8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3587751709979976,
+          "checkedAt": "2026-12-18T06:16:57.217Z",
+          "recordingId": "apple_music:1443740888",
+          "artist": "Claudinho & Buchecha",
+          "song": "Quero Te Encontrar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/10/50/2e10503a-0a43-96aa-9245-93ff768adf11/mzaf_3082260316750884694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d3e4ebc28a2ff2cf47fc7ed01db7e44352984f8f9cf35ff4ee7778948fd9f81",
+          "playbackRate": 3
+        },
+        "metadataSha256": "88fcac2000b03e372317c5596819acf9b3774802819a4434cff808c848224b24",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "url": "https://music.apple.com/us/song/quero-te-encontrar/1443740888",
+          "sha256": "e787220f3f6dff10f6134ca8568925902097400f23945146dca3927f6be55e51",
+          "position": 14,
+          "observedAt": "2026-12-18T06:00:10.949Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "MC Livinho & Perera DJ",
+        "song": "Cheia de Marra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/b1/79/3bb17989-9b99-fb6c-31e0-1b9e8444d45f/mzaf_13737949716598583290.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c5/b3/ee/c5b3ee77-70ca-3ceb-2b6d-fbb0067433a9/00700118891407_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-05-23",
+        "duration_sec": "267.05",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/cheia-de-marra/1506853684?i=1506853903&uo=4",
+        "recording_id": "apple_music:1506853903",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "MC Livinho & Perera DJ",
+        "song": "Cheia de Marra",
+        "recordingUrl": "https://music.apple.com/us/album/cheia-de-marra/1506853684?i=1506853903&uo=4",
+        "recordingId": "apple_music:1506853903",
+        "provider": "apple_music",
+        "appleTrackId": "1506853903",
+        "releaseTitle": "Cheia de Marra - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/b1/79/3bb17989-9b99-fb6c-31e0-1b9e8444d45f/mzaf_13737949716598583290.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Cheia de Marra",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506853684",
+        "appleArtistId": "898401982",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/cheia-de-marra/1506853684",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC Livinho & Perera DJ"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:57.324Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/b1/79/3bb17989-9b99-fb6c-31e0-1b9e8444d45f/mzaf_13737949716598583290.plus.aac.p.m4a",
+          "sha256": "e455669df24d5134791dcbd0c24332788f8537b2770e30c73f984e1bffbbd8cd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0966779d429eab478659dabbe16fba2f1f04589f45f52cc0895a629a7d7a1578",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169259070006764,
+          "checkedAt": "2026-12-18T06:16:57.324Z",
+          "recordingId": "apple_music:1506853903",
+          "artist": "MC Livinho & Perera DJ",
+          "song": "Cheia de Marra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/b1/79/3bb17989-9b99-fb6c-31e0-1b9e8444d45f/mzaf_13737949716598583290.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b92b92bb00993c85606f68f9f3724b4d24a950c37aaa6c37b589feee6233af0a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "url": "https://music.apple.com/us/song/cheia-de-marra/1506853903",
+          "sha256": "e787220f3f6dff10f6134ca8568925902097400f23945146dca3927f6be55e51",
+          "position": 15,
+          "observedAt": "2026-12-18T06:00:10.949Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Mc's Zaac & Jerry Smith",
+        "song": "Bumbum Granada",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/da/35/16da3535-898c-94d0-0e9f-e54165ed0abc/mzaf_9611103893220254246.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/03/85/2d0385c0-9658-6ec4-ca0e-c8b24be20fb0/689407288596.jpg/600x600bb.jpg",
+        "release_date": "2016-04-29",
+        "duration_sec": "187.925",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/bumbum-granada/1597522149?i=1597522157&uo=4",
+        "recording_id": "apple_music:1597522157",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Mc's Zaac & Jerry Smith",
+        "song": "Bumbum Granada",
+        "recordingUrl": "https://music.apple.com/us/album/bumbum-granada/1597522149?i=1597522157&uo=4",
+        "recordingId": "apple_music:1597522157",
+        "provider": "apple_music",
+        "appleTrackId": "1597522157",
+        "releaseTitle": "Bumbum Granada - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/da/35/16da3535-898c-94d0-0e9f-e54165ed0abc/mzaf_9611103893220254246.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Bumbum Granada",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1597522149",
+        "appleArtistId": "1251153806",
+        "applePrimaryGenre": "Brazilian",
+        "metadataUrl": "https://music.apple.com/us/album/bumbum-granada/1597522149",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mc's Zaac & Jerry Smith"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:56.988Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/da/35/16da3535-898c-94d0-0e9f-e54165ed0abc/mzaf_9611103893220254246.plus.aac.p.m4a",
+          "sha256": "649f8f86eced6b01504c1ddd6956c5870df51f84edcf93cecc79ec82c0792e87",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "120cfadf3290aa2481557073866067fa0e007603ac4685295e875d34515ab23e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1856076020174435,
+          "checkedAt": "2026-12-18T06:16:56.988Z",
+          "recordingId": "apple_music:1597522157",
+          "artist": "Mc's Zaac & Jerry Smith",
+          "song": "Bumbum Granada",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/da/35/16da3535-898c-94d0-0e9f-e54165ed0abc/mzaf_9611103893220254246.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f56012b46d0d5731af13ddbb505346b7e2c48ab50ea4884faa391535b1be31bd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "88fcac2000b03e372317c5596819acf9b3774802819a4434cff808c848224b24",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "url": "https://music.apple.com/us/song/bumbum-granada/1597522157",
+          "sha256": "e787220f3f6dff10f6134ca8568925902097400f23945146dca3927f6be55e51",
+          "position": 37,
+          "observedAt": "2026-12-18T06:00:10.949Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "MC's Coiote & Raposão",
+        "song": "Rap da Estrada da Posse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/eb/ed/7e/ebed7e68-5f45-9868-9e9d-1c918005ed6a/mzaf_18381269504133662875.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/a7/b8/90/a7b89005-b08d-6a46-9f09-b3aaac4f8a31/886444149228.jpg/600x600bb.jpg",
+        "release_date": "2003-03-09",
+        "duration_sec": "339.973",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/rap-da-estrada-da-posse/686305221?i=686305360&uo=4",
+        "recording_id": "apple_music:686305360",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "MC's Coiote & Raposão",
+        "song": "Rap da Estrada da Posse",
+        "recordingUrl": "https://music.apple.com/us/album/rap-da-estrada-da-posse/686305221?i=686305360&uo=4",
+        "recordingId": "apple_music:686305360",
+        "provider": "apple_music",
+        "appleTrackId": "686305360",
+        "releaseTitle": "Funk Flash Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/eb/ed/7e/ebed7e68-5f45-9868-9e9d-1c918005ed6a/mzaf_18381269504133662875.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Baile Funk · Baile Funk Essentials · Rap da Estrada da Posse",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "686305221",
+        "appleArtistId": "687651554",
+        "applePrimaryGenre": "Baile Funk",
+        "metadataUrl": "https://music.apple.com/us/album/rap-da-estrada-da-posse/686305221",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC's Coiote & Raposão"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:56.302Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/eb/ed/7e/ebed7e68-5f45-9868-9e9d-1c918005ed6a/mzaf_18381269504133662875.plus.aac.p.m4a",
+          "sha256": "198bcd41b6cad7190e9f3bc8eeb5a8f055f6ed413e07e4d56dd5608b5f888198",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c4deb0809f793a6f868570d216614da26c749fe7a6ccc0b5fcc329a56ca439e3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170318570979481,
+          "checkedAt": "2026-12-18T06:16:56.302Z",
+          "recordingId": "apple_music:686305360",
+          "artist": "MC's Coiote & Raposão",
+          "song": "Rap da Estrada da Posse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/eb/ed/7e/ebed7e68-5f45-9868-9e9d-1c918005ed6a/mzaf_18381269504133662875.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2f78fde8645ce880ae9a322197c0444b40a157942094aea1a5ac69e7186ac1d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Baile Funk Essentials",
+          "url": "https://music.apple.com/us/song/rap-da-estrada-da-posse/686305360",
+          "sha256": "e787220f3f6dff10f6134ca8568925902097400f23945146dca3927f6be55e51",
+          "position": 31,
+          "observedAt": "2026-12-18T06:00:10.949Z"
         }
       }
     }

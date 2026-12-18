@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "post_dubstep",
-  "checkedAt": "2026-12-18T05:15:44.313Z",
+  "checkedAt": "2026-12-18T06:21:11.571Z",
   "records": [
     {
       "row": {
@@ -3446,6 +3446,652 @@
         "anchorRecordingId": "apple_music:910606575",
         "anchorArtistName": "Djrum",
         "anchorTrackName": "Arcana (Do I Need You)"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Joy Orbison",
+        "song": "So Derobe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/b9/47/0eb947da-e0b4-f4bb-41d1-c609b6c0c6a8/mzaf_3827684658029615763.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/79/5f/b3/795fb37f-b781-57a9-128d-c74c4608bbc8/827170325968_01_img001.jpg/600x600bb.jpg",
+        "release_date": "2010-02-14",
+        "duration_sec": "370.22",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.latimes.com/archives/blogs/pop-hiss/story/2011-04-14/coachella-2011-joy-orbison-brings-post-dubstep-to-those-unaware-that-dubstep-is-over",
+        "source_url": "https://music.apple.com/gb/album/so-derobe/1495906467?i=1495906469&uo=4",
+        "recording_id": "apple_music:1495906469",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Joy Orbison",
+        "song": "So Derobe",
+        "recordingUrl": "https://music.apple.com/gb/album/so-derobe/1495906467?i=1495906469&uo=4",
+        "recordingId": "apple_music:1495906469",
+        "provider": "apple_music",
+        "appleTrackId": "1495906469",
+        "releaseTitle": "The Shrew Would Have Cushioned the Blow / So Derobe - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/b9/47/0eb947da-e0b4-f4bb-41d1-c609b6c0c6a8/mzaf_3827684658029615763.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.latimes.com/archives/blogs/pop-hiss/story/2011-04-14/coachella-2011-joy-orbison-brings-post-dubstep-to-those-unaware-that-dubstep-is-over",
+        "evidenceLabel": "Los Angeles Times · Joy Orbison · Early post-dubstep singles · Joy Orbison — So Derobe",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1495906467",
+        "appleArtistId": "332255127",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/so-derobe/1495906467",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joy Orbison"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:08.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/b9/47/0eb947da-e0b4-f4bb-41d1-c609b6c0c6a8/mzaf_3827684658029615763.plus.aac.p.m4a",
+          "sha256": "21d205a436625838073a84a465c14d8c4d841f3241e0418c6014437765a0fabd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a417dfbc6e9ed955eee09270c4d48e73b9f1a18cf27b0a07b8d5ce1af6544858",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1611603460227085,
+          "checkedAt": "2026-12-18T06:21:08.991Z",
+          "recordingId": "apple_music:1495906469",
+          "artist": "Joy Orbison",
+          "song": "So Derobe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/b9/47/0eb947da-e0b4-f4bb-41d1-c609b6c0c6a8/mzaf_3827684658029615763.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea158258be67c56ceeb74143a9186ce7ed38d4eb9d5a9d9b36bcaf0044f86e99",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a8816468357b65c6b28844c75d98d80927bbad213da06bc043371e4891d1e36d"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Duckett",
+        "song": "Nothing Left",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a6/f2/6e/a6f26e6d-c4ef-04db-4864-0d26b691aa76/mzaf_18115998082838388859.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/85/28/5d852805-8d3a-a85e-fda3-c47ecd3a25b0/4062548081138.png/600x600bb.jpg",
+        "release_date": "2024-01-12",
+        "duration_sec": "318.545",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "source_url": "https://music.apple.com/gb/album/nothing-left/1720379261?i=1720379263&uo=4",
+        "recording_id": "apple_music:1720379263",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Duckett",
+        "song": "Nothing Left",
+        "recordingUrl": "https://music.apple.com/gb/album/nothing-left/1720379261?i=1720379263&uo=4",
+        "recordingId": "apple_music:1720379263",
+        "provider": "apple_music",
+        "appleTrackId": "1720379263",
+        "releaseTitle": "Banoffee Pies Digi 09 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a6/f2/6e/a6f26e6d-c4ef-04db-4864-0d26b691aa76/mzaf_18115998082838388859.plus.aac.p.m4a",
+        "evidenceUrl": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "evidenceLabel": "Bandcamp · Banoffee Pies Digi 09 · post dubstep · Duckett — Nothing Left",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1720379261",
+        "appleArtistId": "420379169",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/nothing-left/1720379261",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Duckett"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:09.906Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a6/f2/6e/a6f26e6d-c4ef-04db-4864-0d26b691aa76/mzaf_18115998082838388859.plus.aac.p.m4a",
+          "sha256": "e28c706b8d96aaf56b816d8a63c3fa34cba2d5c40a22134dbbd141799df248c6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "192b42e9d5b010da8f37c3c686f3a3a5e53d6940156b0a7d3617695de69093bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3473828939933195,
+          "checkedAt": "2026-12-18T06:21:09.906Z",
+          "recordingId": "apple_music:1720379263",
+          "artist": "Duckett",
+          "song": "Nothing Left",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a6/f2/6e/a6f26e6d-c4ef-04db-4864-0d26b691aa76/mzaf_18115998082838388859.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97cf7329e71288322e30734b692b4697a0f37cb2c198d4545de2a0a33eef7b86",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7c559751309a0260fdd068a29d0d4dd90595b28450bde524eeae8f20bf609a4e",
+        "publisherSha256": "3a2f4dd41eccb59083b90c2adcb2b537737f2beb93427153cc7ee9a0d8e774f9",
+        "publisherCredit": "Duckett",
+        "publisherSeconds": 318,
+        "publisherTrackUrl": "https://bpdigitalcompilations.bandcamp.com/track/nothing-left"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Noise Diva",
+        "song": "Ugly Track",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0d/64/f00d6450-cda9-3ab5-82cb-c0bcbbee10cf/mzaf_9662129145922564041.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/85/28/5d852805-8d3a-a85e-fda3-c47ecd3a25b0/4062548081138.png/600x600bb.jpg",
+        "release_date": "2024-01-19",
+        "duration_sec": "217.603",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "source_url": "https://music.apple.com/gb/album/ugly-track/1720379261?i=1720379264&uo=4",
+        "recording_id": "apple_music:1720379264",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Noise Diva",
+        "song": "Ugly Track",
+        "recordingUrl": "https://music.apple.com/gb/album/ugly-track/1720379261?i=1720379264&uo=4",
+        "recordingId": "apple_music:1720379264",
+        "provider": "apple_music",
+        "appleTrackId": "1720379264",
+        "releaseTitle": "Banoffee Pies Digi 09 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0d/64/f00d6450-cda9-3ab5-82cb-c0bcbbee10cf/mzaf_9662129145922564041.plus.aac.p.m4a",
+        "evidenceUrl": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "evidenceLabel": "Bandcamp · Banoffee Pies Digi 09 · post dubstep · Noise Diva — Ugly Track",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1720379261",
+        "appleArtistId": "1675094489",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/ugly-track/1720379261",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noise Diva"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:11.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0d/64/f00d6450-cda9-3ab5-82cb-c0bcbbee10cf/mzaf_9662129145922564041.plus.aac.p.m4a",
+          "sha256": "0179d2d139459b150faa05deb25576e075fda09d15fc6875848611ea93d604da",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "192b42e9d5b010da8f37c3c686f3a3a5e53d6940156b0a7d3617695de69093bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2428925640415156,
+          "checkedAt": "2026-12-18T06:21:11.151Z",
+          "recordingId": "apple_music:1720379264",
+          "artist": "Noise Diva",
+          "song": "Ugly Track",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f0/0d/64/f00d6450-cda9-3ab5-82cb-c0bcbbee10cf/mzaf_9662129145922564041.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6667fb36c15018f75b9ccfa2a193b1df2bf77176ae2c18eab8f01a3ed2f1a57d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7c559751309a0260fdd068a29d0d4dd90595b28450bde524eeae8f20bf609a4e",
+        "publisherSha256": "3a2f4dd41eccb59083b90c2adcb2b537737f2beb93427153cc7ee9a0d8e774f9",
+        "publisherCredit": "Noise Diva",
+        "publisherSeconds": 217,
+        "publisherTrackUrl": "https://bpdigitalcompilations.bandcamp.com/track/ugly-track"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Azemad",
+        "song": "7Aseb",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/5f/c7/805fc7ac-c9d3-8f6e-7ac4-a88c57041b06/mzaf_7187434403317235989.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/85/28/5d852805-8d3a-a85e-fda3-c47ecd3a25b0/4062548081138.png/600x600bb.jpg",
+        "release_date": "2024-01-19",
+        "duration_sec": "195.275",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "source_url": "https://music.apple.com/gb/album/7aseb/1720379261?i=1720379265&uo=4",
+        "recording_id": "apple_music:1720379265",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Azemad",
+        "song": "7Aseb",
+        "recordingUrl": "https://music.apple.com/gb/album/7aseb/1720379261?i=1720379265&uo=4",
+        "recordingId": "apple_music:1720379265",
+        "provider": "apple_music",
+        "appleTrackId": "1720379265",
+        "releaseTitle": "Banoffee Pies Digi 09 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/5f/c7/805fc7ac-c9d3-8f6e-7ac4-a88c57041b06/mzaf_7187434403317235989.plus.aac.p.m4a",
+        "evidenceUrl": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "evidenceLabel": "Bandcamp · Banoffee Pies Digi 09 · post dubstep · Azemad — 7aseb",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1720379261",
+        "appleArtistId": "1641897921",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/7aseb/1720379261",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Azemad"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:11.571Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/5f/c7/805fc7ac-c9d3-8f6e-7ac4-a88c57041b06/mzaf_7187434403317235989.plus.aac.p.m4a",
+          "sha256": "2c1c7f3f4926c4a5eb2df090e832d181ebf14071cf55c061aff4960991602be2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "192b42e9d5b010da8f37c3c686f3a3a5e53d6940156b0a7d3617695de69093bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2221796979862165,
+          "checkedAt": "2026-12-18T06:21:11.571Z",
+          "recordingId": "apple_music:1720379265",
+          "artist": "Azemad",
+          "song": "7Aseb",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/80/5f/c7/805fc7ac-c9d3-8f6e-7ac4-a88c57041b06/mzaf_7187434403317235989.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10602485d3e9ddac112a87a8f0c95040413e5eba95c4d19b6a40c1b0842a198d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7c559751309a0260fdd068a29d0d4dd90595b28450bde524eeae8f20bf609a4e",
+        "publisherSha256": "3a2f4dd41eccb59083b90c2adcb2b537737f2beb93427153cc7ee9a0d8e774f9",
+        "publisherCredit": "Azemad",
+        "publisherSeconds": 195,
+        "publisherTrackUrl": "https://bpdigitalcompilations.bandcamp.com/track/7aseb"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Low End Activist",
+        "song": "Litany of Mistakes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/16/99/c916993e-f41d-6153-f75d-5641cb092f16/mzaf_3863502044863247452.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/85/28/5d852805-8d3a-a85e-fda3-c47ecd3a25b0/4062548081138.png/600x600bb.jpg",
+        "release_date": "2024-01-19",
+        "duration_sec": "315.429",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "source_url": "https://music.apple.com/gb/album/litany-of-mistakes/1720379261?i=1720379358&uo=4",
+        "recording_id": "apple_music:1720379358",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Low End Activist",
+        "song": "Litany of Mistakes",
+        "recordingUrl": "https://music.apple.com/gb/album/litany-of-mistakes/1720379261?i=1720379358&uo=4",
+        "recordingId": "apple_music:1720379358",
+        "provider": "apple_music",
+        "appleTrackId": "1720379358",
+        "releaseTitle": "Banoffee Pies Digi 09 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/16/99/c916993e-f41d-6153-f75d-5641cb092f16/mzaf_3863502044863247452.plus.aac.p.m4a",
+        "evidenceUrl": "https://bpdigitalcompilations.bandcamp.com/album/banoffee-pies-digi-09",
+        "evidenceLabel": "Bandcamp · Banoffee Pies Digi 09 · post dubstep · Low End Activist — Litany Of Mistakes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1720379261",
+        "appleArtistId": "1466334990",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/litany-of-mistakes/1720379261",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Low End Activist"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:08.007Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/16/99/c916993e-f41d-6153-f75d-5641cb092f16/mzaf_3863502044863247452.plus.aac.p.m4a",
+          "sha256": "8e4411da0c2c7dd11a8db308aabd24898c3e5968927482d528824af77019ef85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "192b42e9d5b010da8f37c3c686f3a3a5e53d6940156b0a7d3617695de69093bc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2828009990253784,
+          "checkedAt": "2026-12-18T06:21:08.007Z",
+          "recordingId": "apple_music:1720379358",
+          "artist": "Low End Activist",
+          "song": "Litany of Mistakes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/16/99/c916993e-f41d-6153-f75d-5641cb092f16/mzaf_3863502044863247452.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da05bad4f18a8349a6738bfc988ec399d712c63fb5e29b8080e92fc293676e3d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7c559751309a0260fdd068a29d0d4dd90595b28450bde524eeae8f20bf609a4e",
+        "publisherSha256": "3a2f4dd41eccb59083b90c2adcb2b537737f2beb93427153cc7ee9a0d8e774f9",
+        "publisherCredit": "Low End Activist",
+        "publisherSeconds": 315,
+        "publisherTrackUrl": "https://bpdigitalcompilations.bandcamp.com/track/litany-of-mistakes"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Koreless",
+        "song": "Lost in Tokyo (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/67/d7/4e67d70b-2159-9f4e-d14a-aa6b198f6a86/mzaf_15619351304423371965.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/43/f2/9c/43f29c0b-6187-26f0-281c-97a5a18e8181/8717578836666.jpg/600x600bb.jpg",
+        "release_date": "2012-07-16",
+        "duration_sec": "218.316",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://pitchfork.com/reviews/albums/koreless-agor/",
+        "source_url": "https://music.apple.com/us/album/lost-in-tokyo-original-mix/535610226?i=535611540&uo=4",
+        "recording_id": "apple_music:535611540",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Koreless",
+        "song": "Lost in Tokyo (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/lost-in-tokyo-original-mix/535610226?i=535611540&uo=4",
+        "recordingId": "apple_music:535611540",
+        "provider": "apple_music",
+        "appleTrackId": "535611540",
+        "releaseTitle": "Lost in Tokyo - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/67/d7/4e67d70b-2159-9f4e-d14a-aa6b198f6a86/mzaf_15619351304423371965.plus.aac.p.m4a",
+        "evidenceUrl": "https://pitchfork.com/reviews/albums/koreless-agor/",
+        "evidenceLabel": "Pitchfork · Koreless · Early post-dubstep work · Koreless — Lost in Tokyo (Original Mix)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "535610226",
+        "appleArtistId": "419904406",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lost-in-tokyo-original-mix/535610226",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koreless"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:07.229Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/67/d7/4e67d70b-2159-9f4e-d14a-aa6b198f6a86/mzaf_15619351304423371965.plus.aac.p.m4a",
+          "sha256": "26c84b65768344ec35a283ea1ab6ba65e22ae3b6a16720f4e791e4b729687b0a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "abf73b12bd4ebba8041ac574665734229179b4f47b1d4208f799dd103a243f59",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.253242782016575,
+          "checkedAt": "2026-12-18T06:21:07.229Z",
+          "recordingId": "apple_music:535611540",
+          "artist": "Koreless",
+          "song": "Lost in Tokyo (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/67/d7/4e67d70b-2159-9f4e-d14a-aa6b198f6a86/mzaf_15619351304423371965.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6cf81210c76f58d74ba3f4d464640320d2174e9ba8413da805f1e73f42725a8e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a699bc516672b652506e9153723df48ea91a93d8cded04b4767966ad5cf2d2a5"
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Joker",
+        "song": "Digidesign",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/af/f3/6faff38b-fe39-8538-06e1-1a38e3263533/mzaf_12866882616869715645.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d3/c0/19/d3c019ec-1cce-a844-7ea4-87bbcbfa3e6d/11928.jpg/600x600bb.jpg",
+        "release_date": "2009-02-20",
+        "duration_sec": "250.893",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/digidesign/892550816?i=892553995&uo=4",
+        "recording_id": "apple_music:892553995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Joker",
+        "song": "Digidesign",
+        "recordingUrl": "https://music.apple.com/us/album/digidesign/892550816?i=892553995&uo=4",
+        "recordingId": "apple_music:892553995",
+        "provider": "apple_music",
+        "appleTrackId": "892553995",
+        "releaseTitle": "Digidesign / You Don't Know What Love Is - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/af/f3/6faff38b-fe39-8538-06e1-1a38e3263533/mzaf_12866882616869715645.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "Post-dubstep · Joker · UK bass / dubstep · Joker — Digidesign",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "892550816",
+        "appleArtistId": "1586817886",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/digidesign/892550816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joker"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:09.257Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/af/f3/6faff38b-fe39-8538-06e1-1a38e3263533/mzaf_12866882616869715645.plus.aac.p.m4a",
+          "sha256": "9ba355d7bb280530797ae26dbded186a93afb9191b4ece9893551094580d3184",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c29f8f9e781397f4a4cf52ee8123df44afacfef56ab1392794258e4608d94b03",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19374647499155,
+          "checkedAt": "2026-12-18T06:21:09.257Z",
+          "recordingId": "apple_music:892553995",
+          "artist": "Joker",
+          "song": "Digidesign",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/af/f3/6faff38b-fe39-8538-06e1-1a38e3263533/mzaf_12866882616869715645.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "52626c9380cd60d179aac37a675a9fd199188ea9c22b6726fb8448e84bf4b7fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "256bfc4aadc63d37afa30b9a1815aad173e055f2c8df0affaa536a4fde9f3181"
       }
     }
   ],

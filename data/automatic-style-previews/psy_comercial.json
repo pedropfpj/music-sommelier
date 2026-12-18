@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "psy_comercial",
-  "checkedAt": "2026-12-13T22:26:07.263Z",
+  "checkedAt": "2026-12-18T06:18:15.898Z",
   "records": [
     {
       "row": {
@@ -333,6 +333,2024 @@
           "receiptSha256": "af98a1ce0da6197e5b5902dbeaebd0a5df72d0b792aa069f30a34afd915da0be",
           "approvedInputRecordSha256": "fed178505fb702146c8e8bf9712777cf67299c9231538ed1857204e31a23ace2"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Mental Control",
+        "song": "Lock'n Load",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/e1/ff/f8e1ff89-d3d7-6f9e-34da-b823e43f865e/mzaf_6735731010577810657.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2e/86/7d/2e867d86-5b45-6582-9f1d-b58bd105072d/193872008172_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-02-06",
+        "duration_sec": "390.0",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lockn-load/1178245572?i=1178245974&uo=4",
+        "source_url": "https://music.apple.com/us/album/lockn-load/1445620878?i=1445621136&uo=4",
+        "recording_id": "apple_music:1445621136",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Mental Control",
+        "song": "Lock'n Load",
+        "recordingUrl": "https://music.apple.com/us/album/lockn-load/1445620878?i=1445621136&uo=4",
+        "recordingId": "apple_music:1445621136",
+        "provider": "apple_music",
+        "appleTrackId": "1445621136",
+        "releaseTitle": "Psy Trance Treasures 2019 - 100 Best of Top Full-on, Progressive & Psychedelic Goa Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/e1/ff/f8e1ff89-d3d7-6f9e-34da-b823e43f865e/mzaf_6735731010577810657.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lockn-load/1178245572?i=1178245974&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psy Trance Treasures 2019 - 100 Best of Top Full-on, Progressive & Psychedelic Goa Hits · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445620878",
+        "appleArtistId": "382411960",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/lockn-load/1445620878",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mental Control"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:12.086Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/e1/ff/f8e1ff89-d3d7-6f9e-34da-b823e43f865e/mzaf_6735731010577810657.plus.aac.p.m4a",
+          "sha256": "d0bb508803320c52dcca70572ea60dfa9447293a7d45249c97b3615342f41974",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2f6a476c999faa8062f84639cf24aa7e7dba30967c271de6ae03903ffa842283",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3702062300152478,
+          "checkedAt": "2026-12-18T06:17:12.086Z",
+          "recordingId": "apple_music:1445621136",
+          "artist": "Mental Control",
+          "song": "Lock'n Load",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/e1/ff/f8e1ff89-d3d7-6f9e-34da-b823e43f865e/mzaf_6735731010577810657.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "721cfcd808c0fd5383f30bae6a27a7ce4bf7610e726eb0fc2dd6445bb4430f25",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/lockn-load/1445620878?i=1445621136&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Elepho",
+        "song": "Dolce",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/ad/b5/6dadb5a8-065e-df3c-b0e0-428cbb829596/mzaf_7144543555773159096.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4f/37/59/4f37597e-e537-a5e4-f16d-8b834a8c51a1/193872012704_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-10-12",
+        "duration_sec": "453.615",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dolce/1445892156?i=1445892505&uo=4",
+        "source_url": "https://music.apple.com/us/album/dolce/1445892156?i=1445892505&uo=4",
+        "recording_id": "apple_music:1445892505",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Elepho",
+        "song": "Dolce",
+        "recordingUrl": "https://music.apple.com/us/album/dolce/1445892156?i=1445892505&uo=4",
+        "recordingId": "apple_music:1445892505",
+        "provider": "apple_music",
+        "appleTrackId": "1445892505",
+        "releaseTitle": "EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/ad/b5/6dadb5a8-065e-df3c-b0e0-428cbb829596/mzaf_7144543555773159096.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dolce/1445892156?i=1445892505&uo=4",
+        "evidenceLabel": "Apple Music · EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap · Psy Trance Alien DJ Mix Top 100 2015 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445892156",
+        "appleArtistId": "273142157",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dolce/1445892156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Elepho"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:11.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/ad/b5/6dadb5a8-065e-df3c-b0e0-428cbb829596/mzaf_7144543555773159096.plus.aac.p.m4a",
+          "sha256": "19bdbd886944f59340e6ffb3c1ca60310a5487b8196cc005223f71ac9d497def",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef6ad16156804b19d086f8eff156ad68397c7e72370c84b270ec44cd526c15d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.257798502039088,
+          "checkedAt": "2026-12-18T06:17:11.623Z",
+          "recordingId": "apple_music:1445892505",
+          "artist": "Elepho",
+          "song": "Dolce",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/ad/b5/6dadb5a8-065e-df3c-b0e0-428cbb829596/mzaf_7144543555773159096.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ae1b97284abc881f990ecba859f2dccc98a0b743ae774173dc9b8ef6526443c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/dolce/1535239065?i=1535239314&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Progressive Intention",
+        "song": "Fortress",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ec/17/2e/ec172e41-1f7a-b42b-4e9c-593433f18c17/mzaf_12638123351382637581.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4f/37/59/4f37597e-e537-a5e4-f16d-8b834a8c51a1/193872012704_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-06",
+        "duration_sec": "473.559",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortress/1445892156?i=1445892512&uo=4",
+        "source_url": "https://music.apple.com/us/album/fortress/1445892156?i=1445892512&uo=4",
+        "recording_id": "apple_music:1445892512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Progressive Intention",
+        "song": "Fortress",
+        "recordingUrl": "https://music.apple.com/us/album/fortress/1445892156?i=1445892512&uo=4",
+        "recordingId": "apple_music:1445892512",
+        "provider": "apple_music",
+        "appleTrackId": "1445892512",
+        "releaseTitle": "EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ec/17/2e/ec172e41-1f7a-b42b-4e9c-593433f18c17/mzaf_12638123351382637581.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortress/1445892156?i=1445892512&uo=4",
+        "evidenceLabel": "Apple Music · EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap · Psychedelic Trance 2018 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445892156",
+        "appleArtistId": "647210591",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/fortress/1445892156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Progressive Intention"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:10.970Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ec/17/2e/ec172e41-1f7a-b42b-4e9c-593433f18c17/mzaf_12638123351382637581.plus.aac.p.m4a",
+          "sha256": "959a41cb04e3edb97961de0842d2e87d8b74528c7474348e697aa43b60270930",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef6ad16156804b19d086f8eff156ad68397c7e72370c84b270ec44cd526c15d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.341155555007889,
+          "checkedAt": "2026-12-18T06:17:10.970Z",
+          "recordingId": "apple_music:1445892512",
+          "artist": "Progressive Intention",
+          "song": "Fortress",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ec/17/2e/ec172e41-1f7a-b42b-4e9c-593433f18c17/mzaf_12638123351382637581.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1691e2695294f3f107f65c9a8529b254f90b8ac52094b9dd8a0e13e18e243e40",
+          "playbackRate": 3
+        },
+        "metadataSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationUrl": "https://music.apple.com/us/album/fortress-psychedelic-trance-2018-top-100-hits-dj-mix-edit/1310438084?i=1310443024&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Protonix",
+        "song": "The Trip",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d1/38/c5/d138c59b-1d51-0521-4c6d-ae15d519bd38/mzaf_11111421393563982862.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4f/37/59/4f37597e-e537-a5e4-f16d-8b834a8c51a1/193872012704_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-10-09",
+        "duration_sec": "556.176",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-trip/1445892156?i=1445892513&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-trip/1445892156?i=1445892513&uo=4",
+        "recording_id": "apple_music:1445892513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Protonix",
+        "song": "The Trip",
+        "recordingUrl": "https://music.apple.com/us/album/the-trip/1445892156?i=1445892513&uo=4",
+        "recordingId": "apple_music:1445892513",
+        "provider": "apple_music",
+        "appleTrackId": "1445892513",
+        "releaseTitle": "EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d1/38/c5/d138c59b-1d51-0521-4c6d-ae15d519bd38/mzaf_11111421393563982862.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-trip/1445892156?i=1445892513&uo=4",
+        "evidenceLabel": "Apple Music · EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap · Psychedelic Trance 2018 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445892156",
+        "appleArtistId": "1035693307",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-trip/1445892156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Protonix"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:10.999Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d1/38/c5/d138c59b-1d51-0521-4c6d-ae15d519bd38/mzaf_11111421393563982862.plus.aac.p.m4a",
+          "sha256": "2836baf859fc9f561544b00818371a88e22268ea2da989fabfbca0f5ac36fc77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef6ad16156804b19d086f8eff156ad68397c7e72370c84b270ec44cd526c15d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179356210006906,
+          "checkedAt": "2026-12-18T06:17:10.999Z",
+          "recordingId": "apple_music:1445892513",
+          "artist": "Protonix",
+          "song": "The Trip",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d1/38/c5/d138c59b-1d51-0521-4c6d-ae15d519bd38/mzaf_11111421393563982862.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7492400c756687e9e0c85d18e9c1732add3005609b23134f2123ce61a85b277c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationUrl": "https://music.apple.com/us/album/the-trip-psychedelic-trance-2018-top-100-hits-dj-mix-edit/1310438084?i=1310447384&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Electit",
+        "song": "Kill Me Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/41/cd/3741cd0c-37e9-a121-5e18-6793e60d0c10/mzaf_16011799963777263484.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4f/37/59/4f37597e-e537-a5e4-f16d-8b834a8c51a1/193872012704_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-07-03",
+        "duration_sec": "513.393",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kill-me-again/1445892156?i=1445892514&uo=4",
+        "source_url": "https://music.apple.com/us/album/kill-me-again/1445892156?i=1445892514&uo=4",
+        "recording_id": "apple_music:1445892514",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Electit",
+        "song": "Kill Me Again",
+        "recordingUrl": "https://music.apple.com/us/album/kill-me-again/1445892156?i=1445892514&uo=4",
+        "recordingId": "apple_music:1445892514",
+        "provider": "apple_music",
+        "appleTrackId": "1445892514",
+        "releaseTitle": "EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/41/cd/3741cd0c-37e9-a121-5e18-6793e60d0c10/mzaf_16011799963777263484.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kill-me-again/1445892156?i=1445892514&uo=4",
+        "evidenceLabel": "Apple Music · EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap · Psy Trance 2018 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445892156",
+        "appleArtistId": "591220855",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/kill-me-again/1445892156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Electit"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:12.627Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/41/cd/3741cd0c-37e9-a121-5e18-6793e60d0c10/mzaf_16011799963777263484.plus.aac.p.m4a",
+          "sha256": "3491e2d019a1232a600e6420a26999f20689be65560b6eb985f8560e13dc3a5e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef6ad16156804b19d086f8eff156ad68397c7e72370c84b270ec44cd526c15d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199288909994022,
+          "checkedAt": "2026-12-18T06:17:12.627Z",
+          "recordingId": "apple_music:1445892514",
+          "artist": "Electit",
+          "song": "Kill Me Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/37/41/cd/3741cd0c-37e9-a121-5e18-6793e60d0c10/mzaf_16011799963777263484.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4e1aba6fbe74db5adecac23a3ff846c3b2aaa59299957af8a564226e4f3ccb1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationUrl": "https://music.apple.com/us/album/kill-me-again-psy-trance-2018-top-100-hits-dj-mix-edit/1313661687?i=1313662089&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Attik",
+        "song": "Sector 101",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/9e/88/5f/9e885f1b-733a-20d1-4e67-8bd904c27674/mzaf_15591022969250076057.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4f/37/59/4f37597e-e537-a5e4-f16d-8b834a8c51a1/193872012704_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-10",
+        "duration_sec": "382.345",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sector-101/1445892156?i=1445892521&uo=4",
+        "source_url": "https://music.apple.com/us/album/sector-101/1445892156?i=1445892521&uo=4",
+        "recording_id": "apple_music:1445892521",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Attik",
+        "song": "Sector 101",
+        "recordingUrl": "https://music.apple.com/us/album/sector-101/1445892156?i=1445892521&uo=4",
+        "recordingId": "apple_music:1445892521",
+        "provider": "apple_music",
+        "appleTrackId": "1445892521",
+        "releaseTitle": "EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/9e/88/5f/9e885f1b-733a-20d1-4e67-8bd904c27674/mzaf_15591022969250076057.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sector-101/1445892156?i=1445892521&uo=4",
+        "evidenceLabel": "Apple Music · EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap · Psychedelic Trance 2018 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445892156",
+        "appleArtistId": "80008940",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/sector-101/1445892156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Attik"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:12.743Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/9e/88/5f/9e885f1b-733a-20d1-4e67-8bd904c27674/mzaf_15591022969250076057.plus.aac.p.m4a",
+          "sha256": "9ec81f2692bd0c5e01aee46f44966baf7515b971682afbdba11be48b87a292ca",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef6ad16156804b19d086f8eff156ad68397c7e72370c84b270ec44cd526c15d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.29141697700823,
+          "checkedAt": "2026-12-18T06:17:12.743Z",
+          "recordingId": "apple_music:1445892521",
+          "artist": "Attik",
+          "song": "Sector 101",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/9e/88/5f/9e885f1b-733a-20d1-4e67-8bd904c27674/mzaf_15591022969250076057.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11eae5d5941f00a4b81d5a92821bf5994e1e8b3383b319223fa8b3975dea0fca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationUrl": "https://music.apple.com/us/album/sector-101/1310438084?i=1310465637&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Sunrazers",
+        "song": "Visual Image",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2b/af/56/2baf56b0-be6f-c662-d264-ff5a1c658efd/mzaf_8069589311426698401.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4f/37/59/4f37597e-e537-a5e4-f16d-8b834a8c51a1/193872012704_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-05-16",
+        "duration_sec": "531.896",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/visual-image/1445892156?i=1445892542&uo=4",
+        "source_url": "https://music.apple.com/us/album/visual-image/1445892156?i=1445892542&uo=4",
+        "recording_id": "apple_music:1445892542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Sunrazers",
+        "song": "Visual Image",
+        "recordingUrl": "https://music.apple.com/us/album/visual-image/1445892156?i=1445892542&uo=4",
+        "recordingId": "apple_music:1445892542",
+        "provider": "apple_music",
+        "appleTrackId": "1445892542",
+        "releaseTitle": "EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2b/af/56/2baf56b0-be6f-c662-d264-ff5a1c658efd/mzaf_8069589311426698401.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/visual-image/1445892156?i=1445892542&uo=4",
+        "evidenceLabel": "Apple Music · EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap · Psychedelic Trance 2017 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445892156",
+        "appleArtistId": "1108615882",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/visual-image/1445892156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunrazers"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:14.515Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2b/af/56/2baf56b0-be6f-c662-d264-ff5a1c658efd/mzaf_8069589311426698401.plus.aac.p.m4a",
+          "sha256": "967a6b9aaae59df1ad82d3cd712ab13992fb0f670615b6a3133bd830cd10a386",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef6ad16156804b19d086f8eff156ad68397c7e72370c84b270ec44cd526c15d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2304927520210236,
+          "checkedAt": "2026-12-18T06:17:14.515Z",
+          "recordingId": "apple_music:1445892542",
+          "artist": "Sunrazers",
+          "song": "Visual Image",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2b/af/56/2baf56b0-be6f-c662-d264-ff5a1c658efd/mzaf_8069589311426698401.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "811a04d754e2dc521f5824d246a8997b090c7b4a39b90f0b5517d0a1a232b306",
+          "playbackRate": 3
+        },
+        "metadataSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/visual-image-psychedelic-goa-trance-2017-dj-mix-edit/1175321618?i=1175322783&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Tlamanik",
+        "song": "5th Force",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/54/64/a5/5464a5f4-88f8-ed2c-041c-c80922c3e8d7/mzaf_16056939095519741762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4f/37/59/4f37597e-e537-a5e4-f16d-8b834a8c51a1/193872012704_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-02-08",
+        "duration_sec": "516.414",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/5th-force/1445892156?i=1445892543&uo=4",
+        "source_url": "https://music.apple.com/us/album/5th-force/1445892156?i=1445892543&uo=4",
+        "recording_id": "apple_music:1445892543",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Tlamanik",
+        "song": "5th Force",
+        "recordingUrl": "https://music.apple.com/us/album/5th-force/1445892156?i=1445892543&uo=4",
+        "recordingId": "apple_music:1445892543",
+        "provider": "apple_music",
+        "appleTrackId": "1445892543",
+        "releaseTitle": "EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/54/64/a5/5464a5f4-88f8-ed2c-041c-c80922c3e8d7/mzaf_16056939095519741762.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/5th-force/1445892156?i=1445892543&uo=4",
+        "evidenceLabel": "Apple Music · EDM Rave Dance Music Explosion Top 100 Massive Festival Hits 2019 - Goa Psy Trance Dubstep Bass Trap · Psychedelic Trance Rave Top 100 Hits DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445892156",
+        "appleArtistId": "1077537214",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/5th-force/1445892156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tlamanik"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:15.069Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/54/64/a5/5464a5f4-88f8-ed2c-041c-c80922c3e8d7/mzaf_16056939095519741762.plus.aac.p.m4a",
+          "sha256": "a03b5dda06025f1ce87fcba13e545389b824131b130610292ff69fcf2897b338",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef6ad16156804b19d086f8eff156ad68397c7e72370c84b270ec44cd526c15d6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3602220940379524,
+          "checkedAt": "2026-12-18T06:17:15.069Z",
+          "recordingId": "apple_music:1445892543",
+          "artist": "Tlamanik",
+          "song": "5th Force",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/54/64/a5/5464a5f4-88f8-ed2c-041c-c80922c3e8d7/mzaf_16056939095519741762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "785976338c7392d3d93152963a0a184816ca37cb8b9b6282c33797141be43668",
+          "playbackRate": 3
+        },
+        "metadataSha256": "576d98e3167567c7eadb1ae12fdf388b0a556f3d4ee7023eddf6285af9c7676a",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/5th-force/1534209195?i=1534209213&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Sesto Sento",
+        "song": "Tick Tock",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/0d/c3/ed0dc38b-f656-9562-c450-85ccce6fd9a5/mzaf_10740508992113550215.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d3/fe/23/d3fe23eb-cabf-0b20-70fb-109843b8d191/5414582838008_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-18",
+        "duration_sec": "461.667",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tick-tock/1730791933?i=1730791936&uo=4",
+        "source_url": "https://music.apple.com/us/album/tick-tock/1730791933?i=1730791936&uo=4",
+        "recording_id": "apple_music:1730791936",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Sesto Sento",
+        "song": "Tick Tock",
+        "recordingUrl": "https://music.apple.com/us/album/tick-tock/1730791933?i=1730791936&uo=4",
+        "recordingId": "apple_music:1730791936",
+        "provider": "apple_music",
+        "appleTrackId": "1730791936",
+        "releaseTitle": "Mainstage 100",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/0d/c3/ed0dc38b-f656-9562-c450-85ccce6fd9a5/mzaf_10740508992113550215.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tick-tock/1730791933?i=1730791936&uo=4",
+        "evidenceLabel": "Apple Music · Mainstage 100",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730791933",
+        "appleArtistId": "83338404",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/tick-tock/1730791933",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sesto Sento"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:09.926Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/0d/c3/ed0dc38b-f656-9562-c450-85ccce6fd9a5/mzaf_10740508992113550215.plus.aac.p.m4a",
+          "sha256": "5fdf235d2fcb6cefdf2e0868a698addeec4007150d1ab4e5df4d2ee666e67565",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "986e0447ef9ecd0edcd261c26b008cffe4484fa6c3f922a6aaad8dd31237f83c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1642397169872223,
+          "checkedAt": "2026-12-18T06:16:09.926Z",
+          "recordingId": "apple_music:1730791936",
+          "artist": "Sesto Sento",
+          "song": "Tick Tock",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/0d/c3/ed0dc38b-f656-9562-c450-85ccce6fd9a5/mzaf_10740508992113550215.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d36e03bd687f7dd5767fbb57b99e033adbc7e8ac1934218eb9ceb9f2ff8f42a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee76132b9001d6ba1a97f0433784bfe7c4f9f1d43d98471f6c67afb9ec40b919"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "D-Psyer",
+        "song": "Unity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c8/b4/af/c8b4af19-a03f-bc54-e8ce-e6d697c31a9b/mzaf_4721090789812726153.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/29/d9/bd/29d9bdc7-fc70-6b71-bfb4-fc72ca5167a3/889326284376_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-07-27",
+        "duration_sec": "446.892",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/unity/1086788722?i=1086792868&uo=4",
+        "source_url": "https://music.apple.com/us/album/unity/1731471726?i=1731471727&uo=4",
+        "recording_id": "apple_music:1731471727",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "D-Psyer",
+        "song": "Unity",
+        "recordingUrl": "https://music.apple.com/us/album/unity/1731471726?i=1731471727&uo=4",
+        "recordingId": "apple_music:1731471727",
+        "provider": "apple_music",
+        "appleTrackId": "1731471727",
+        "releaseTitle": "Unity - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c8/b4/af/c8b4af19-a03f-bc54-e8ce-e6d697c31a9b/mzaf_4721090789812726153.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/unity/1086788722?i=1086792868&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2016 · Psychedelic Trance Rave Top 100 Hits DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731471726",
+        "appleArtistId": "1012178271",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/unity/1731471726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "D-Psyer"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:15.213Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c8/b4/af/c8b4af19-a03f-bc54-e8ce-e6d697c31a9b/mzaf_4721090789812726153.plus.aac.p.m4a",
+          "sha256": "7fea53264b41002c4934aa464493ddc6ced696a73aff2b7b927e6f8fe2ea4541",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50b034e3c6d1707ff81a2d5bc9331586b0b35fe05b24cc6f1185e70823abe37f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3486276840087505,
+          "checkedAt": "2026-12-18T06:18:15.213Z",
+          "recordingId": "apple_music:1731471727",
+          "artist": "D-Psyer",
+          "song": "Unity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c8/b4/af/c8b4af19-a03f-bc54-e8ce-e6d697c31a9b/mzaf_4721090789812726153.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7e0b5a4c838ccc8937408772420754c551401e214ae4ad5c83ddb4d95380abb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7b7349c7d83db0d8f97f8e8e0071a23637f3c39016faa2143f67705915b004fc",
+        "corroborationSha256": "bcb59cf630052308c9cdbe374556baba20b315a419754b5dc88156f17875b005",
+        "corroborationUrl": "https://music.apple.com/us/album/unity-psychedelic-trance-rave-dj-mix-edit/1534209195?i=1534209203&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Subliminal System",
+        "song": "Lunar Bounce",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/23/5a/b7/235ab7d8-0f44-9c43-b33c-03a3d2b7c5bf/mzaf_4782193675878717850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/60/23/ec/6023ec9b-5efa-0fc6-9a31-64895ec20898/889326313083_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-08-31",
+        "duration_sec": "375.188",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lunar-bounce/1086788722?i=1086792091&uo=4",
+        "source_url": "https://music.apple.com/us/album/lunar-bounce/1731843206?i=1731843210&uo=4",
+        "recording_id": "apple_music:1731843210",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Subliminal System",
+        "song": "Lunar Bounce",
+        "recordingUrl": "https://music.apple.com/us/album/lunar-bounce/1731843206?i=1731843210&uo=4",
+        "recordingId": "apple_music:1731843210",
+        "provider": "apple_music",
+        "appleTrackId": "1731843210",
+        "releaseTitle": "Lunar Bounce - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/23/5a/b7/235ab7d8-0f44-9c43-b33c-03a3d2b7c5bf/mzaf_4782193675878717850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lunar-bounce/1086788722?i=1086792091&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2016 · Psychedelic Trance Rave Top 100 Hits DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731843206",
+        "appleArtistId": "323825393",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/lunar-bounce/1731843206",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Subliminal System"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:14.882Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/23/5a/b7/235ab7d8-0f44-9c43-b33c-03a3d2b7c5bf/mzaf_4782193675878717850.plus.aac.p.m4a",
+          "sha256": "00a983ca923e5307b19af99cd9fb987d418bab1579c0e4befee06466df45c28a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d3b142c0cc6c329ba6eee35d8ed0d3121d6a1c6188f36345f932eba50cc3cd80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.357841344987013,
+          "checkedAt": "2026-12-18T06:18:14.882Z",
+          "recordingId": "apple_music:1731843210",
+          "artist": "Subliminal System",
+          "song": "Lunar Bounce",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/23/5a/b7/235ab7d8-0f44-9c43-b33c-03a3d2b7c5bf/mzaf_4782193675878717850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c2a883f67d35e817826663a67082d26329c53a360193743106e39b51377d0f08",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7b7349c7d83db0d8f97f8e8e0071a23637f3c39016faa2143f67705915b004fc",
+        "corroborationSha256": "bcb59cf630052308c9cdbe374556baba20b315a419754b5dc88156f17875b005",
+        "corroborationUrl": "https://music.apple.com/us/album/lunar-bounce/1534209195?i=1534209208&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Chrizzlix",
+        "song": "Freedom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/5f/6e/b15f6ef1-f526-1f36-7f36-d6439b986046/mzaf_12640069556564851242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/52/5b/e5/525be5da-f4e1-37ae-dead-6ca28199f255/889326351115_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-09-07",
+        "duration_sec": "481.581",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/freedom/1178245572?i=1178245963&uo=4",
+        "source_url": "https://music.apple.com/us/album/freedom/1731843384?i=1731843391&uo=4",
+        "recording_id": "apple_music:1731843391",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Chrizzlix",
+        "song": "Freedom",
+        "recordingUrl": "https://music.apple.com/us/album/freedom/1731843384?i=1731843391&uo=4",
+        "recordingId": "apple_music:1731843391",
+        "provider": "apple_music",
+        "appleTrackId": "1731843391",
+        "releaseTitle": "Chaos Theory - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/5f/6e/b15f6ef1-f526-1f36-7f36-d6439b986046/mzaf_12640069556564851242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/freedom/1178245572?i=1178245963&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psychedelic Trance Rave Top 100 Hits DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731843384",
+        "appleArtistId": "588579733",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/freedom/1731843384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chrizzlix"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:07.138Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/5f/6e/b15f6ef1-f526-1f36-7f36-d6439b986046/mzaf_12640069556564851242.plus.aac.p.m4a",
+          "sha256": "05b687e5b748e5a0e23a82aa970af2c099683dfbc5406ce8010028b80bd02a97",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cf32af63ac382861d3dd7627523a297c39c13935198b0f0a9bca35e2e9c96d37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3882431169945173,
+          "checkedAt": "2026-12-18T06:18:07.138Z",
+          "recordingId": "apple_music:1731843391",
+          "artist": "Chrizzlix",
+          "song": "Freedom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/5f/6e/b15f6ef1-f526-1f36-7f36-d6439b986046/mzaf_12640069556564851242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "902c7184db07b5ee30c650f90d26f00cd45a19bd03ff432d3e48987b8cad9344",
+          "playbackRate": 3
+        },
+        "metadataSha256": "21cadafc9a7958e69197bdf506d0036f8898732e70d00b66a6fd1724fd70347f",
+        "corroborationSha256": "21cadafc9a7958e69197bdf506d0036f8898732e70d00b66a6fd1724fd70347f",
+        "corroborationUrl": "https://music.apple.com/us/album/freedom/1095020815?i=1095021224&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Cosmaya",
+        "song": "Shape of the Future",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6a/cc/f6/6accf685-c050-b335-e56f-81af8c8b75f6/mzaf_15136920501820027645.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/c5/8b/51c58b19-4db1-3d3a-b376-b6a1986fba98/889326350569_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-09-21",
+        "duration_sec": "435.049",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shape-of-the-future/1178245572?i=1178245968&uo=4",
+        "source_url": "https://music.apple.com/us/album/shape-of-the-future/1733371886?i=1733371890&uo=4",
+        "recording_id": "apple_music:1733371890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Cosmaya",
+        "song": "Shape of the Future",
+        "recordingUrl": "https://music.apple.com/us/album/shape-of-the-future/1733371886?i=1733371890&uo=4",
+        "recordingId": "apple_music:1733371890",
+        "provider": "apple_music",
+        "appleTrackId": "1733371890",
+        "releaseTitle": "Blue Plasma - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6a/cc/f6/6accf685-c050-b335-e56f-81af8c8b75f6/mzaf_15136920501820027645.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shape-of-the-future/1178245572?i=1178245968&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · 100 Top Goa Psy Trance Hits  + 1 Hr DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733371886",
+        "appleArtistId": "931978927",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/shape-of-the-future/1733371886",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmaya"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:09.041Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6a/cc/f6/6accf685-c050-b335-e56f-81af8c8b75f6/mzaf_15136920501820027645.plus.aac.p.m4a",
+          "sha256": "739a44e1befafc1623b95bcf0c6924c73431cc02d0928826de916bc029dfc856",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6dac6c03abf5a43e74fe46366055f7afd89913253bcc09c0340902c26ef54af2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2104998960224242,
+          "checkedAt": "2026-12-18T06:18:09.041Z",
+          "recordingId": "apple_music:1733371890",
+          "artist": "Cosmaya",
+          "song": "Shape of the Future",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6a/cc/f6/6accf685-c050-b335-e56f-81af8c8b75f6/mzaf_15136920501820027645.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ea3456efc16d2fa46ea5a18025b7cd625f8bc5c9688c31b20c304a7e7ab62dd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "21cadafc9a7958e69197bdf506d0036f8898732e70d00b66a6fd1724fd70347f",
+        "corroborationSha256": "21cadafc9a7958e69197bdf506d0036f8898732e70d00b66a6fd1724fd70347f",
+        "corroborationUrl": "https://music.apple.com/us/album/shape-of-the-future-goa-psy-trance-hits-2016-dj-mix-edit/1095058259?i=1095058721&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Ekahal",
+        "song": "No Rest For the Wicked",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/e9/ef/6de9ef8e-71e2-19d2-4878-8a2326e467fb/mzaf_11922014692180618549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/19/12/b81912a0-a83a-0e74-a2ef-82911677a537/889326565932_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-25",
+        "duration_sec": "577.396",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/no-rest-for-the-wicked/1178245572?i=1178245919&uo=4",
+        "source_url": "https://music.apple.com/us/album/no-rest-for-the-wicked/1733529528?i=1733529532&uo=4",
+        "recording_id": "apple_music:1733529532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Ekahal",
+        "song": "No Rest For the Wicked",
+        "recordingUrl": "https://music.apple.com/us/album/no-rest-for-the-wicked/1733529528?i=1733529532&uo=4",
+        "recordingId": "apple_music:1733529532",
+        "provider": "apple_music",
+        "appleTrackId": "1733529532",
+        "releaseTitle": "Tribal Drugs",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/e9/ef/6de9ef8e-71e2-19d2-4878-8a2326e467fb/mzaf_11922014692180618549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/no-rest-for-the-wicked/1178245572?i=1178245919&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psychedelic Trance 2017 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733529528",
+        "appleArtistId": "1086522747",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/no-rest-for-the-wicked/1733529528",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ekahal"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:07.035Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/e9/ef/6de9ef8e-71e2-19d2-4878-8a2326e467fb/mzaf_11922014692180618549.plus.aac.p.m4a",
+          "sha256": "79d662772995cc290c6d98acda13ed90767926be786f6f43f6fce77ed0340cdb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ee4610bfcdfda2d170bc01ac40339d55800767bf4cfa255626a8c620752528b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3142793080232087,
+          "checkedAt": "2026-12-18T06:18:07.035Z",
+          "recordingId": "apple_music:1733529532",
+          "artist": "Ekahal",
+          "song": "No Rest For the Wicked",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6d/e9/ef/6de9ef8e-71e2-19d2-4878-8a2326e467fb/mzaf_11922014692180618549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "693f0b9a9ad9f4e7e756d2b6a078fcb59f3a02004306ddf040c27047a0e8c68f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "21cadafc9a7958e69197bdf506d0036f8898732e70d00b66a6fd1724fd70347f",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/no-rest-for-the-wicked-psychedelic-goa-trance-2017-dj/1175321618?i=1175322663&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Skyway",
+        "song": "Namaste",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e3/c0/d5/e3c0d553-3901-af1c-36e3-f0edefda5c4a/mzaf_13786294236087064249.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c6/67/42/c6674267-1df1-66fb-c064-30661088992b/889326409496_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-10-24",
+        "duration_sec": "427.503",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/namaste/1178245572?i=1178245944&uo=4",
+        "source_url": "https://music.apple.com/us/album/namaste/1733529691?i=1733529695&uo=4",
+        "recording_id": "apple_music:1733529695",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Skyway",
+        "song": "Namaste",
+        "recordingUrl": "https://music.apple.com/us/album/namaste/1733529691?i=1733529695&uo=4",
+        "recordingId": "apple_music:1733529695",
+        "provider": "apple_music",
+        "appleTrackId": "1733529695",
+        "releaseTitle": "Skyway - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e3/c0/d5/e3c0d553-3901-af1c-36e3-f0edefda5c4a/mzaf_13786294236087064249.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/namaste/1178245572?i=1178245944&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psychedelic Trance 2017 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1733529691",
+        "appleArtistId": "60244867",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/namaste/1733529691",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Skyway"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:07.313Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e3/c0/d5/e3c0d553-3901-af1c-36e3-f0edefda5c4a/mzaf_13786294236087064249.plus.aac.p.m4a",
+          "sha256": "13b730ed175dc3e10e0cd468b20936beb7802480d92c307f620d6208af812c83",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8298fb960ee8a18d2e4aee0593a89170d976c61eebcd4b8b2ffe6dabc0eae87",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147353348024817,
+          "checkedAt": "2026-12-18T06:18:07.313Z",
+          "recordingId": "apple_music:1733529695",
+          "artist": "Skyway",
+          "song": "Namaste",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e3/c0/d5/e3c0d553-3901-af1c-36e3-f0edefda5c4a/mzaf_13786294236087064249.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e4c7a5ad69fede28305a17ad0b28683927b208f5995f63a1d224ed2e0d21c88",
+          "playbackRate": 3
+        },
+        "metadataSha256": "21cadafc9a7958e69197bdf506d0036f8898732e70d00b66a6fd1724fd70347f",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/namaste/1175321618?i=1175327610&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Life Extension",
+        "song": "Buddha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/18/80/8e18805a-42ab-9be9-a3f3-1b16d6f86eb9/mzaf_2943483458751847580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/32/93/82/329382f2-d295-f9c1-6665-f7ec28f682e2/881034133502_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-12-29",
+        "duration_sec": "513.103",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/buddha/1178245572?i=1178245973&uo=4",
+        "source_url": "https://music.apple.com/us/album/buddha/1734268456?i=1734268762&uo=4",
+        "recording_id": "apple_music:1734268762",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Life Extension",
+        "song": "Buddha",
+        "recordingUrl": "https://music.apple.com/us/album/buddha/1734268456?i=1734268762&uo=4",
+        "recordingId": "apple_music:1734268762",
+        "provider": "apple_music",
+        "appleTrackId": "1734268762",
+        "releaseTitle": "Goa Trip, Vol. 7 by Dr.Spook & Random (Best of Goa Trance, Acid Techno, Pschedelic Trance)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/18/80/8e18805a-42ab-9be9-a3f3-1b16d6f86eb9/mzaf_2943483458751847580.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/buddha/1178245572?i=1178245973&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psychedelic Trance 2017 Top 100 Hits DJ Mix · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1734268456",
+        "appleArtistId": "213532514",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/buddha/1734268456",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Life Extension"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:09.314Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/18/80/8e18805a-42ab-9be9-a3f3-1b16d6f86eb9/mzaf_2943483458751847580.plus.aac.p.m4a",
+          "sha256": "3b1764ec4e2231e0b69e9e64ee81a34b1777f53b80ad3755c457e094992cfd87",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "63cf033b8e9c16688eefecd665d5033c522b2d4ee1a02eb79ff92aa9bf5f8b6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3761487730052098,
+          "checkedAt": "2026-12-18T06:16:09.314Z",
+          "recordingId": "apple_music:1734268762",
+          "artist": "Life Extension",
+          "song": "Buddha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/18/80/8e18805a-42ab-9be9-a3f3-1b16d6f86eb9/mzaf_2943483458751847580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f951aa15abf1b7f049b4cd9dc0940668d3af3bc80b3896cb6bc28014cceb7184",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d33b903959d9d34b152c5ce36e279bea647a8f7e77c6dd732ce1d5ddc4839b62",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/buddha-psychedelic-trance-2017-dj-mix-edit/1175321618?i=1175322147&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Trinodia",
+        "song": "Scrambled Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f0/ef/dc/f0efdc38-199b-42d4-b57d-7c494cd79fb5/mzaf_6192385210173881701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c7/8b/f5/c78bf51c-4592-3485-f9db-d5847e72beff/889326313052_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-08-10",
+        "duration_sec": "454.796",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scrambled-time/1178245572?i=1178245982&uo=4",
+        "source_url": "https://music.apple.com/us/album/scrambled-time/1734719021?i=1734719559&uo=4",
+        "recording_id": "apple_music:1734719559",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Trinodia",
+        "song": "Scrambled Time",
+        "recordingUrl": "https://music.apple.com/us/album/scrambled-time/1734719021?i=1734719559&uo=4",
+        "recordingId": "apple_music:1734719559",
+        "provider": "apple_music",
+        "appleTrackId": "1734719559",
+        "releaseTitle": "The Journey Towards Goa 2002-2008 (30 Track Trance Anthology)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f0/ef/dc/f0efdc38-199b-42d4-b57d-7c494cd79fb5/mzaf_6192385210173881701.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scrambled-time/1178245572?i=1178245982&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psychedelic Trance Rave Top 100 Hits DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1734719021",
+        "appleArtistId": "283651468",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/scrambled-time/1734719021",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trinodia"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:12.157Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f0/ef/dc/f0efdc38-199b-42d4-b57d-7c494cd79fb5/mzaf_6192385210173881701.plus.aac.p.m4a",
+          "sha256": "0d39ababb0d4191d56e63f53b654b222dedb623ba8217e41f81d78fdc2f3536e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "84f45245062afdebff45a043742da3bf35e0f39de042d166ed6f4c9ed8ba574e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1926843350011995,
+          "checkedAt": "2026-12-18T06:16:12.157Z",
+          "recordingId": "apple_music:1734719559",
+          "artist": "Trinodia",
+          "song": "Scrambled Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f0/ef/dc/f0efdc38-199b-42d4-b57d-7c494cd79fb5/mzaf_6192385210173881701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70a1e8870d11ab59a4c0f3bc3d7662bd358199e5ee92af1dd711a1fe0476ddc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationUrl": "https://music.apple.com/us/album/scrambled-time/1534209195?i=1534209349&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Lunatica",
+        "song": "Freakalia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/72/c1/7872c175-75ea-de89-b6ef-83739f39ce33/mzaf_6898359465589890074.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/50/35/945035d2-b6f6-45e7-98df-b25697fe5b99/881034134035_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-02",
+        "duration_sec": "436.667",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/freakalia/1178245572?i=1178245864&uo=4",
+        "source_url": "https://music.apple.com/us/album/freakalia/1738945582?i=1738945584&uo=4",
+        "recording_id": "apple_music:1738945584",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Lunatica",
+        "song": "Freakalia",
+        "recordingUrl": "https://music.apple.com/us/album/freakalia/1738945582?i=1738945584&uo=4",
+        "recordingId": "apple_music:1738945584",
+        "provider": "apple_music",
+        "appleTrackId": "1738945584",
+        "releaseTitle": "Mysteries of Psytrance, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/72/c1/7872c175-75ea-de89-b6ef-83739f39ce33/mzaf_6898359465589890074.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/freakalia/1178245572?i=1178245864&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psychedelic Trance Rave Top 100 Hits DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1738945582",
+        "appleArtistId": "188663430",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/freakalia/1738945582",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lunatica"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:07.177Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/72/c1/7872c175-75ea-de89-b6ef-83739f39ce33/mzaf_6898359465589890074.plus.aac.p.m4a",
+          "sha256": "650476f8d8d544f58c1e8edfb6ef052816ba03af6966ca444807cb309b170abb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e3e27e590490fe446335bcb1b580328dab57fb27dbf60eebdfb345dfa113f383",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2524404259954047,
+          "checkedAt": "2026-12-18T06:18:07.177Z",
+          "recordingId": "apple_music:1738945584",
+          "artist": "Lunatica",
+          "song": "Freakalia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/72/c1/7872c175-75ea-de89-b6ef-83739f39ce33/mzaf_6898359465589890074.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bbdaaf4e9d1351be723fdcdd9d8f10bc55a2de00b9a2adaefe45b948495fb13",
+          "playbackRate": 3
+        },
+        "metadataSha256": "21cadafc9a7958e69197bdf506d0036f8898732e70d00b66a6fd1724fd70347f",
+        "corroborationSha256": "0a9b7cb21b4bdce0c77870d2ec759db4392413110273e45b2f83e221cda6ff18",
+        "corroborationUrl": "https://music.apple.com/us/album/freakalia/1534209195?i=1534209347&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Spectro Boy",
+        "song": "We Are",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/5d/eb/785deb57-663b-7350-a870-9b35705ff1e3/mzaf_9858366745127162798.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/43/20/8a4320de-c760-68e4-6115-85cd85752cd8/881034114518_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-06-06",
+        "duration_sec": "444.507",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/we-are/1178245572?i=1178245953&uo=4",
+        "source_url": "https://music.apple.com/us/album/we-are/1757877475?i=1757877498&uo=4",
+        "recording_id": "apple_music:1757877498",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Spectro Boy",
+        "song": "We Are",
+        "recordingUrl": "https://music.apple.com/us/album/we-are/1757877475?i=1757877498&uo=4",
+        "recordingId": "apple_music:1757877498",
+        "provider": "apple_music",
+        "appleTrackId": "1757877498",
+        "releaseTitle": "Goa Trip, Vol. 10 (Goa Psytrance Mix)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/5d/eb/785deb57-663b-7350-a870-9b35705ff1e3/mzaf_9858366745127162798.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/we-are/1178245572?i=1178245953&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music and Rave Festival Chart Hits 2017 · Psychedelic Trance Fullon 2019 (Goa Doc DJ Mix) · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757877475",
+        "appleArtistId": "914130457",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/we-are/1757877475",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Spectro Boy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:09.681Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/5d/eb/785deb57-663b-7350-a870-9b35705ff1e3/mzaf_9858366745127162798.plus.aac.p.m4a",
+          "sha256": "8fecb5ceb39c0b9fce27e10886795eeb326ee8db7697d4d0a3805c65717ae2d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8077d4954fb243114f5677f838cef8ac480097fe53ed301794dbbbe67e7945a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200313377999944,
+          "checkedAt": "2026-12-18T06:16:09.681Z",
+          "recordingId": "apple_music:1757877498",
+          "artist": "Spectro Boy",
+          "song": "We Are",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/5d/eb/785deb57-663b-7350-a870-9b35705ff1e3/mzaf_9858366745127162798.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce69530624db622144c979c729f8bdce6b1ce8e6db7debf1fe8c309b268470a4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d33b903959d9d34b152c5ce36e279bea647a8f7e77c6dd732ce1d5ddc4839b62",
+        "corroborationSha256": "d33b903959d9d34b152c5ce36e279bea647a8f7e77c6dd732ce1d5ddc4839b62",
+        "corroborationUrl": "https://music.apple.com/us/album/we-are-psychedelic-trance-fullon-2019-dj-mixed/1470958651?i=1470958740&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "MODERN8",
+        "song": "Psychedelic Mainstage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/0e/d2/480ed2b7-a657-898a-8b4a-f62cd7abde5e/mzaf_5441287255033510980.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/fc/56/65fc56d2-b88c-60aa-9a54-bed8227b75f6/198937315837_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-11",
+        "duration_sec": "396.292",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/psychedelic-mainstage/1783880270?i=1783880275&uo=4",
+        "source_url": "https://music.apple.com/us/album/psychedelic-mainstage/1783880270?i=1783880275&uo=4",
+        "recording_id": "apple_music:1783880275",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "MODERN8",
+        "song": "Psychedelic Mainstage",
+        "recordingUrl": "https://music.apple.com/us/album/psychedelic-mainstage/1783880270?i=1783880275&uo=4",
+        "recordingId": "apple_music:1783880275",
+        "provider": "apple_music",
+        "appleTrackId": "1783880275",
+        "releaseTitle": "Psychedelic Mainstage",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/0e/d2/480ed2b7-a657-898a-8b4a-f62cd7abde5e/mzaf_5441287255033510980.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/psychedelic-mainstage/1783880270?i=1783880275&uo=4",
+        "evidenceLabel": "Apple Music · Psychedelic Mainstage",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1783880270",
+        "appleArtistId": "973367354",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/psychedelic-mainstage/1783880270",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MODERN8"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:08.703Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/0e/d2/480ed2b7-a657-898a-8b4a-f62cd7abde5e/mzaf_5441287255033510980.plus.aac.p.m4a",
+          "sha256": "965a2ae903f70dfcff078128a53a7d4a41f35e91e2ae8666e1a49cb09ebb8e8d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "944675e8cc0c9da7c2ad46b475b757c15ad5dbb43b27e1f2e842587fce2d1f8d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.321481675986154,
+          "checkedAt": "2026-12-18T06:16:08.703Z",
+          "recordingId": "apple_music:1783880275",
+          "artist": "MODERN8",
+          "song": "Psychedelic Mainstage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/0e/d2/480ed2b7-a657-898a-8b4a-f62cd7abde5e/mzaf_5441287255033510980.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12e78bf6c536267698ed89fe3c28483643c6d9c2dadea5149eff0baaf8091446",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ee76132b9001d6ba1a97f0433784bfe7c4f9f1d43d98471f6c67afb9ec40b919"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "NFTrance",
+        "song": "Pulse of Sinai",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/3a/42/fd3a42b3-7864-f13b-f643-899d3f287467/mzaf_1284861334769452637.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/ba/e3/49bae352-414c-0a29-2698-4769d00d2595/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-07-28",
+        "duration_sec": "334.16",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pulse-of-sinai/6795261820?i=6795261825&uo=4",
+        "source_url": "https://music.apple.com/us/album/pulse-of-sinai/6795261820?i=6795261825&uo=4",
+        "recording_id": "apple_music:6795261825",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "NFTrance",
+        "song": "Pulse of Sinai",
+        "recordingUrl": "https://music.apple.com/us/album/pulse-of-sinai/6795261820?i=6795261825&uo=4",
+        "recordingId": "apple_music:6795261825",
+        "provider": "apple_music",
+        "appleTrackId": "6795261825",
+        "releaseTitle": "BRAZILIAN FESTIVAL PSYTRANCE - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/3a/42/fd3a42b3-7864-f13b-f643-899d3f287467/mzaf_1284861334769452637.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pulse-of-sinai/6795261820?i=6795261825&uo=4",
+        "evidenceLabel": "Apple Music · BRAZILIAN FESTIVAL PSYTRANCE - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6795261820",
+        "appleArtistId": "1832890343",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/pulse-of-sinai/6795261820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NFTrance"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:09.761Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/3a/42/fd3a42b3-7864-f13b-f643-899d3f287467/mzaf_1284861334769452637.plus.aac.p.m4a",
+          "sha256": "9fcefefa93257c9048c9ad5d36663f1e32de2478a4e9ed2e327e96a995528745",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "53da8b4a234607103df9da7ac9eb55a72387d2780b23b01208c53968ddf18fb8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181736112033645,
+          "checkedAt": "2026-12-18T06:16:09.761Z",
+          "recordingId": "apple_music:6795261825",
+          "artist": "NFTrance",
+          "song": "Pulse of Sinai",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/3a/42/fd3a42b3-7864-f13b-f643-899d3f287467/mzaf_1284861334769452637.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34d01daa7467141b35353204fb1c3586d8c9caa0a1fb21a94ad26351db04ca5d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "01df9e62c7760f694ae7c4a9f7d095c860ea1d701d9156e8042de541957f3e95"
+      }
+    },
+    {
+      "row": {
+        "style": "psy_comercial",
+        "artist": "Sychovibes",
+        "song": "Pandora",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/0b/f2/550bf2ce-ea70-bb09-3dd1-edd6d1ae98dd/mzaf_893053569287394490.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/fc/e1/91fce185-c686-acf0-21b7-4bfeb4a8677b/811868573878_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-12-04",
+        "duration_sec": "483.107",
+        "artist_genre": "psy comercial",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pandora/1445616787?i=1445616895&uo=4",
+        "source_url": "https://music.apple.com/us/album/pandora/951251148?i=951251152&uo=4",
+        "recording_id": "apple_music:951251152",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "psy_comercial",
+        "artist": "Sychovibes",
+        "song": "Pandora",
+        "recordingUrl": "https://music.apple.com/us/album/pandora/951251148?i=951251152&uo=4",
+        "recordingId": "apple_music:951251152",
+        "provider": "apple_music",
+        "appleTrackId": "951251152",
+        "releaseTitle": "Psychedelic Trance Parabola, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/0b/f2/550bf2ce-ea70-bb09-3dd1-edd6d1ae98dd/mzaf_893053569287394490.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pandora/1445616787?i=1445616895&uo=4",
+        "evidenceLabel": "Apple Music · Top 100 Electronic Dance Music Rave Festival Chart Hits 2019 · Psychedelic Trance Rave Top 100 Hits DJ Mix 2016 · same artist ID and title, festival and genre references only.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "951251148",
+        "appleArtistId": "289315578",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/pandora/951251148",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sychovibes"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:15.898Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/0b/f2/550bf2ce-ea70-bb09-3dd1-edd6d1ae98dd/mzaf_893053569287394490.plus.aac.p.m4a",
+          "sha256": "a5d297c9c239db5ed075b0ae2bfe04438a9421d61f8111c87bbf74149a6d9d77",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e5e20c79f5eb58dd2c150ab0a65e173302461f8bd38bdae6ec2b758eb58f327a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.353026203992081,
+          "checkedAt": "2026-12-18T06:18:15.898Z",
+          "recordingId": "apple_music:951251152",
+          "artist": "Sychovibes",
+          "song": "Pandora",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/0b/f2/550bf2ce-ea70-bb09-3dd1-edd6d1ae98dd/mzaf_893053569287394490.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7cfc7520ca5dfe8bf3436d014fc67ceb78637a8e3788e1f0343e01df63bdf286",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7b7349c7d83db0d8f97f8e8e0071a23637f3c39016faa2143f67705915b004fc",
+        "corroborationSha256": "bcb59cf630052308c9cdbe374556baba20b315a419754b5dc88156f17875b005",
+        "corroborationUrl": "https://music.apple.com/us/album/pandora/1534209195?i=1534209393&uo=4"
       }
     }
   ],

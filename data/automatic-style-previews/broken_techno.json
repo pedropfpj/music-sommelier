@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "broken_techno",
-  "checkedAt": "2026-12-18T05:18:36.405Z",
+  "checkedAt": "2026-12-18T06:19:52.442Z",
   "records": [
     {
       "row": {
@@ -4812,6 +4812,1408 @@
         "anchorRecordingId": "apple_music:1782550312",
         "anchorArtistName": "Call Super",
         "anchorTrackName": "Sulu Sekou"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Ewan Limb",
+        "song": "Broken Techno Machine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ab/1d/d7/ab1dd701-32d6-d952-81ce-bfe388c97982/mzaf_6877993129247831418.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/8e/a6/9b/8ea69b50-3cee-ffb9-dcc7-c6d14341de09/889326304203_Cover.jpg/600x600bb.jpg",
+        "release_date": "2015-07-19",
+        "duration_sec": "392.037",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/broken-techno-machine/1019842652?i=1019842749&uo=4",
+        "source_url": "https://music.apple.com/us/album/broken-techno-machine/1019842652?i=1019842749&uo=4",
+        "recording_id": "apple_music:1019842749",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Ewan Limb",
+        "song": "Broken Techno Machine",
+        "recordingUrl": "https://music.apple.com/us/album/broken-techno-machine/1019842652?i=1019842749&uo=4",
+        "recordingId": "apple_music:1019842749",
+        "provider": "apple_music",
+        "appleTrackId": "1019842749",
+        "releaseTitle": "Broken Techno Machine - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ab/1d/d7/ab1dd701-32d6-d952-81ce-bfe388c97982/mzaf_6877993129247831418.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/broken-techno-machine/1019842652?i=1019842749&uo=4",
+        "evidenceLabel": "Apple Music · Broken Techno Machine - EP · Broken Techno Machine",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1019842652",
+        "appleArtistId": "595819232",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/broken-techno-machine/1019842652",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ewan Limb"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:27.234Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ab/1d/d7/ab1dd701-32d6-d952-81ce-bfe388c97982/mzaf_6877993129247831418.plus.aac.p.m4a",
+          "sha256": "adf08dda7bdbfb06c5b14b2013298177309745163089af2593ebfc457dfd20ee",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "885dadf375ec3f8f9fc449d2df8afa7f0656a599c0aac2fefbb83e971f45b5c4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15706395397285,
+          "checkedAt": "2026-12-18T06:07:27.234Z",
+          "recordingId": "apple_music:1019842749",
+          "artist": "Ewan Limb",
+          "song": "Broken Techno Machine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/ab/1d/d7/ab1dd701-32d6-d952-81ce-bfe388c97982/mzaf_6877993129247831418.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "74332225c477b162c7eb863a18b9a8ab55e05ba1b28a4b770d2f367cc88751b8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6a977a180127a82394559773e415790340130fd50b63d63ac3c05fa70536b077"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Jurango",
+        "song": "Tracking Matter",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d5/58/cc/d558cc79-14c4-eadb-1156-6f9e66042ae4/mzaf_15088512063624401853.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/df/27/bbdf27ad-842b-587e-6df1-5071f3d0d405/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-26",
+        "duration_sec": "269.0",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "source_url": "https://music.apple.com/us/album/tracking-matter/1556876505?i=1556876508&uo=4",
+        "recording_id": "apple_music:1556876508",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Jurango",
+        "song": "Tracking Matter",
+        "recordingUrl": "https://music.apple.com/us/album/tracking-matter/1556876505?i=1556876508&uo=4",
+        "recordingId": "apple_music:1556876508",
+        "provider": "apple_music",
+        "appleTrackId": "1556876508",
+        "releaseTitle": "Pdcomp003",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d5/58/cc/d558cc79-14c4-eadb-1156-6f9e66042ae4/mzaf_15088512063624401853.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "evidenceLabel": "PDCOMP003 · Broken Techno · UK Techno · Jurango — Tracking Matter (4:29)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1556876505",
+        "appleArtistId": "1020785587",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/tracking-matter/1556876505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jurango"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:45.969Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d5/58/cc/d558cc79-14c4-eadb-1156-6f9e66042ae4/mzaf_15088512063624401853.plus.aac.p.m4a",
+          "sha256": "cae9f13f165b16d7bb637b66eebabc816356d91a667f20cb49620782d9ad9230",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "372632182c73318ee89bdda50dfc36e657890e40b23549e2b56b004aa6497095",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1902837050235315,
+          "checkedAt": "2026-12-18T06:19:45.969Z",
+          "recordingId": "apple_music:1556876508",
+          "artist": "Jurango",
+          "song": "Tracking Matter",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d5/58/cc/d558cc79-14c4-eadb-1156-6f9e66042ae4/mzaf_15088512063624401853.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6acfe0bdef71100dd1e9d1ab026a0a06734edc5170fe7b5da42a4d83cb7d66a9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7ead13e861472de2238f4c4d6528ec70cd031ce4d664017a18580ffd94702f0d",
+        "publisherSeconds": 269,
+        "publisherSha256": "ace31a84d413cbe170b513a41f3deeed99453a7d31ba80fb190676087231ce43",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/tracking-matter",
+        "publisherCredit": "Jurango Tracking Matter"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Suze",
+        "song": "After Party in Poland",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/87/7f/6f/877f6f89-75c8-5065-24f8-a28f1423fc1c/mzaf_5805369591252054514.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/df/27/bbdf27ad-842b-587e-6df1-5071f3d0d405/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-26",
+        "duration_sec": "275.5",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "source_url": "https://music.apple.com/us/album/after-party-in-poland/1556876505?i=1556876509&uo=4",
+        "recording_id": "apple_music:1556876509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Suze",
+        "song": "After Party in Poland",
+        "recordingUrl": "https://music.apple.com/us/album/after-party-in-poland/1556876505?i=1556876509&uo=4",
+        "recordingId": "apple_music:1556876509",
+        "provider": "apple_music",
+        "appleTrackId": "1556876509",
+        "releaseTitle": "Pdcomp003",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/87/7f/6f/877f6f89-75c8-5065-24f8-a28f1423fc1c/mzaf_5805369591252054514.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "evidenceLabel": "PDCOMP003 · Broken Techno · UK Techno · Suze — After Party in Poland (4:35)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1556876505",
+        "appleArtistId": "83270391",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/after-party-in-poland/1556876505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suze"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:48.905Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/87/7f/6f/877f6f89-75c8-5065-24f8-a28f1423fc1c/mzaf_5805369591252054514.plus.aac.p.m4a",
+          "sha256": "e22a8eedd307df3c1c9780b6073811b641d279174e56a9fbb71ea010b2284376",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "372632182c73318ee89bdda50dfc36e657890e40b23549e2b56b004aa6497095",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3045105609872447,
+          "checkedAt": "2026-12-18T06:19:48.905Z",
+          "recordingId": "apple_music:1556876509",
+          "artist": "Suze",
+          "song": "After Party in Poland",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/87/7f/6f/877f6f89-75c8-5065-24f8-a28f1423fc1c/mzaf_5805369591252054514.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bee96c834eb168a8e223d57d9aa2c84dc1cb780f9bf1d3c7005055055094fa24",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7ead13e861472de2238f4c4d6528ec70cd031ce4d664017a18580ffd94702f0d",
+        "publisherSeconds": 275,
+        "publisherSha256": "ace31a84d413cbe170b513a41f3deeed99453a7d31ba80fb190676087231ce43",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/after-party-in-poland",
+        "publisherCredit": "Suze After Party In Poland"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Ido Plumes",
+        "song": "Preparations",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/40/2f/45402ff4-501e-cfb4-19e4-9d87d0354388/mzaf_12781055104940318169.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/df/27/bbdf27ad-842b-587e-6df1-5071f3d0d405/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-26",
+        "duration_sec": "351.5",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "source_url": "https://music.apple.com/us/album/preparations/1556876505?i=1556876510&uo=4",
+        "recording_id": "apple_music:1556876510",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Ido Plumes",
+        "song": "Preparations",
+        "recordingUrl": "https://music.apple.com/us/album/preparations/1556876505?i=1556876510&uo=4",
+        "recordingId": "apple_music:1556876510",
+        "provider": "apple_music",
+        "appleTrackId": "1556876510",
+        "releaseTitle": "Pdcomp003",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/40/2f/45402ff4-501e-cfb4-19e4-9d87d0354388/mzaf_12781055104940318169.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "evidenceLabel": "PDCOMP003 · Broken Techno · UK Techno · Ido Plumes — Preparations (5:51)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1556876505",
+        "appleArtistId": "1506054275",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/preparations/1556876505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ido Plumes"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:45.674Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/40/2f/45402ff4-501e-cfb4-19e4-9d87d0354388/mzaf_12781055104940318169.plus.aac.p.m4a",
+          "sha256": "33ccb3b0a718395cc01afbc906672d201342f91cf8f96b5b2c181ddeafacd5c9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "372632182c73318ee89bdda50dfc36e657890e40b23549e2b56b004aa6497095",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.316188271989012,
+          "checkedAt": "2026-12-18T06:19:45.674Z",
+          "recordingId": "apple_music:1556876510",
+          "artist": "Ido Plumes",
+          "song": "Preparations",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/40/2f/45402ff4-501e-cfb4-19e4-9d87d0354388/mzaf_12781055104940318169.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "19c41fca9195e7dc74fff7f77b6316ecbb6a5aae89ab382ca5310af54fe412dc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7ead13e861472de2238f4c4d6528ec70cd031ce4d664017a18580ffd94702f0d",
+        "publisherSeconds": 351,
+        "publisherSha256": "ace31a84d413cbe170b513a41f3deeed99453a7d31ba80fb190676087231ce43",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/preparations",
+        "publisherCredit": "Ido Plumes Preparations"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Delay Grounds",
+        "song": "Main Room Agoraphobic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/16/eb/51/16eb517c-5188-6bc5-f16c-dbcbf308c780/mzaf_14247950566363040305.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/df/27/bbdf27ad-842b-587e-6df1-5071f3d0d405/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-26",
+        "duration_sec": "386.0",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "source_url": "https://music.apple.com/us/album/main-room-agoraphobic/1556876505?i=1556876511&uo=4",
+        "recording_id": "apple_music:1556876511",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Delay Grounds",
+        "song": "Main Room Agoraphobic",
+        "recordingUrl": "https://music.apple.com/us/album/main-room-agoraphobic/1556876505?i=1556876511&uo=4",
+        "recordingId": "apple_music:1556876511",
+        "provider": "apple_music",
+        "appleTrackId": "1556876511",
+        "releaseTitle": "Pdcomp003",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/16/eb/51/16eb517c-5188-6bc5-f16c-dbcbf308c780/mzaf_14247950566363040305.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "evidenceLabel": "PDCOMP003 · Broken Techno · UK Techno · Delay Grounds — Main Room Agoraphobic (6:26)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1556876505",
+        "appleArtistId": "1531891903",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/main-room-agoraphobic/1556876505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Delay Grounds"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:49.030Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/16/eb/51/16eb517c-5188-6bc5-f16c-dbcbf308c780/mzaf_14247950566363040305.plus.aac.p.m4a",
+          "sha256": "eeec9a6e6d7fcd7c76c1640dcfa8d568fd5c7e4431c87607e19d1510f0cb28d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "372632182c73318ee89bdda50dfc36e657890e40b23549e2b56b004aa6497095",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.166429301991347,
+          "checkedAt": "2026-12-18T06:19:49.030Z",
+          "recordingId": "apple_music:1556876511",
+          "artist": "Delay Grounds",
+          "song": "Main Room Agoraphobic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/16/eb/51/16eb517c-5188-6bc5-f16c-dbcbf308c780/mzaf_14247950566363040305.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e672ea2c3a90d68edb9f3e465941533bbbda63a4b2507d33d325f34503d5c16",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7ead13e861472de2238f4c4d6528ec70cd031ce4d664017a18580ffd94702f0d",
+        "publisherSeconds": 386,
+        "publisherSha256": "ace31a84d413cbe170b513a41f3deeed99453a7d31ba80fb190676087231ce43",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/main-room-agoraphobic",
+        "publisherCredit": "Delay Grounds Main Room Agoraphobic"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Outsider",
+        "song": "Yay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/26/ae/df/26aedf19-6aaf-a3c7-17db-cc46626aeb0c/mzaf_3070235382271822686.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/df/27/bbdf27ad-842b-587e-6df1-5071f3d0d405/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-26",
+        "duration_sec": "350.0",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "source_url": "https://music.apple.com/us/album/yay/1556876505?i=1556876513&uo=4",
+        "recording_id": "apple_music:1556876513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Outsider",
+        "song": "Yay",
+        "recordingUrl": "https://music.apple.com/us/album/yay/1556876505?i=1556876513&uo=4",
+        "recordingId": "apple_music:1556876513",
+        "provider": "apple_music",
+        "appleTrackId": "1556876513",
+        "releaseTitle": "Pdcomp003",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/26/ae/df/26aedf19-6aaf-a3c7-17db-cc46626aeb0c/mzaf_3070235382271822686.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "evidenceLabel": "PDCOMP003 · Broken Techno · UK Techno · Outsider — Yay (5:50)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1556876505",
+        "appleArtistId": "827605122",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/yay/1556876505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Outsider"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:48.686Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/26/ae/df/26aedf19-6aaf-a3c7-17db-cc46626aeb0c/mzaf_3070235382271822686.plus.aac.p.m4a",
+          "sha256": "0198f030cdee0e063c7de48a50b35715a584a765d5eab48e0809f4418b950004",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "372632182c73318ee89bdda50dfc36e657890e40b23549e2b56b004aa6497095",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1577213970096505,
+          "checkedAt": "2026-12-18T06:19:48.686Z",
+          "recordingId": "apple_music:1556876513",
+          "artist": "Outsider",
+          "song": "Yay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/26/ae/df/26aedf19-6aaf-a3c7-17db-cc46626aeb0c/mzaf_3070235382271822686.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1d56cde39717b9e7fba80f867aed3013710e13115762170bbbc4add144904b1b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7ead13e861472de2238f4c4d6528ec70cd031ce4d664017a18580ffd94702f0d",
+        "publisherSeconds": 350,
+        "publisherSha256": "ace31a84d413cbe170b513a41f3deeed99453a7d31ba80fb190676087231ce43",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/yay",
+        "publisherCredit": "Outsider Yay"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Mistareez",
+        "song": "Realistic Goals",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/89/aa/1e/89aa1ee9-7721-7576-d21f-61d5f23a81e3/mzaf_4684937061942368316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/df/27/bbdf27ad-842b-587e-6df1-5071f3d0d405/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-26",
+        "duration_sec": "315.695",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "source_url": "https://music.apple.com/us/album/realistic-goals/1556876505?i=1556876515&uo=4",
+        "recording_id": "apple_music:1556876515",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Mistareez",
+        "song": "Realistic Goals",
+        "recordingUrl": "https://music.apple.com/us/album/realistic-goals/1556876505?i=1556876515&uo=4",
+        "recordingId": "apple_music:1556876515",
+        "provider": "apple_music",
+        "appleTrackId": "1556876515",
+        "releaseTitle": "Pdcomp003",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/89/aa/1e/89aa1ee9-7721-7576-d21f-61d5f23a81e3/mzaf_4684937061942368316.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp003",
+        "evidenceLabel": "PDCOMP003 · Broken Techno · UK Techno · Mistareez — Realistic Goals (5:15)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1556876505",
+        "appleArtistId": "1089712387",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/realistic-goals/1556876505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mistareez"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:49.247Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/89/aa/1e/89aa1ee9-7721-7576-d21f-61d5f23a81e3/mzaf_4684937061942368316.plus.aac.p.m4a",
+          "sha256": "1a48a1780a948067a9e6cf7fa51103c0f39038702d02866ad1dea202c073c26e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "372632182c73318ee89bdda50dfc36e657890e40b23549e2b56b004aa6497095",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3009316890011537,
+          "checkedAt": "2026-12-18T06:19:49.247Z",
+          "recordingId": "apple_music:1556876515",
+          "artist": "Mistareez",
+          "song": "Realistic Goals",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/89/aa/1e/89aa1ee9-7721-7576-d21f-61d5f23a81e3/mzaf_4684937061942368316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3efd209e3e8f0a0e10e16e7919cfad8acc8265934a5386d88a9cc14bd41d49a0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7ead13e861472de2238f4c4d6528ec70cd031ce4d664017a18580ffd94702f0d",
+        "publisherSeconds": 315,
+        "publisherSha256": "ace31a84d413cbe170b513a41f3deeed99453a7d31ba80fb190676087231ce43",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/realistic-goals",
+        "publisherCredit": "Mistareez Realistic Goals"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "DJ Ojo",
+        "song": "Strange Exchange",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fe/2e/af/fe2eafb6-a668-649f-767a-caf40de3f171/mzaf_6408774036528256736.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/7b/eb/417bebbd-fded-707d-dd5d-d4623720d8ac/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-09-23",
+        "duration_sec": "260.136",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "source_url": "https://music.apple.com/us/album/strange-exchange/1642748874?i=1642748875&uo=4",
+        "recording_id": "apple_music:1642748875",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "DJ Ojo",
+        "song": "Strange Exchange",
+        "recordingUrl": "https://music.apple.com/us/album/strange-exchange/1642748874?i=1642748875&uo=4",
+        "recordingId": "apple_music:1642748875",
+        "provider": "apple_music",
+        "appleTrackId": "1642748875",
+        "releaseTitle": "Pdcomp004",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fe/2e/af/fe2eafb6-a668-649f-767a-caf40de3f171/mzaf_6408774036528256736.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "evidenceLabel": "PDCOMP004 · Broken Techno · UK Techno · DJ Ojo — Strange Exchange (4:20)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1642748874",
+        "appleArtistId": "1398352402",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/strange-exchange/1642748874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Ojo"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:52.442Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fe/2e/af/fe2eafb6-a668-649f-767a-caf40de3f171/mzaf_6408774036528256736.plus.aac.p.m4a",
+          "sha256": "6cce98bd3e38a1b71e30541b58e33e2573ab82eed4141e8b2d80d55bde1995db",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46ca247b20c5fbb8b1adde4cf7c7b5cf3a02f3381a0b393cc85f796f21bfc95f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163480511983686,
+          "checkedAt": "2026-12-18T06:19:52.442Z",
+          "recordingId": "apple_music:1642748875",
+          "artist": "DJ Ojo",
+          "song": "Strange Exchange",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/fe/2e/af/fe2eafb6-a668-649f-767a-caf40de3f171/mzaf_6408774036528256736.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa9237e240758749956a29a7047c9408f67e758dbf5a7c4a8ffe7b0cc5f8543d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "996f9948a63e746237605dc35bc39a25c2a9aadbcb781b37336c09943a9847f5",
+        "publisherSeconds": 260,
+        "publisherSha256": "d8a3e4fcb0bdf9e9883163145c29360499c6b238df8128aa7a584f4088a5d787",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/strange-exchange",
+        "publisherCredit": "DJ ojo Strange Exchange"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Flytipper",
+        "song": "Shevek's Theory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a1/91/4c/a1914c30-4457-71da-695d-d71385565019/mzaf_10181109879743625816.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/7b/eb/417bebbd-fded-707d-dd5d-d4623720d8ac/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-09-23",
+        "duration_sec": "301.45",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "source_url": "https://music.apple.com/us/album/sheveks-theory/1642748874?i=1642748876&uo=4",
+        "recording_id": "apple_music:1642748876",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Flytipper",
+        "song": "Shevek's Theory",
+        "recordingUrl": "https://music.apple.com/us/album/sheveks-theory/1642748874?i=1642748876&uo=4",
+        "recordingId": "apple_music:1642748876",
+        "provider": "apple_music",
+        "appleTrackId": "1642748876",
+        "releaseTitle": "Pdcomp004",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a1/91/4c/a1914c30-4457-71da-695d-d71385565019/mzaf_10181109879743625816.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "evidenceLabel": "PDCOMP004 · Broken Techno · UK Techno · Flytipper — Shevek's Theory (5:01)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1642748874",
+        "appleArtistId": "1583926259",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/sheveks-theory/1642748874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flytipper"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:50.645Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a1/91/4c/a1914c30-4457-71da-695d-d71385565019/mzaf_10181109879743625816.plus.aac.p.m4a",
+          "sha256": "adc6d84c7913b36c5cda128f407d11cd80190e29c0dd4578ceea137acbf666b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46ca247b20c5fbb8b1adde4cf7c7b5cf3a02f3381a0b393cc85f796f21bfc95f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148767294977516,
+          "checkedAt": "2026-12-18T06:19:50.645Z",
+          "recordingId": "apple_music:1642748876",
+          "artist": "Flytipper",
+          "song": "Shevek's Theory",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a1/91/4c/a1914c30-4457-71da-695d-d71385565019/mzaf_10181109879743625816.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee15600eb769597c2de8ffe4b0e96e346fc3ff5bec806429fba70bf5d13b67e0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "996f9948a63e746237605dc35bc39a25c2a9aadbcb781b37336c09943a9847f5",
+        "publisherSeconds": 301,
+        "publisherSha256": "d8a3e4fcb0bdf9e9883163145c29360499c6b238df8128aa7a584f4088a5d787",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/sheveks-theory",
+        "publisherCredit": "Flytipper Shevek's Theory"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Elpac",
+        "song": "Baziak",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/57/a1/b157a1d2-ac12-5020-ebb3-ac287157bab0/mzaf_16776815824827076525.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/7b/eb/417bebbd-fded-707d-dd5d-d4623720d8ac/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-09-23",
+        "duration_sec": "291.13",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "source_url": "https://music.apple.com/us/album/baziak/1642748874?i=1642748878&uo=4",
+        "recording_id": "apple_music:1642748878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Elpac",
+        "song": "Baziak",
+        "recordingUrl": "https://music.apple.com/us/album/baziak/1642748874?i=1642748878&uo=4",
+        "recordingId": "apple_music:1642748878",
+        "provider": "apple_music",
+        "appleTrackId": "1642748878",
+        "releaseTitle": "Pdcomp004",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/57/a1/b157a1d2-ac12-5020-ebb3-ac287157bab0/mzaf_16776815824827076525.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "evidenceLabel": "PDCOMP004 · Broken Techno · UK Techno · Elpac — Baziak (4:51)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1642748874",
+        "appleArtistId": "1642748879",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/baziak/1642748874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Elpac"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:51.710Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/57/a1/b157a1d2-ac12-5020-ebb3-ac287157bab0/mzaf_16776815824827076525.plus.aac.p.m4a",
+          "sha256": "5b935d3a0145ae9bda00322a7c6aa4d8700868b01bbf81147a65319f7b36450c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46ca247b20c5fbb8b1adde4cf7c7b5cf3a02f3381a0b393cc85f796f21bfc95f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.271402135982519,
+          "checkedAt": "2026-12-18T06:19:51.710Z",
+          "recordingId": "apple_music:1642748878",
+          "artist": "Elpac",
+          "song": "Baziak",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/57/a1/b157a1d2-ac12-5020-ebb3-ac287157bab0/mzaf_16776815824827076525.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4851626186891238f7a2c0931cca641431e03f610a38f740c588c963d1965b70",
+          "playbackRate": 3
+        },
+        "metadataSha256": "996f9948a63e746237605dc35bc39a25c2a9aadbcb781b37336c09943a9847f5",
+        "publisherSeconds": 291,
+        "publisherSha256": "d8a3e4fcb0bdf9e9883163145c29360499c6b238df8128aa7a584f4088a5d787",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/baziak",
+        "publisherCredit": "Elpac Baziak"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Yushh",
+        "song": "Skiddadle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/94/8d/d6/948dd694-d1bc-b6a9-e073-a6a59c488faf/mzaf_13988779828500836805.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/7b/eb/417bebbd-fded-707d-dd5d-d4623720d8ac/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-09-23",
+        "duration_sec": "309.683",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "source_url": "https://music.apple.com/us/album/skiddadle/1642748874?i=1642748883&uo=4",
+        "recording_id": "apple_music:1642748883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Yushh",
+        "song": "Skiddadle",
+        "recordingUrl": "https://music.apple.com/us/album/skiddadle/1642748874?i=1642748883&uo=4",
+        "recordingId": "apple_music:1642748883",
+        "provider": "apple_music",
+        "appleTrackId": "1642748883",
+        "releaseTitle": "Pdcomp004",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/94/8d/d6/948dd694-d1bc-b6a9-e073-a6a59c488faf/mzaf_13988779828500836805.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp004",
+        "evidenceLabel": "PDCOMP004 · Broken Techno · UK Techno · Yushh — Skiddadle (5:09)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1642748874",
+        "appleArtistId": "1489740351",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/skiddadle/1642748874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yushh"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:52.107Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/94/8d/d6/948dd694-d1bc-b6a9-e073-a6a59c488faf/mzaf_13988779828500836805.plus.aac.p.m4a",
+          "sha256": "b2292c377598d0d90f72548116fc34186fd318b2fc420310ed0d85d0c5d51fb6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46ca247b20c5fbb8b1adde4cf7c7b5cf3a02f3381a0b393cc85f796f21bfc95f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1795942110000754,
+          "checkedAt": "2026-12-18T06:19:52.107Z",
+          "recordingId": "apple_music:1642748883",
+          "artist": "Yushh",
+          "song": "Skiddadle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/94/8d/d6/948dd694-d1bc-b6a9-e073-a6a59c488faf/mzaf_13988779828500836805.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a422a6ecb4cacaa68cf7a14a1f9ac8002b11d3c26d7638f761d5bb2941c9f687",
+          "playbackRate": 3
+        },
+        "metadataSha256": "996f9948a63e746237605dc35bc39a25c2a9aadbcb781b37336c09943a9847f5",
+        "publisherSeconds": 309,
+        "publisherSha256": "d8a3e4fcb0bdf9e9883163145c29360499c6b238df8128aa7a584f4088a5d787",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/skiddadle",
+        "publisherCredit": "Yushh Skiddadle"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Human Resources",
+        "song": "Somnium",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/15/08/bf150899-26f2-3a98-ea06-beb28cb92df4/mzaf_5474373086835854402.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/98/81/22988149-240f-7fc3-76db-3b863e96a25a/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-20",
+        "duration_sec": "420.825",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp005",
+        "source_url": "https://music.apple.com/us/album/somnium/1762685059?i=1762685066&uo=4",
+        "recording_id": "apple_music:1762685066",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Human Resources",
+        "song": "Somnium",
+        "recordingUrl": "https://music.apple.com/us/album/somnium/1762685059?i=1762685066&uo=4",
+        "recordingId": "apple_music:1762685066",
+        "provider": "apple_music",
+        "appleTrackId": "1762685066",
+        "releaseTitle": "PDCOMP005",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/15/08/bf150899-26f2-3a98-ea06-beb28cb92df4/mzaf_5474373086835854402.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp005",
+        "evidenceLabel": "PDCOMP005 · Broken Techno · UK Techno · Human Resources — Somnium (7:00)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1762685059",
+        "appleArtistId": "1457717432",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/somnium/1762685059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Human Resources"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:45.878Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/15/08/bf150899-26f2-3a98-ea06-beb28cb92df4/mzaf_5474373086835854402.plus.aac.p.m4a",
+          "sha256": "2a6b5035edb726e6c6d3d7d9885ea77dd5fa6dc22a8165ed89f83cfc53febd74",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022857,
+            "pcmBytes": 10592064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "97579eb0ef96317517b80cf71e69fb8a56e205b111cf3bc11d9a8af209b07433",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.183293652992352,
+          "checkedAt": "2026-12-18T06:19:45.878Z",
+          "recordingId": "apple_music:1762685066",
+          "artist": "Human Resources",
+          "song": "Somnium",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/15/08/bf150899-26f2-3a98-ea06-beb28cb92df4/mzaf_5474373086835854402.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22777523a764da600c04062da1820b7244452f9140891c62eb502587e981631b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0918daa0df08153b835c0148858559a4c8513ede7b3834ca5e04f790efbb07df",
+        "publisherSeconds": 420,
+        "publisherSha256": "83aa2af4e46c5e0ac7e23da563359d4217d335eb60e5755fd0b74c698029e512",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/somnium",
+        "publisherCredit": "Human Resources Somnium"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Berwick",
+        "song": "Scan for Apples",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/b9/e8/49b9e896-d525-6b04-0176-fac2e4e5d3cf/mzaf_8628607255775782013.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/98/81/22988149-240f-7fc3-76db-3b863e96a25a/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-13",
+        "duration_sec": "328.197",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp005",
+        "source_url": "https://music.apple.com/us/album/scan-for-apples/1762685059?i=1762685068&uo=4",
+        "recording_id": "apple_music:1762685068",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Berwick",
+        "song": "Scan for Apples",
+        "recordingUrl": "https://music.apple.com/us/album/scan-for-apples/1762685059?i=1762685068&uo=4",
+        "recordingId": "apple_music:1762685068",
+        "provider": "apple_music",
+        "appleTrackId": "1762685068",
+        "releaseTitle": "PDCOMP005",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/b9/e8/49b9e896-d525-6b04-0176-fac2e4e5d3cf/mzaf_8628607255775782013.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp005",
+        "evidenceLabel": "PDCOMP005 · Broken Techno · UK Techno · Berwick — Scan for Apples (5:28)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1762685059",
+        "appleArtistId": "284425232",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/scan-for-apples/1762685059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Berwick"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:45.774Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/b9/e8/49b9e896-d525-6b04-0176-fac2e4e5d3cf/mzaf_8628607255775782013.plus.aac.p.m4a",
+          "sha256": "ebca9f2ae981b9932c80df316aaebd69e8d4916e535a3cf94826d9cf569e3b8f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.002449,
+            "pcmBytes": 10584864
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "97579eb0ef96317517b80cf71e69fb8a56e205b111cf3bc11d9a8af209b07433",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.380558811003526,
+          "checkedAt": "2026-12-18T06:19:45.774Z",
+          "recordingId": "apple_music:1762685068",
+          "artist": "Berwick",
+          "song": "Scan for Apples",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/b9/e8/49b9e896-d525-6b04-0176-fac2e4e5d3cf/mzaf_8628607255775782013.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee92ebaf2f892763406228c3531d2b94c6f9f6d9c77b41b7efada590c39e0dcd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0918daa0df08153b835c0148858559a4c8513ede7b3834ca5e04f790efbb07df",
+        "publisherSeconds": 328,
+        "publisherSha256": "83aa2af4e46c5e0ac7e23da563359d4217d335eb60e5755fd0b74c698029e512",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/scan-for-apples",
+        "publisherCredit": "Berwick Scan For Apples"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Rose Again",
+        "song": "J Mels",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/0f/14/360f1460-e4fa-dbd6-a69d-a08de6385325/mzaf_4861764827958471497.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/98/81/22988149-240f-7fc3-76db-3b863e96a25a/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-20",
+        "duration_sec": "243.298",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://pressuredome.bandcamp.com/album/pdcomp005",
+        "source_url": "https://music.apple.com/us/album/j-mels/1762685059?i=1762685069&uo=4",
+        "recording_id": "apple_music:1762685069",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Rose Again",
+        "song": "J Mels",
+        "recordingUrl": "https://music.apple.com/us/album/j-mels/1762685059?i=1762685069&uo=4",
+        "recordingId": "apple_music:1762685069",
+        "provider": "apple_music",
+        "appleTrackId": "1762685069",
+        "releaseTitle": "PDCOMP005",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/0f/14/360f1460-e4fa-dbd6-a69d-a08de6385325/mzaf_4861764827958471497.plus.aac.p.m4a",
+        "evidenceUrl": "https://pressuredome.bandcamp.com/album/pdcomp005",
+        "evidenceLabel": "PDCOMP005 · Broken Techno · UK Techno · Rose Again — J Mels (4:03)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1762685059",
+        "appleArtistId": "1503403723",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/j-mels/1762685059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rose Again"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:19:45.777Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/0f/14/360f1460-e4fa-dbd6-a69d-a08de6385325/mzaf_4861764827958471497.plus.aac.p.m4a",
+          "sha256": "083b339979911291c5d080f15637bd9490a186c2084c8f0d1522d6c4fe74a0e5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020771,
+            "pcmBytes": 10591328
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "97579eb0ef96317517b80cf71e69fb8a56e205b111cf3bc11d9a8af209b07433",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1263476820016622,
+          "checkedAt": "2026-12-18T06:19:45.777Z",
+          "recordingId": "apple_music:1762685069",
+          "artist": "Rose Again",
+          "song": "J Mels",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/0f/14/360f1460-e4fa-dbd6-a69d-a08de6385325/mzaf_4861764827958471497.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab8ec80fc5aba4433e38c9a1a1866ea6513f991c9f21d09189a7bdcdfbd6c794",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0918daa0df08153b835c0148858559a4c8513ede7b3834ca5e04f790efbb07df",
+        "publisherSeconds": 243,
+        "publisherSha256": "83aa2af4e46c5e0ac7e23da563359d4217d335eb60e5755fd0b74c698029e512",
+        "publisherTrackUrl": "https://pressuredome.bandcamp.com/track/j-mels",
+        "publisherCredit": "Rose Again J Mels"
+      }
+    },
+    {
+      "row": {
+        "style": "broken_techno",
+        "artist": "Matis Jade",
+        "song": "Broken Techno",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/2a/5d/5d2a5d89-cfdc-68f8-139d-44a60b9db7ad/mzaf_104990228823892809.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/51/1e/27511e87-8762-6ef3-ad67-a611e2d2de49/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-12",
+        "duration_sec": "231.405",
+        "artist_genre": "broken techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/broken-techno/6772121491?i=6772121515&uo=4",
+        "source_url": "https://music.apple.com/us/album/broken-techno/6772121491?i=6772121515&uo=4",
+        "recording_id": "apple_music:6772121515",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "broken_techno",
+        "artist": "Matis Jade",
+        "song": "Broken Techno",
+        "recordingUrl": "https://music.apple.com/us/album/broken-techno/6772121491?i=6772121515&uo=4",
+        "recordingId": "apple_music:6772121515",
+        "provider": "apple_music",
+        "appleTrackId": "6772121515",
+        "releaseTitle": "Broken Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/2a/5d/5d2a5d89-cfdc-68f8-139d-44a60b9db7ad/mzaf_104990228823892809.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/broken-techno/6772121491?i=6772121515&uo=4",
+        "evidenceLabel": "Apple Music · Broken Techno · Broken Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6772121491",
+        "appleArtistId": "1836394375",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/broken-techno/6772121491",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matis Jade"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:24.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/2a/5d/5d2a5d89-cfdc-68f8-139d-44a60b9db7ad/mzaf_104990228823892809.plus.aac.p.m4a",
+          "sha256": "81d005c4a12063dcf664c90e1c6c5b309d108828eb35f87a93e631cc1cc33324",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8fb4b4c81ef5851de006e9b1c27c7eebb47a69d520c007d4ede1b755e6c8d11",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2265570899874745,
+          "checkedAt": "2026-12-18T06:07:24.620Z",
+          "recordingId": "apple_music:6772121515",
+          "artist": "Matis Jade",
+          "song": "Broken Techno",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/2a/5d/5d2a5d89-cfdc-68f8-139d-44a60b9db7ad/mzaf_104990228823892809.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac46e36def969c9f0d080af1684882b30812e739cab6ffa661596b02c3a9c06b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6a977a180127a82394559773e415790340130fd50b63d63ac3c05fa70536b077"
       }
     }
   ],

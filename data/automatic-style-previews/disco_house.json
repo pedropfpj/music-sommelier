@@ -2596,12 +2596,102 @@
           "sha256": "07cdcf18164a1acd9d7bd6c60e031cc6346e9e26edc5a1623402cae3300ce617"
         }
       }
+    },
+    {
+      "row": {
+        "style": "disco_house",
+        "artist": "Giovanni Paolo Intino",
+        "song": "Disco House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/d2/ec/a2d2ecf2-2c4d-e212-7eaa-3229468ab5cf/mzaf_13496423832824246031.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/b4/7e/32b47e92-c2a9-a075-9e70-04af1595b9ac/8050713872434.png/600x600bb.jpg",
+        "release_date": "2020-03-04",
+        "duration_sec": "224.404",
+        "artist_genre": "disco house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/disco-house/1565140214?i=1565140224&uo=4",
+        "source_url": "https://music.apple.com/us/album/disco-house/1565140214?i=1565140224&uo=4",
+        "recording_id": "apple_music:1565140224",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "disco_house",
+        "artist": "Giovanni Paolo Intino",
+        "song": "Disco House",
+        "recordingUrl": "https://music.apple.com/us/album/disco-house/1565140214?i=1565140224&uo=4",
+        "recordingId": "apple_music:1565140224",
+        "provider": "apple_music",
+        "appleTrackId": "1565140224",
+        "releaseTitle": "Bazuca",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/d2/ec/a2d2ecf2-2c4d-e212-7eaa-3229468ab5cf/mzaf_13496423832824246031.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/disco-house/1565140214?i=1565140224&uo=4",
+        "evidenceLabel": "Apple Music · Bazuca · Disco House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1565140214",
+        "appleArtistId": "1500917985",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/disco-house/1565140214",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Giovanni Paolo Intino"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:06.891Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/d2/ec/a2d2ecf2-2c4d-e212-7eaa-3229468ab5cf/mzaf_13496423832824246031.plus.aac.p.m4a",
+          "sha256": "b834d697ec15a838de530b46af04bdd193e3be3d1cd449ab148bb3ca604cace0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f9a504703db8eae43f61ef5722f3fb4faa2c83cd567e7e30e8453244b407d0a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.327623383005316,
+          "checkedAt": "2026-12-18T06:08:06.891Z",
+          "recordingId": "apple_music:1565140224",
+          "artist": "Giovanni Paolo Intino",
+          "song": "Disco House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/d2/ec/a2d2ecf2-2c4d-e212-7eaa-3229468ab5cf/mzaf_13496423832824246031.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "68521f374cd3992284a56027fddfab87e70f9d107301289153e7762bd208f0f6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6384a3005dbb58620db0646862d11af01936992a8b435d9db70ff277500b2ab5"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:14:56.556Z",
+  "checkedAt": "2026-12-18T06:08:06.891Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1598128321",

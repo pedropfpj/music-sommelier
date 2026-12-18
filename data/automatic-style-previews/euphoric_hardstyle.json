@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "euphoric_hardstyle",
-  "checkedAt": "2026-12-18T04:33:29.772Z",
+  "checkedAt": "2026-12-18T06:25:31.180Z",
   "records": [
     {
       "row": {
@@ -1913,6 +1913,1086 @@
         "anchorRecordingId": "apple_music:6799709353",
         "anchorArtistName": "Harkiadel",
         "anchorTrackName": "Sun is Rising"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "RTB",
+        "song": "My Love (euphoric Hardstyle)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/08/90/260890f1-2abf-e252-8f60-d8422a82e19c/mzaf_66412867092624038.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2c/b6/18/2cb618f1-b7ae-2e96-0db8-657a659261ef/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-04-11",
+        "duration_sec": "83.304",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-love-euphoric-hardstyle/1622004571?i=1622004575&uo=4",
+        "source_url": "https://music.apple.com/us/album/my-love-euphoric-hardstyle/1622004571?i=1622004575&uo=4",
+        "recording_id": "apple_music:1622004575",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "RTB",
+        "song": "My Love (euphoric Hardstyle)",
+        "recordingUrl": "https://music.apple.com/us/album/my-love-euphoric-hardstyle/1622004571?i=1622004575&uo=4",
+        "recordingId": "apple_music:1622004575",
+        "provider": "apple_music",
+        "appleTrackId": "1622004575",
+        "releaseTitle": "My Love (euphoric Hardstyle) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/08/90/260890f1-2abf-e252-8f60-d8422a82e19c/mzaf_66412867092624038.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-love-euphoric-hardstyle/1622004571?i=1622004575&uo=4",
+        "evidenceLabel": "Apple Music · My Love (euphoric Hardstyle) - Single · My Love (euphoric Hardstyle)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1622004571",
+        "appleArtistId": "1617268778",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/my-love-euphoric-hardstyle/1622004571",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RTB"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:00.726Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/08/90/260890f1-2abf-e252-8f60-d8422a82e19c/mzaf_66412867092624038.plus.aac.p.m4a",
+          "sha256": "2074ca35698ec7f2855a601f99cce3e354064eecd0545e749c77cc88a0b536e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e336778a7cdcbfc3977ee08821cbdad467b46cbbc056a4ec33491492bd51469d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139412892015269,
+          "checkedAt": "2026-12-18T06:17:00.726Z",
+          "recordingId": "apple_music:1622004575",
+          "artist": "RTB",
+          "song": "My Love (euphoric Hardstyle)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/08/90/260890f1-2abf-e252-8f60-d8422a82e19c/mzaf_66412867092624038.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fa8d24c266ab57d26e1ab011aa814b43c226a0684ef4b9998e737c49cd111ce3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1fd6ce17972f254e5d6da96264c72ba882429bf98d8c62ae19ead62d07d045f"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "SCM",
+        "song": "Euphoric Hardstyle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/79/f6/9479f696-b92c-6060-519d-6c5e86d51ca2/mzaf_14141802929877959727.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/d7/dc/f5d7dc2f-4162-f959-3f2c-66dbb415e8a5/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-09-15",
+        "duration_sec": "221.633",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoric-hardstyle/1840408429?i=1840408824&uo=4",
+        "source_url": "https://music.apple.com/us/album/euphoric-hardstyle/1840408429?i=1840408824&uo=4",
+        "recording_id": "apple_music:1840408824",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "SCM",
+        "song": "Euphoric Hardstyle",
+        "recordingUrl": "https://music.apple.com/us/album/euphoric-hardstyle/1840408429?i=1840408824&uo=4",
+        "recordingId": "apple_music:1840408824",
+        "provider": "apple_music",
+        "appleTrackId": "1840408824",
+        "releaseTitle": "SCM - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/79/f6/9479f696-b92c-6060-519d-6c5e86d51ca2/mzaf_14141802929877959727.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoric-hardstyle/1840408429?i=1840408824&uo=4",
+        "evidenceLabel": "Apple Music · SCM - EP · Euphoric Hardstyle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840408429",
+        "appleArtistId": "1814180097",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/euphoric-hardstyle/1840408429",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SCM"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:45.919Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/79/f6/9479f696-b92c-6060-519d-6c5e86d51ca2/mzaf_14141802929877959727.plus.aac.p.m4a",
+          "sha256": "8c55cf509c419fd228416cae4554c461ababe834e688d8ebee03552bb6db90b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "023070232cdbc69cf01c11b528ff8350a5e77c0fc20abe48984b61e369aa95b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.100509736003687,
+          "checkedAt": "2026-12-18T06:07:45.919Z",
+          "recordingId": "apple_music:1840408824",
+          "artist": "SCM",
+          "song": "Euphoric Hardstyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/79/f6/9479f696-b92c-6060-519d-6c5e86d51ca2/mzaf_14141802929877959727.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7d08a42b873e8b86d4453df1030730bb08b047d2ba11f8deee7b460146109ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1fd6ce17972f254e5d6da96264c72ba882429bf98d8c62ae19ead62d07d045f"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Doctor Keos",
+        "song": "Limitless (Euphoric Hardstyle Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0e/b0/ea0eb005-7ba1-99af-521b-4ec581576225/mzaf_14730458097204628008.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/0c/4f/be0c4fca-e1fb-1ab5-fa7e-4923093b22fe/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-06",
+        "duration_sec": "281.612",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/limitless-euphoric-hardstyle-edit/1846567471?i=1846567474&uo=4",
+        "source_url": "https://music.apple.com/us/album/limitless-euphoric-hardstyle-edit/1846567471?i=1846567474&uo=4",
+        "recording_id": "apple_music:1846567474",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Doctor Keos",
+        "song": "Limitless (Euphoric Hardstyle Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/limitless-euphoric-hardstyle-edit/1846567471?i=1846567474&uo=4",
+        "recordingId": "apple_music:1846567474",
+        "provider": "apple_music",
+        "appleTrackId": "1846567474",
+        "releaseTitle": "Limitless (Euphoric Hardstyle Edit) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0e/b0/ea0eb005-7ba1-99af-521b-4ec581576225/mzaf_14730458097204628008.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/limitless-euphoric-hardstyle-edit/1846567471?i=1846567474&uo=4",
+        "evidenceLabel": "Apple Music · Limitless (Euphoric Hardstyle Edit) - Single · Limitless (Euphoric Hardstyle Edit)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1846567471",
+        "appleArtistId": "540669764",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/limitless-euphoric-hardstyle-edit/1846567471",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Doctor Keos"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:58.867Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0e/b0/ea0eb005-7ba1-99af-521b-4ec581576225/mzaf_14730458097204628008.plus.aac.p.m4a",
+          "sha256": "21bbee7fab648acda657bd3b18003f6810445216757d1f643641381ec87f0bb6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a364d22914b191ef202e1bae40e86ee23a73443231f24d57f812f3b6a2ae31e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.194368265984636,
+          "checkedAt": "2026-12-18T06:16:58.867Z",
+          "recordingId": "apple_music:1846567474",
+          "artist": "Doctor Keos",
+          "song": "Limitless (Euphoric Hardstyle Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0e/b0/ea0eb005-7ba1-99af-521b-4ec581576225/mzaf_14730458097204628008.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1afab2990dd0abf768cdb7d83ba83a82e897dd5a63865fdc3c5b9f378b81d5d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1fd6ce17972f254e5d6da96264c72ba882429bf98d8c62ae19ead62d07d045f"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Chaoz",
+        "song": "High Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/9a/04/419a04f8-a8e2-ff17-00a7-6ef81e3302e0/mzaf_4244614481381641793.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-15",
+        "duration_sec": "200.483",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/high-life/1870363097?i=1870363107&uo=4",
+        "source_url": "https://music.apple.com/us/album/high-life/1870363097?i=1870363107&uo=4",
+        "recording_id": "apple_music:1870363107",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Chaoz",
+        "song": "High Life",
+        "recordingUrl": "https://music.apple.com/us/album/high-life/1870363097?i=1870363107&uo=4",
+        "recordingId": "apple_music:1870363107",
+        "provider": "apple_music",
+        "appleTrackId": "1870363107",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/9a/04/419a04f8-a8e2-ff17-00a7-6ef81e3302e0/mzaf_4244614481381641793.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/high-life/1870363097?i=1870363107&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · High Life",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "540741722",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/high-life/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chaoz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:26.223Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/9a/04/419a04f8-a8e2-ff17-00a7-6ef81e3302e0/mzaf_4244614481381641793.plus.aac.p.m4a",
+          "sha256": "570f76621a39a2773f297094a39ec8c60ee646fa8a6bf86f5e9374300a9d5b06",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1482319509975905,
+          "checkedAt": "2026-12-18T06:25:26.223Z",
+          "recordingId": "apple_music:1870363107",
+          "artist": "Chaoz",
+          "song": "High Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/9a/04/419a04f8-a8e2-ff17-00a7-6ef81e3302e0/mzaf_4244614481381641793.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2bc3f9986cd8e724bde3e55984bb81ab56bf98129dddb7c2d115caa84d8dbfdb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "BITCRUSHR",
+        "song": "Stay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/4a/24/9c4a24e0-96f0-37e6-b4b1-6e4e8d4aaa7f/mzaf_18381182943229298994.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-29",
+        "duration_sec": "205.418",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stay/1870363097?i=1870363108&uo=4",
+        "source_url": "https://music.apple.com/us/album/stay/1870363097?i=1870363108&uo=4",
+        "recording_id": "apple_music:1870363108",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "BITCRUSHR",
+        "song": "Stay",
+        "recordingUrl": "https://music.apple.com/us/album/stay/1870363097?i=1870363108&uo=4",
+        "recordingId": "apple_music:1870363108",
+        "provider": "apple_music",
+        "appleTrackId": "1870363108",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/4a/24/9c4a24e0-96f0-37e6-b4b1-6e4e8d4aaa7f/mzaf_18381182943229298994.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stay/1870363097?i=1870363108&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · Stay",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "1752566988",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/stay/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BITCRUSHR"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:27.766Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/4a/24/9c4a24e0-96f0-37e6-b4b1-6e4e8d4aaa7f/mzaf_18381182943229298994.plus.aac.p.m4a",
+          "sha256": "714360a60db95d397985fc8e58d8c6e1346d9b20a7c283cd8869dc482e46c4ef",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.170694691014248,
+          "checkedAt": "2026-12-18T06:25:27.766Z",
+          "recordingId": "apple_music:1870363108",
+          "artist": "BITCRUSHR",
+          "song": "Stay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/4a/24/9c4a24e0-96f0-37e6-b4b1-6e4e8d4aaa7f/mzaf_18381182943229298994.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45a176fcd69efcd3ffdce15a59dd5575d21999ca77a0b89e1bd31f70f70b3ad7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "V-Soul",
+        "song": "Forever More",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/40/55/5c40550d-4005-9c07-1ac2-91896974a883/mzaf_7682727688935004307.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-16",
+        "duration_sec": "296.56",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/forever-more/1870363097?i=1870363319&uo=4",
+        "source_url": "https://music.apple.com/us/album/forever-more/1870363097?i=1870363319&uo=4",
+        "recording_id": "apple_music:1870363319",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "V-Soul",
+        "song": "Forever More",
+        "recordingUrl": "https://music.apple.com/us/album/forever-more/1870363097?i=1870363319&uo=4",
+        "recordingId": "apple_music:1870363319",
+        "provider": "apple_music",
+        "appleTrackId": "1870363319",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/40/55/5c40550d-4005-9c07-1ac2-91896974a883/mzaf_7682727688935004307.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/forever-more/1870363097?i=1870363319&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · Forever More",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "1716113115",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/forever-more/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "V-Soul"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:28.085Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/40/55/5c40550d-4005-9c07-1ac2-91896974a883/mzaf_7682727688935004307.plus.aac.p.m4a",
+          "sha256": "e8388a1cdbb0421760e6db4488849c82c7add97e818ef51f85bef7543430e385",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.36487235098066,
+          "checkedAt": "2026-12-18T06:25:28.085Z",
+          "recordingId": "apple_music:1870363319",
+          "artist": "V-Soul",
+          "song": "Forever More",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/40/55/5c40550d-4005-9c07-1ac2-91896974a883/mzaf_7682727688935004307.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30dadef7b54794c90fcfb4a747717c10ff7bc0a64f42d85c81aa8eb5b1a4e34f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Ascend",
+        "song": "Edge Of The World (Euphoric Classics)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/69/c4/de69c42f-4594-c390-2d87-ba92972c4009/mzaf_17326571949120736602.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-12-22",
+        "duration_sec": "193.621",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/edge-of-the-world-euphoric-classics/1870363097?i=1870363320&uo=4",
+        "source_url": "https://music.apple.com/us/album/edge-of-the-world-euphoric-classics/1870363097?i=1870363320&uo=4",
+        "recording_id": "apple_music:1870363320",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Ascend",
+        "song": "Edge Of The World (Euphoric Classics)",
+        "recordingUrl": "https://music.apple.com/us/album/edge-of-the-world-euphoric-classics/1870363097?i=1870363320&uo=4",
+        "recordingId": "apple_music:1870363320",
+        "provider": "apple_music",
+        "appleTrackId": "1870363320",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/69/c4/de69c42f-4594-c390-2d87-ba92972c4009/mzaf_17326571949120736602.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/edge-of-the-world-euphoric-classics/1870363097?i=1870363320&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · Edge Of The World (Euphoric Classics)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "267601232",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/edge-of-the-world-euphoric-classics/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ascend"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:27.686Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/69/c4/de69c42f-4594-c390-2d87-ba92972c4009/mzaf_17326571949120736602.plus.aac.p.m4a",
+          "sha256": "5e4636aefecef5460d3b8a8e21823bfabd5fd7c9893a85c3dd4ddb1a7dd327eb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1889338070305895,
+          "checkedAt": "2026-12-18T06:25:27.686Z",
+          "recordingId": "apple_music:1870363320",
+          "artist": "Ascend",
+          "song": "Edge Of The World (Euphoric Classics)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/69/c4/de69c42f-4594-c390-2d87-ba92972c4009/mzaf_17326571949120736602.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "35e69afe6c12f1aae66d747dba7b421edefe659fc035333908641b4a72a694cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Razax",
+        "song": "In My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c9/4b/38c94b04-4c81-1464-1224-cdc2624d643d/mzaf_6573375917526115775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "176.516",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-my-head/1870363097?i=1870363321&uo=4",
+        "source_url": "https://music.apple.com/us/album/in-my-head/1870363097?i=1870363321&uo=4",
+        "recording_id": "apple_music:1870363321",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Razax",
+        "song": "In My Head",
+        "recordingUrl": "https://music.apple.com/us/album/in-my-head/1870363097?i=1870363321&uo=4",
+        "recordingId": "apple_music:1870363321",
+        "provider": "apple_music",
+        "appleTrackId": "1870363321",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c9/4b/38c94b04-4c81-1464-1224-cdc2624d643d/mzaf_6573375917526115775.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-my-head/1870363097?i=1870363321&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · In My Head",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "1589153619",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/in-my-head/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Razax"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:29.614Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c9/4b/38c94b04-4c81-1464-1224-cdc2624d643d/mzaf_6573375917526115775.plus.aac.p.m4a",
+          "sha256": "6ee77eb117e095456a1d4b9e6d6c6cfe7c275ffd2c1b3cbfbc93d3b4f329e7d9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3379566729951264,
+          "checkedAt": "2026-12-18T06:25:29.614Z",
+          "recordingId": "apple_music:1870363321",
+          "artist": "Razax",
+          "song": "In My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c9/4b/38c94b04-4c81-1464-1224-cdc2624d643d/mzaf_6573375917526115775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "abc2ffe114db928caf666469c1f31604060c9eb1f9b94a9fcc320fc3fbf657ea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Wasted",
+        "song": "We Are Still Here",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/80/52/3c80528a-05e0-b95f-c7c2-2278a83f239e/mzaf_11141952206456619851.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-31",
+        "duration_sec": "199.742",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/we-are-still-here/1870363097?i=1870363322&uo=4",
+        "source_url": "https://music.apple.com/us/album/we-are-still-here/1870363097?i=1870363322&uo=4",
+        "recording_id": "apple_music:1870363322",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Wasted",
+        "song": "We Are Still Here",
+        "recordingUrl": "https://music.apple.com/us/album/we-are-still-here/1870363097?i=1870363322&uo=4",
+        "recordingId": "apple_music:1870363322",
+        "provider": "apple_music",
+        "appleTrackId": "1870363322",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/80/52/3c80528a-05e0-b95f-c7c2-2278a83f239e/mzaf_11141952206456619851.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/we-are-still-here/1870363097?i=1870363322&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · We Are Still Here",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "1587888367",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/we-are-still-here/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wasted"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:29.925Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/80/52/3c80528a-05e0-b95f-c7c2-2278a83f239e/mzaf_11141952206456619851.plus.aac.p.m4a",
+          "sha256": "3103b8110a1e84c2b2426ba9c3df0a6ec8659615f548d728c9baf80fdcae3918",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.251201582992691,
+          "checkedAt": "2026-12-18T06:25:29.925Z",
+          "recordingId": "apple_music:1870363322",
+          "artist": "Wasted",
+          "song": "We Are Still Here",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/80/52/3c80528a-05e0-b95f-c7c2-2278a83f239e/mzaf_11141952206456619851.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2222d31a19d2533c285432ce46d72a89397770fcde1a19db3a7338a3ba6809fa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Earsquaker",
+        "song": "Stay Together",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/01/a9/dc01a9a8-a6a8-295e-3435-43352f388494/mzaf_5821469726814784190.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-09-19",
+        "duration_sec": "175.355",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stay-together/1870363097?i=1870363323&uo=4",
+        "source_url": "https://music.apple.com/us/album/stay-together/1870363097?i=1870363323&uo=4",
+        "recording_id": "apple_music:1870363323",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Earsquaker",
+        "song": "Stay Together",
+        "recordingUrl": "https://music.apple.com/us/album/stay-together/1870363097?i=1870363323&uo=4",
+        "recordingId": "apple_music:1870363323",
+        "provider": "apple_music",
+        "appleTrackId": "1870363323",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/01/a9/dc01a9a8-a6a8-295e-3435-43352f388494/mzaf_5821469726814784190.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stay-together/1870363097?i=1870363323&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · Stay Together",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "1526996743",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/stay-together/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Earsquaker"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:31.180Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/01/a9/dc01a9a8-a6a8-295e-3435-43352f388494/mzaf_5821469726814784190.plus.aac.p.m4a",
+          "sha256": "7b0420864dfe643db57058449cdcfc661d8ab9d9fd256a814a4a33a061308b08",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.17786255397531,
+          "checkedAt": "2026-12-18T06:25:31.180Z",
+          "recordingId": "apple_music:1870363323",
+          "artist": "Earsquaker",
+          "song": "Stay Together",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/01/a9/dc01a9a8-a6a8-295e-3435-43352f388494/mzaf_5821469726814784190.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7fb7128f580353a9335583b2c1d9e15c8e07e1a6b338871b8693036ff318456b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "ForgePhoric",
+        "song": "Sadness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/76/bb/4f76bb48-cf3b-2bd5-dded-88493726787b/mzaf_10032315314477757331.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-03",
+        "duration_sec": "235.204",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sadness/1870363097?i=1870363324&uo=4",
+        "source_url": "https://music.apple.com/us/album/sadness/1870363097?i=1870363324&uo=4",
+        "recording_id": "apple_music:1870363324",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "ForgePhoric",
+        "song": "Sadness",
+        "recordingUrl": "https://music.apple.com/us/album/sadness/1870363097?i=1870363324&uo=4",
+        "recordingId": "apple_music:1870363324",
+        "provider": "apple_music",
+        "appleTrackId": "1870363324",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/76/bb/4f76bb48-cf3b-2bd5-dded-88493726787b/mzaf_10032315314477757331.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sadness/1870363097?i=1870363324&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · Sadness",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "1706748299",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/sadness/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ForgePhoric"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:30.485Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/76/bb/4f76bb48-cf3b-2bd5-dded-88493726787b/mzaf_10032315314477757331.plus.aac.p.m4a",
+          "sha256": "b04808e11f9fd9df3710aaac54c033a08bd8d44f96d45892be4f7bbd7af19c69",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1378254870030733,
+          "checkedAt": "2026-12-18T06:25:30.485Z",
+          "recordingId": "apple_music:1870363324",
+          "artist": "ForgePhoric",
+          "song": "Sadness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/76/bb/4f76bb48-cf3b-2bd5-dded-88493726787b/mzaf_10032315314477757331.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b96bb8d718c2859cf77fbabe9d8f156964729ee905e6db236778f8833abfbe9f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Nostromo",
+        "song": "Goodbye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/20/bc/7720bc8d-2efd-71f3-703b-9be84b5e327f/mzaf_4083377970242262735.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/71/b9/8971b9ed-9db7-71c2-1363-fd57a6fd2c93/199891306107_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-17",
+        "duration_sec": "349.634",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/goodbye/1870363097?i=1870363325&uo=4",
+        "source_url": "https://music.apple.com/us/album/goodbye/1870363097?i=1870363325&uo=4",
+        "recording_id": "apple_music:1870363325",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Nostromo",
+        "song": "Goodbye",
+        "recordingUrl": "https://music.apple.com/us/album/goodbye/1870363097?i=1870363325&uo=4",
+        "recordingId": "apple_music:1870363325",
+        "provider": "apple_music",
+        "appleTrackId": "1870363325",
+        "releaseTitle": "CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/20/bc/7720bc8d-2efd-71f3-703b-9be84b5e327f/mzaf_4083377970242262735.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/goodbye/1870363097?i=1870363325&uo=4",
+        "evidenceLabel": "Apple Music · CONNECTED BY MUSIC, Vol. 1 (Euphoric Hardstyle) · Goodbye",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870363097",
+        "appleArtistId": "319031877",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/goodbye/1870363097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nostromo"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:31.097Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/20/bc/7720bc8d-2efd-71f3-703b-9be84b5e327f/mzaf_4083377970242262735.plus.aac.p.m4a",
+          "sha256": "aa2a8ff28dfa7cb9ea24557850e05e5038476dff0e2a41a14cdfaaa6622ed393",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ceefa1e2ea205e2621a16b1c913f6df222602b5e73887e7fa957769a78a2bdb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1833657159934416,
+          "checkedAt": "2026-12-18T06:25:31.097Z",
+          "recordingId": "apple_music:1870363325",
+          "artist": "Nostromo",
+          "song": "Goodbye",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/20/bc/7720bc8d-2efd-71f3-703b-9be84b5e327f/mzaf_4083377970242262735.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bef7851fecee5de3142b0c9c3e1b1670ec3d52d89a63d15422527baaee640a8f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f65c1c2c2bcfd731a978dfad459e632cf96f11dd047395d14acf8a3410b6283e"
       }
     }
   ],

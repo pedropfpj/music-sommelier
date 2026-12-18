@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jersey_club",
-  "checkedAt": "2026-12-18T05:00:49.112Z",
+  "checkedAt": "2026-12-18T06:16:53.407Z",
   "records": [
     {
       "row": {
@@ -2109,6 +2109,816 @@
           "playbackRate": 3
         },
         "metadataSha256": "77e546279e78f924cef4857af19a785466022e7033a1c12d83da7f0f1b65b6fc"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Unicorn151",
+        "song": "HeartBroken Unicorn (Jersey Club Mix) [Radio Edit]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ac/b7/0e/acb70e03-aa6f-d4f9-f90a-8db858c80a7e/mzaf_2716939237644755891.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2b/d1/a0/2bd1a060-b924-dd43-0e3b-6dc88a0a4f39/859724136539_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-01",
+        "duration_sec": "178.495",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heartbroken-unicorn-jersey-club-mix-radio-edit/1316688401?i=1316688415&uo=4",
+        "source_url": "https://music.apple.com/us/album/heartbroken-unicorn-jersey-club-mix-radio-edit/1316688401?i=1316688415&uo=4",
+        "recording_id": "apple_music:1316688415",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Unicorn151",
+        "song": "HeartBroken Unicorn (Jersey Club Mix) [Radio Edit]",
+        "recordingUrl": "https://music.apple.com/us/album/heartbroken-unicorn-jersey-club-mix-radio-edit/1316688401?i=1316688415&uo=4",
+        "recordingId": "apple_music:1316688415",
+        "provider": "apple_music",
+        "appleTrackId": "1316688415",
+        "releaseTitle": "HeartBroken Unicorn (Jersey Club Mix) [Radio Edit] - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ac/b7/0e/acb70e03-aa6f-d4f9-f90a-8db858c80a7e/mzaf_2716939237644755891.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heartbroken-unicorn-jersey-club-mix-radio-edit/1316688401?i=1316688415&uo=4",
+        "evidenceLabel": "Apple Music · HeartBroken Unicorn (Jersey Club Mix) [Radio Edit] - Single · HeartBroken Unicorn (Jersey Club Mix) [Radio Edit]",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1316688401",
+        "appleArtistId": "1579007364",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/heartbroken-unicorn-jersey-club-mix-radio-edit/1316688401",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Unicorn151"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:50.501Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ac/b7/0e/acb70e03-aa6f-d4f9-f90a-8db858c80a7e/mzaf_2716939237644755891.plus.aac.p.m4a",
+          "sha256": "31c7ae5cb5d3cb3a3c3606266381e1bc5b9213156735e5d2be73e41d1b91dfe0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f8ed2ba154c3dc817c0b06ba0751e1482162361c2b07e08f3e14e7539cf67461",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1786385419722514,
+          "checkedAt": "2026-12-18T06:16:50.501Z",
+          "recordingId": "apple_music:1316688415",
+          "artist": "Unicorn151",
+          "song": "HeartBroken Unicorn (Jersey Club Mix) [Radio Edit]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ac/b7/0e/acb70e03-aa6f-d4f9-f90a-8db858c80a7e/mzaf_2716939237644755891.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af3504cd55c3b1ea5374759c07f589e46a37c883ce685cd7aa073d8d96d2f2ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bdf4da5d0cd39d54c3cb8e50a9c0f449761b094d261e1ca1c0efab27a1303072"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Mvntana & B. Goodie",
+        "song": "Get Money - Jersey Club",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/af/8d/3d/af8d3d9a-e769-f43d-c063-f351d2e9c9d7/mzaf_12168934220358284591.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0b/1f/0a/0b1f0a86-3401-a023-0d20-0ae532950987/26905.jpg/600x600bb.jpg",
+        "release_date": "2020-04-16",
+        "duration_sec": "94.584",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/get-money-jersey-club/1623164671?i=1623164864&uo=4",
+        "source_url": "https://music.apple.com/us/album/get-money-jersey-club/1623164671?i=1623164864&uo=4",
+        "recording_id": "apple_music:1623164864",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Mvntana & B. Goodie",
+        "song": "Get Money - Jersey Club",
+        "recordingUrl": "https://music.apple.com/us/album/get-money-jersey-club/1623164671?i=1623164864&uo=4",
+        "recordingId": "apple_music:1623164864",
+        "provider": "apple_music",
+        "appleTrackId": "1623164864",
+        "releaseTitle": "Get Money - Jersey Club - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/af/8d/3d/af8d3d9a-e769-f43d-c063-f351d2e9c9d7/mzaf_12168934220358284591.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/get-money-jersey-club/1623164671?i=1623164864&uo=4",
+        "evidenceLabel": "Apple Music · Get Money - Jersey Club - Single · Get Money - Jersey Club",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623164671",
+        "appleArtistId": "1101948181",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/get-money-jersey-club/1623164671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mvntana & B. Goodie"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:53.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/af/8d/3d/af8d3d9a-e769-f43d-c063-f351d2e9c9d7/mzaf_12168934220358284591.plus.aac.p.m4a",
+          "sha256": "d4d882c854b48f4fe8fb2fd5ae1f74f28a77eac198fb36861cff3a067246cde2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "29049a7629690e3e5c539c6b949012d0f8f06471a956b74135000cb8bceb5a14",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1972548240008996,
+          "checkedAt": "2026-12-18T06:16:53.407Z",
+          "recordingId": "apple_music:1623164864",
+          "artist": "Mvntana & B. Goodie",
+          "song": "Get Money - Jersey Club",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/af/8d/3d/af8d3d9a-e769-f43d-c063-f351d2e9c9d7/mzaf_12168934220358284591.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8bda819f0434fcf3c72921bc05586347cb4e1cc6ffed56ed81bb081daba09e2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bdf4da5d0cd39d54c3cb8e50a9c0f449761b094d261e1ca1c0efab27a1303072"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Dj Darknite",
+        "song": "Jersey Vs Bmore, Pt. 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/33/81/67/3381674c-cc17-57c6-b61e-f34cae593331/mzaf_14986789097661865864.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1b/3e/47/1b3e47e0-a048-589b-5531-c4daa13fb3d7/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-11-05",
+        "duration_sec": "101.46",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jersey-vs-bmore-pt-2/1653224240?i=1653224248&uo=4",
+        "source_url": "https://music.apple.com/us/album/jersey-vs-bmore-pt-2/1653224240?i=1653224248&uo=4",
+        "recording_id": "apple_music:1653224248",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Dj Darknite",
+        "song": "Jersey Vs Bmore, Pt. 2",
+        "recordingUrl": "https://music.apple.com/us/album/jersey-vs-bmore-pt-2/1653224240?i=1653224248&uo=4",
+        "recordingId": "apple_music:1653224248",
+        "provider": "apple_music",
+        "appleTrackId": "1653224248",
+        "releaseTitle": "Me Vs ME (Jersey Club Mixtape)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/33/81/67/3381674c-cc17-57c6-b61e-f34cae593331/mzaf_14986789097661865864.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jersey-vs-bmore-pt-2/1653224240?i=1653224248&uo=4",
+        "evidenceLabel": "Apple Music · Me Vs ME (Jersey Club Mixtape) · Jersey Vs Bmore, Pt. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1653224240",
+        "appleArtistId": "1620926951",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/jersey-vs-bmore-pt-2/1653224240",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Darknite"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:51.950Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/33/81/67/3381674c-cc17-57c6-b61e-f34cae593331/mzaf_14986789097661865864.plus.aac.p.m4a",
+          "sha256": "e9ce0412d13b7dd83f2617419b38601c3be7ea7da1f21a5e303bed72e7c7e99f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18c15016bc00d8349fd3705a113bd0edf8759ecd595d4a5cb367783e7ce05dfc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1794190870069925,
+          "checkedAt": "2026-12-18T06:16:51.950Z",
+          "recordingId": "apple_music:1653224248",
+          "artist": "Dj Darknite",
+          "song": "Jersey Vs Bmore, Pt. 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/33/81/67/3381674c-cc17-57c6-b61e-f34cae593331/mzaf_14986789097661865864.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a235dbcd776e012fbcbb1e5f1a9dee38318a286bbc71a682ab66840fab807640",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bdf4da5d0cd39d54c3cb8e50a9c0f449761b094d261e1ca1c0efab27a1303072"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Dela Jazz2kool",
+        "song": "Kings Afirmation (Dance Track) [Jersey Club]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/45/b1/de/45b1deaf-e7e1-25a6-3e97-3edc4d2bad74/mzaf_9054984212788860621.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a5/84/71/a58471ab-66eb-69fe-f9eb-627b017850e5/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-08-03",
+        "duration_sec": "172.481",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kings-afirmation-dance-track-jersey-club/1701119972?i=1701119979&uo=4",
+        "source_url": "https://music.apple.com/us/album/kings-afirmation-dance-track-jersey-club/1701119972?i=1701119979&uo=4",
+        "recording_id": "apple_music:1701119979",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Dela Jazz2kool",
+        "song": "Kings Afirmation (Dance Track) [Jersey Club]",
+        "recordingUrl": "https://music.apple.com/us/album/kings-afirmation-dance-track-jersey-club/1701119972?i=1701119979&uo=4",
+        "recordingId": "apple_music:1701119979",
+        "provider": "apple_music",
+        "appleTrackId": "1701119979",
+        "releaseTitle": "Son Of Jersey Club (Shine On Son) Dance Tracks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/45/b1/de/45b1deaf-e7e1-25a6-3e97-3edc4d2bad74/mzaf_9054984212788860621.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kings-afirmation-dance-track-jersey-club/1701119972?i=1701119979&uo=4",
+        "evidenceLabel": "Apple Music · Son Of Jersey Club (Shine On Son) Dance Tracks · Kings Afirmation (Dance Track) [Jersey Club]",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1701119972",
+        "appleArtistId": "1097420917",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/kings-afirmation-dance-track-jersey-club/1701119972",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dela Jazz2kool"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:40.769Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/45/b1/de/45b1deaf-e7e1-25a6-3e97-3edc4d2bad74/mzaf_9054984212788860621.plus.aac.p.m4a",
+          "sha256": "ee23e4217d4ec255a1cabf5cac4f71c8ff79901c27b28f467e1764068fb30cbb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4b8867a1b443bfffdcfb8c9ee1feb56958a89631d07eeccc59d8dcf5ebea172",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.355204091021442,
+          "checkedAt": "2026-12-18T06:10:40.769Z",
+          "recordingId": "apple_music:1701119979",
+          "artist": "Dela Jazz2kool",
+          "song": "Kings Afirmation (Dance Track) [Jersey Club]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/45/b1/de/45b1deaf-e7e1-25a6-3e97-3edc4d2bad74/mzaf_9054984212788860621.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "863444a72d09538f60efdf6cc8aa003a97434087ac045b1c3436c0e07aa4aee0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e7fe7baa2f6881931577ba832076094a2b3332b137d339be9ed307c002e06569"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ MAD",
+        "song": "All The Time (Jersey Club)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/df/e0/19/dfe01973-e8c9-4641-2546-cb834b566c7d/mzaf_17067283984021750509.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/01/37/1001379b-a762-9585-0bdd-7e204b47bbb8/856846026120.jpg/600x600bb.jpg",
+        "release_date": "2024-03-06",
+        "duration_sec": "210.63",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-the-time-jersey-club/1729115832?i=1729115834&uo=4",
+        "source_url": "https://music.apple.com/us/album/all-the-time-jersey-club/1729115832?i=1729115834&uo=4",
+        "recording_id": "apple_music:1729115834",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ MAD",
+        "song": "All The Time (Jersey Club)",
+        "recordingUrl": "https://music.apple.com/us/album/all-the-time-jersey-club/1729115832?i=1729115834&uo=4",
+        "recordingId": "apple_music:1729115834",
+        "provider": "apple_music",
+        "appleTrackId": "1729115834",
+        "releaseTitle": "Jersey Club Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/df/e0/19/dfe01973-e8c9-4641-2546-cb834b566c7d/mzaf_17067283984021750509.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-the-time-jersey-club/1729115832?i=1729115834&uo=4",
+        "evidenceLabel": "Apple Music · Jersey Club Music · All The Time (Jersey Club)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729115832",
+        "appleArtistId": "299477280",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/all-the-time-jersey-club/1729115832",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ MAD"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:47.596Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/df/e0/19/dfe01973-e8c9-4641-2546-cb834b566c7d/mzaf_17067283984021750509.plus.aac.p.m4a",
+          "sha256": "4ff8b3b2f965817e813ddf67ae01d2fea7bd72eaaac88380b486a129ca604c1b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015782,
+            "pcmBytes": 10589568
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7cabbd254aafc86cf7eb2cd3429ee83f4ea7fa2ee125adf0a8032f11fe4f5c47",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3505639490081425,
+          "checkedAt": "2026-12-18T06:07:47.596Z",
+          "recordingId": "apple_music:1729115834",
+          "artist": "DJ MAD",
+          "song": "All The Time (Jersey Club)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/df/e0/19/dfe01973-e8c9-4641-2546-cb834b566c7d/mzaf_17067283984021750509.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f9e4d49c82155acbd4209a4617ca81cbaaf8889afdc02ba0eeaad276bfc1bf46",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bdf4da5d0cd39d54c3cb8e50a9c0f449761b094d261e1ca1c0efab27a1303072"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "RetroJ",
+        "song": "To the Left (Jersey Club)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/0c/06/130c065b-3dc0-c743-7ba7-34d7cc65d127/mzaf_14335495923966046471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/f4/dc/3af4dc06-e2b1-07f4-e93b-9a901d752d5e/859783551281_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-02-03",
+        "duration_sec": "129.778",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/to-the-left-jersey-club/1736863273?i=1736863889&uo=4",
+        "source_url": "https://music.apple.com/us/album/to-the-left-jersey-club/1736863273?i=1736863889&uo=4",
+        "recording_id": "apple_music:1736863889",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "RetroJ",
+        "song": "To the Left (Jersey Club)",
+        "recordingUrl": "https://music.apple.com/us/album/to-the-left-jersey-club/1736863273?i=1736863889&uo=4",
+        "recordingId": "apple_music:1736863889",
+        "provider": "apple_music",
+        "appleTrackId": "1736863889",
+        "releaseTitle": "Untitled",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/0c/06/130c065b-3dc0-c743-7ba7-34d7cc65d127/mzaf_14335495923966046471.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/to-the-left-jersey-club/1736863273?i=1736863889&uo=4",
+        "evidenceLabel": "Apple Music · Untitled · To the Left (Jersey Club)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1736863273",
+        "appleArtistId": "1487513912",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/to-the-left-jersey-club/1736863273",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RetroJ"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:45.368Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/0c/06/130c065b-3dc0-c743-7ba7-34d7cc65d127/mzaf_14335495923966046471.plus.aac.p.m4a",
+          "sha256": "c9ffe383d2e18584fd4dec78efa4a7b6252b1effc8bfa97008f1561da6feb134",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5d7876f218559cfa2771201ea19d78d00758e7f672515b795c551765e081ef99",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2714263179864345,
+          "checkedAt": "2026-12-18T06:07:45.368Z",
+          "recordingId": "apple_music:1736863889",
+          "artist": "RetroJ",
+          "song": "To the Left (Jersey Club)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/0c/06/130c065b-3dc0-c743-7ba7-34d7cc65d127/mzaf_14335495923966046471.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a21c4abd6255154d2af865bbad66ec4d1bbd031472d8ca880c64daa4263f4733",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0f9b48b57b10274e030f017402dca2c93e2525e8cd3b2739f15c8a70b5472e45"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "MirYouMadeIt",
+        "song": "Lost Woods Jersey Club",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/5d/7f/265d7f82-cdd0-a0e4-e86a-0a44218106f8/mzaf_12881672014252354009.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/79/4e/a4794e18-b0f4-33e1-500b-347cedb06fdc/663918167298.jpg/600x600bb.jpg",
+        "release_date": "2025-04-01",
+        "duration_sec": "93.531",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lost-woods-jersey-club/1805697852?i=1805697853&uo=4",
+        "source_url": "https://music.apple.com/us/album/lost-woods-jersey-club/1805697852?i=1805697853&uo=4",
+        "recording_id": "apple_music:1805697853",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "MirYouMadeIt",
+        "song": "Lost Woods Jersey Club",
+        "recordingUrl": "https://music.apple.com/us/album/lost-woods-jersey-club/1805697852?i=1805697853&uo=4",
+        "recordingId": "apple_music:1805697853",
+        "provider": "apple_music",
+        "appleTrackId": "1805697853",
+        "releaseTitle": "Lost Woods Jersey Club - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/5d/7f/265d7f82-cdd0-a0e4-e86a-0a44218106f8/mzaf_12881672014252354009.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lost-woods-jersey-club/1805697852?i=1805697853&uo=4",
+        "evidenceLabel": "Apple Music · Lost Woods Jersey Club - Single · Lost Woods Jersey Club",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1805697852",
+        "appleArtistId": "1733376162",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lost-woods-jersey-club/1805697852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MirYouMadeIt"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:51.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/5d/7f/265d7f82-cdd0-a0e4-e86a-0a44218106f8/mzaf_12881672014252354009.plus.aac.p.m4a",
+          "sha256": "8b6faba6552571ca913440ea456696f6df11d27be57b2205a2358fda95177c32",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "305b5834d2472cab8f03fed95e0e64f5d3805479224601449b961ced523608ff",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2221920820046734,
+          "checkedAt": "2026-12-18T06:16:51.623Z",
+          "recordingId": "apple_music:1805697853",
+          "artist": "MirYouMadeIt",
+          "song": "Lost Woods Jersey Club",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/5d/7f/265d7f82-cdd0-a0e4-e86a-0a44218106f8/mzaf_12881672014252354009.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cb30e53ba7d5ac384cb2481d9931f279eb82b1479691d1b6b5f45b3f8bb2aea",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77e546279e78f924cef4857af19a785466022e7033a1c12d83da7f0f1b65b6fc"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "25Hzz",
+        "song": "Make You Mine #JerseyClub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/e1/35/58e135b1-3e9e-33bd-0c86-253ed07c2d0a/mzaf_85314345566045586.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/f2/b0/4cf2b051-182a-c6dd-9902-1b9dad24439e/823375583400_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-11-13",
+        "duration_sec": "80.535",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/make-you-mine-jerseyclub/6831320919?i=6831320922&uo=4",
+        "source_url": "https://music.apple.com/us/album/make-you-mine-jerseyclub/6831320919?i=6831320922&uo=4",
+        "recording_id": "apple_music:6831320922",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "25Hzz",
+        "song": "Make You Mine #JerseyClub",
+        "recordingUrl": "https://music.apple.com/us/album/make-you-mine-jerseyclub/6831320919?i=6831320922&uo=4",
+        "recordingId": "apple_music:6831320922",
+        "provider": "apple_music",
+        "appleTrackId": "6831320922",
+        "releaseTitle": "Make You Mine #JerseyClub - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/e1/35/58e135b1-3e9e-33bd-0c86-253ed07c2d0a/mzaf_85314345566045586.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/make-you-mine-jerseyclub/6831320919?i=6831320922&uo=4",
+        "evidenceLabel": "Apple Music · Make You Mine #JerseyClub - EP · Make You Mine #JerseyClub",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6831320919",
+        "appleArtistId": "6805148582",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/make-you-mine-jerseyclub/6831320919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "25Hzz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:51.266Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/e1/35/58e135b1-3e9e-33bd-0c86-253ed07c2d0a/mzaf_85314345566045586.plus.aac.p.m4a",
+          "sha256": "6107b6b424c920957d132bc06b7516acdea054266b7f3f94bed11d645b7e7db9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cafb2177dfb5381a8439d6cc59e3c21225124c4eece7f2eae8a739648d18107f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176160785005357,
+          "checkedAt": "2026-12-18T06:16:51.266Z",
+          "recordingId": "apple_music:6831320922",
+          "artist": "25Hzz",
+          "song": "Make You Mine #JerseyClub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/e1/35/58e135b1-3e9e-33bd-0c86-253ed07c2d0a/mzaf_85314345566045586.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "82e1a46c3af5207cc869cdf59d80c889c08348766f4105871a1b99d41be337b6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "77e546279e78f924cef4857af19a785466022e7033a1c12d83da7f0f1b65b6fc"
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "ClubHeadSLiiM",
+        "song": "I'm a Feak",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/59/96/735996b2-60f9-a4a3-0804-35a91678aeb3/mzaf_1678030030374373947.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/cc/ba/1c/ccba1c2c-0b0d-b361-e4e9-fe802efb7d1c/TBMP3116.jpg/600x600bb.jpg",
+        "release_date": "2013-01-16",
+        "duration_sec": "164.0",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-a-feak/910844121?i=910844139&uo=4",
+        "source_url": "https://music.apple.com/us/album/im-a-feak/910844121?i=910844139&uo=4",
+        "recording_id": "apple_music:910844139",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "ClubHeadSLiiM",
+        "song": "I'm a Feak",
+        "recordingUrl": "https://music.apple.com/us/album/im-a-feak/910844121?i=910844139&uo=4",
+        "recordingId": "apple_music:910844139",
+        "provider": "apple_music",
+        "appleTrackId": "910844139",
+        "releaseTitle": "New Jersey Club, Vol. 2 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/59/96/735996b2-60f9-a4a3-0804-35a91678aeb3/mzaf_1678030030374373947.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-a-feak/910844121?i=910844139&uo=4",
+        "evidenceLabel": "Apple Music · New Jersey Club, Vol. 2 - EP · I'm a Feak",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "910844121",
+        "appleArtistId": "592606698",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/im-a-feak/910844121",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ClubHeadSLiiM"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:47.098Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/59/96/735996b2-60f9-a4a3-0804-35a91678aeb3/mzaf_1678030030374373947.plus.aac.p.m4a",
+          "sha256": "58bec5df7681b88a5170213b55c8e1905408f1c99349926229b8b9ed17d592f6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6653a9a8ebf9fe204cc801f51128dc1e97c7cff966ed0380db8891318a531710",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.209989799995633,
+          "checkedAt": "2026-12-18T06:07:47.098Z",
+          "recordingId": "apple_music:910844139",
+          "artist": "ClubHeadSLiiM",
+          "song": "I'm a Feak",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/59/96/735996b2-60f9-a4a3-0804-35a91678aeb3/mzaf_1678030030374373947.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fea7ea940446b66602cd1b14a7bdac15c9ad354e1f0dc7adf6b31ca9dbd996e6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bdf4da5d0cd39d54c3cb8e50a9c0f449761b094d261e1ca1c0efab27a1303072"
       }
     }
   ],

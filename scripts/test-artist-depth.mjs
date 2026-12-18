@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { createAppRuntimeTestContext } from './app-runtime-test-harness.mjs';
-import { AUTOMATIC_REVIEWED_STYLE_SOURCES } from './catalog-runtime-sources.mjs';
+import { AUTOMATIC_REVIEWED_STYLE_SOURCES, WEB_GENRE_SOURCES } from './catalog-runtime-sources.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = async name => JSON.parse(await readFile(new URL(name, root), 'utf8'));
@@ -28,7 +28,7 @@ function unique(seen, values, description) {
 async function verifyReceipts() {
   const app = createAppRuntimeTestContext(source);
   const ids = new Set(), urls = new Set(), audio = new Set();
-  const packs = [...AUTOMATIC_REVIEWED_STYLE_SOURCES, ['data/batida-reviewed-recordings.json', 'batida'],
+  const packs = [...AUTOMATIC_REVIEWED_STYLE_SOURCES, ...WEB_GENRE_SOURCES, ['data/batida-reviewed-recordings.json', 'batida'],
     ['data/french-house-reviewed-recordings.json', 'french_house'],
     ['data/bleep-techno-reviewed-recordings.json', 'bleep_techno']];
   let legacy = 0;
@@ -41,7 +41,8 @@ async function verifyReceipts() {
       const existingTitle = proof.requiredTags?.includes('catalog_single_review_20261217');
       const alternate = proof.requiredTags?.includes('catalog_edition_recovery_46');
       const newTitle = proof.requiredTags?.includes('automatic_variety_20261218') ||
-        proof.requiredTags?.includes('automatic_variety_20261218b');
+        proof.requiredTags?.includes('automatic_variety_20261218b') ||
+        proof.requiredTags?.includes('automatic_variety_20261218c');
       if (!existingTitle && !alternate && !newTitle && !proof.requiredTags?.includes('automatic_variety_20261217')) continue;
       assert.equal(row.style, style);
       assert.ok(app.reviewedCatalogRowMatches(row, proof), row.recording_id);
@@ -65,7 +66,7 @@ async function verifyReceipts() {
         assert.equal(new URL(row.source_url).searchParams.get('i'), proof.appleTrackId);
         assert.equal(new URL(row.source_url).pathname.split('/').pop(), proof.appleCollectionId);
         // Three styles have a web-only supplement that loads beside the runtime shard.
-        shard ??= AUTOMATIC_REVIEWED_STYLE_SOURCES.has(file)
+        shard ??= AUTOMATIC_REVIEWED_STYLE_SOURCES.has(file) || WEB_GENRE_SOURCES.has(file)
           ? await read('data/runtime-catalog-v1/' + manifest.styles[style])
           : app.registerReviewedStyleCatalog(style, pack);
         assert.ok(shard.some(r => r.recording_id === row.recording_id && r.preview_url === row.preview_url));
@@ -161,7 +162,7 @@ async function verifyReceipts() {
       assert.equal(app.reviewedLegacyApplePreviewMatches(badUrl, other), false);
     }
   }
-  assert.equal(incoming.size, 1348 + 3599);
+  assert.equal(incoming.size, 1348 + 3599 + 785);
   for (const id of incoming) assert.ok(!ids.has(id) && !added.has(id) && !editions.has(id) && !recovered.has(id), id);
   assert.equal(legacy, 27);
   assert.equal(ids.size, 890);
@@ -251,7 +252,7 @@ async function replay(style) {
   app.window.setTimeout = (fn, ms) => { tasks.set(++id, { fn, ms }); return id; };
   app.window.clearTimeout = key => tasks.delete(key);
   const artists = new Set(), ids = new Set(), titles = new Set(), recordings = new Set(), urls = new Set();
-  const limit = ['slambient', 'psycore'].includes(style) ? 30 : 15;
+  const limit = 30;
   for (let turn = 0; turn < limit; turn++) {
     if (!turn) {
       assert.ok(await app.runManualFilterSurprise({ preferReadyStylePreview: true }), style);
@@ -291,4 +292,4 @@ const selected = process.argv.includes('--all') ? styles : [
   'slambient', 'psycore', 'full_on_morning', 'psybreaks', 'hi_tech', 'rawstyle'
 ];
 for (const style of selected) await replay(style);
-console.log('Verified swipe depth (30 in Slambient and Psycore, 15 elsewhere):', selected.length);
+console.log('Verified swipe depth (30 distinct choices per style):', selected.length);

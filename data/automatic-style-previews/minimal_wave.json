@@ -3396,12 +3396,912 @@
         "anchorArtistName": "Deux",
         "anchorTrackName": "Game And Performance"
       }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Nine Circles",
+        "song": "Twinkling Stars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/81/2a/3f812af1-03c7-5256-2a18-a580cc88a049/mzaf_5034918028869863407.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "251.576",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/twinkling-stars/352972223",
+        "source_url": "https://music.apple.com/us/album/twinkling-stars/352972223?i=352972231&uo=4",
+        "recording_id": "apple_music:352972231",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Nine Circles",
+        "song": "Twinkling Stars",
+        "recordingUrl": "https://music.apple.com/us/album/twinkling-stars/352972223?i=352972231&uo=4",
+        "recordingId": "apple_music:352972231",
+        "provider": "apple_music",
+        "appleTrackId": "352972231",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/81/2a/3f812af1-03c7-5256-2a18-a580cc88a049/mzaf_5034918028869863407.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/twinkling-stars/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · Nine Circles — Twinkling Stars",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "320831822",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/twinkling-stars/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nine Circles"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:59.939Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/81/2a/3f812af1-03c7-5256-2a18-a580cc88a049/mzaf_5034918028869863407.plus.aac.p.m4a",
+          "sha256": "15db04ad39913c3d83d2a5a8e6aa38e7729366d7c0a3c55c976c81d863d758c4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1979248019815625,
+          "checkedAt": "2026-12-18T06:08:59.939Z",
+          "recordingId": "apple_music:352972231",
+          "artist": "Nine Circles",
+          "song": "Twinkling Stars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/81/2a/3f812af1-03c7-5256-2a18-a580cc88a049/mzaf_5034918028869863407.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b502835a431b184596fc92b9cfc935a7840c2732e204f56681f835813610862",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Opera Multi Steel",
+        "song": "Ills S'eloigent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/d4/cf/41d4cfb5-2140-16f0-a698-e838d07d6ba5/mzaf_9751792058400795677.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "153.564",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ills-seloigent/352972223",
+        "source_url": "https://music.apple.com/us/album/ills-seloigent/352972223?i=352972253&uo=4",
+        "recording_id": "apple_music:352972253",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Opera Multi Steel",
+        "song": "Ills S'eloigent",
+        "recordingUrl": "https://music.apple.com/us/album/ills-seloigent/352972223?i=352972253&uo=4",
+        "recordingId": "apple_music:352972253",
+        "provider": "apple_music",
+        "appleTrackId": "352972253",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/d4/cf/41d4cfb5-2140-16f0-a698-e838d07d6ba5/mzaf_9751792058400795677.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ills-seloigent/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · Opera Multi Steel — Ills S'eloigent",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "211149691",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ills-seloigent/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Opera Multi Steel"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:05.624Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/d4/cf/41d4cfb5-2140-16f0-a698-e838d07d6ba5/mzaf_9751792058400795677.plus.aac.p.m4a",
+          "sha256": "4af2a9db3098953e6b5a4e6aab009f8cd1185b4bcac85aa26852d494d5eb5a7e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.396894905035987,
+          "checkedAt": "2026-12-18T06:09:05.624Z",
+          "recordingId": "apple_music:352972253",
+          "artist": "Opera Multi Steel",
+          "song": "Ills S'eloigent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/d4/cf/41d4cfb5-2140-16f0-a698-e838d07d6ba5/mzaf_9751792058400795677.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d527e7a3b5903bed70a8f257090cb58ab18601abe44417ff96487a72e3bc4fc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Bal Paré",
+        "song": "Palais d'Amour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/61/fb/7e61fbdd-e3ca-7c63-38a1-6d0fe0830c05/mzaf_2497808715638509284.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "217.57",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/palais-damour/352972223",
+        "source_url": "https://music.apple.com/us/album/palais-damour/352972223?i=352972263&uo=4",
+        "recording_id": "apple_music:352972263",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Bal Paré",
+        "song": "Palais d'Amour",
+        "recordingUrl": "https://music.apple.com/us/album/palais-damour/352972223?i=352972263&uo=4",
+        "recordingId": "apple_music:352972263",
+        "provider": "apple_music",
+        "appleTrackId": "352972263",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/61/fb/7e61fbdd-e3ca-7c63-38a1-6d0fe0830c05/mzaf_2497808715638509284.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/palais-damour/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · Bal Paré — Palais d'Amour",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "345253077",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/palais-damour/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bal Paré"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:08.465Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/61/fb/7e61fbdd-e3ca-7c63-38a1-6d0fe0830c05/mzaf_2497808715638509284.plus.aac.p.m4a",
+          "sha256": "4c10092abb21a1ba2a1c5d833295bf9ee531360f9f6273f28a06df628c60fad0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.421603821002906,
+          "checkedAt": "2026-12-18T06:09:08.465Z",
+          "recordingId": "apple_music:352972263",
+          "artist": "Bal Paré",
+          "song": "Palais d'Amour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/61/fb/7e61fbdd-e3ca-7c63-38a1-6d0fe0830c05/mzaf_2497808715638509284.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a2b85e5a2e8743a12ca7646f0af218729ab436d08a89e48823cbf5c1dd1e04d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Eleven Pond",
+        "song": "Watching Trees",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/2a/b5/732ab528-a58d-2693-41ff-5477360abca6/mzaf_707735584258876675.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "1986-10-10",
+        "duration_sec": "315.581",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/watching-trees/352972223",
+        "source_url": "https://music.apple.com/us/album/watching-trees/352972223?i=352972273&uo=4",
+        "recording_id": "apple_music:352972273",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Eleven Pond",
+        "song": "Watching Trees",
+        "recordingUrl": "https://music.apple.com/us/album/watching-trees/352972223?i=352972273&uo=4",
+        "recordingId": "apple_music:352972273",
+        "provider": "apple_music",
+        "appleTrackId": "352972273",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/2a/b5/732ab528-a58d-2693-41ff-5477360abca6/mzaf_707735584258876675.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/watching-trees/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · Eleven Pond — Watching Trees",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "352972274",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/watching-trees/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eleven Pond"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:08.720Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/2a/b5/732ab528-a58d-2693-41ff-5477360abca6/mzaf_707735584258876675.plus.aac.p.m4a",
+          "sha256": "439930ca0196f8ed583fb96eb34fbbe8bf3d2288b3dc23b7e3f9aad301cef691",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.217069117035913,
+          "checkedAt": "2026-12-18T06:09:08.720Z",
+          "recordingId": "apple_music:352972273",
+          "artist": "Eleven Pond",
+          "song": "Watching Trees",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/2a/b5/732ab528-a58d-2693-41ff-5477360abca6/mzaf_707735584258876675.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3ca923a92a56a21f89c6537c84f98833807c005a74511acb1dca2344dfb49226",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "The Vyllies",
+        "song": "Babylon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b6/3f/83b63f81-b724-2a2b-c3ad-57bf4ae53106/mzaf_14749430493530103182.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "199.588",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/babylon/352972223",
+        "source_url": "https://music.apple.com/us/album/babylon/352972223?i=352972283&uo=4",
+        "recording_id": "apple_music:352972283",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "The Vyllies",
+        "song": "Babylon",
+        "recordingUrl": "https://music.apple.com/us/album/babylon/352972223?i=352972283&uo=4",
+        "recordingId": "apple_music:352972283",
+        "provider": "apple_music",
+        "appleTrackId": "352972283",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b6/3f/83b63f81-b724-2a2b-c3ad-57bf4ae53106/mzaf_14749430493530103182.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/babylon/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · The Vyllies — Babylon",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "352972284",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/babylon/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Vyllies"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:11.793Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b6/3f/83b63f81-b724-2a2b-c3ad-57bf4ae53106/mzaf_14749430493530103182.plus.aac.p.m4a",
+          "sha256": "9dfc39d4420a7cda3ae9b549db27525d7e4e57b949cd7eb8a6c65c06a23a6ece",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1478911009931614,
+          "checkedAt": "2026-12-18T06:09:11.793Z",
+          "recordingId": "apple_music:352972283",
+          "artist": "The Vyllies",
+          "song": "Babylon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/b6/3f/83b63f81-b724-2a2b-c3ad-57bf4ae53106/mzaf_14749430493530103182.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f4d6558149fdffd1154c72d5f0f0cb1a83e432d09202f84727c1e2e8eb22267",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "End of Data",
+        "song": "Dans Votre Monde",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/13/c1/6013c1e7-a832-6d93-de0b-6246d1deef8a/mzaf_2496408171426030609.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "263.594",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dans-votre-monde/352972223",
+        "source_url": "https://music.apple.com/us/album/dans-votre-monde/352972223?i=352972290&uo=4",
+        "recording_id": "apple_music:352972290",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "End of Data",
+        "song": "Dans Votre Monde",
+        "recordingUrl": "https://music.apple.com/us/album/dans-votre-monde/352972223?i=352972290&uo=4",
+        "recordingId": "apple_music:352972290",
+        "provider": "apple_music",
+        "appleTrackId": "352972290",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/13/c1/6013c1e7-a832-6d93-de0b-6246d1deef8a/mzaf_2496408171426030609.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dans-votre-monde/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · End of Data — Dans Votre Monde",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "352972291",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dans-votre-monde/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "End of Data"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:11.885Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/13/c1/6013c1e7-a832-6d93-de0b-6246d1deef8a/mzaf_2496408171426030609.plus.aac.p.m4a",
+          "sha256": "0b4049727b34e98c22b3a7589890234a183696ea84177fad131092691a7498b4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200650263020787,
+          "checkedAt": "2026-12-18T06:09:11.885Z",
+          "recordingId": "apple_music:352972290",
+          "artist": "End of Data",
+          "song": "Dans Votre Monde",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/13/c1/6013c1e7-a832-6d93-de0b-6246d1deef8a/mzaf_2496408171426030609.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00ab08098e4e39a25bde7b4cc50d7baae5b1b7295f94f54a664f501b616ce41f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "The Actor",
+        "song": "Lights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/97/48/a297488c-b45a-602b-1dc0-7b7dcabf934d/mzaf_7005893332265376210.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "266.622",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lights/352972223",
+        "source_url": "https://music.apple.com/us/album/lights/352972223?i=352972303&uo=4",
+        "recording_id": "apple_music:352972303",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "The Actor",
+        "song": "Lights",
+        "recordingUrl": "https://music.apple.com/us/album/lights/352972223?i=352972303&uo=4",
+        "recordingId": "apple_music:352972303",
+        "provider": "apple_music",
+        "appleTrackId": "352972303",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/97/48/a297488c-b45a-602b-1dc0-7b7dcabf934d/mzaf_7005893332265376210.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lights/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · The Actor — Lights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "137656918",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lights/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Actor"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:13.778Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/97/48/a297488c-b45a-602b-1dc0-7b7dcabf934d/mzaf_7005893332265376210.plus.aac.p.m4a",
+          "sha256": "ff456e84cc1acb02dc9189224db3a7668f335a59c7e5893bdeae4a22eb44575d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2691844950133553,
+          "checkedAt": "2026-12-18T06:09:13.778Z",
+          "recordingId": "apple_music:352972303",
+          "artist": "The Actor",
+          "song": "Lights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/97/48/a297488c-b45a-602b-1dc0-7b7dcabf934d/mzaf_7005893332265376210.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "52c7c938131687e3213104b7d1bff90dc9fb12aa80babbc73ccba7a4f294c7cf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Ausgang Verboten",
+        "song": "Consumer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/84/94/638494d1-1e4b-da8a-f503-0dd4a06ebbeb/mzaf_7610699439551438914.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "186.592",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/consumer/352972223",
+        "source_url": "https://music.apple.com/us/album/consumer/352972223?i=352972314&uo=4",
+        "recording_id": "apple_music:352972314",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Ausgang Verboten",
+        "song": "Consumer",
+        "recordingUrl": "https://music.apple.com/us/album/consumer/352972223?i=352972314&uo=4",
+        "recordingId": "apple_music:352972314",
+        "provider": "apple_music",
+        "appleTrackId": "352972314",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/84/94/638494d1-1e4b-da8a-f503-0dd4a06ebbeb/mzaf_7610699439551438914.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/consumer/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · Ausgang Verboten — Consumer",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "352972315",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/consumer/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ausgang Verboten"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:15.377Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/84/94/638494d1-1e4b-da8a-f503-0dd4a06ebbeb/mzaf_7610699439551438914.plus.aac.p.m4a",
+          "sha256": "4772718f1d8cfc615a6b719871dbe0d38a03b24d0cfec763b022802f20882fd5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1238687109977388,
+          "checkedAt": "2026-12-18T06:09:15.377Z",
+          "recordingId": "apple_music:352972314",
+          "artist": "Ausgang Verboten",
+          "song": "Consumer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/84/94/638494d1-1e4b-da8a-f503-0dd4a06ebbeb/mzaf_7610699439551438914.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "47ad72436a1c3b8fc6814bdddd64ccf9f7118b9eb29c81ef5e442e4858c484fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Jeunesse D'Ivoire",
+        "song": "A Gift of Tears",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/1d/dc/be1ddc00-bfb8-3ce2-50df-184c535de709/mzaf_6561644079392908169.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2008-10-30",
+        "duration_sec": "275.613",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-gift-of-tears/352972223",
+        "source_url": "https://music.apple.com/us/album/a-gift-of-tears/352972223?i=352972326&uo=4",
+        "recording_id": "apple_music:352972326",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Jeunesse D'Ivoire",
+        "song": "A Gift of Tears",
+        "recordingUrl": "https://music.apple.com/us/album/a-gift-of-tears/352972223?i=352972326&uo=4",
+        "recordingId": "apple_music:352972326",
+        "provider": "apple_music",
+        "appleTrackId": "352972326",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/1d/dc/be1ddc00-bfb8-3ce2-50df-184c535de709/mzaf_6561644079392908169.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-gift-of-tears/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · Jeunesse D'Ivoire — A Gift of Tears",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "348181848",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/a-gift-of-tears/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jeunesse D'Ivoire"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:15.105Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/1d/dc/be1ddc00-bfb8-3ce2-50df-184c535de709/mzaf_6561644079392908169.plus.aac.p.m4a",
+          "sha256": "edd9a5f774377d4274094ff218ca6fe947f8968ae10b4da88f43e34e4ebefd08",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1684111170021683,
+          "checkedAt": "2026-12-18T06:09:15.105Z",
+          "recordingId": "apple_music:352972326",
+          "artist": "Jeunesse D'Ivoire",
+          "song": "A Gift of Tears",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/1d/dc/be1ddc00-bfb8-3ce2-50df-184c535de709/mzaf_6561644079392908169.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de8ecf0e12cde76da5bef7f834b155559633b9244556bb73c47a1fa40f7066a0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_wave",
+        "artist": "Oto",
+        "song": "Anyway",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/fb/53/71fb532b-c9fc-3d68-4425-9049acfe434c/mzaf_14546189187241039150.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/d0/c7/mzi.byrjlzgm.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "301.606",
+        "artist_genre": "minimal wave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/anyway/352972223",
+        "source_url": "https://music.apple.com/us/album/anyway/352972223?i=352972337&uo=4",
+        "recording_id": "apple_music:352972337",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_wave",
+        "artist": "Oto",
+        "song": "Anyway",
+        "recordingUrl": "https://music.apple.com/us/album/anyway/352972223?i=352972337&uo=4",
+        "recordingId": "apple_music:352972337",
+        "provider": "apple_music",
+        "appleTrackId": "352972337",
+        "releaseTitle": "Cold Waves and Minimal Electronics, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/fb/53/71fb532b-c9fc-3d68-4425-9049acfe434c/mzaf_14546189187241039150.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/anyway/352972223",
+        "evidenceLabel": "Cold Waves and Minimal Electronics, Vol. 1 · Oto — Anyway",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "352972223",
+        "appleArtistId": "73406896",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/anyway/352972223",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oto"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:17.332Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/fb/53/71fb532b-c9fc-3d68-4425-9049acfe434c/mzaf_14546189187241039150.plus.aac.p.m4a",
+          "sha256": "695319074ffaf336c99caee46d9ac81bd77515ccbfa5fd786a573bab9edd5e6f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3dfbd4961c1b91da70895c9381ecc27d13aab3828cb883038e6312a2d780a8e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.332702030017533,
+          "checkedAt": "2026-12-18T06:09:17.332Z",
+          "recordingId": "apple_music:352972337",
+          "artist": "Oto",
+          "song": "Anyway",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/fb/53/71fb532b-c9fc-3d68-4425-9049acfe434c/mzaf_14546189187241039150.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aeec8eef6037cfc67ae87ba8a53b2206eccd760bad8a92ee830fce0b76ae49de",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:19:38.608Z",
+  "checkedAt": "2026-12-18T06:09:17.332Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1367890574",

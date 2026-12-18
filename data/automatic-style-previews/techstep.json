@@ -2077,12 +2077,372 @@
         },
         "metadataSha256": "77bfd4374f6c697d9ec84b3f19540d12327e88cb322beda99f146d686fd45ebb"
       }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Parallel Viewer",
+        "song": "Liquid Techstep Neurofunk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/0b/28/8f/0b288fe5-5398-e03c-c11c-9ae3358f93fe/mzaf_14822924375442327642.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/e4/65/24e4654f-298f-f341-5110-5ac543f5f78c/4062994342739_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-23",
+        "duration_sec": "234.736",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/liquid-techstep-neurofunk/1537825841?i=1537825843&uo=4",
+        "source_url": "https://music.apple.com/gb/album/liquid-techstep-neurofunk/1537825841?i=1537825843&uo=4",
+        "recording_id": "apple_music:1537825843",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Parallel Viewer",
+        "song": "Liquid Techstep Neurofunk",
+        "recordingUrl": "https://music.apple.com/gb/album/liquid-techstep-neurofunk/1537825841?i=1537825843&uo=4",
+        "recordingId": "apple_music:1537825843",
+        "provider": "apple_music",
+        "appleTrackId": "1537825843",
+        "releaseTitle": "Daily - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/0b/28/8f/0b288fe5-5398-e03c-c11c-9ae3358f93fe/mzaf_14822924375442327642.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/liquid-techstep-neurofunk/1537825841?i=1537825843&uo=4",
+        "evidenceLabel": "Apple Music · Daily - EP · Liquid Techstep Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1537825841",
+        "appleArtistId": "1537825842",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/liquid-techstep-neurofunk/1537825841",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Parallel Viewer"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:20.205Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/0b/28/8f/0b288fe5-5398-e03c-c11c-9ae3358f93fe/mzaf_14822924375442327642.plus.aac.p.m4a",
+          "sha256": "1145c4813e1173e8e831fd3f017bc9798f1268f5f62725a4b13577fa0ffcb05d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5c61c41622a3245e00acf87a0a9d57dd11cc4ef44aca5b3c52903464dc5cfb85",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.219474991020468,
+          "checkedAt": "2026-12-18T06:12:20.205Z",
+          "recordingId": "apple_music:1537825843",
+          "artist": "Parallel Viewer",
+          "song": "Liquid Techstep Neurofunk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/0b/28/8f/0b288fe5-5398-e03c-c11c-9ae3358f93fe/mzaf_14822924375442327642.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "91661382fddbe5e9ed9fb1e0bf119fe115d0309971949c67be587bc6eeb11ff1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13b97364ed7a6e74d37b6919361267658bdf32b77cd54935795a0625a4025831"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Layer 3",
+        "song": "Techstep Blues",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/30/ea/eb/30eaebe6-9ad4-fe12-c9ff-0fa8aecebaf6/mzaf_13587596829037281680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3a/19/71/3a197163-c7bb-0822-850f-572f44e94890/3663729149510_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-26",
+        "duration_sec": "386.0",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/techstep-blues/1556989971?i=1556989984&uo=4",
+        "source_url": "https://music.apple.com/gb/album/techstep-blues/1556989971?i=1556989984&uo=4",
+        "recording_id": "apple_music:1556989984",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Layer 3",
+        "song": "Techstep Blues",
+        "recordingUrl": "https://music.apple.com/gb/album/techstep-blues/1556989971?i=1556989984&uo=4",
+        "recordingId": "apple_music:1556989984",
+        "provider": "apple_music",
+        "appleTrackId": "1556989984",
+        "releaseTitle": "RESIST:ED SIX",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/30/ea/eb/30eaebe6-9ad4-fe12-c9ff-0fa8aecebaf6/mzaf_13587596829037281680.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/techstep-blues/1556989971?i=1556989984&uo=4",
+        "evidenceLabel": "Apple Music · RESIST:ED SIX · Techstep Blues",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1556989971",
+        "appleArtistId": "1175424960",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/techstep-blues/1556989971",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Layer 3"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:14.772Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/30/ea/eb/30eaebe6-9ad4-fe12-c9ff-0fa8aecebaf6/mzaf_13587596829037281680.plus.aac.p.m4a",
+          "sha256": "e64eab6badd50bb3cf54c0f31e60c1331039fdac6fc6b4c84e8b52d543f62976",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eaebe15af51395118df63e1cca1b42e58d8ce7102758480cd784fb8f397252ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 4.043848992019974,
+          "checkedAt": "2026-12-18T06:04:14.772Z",
+          "recordingId": "apple_music:1556989984",
+          "artist": "Layer 3",
+          "song": "Techstep Blues",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/30/ea/eb/30eaebe6-9ad4-fe12-c9ff-0fa8aecebaf6/mzaf_13587596829037281680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ab65e3e7433a8067cb1574bd19084bc6bb82f0d44d324a04d15370434c317d5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13b97364ed7a6e74d37b6919361267658bdf32b77cd54935795a0625a4025831"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Toni Kit",
+        "song": "Techstep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/00/3f/ea003f58-e76b-7225-a0e1-6f1b1e75bb5d/mzaf_17072174497831792106.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/91/7e/e5917e8c-62c0-35c6-eb62-0c9bbdc0ecdd/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-05-01",
+        "duration_sec": "340.465",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/techstep/1895242476?i=6763272622&uo=4",
+        "source_url": "https://music.apple.com/gb/album/techstep/1895242476?i=6763272622&uo=4",
+        "recording_id": "apple_music:6763272622",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Toni Kit",
+        "song": "Techstep",
+        "recordingUrl": "https://music.apple.com/gb/album/techstep/1895242476?i=6763272622&uo=4",
+        "recordingId": "apple_music:6763272622",
+        "provider": "apple_music",
+        "appleTrackId": "6763272622",
+        "releaseTitle": "Syncopa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/00/3f/ea003f58-e76b-7225-a0e1-6f1b1e75bb5d/mzaf_17072174497831792106.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/techstep/1895242476?i=6763272622&uo=4",
+        "evidenceLabel": "Apple Music · Syncopa · Techstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895242476",
+        "appleArtistId": "1742225419",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/techstep/1895242476",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Toni Kit"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:12.550Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/00/3f/ea003f58-e76b-7225-a0e1-6f1b1e75bb5d/mzaf_17072174497831792106.plus.aac.p.m4a",
+          "sha256": "b2a5f79012b39db2c6ef4975ea9dc6f1753a457b4ce3d9ef1487e24b800bff8b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "25ff8b9560318ce0475ef449880dbea3bc2a5bf7d35a70a7e12c6b32d9dcea35",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.33667342401137,
+          "checkedAt": "2026-12-18T06:04:12.550Z",
+          "recordingId": "apple_music:6763272622",
+          "artist": "Toni Kit",
+          "song": "Techstep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/00/3f/ea003f58-e76b-7225-a0e1-6f1b1e75bb5d/mzaf_17072174497831792106.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fda83bc3dd91fb98b3594f5d71b8815cf774395e95bbe728d7f7c3699b1ccde3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13b97364ed7a6e74d37b6919361267658bdf32b77cd54935795a0625a4025831"
+      }
+    },
+    {
+      "row": {
+        "style": "techstep",
+        "artist": "Bobby Cole",
+        "song": "Melodic Techstep Reverie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/75/35/397535f3-9014-be30-19f6-3e80acfdb02f/mzaf_14589901219097676336.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/a5/2b/13a52bad-ef43-1aab-4137-a5e0881d3cae/1963624907393_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-08",
+        "duration_sec": "201.744",
+        "artist_genre": "techstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/melodic-techstep-reverie/6800929595?i=6800929602&uo=4",
+        "source_url": "https://music.apple.com/gb/album/melodic-techstep-reverie/6800929595?i=6800929602&uo=4",
+        "recording_id": "apple_music:6800929602",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "techstep",
+        "artist": "Bobby Cole",
+        "song": "Melodic Techstep Reverie",
+        "recordingUrl": "https://music.apple.com/gb/album/melodic-techstep-reverie/6800929595?i=6800929602&uo=4",
+        "recordingId": "apple_music:6800929602",
+        "provider": "apple_music",
+        "appleTrackId": "6800929602",
+        "releaseTitle": "リラックスドラムベースグルーヴ",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/75/35/397535f3-9014-be30-19f6-3e80acfdb02f/mzaf_14589901219097676336.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/melodic-techstep-reverie/6800929595?i=6800929602&uo=4",
+        "evidenceLabel": "Apple Music · リラックスドラムベースグルーヴ · Melodic Techstep Reverie",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6800929595",
+        "appleArtistId": "82145411",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/melodic-techstep-reverie/6800929595",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bobby Cole"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:16.761Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/75/35/397535f3-9014-be30-19f6-3e80acfdb02f/mzaf_14589901219097676336.plus.aac.p.m4a",
+          "sha256": "f0f4c4c26ba70d453803cea261461442b1beea47a55b3b232e91a1e60b2e3f5f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4132b928574201f1687df56f304198638f46a0346ab2ef9179ac0b004203897c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.310415168015153,
+          "checkedAt": "2026-12-18T06:04:16.761Z",
+          "recordingId": "apple_music:6800929602",
+          "artist": "Bobby Cole",
+          "song": "Melodic Techstep Reverie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/75/35/397535f3-9014-be30-19f6-3e80acfdb02f/mzaf_14589901219097676336.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "058b1e5c4a974c0b433915998b72a3ed09ff2965f0f00b2ee1ea2b72fa7850a3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13b97364ed7a6e74d37b6919361267658bdf32b77cd54935795a0625a4025831"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T04:57:17.837Z",
+  "checkedAt": "2026-12-18T06:12:20.205Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6792186290",

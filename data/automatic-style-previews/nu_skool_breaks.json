@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "nu_skool_breaks",
-  "checkedAt": "2026-12-18T05:19:35.878Z",
+  "checkedAt": "2026-12-18T06:21:20.421Z",
   "records": [
     {
       "row": {
@@ -4329,6 +4329,758 @@
         "anchorRecordingId": "apple_music:973184021",
         "anchorArtistName": "Stanton Warriors",
         "anchorTrackName": "Shoot Me Down"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Psydewise",
+        "song": "Dry Powder",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/54/61/9154612f-a8f1-b64d-b809-be4ff8baec56/mzaf_13669400352888343300.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-23",
+        "duration_sec": "329.896",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/dry-powder/1315235299?i=1315235369&uo=4",
+        "recording_id": "apple_music:1315235369",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Psydewise",
+        "song": "Dry Powder",
+        "recordingUrl": "https://music.apple.com/us/album/dry-powder/1315235299?i=1315235369&uo=4",
+        "recordingId": "apple_music:1315235369",
+        "provider": "apple_music",
+        "appleTrackId": "1315235369",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/54/61/9154612f-a8f1-b64d-b809-be4ff8baec56/mzaf_13669400352888343300.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · Psydewise — Dry Powder (5:29)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "1224843533",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/dry-powder/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psydewise"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:16.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/54/61/9154612f-a8f1-b64d-b809-be4ff8baec56/mzaf_13669400352888343300.plus.aac.p.m4a",
+          "sha256": "7076c0c2e2c3a5367c99ed9410efd502e17375980bbf9ee37a8d6ff77759ec53",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3457135460017473,
+          "checkedAt": "2026-12-18T06:21:16.961Z",
+          "recordingId": "apple_music:1315235369",
+          "artist": "Psydewise",
+          "song": "Dry Powder",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/54/61/9154612f-a8f1-b64d-b809-be4ff8baec56/mzaf_13669400352888343300.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b6665f7244af0f0634988313e74d7f92b3a0f7d457873ee1810395f87907699",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 329,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/psydewise-dry-powder",
+        "publisherCredit": "Psydewise - Dry Powder"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Jnr Hacksaw",
+        "song": "Electrodynamics",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/e2/3a/9be23a0f-270e-c956-c589-703c8c3a1134/mzaf_5279557887123011784.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-03-11",
+        "duration_sec": "271.468",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/electrodynamics/1315235299?i=1315235372&uo=4",
+        "recording_id": "apple_music:1315235372",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Jnr Hacksaw",
+        "song": "Electrodynamics",
+        "recordingUrl": "https://music.apple.com/us/album/electrodynamics/1315235299?i=1315235372&uo=4",
+        "recordingId": "apple_music:1315235372",
+        "provider": "apple_music",
+        "appleTrackId": "1315235372",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/e2/3a/9be23a0f-270e-c956-c589-703c8c3a1134/mzaf_5279557887123011784.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · Jnr Hacksaw — Electrodynamics (4:31)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "616208765",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/electrodynamics/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jnr Hacksaw"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:17.080Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/e2/3a/9be23a0f-270e-c956-c589-703c8c3a1134/mzaf_5279557887123011784.plus.aac.p.m4a",
+          "sha256": "297e51a246f8e35243e12cd6a203a7203401a94e7a828d824e7b5fe13803c1f6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022404,
+            "pcmBytes": 10591904
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.192723015962697,
+          "checkedAt": "2026-12-18T06:21:17.080Z",
+          "recordingId": "apple_music:1315235372",
+          "artist": "Jnr Hacksaw",
+          "song": "Electrodynamics",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/e2/3a/9be23a0f-270e-c956-c589-703c8c3a1134/mzaf_5279557887123011784.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12bfe4555802de46cf474f59fb14893618e717aa1b88c0a453d1579b48064de5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 271,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/jnr-hacksaw-electrodynamics",
+        "publisherCredit": "Jnr Hacksaw - Electrodynamics"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Uchu",
+        "song": "Satin Relay",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/47/de/a847de40-98fe-8c1f-1e2d-5ec1656a5e8a/mzaf_10822102522173547496.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-23",
+        "duration_sec": "386.175",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/satin-relay/1315235299?i=1315235375&uo=4",
+        "recording_id": "apple_music:1315235375",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Uchu",
+        "song": "Satin Relay",
+        "recordingUrl": "https://music.apple.com/us/album/satin-relay/1315235299?i=1315235375&uo=4",
+        "recordingId": "apple_music:1315235375",
+        "provider": "apple_music",
+        "appleTrackId": "1315235375",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/47/de/a847de40-98fe-8c1f-1e2d-5ec1656a5e8a/mzaf_10822102522173547496.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · Uchu — Satin Relay (6:26)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "74731557",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/satin-relay/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Uchu"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:17.418Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/47/de/a847de40-98fe-8c1f-1e2d-5ec1656a5e8a/mzaf_10822102522173547496.plus.aac.p.m4a",
+          "sha256": "4d5b052441e26949ea9edf1a515fd911c886e835b8995b4d75f2bdb9802f026c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003991,
+            "pcmBytes": 10585408
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179730497003049,
+          "checkedAt": "2026-12-18T06:21:17.418Z",
+          "recordingId": "apple_music:1315235375",
+          "artist": "Uchu",
+          "song": "Satin Relay",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/47/de/a847de40-98fe-8c1f-1e2d-5ec1656a5e8a/mzaf_10822102522173547496.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a92f63cb9151c35f85b115d498bc83a880fa86df49a9a32505c3948033100366",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 386,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/uchu-satin-relay",
+        "publisherCredit": "Uchu - Satin Relay"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Baboden",
+        "song": "Dub Wash",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/4a/d1/c24ad169-0eb5-8a4a-f7a8-4d109aa45348/mzaf_784323633188873258.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-23",
+        "duration_sec": "407.718",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/dub-wash/1315235299?i=1315235376&uo=4",
+        "recording_id": "apple_music:1315235376",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Baboden",
+        "song": "Dub Wash",
+        "recordingUrl": "https://music.apple.com/us/album/dub-wash/1315235299?i=1315235376&uo=4",
+        "recordingId": "apple_music:1315235376",
+        "provider": "apple_music",
+        "appleTrackId": "1315235376",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/4a/d1/c24ad169-0eb5-8a4a-f7a8-4d109aa45348/mzaf_784323633188873258.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · Baboden — Dub Wash (6:47)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "974870209",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/dub-wash/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baboden"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:20.244Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/4a/d1/c24ad169-0eb5-8a4a-f7a8-4d109aa45348/mzaf_784323633188873258.plus.aac.p.m4a",
+          "sha256": "6326919470e2aca0043ad30240f7e94d632f071e0b1b942be4011a5b28370887",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010431,
+            "pcmBytes": 10587680
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.212742533966475,
+          "checkedAt": "2026-12-18T06:21:20.244Z",
+          "recordingId": "apple_music:1315235376",
+          "artist": "Baboden",
+          "song": "Dub Wash",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/4a/d1/c24ad169-0eb5-8a4a-f7a8-4d109aa45348/mzaf_784323633188873258.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da5d97c0a32b6b8be67464a1cb7fae14216f504662dd23322b6d6fc4af94f39f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 407,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/baboden-dub-wash",
+        "publisherCredit": "Baboden - Dub Wash"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Sensitrope",
+        "song": "Sweet Movements",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/31/d7/dd31d7f3-b48a-5d07-d469-1fe48d28da89/mzaf_10077546204811504709.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-23",
+        "duration_sec": "538.081",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/sweet-movements/1315235299?i=1315235378&uo=4",
+        "recording_id": "apple_music:1315235378",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Sensitrope",
+        "song": "Sweet Movements",
+        "recordingUrl": "https://music.apple.com/us/album/sweet-movements/1315235299?i=1315235378&uo=4",
+        "recordingId": "apple_music:1315235378",
+        "provider": "apple_music",
+        "appleTrackId": "1315235378",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/31/d7/dd31d7f3-b48a-5d07-d469-1fe48d28da89/mzaf_10077546204811504709.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · Sensitrope — Sweet Movements (8:58)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "1294171002",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/sweet-movements/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sensitrope"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:20.421Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/31/d7/dd31d7f3-b48a-5d07-d469-1fe48d28da89/mzaf_10077546204811504709.plus.aac.p.m4a",
+          "sha256": "07f9b96c753313fe500f8a7b137c6739a91b0feca79afe0ed7d96eb2409df0fa",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.002993,
+            "pcmBytes": 10585056
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2317787199800527,
+          "checkedAt": "2026-12-18T06:21:20.421Z",
+          "recordingId": "apple_music:1315235378",
+          "artist": "Sensitrope",
+          "song": "Sweet Movements",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/31/d7/dd31d7f3-b48a-5d07-d469-1fe48d28da89/mzaf_10077546204811504709.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "665ec7ccbe4eb90c5db108f350f9f71570ebd8f253b544fef601210db3797cf4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 538,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/sensitrope-sweet-movements",
+        "publisherCredit": "Sensitrope - Sweet Movements"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Digital Swamp",
+        "song": "Prototype",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/31/f5/cc31f50f-de01-d416-b18c-91b6cbb8460b/mzaf_13958798424248444675.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-23",
+        "duration_sec": "396.36",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/prototype/1315235299?i=1315235379&uo=4",
+        "recording_id": "apple_music:1315235379",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Digital Swamp",
+        "song": "Prototype",
+        "recordingUrl": "https://music.apple.com/us/album/prototype/1315235299?i=1315235379&uo=4",
+        "recordingId": "apple_music:1315235379",
+        "provider": "apple_music",
+        "appleTrackId": "1315235379",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/31/f5/cc31f50f-de01-d416-b18c-91b6cbb8460b/mzaf_13958798424248444675.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · Digital Swamp — Prototype (6:36)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "970235295",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/prototype/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Digital Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:16.997Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/31/f5/cc31f50f-de01-d416-b18c-91b6cbb8460b/mzaf_13958798424248444675.plus.aac.p.m4a",
+          "sha256": "522e1213e643f9da4bc7754cb94f43f13a52a23067093ee3fa1da43af39e6ad5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.019683,
+            "pcmBytes": 10590944
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1986391679937833,
+          "checkedAt": "2026-12-18T06:21:16.997Z",
+          "recordingId": "apple_music:1315235379",
+          "artist": "Digital Swamp",
+          "song": "Prototype",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/31/f5/cc31f50f-de01-d416-b18c-91b6cbb8460b/mzaf_13958798424248444675.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "52f5f28f508007ca31bf6ce7d5d9bb48592ba246366abcbe60b5d691b7752f51",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 396,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/digital-swamp-prototype",
+        "publisherCredit": "Digital Swamp - Prototype"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "AquariOhm",
+        "song": "Snow Crystals",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/74/04/777404a9-b282-24f3-8e0b-b9f573ebe30b/mzaf_17336188343755161051.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-23",
+        "duration_sec": "441.763",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/snow-crystals/1315235299?i=1315235442&uo=4",
+        "recording_id": "apple_music:1315235442",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "AquariOhm",
+        "song": "Snow Crystals",
+        "recordingUrl": "https://music.apple.com/us/album/snow-crystals/1315235299?i=1315235442&uo=4",
+        "recordingId": "apple_music:1315235442",
+        "provider": "apple_music",
+        "appleTrackId": "1315235442",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/74/04/777404a9-b282-24f3-8e0b-b9f573ebe30b/mzaf_17336188343755161051.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · AquariOhm — Snow Crystals (7:21)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "1315235443",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/snow-crystals/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AquariOhm"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:16.884Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/74/04/777404a9-b282-24f3-8e0b-b9f573ebe30b/mzaf_17336188343755161051.plus.aac.p.m4a",
+          "sha256": "1405f11f3e2a0e42d21e6413f79d96e9ccc9580141d92cd9dcd35d4c2e9fc085",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007438,
+            "pcmBytes": 10586624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.362930466978885,
+          "checkedAt": "2026-12-18T06:21:16.884Z",
+          "recordingId": "apple_music:1315235442",
+          "artist": "AquariOhm",
+          "song": "Snow Crystals",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/74/04/777404a9-b282-24f3-8e0b-b9f573ebe30b/mzaf_17336188343755161051.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38d5cd29c5e71c212de81680ea7fe1dd79edb1320ed62b232aa207eac270a5d1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 441,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/aquariohm-snow-crystals",
+        "publisherCredit": "AquariOhm - Snow Crystals"
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "KontrolPhrik",
+        "song": "The Big Bang",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/35/d6/ef35d6c4-4d7b-14b4-3c5c-8ef7059f0fee/mzaf_10075003008039654266.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/ef/96/62ef9659-a92c-eca5-fc37-d56fd60cad90/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-12-23",
+        "duration_sec": "434.296",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "source_url": "https://music.apple.com/us/album/the-big-bang/1315235299?i=1315235450&uo=4",
+        "recording_id": "apple_music:1315235450",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "KontrolPhrik",
+        "song": "The Big Bang",
+        "recordingUrl": "https://music.apple.com/us/album/the-big-bang/1315235299?i=1315235450&uo=4",
+        "recordingId": "apple_music:1315235450",
+        "provider": "apple_music",
+        "appleTrackId": "1315235450",
+        "releaseTitle": "Protodynamics (Compiled by Zmayo)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/35/d6/ef35d6c4-4d7b-14b4-3c5c-8ef7059f0fee/mzaf_10075003008039654266.plus.aac.p.m4a",
+        "evidenceUrl": "https://pistolerorecordings.bandcamp.com/album/va-protodynamics-compiled-by-zmayo",
+        "evidenceLabel": "VA - Protodynamics (compiled by Zmayo) · Nuskool Breaks · Breakbeat · KontrolPhrik — The Big Bang (7:14)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1315235299",
+        "appleArtistId": "997979584",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/the-big-bang/1315235299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KontrolPhrik"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:21:19.348Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/35/d6/ef35d6c4-4d7b-14b4-3c5c-8ef7059f0fee/mzaf_10075003008039654266.plus.aac.p.m4a",
+          "sha256": "c344f3ac98fda33620f07a8d203e8e197d817e77d1b71043f94a37a4b55321b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013605,
+            "pcmBytes": 10588800
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "698389e65a71dec951229548a208b15e9a4c799e91f5cc47bdeb08b4b6e79306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.338262678001869,
+          "checkedAt": "2026-12-18T06:21:19.348Z",
+          "recordingId": "apple_music:1315235450",
+          "artist": "KontrolPhrik",
+          "song": "The Big Bang",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/35/d6/ef35d6c4-4d7b-14b4-3c5c-8ef7059f0fee/mzaf_10075003008039654266.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "294e91a7e04f26e5d1543e4d96d09bfe26f8aaabd9d73abc989de7b1bc6d3542",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb4323c0e191519628f82f4f3f72312811023d95dcb195fc63b7f27274e011c9",
+        "publisherSeconds": 434,
+        "publisherSha256": "7081392a9e668672ec2a46b80aac384ad8f4f9b3916a2655eeb88d4a60796083",
+        "publisherTrackUrl": "https://pistolerorecordings.bandcamp.com/track/kontrolphrik-the-big-bang",
+        "publisherCredit": "KontrolPhrik - The Big Bang"
       }
     }
   ],

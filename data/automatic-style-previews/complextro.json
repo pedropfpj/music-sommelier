@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "complextro",
-  "checkedAt": "2026-12-18T05:15:00.227Z",
+  "checkedAt": "2026-12-18T06:16:28.674Z",
   "records": [
     {
       "row": {
@@ -4310,6 +4310,186 @@
           "playbackRate": 3
         },
         "metadataSha256": "7a21788d65da6fad829a6ff3d7335487d885e1cf59c99447d94b7e1d3fb75c81"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Firefly",
+        "song": "Cataclysm",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/34/89/553489b6-5993-6a7f-2628-7cee5459c404/mzaf_1769589373240746259.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/85/80/77/85807702-c12e-4d4c-1f82-8b7775645f63/5060189086894.png/600x600bb.jpg",
+        "release_date": "2016-10-13",
+        "duration_sec": "148.652",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cataclysm/1167258305?i=1167258324&uo=4",
+        "source_url": "https://music.apple.com/us/album/cataclysm/1167258305?i=1167258324&uo=4",
+        "recording_id": "apple_music:1167258324",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Firefly",
+        "song": "Cataclysm",
+        "recordingUrl": "https://music.apple.com/us/album/cataclysm/1167258305?i=1167258324&uo=4",
+        "recordingId": "apple_music:1167258324",
+        "provider": "apple_music",
+        "appleTrackId": "1167258324",
+        "releaseTitle": "Complextro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/34/89/553489b6-5993-6a7f-2628-7cee5459c404/mzaf_1769589373240746259.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cataclysm/1167258305?i=1167258324&uo=4",
+        "evidenceLabel": "Apple Music · Complextro · Cataclysm",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1167258305",
+        "appleArtistId": "1167258315",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cataclysm/1167258305",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Firefly"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:28.399Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/34/89/553489b6-5993-6a7f-2628-7cee5459c404/mzaf_1769589373240746259.plus.aac.p.m4a",
+          "sha256": "8a1cca7a138bcea24609f60363cf19587eb58500a0e747f5d06ad448c6e518d5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "96a2214b8cabf0c37e5ae46a43d38aaf2e957bb7441d2869da2468bff7cd9e82",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182185492026553,
+          "checkedAt": "2026-12-18T06:16:28.399Z",
+          "recordingId": "apple_music:1167258324",
+          "artist": "Firefly",
+          "song": "Cataclysm",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/55/34/89/553489b6-5993-6a7f-2628-7cee5459c404/mzaf_1769589373240746259.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05aa22082ea60bb16c01550ab11471e5ef0c11dd3deccf21c0560abd69cf2e88",
+          "playbackRate": 3
+        },
+        "metadataSha256": "510acd12ce676f81bcf06e5e922d563f5b59b87d61ebbfcd238ee2bdf74257a5"
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Lidleed",
+        "song": "Complextro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/22/42/72/22427239-de5b-32b4-5c55-52d37c4934c0/mzaf_5639375962408116118.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9c/e7/77/9ce7777e-4978-5bd4-980a-422b94a6e2fc/artwork.jpg/600x600bb.jpg",
+        "release_date": "2018-12-08",
+        "duration_sec": "195.005",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/complextro/1446344615?i=1446344620&uo=4",
+        "source_url": "https://music.apple.com/us/album/complextro/1446344615?i=1446344620&uo=4",
+        "recording_id": "apple_music:1446344620",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Lidleed",
+        "song": "Complextro",
+        "recordingUrl": "https://music.apple.com/us/album/complextro/1446344615?i=1446344620&uo=4",
+        "recordingId": "apple_music:1446344620",
+        "provider": "apple_music",
+        "appleTrackId": "1446344620",
+        "releaseTitle": "Complextro - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/22/42/72/22427239-de5b-32b4-5c55-52d37c4934c0/mzaf_5639375962408116118.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/complextro/1446344615?i=1446344620&uo=4",
+        "evidenceLabel": "Apple Music · Complextro - Single · Complextro",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1446344615",
+        "appleArtistId": "1446172543",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/complextro/1446344615",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lidleed"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:28.674Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/22/42/72/22427239-de5b-32b4-5c55-52d37c4934c0/mzaf_5639375962408116118.plus.aac.p.m4a",
+          "sha256": "775c6017ea307fd3b0b16e063f4124b97e65e99588036d43d4ba2064485cafc9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e795b1105d0da791c0c126091acff4c507f7b5326b151259fd2198fa82001de4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2399984890120046,
+          "checkedAt": "2026-12-18T06:16:28.674Z",
+          "recordingId": "apple_music:1446344620",
+          "artist": "Lidleed",
+          "song": "Complextro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/22/42/72/22427239-de5b-32b4-5c55-52d37c4934c0/mzaf_5639375962408116118.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "faffd820d10f436cee7d02f8af6fc7f3111b11e0a90e3d17149ba5947b7e610f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "510acd12ce676f81bcf06e5e922d563f5b59b87d61ebbfcd238ee2bdf74257a5"
       }
     }
   ],

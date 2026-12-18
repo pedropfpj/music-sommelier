@@ -2314,12 +2314,1362 @@
         "anchorArtistName": "Taylor Deupree",
         "anchorTrackName": "Occur 2"
       }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "John Hudak",
+        "song": "Sketch of a Field",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/a5/e8/5fa5e8b2-3656-1b79-d822-a0a5050f347a/mzaf_7370626467314776299.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d8/ad/10/d8ad1070-a6d9-8dbf-1c5a-90f7f29857c3/5050580669833.png/600x600bb.jpg",
+        "release_date": "1997-09-19",
+        "duration_sec": "577.933",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "source_url": "https://music.apple.com/us/album/sketch-of-a-field/1214907550?i=1214907630&uo=4",
+        "recording_id": "apple_music:1214907630",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "John Hudak",
+        "song": "Sketch of a Field",
+        "recordingUrl": "https://music.apple.com/us/album/sketch-of-a-field/1214907550?i=1214907630&uo=4",
+        "recordingId": "apple_music:1214907630",
+        "provider": "apple_music",
+        "appleTrackId": "1214907630",
+        "releaseTitle": "Scatter",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/a5/e8/5fa5e8b2-3656-1b79-d822-a0a5050f347a/mzaf_7370626467314776299.plus.aac.p.m4a",
+        "evidenceUrl": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "evidenceLabel": "Lowercase-Sound 2002 · contributing artists · John Hudak · Scatter",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1214907550",
+        "appleArtistId": "78560311",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/sketch-of-a-field/1214907550",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "John Hudak"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:50.389Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/a5/e8/5fa5e8b2-3656-1b79-d822-a0a5050f347a/mzaf_7370626467314776299.plus.aac.p.m4a",
+          "sha256": "857d5f21c8ba6dbc675ee132cc0fbf83cab16a40407887d708a276673dd4f316",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7f78907dda90bf89d18552f22ccf6003af41f02543ab9cce9d02f1ef23eb4a1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1604943739905296,
+          "checkedAt": "2026-12-18T06:14:50.389Z",
+          "recordingId": "apple_music:1214907630",
+          "artist": "John Hudak",
+          "song": "Sketch of a Field",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5f/a5/e8/5fa5e8b2-3656-1b79-d822-a0a5050f347a/mzaf_7370626467314776299.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b799927897e4e79b66a4f199c37db70642496ff4ceaf5f1ac11b6bb50e8d108f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f5dc08dc6d9c724f1a271c52a93344532a1e703ce49d9e682f4f3f10a6e6c512"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Dale Lloyd",
+        "song": "Dale Lloyd Variation [Circumstances, Your Answer]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3d/20/87/3d208723-65b5-8728-42fd-57854faa592b/mzaf_17916954752429385329.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fb/3c/ed/fb3cedf9-927e-6f55-2822-94369ce3af67/195497444991.jpg/600x600bb.jpg",
+        "release_date": "2020-04-01",
+        "duration_sec": "369.811",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "source_url": "https://music.apple.com/us/album/dale-lloyd-variation-circumstances-your-answer/1536752297?i=1536752313&uo=4",
+        "recording_id": "apple_music:1536752313",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Dale Lloyd",
+        "song": "Dale Lloyd Variation [Circumstances, Your Answer]",
+        "recordingUrl": "https://music.apple.com/us/album/dale-lloyd-variation-circumstances-your-answer/1536752297?i=1536752313&uo=4",
+        "recordingId": "apple_music:1536752313",
+        "provider": "apple_music",
+        "appleTrackId": "1536752313",
+        "releaseTitle": "Fukinsei Variation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3d/20/87/3d208723-65b5-8728-42fd-57854faa592b/mzaf_17916954752429385329.plus.aac.p.m4a",
+        "evidenceUrl": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "evidenceLabel": "Lowercase-Sound 2002 · contributing artists · Dale Lloyd · Fukinsei Variation",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1536752297",
+        "appleArtistId": "251724519",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dale-lloyd-variation-circumstances-your-answer/1536752297",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dale Lloyd"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:49.585Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3d/20/87/3d208723-65b5-8728-42fd-57854faa592b/mzaf_17916954752429385329.plus.aac.p.m4a",
+          "sha256": "d8c01d54974600514bb83a3deae62e784648fbce57b994e4330fdbbd73782980",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bbd0b3070ef5bbb5d19de19af62ce5dc36f631d33260d32533aefb2bbb232de1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309370270999663,
+          "checkedAt": "2026-12-18T06:14:49.585Z",
+          "recordingId": "apple_music:1536752313",
+          "artist": "Dale Lloyd",
+          "song": "Dale Lloyd Variation [Circumstances, Your Answer]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3d/20/87/3d208723-65b5-8728-42fd-57854faa592b/mzaf_17916954752429385329.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "95e37e3897d639e67ffcd2afa925774be22a11e55674461ef04fba8442a0f947",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3db1a7b5c0489c7625bc8be172c18bce9759cab85e197230b5846185bf0b2c68"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Carl Michael Von Hausswolff",
+        "song": "Gate #2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/15/0d/89/150d890e-e50a-d9dd-960d-6b27e1b07b8b/mzaf_15139222836540882127.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/1a/df/1f1adf66-044a-175e-a60d-44f8186f09fc/880918256351.jpg/600x600bb.jpg",
+        "release_date": "2008-04-27",
+        "duration_sec": "767.427",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/gate-2/1599373676?i=1599373680&uo=4",
+        "recording_id": "apple_music:1599373680",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Carl Michael Von Hausswolff",
+        "song": "Gate #2",
+        "recordingUrl": "https://music.apple.com/us/album/gate-2/1599373676?i=1599373680&uo=4",
+        "recordingId": "apple_music:1599373680",
+        "provider": "apple_music",
+        "appleTrackId": "1599373680",
+        "releaseTitle": "Perhaps I Arrive",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/15/0d/89/150d890e-e50a-d9dd-960d-6b27e1b07b8b/mzaf_15139222836540882127.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Carl Michael Von Hausswolff · Perhaps I Arrive",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1599373676",
+        "appleArtistId": "253801763",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/gate-2/1599373676",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Carl Michael Von Hausswolff"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:21.428Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/15/0d/89/150d890e-e50a-d9dd-960d-6b27e1b07b8b/mzaf_15139222836540882127.plus.aac.p.m4a",
+          "sha256": "e95dd23e5ff49920ff8bdd1a00ee7099b35186402b21561a18aa5761e37d7bb8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bbe1589292e5553b211a5f158b4af5f66363cc8bbf54009b12a42cb24614387a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3053684669902825,
+          "checkedAt": "2026-12-18T06:17:21.428Z",
+          "recordingId": "apple_music:1599373680",
+          "artist": "Carl Michael Von Hausswolff",
+          "song": "Gate #2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/15/0d/89/150d890e-e50a-d9dd-960d-6b27e1b07b8b/mzaf_15139222836540882127.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3fd8fa2ef5992ec2e8e1809df3b29b57f26953392cc63175de0546d182a6a97",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Reynols",
+        "song": "Fire Music Part III",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/74/57/ca745745-8e53-80ae-1bff-c9235e4d453f/mzaf_14519828354103134917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f9/69/5e/f9695ef3-dc11-492a-b38d-564f46c19ac0/880918257037.jpg/600x600bb.jpg",
+        "release_date": "2022-01-27",
+        "duration_sec": "589.034",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/fire-music-part-iii/1611078436?i=1611078442&uo=4",
+        "recording_id": "apple_music:1611078442",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Reynols",
+        "song": "Fire Music Part III",
+        "recordingUrl": "https://music.apple.com/us/album/fire-music-part-iii/1611078436?i=1611078442&uo=4",
+        "recordingId": "apple_music:1611078442",
+        "provider": "apple_music",
+        "appleTrackId": "1611078442",
+        "releaseTitle": "Fire Music Reloaded",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/74/57/ca745745-8e53-80ae-1bff-c9235e4d453f/mzaf_14519828354103134917.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Reynols · Fire Music Reloaded",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1611078436",
+        "appleArtistId": "83260754",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/fire-music-part-iii/1611078436",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reynols"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:21.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/74/57/ca745745-8e53-80ae-1bff-c9235e4d453f/mzaf_14519828354103134917.plus.aac.p.m4a",
+          "sha256": "ef671fed5cc5229a80b69135e7fa8fa0d6fbf03a149e2111ab9c43f65ee0729a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "77d2d27df49dfdd8baef9c886cdc87a3723a32b1035127dc420ad2b109d484e4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.279988434023215,
+          "checkedAt": "2026-12-18T06:17:21.676Z",
+          "recordingId": "apple_music:1611078442",
+          "artist": "Reynols",
+          "song": "Fire Music Part III",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/74/57/ca745745-8e53-80ae-1bff-c9235e4d453f/mzaf_14519828354103134917.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e85bef2b59de290589629c4638fee6d1643b8a3e3b0ffc76b49aba17402ea318",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Matt Shoemaker",
+        "song": "Pasar Sepeda",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/b0/e7/bab0e7d8-9b8d-e452-dddd-692cb7756cce/mzaf_1172117314963293755.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/07/fa/b6/07fab672-b55a-4659-be4d-bca4c5f668b1/195893923670.jpg/600x600bb.jpg",
+        "release_date": "2022-06-24",
+        "duration_sec": "722.533",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "source_url": "https://music.apple.com/us/album/pasar-sepeda/1629964858?i=1629964860&uo=4",
+        "recording_id": "apple_music:1629964860",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Matt Shoemaker",
+        "song": "Pasar Sepeda",
+        "recordingUrl": "https://music.apple.com/us/album/pasar-sepeda/1629964858?i=1629964860&uo=4",
+        "recordingId": "apple_music:1629964860",
+        "provider": "apple_music",
+        "appleTrackId": "1629964860",
+        "releaseTitle": "Brengenging Sala",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/b0/e7/bab0e7d8-9b8d-e452-dddd-692cb7756cce/mzaf_1172117314963293755.plus.aac.p.m4a",
+        "evidenceUrl": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "evidenceLabel": "Lowercase-Sound 2002 · contributing artists · Matt Shoemaker · Brengenging Sala",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1629964858",
+        "appleArtistId": "386155514",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pasar-sepeda/1629964858",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matt Shoemaker"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:54.854Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/b0/e7/bab0e7d8-9b8d-e452-dddd-692cb7756cce/mzaf_1172117314963293755.plus.aac.p.m4a",
+          "sha256": "294917406012e2b51df0d7069fc6d694c082a6df3471facc57092469a2be18d1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6fa915bcbb61edd5bb621cd5a3826b0a5062b04a733f091453428b22ce90e36f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2435039059797,
+          "checkedAt": "2026-12-18T06:14:54.854Z",
+          "recordingId": "apple_music:1629964860",
+          "artist": "Matt Shoemaker",
+          "song": "Pasar Sepeda",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/b0/e7/bab0e7d8-9b8d-e452-dddd-692cb7756cce/mzaf_1172117314963293755.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f5c95d465946f627723d728b79cd5efb32a87391da4bdc2625689d125b1d1e45",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c112ea1637a33d5e355b629a20deaf983c9ab308b2bf4b8cc781d21fe6431f5b"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Yannick Dauby",
+        "song": "Navigation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ad/a8/d5/ada8d5c1-ed85-cf0d-a517-8c965cfa9890/mzaf_9124260430226835122.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5f/4a/75/5f4a75f2-d417-3254-fe58-3cab42bd6899/5051142072894_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-09-30",
+        "duration_sec": "272.902",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "source_url": "https://music.apple.com/us/album/navigation/1643952136?i=1643953280&uo=4",
+        "recording_id": "apple_music:1643953280",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Yannick Dauby",
+        "song": "Navigation",
+        "recordingUrl": "https://music.apple.com/us/album/navigation/1643952136?i=1643953280&uo=4",
+        "recordingId": "apple_music:1643953280",
+        "provider": "apple_music",
+        "appleTrackId": "1643953280",
+        "releaseTitle": "Aquapelago: An Oceans Anthology",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ad/a8/d5/ada8d5c1-ed85-cf0d-a517-8c965cfa9890/mzaf_9124260430226835122.plus.aac.p.m4a",
+        "evidenceUrl": "https://musicbrainz.org/release/a24a1c56-c295-495c-acc6-1088b01eba25/disc/1",
+        "evidenceLabel": "Lowercase-Sound 2002 · contributing artists · Yannick Dauby · Aquapelago: An Oceans Anthology",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1643952136",
+        "appleArtistId": "342744729",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/navigation/1643952136",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yannick Dauby"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:50.489Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ad/a8/d5/ada8d5c1-ed85-cf0d-a517-8c965cfa9890/mzaf_9124260430226835122.plus.aac.p.m4a",
+          "sha256": "b9b08979ab4404c460dd7bae71c3af50709982ac19e0aca286a15bb9a8306c31",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4845afb7b44e5d5ebfd7102893d045a05d99090356fa51943a5d26b28fac2cda",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.204376229007145,
+          "checkedAt": "2026-12-18T06:14:50.489Z",
+          "recordingId": "apple_music:1643953280",
+          "artist": "Yannick Dauby",
+          "song": "Navigation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ad/a8/d5/ada8d5c1-ed85-cf0d-a517-8c965cfa9890/mzaf_9124260430226835122.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7d4ec778097df9d9ced52034c865269c0709c47849abf7eb40302915c3e2aa6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "df7d1f4d53cf9f50c3296481d6b6453e72fab6f0ba271761ced6e4b8c7575526"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Philip Samartzis",
+        "song": "Wind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/05/c2/40/05c2405b-ede6-615f-066d-196724837922/mzaf_13324017252470683369.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c6/ed/10/c6ed10a2-6275-c94f-6023-cf24f374b7c8/197187952328.jpg/600x600bb.jpg",
+        "release_date": "2023-03-17",
+        "duration_sec": "900.0",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/wind/1667189884?i=1667189885&uo=4",
+        "recording_id": "apple_music:1667189885",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Philip Samartzis",
+        "song": "Wind",
+        "recordingUrl": "https://music.apple.com/us/album/wind/1667189884?i=1667189885&uo=4",
+        "recordingId": "apple_music:1667189885",
+        "provider": "apple_music",
+        "appleTrackId": "1667189885",
+        "releaseTitle": "Atmospheres and Disturbances",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/05/c2/40/05c2405b-ede6-615f-066d-196724837922/mzaf_13324017252470683369.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Philip Samartzis · Atmospheres and Disturbances",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1667189884",
+        "appleArtistId": "220399658",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/wind/1667189884",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Philip Samartzis"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:23.268Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/05/c2/40/05c2405b-ede6-615f-066d-196724837922/mzaf_13324017252470683369.plus.aac.p.m4a",
+          "sha256": "3417ec5b05b4abb9dcd35c33a7f4e4d6c6b0c072a9a0e6c2a54d1330a8bf6323",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e982142c80f2344cf0e2e15407197449ef496ac20b2b72b30ff7a0ef45c3b4da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1935128020300536,
+          "checkedAt": "2026-12-18T06:17:23.268Z",
+          "recordingId": "apple_music:1667189885",
+          "artist": "Philip Samartzis",
+          "song": "Wind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/05/c2/40/05c2405b-ede6-615f-066d-196724837922/mzaf_13324017252470683369.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56527ede219b24088dac0ade099bdd9c0161e330747bc247e679199898ca9303",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Fabio Perletta",
+        "song": "Senza Titolo IV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4f/52/b1/4f52b1fc-f93c-87bb-c483-c9063ed96325/mzaf_545835291501694892.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/21/36/8b2136e2-c5dd-8682-239c-de1d08d5762a/197189984020.jpg/600x600bb.jpg",
+        "release_date": "2023-11-17",
+        "duration_sec": "268.856",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/senza-titolo-iv/1707993121?i=1707993377&uo=4",
+        "recording_id": "apple_music:1707993377",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Fabio Perletta",
+        "song": "Senza Titolo IV",
+        "recordingUrl": "https://music.apple.com/us/album/senza-titolo-iv/1707993121?i=1707993377&uo=4",
+        "recordingId": "apple_music:1707993377",
+        "provider": "apple_music",
+        "appleTrackId": "1707993377",
+        "releaseTitle": "Nessun Legame con la Polvere",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4f/52/b1/4f52b1fc-f93c-87bb-c483-c9063ed96325/mzaf_545835291501694892.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Fabio Perletta · Nessun Legame con la Polvere",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1707993121",
+        "appleArtistId": "785422418",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/senza-titolo-iv/1707993121",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fabio Perletta"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:24.148Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4f/52/b1/4f52b1fc-f93c-87bb-c483-c9063ed96325/mzaf_545835291501694892.plus.aac.p.m4a",
+          "sha256": "48d31043f802c78a98f22ae424a77b1bd1363c36c70c5d45451c1790fc5d2aa2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0194300ccc877b0108ffa7358fb5dd00078a18f57568cc5d5a9aa71aead2b8ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.272337114018437,
+          "checkedAt": "2026-12-18T06:17:24.148Z",
+          "recordingId": "apple_music:1707993377",
+          "artist": "Fabio Perletta",
+          "song": "Senza Titolo IV",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4f/52/b1/4f52b1fc-f93c-87bb-c483-c9063ed96325/mzaf_545835291501694892.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2540c40f691bfc4550b3048f3796b3f1359ac694fa916c1ecd64284d99717aad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Jos Smolders",
+        "song": "Permutation 4",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/30/1c/97301cd8-c927-6687-a097-b52ae8af3f33/mzaf_13140715716962240851.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/8b/3b/3b8b3b8c-4647-5813-5c7a-aa031f5c4c57/198588022849.jpg/600x600bb.jpg",
+        "release_date": "2024-09-13",
+        "duration_sec": "360.0",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/permutation-4/1755223784?i=1755224513&uo=4",
+        "recording_id": "apple_music:1755224513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Jos Smolders",
+        "song": "Permutation 4",
+        "recordingUrl": "https://music.apple.com/us/album/permutation-4/1755223784?i=1755224513&uo=4",
+        "recordingId": "apple_music:1755224513",
+        "provider": "apple_music",
+        "appleTrackId": "1755224513",
+        "releaseTitle": "Textuur 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/30/1c/97301cd8-c927-6687-a097-b52ae8af3f33/mzaf_13140715716962240851.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Jos Smolders · Textuur 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1755223784",
+        "appleArtistId": "364471627",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/permutation-4/1755223784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jos Smolders"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:25.193Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/30/1c/97301cd8-c927-6687-a097-b52ae8af3f33/mzaf_13140715716962240851.plus.aac.p.m4a",
+          "sha256": "a5c0006233d2fdb4cd3c139f724d6448ac6b1d8c38b69fdc08661bf98dd2389b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7a2020d59c065f0d871ededa1861aac49feb97ef7819f9cf96bf061306c3521d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3339559740024365,
+          "checkedAt": "2026-12-18T06:17:25.193Z",
+          "recordingId": "apple_music:1755224513",
+          "artist": "Jos Smolders",
+          "song": "Permutation 4",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/30/1c/97301cd8-c927-6687-a097-b52ae8af3f33/mzaf_13140715716962240851.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2fa03aac87362a153c9a83688c955f7f8cf66707fdbb54aace90781a703dec86",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Gilles Aubry",
+        "song": "s6t8r Part C",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/0f/fd/cd0ffdd3-d9fd-9513-d051-506711a3e5b3/mzaf_4409835896327556655.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/df/43/32df43db-2278-b7c3-5824-48f8aaa801bd/199348097558_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-09-09",
+        "duration_sec": "810.451",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/s6t8r-part-c/1804928268?i=1804928571&uo=4",
+        "recording_id": "apple_music:1804928571",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Gilles Aubry",
+        "song": "s6t8r Part C",
+        "recordingUrl": "https://music.apple.com/us/album/s6t8r-part-c/1804928268?i=1804928571&uo=4",
+        "recordingId": "apple_music:1804928571",
+        "provider": "apple_music",
+        "appleTrackId": "1804928571",
+        "releaseTitle": "s6t8r",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/0f/fd/cd0ffdd3-d9fd-9513-d051-506711a3e5b3/mzaf_4409835896327556655.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Gilles Aubry · s6t8r",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1804928268",
+        "appleArtistId": "398022306",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/s6t8r-part-c/1804928268",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gilles Aubry"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:26.239Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/0f/fd/cd0ffdd3-d9fd-9513-d051-506711a3e5b3/mzaf_4409835896327556655.plus.aac.p.m4a",
+          "sha256": "9b17742a0e9efc6b22067cccaf6d286388d2985ad2c98f097050e31abe6b23ae",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017506,
+            "pcmBytes": 10590176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eded35329913b022620bd6d8b24001569a09f827d6cfbb93c389f78d1a269b16",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147416843027231,
+          "checkedAt": "2026-12-18T06:17:26.239Z",
+          "recordingId": "apple_music:1804928571",
+          "artist": "Gilles Aubry",
+          "song": "s6t8r Part C",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/0f/fd/cd0ffdd3-d9fd-9513-d051-506711a3e5b3/mzaf_4409835896327556655.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0d24e2b15e71f532da3ebc26e46968b667d5328ada55c3dda97f6dc6a1c4e745",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Steinbrüchel",
+        "song": "Opaque",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/16/24/8d/16248df4-d4e6-eef8-da1d-0120189d0f4c/mzaf_5580490087855919369.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b0/7b/e7/mzi.sxizbiwb.jpg/600x600bb.jpg",
+        "release_date": "2005-11-30",
+        "duration_sec": "594.0",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/opaque/251638842?i=251638872&uo=4",
+        "recording_id": "apple_music:251638872",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Steinbrüchel",
+        "song": "Opaque",
+        "recordingUrl": "https://music.apple.com/us/album/opaque/251638842?i=251638872&uo=4",
+        "recordingId": "apple_music:251638872",
+        "provider": "apple_music",
+        "appleTrackId": "251638872",
+        "releaseTitle": "Opaque (+Re)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/16/24/8d/16248df4-d4e6-eef8-da1d-0120189d0f4c/mzaf_5580490087855919369.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Steinbrüchel · Opaque (+Re)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "251638842",
+        "appleArtistId": "151070741",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/opaque/251638842",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steinbrüchel"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:21.304Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/16/24/8d/16248df4-d4e6-eef8-da1d-0120189d0f4c/mzaf_5580490087855919369.plus.aac.p.m4a",
+          "sha256": "479d591ce2918bb7ab943da458622d203da64b961cf96231b92bf0b0c39f6316",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "899feec6f79ca8985c0ac9744dfc60bab788db5100fff8c7f55c12312f795608",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1897842569761647,
+          "checkedAt": "2026-12-18T06:17:21.304Z",
+          "recordingId": "apple_music:251638872",
+          "artist": "Steinbrüchel",
+          "song": "Opaque",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/16/24/8d/16248df4-d4e6-eef8-da1d-0120189d0f4c/mzaf_5580490087855919369.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2e335fb7055809bf83f52e5ca343c61f62762dca377706abe1a305342b05d0b4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Carl Stone",
+        "song": "Flint's",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/2c/aa/dc2caab9-cf7d-0574-5067-ef094dabb915/mzaf_1211955229645191735.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/23/ac/aa/mzi.yzanvero.jpg/600x600bb.jpg",
+        "release_date": "2007-11-20",
+        "duration_sec": "570.28",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/flints/268925799?i=268925981&uo=4",
+        "recording_id": "apple_music:268925981",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Carl Stone",
+        "song": "Flint's",
+        "recordingUrl": "https://music.apple.com/us/album/flints/268925799?i=268925981&uo=4",
+        "recordingId": "apple_music:268925981",
+        "provider": "apple_music",
+        "appleTrackId": "268925981",
+        "releaseTitle": "Al-Noor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/2c/aa/dc2caab9-cf7d-0574-5067-ef094dabb915/mzaf_1211955229645191735.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Carl Stone · Al-Noor",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "268925799",
+        "appleArtistId": "49625833",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/flints/268925799",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Carl Stone"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:26.336Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/2c/aa/dc2caab9-cf7d-0574-5067-ef094dabb915/mzaf_1211955229645191735.plus.aac.p.m4a",
+          "sha256": "58c9b0a27bd3e87622d4fa8fba465446fb3915c4f52a59f904e91e595682b230",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "75c1e6eaa20763c7aedca8751b2164d65c23dff8fb05790c7557776e3c2f7aa8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1817035620153056,
+          "checkedAt": "2026-12-18T06:17:26.336Z",
+          "recordingId": "apple_music:268925981",
+          "artist": "Carl Stone",
+          "song": "Flint's",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/2c/aa/dc2caab9-cf7d-0574-5067-ef094dabb915/mzaf_1211955229645191735.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27083ce1aba97472d3fb1aa88e30eb0f7266dddc123ab7427d6c3acfe85ae9ce",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Mathieu Ruhlmann",
+        "song": "The Shortest Path from Pebble to God 4",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/41/d1/9b41d122-22a4-d715-0904-c0c00763ce5b/mzaf_9273777402158064489.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/29/8c/4f/mzi.mgibjrlo.jpg/600x600bb.jpg",
+        "release_date": "2009-01-28",
+        "duration_sec": "557.293",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/the-shortest-path-from-pebble-to-god-4/304442914?i=304442974&uo=4",
+        "recording_id": "apple_music:304442974",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Mathieu Ruhlmann",
+        "song": "The Shortest Path from Pebble to God 4",
+        "recordingUrl": "https://music.apple.com/us/album/the-shortest-path-from-pebble-to-god-4/304442914?i=304442974&uo=4",
+        "recordingId": "apple_music:304442974",
+        "provider": "apple_music",
+        "appleTrackId": "304442974",
+        "releaseTitle": "Fourteen Worms for Victor Hugo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/41/d1/9b41d122-22a4-d715-0904-c0c00763ce5b/mzaf_9273777402158064489.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Mathieu Ruhlmann · Fourteen Worms for Victor Hugo",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "304442914",
+        "appleArtistId": "251639878",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-shortest-path-from-pebble-to-god-4/304442914",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mathieu Ruhlmann"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:24.716Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/41/d1/9b41d122-22a4-d715-0904-c0c00763ce5b/mzaf_9273777402158064489.plus.aac.p.m4a",
+          "sha256": "6440994a23dd228a22746c6239c1498d8b15bf54f092d6ed8cea7fec5bdba903",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fac2a6704c96e3f9897999bcc203b309f44127a91202f8bd1e21cce568809283",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185739394971346,
+          "checkedAt": "2026-12-18T06:17:24.716Z",
+          "recordingId": "apple_music:304442974",
+          "artist": "Mathieu Ruhlmann",
+          "song": "The Shortest Path from Pebble to God 4",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/41/d1/9b41d122-22a4-d715-0904-c0c00763ce5b/mzaf_9273777402158064489.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "001b22e69b75653e70da72411cd1a3b7820a186facec51f5f6a464c43aa05f9f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Erikm",
+        "song": "Sossusvlei",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/a6/19/b4a6198e-e021-8858-7c8a-4b1dc1a7de2e/mzaf_13034775370702107775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/0d/96/5e/0d965ed8-f066-ff0d-ace2-bb06e9b59810/Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-04-23",
+        "duration_sec": "310.8",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/sossusvlei/518041956?i=518042287&uo=4",
+        "recording_id": "apple_music:518042287",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Erikm",
+        "song": "Sossusvlei",
+        "recordingUrl": "https://music.apple.com/us/album/sossusvlei/518041956?i=518042287&uo=4",
+        "recordingId": "apple_music:518042287",
+        "provider": "apple_music",
+        "appleTrackId": "518042287",
+        "releaseTitle": "Transfall",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/a6/19/b4a6198e-e021-8858-7c8a-4b1dc1a7de2e/mzaf_13034775370702107775.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Erikm · Transfall",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "518041956",
+        "appleArtistId": "251188100",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sossusvlei/518041956",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Erikm"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:22.525Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/a6/19/b4a6198e-e021-8858-7c8a-4b1dc1a7de2e/mzaf_13034775370702107775.plus.aac.p.m4a",
+          "sha256": "44d598c5322de0197d233622e0dfe07c48e4e5f007c92c5d7c19c2cc1b1d094f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a8f0b9e269e8e89b092fd53c1af0c74088fe3e64f4608a419f4ff86fba79c0fb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2657522790041855,
+          "checkedAt": "2026-12-18T06:17:22.525Z",
+          "recordingId": "apple_music:518042287",
+          "artist": "Erikm",
+          "song": "Sossusvlei",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/a6/19/b4a6198e-e021-8858-7c8a-4b1dc1a7de2e/mzaf_13034775370702107775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c14802d2b238a7f29986e65e24adea2ceefbac398676fef40e793b8ddeacb9f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d5244f4d9259c22b6474f3143afe46f87829f7d699f18cb460c98bdb446020e6"
+      }
+    },
+    {
+      "row": {
+        "style": "lowercase",
+        "artist": "Akira Rabelais",
+        "song": "Seduced By the Silence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/34/01/563401a6-50ce-112f-3d0e-824d8a7e119f/mzaf_12088280357082357975.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b1/66/59/b1665903-73c3-ac99-1044-fb6b034cda92/888174810300.jpg/600x600bb.jpg",
+        "release_date": "2010-05-13",
+        "duration_sec": "199.6",
+        "artist_genre": "lowercase",
+        "confidence": "high",
+        "genre_evidence_url": "https://stats.fm/genre/lowercase",
+        "source_url": "https://music.apple.com/us/album/seduced-by-the-silence/882927898?i=882927900&uo=4",
+        "recording_id": "apple_music:882927900",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "lowercase",
+        "artist": "Akira Rabelais",
+        "song": "Seduced By the Silence",
+        "recordingUrl": "https://music.apple.com/us/album/seduced-by-the-silence/882927898?i=882927900&uo=4",
+        "recordingId": "apple_music:882927900",
+        "provider": "apple_music",
+        "appleTrackId": "882927900",
+        "releaseTitle": "Caduceus",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/34/01/563401a6-50ce-112f-3d0e-824d8a7e119f/mzaf_12088280357082357975.plus.aac.p.m4a",
+        "evidenceUrl": "https://stats.fm/genre/lowercase",
+        "evidenceLabel": "stats.fm · Lowercase artists · Akira Rabelais · Caduceus",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "882927898",
+        "appleArtistId": "74865877",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/seduced-by-the-silence/882927898",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Akira Rabelais"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:21.275Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/34/01/563401a6-50ce-112f-3d0e-824d8a7e119f/mzaf_12088280357082357975.plus.aac.p.m4a",
+          "sha256": "13d1910fd776e218f90587087324bbdd9b57bd03d929bb7a953a29fc2258f72e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c3e879b69fb931675c8f5e7cc69911d3e7f117763372f4f013b1ad5dad8c71c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.340962136004503,
+          "checkedAt": "2026-12-18T06:17:21.275Z",
+          "recordingId": "apple_music:882927900",
+          "artist": "Akira Rabelais",
+          "song": "Seduced By the Silence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/34/01/563401a6-50ce-112f-3d0e-824d8a7e119f/mzaf_12088280357082357975.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c35424f48ba4beff0db056836249d2cd2b3ff2efa183f34a7120379a6a3d0474",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5a8d5251d44447fa626fe36dc100f4af156c2b0bd7231444bc94d33022b5cab6"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:11:30.045Z",
+  "checkedAt": "2026-12-18T06:17:26.336Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6923588",

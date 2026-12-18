@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "future_garage",
-  "checkedAt": "2026-12-18T05:14:42.774Z",
+  "checkedAt": "2026-12-18T06:17:50.212Z",
   "records": [
     {
       "row": {
@@ -4360,6 +4360,484 @@
         "anchorRecordingId": "apple_music:893702569",
         "anchorArtistName": "Burial",
         "anchorTrackName": "Truant"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Kidnap",
+        "song": "Animaux",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/64/8b/41648bad-ac70-24fc-6438-d19c8a7ceaa5/mzaf_14801815299805855465.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f2/8f/5b/f28f5b90-4e95-cb5a-8ff6-d1624cb68df8/192562889824.jpg/600x600bb.jpg",
+        "release_date": "2013-01-01",
+        "duration_sec": "189.194",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "source_url": "https://music.apple.com/us/album/animaux/1436301470?i=1436301486&uo=4",
+        "recording_id": "apple_music:1436301486",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Kidnap",
+        "song": "Animaux",
+        "recordingUrl": "https://music.apple.com/us/album/animaux/1436301470?i=1436301486&uo=4",
+        "recordingId": "apple_music:1436301486",
+        "provider": "apple_music",
+        "appleTrackId": "1436301486",
+        "releaseTitle": "So Close - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/64/8b/41648bad-ac70-24fc-6438-d19c8a7ceaa5/mzaf_14801815299805855465.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "evidenceLabel": "Apple Music · Future Garage Essentials · Animaux",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1436301470",
+        "appleArtistId": "206470934",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/animaux/1436301470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kidnap"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:50.038Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/64/8b/41648bad-ac70-24fc-6438-d19c8a7ceaa5/mzaf_14801815299805855465.plus.aac.p.m4a",
+          "sha256": "6cb966b11f3cebe03e0579790d5648d31a472b4c2e4846e46e26011e6bcc689a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b6cca6539ea3ae07d83b257a3eced1c412066c65de799201e913f881ea6115c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1878312660226675,
+          "checkedAt": "2026-12-18T06:17:50.038Z",
+          "recordingId": "apple_music:1436301486",
+          "artist": "Kidnap",
+          "song": "Animaux",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/64/8b/41648bad-ac70-24fc-6438-d19c8a7ceaa5/mzaf_14801815299805855465.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06f901ffcd83c63ff11e6216137f45e204b3144ea2a699f4646016ba49444445",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5c4a4ab6da0143cc70d76f2f44f44d2114466358dc4ec04aecee47ef7f4bc39d",
+        "playlist": {
+          "name": "Future Garage Essentials",
+          "position": 17,
+          "url": "https://music.apple.com/us/song/animaux/1436301486",
+          "observedAt": "2026-12-18T06:12:44.895Z",
+          "sha256": "07198fd1040e977c082ee575775fe86f844b1c063130be7100ade617d6a3972c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "TEED",
+        "song": "Garden",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/18/33/2018337f-ea66-97b0-2adb-680dc3a8263f/mzaf_8154495523848555179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/af/36/07af36dc-ab41-2a55-6f48-ec4803c22e1a/00602527929484.rgb.jpg/600x600bb.jpg",
+        "release_date": "2010-06-06",
+        "duration_sec": "275.719",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "source_url": "https://music.apple.com/us/album/garden/1442636211?i=1442636543&uo=4",
+        "recording_id": "apple_music:1442636543",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "TEED",
+        "song": "Garden",
+        "recordingUrl": "https://music.apple.com/us/album/garden/1442636211?i=1442636543&uo=4",
+        "recordingId": "apple_music:1442636543",
+        "provider": "apple_music",
+        "appleTrackId": "1442636543",
+        "releaseTitle": "Trouble",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/18/33/2018337f-ea66-97b0-2adb-680dc3a8263f/mzaf_8154495523848555179.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "evidenceLabel": "Apple Music · Future Garage Essentials · Garden",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1442636211",
+        "appleArtistId": "1809828003",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/garden/1442636211",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TEED"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:50.212Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/18/33/2018337f-ea66-97b0-2adb-680dc3a8263f/mzaf_8154495523848555179.plus.aac.p.m4a",
+          "sha256": "91b9512e05a4c83aa9e087da1090ee977b53528c76dd323d578c48495b37a963",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "edeb4590ad668b790159cbb81e1d1b245c3d6d1e533182e58b64fca560e57b7b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2032080890161474,
+          "checkedAt": "2026-12-18T06:17:50.212Z",
+          "recordingId": "apple_music:1442636543",
+          "artist": "TEED",
+          "song": "Garden",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/18/33/2018337f-ea66-97b0-2adb-680dc3a8263f/mzaf_8154495523848555179.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57ca614b39531b4c2e62b26ca9377eb115d34c06ef485cb6fcfbadaf13c27e10",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5c4a4ab6da0143cc70d76f2f44f44d2114466358dc4ec04aecee47ef7f4bc39d",
+        "playlist": {
+          "name": "Future Garage Essentials",
+          "position": 9,
+          "url": "https://music.apple.com/us/song/garden/1442636543",
+          "observedAt": "2026-12-18T06:12:44.895Z",
+          "sha256": "07198fd1040e977c082ee575775fe86f844b1c063130be7100ade617d6a3972c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "XXXY",
+        "song": "Got Me So",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/66/38/10/66381018-0e1f-e302-7c7a-1e3c870f09a2/mzaf_18069763137231543245.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/41/63/9041634a-30b3-c1a7-1485-b11388ebf3c8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-02-04",
+        "duration_sec": "364.5",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "source_url": "https://music.apple.com/us/album/got-me-so/1684280923?i=1684281296&uo=4",
+        "recording_id": "apple_music:1684281296",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "XXXY",
+        "song": "Got Me So",
+        "recordingUrl": "https://music.apple.com/us/album/got-me-so/1684280923?i=1684281296&uo=4",
+        "recordingId": "apple_music:1684281296",
+        "provider": "apple_music",
+        "appleTrackId": "1684281296",
+        "releaseTitle": "Got Me So - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/66/38/10/66381018-0e1f-e302-7c7a-1e3c870f09a2/mzaf_18069763137231543245.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "evidenceLabel": "Apple Music · Future Garage Essentials · Got Me So",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1684280923",
+        "appleArtistId": "347125830",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/got-me-so/1684280923",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "XXXY"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:50.006Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/66/38/10/66381018-0e1f-e302-7c7a-1e3c870f09a2/mzaf_18069763137231543245.plus.aac.p.m4a",
+          "sha256": "ef597ac1a69182b4b73481bcdad50c532acd03be65ba8bce2de4ed00c2a72e9c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85c23f2e68950d317d01502e05c8cd306e211e9e1f93325d85309ee19c0f95d2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3297702530178097,
+          "checkedAt": "2026-12-18T06:17:50.006Z",
+          "recordingId": "apple_music:1684281296",
+          "artist": "XXXY",
+          "song": "Got Me So",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/66/38/10/66381018-0e1f-e302-7c7a-1e3c870f09a2/mzaf_18069763137231543245.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f60361c7a8a07d5953863808a6f014c4037073cd19227d7b9ea4096de045c4fd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5c4a4ab6da0143cc70d76f2f44f44d2114466358dc4ec04aecee47ef7f4bc39d",
+        "playlist": {
+          "name": "Future Garage Essentials",
+          "position": 11,
+          "url": "https://music.apple.com/us/song/got-me-so/1684281296",
+          "observedAt": "2026-12-18T06:12:44.895Z",
+          "sha256": "07198fd1040e977c082ee575775fe86f844b1c063130be7100ade617d6a3972c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Thing",
+        "song": "Banquet Weekend",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/3b/cb/1b3bcb3c-946d-f62f-dbb2-88ad06cce459/mzaf_17627278203264726277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/a7/fc/0aa7fc56-7c43-1234-b7f9-a615cf167244/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-07-14",
+        "duration_sec": "145.854",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/banquet-weekend/1758352498?i=1758352502&uo=4",
+        "source_url": "https://music.apple.com/br/album/banquet-weekend/1758352498?i=1758352502&uo=4",
+        "recording_id": "apple_music:1758352502",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Thing",
+        "song": "Banquet Weekend",
+        "recordingUrl": "https://music.apple.com/br/album/banquet-weekend/1758352498?i=1758352502&uo=4",
+        "recordingId": "apple_music:1758352502",
+        "provider": "apple_music",
+        "appleTrackId": "1758352502",
+        "releaseTitle": "This Is Future Garage 2024",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/3b/cb/1b3bcb3c-946d-f62f-dbb2-88ad06cce459/mzaf_17627278203264726277.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/banquet-weekend/1758352498?i=1758352502&uo=4",
+        "evidenceLabel": "Apple Music · This Is Future Garage 2024 · Banquet Weekend",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1758352498",
+        "appleArtistId": "283352751",
+        "applePrimaryGenre": "Garagem",
+        "metadataUrl": "https://music.apple.com/br/album/banquet-weekend/1758352498",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thing"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:19.691Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/3b/cb/1b3bcb3c-946d-f62f-dbb2-88ad06cce459/mzaf_17627278203264726277.plus.aac.p.m4a",
+          "sha256": "4d33c836f3fc68ac7c557d3a6ec023248735a7c3e86523b2679caf95acab7bf0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003447,
+            "pcmBytes": 10585216
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf8ab0dbfc061e2d0725b524a1b8dc73eda884e341482e15943774811562b535",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207334080979606,
+          "checkedAt": "2026-12-18T06:12:19.691Z",
+          "recordingId": "apple_music:1758352502",
+          "artist": "Thing",
+          "song": "Banquet Weekend",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/3b/cb/1b3bcb3c-946d-f62f-dbb2-88ad06cce459/mzaf_17627278203264726277.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "666e81efce46ac9fe1a0fc5e9ffabfa3b5f5f80a5894a90043db41bd6f3f5ccf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1020e37c5ed3199333adffc73813a1be7db6d2f8d526ae22b573cb4307e992d5"
+      }
+    },
+    {
+      "row": {
+        "style": "future_garage",
+        "artist": "Lapalux",
+        "song": "Guuurl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/dc/d2/61dcd258-b47f-5b42-8436-8422938f8de0/mzaf_4460037320107034993.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/c4/09/7cc40914-a5d1-1357-76e3-73a526537a03/5021392791296.jpg/600x600bb.jpg",
+        "release_date": "2013-02-11",
+        "duration_sec": "225.09",
+        "artist_genre": "future garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "source_url": "https://music.apple.com/us/album/guuurl/606870715?i=606870821&uo=4",
+        "recording_id": "apple_music:606870821",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_garage",
+        "artist": "Lapalux",
+        "song": "Guuurl",
+        "recordingUrl": "https://music.apple.com/us/album/guuurl/606870715?i=606870821&uo=4",
+        "recordingId": "apple_music:606870821",
+        "provider": "apple_music",
+        "appleTrackId": "606870821",
+        "releaseTitle": "Nostalchic (Bonus Track Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/dc/d2/61dcd258-b47f-5b42-8436-8422938f8de0/mzaf_4460037320107034993.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/future-garage-essentials/pl.0e5c6fcd79be40f9ab92b65bc2bd9bed",
+        "evidenceLabel": "Apple Music · Future Garage Essentials · Guuurl",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "606870715",
+        "appleArtistId": "426109463",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/guuurl/606870715",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lapalux"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:50.122Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/dc/d2/61dcd258-b47f-5b42-8436-8422938f8de0/mzaf_4460037320107034993.plus.aac.p.m4a",
+          "sha256": "f2dc33f174e059956db7bb24cfe40cc33e2e4c3079f0d9a0513d76dd4e907272",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ab7009f9e80c8ed4e809fe7ad0b4bf8b9231aa018da02ca000509de08dc4b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185457882003814,
+          "checkedAt": "2026-12-18T06:17:50.122Z",
+          "recordingId": "apple_music:606870821",
+          "artist": "Lapalux",
+          "song": "Guuurl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/dc/d2/61dcd258-b47f-5b42-8436-8422938f8de0/mzaf_4460037320107034993.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f4001bf9989554af064f069e7a7647bc64b53953fba68594af96cd0a7951098f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "5c4a4ab6da0143cc70d76f2f44f44d2114466358dc4ec04aecee47ef7f4bc39d",
+        "playlist": {
+          "name": "Future Garage Essentials",
+          "position": 14,
+          "url": "https://music.apple.com/us/song/guuurl/606870821",
+          "observedAt": "2026-12-18T06:12:44.895Z",
+          "sha256": "07198fd1040e977c082ee575775fe86f844b1c063130be7100ade617d6a3972c"
+        }
       }
     }
   ],

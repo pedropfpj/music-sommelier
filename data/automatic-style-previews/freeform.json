@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "freeform",
-  "checkedAt": "2026-12-18T05:19:42.316Z",
+  "checkedAt": "2026-12-18T06:15:21.011Z",
   "records": [
     {
       "row": {
@@ -4895,6 +4895,2074 @@
         "anchorRecordingId": "apple_music:1716388971",
         "anchorArtistName": "Puoskari",
         "anchorTrackName": "Intelligent Msungu"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Luomuhappo",
+        "song": "Who Name You Coming In",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/59/0c/72590c43-d933-2b46-1afc-a1d1d6a5da5f/mzaf_2849912116190304342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/16/93/ee/1693ee5b-e1c4-9072-a14f-de3a0af59be6/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-04",
+        "duration_sec": "342.836",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://randomrecords.bandcamp.com/album/saamisaundi-vol-2",
+        "source_url": "https://music.apple.com/us/album/who-name-you-coming-in/1170856399?i=1170856530&uo=4",
+        "recording_id": "apple_music:1170856530",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Luomuhappo",
+        "song": "Who Name You Coming In",
+        "recordingUrl": "https://music.apple.com/us/album/who-name-you-coming-in/1170856399?i=1170856530&uo=4",
+        "recordingId": "apple_music:1170856530",
+        "provider": "apple_music",
+        "appleTrackId": "1170856530",
+        "releaseTitle": "Saamisaundi, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/59/0c/72590c43-d933-2b46-1afc-a1d1d6a5da5f/mzaf_2849912116190304342.plus.aac.p.m4a",
+        "evidenceUrl": "https://randomrecords.bandcamp.com/album/saamisaundi-vol-2",
+        "evidenceLabel": "Saamisaundi Vol.2 · Freeform · Suomisaundi · Luomuhappo — Who Name You Coming In (5:42)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1170856399",
+        "appleArtistId": "342650940",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/who-name-you-coming-in/1170856399",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luomuhappo"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:42.399Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/59/0c/72590c43-d933-2b46-1afc-a1d1d6a5da5f/mzaf_2849912116190304342.plus.aac.p.m4a",
+          "sha256": "4b28c1b0a190ebaa3507d2e6fb4753ae59ca750c9cc8802e44d1ce3ec74f894a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "660e7374f519a73a89aa100fc0480d4659bc3f426736f58754c20618ff5a84f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.17279023200007,
+          "checkedAt": "2026-12-18T06:12:42.399Z",
+          "recordingId": "apple_music:1170856530",
+          "artist": "Luomuhappo",
+          "song": "Who Name You Coming In",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/59/0c/72590c43-d933-2b46-1afc-a1d1d6a5da5f/mzaf_2849912116190304342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7763fca525ed44f52cb5b00f30444af69b4ef1cd4a44161cf8d4be4369a3cae8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "649c25bd459f5a726f98c795f19a1fb3ccb23cd77374728e1a547e02d2b2aaf6",
+        "publisherSeconds": 342,
+        "publisherSha256": "8caf44cb835b1d5cfc0b29be428343d1b180feaa4215fc52df0fe11972ed4cee",
+        "publisherTrackUrl": "https://randomrecords.bandcamp.com/track/who-name-you-coming-in",
+        "publisherCredit": "Luomuhappo Who Name You Coming In"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Mussa Kussa",
+        "song": "Door of Kukundu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/1e/a8/081ea881-7ffd-dd33-8553-d82db351ebf3/mzaf_865586782560655041.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/16/93/ee/1693ee5b-e1c4-9072-a14f-de3a0af59be6/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-04",
+        "duration_sec": "417.541",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://randomrecords.bandcamp.com/album/saamisaundi-vol-2",
+        "source_url": "https://music.apple.com/us/album/door-of-kukundu/1170856399?i=1170856545&uo=4",
+        "recording_id": "apple_music:1170856545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Mussa Kussa",
+        "song": "Door of Kukundu",
+        "recordingUrl": "https://music.apple.com/us/album/door-of-kukundu/1170856399?i=1170856545&uo=4",
+        "recordingId": "apple_music:1170856545",
+        "provider": "apple_music",
+        "appleTrackId": "1170856545",
+        "releaseTitle": "Saamisaundi, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/1e/a8/081ea881-7ffd-dd33-8553-d82db351ebf3/mzaf_865586782560655041.plus.aac.p.m4a",
+        "evidenceUrl": "https://randomrecords.bandcamp.com/album/saamisaundi-vol-2",
+        "evidenceLabel": "Saamisaundi Vol.2 · Freeform · Suomisaundi · Mussa Kussa — Door of Kukundu (6:57)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1170856399",
+        "appleArtistId": "992895456",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/door-of-kukundu/1170856399",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mussa Kussa"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:42.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/1e/a8/081ea881-7ffd-dd33-8553-d82db351ebf3/mzaf_865586782560655041.plus.aac.p.m4a",
+          "sha256": "9c421681f75d71be371783c6959a1e0bbb9c7f9bc58e19639be0c832206701da",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "660e7374f519a73a89aa100fc0480d4659bc3f426736f58754c20618ff5a84f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.414586487979495,
+          "checkedAt": "2026-12-18T06:12:42.396Z",
+          "recordingId": "apple_music:1170856545",
+          "artist": "Mussa Kussa",
+          "song": "Door of Kukundu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/1e/a8/081ea881-7ffd-dd33-8553-d82db351ebf3/mzaf_865586782560655041.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f971a184d628bbbf8736c8b6e0c24e4eb461e822666954a8ef54fa58e1d0697",
+          "playbackRate": 3
+        },
+        "metadataSha256": "649c25bd459f5a726f98c795f19a1fb3ccb23cd77374728e1a547e02d2b2aaf6",
+        "publisherSeconds": 417,
+        "publisherSha256": "8caf44cb835b1d5cfc0b29be428343d1b180feaa4215fc52df0fe11972ed4cee",
+        "publisherTrackUrl": "https://randomrecords.bandcamp.com/track/door-of-kukundu",
+        "publisherCredit": "Mussa Kussa Door Of Kukundu"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Mayawa",
+        "song": "Ultima Foglia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/0f/78/d60f788d-c47f-32fc-9c63-656602189043/mzaf_16381576693808604842.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/16/93/ee/1693ee5b-e1c4-9072-a14f-de3a0af59be6/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-04",
+        "duration_sec": "405.41",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://randomrecords.bandcamp.com/album/saamisaundi-vol-2",
+        "source_url": "https://music.apple.com/us/album/ultima-foglia/1170856399?i=1170856557&uo=4",
+        "recording_id": "apple_music:1170856557",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Mayawa",
+        "song": "Ultima Foglia",
+        "recordingUrl": "https://music.apple.com/us/album/ultima-foglia/1170856399?i=1170856557&uo=4",
+        "recordingId": "apple_music:1170856557",
+        "provider": "apple_music",
+        "appleTrackId": "1170856557",
+        "releaseTitle": "Saamisaundi, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/0f/78/d60f788d-c47f-32fc-9c63-656602189043/mzaf_16381576693808604842.plus.aac.p.m4a",
+        "evidenceUrl": "https://randomrecords.bandcamp.com/album/saamisaundi-vol-2",
+        "evidenceLabel": "Saamisaundi Vol.2 · Freeform · Suomisaundi · Mayawa — Ultima Foglia (6:45)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1170856399",
+        "appleArtistId": "1170856558",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ultima-foglia/1170856399",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mayawa"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:43.343Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/0f/78/d60f788d-c47f-32fc-9c63-656602189043/mzaf_16381576693808604842.plus.aac.p.m4a",
+          "sha256": "f75703e41b5d594c2644cb800335e2ed784b2a615fc86ef3c43e06e6b1b53680",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "660e7374f519a73a89aa100fc0480d4659bc3f426736f58754c20618ff5a84f0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193332061004176,
+          "checkedAt": "2026-12-18T06:12:43.343Z",
+          "recordingId": "apple_music:1170856557",
+          "artist": "Mayawa",
+          "song": "Ultima Foglia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/0f/78/d60f788d-c47f-32fc-9c63-656602189043/mzaf_16381576693808604842.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3bd14018925e39f7890fb219be7fdff61a89b36db0753cd34421600be1017eb7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "649c25bd459f5a726f98c795f19a1fb3ccb23cd77374728e1a547e02d2b2aaf6",
+        "publisherSeconds": 405,
+        "publisherSha256": "8caf44cb835b1d5cfc0b29be428343d1b180feaa4215fc52df0fe11972ed4cee",
+        "publisherTrackUrl": "https://randomrecords.bandcamp.com/track/ultima-foglia",
+        "publisherCredit": "Mayawa Ultima Foglia"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Kaiku",
+        "song": "Orientation Station",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ad/86/13/ad8613db-f7da-3401-0615-117cb1a7ea76/mzaf_6953844155950998564.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1c/3c/de/1c3cdec1-8208-e949-1ff2-e8f192689df2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-04-09",
+        "duration_sec": "421.63",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "source_url": "https://music.apple.com/us/album/orientation-station/1434423629?i=1434423634&uo=4",
+        "recording_id": "apple_music:1434423634",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Kaiku",
+        "song": "Orientation Station",
+        "recordingUrl": "https://music.apple.com/us/album/orientation-station/1434423629?i=1434423634&uo=4",
+        "recordingId": "apple_music:1434423634",
+        "provider": "apple_music",
+        "appleTrackId": "1434423634",
+        "releaseTitle": "Suomi Warrior",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ad/86/13/ad8613db-f7da-3401-0615-117cb1a7ea76/mzaf_6953844155950998564.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "evidenceLabel": "V.A. - Suomi Warrior · Freeform · Suomisaundi · Kaiku — Orientation Station (7:01)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434423629",
+        "appleArtistId": "74856195",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/orientation-station/1434423629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kaiku"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:10.999Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ad/86/13/ad8613db-f7da-3401-0615-117cb1a7ea76/mzaf_6953844155950998564.plus.aac.p.m4a",
+          "sha256": "0a15673043f00d59df9eaf9366b0d6e2b3ba6231e6c74edb33b3b4f7823bf8bf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b021aa10aad6863698ce4b993097c6637b5fd0ce307f76cd07b92b0746f8e86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1965843529881797,
+          "checkedAt": "2026-12-18T06:15:10.999Z",
+          "recordingId": "apple_music:1434423634",
+          "artist": "Kaiku",
+          "song": "Orientation Station",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ad/86/13/ad8613db-f7da-3401-0615-117cb1a7ea76/mzaf_6953844155950998564.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "353cab0fc2a1bace2ac531ec17fb573fd72b435f447b45ed50678c81a2ee9ad3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d868a8e1b3cfb1049816ab25fca8905e49c54e083ea00fbdb54ee008829867f6",
+        "publisherSeconds": 421,
+        "publisherSha256": "0c5e41cbec759d7ccfb897e9f260141401ce637925c9e1244a91915901154064",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/kaiku-orientation-station",
+        "publisherCredit": "Kaiku - Orientation Station"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Scum Unit",
+        "song": "Technocide",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/69/90/516990a9-653a-3427-0adb-31a836f70363/mzaf_1695019694884992390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1c/3c/de/1c3cdec1-8208-e949-1ff2-e8f192689df2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-04-09",
+        "duration_sec": "431.692",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "source_url": "https://music.apple.com/us/album/technocide/1434423629?i=1434423635&uo=4",
+        "recording_id": "apple_music:1434423635",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Scum Unit",
+        "song": "Technocide",
+        "recordingUrl": "https://music.apple.com/us/album/technocide/1434423629?i=1434423635&uo=4",
+        "recordingId": "apple_music:1434423635",
+        "provider": "apple_music",
+        "appleTrackId": "1434423635",
+        "releaseTitle": "Suomi Warrior",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/69/90/516990a9-653a-3427-0adb-31a836f70363/mzaf_1695019694884992390.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "evidenceLabel": "V.A. - Suomi Warrior · Freeform · Suomisaundi · Scum Unit — Technocide (7:11)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434423629",
+        "appleArtistId": "992895443",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/technocide/1434423629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scum Unit"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:10.544Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/69/90/516990a9-653a-3427-0adb-31a836f70363/mzaf_1695019694884992390.plus.aac.p.m4a",
+          "sha256": "a30101cb9e7b4622160fd44e775e998cc76464b75bb742d6de9ab3fafee7b32d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b021aa10aad6863698ce4b993097c6637b5fd0ce307f76cd07b92b0746f8e86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.364721685983604,
+          "checkedAt": "2026-12-18T06:15:10.544Z",
+          "recordingId": "apple_music:1434423635",
+          "artist": "Scum Unit",
+          "song": "Technocide",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/51/69/90/516990a9-653a-3427-0adb-31a836f70363/mzaf_1695019694884992390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c53c913567c473d33e185b9aa5907f0d8235d07940515a2aadccab6ec26872a2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d868a8e1b3cfb1049816ab25fca8905e49c54e083ea00fbdb54ee008829867f6",
+        "publisherSeconds": 431,
+        "publisherSha256": "0c5e41cbec759d7ccfb897e9f260141401ce637925c9e1244a91915901154064",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/scum-unit-technocide",
+        "publisherCredit": "Scum Unit - Technocide"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Kirna",
+        "song": "Planetary Pinball",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/09/03/4c/09034c38-423a-1e0f-24bd-2b023b84b654/mzaf_5104829506718325783.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1c/3c/de/1c3cdec1-8208-e949-1ff2-e8f192689df2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-04-09",
+        "duration_sec": "339.592",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "source_url": "https://music.apple.com/us/album/planetary-pinball/1434423629?i=1434423637&uo=4",
+        "recording_id": "apple_music:1434423637",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Kirna",
+        "song": "Planetary Pinball",
+        "recordingUrl": "https://music.apple.com/us/album/planetary-pinball/1434423629?i=1434423637&uo=4",
+        "recordingId": "apple_music:1434423637",
+        "provider": "apple_music",
+        "appleTrackId": "1434423637",
+        "releaseTitle": "Suomi Warrior",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/09/03/4c/09034c38-423a-1e0f-24bd-2b023b84b654/mzaf_5104829506718325783.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "evidenceLabel": "V.A. - Suomi Warrior · Freeform · Suomisaundi · Kirna — Planetary Pinball (5:39)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434423629",
+        "appleArtistId": "408859533",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/planetary-pinball/1434423629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kirna"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:10.915Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/09/03/4c/09034c38-423a-1e0f-24bd-2b023b84b654/mzaf_5104829506718325783.plus.aac.p.m4a",
+          "sha256": "bfef06d50ae946f90e905554797726f59bebd00a9ce859ed068218c3dcfdc6c4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b021aa10aad6863698ce4b993097c6637b5fd0ce307f76cd07b92b0746f8e86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2001851460103348,
+          "checkedAt": "2026-12-18T06:15:10.915Z",
+          "recordingId": "apple_music:1434423637",
+          "artist": "Kirna",
+          "song": "Planetary Pinball",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/09/03/4c/09034c38-423a-1e0f-24bd-2b023b84b654/mzaf_5104829506718325783.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "12b7de95ee61da76119fb3db19f9e1ad8b4a7ca4a937107d20605a02dcd855d5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d868a8e1b3cfb1049816ab25fca8905e49c54e083ea00fbdb54ee008829867f6",
+        "publisherSeconds": 339,
+        "publisherSha256": "0c5e41cbec759d7ccfb897e9f260141401ce637925c9e1244a91915901154064",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/kirna-planetary-pinball",
+        "publisherCredit": "Kirna - Planetary Pinball"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "DDA",
+        "song": "Memo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a3/e2/1c/a3e21ce5-f1f1-07ee-8240-0d0b3663dd7a/mzaf_2309123146851621213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1c/3c/de/1c3cdec1-8208-e949-1ff2-e8f192689df2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-04-09",
+        "duration_sec": "363.081",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "source_url": "https://music.apple.com/us/album/memo/1434423629?i=1434423640&uo=4",
+        "recording_id": "apple_music:1434423640",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "DDA",
+        "song": "Memo",
+        "recordingUrl": "https://music.apple.com/us/album/memo/1434423629?i=1434423640&uo=4",
+        "recordingId": "apple_music:1434423640",
+        "provider": "apple_music",
+        "appleTrackId": "1434423640",
+        "releaseTitle": "Suomi Warrior",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a3/e2/1c/a3e21ce5-f1f1-07ee-8240-0d0b3663dd7a/mzaf_2309123146851621213.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "evidenceLabel": "V.A. - Suomi Warrior · Freeform · Suomisaundi · DDA — Memo (6:03)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434423629",
+        "appleArtistId": "1496634961",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/memo/1434423629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DDA"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:10.843Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a3/e2/1c/a3e21ce5-f1f1-07ee-8240-0d0b3663dd7a/mzaf_2309123146851621213.plus.aac.p.m4a",
+          "sha256": "05b6ed1cc16a3b0ce6c5ca9e758016d496925de55c172b1a046d1f5de031f417",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b021aa10aad6863698ce4b993097c6637b5fd0ce307f76cd07b92b0746f8e86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.240587303989341,
+          "checkedAt": "2026-12-18T06:15:10.843Z",
+          "recordingId": "apple_music:1434423640",
+          "artist": "DDA",
+          "song": "Memo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a3/e2/1c/a3e21ce5-f1f1-07ee-8240-0d0b3663dd7a/mzaf_2309123146851621213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8211dc67884e843a122be98608d2022849e71cf4fcf4f89a640bf0375ac26fc3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d868a8e1b3cfb1049816ab25fca8905e49c54e083ea00fbdb54ee008829867f6",
+        "publisherSeconds": 363,
+        "publisherSha256": "0c5e41cbec759d7ccfb897e9f260141401ce637925c9e1244a91915901154064",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/dda-memo",
+        "publisherCredit": "DDA - Memo"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Eraser",
+        "song": "Cliquid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c6/c0/eec6c0f3-f0ce-5169-ec14-a3b145352bd0/mzaf_5459984034367856113.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1c/3c/de/1c3cdec1-8208-e949-1ff2-e8f192689df2/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-04-09",
+        "duration_sec": "370.0",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "source_url": "https://music.apple.com/us/album/cliquid/1434423629?i=1434423671&uo=4",
+        "recording_id": "apple_music:1434423671",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Eraser",
+        "song": "Cliquid",
+        "recordingUrl": "https://music.apple.com/us/album/cliquid/1434423629?i=1434423671&uo=4",
+        "recordingId": "apple_music:1434423671",
+        "provider": "apple_music",
+        "appleTrackId": "1434423671",
+        "releaseTitle": "Suomi Warrior",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c6/c0/eec6c0f3-f0ce-5169-ec14-a3b145352bd0/mzaf_5459984034367856113.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-suomi-warrior",
+        "evidenceLabel": "V.A. - Suomi Warrior · Freeform · Suomisaundi · Eraser — Cliquid (6:10)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434423629",
+        "appleArtistId": "210736114",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/cliquid/1434423629",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eraser"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:11.792Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c6/c0/eec6c0f3-f0ce-5169-ec14-a3b145352bd0/mzaf_5459984034367856113.plus.aac.p.m4a",
+          "sha256": "011b0aa24bec14c387f9bc3f25724b3fe7d4b104dd7a0bab5674068a023de811",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b021aa10aad6863698ce4b993097c6637b5fd0ce307f76cd07b92b0746f8e86",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2687455689946625,
+          "checkedAt": "2026-12-18T06:15:11.792Z",
+          "recordingId": "apple_music:1434423671",
+          "artist": "Eraser",
+          "song": "Cliquid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ee/c6/c0/eec6c0f3-f0ce-5169-ec14-a3b145352bd0/mzaf_5459984034367856113.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b04b2975dce3c148b10ddd6c360e154db08f019cef4e7dcd2e0fd297fb376bc6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d868a8e1b3cfb1049816ab25fca8905e49c54e083ea00fbdb54ee008829867f6",
+        "publisherSeconds": 370,
+        "publisherSha256": "0c5e41cbec759d7ccfb897e9f260141401ce637925c9e1244a91915901154064",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/eraser-cliquid",
+        "publisherCredit": "Eraser - Cliquid"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Poliisi",
+        "song": "Tropical Mud",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/ad/6f/57ad6f84-70f0-0fa8-5b1c-5999a61dcb41/mzaf_1312671297332197569.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "379.237",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/tropical-mud/6783983523?i=6783983524&uo=4",
+        "recording_id": "apple_music:6783983524",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Poliisi",
+        "song": "Tropical Mud",
+        "recordingUrl": "https://music.apple.com/us/album/tropical-mud/6783983523?i=6783983524&uo=4",
+        "recordingId": "apple_music:6783983524",
+        "provider": "apple_music",
+        "appleTrackId": "6783983524",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/ad/6f/57ad6f84-70f0-0fa8-5b1c-5999a61dcb41/mzaf_1312671297332197569.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Poliisi — Tropical Mud (6:19)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "1524032961",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tropical-mud/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Poliisi"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:14.416Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/ad/6f/57ad6f84-70f0-0fa8-5b1c-5999a61dcb41/mzaf_1312671297332197569.plus.aac.p.m4a",
+          "sha256": "92cb8fa7bbe4d2c9c19714b1b2c3e5c80abebc699355ff0317166659b1b11973",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2004131789909365,
+          "checkedAt": "2026-12-18T06:15:14.416Z",
+          "recordingId": "apple_music:6783983524",
+          "artist": "Poliisi",
+          "song": "Tropical Mud",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/ad/6f/57ad6f84-70f0-0fa8-5b1c-5999a61dcb41/mzaf_1312671297332197569.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26bbbdcb60bd15a8381c016d3f99700f73d10c180d2598615ca7410c91b4817a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 379,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/poliisi-tropical-mud",
+        "publisherCredit": "Poliisi - Tropical Mud"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Taika T",
+        "song": "Kassi Alpha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/f5/406bf5ec-b5ef-abf7-2f80-1417755d9d9b/mzaf_17264069168515928871.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "297.482",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/kassi-alpha/6783983523?i=6783983525&uo=4",
+        "recording_id": "apple_music:6783983525",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Taika T",
+        "song": "Kassi Alpha",
+        "recordingUrl": "https://music.apple.com/us/album/kassi-alpha/6783983523?i=6783983525&uo=4",
+        "recordingId": "apple_music:6783983525",
+        "provider": "apple_music",
+        "appleTrackId": "6783983525",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/f5/406bf5ec-b5ef-abf7-2f80-1417755d9d9b/mzaf_17264069168515928871.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Taika T — Kassi Alpha (4:57)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "1750789984",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/kassi-alpha/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Taika T"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:14.505Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/f5/406bf5ec-b5ef-abf7-2f80-1417755d9d9b/mzaf_17264069168515928871.plus.aac.p.m4a",
+          "sha256": "5490f251f887a2a8a170085083c29064423d6228d39bde943a49f7620a8cd6ff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2086178200005717,
+          "checkedAt": "2026-12-18T06:15:14.505Z",
+          "recordingId": "apple_music:6783983525",
+          "artist": "Taika T",
+          "song": "Kassi Alpha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/f5/406bf5ec-b5ef-abf7-2f80-1417755d9d9b/mzaf_17264069168515928871.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b51545932bfcfb29a7c4f51635581b6043c918b5b006bbe5c1785fa67c0b752f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 297,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/taika-t-kassi-alpha",
+        "publisherCredit": "Taika T - Kassi Alpha"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Rectaliens",
+        "song": "Triumph Of The Aliens",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/a2/b2/aca2b2e6-7b1d-ca34-6f19-1fb5259a24f5/mzaf_3851172629068423875.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "312.456",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/triumph-of-the-aliens/6783983523?i=6783983526&uo=4",
+        "recording_id": "apple_music:6783983526",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Rectaliens",
+        "song": "Triumph Of The Aliens",
+        "recordingUrl": "https://music.apple.com/us/album/triumph-of-the-aliens/6783983523?i=6783983526&uo=4",
+        "recordingId": "apple_music:6783983526",
+        "provider": "apple_music",
+        "appleTrackId": "6783983526",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/a2/b2/aca2b2e6-7b1d-ca34-6f19-1fb5259a24f5/mzaf_3851172629068423875.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Rectaliens — Triumph Of The Aliens (5:12)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "1768819017",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/triumph-of-the-aliens/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rectaliens"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:14.609Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/a2/b2/aca2b2e6-7b1d-ca34-6f19-1fb5259a24f5/mzaf_3851172629068423875.plus.aac.p.m4a",
+          "sha256": "5b73a726e10d6c2707338269b84e125acaa1ca9c4ff9a9e6a9fcb8f49c88ff66",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2630414400115306,
+          "checkedAt": "2026-12-18T06:15:14.609Z",
+          "recordingId": "apple_music:6783983526",
+          "artist": "Rectaliens",
+          "song": "Triumph Of The Aliens",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/a2/b2/aca2b2e6-7b1d-ca34-6f19-1fb5259a24f5/mzaf_3851172629068423875.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb429d0accd50e2090edb636ca067b216353cfc1231b7b5d1016833b58304fb7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 312,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/rectaliens-triumph-of-the-aliens",
+        "publisherCredit": "Rectaliens - Triumph Of The Aliens"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Savupiippu Ukko",
+        "song": "Myrkkykeiso",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/2d/96/962d964b-1ef0-e9c9-a328-df467d32776f/mzaf_5153125513519457073.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "356.304",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/myrkkykeiso/6783983523?i=6783983528&uo=4",
+        "recording_id": "apple_music:6783983528",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Savupiippu Ukko",
+        "song": "Myrkkykeiso",
+        "recordingUrl": "https://music.apple.com/us/album/myrkkykeiso/6783983523?i=6783983528&uo=4",
+        "recordingId": "apple_music:6783983528",
+        "provider": "apple_music",
+        "appleTrackId": "6783983528",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/2d/96/962d964b-1ef0-e9c9-a328-df467d32776f/mzaf_5153125513519457073.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Savupiippu Ukko — Myrkkykeiso (5:56)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "6783983111",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/myrkkykeiso/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Savupiippu Ukko"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:16.379Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/2d/96/962d964b-1ef0-e9c9-a328-df467d32776f/mzaf_5153125513519457073.plus.aac.p.m4a",
+          "sha256": "45a610278f45c93095c1dd654371a00507786639bde29713609f4266ba9339ea",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.207720376014757,
+          "checkedAt": "2026-12-18T06:15:16.379Z",
+          "recordingId": "apple_music:6783983528",
+          "artist": "Savupiippu Ukko",
+          "song": "Myrkkykeiso",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/2d/96/962d964b-1ef0-e9c9-a328-df467d32776f/mzaf_5153125513519457073.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "094b80e7366883bdaa86f84bc67774e34577a22d5780d3fc39f771556663a54c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 356,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/savupiippu-ukko-myrkkykeiso",
+        "publisherCredit": "Savupiippu-Ukko - Myrkkykeiso"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Roni Moi",
+        "song": "Pocket Rockit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/81/e3/8b81e3e7-aabc-91ad-5fdf-6bf4f90bef77/mzaf_8565480637009074174.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "573.405",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/pocket-rockit/6783983523?i=6783983529&uo=4",
+        "recording_id": "apple_music:6783983529",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Roni Moi",
+        "song": "Pocket Rockit",
+        "recordingUrl": "https://music.apple.com/us/album/pocket-rockit/6783983523?i=6783983529&uo=4",
+        "recordingId": "apple_music:6783983529",
+        "provider": "apple_music",
+        "appleTrackId": "6783983529",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/81/e3/8b81e3e7-aabc-91ad-5fdf-6bf4f90bef77/mzaf_8565480637009074174.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Roni Moi — Pocket Rockit (9:33)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "6783983181",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pocket-rockit/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Roni Moi"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:17.827Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/81/e3/8b81e3e7-aabc-91ad-5fdf-6bf4f90bef77/mzaf_8565480637009074174.plus.aac.p.m4a",
+          "sha256": "558d6c8e3f353b86a9c1e01dbe8f944f9a546176f5f9c8feb43f92d8422d3644",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2001988470229636,
+          "checkedAt": "2026-12-18T06:15:17.827Z",
+          "recordingId": "apple_music:6783983529",
+          "artist": "Roni Moi",
+          "song": "Pocket Rockit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/81/e3/8b81e3e7-aabc-91ad-5fdf-6bf4f90bef77/mzaf_8565480637009074174.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "411bb453c7d9a8d009ab74bbdfe46f0cf7fe8f9df0ee449b5168192d5b608c27",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 573,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/roni-moi-pocket-rockit",
+        "publisherCredit": "Roni Moi - Pocket Rockit"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Cosmic Laughter",
+        "song": "Non Sence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/9e/2c/ff9e2c0a-0778-b558-5377-f7107133d391/mzaf_16466200191034986973.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "456.725",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/non-sence/6783983523?i=6783983531&uo=4",
+        "recording_id": "apple_music:6783983531",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Cosmic Laughter",
+        "song": "Non Sence",
+        "recordingUrl": "https://music.apple.com/us/album/non-sence/6783983523?i=6783983531&uo=4",
+        "recordingId": "apple_music:6783983531",
+        "provider": "apple_music",
+        "appleTrackId": "6783983531",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/9e/2c/ff9e2c0a-0778-b558-5377-f7107133d391/mzaf_16466200191034986973.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Cosmic Laughter — Non Sence (7:36)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "1660770702",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/non-sence/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cosmic Laughter"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:17.507Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/9e/2c/ff9e2c0a-0778-b558-5377-f7107133d391/mzaf_16466200191034986973.plus.aac.p.m4a",
+          "sha256": "acdd9456d45a1bdae43dc67ef32747f9bdf790e5ce16df30585d81b0fd6c0f4c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2642766090106257,
+          "checkedAt": "2026-12-18T06:15:17.507Z",
+          "recordingId": "apple_music:6783983531",
+          "artist": "Cosmic Laughter",
+          "song": "Non Sence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/9e/2c/ff9e2c0a-0778-b558-5377-f7107133d391/mzaf_16466200191034986973.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0458649f2e76169edc5b39927b8fd21d002cd4e2c6c18b9fb90b66267581bc1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 456,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/cosmic-laughter-non-sence",
+        "publisherCredit": "Cosmic Laughter - Non Sence"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "MicroChief",
+        "song": "Restricted Swamp",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/ec/15/63ec1561-8cc2-042a-d659-644c1e907874/mzaf_2702937690142294722.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "264.322",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/restricted-swamp/6783983523?i=6783983532&uo=4",
+        "recording_id": "apple_music:6783983532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "MicroChief",
+        "song": "Restricted Swamp",
+        "recordingUrl": "https://music.apple.com/us/album/restricted-swamp/6783983523?i=6783983532&uo=4",
+        "recordingId": "apple_music:6783983532",
+        "provider": "apple_music",
+        "appleTrackId": "6783983532",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/ec/15/63ec1561-8cc2-042a-d659-644c1e907874/mzaf_2702937690142294722.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · MicroChief — Restricted Swamp (4:24)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "1434421328",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/restricted-swamp/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MicroChief"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:14.370Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/ec/15/63ec1561-8cc2-042a-d659-644c1e907874/mzaf_2702937690142294722.plus.aac.p.m4a",
+          "sha256": "f61b99d717ba4eaf655de393f2e754c836d3d7be2d033ea8c0ff508098c92011",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2983994760255144,
+          "checkedAt": "2026-12-18T06:15:14.370Z",
+          "recordingId": "apple_music:6783983532",
+          "artist": "MicroChief",
+          "song": "Restricted Swamp",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/ec/15/63ec1561-8cc2-042a-d659-644c1e907874/mzaf_2702937690142294722.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab6bb1c0365dbc140a4da014746f8883f43dfeee4b0e3787fb9c31fb54fced0d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 264,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/microchief-restricted-swamp",
+        "publisherCredit": "MicroChief - Restricted Swamp"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Hameen Nopein",
+        "song": "Veren Seisatus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/29/d7/7b29d7a4-13e1-a8c7-4a71-7a04ef900bc2/mzaf_3157078394850415506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "587.476",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/veren-seisatus/6783983523?i=6783983534&uo=4",
+        "recording_id": "apple_music:6783983534",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Hameen Nopein",
+        "song": "Veren Seisatus",
+        "recordingUrl": "https://music.apple.com/us/album/veren-seisatus/6783983523?i=6783983534&uo=4",
+        "recordingId": "apple_music:6783983534",
+        "provider": "apple_music",
+        "appleTrackId": "6783983534",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/29/d7/7b29d7a4-13e1-a8c7-4a71-7a04ef900bc2/mzaf_3157078394850415506.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Hameen Nopein — Veren Seisatus (9:47)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "6783983098",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/veren-seisatus/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hameen Nopein"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:17.910Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/29/d7/7b29d7a4-13e1-a8c7-4a71-7a04ef900bc2/mzaf_3157078394850415506.plus.aac.p.m4a",
+          "sha256": "a40bcdee842025d9cd5ace8c32f8ba0ec11ffeba544a2cd1f5095bf68c8b45b3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.194273452978895,
+          "checkedAt": "2026-12-18T06:15:17.910Z",
+          "recordingId": "apple_music:6783983534",
+          "artist": "Hameen Nopein",
+          "song": "Veren Seisatus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/29/d7/7b29d7a4-13e1-a8c7-4a71-7a04ef900bc2/mzaf_3157078394850415506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2851461934ac2da2356c3ac0d453b28b4329e6a7ac74ede75acca1f4b17a816f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 587,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/hameen-nopein-veren-seisatus",
+        "publisherCredit": "Hameen Nopein - Veren Seisatus"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Suopunki",
+        "song": "Overlappi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/c4/d3/12c4d314-2040-9a6b-b8a0-21b991d2e571/mzaf_5328762903038613052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "460.011",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/overlappi/6783983523?i=6783983535&uo=4",
+        "recording_id": "apple_music:6783983535",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Suopunki",
+        "song": "Overlappi",
+        "recordingUrl": "https://music.apple.com/us/album/overlappi/6783983523?i=6783983535&uo=4",
+        "recordingId": "apple_music:6783983535",
+        "provider": "apple_music",
+        "appleTrackId": "6783983535",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/c4/d3/12c4d314-2040-9a6b-b8a0-21b991d2e571/mzaf_5328762903038613052.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Suopunki — Overlappi (7:40)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "6783983083",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/overlappi/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Suopunki"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:18.279Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/c4/d3/12c4d314-2040-9a6b-b8a0-21b991d2e571/mzaf_5328762903038613052.plus.aac.p.m4a",
+          "sha256": "1a7c40f3134f629fc8c3c9d11cf162b5f37dd9d463d582e43a0edea7c18de3a0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.275593056001439,
+          "checkedAt": "2026-12-18T06:15:18.279Z",
+          "recordingId": "apple_music:6783983535",
+          "artist": "Suopunki",
+          "song": "Overlappi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/c4/d3/12c4d314-2040-9a6b-b8a0-21b991d2e571/mzaf_5328762903038613052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "366522936c12d911720a1dc002a4fae63c44b81f48bbe8c2c68f697c4012d28b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 460,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/suopunki-overlappi",
+        "publisherCredit": "Suopunki - Overlappi"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Bakuka",
+        "song": "Calixarene Polyhedra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/7b/db/7a7bdbef-6fe5-5e46-10a0-e07ba6f579ad/mzaf_7021811979721127108.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "482.325",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/calixarene-polyhedra/6783983523?i=6783983716&uo=4",
+        "recording_id": "apple_music:6783983716",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Bakuka",
+        "song": "Calixarene Polyhedra",
+        "recordingUrl": "https://music.apple.com/us/album/calixarene-polyhedra/6783983523?i=6783983716&uo=4",
+        "recordingId": "apple_music:6783983716",
+        "provider": "apple_music",
+        "appleTrackId": "6783983716",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/7b/db/7a7bdbef-6fe5-5e46-10a0-e07ba6f579ad/mzaf_7021811979721127108.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Bakuka — Calixarene Polyhedra (8:02)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "6783982944",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/calixarene-polyhedra/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bakuka"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:19.785Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/7b/db/7a7bdbef-6fe5-5e46-10a0-e07ba6f579ad/mzaf_7021811979721127108.plus.aac.p.m4a",
+          "sha256": "12d9fa19d2b8c191a143052a33bbf67e175fa5e3b12916e8939728158b7e8266",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186590833968907,
+          "checkedAt": "2026-12-18T06:15:19.785Z",
+          "recordingId": "apple_music:6783983716",
+          "artist": "Bakuka",
+          "song": "Calixarene Polyhedra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/7b/db/7a7bdbef-6fe5-5e46-10a0-e07ba6f579ad/mzaf_7021811979721127108.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04e42add40c6daf7175d2ead0fa462ea21f5b39cbee1ac25b40f6187695bb5e1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 482,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/bakuka-calixarene-polyhedra",
+        "publisherCredit": "Bakuka - Calixarene Polyhedra"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Hilvi Korali",
+        "song": "Järjenvieroksuja",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/0e/51/ac0e5197-1193-a2c7-6389-5dbfef85f8c9/mzaf_5289524762364951787.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/6e/3cdf6e8b-c3df-84be-92cb-1824a8a63d10/674053385379_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-06-25",
+        "duration_sec": "292.122",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "source_url": "https://music.apple.com/us/album/ja-rjenvieroksuja/6783983523?i=6783983718&uo=4",
+        "recording_id": "apple_music:6783983718",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Hilvi Korali",
+        "song": "Järjenvieroksuja",
+        "recordingUrl": "https://music.apple.com/us/album/ja-rjenvieroksuja/6783983523?i=6783983718&uo=4",
+        "recordingId": "apple_music:6783983718",
+        "provider": "apple_music",
+        "appleTrackId": "6783983718",
+        "releaseTitle": "Sisu Saundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/0e/51/ac0e5197-1193-a2c7-6389-5dbfef85f8c9/mzaf_5289524762364951787.plus.aac.p.m4a",
+        "evidenceUrl": "https://soundkitchenrecords.bandcamp.com/album/v-a-sisu-saundi",
+        "evidenceLabel": "V.A. - SISU SAUNDI · Freeform · Suomisaundi · Hilvi Korali — Järjenvieroksuja (4:52)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783983523",
+        "appleArtistId": "6783982953",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ja-rjenvieroksuja/6783983523",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hilvi Korali"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:15:21.011Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/0e/51/ac0e5197-1193-a2c7-6389-5dbfef85f8c9/mzaf_5289524762364951787.plus.aac.p.m4a",
+          "sha256": "1dbf444c9fe6ee015101608be8da055dc30c73c6c91c99340696158a097f5e9d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01542,
+            "pcmBytes": 10589440
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bda1c42f13f8c0c5db6917a075f9bca1299010de41b288e8cc0b9d05230df274",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.277227960017873,
+          "checkedAt": "2026-12-18T06:15:21.011Z",
+          "recordingId": "apple_music:6783983718",
+          "artist": "Hilvi Korali",
+          "song": "Järjenvieroksuja",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/0e/51/ac0e5197-1193-a2c7-6389-5dbfef85f8c9/mzaf_5289524762364951787.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "67755cee92b154b0a1f1b1ff18436107afda835e2e8c3eb9ab6ec82d54e62cf4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "3d1129fc4acb4847a8cd3efe9fecd672224eac517af77c24abf04be216ff148e",
+        "publisherSeconds": 292,
+        "publisherSha256": "a3b692bd1472d3a87f77f9135dff05a73b3106bf3de1e5e4fa3778dc5e7add21",
+        "publisherTrackUrl": "https://soundkitchenrecords.bandcamp.com/track/hilvi-korali-ja-rjenvieroksuja",
+        "publisherCredit": "Hilvi Korali - Järjenvieroksuja"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Melufantti",
+        "song": "Spoony Maggott",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/6f/28/906f2866-55dd-dd2c-2ce5-f8fd535b5f26/mzaf_872326833682037030.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/4d/79/97/4d7997f3-98cf-a0ae-1c73-77c6400c24d5/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-28",
+        "duration_sec": "372.418",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://randomrecords.bandcamp.com/album/saamisaundi",
+        "source_url": "https://music.apple.com/us/album/spoony-maggott/992895214?i=992895451&uo=4",
+        "recording_id": "apple_music:992895451",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Melufantti",
+        "song": "Spoony Maggott",
+        "recordingUrl": "https://music.apple.com/us/album/spoony-maggott/992895214?i=992895451&uo=4",
+        "recordingId": "apple_music:992895451",
+        "provider": "apple_music",
+        "appleTrackId": "992895451",
+        "releaseTitle": "Saamisaundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/6f/28/906f2866-55dd-dd2c-2ce5-f8fd535b5f26/mzaf_872326833682037030.plus.aac.p.m4a",
+        "evidenceUrl": "https://randomrecords.bandcamp.com/album/saamisaundi",
+        "evidenceLabel": "Saamisaundi · Freeform · Suomisaundi · Melufantti — Spoony Maggott (6:12)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "992895214",
+        "appleArtistId": "830269403",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/spoony-maggott/992895214",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Melufantti"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:42.486Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/6f/28/906f2866-55dd-dd2c-2ce5-f8fd535b5f26/mzaf_872326833682037030.plus.aac.p.m4a",
+          "sha256": "de2baf5e2ac073181ac0fec1e68f68a6e20d993bb8345324920af33d1b54dd17",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229f5b50b73db8eaa70218c636b5f7e1ed82a339c8d06bf71cf86021441d13cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185910016001843,
+          "checkedAt": "2026-12-18T06:12:42.486Z",
+          "recordingId": "apple_music:992895451",
+          "artist": "Melufantti",
+          "song": "Spoony Maggott",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/6f/28/906f2866-55dd-dd2c-2ce5-f8fd535b5f26/mzaf_872326833682037030.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd648578e10f47a70a5c733bdbcac487ba169ca36ab11d30eab14f0f656f2507",
+          "playbackRate": 3
+        },
+        "metadataSha256": "649c25bd459f5a726f98c795f19a1fb3ccb23cd77374728e1a547e02d2b2aaf6",
+        "publisherSeconds": 372,
+        "publisherSha256": "be93a215d7bdd6b94ac0505203bb6af0bcb1a3bd8a7fafd2fbd62d1ef859ab30",
+        "publisherTrackUrl": "https://randomrecords.bandcamp.com/track/spoony-maggott",
+        "publisherCredit": "Melufantti Spoony Maggott"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Rolli",
+        "song": "Usvametsan Neito",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/3d/18/023d186d-7c6f-7969-2040-f9a2b2bb947c/mzaf_975087351688082328.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/4d/79/97/4d7997f3-98cf-a0ae-1c73-77c6400c24d5/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-28",
+        "duration_sec": "389.986",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://randomrecords.bandcamp.com/album/saamisaundi",
+        "source_url": "https://music.apple.com/us/album/usvametsan-neito/992895214?i=992895466&uo=4",
+        "recording_id": "apple_music:992895466",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Rolli",
+        "song": "Usvametsan Neito",
+        "recordingUrl": "https://music.apple.com/us/album/usvametsan-neito/992895214?i=992895466&uo=4",
+        "recordingId": "apple_music:992895466",
+        "provider": "apple_music",
+        "appleTrackId": "992895466",
+        "releaseTitle": "Saamisaundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/3d/18/023d186d-7c6f-7969-2040-f9a2b2bb947c/mzaf_975087351688082328.plus.aac.p.m4a",
+        "evidenceUrl": "https://randomrecords.bandcamp.com/album/saamisaundi",
+        "evidenceLabel": "Saamisaundi · Freeform · Suomisaundi · Rolli — Usvametsan Neito (6:29)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "992895214",
+        "appleArtistId": "1628596236",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/usvametsan-neito/992895214",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rolli"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:43.330Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/3d/18/023d186d-7c6f-7969-2040-f9a2b2bb947c/mzaf_975087351688082328.plus.aac.p.m4a",
+          "sha256": "f82620a6bd11eaa03749a04756bafca66cfe9712e74510298fb08baf80e29ac7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229f5b50b73db8eaa70218c636b5f7e1ed82a339c8d06bf71cf86021441d13cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4005340989723023,
+          "checkedAt": "2026-12-18T06:12:43.330Z",
+          "recordingId": "apple_music:992895466",
+          "artist": "Rolli",
+          "song": "Usvametsan Neito",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/3d/18/023d186d-7c6f-7969-2040-f9a2b2bb947c/mzaf_975087351688082328.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ccda1c1f11c6973edad4109c4f73bc5bf1d91d31a939ec3d920fb41f40332ff4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "649c25bd459f5a726f98c795f19a1fb3ccb23cd77374728e1a547e02d2b2aaf6",
+        "publisherSeconds": 389,
+        "publisherSha256": "be93a215d7bdd6b94ac0505203bb6af0bcb1a3bd8a7fafd2fbd62d1ef859ab30",
+        "publisherTrackUrl": "https://randomrecords.bandcamp.com/track/usvametsa-n-neito-mussa-kussa-rmx",
+        "publisherCredit": "Rölli Usvametsän Neito (Mussa Kussa Rmx)"
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Pavel Svimba",
+        "song": "Roachless, RIP Tommi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/91/e7/b991e7dd-3cc5-2c38-ce80-e9068e4ac6b4/mzaf_8909052816876257458.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/4d/79/97/4d7997f3-98cf-a0ae-1c73-77c6400c24d5/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-05-28",
+        "duration_sec": "310.963",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://randomrecords.bandcamp.com/album/saamisaundi",
+        "source_url": "https://music.apple.com/us/album/roachless-rip-tommi/992895214?i=992895473&uo=4",
+        "recording_id": "apple_music:992895473",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Pavel Svimba",
+        "song": "Roachless, RIP Tommi",
+        "recordingUrl": "https://music.apple.com/us/album/roachless-rip-tommi/992895214?i=992895473&uo=4",
+        "recordingId": "apple_music:992895473",
+        "provider": "apple_music",
+        "appleTrackId": "992895473",
+        "releaseTitle": "Saamisaundi",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/91/e7/b991e7dd-3cc5-2c38-ce80-e9068e4ac6b4/mzaf_8909052816876257458.plus.aac.p.m4a",
+        "evidenceUrl": "https://randomrecords.bandcamp.com/album/saamisaundi",
+        "evidenceLabel": "Saamisaundi · Freeform · Suomisaundi · Pavel Svimba — Roachless, RIP Tommi (5:10)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "992895214",
+        "appleArtistId": "462153306",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/roachless-rip-tommi/992895214",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pavel Svimba"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:12:45.154Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/91/e7/b991e7dd-3cc5-2c38-ce80-e9068e4ac6b4/mzaf_8909052816876257458.plus.aac.p.m4a",
+          "sha256": "402bcf468332f232f19c76181e742b91c100c5fca32be194b19fb707af619c04",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "229f5b50b73db8eaa70218c636b5f7e1ed82a339c8d06bf71cf86021441d13cb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2231625120042664,
+          "checkedAt": "2026-12-18T06:12:45.154Z",
+          "recordingId": "apple_music:992895473",
+          "artist": "Pavel Svimba",
+          "song": "Roachless, RIP Tommi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/91/e7/b991e7dd-3cc5-2c38-ce80-e9068e4ac6b4/mzaf_8909052816876257458.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a2512a35fe425376edc9d74034e69ddcaa027f39bf1106c210663dfed1762c4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "649c25bd459f5a726f98c795f19a1fb3ccb23cd77374728e1a547e02d2b2aaf6",
+        "publisherSeconds": 310,
+        "publisherSha256": "be93a215d7bdd6b94ac0505203bb6af0bcb1a3bd8a7fafd2fbd62d1ef859ab30",
+        "publisherTrackUrl": "https://randomrecords.bandcamp.com/track/roachless-rip-tommi",
+        "publisherCredit": "Pavel Svimba Roachless (RIP Tommi)"
       }
     }
   ],

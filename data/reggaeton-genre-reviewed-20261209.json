@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "reggaeton",
-  "checkedAt": "2026-12-09T14:37:04.668Z",
+  "checkedAt": "2026-12-18T06:27:04.453Z",
   "records": [
     {
       "row": {
@@ -5976,6 +5976,556 @@
             "height": 100,
             "succeeded": true
           }
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "reggaeton",
+        "artist": "Reykon",
+        "song": "El Chisme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/e3/52/15e352f7-edbc-f4e2-59fd-7bdd03b7c8b0/mzaf_4118001378784839354.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/7c/02/b8/7c02b8fc-a1bc-e664-021c-c56a49431882/190296988134.jpg/600x600bb.jpg",
+        "release_date": "2016-08-25",
+        "duration_sec": "177.799",
+        "artist_genre": "reggaeton",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/el-mundo-del-reggaet%C3%B3n/pl.ccd647ca5c344411971245b7d553dda5",
+        "source_url": "https://music.apple.com/us/album/el-chisme/1141961545?i=1141961717&uo=4",
+        "recording_id": "apple_music:1141961717",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown;audio_browser_verified;automatic_variety_20261218c",
+        "source": "web_genres_reviewed_20261209",
+        "universe": "latin_caribbean"
+      },
+      "proof": {
+        "style": "reggaeton",
+        "artist": "Reykon",
+        "song": "El Chisme",
+        "recordingUrl": "https://music.apple.com/us/album/el-chisme/1141961545?i=1141961717&uo=4",
+        "recordingId": "apple_music:1141961717",
+        "provider": "apple_music",
+        "appleTrackId": "1141961717",
+        "releaseTitle": "El Chisme - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/e3/52/15e352f7-edbc-f4e2-59fd-7bdd03b7c8b0/mzaf_4118001378784839354.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/el-mundo-del-reggaet%C3%B3n/pl.ccd647ca5c344411971245b7d553dda5",
+        "evidenceLabel": "Apple Music · El Mundo del Reggaetón · El Chisme",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "audio_browser_verified",
+          "automatic_variety_20261218c"
+        ],
+        "appleCollectionId": "1141961545",
+        "appleArtistId": "426137078",
+        "applePrimaryGenre": "Urbano latino",
+        "metadataUrl": "https://music.apple.com/us/album/el-chisme/1141961545",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reykon"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:27:02.664Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/e3/52/15e352f7-edbc-f4e2-59fd-7bdd03b7c8b0/mzaf_4118001378784839354.plus.aac.p.m4a",
+          "sha256": "58cbe7c11256e143a8fd936e334ed88c099e526f56b8430c32abf7d0465e58c0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248,
+            "decodedBytes": 10585248
+          },
+          "browserPlaybackVerified": true,
+          "bytes": 1031498,
+          "contentType": "audio/x-m4p"
+        },
+        "coverCheck": {
+          "sha256": "039e2dac4b279a94cc72417040ff64e767e9c0584adbc4eaec506351ff7318ad",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2155117580371972,
+          "checkedAt": "2026-12-18T06:27:02.664Z",
+          "recordingId": "apple_music:1141961717",
+          "artist": "Reykon",
+          "song": "El Chisme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/e3/52/15e352f7-edbc-f4e2-59fd-7bdd03b7c8b0/mzaf_4118001378784839354.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "088e2b898c7fc0e0a9c45ad426c54f243a86ae99f2f2a605ec82bba11b165b98",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f942326aa0b44ca445192ade7e3170c741f9fdaf2c1f998ef4d9e80f0f4cbfc",
+        "playlist": {
+          "name": "El Mundo del Reggaetón",
+          "position": 14,
+          "url": "https://music.apple.com/us/song/el-chisme/1141961717",
+          "observedAt": "2026-12-18T06:24:53.170Z",
+          "sha256": "dffd364b927ec08704a705c9efd2c8a0645ea298b71919014d98b116b38b5d22"
+        },
+        "artistExternalId": "426137078",
+        "editorialMembership": {
+          "playlistId": "pl.ccd647ca5c344411971245b7d553dda5",
+          "playlistName": "El Mundo del Reggaetón",
+          "position": 14,
+          "recordingUrl": "https://music.apple.com/us/song/el-chisme/1141961717",
+          "recordingId": "apple_music:1141961717",
+          "checkedAt": "2026-12-18T06:24:53.170Z",
+          "htmlSha256": "dffd364b927ec08704a705c9efd2c8a0645ea298b71919014d98b116b38b5d22"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "reggaeton",
+        "artist": "Justin Quiles",
+        "song": "Si Ella Quisiera",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/1f/da/5e1fda4a-3006-8af8-7956-8d7645b43fc5/mzaf_3625287759006685034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/a0/19/daa01997-6e1a-d78c-7acc-e815ed1207a0/190296967931.jpg/600x600bb.jpg",
+        "release_date": "2016-01-08",
+        "duration_sec": "212.161",
+        "artist_genre": "reggaeton",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/el-mundo-del-reggaet%C3%B3n/pl.ccd647ca5c344411971245b7d553dda5",
+        "source_url": "https://music.apple.com/us/album/si-ella-quisiera/1211919822?i=1211919883&uo=4",
+        "recording_id": "apple_music:1211919883",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown;audio_browser_verified;automatic_variety_20261218c",
+        "source": "web_genres_reviewed_20261209",
+        "universe": "latin_caribbean"
+      },
+      "proof": {
+        "style": "reggaeton",
+        "artist": "Justin Quiles",
+        "song": "Si Ella Quisiera",
+        "recordingUrl": "https://music.apple.com/us/album/si-ella-quisiera/1211919822?i=1211919883&uo=4",
+        "recordingId": "apple_music:1211919883",
+        "provider": "apple_music",
+        "appleTrackId": "1211919883",
+        "releaseTitle": "La Promesa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/1f/da/5e1fda4a-3006-8af8-7956-8d7645b43fc5/mzaf_3625287759006685034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/el-mundo-del-reggaet%C3%B3n/pl.ccd647ca5c344411971245b7d553dda5",
+        "evidenceLabel": "Apple Music · El Mundo del Reggaetón · Si Ella Quisiera",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "audio_browser_verified",
+          "automatic_variety_20261218c"
+        ],
+        "appleCollectionId": "1211919822",
+        "appleArtistId": "875457681",
+        "applePrimaryGenre": "Urbano latino",
+        "metadataUrl": "https://music.apple.com/us/album/si-ella-quisiera/1211919822",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Justin Quiles"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:27:02.471Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/1f/da/5e1fda4a-3006-8af8-7956-8d7645b43fc5/mzaf_3625287759006685034.plus.aac.p.m4a",
+          "sha256": "ef432d06b5db02524d679d46490789be81d6e859e0613aa2d5e15617f9a727e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248,
+            "decodedBytes": 10585248
+          },
+          "browserPlaybackVerified": true,
+          "bytes": 990852,
+          "contentType": "audio/x-m4p"
+        },
+        "coverCheck": {
+          "sha256": "a24329933f5e3bba6345150519505a926a12918cae60b0b47d0384ff11ed7d93",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149267981021735,
+          "checkedAt": "2026-12-18T06:27:02.471Z",
+          "recordingId": "apple_music:1211919883",
+          "artist": "Justin Quiles",
+          "song": "Si Ella Quisiera",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/1f/da/5e1fda4a-3006-8af8-7956-8d7645b43fc5/mzaf_3625287759006685034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c97ee7347459e08de8a6ec4d6c617c098900d210fce868f0beeb028ca0f1988",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f942326aa0b44ca445192ade7e3170c741f9fdaf2c1f998ef4d9e80f0f4cbfc",
+        "playlist": {
+          "name": "El Mundo del Reggaetón",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/si-ella-quisiera/1211919883",
+          "observedAt": "2026-12-18T06:24:53.170Z",
+          "sha256": "dffd364b927ec08704a705c9efd2c8a0645ea298b71919014d98b116b38b5d22"
+        },
+        "artistExternalId": "875457681",
+        "editorialMembership": {
+          "playlistId": "pl.ccd647ca5c344411971245b7d553dda5",
+          "playlistName": "El Mundo del Reggaetón",
+          "position": 12,
+          "recordingUrl": "https://music.apple.com/us/song/si-ella-quisiera/1211919883",
+          "recordingId": "apple_music:1211919883",
+          "checkedAt": "2026-12-18T06:24:53.170Z",
+          "htmlSha256": "dffd364b927ec08704a705c9efd2c8a0645ea298b71919014d98b116b38b5d22"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "reggaeton",
+        "artist": "Magnate",
+        "song": "Nuestro Amor Es Así",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e8/3f/9ae83ff7-1cad-dbab-bf8f-373de0d1b799/mzaf_4488962312447225384.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/07/50/68/075068b9-cf05-c9e5-f668-c86327a01d4f/00602517361607.rgb.jpg/600x600bb.jpg",
+        "release_date": "2007-01-01",
+        "duration_sec": "177.68",
+        "artist_genre": "reggaeton",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/reggaet%C3%B3n-gems/pl.9b5458ae838c461ea080c7d88d0b927a",
+        "source_url": "https://music.apple.com/us/album/nuestro-amor-es-as%C3%AD/1443638998?i=1443639315&uo=4",
+        "recording_id": "apple_music:1443639315",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown;audio_browser_verified;automatic_variety_20261218c",
+        "source": "web_genres_reviewed_20261209",
+        "universe": "latin_caribbean"
+      },
+      "proof": {
+        "style": "reggaeton",
+        "artist": "Magnate",
+        "song": "Nuestro Amor Es Así",
+        "recordingUrl": "https://music.apple.com/us/album/nuestro-amor-es-as%C3%AD/1443638998?i=1443639315&uo=4",
+        "recordingId": "apple_music:1443639315",
+        "provider": "apple_music",
+        "appleTrackId": "1443639315",
+        "releaseTitle": "Progresivo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e8/3f/9ae83ff7-1cad-dbab-bf8f-373de0d1b799/mzaf_4488962312447225384.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/reggaet%C3%B3n-gems/pl.9b5458ae838c461ea080c7d88d0b927a",
+        "evidenceLabel": "Apple Music · Reggaetón Gems · Nuestro Amor Es Así",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "audio_browser_verified",
+          "automatic_variety_20261218c"
+        ],
+        "appleCollectionId": "1443638998",
+        "appleArtistId": "77843174",
+        "applePrimaryGenre": "Urbano latino",
+        "metadataUrl": "https://music.apple.com/us/album/nuestro-amor-es-as%C3%AD/1443638998",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magnate"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:27:01.534Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e8/3f/9ae83ff7-1cad-dbab-bf8f-373de0d1b799/mzaf_4488962312447225384.plus.aac.p.m4a",
+          "sha256": "f4b92cf13c874e1089a525e8d2e95f37ddabef0b9d9a5ebfefdc17a72ee5c044",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160,
+            "decodedBytes": 10584160
+          },
+          "browserPlaybackVerified": true,
+          "bytes": 1028212,
+          "contentType": "audio/x-m4p"
+        },
+        "coverCheck": {
+          "sha256": "fc6bfa95c76afd8815e4824e2e1a109b4f3c4461e3450a89480717260eccf098",
+          "width": 593,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150188119010348,
+          "checkedAt": "2026-12-18T06:27:01.534Z",
+          "recordingId": "apple_music:1443639315",
+          "artist": "Magnate",
+          "song": "Nuestro Amor Es Así",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e8/3f/9ae83ff7-1cad-dbab-bf8f-373de0d1b799/mzaf_4488962312447225384.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b0ad51820224b9b01f27ee584bb21204a478cd85b2caf741c2d56d38715a27fb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f942326aa0b44ca445192ade7e3170c741f9fdaf2c1f998ef4d9e80f0f4cbfc",
+        "playlist": {
+          "name": "Reggaetón Gems",
+          "position": 12,
+          "url": "https://music.apple.com/us/song/nuestro-amor-es-as%C3%AD/1443639315",
+          "observedAt": "2026-12-18T06:24:50.841Z",
+          "sha256": "db4db1bf10479f7c8a0e02430c534ee93f7c1fdc5f1aa79955b90f7306558b47"
+        },
+        "artistExternalId": "77843174",
+        "editorialMembership": {
+          "playlistId": "pl.9b5458ae838c461ea080c7d88d0b927a",
+          "playlistName": "Reggaetón Gems",
+          "position": 12,
+          "recordingUrl": "https://music.apple.com/us/song/nuestro-amor-es-as%C3%AD/1443639315",
+          "recordingId": "apple_music:1443639315",
+          "checkedAt": "2026-12-18T06:24:50.841Z",
+          "htmlSha256": "db4db1bf10479f7c8a0e02430c534ee93f7c1fdc5f1aa79955b90f7306558b47"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "reggaeton",
+        "artist": "Quevedo",
+        "song": "Columbia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/9b/c2/0a9bc24e-9231-26d0-e492-cc4a098607d6/mzaf_18022283109657019339.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/d9/3e/8ad93ec4-5d61-9759-c92d-d9571b86224c/197338610251.jpg/600x600bb.jpg",
+        "release_date": "2023-07-07",
+        "duration_sec": "186.0",
+        "artist_genre": "reggaeton",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dale-reggaet%C3%B3n/pl.aa8915d9821d4bb3bf3b07c8301955c6",
+        "source_url": "https://music.apple.com/us/album/columbia/1695221044?i=1695221045&uo=4",
+        "recording_id": "apple_music:1695221045",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown;audio_browser_verified;automatic_variety_20261218c",
+        "source": "web_genres_reviewed_20261209",
+        "universe": "latin_caribbean"
+      },
+      "proof": {
+        "style": "reggaeton",
+        "artist": "Quevedo",
+        "song": "Columbia",
+        "recordingUrl": "https://music.apple.com/us/album/columbia/1695221044?i=1695221045&uo=4",
+        "recordingId": "apple_music:1695221045",
+        "provider": "apple_music",
+        "appleTrackId": "1695221045",
+        "releaseTitle": "Columbia - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/9b/c2/0a9bc24e-9231-26d0-e492-cc4a098607d6/mzaf_18022283109657019339.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dale-reggaet%C3%B3n/pl.aa8915d9821d4bb3bf3b07c8301955c6",
+        "evidenceLabel": "Apple Music Urbano Latino · Dale Reggaetón · Columbia",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "audio_browser_verified",
+          "automatic_variety_20261218c"
+        ],
+        "appleCollectionId": "1695221044",
+        "appleArtistId": "377761784",
+        "applePrimaryGenre": "Urbano latino",
+        "metadataUrl": "https://music.apple.com/us/album/columbia/1695221044",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Quevedo"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:27:04.453Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/9b/c2/0a9bc24e-9231-26d0-e492-cc4a098607d6/mzaf_18022283109657019339.plus.aac.p.m4a",
+          "sha256": "e1bf7edff1102a1f6ab76cc1d79bdd7a9a465ff9d135015a4a6afdd7252f5b2e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064,
+            "decodedBytes": 10584064
+          },
+          "browserPlaybackVerified": true,
+          "bytes": 1009471,
+          "contentType": "audio/x-m4p"
+        },
+        "coverCheck": {
+          "sha256": "027b9b461210ce1db5ff22142bb7aac894c2751a2cacb03140715a1251cb146d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2051308870155673,
+          "checkedAt": "2026-12-18T06:27:04.453Z",
+          "recordingId": "apple_music:1695221045",
+          "artist": "Quevedo",
+          "song": "Columbia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/9b/c2/0a9bc24e-9231-26d0-e492-cc4a098607d6/mzaf_18022283109657019339.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd82df0646a7cb35b14bf928ff4c4774e79ff8a467fc0e3cfb3ce1a9c11e1945",
+          "playbackRate": 3
+        },
+        "metadataSha256": "85a9e491e195ee30e21ec61d215727b5929bf0d9625cd75c885b4f36365518e6",
+        "playlist": {
+          "name": "Dale Reggaetón",
+          "position": 77,
+          "url": "https://music.apple.com/us/song/columbia/1695221045",
+          "observedAt": "2026-12-18T06:24:54.859Z",
+          "sha256": "5ff0bbcca9ed3d115a1ed7b8e3838df0973c38f98edf9458169f8eddbe50a798"
+        },
+        "artistExternalId": "377761784",
+        "editorialMembership": {
+          "playlistId": "pl.aa8915d9821d4bb3bf3b07c8301955c6",
+          "playlistName": "Dale Reggaetón",
+          "position": 77,
+          "recordingUrl": "https://music.apple.com/us/song/columbia/1695221045",
+          "recordingId": "apple_music:1695221045",
+          "checkedAt": "2026-12-18T06:24:54.859Z",
+          "htmlSha256": "5ff0bbcca9ed3d115a1ed7b8e3838df0973c38f98edf9458169f8eddbe50a798"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "reggaeton",
+        "artist": "Tony Dize",
+        "song": "No Pretendo Enamorarte",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/4f/6d/d44f6d7e-5626-13b5-6232-8bbe8e1010c0/mzaf_15913891902631773477.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/61/52/32615229-dee5-f712-d4ee-c7d52a54d725/886445079661_Cover.jpg/600x600bb.jpg",
+        "release_date": "2014-02-19",
+        "duration_sec": "202.36",
+        "artist_genre": "reggaeton",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/reggaet%C3%B3n-2-0/pl.432eaead554d476e9812859c6e11d21a",
+        "source_url": "https://music.apple.com/us/album/no-pretendo-enamorarte/1811234634?i=1811234982&uo=4",
+        "recording_id": "apple_music:1811234982",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown;audio_browser_verified;automatic_variety_20261218c",
+        "source": "web_genres_reviewed_20261209",
+        "universe": "latin_caribbean"
+      },
+      "proof": {
+        "style": "reggaeton",
+        "artist": "Tony Dize",
+        "song": "No Pretendo Enamorarte",
+        "recordingUrl": "https://music.apple.com/us/album/no-pretendo-enamorarte/1811234634?i=1811234982&uo=4",
+        "recordingId": "apple_music:1811234982",
+        "provider": "apple_music",
+        "appleTrackId": "1811234982",
+        "releaseTitle": "La Melodía de la Calle, 3rd Season",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/4f/6d/d44f6d7e-5626-13b5-6232-8bbe8e1010c0/mzaf_15913891902631773477.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/reggaet%C3%B3n-2-0/pl.432eaead554d476e9812859c6e11d21a",
+        "evidenceLabel": "Apple Music · Reggaetón 2.0 · No Pretendo Enamorarte",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "audio_browser_verified",
+          "automatic_variety_20261218c"
+        ],
+        "appleCollectionId": "1811234634",
+        "appleArtistId": "89667976",
+        "applePrimaryGenre": "Urbano latino",
+        "metadataUrl": "https://music.apple.com/us/album/no-pretendo-enamorarte/1811234634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tony Dize"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:27:02.571Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/4f/6d/d44f6d7e-5626-13b5-6232-8bbe8e1010c0/mzaf_15913891902631773477.plus.aac.p.m4a",
+          "sha256": "56e04ef749051e78977756fdd50546889f7939d0cb1cd0fdeb49db47c72f9af9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160,
+            "decodedBytes": 10584160
+          },
+          "browserPlaybackVerified": true,
+          "bytes": 1124839,
+          "contentType": "audio/x-m4p"
+        },
+        "coverCheck": {
+          "sha256": "39f3beea20b922009ebd6dca3c388145e5ea472c9823210a239ae2d6cdf2001c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1929745470259587,
+          "checkedAt": "2026-12-18T06:27:02.571Z",
+          "recordingId": "apple_music:1811234982",
+          "artist": "Tony Dize",
+          "song": "No Pretendo Enamorarte",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/4f/6d/d44f6d7e-5626-13b5-6232-8bbe8e1010c0/mzaf_15913891902631773477.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "694c13a90a2906b1d8d5ee2387bd07255fdd69aab3d0d09a6b0936ff26a51efe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6f942326aa0b44ca445192ade7e3170c741f9fdaf2c1f998ef4d9e80f0f4cbfc",
+        "playlist": {
+          "name": "Reggaetón 2.0",
+          "position": 3,
+          "url": "https://music.apple.com/us/song/no-pretendo-enamorarte/1811234982",
+          "observedAt": "2026-12-18T06:24:53.925Z",
+          "sha256": "ebd31fccc39871aa53b98cbf2217c3c740efacf86a9a985791afa905eddcd0e9"
+        },
+        "artistExternalId": "89667976",
+        "editorialMembership": {
+          "playlistId": "pl.432eaead554d476e9812859c6e11d21a",
+          "playlistName": "Reggaetón 2.0",
+          "position": 3,
+          "recordingUrl": "https://music.apple.com/us/song/no-pretendo-enamorarte/1811234982",
+          "recordingId": "apple_music:1811234982",
+          "checkedAt": "2026-12-18T06:24:53.925Z",
+          "htmlSha256": "ebd31fccc39871aa53b98cbf2217c3c740efacf86a9a985791afa905eddcd0e9"
         }
       }
     }

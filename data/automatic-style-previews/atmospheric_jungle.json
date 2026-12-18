@@ -4369,12 +4369,1778 @@
         "anchorArtistName": "IRIDEZENT",
         "anchorTrackName": "Drift Away"
       }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "AXS Music",
+        "song": "Atmospheric Jungle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/45/9d/7e/459d7e4c-2812-21c3-ea10-ef84da526d2e/mzaf_15895062235572090907.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d4/8f/18/d48f18d9-a7b7-1d20-be1f-83bf24dc4f9a/024543431008_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-28",
+        "duration_sec": "184.872",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/atmospheric-jungle/1562086898?i=1562086904&uo=4",
+        "source_url": "https://music.apple.com/gb/album/atmospheric-jungle/1562086898?i=1562086904&uo=4",
+        "recording_id": "apple_music:1562086904",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "AXS Music",
+        "song": "Atmospheric Jungle",
+        "recordingUrl": "https://music.apple.com/gb/album/atmospheric-jungle/1562086898?i=1562086904&uo=4",
+        "recordingId": "apple_music:1562086904",
+        "provider": "apple_music",
+        "appleTrackId": "1562086904",
+        "releaseTitle": "Absolut Jungle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/45/9d/7e/459d7e4c-2812-21c3-ea10-ef84da526d2e/mzaf_15895062235572090907.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/atmospheric-jungle/1562086898?i=1562086904&uo=4",
+        "evidenceLabel": "Apple Music · Absolut Jungle · Atmospheric Jungle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1562086898",
+        "appleArtistId": "1480453085",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/atmospheric-jungle/1562086898",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AXS Music"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:55.636Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/45/9d/7e/459d7e4c-2812-21c3-ea10-ef84da526d2e/mzaf_15895062235572090907.plus.aac.p.m4a",
+          "sha256": "beddc4005978365586682b13ac7d5f60a5e08b04626dc455a6fb336fee39670d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8d8ad1e43c5981a61360a668a81c70e269cd3bfeef73106f547310979fd45c47",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.276012950016248,
+          "checkedAt": "2026-12-18T06:03:55.636Z",
+          "recordingId": "apple_music:1562086904",
+          "artist": "AXS Music",
+          "song": "Atmospheric Jungle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/45/9d/7e/459d7e4c-2812-21c3-ea10-ef84da526d2e/mzaf_15895062235572090907.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c01674d71685803623d4dadfc262b933fe3cedb8f844aae6fff9f2f8d69f2f07",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6222a43c23f9263058aeddfc566046731ffc697979d2e016bae24272113e3934"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Sound'n'Space",
+        "song": "Aztek",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/da/73/67da7347-ca12-70e8-10d1-ed4460fa3480/mzaf_14071446890476664114.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7a/a3/02/7aa302d3-2bd1-a6ac-ee4e-a8465a8a2cfc/5056580896088.png/600x600bb.jpg",
+        "release_date": "2018-12-10",
+        "duration_sec": "428.493",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/aztek/1663505150?i=1663505160&uo=4",
+        "source_url": "https://music.apple.com/us/album/aztek/1663505150?i=1663505160&uo=4",
+        "recording_id": "apple_music:1663505160",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Sound'n'Space",
+        "song": "Aztek",
+        "recordingUrl": "https://music.apple.com/us/album/aztek/1663505150?i=1663505160&uo=4",
+        "recordingId": "apple_music:1663505160",
+        "provider": "apple_music",
+        "appleTrackId": "1663505160",
+        "releaseTitle": "Atmospheric Dnb (Good Looking Times) Pt2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/da/73/67da7347-ca12-70e8-10d1-ed4460fa3480/mzaf_14071446890476664114.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/aztek/1663505150?i=1663505160&uo=4",
+        "evidenceLabel": "Apple Music · Atmospheric Dnb (Good Looking Times) Pt2 · Aztek",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1663505150",
+        "appleArtistId": "1437721145",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/aztek/1663505150",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sound'n'Space"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:54.496Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/da/73/67da7347-ca12-70e8-10d1-ed4460fa3480/mzaf_14071446890476664114.plus.aac.p.m4a",
+          "sha256": "24653217f901d22cfce2708b394225c2a7d8c976cf0b4bc3dcbc03165ef77ec6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e26fae601ef6dd89de40fa07aa890ce45f4a9f11070f74088043600347a70fcb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1849697259941263,
+          "checkedAt": "2026-12-18T06:03:54.496Z",
+          "recordingId": "apple_music:1663505160",
+          "artist": "Sound'n'Space",
+          "song": "Aztek",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/67/da/73/67da7347-ca12-70e8-10d1-ed4460fa3480/mzaf_14071446890476664114.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a97d153cb9ec406f2f1c91f356d18874a869f5d0897fa9baba84e3554185259",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f8a5301686eb6bebfe21338d0c5233c9e01058984d3d3f25e69b63bcf1420e0"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Funkmod",
+        "song": "Let Me Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/9e/2b/619e2bfd-9669-843f-eedd-8f61bda7ac76/mzaf_13712073589627087641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/11/28/8111280e-ea13-a428-7525-537980265849/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-09-29",
+        "duration_sec": "174.0",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/let-me-down/1707986774?i=1707986960&uo=4",
+        "source_url": "https://music.apple.com/us/album/let-me-down/1707986774?i=1707986960&uo=4",
+        "recording_id": "apple_music:1707986960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Funkmod",
+        "song": "Let Me Down",
+        "recordingUrl": "https://music.apple.com/us/album/let-me-down/1707986774?i=1707986960&uo=4",
+        "recordingId": "apple_music:1707986960",
+        "provider": "apple_music",
+        "appleTrackId": "1707986960",
+        "releaseTitle": "Atmospheric DNB Disc One - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/9e/2b/619e2bfd-9669-843f-eedd-8f61bda7ac76/mzaf_13712073589627087641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/let-me-down/1707986774?i=1707986960&uo=4",
+        "evidenceLabel": "Apple Music · Atmospheric DNB Disc One - EP · Let Me Down",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1707986774",
+        "appleArtistId": "604049809",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/let-me-down/1707986774",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Funkmod"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:54.822Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/9e/2b/619e2bfd-9669-843f-eedd-8f61bda7ac76/mzaf_13712073589627087641.plus.aac.p.m4a",
+          "sha256": "7975c31b9b19968d76cb6736f2d151144df2b2fd1f63def6da8092fde3797e0f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.012698,
+            "pcmBytes": 10588480
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b3ca3db34ceedfcc64312a72c71b6b8aac3bd8852e98a01498a43859d0f9e33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.366063926007514,
+          "checkedAt": "2026-12-18T06:03:54.822Z",
+          "recordingId": "apple_music:1707986960",
+          "artist": "Funkmod",
+          "song": "Let Me Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/9e/2b/619e2bfd-9669-843f-eedd-8f61bda7ac76/mzaf_13712073589627087641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59599f75cdb6bb7e2d88a0e2b8c3f829c167c025f6ff0cb2b602a15de71415b9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f8a5301686eb6bebfe21338d0c5233c9e01058984d3d3f25e69b63bcf1420e0"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "djrob1337",
+        "song": "Hello (Atmospheric Jungle DnB)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/0b/04/380b04d2-b31c-2375-6e7c-b28d0b64ddc9/mzaf_10464795817601610107.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/a7/07/74a70741-d998-66e8-67f7-7916db3921b8/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-01-25",
+        "duration_sec": "195.03",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hello-atmospheric-jungle-dnb/1726578585?i=1726578828&uo=4",
+        "source_url": "https://music.apple.com/us/album/hello-atmospheric-jungle-dnb/1726578585?i=1726578828&uo=4",
+        "recording_id": "apple_music:1726578828",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "djrob1337",
+        "song": "Hello (Atmospheric Jungle DnB)",
+        "recordingUrl": "https://music.apple.com/us/album/hello-atmospheric-jungle-dnb/1726578585?i=1726578828&uo=4",
+        "recordingId": "apple_music:1726578828",
+        "provider": "apple_music",
+        "appleTrackId": "1726578828",
+        "releaseTitle": "Mind Job, Drum n Bass Essentials Volume One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/0b/04/380b04d2-b31c-2375-6e7c-b28d0b64ddc9/mzaf_10464795817601610107.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hello-atmospheric-jungle-dnb/1726578585?i=1726578828&uo=4",
+        "evidenceLabel": "Apple Music · Mind Job, Drum n Bass Essentials Volume One · Hello (Atmospheric Jungle DnB)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1726578585",
+        "appleArtistId": "1725787449",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/hello-atmospheric-jungle-dnb/1726578585",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "djrob1337"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:58.182Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/0b/04/380b04d2-b31c-2375-6e7c-b28d0b64ddc9/mzaf_10464795817601610107.plus.aac.p.m4a",
+          "sha256": "ba48717413741876fc0faabe3870fa8f0b994e12912afece4e3d42cabe994cb4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "760f302feb274f7dd33b6ab8a5b025abdfcda25cf39983a109be48e3dfedb6cc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1821161729899026,
+          "checkedAt": "2026-12-18T06:03:58.182Z",
+          "recordingId": "apple_music:1726578828",
+          "artist": "djrob1337",
+          "song": "Hello (Atmospheric Jungle DnB)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/38/0b/04/380b04d2-b31c-2375-6e7c-b28d0b64ddc9/mzaf_10464795817601610107.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a88293dfb3a741531b547d06b788986173c9b5f52abace531961d9022854b468",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1f8a5301686eb6bebfe21338d0c5233c9e01058984d3d3f25e69b63bcf1420e0"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "arcologies",
+        "song": "Spa Gallery",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d6/73/94/d6739442-9987-aa14-79ce-54edb2b3eca0/mzaf_12023032528155762833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/b4/42/d7b442be-9b72-fbf6-9321-dcb18084794d/5056686088431.png/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "390.69",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "source_url": "https://music.apple.com/us/album/spa-gallery/1728775922?i=1728775923&uo=4",
+        "recording_id": "apple_music:1728775923",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "arcologies",
+        "song": "Spa Gallery",
+        "recordingUrl": "https://music.apple.com/us/album/spa-gallery/1728775922?i=1728775923&uo=4",
+        "recordingId": "apple_music:1728775923",
+        "provider": "apple_music",
+        "appleTrackId": "1728775923",
+        "releaseTitle": "Look to the Future Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d6/73/94/d6739442-9987-aa14-79ce-54edb2b3eca0/mzaf_12023032528155762833.plus.aac.p.m4a",
+        "evidenceUrl": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "evidenceLabel": "Bandcamp · Look To The Future Volume 1 · atmospheric jungle · Arcologies — Spa Gallery",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728775922",
+        "appleArtistId": "1566055718",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/spa-gallery/1728775922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "arcologies"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:37.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d6/73/94/d6739442-9987-aa14-79ce-54edb2b3eca0/mzaf_12023032528155762833.plus.aac.p.m4a",
+          "sha256": "f712f755da32b94f60ae51530def163a0e4507cca1c5ada687d26b89bd5080a4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015873,
+            "pcmBytes": 10589600
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "78379b0f7f23bb73c3f6506113dbdf2cd9e98ffa9979d7544df3389cb384eaee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2924812489700552,
+          "checkedAt": "2026-12-18T06:11:37.187Z",
+          "recordingId": "apple_music:1728775923",
+          "artist": "arcologies",
+          "song": "Spa Gallery",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d6/73/94/d6739442-9987-aa14-79ce-54edb2b3eca0/mzaf_12023032528155762833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e5d54e1e6df1223924852d4504405b5596338d7f9f8569667b157ef80bfe7c10",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd97d8488a49e8d8035a2a215aaef7437468815b5e881df16bf15afe04310e22",
+        "publisherSha256": "eea4aff943dd6069b05d14e4c6b35e0374a29122440898bd5bbf1b316a1f4cf7",
+        "publisherCredit": "Arcologies",
+        "publisherSeconds": 390,
+        "publisherTrackUrl": "https://codenamercrds.bandcamp.com/track/spa-gallery"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Nonrev",
+        "song": "Estival",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/65/cb/3365cb49-3d66-0bbc-964c-6360d505dd64/mzaf_8477039240074073111.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/b4/42/d7b442be-9b72-fbf6-9321-dcb18084794d/5056686088431.png/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "422.84",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "source_url": "https://music.apple.com/us/album/estival/1728775922?i=1728775925&uo=4",
+        "recording_id": "apple_music:1728775925",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Nonrev",
+        "song": "Estival",
+        "recordingUrl": "https://music.apple.com/us/album/estival/1728775922?i=1728775925&uo=4",
+        "recordingId": "apple_music:1728775925",
+        "provider": "apple_music",
+        "appleTrackId": "1728775925",
+        "releaseTitle": "Look to the Future Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/65/cb/3365cb49-3d66-0bbc-964c-6360d505dd64/mzaf_8477039240074073111.plus.aac.p.m4a",
+        "evidenceUrl": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "evidenceLabel": "Bandcamp · Look To The Future Volume 1 · atmospheric jungle · NonRev — Estival",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728775922",
+        "appleArtistId": "575141515",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/estival/1728775922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nonrev"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:40.063Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/65/cb/3365cb49-3d66-0bbc-964c-6360d505dd64/mzaf_8477039240074073111.plus.aac.p.m4a",
+          "sha256": "ddfc0e8ea0aa979af739d938a183ad08621194603b003a2ba9482999751187d6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016984,
+            "pcmBytes": 10589992
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "78379b0f7f23bb73c3f6506113dbdf2cd9e98ffa9979d7544df3389cb384eaee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.213935783979551,
+          "checkedAt": "2026-12-18T06:11:40.063Z",
+          "recordingId": "apple_music:1728775925",
+          "artist": "Nonrev",
+          "song": "Estival",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/65/cb/3365cb49-3d66-0bbc-964c-6360d505dd64/mzaf_8477039240074073111.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a7f660eba9e41c93a2b7006a7f2cd54ef2353bbe71c58f90460d6915a839165",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd97d8488a49e8d8035a2a215aaef7437468815b5e881df16bf15afe04310e22",
+        "publisherSha256": "eea4aff943dd6069b05d14e4c6b35e0374a29122440898bd5bbf1b316a1f4cf7",
+        "publisherCredit": "NonRev",
+        "publisherSeconds": 422,
+        "publisherTrackUrl": "https://codenamercrds.bandcamp.com/track/estival"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Wez Walker",
+        "song": "Street Lights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/e8/cb/43e8cbb0-8895-84e5-c800-f58835c056c8/mzaf_9302062287283562313.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/b4/42/d7b442be-9b72-fbf6-9321-dcb18084794d/5056686088431.png/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "327.27",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "source_url": "https://music.apple.com/us/album/street-lights/1728775922?i=1728775927&uo=4",
+        "recording_id": "apple_music:1728775927",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Wez Walker",
+        "song": "Street Lights",
+        "recordingUrl": "https://music.apple.com/us/album/street-lights/1728775922?i=1728775927&uo=4",
+        "recordingId": "apple_music:1728775927",
+        "provider": "apple_music",
+        "appleTrackId": "1728775927",
+        "releaseTitle": "Look to the Future Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/e8/cb/43e8cbb0-8895-84e5-c800-f58835c056c8/mzaf_9302062287283562313.plus.aac.p.m4a",
+        "evidenceUrl": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "evidenceLabel": "Bandcamp · Look To The Future Volume 1 · atmospheric jungle · Wez Walker — Street Lights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728775922",
+        "appleArtistId": "1591799570",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/street-lights/1728775922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wez Walker"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:37.238Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/e8/cb/43e8cbb0-8895-84e5-c800-f58835c056c8/mzaf_9302062287283562313.plus.aac.p.m4a",
+          "sha256": "33f8f9e3979140d3db688872ac0b2e0d3891c52a824c5e30e10bb763f5411f0d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.022857,
+            "pcmBytes": 10592064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "78379b0f7f23bb73c3f6506113dbdf2cd9e98ffa9979d7544df3389cb384eaee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188744984974452,
+          "checkedAt": "2026-12-18T06:11:37.238Z",
+          "recordingId": "apple_music:1728775927",
+          "artist": "Wez Walker",
+          "song": "Street Lights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/43/e8/cb/43e8cbb0-8895-84e5-c800-f58835c056c8/mzaf_9302062287283562313.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b6943831d3d867be0249f63e7271f9910d533f6f985844741dd5e16227aea57e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd97d8488a49e8d8035a2a215aaef7437468815b5e881df16bf15afe04310e22",
+        "publisherSha256": "eea4aff943dd6069b05d14e4c6b35e0374a29122440898bd5bbf1b316a1f4cf7",
+        "publisherCredit": "Wez Walker",
+        "publisherSeconds": 327,
+        "publisherTrackUrl": "https://codenamercrds.bandcamp.com/track/street-lights"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Perspective:R",
+        "song": "Ode to Legends",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/69/b2/4169b2a2-2d19-bf88-a571-621c0f482380/mzaf_5140649383441288582.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/b4/42/d7b442be-9b72-fbf6-9321-dcb18084794d/5056686088431.png/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "420.51",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "source_url": "https://music.apple.com/us/album/ode-to-legends/1728775922?i=1728775928&uo=4",
+        "recording_id": "apple_music:1728775928",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Perspective:R",
+        "song": "Ode to Legends",
+        "recordingUrl": "https://music.apple.com/us/album/ode-to-legends/1728775922?i=1728775928&uo=4",
+        "recordingId": "apple_music:1728775928",
+        "provider": "apple_music",
+        "appleTrackId": "1728775928",
+        "releaseTitle": "Look to the Future Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/69/b2/4169b2a2-2d19-bf88-a571-621c0f482380/mzaf_5140649383441288582.plus.aac.p.m4a",
+        "evidenceUrl": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "evidenceLabel": "Bandcamp · Look To The Future Volume 1 · atmospheric jungle · Perspective:R — Ode To Legends",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728775922",
+        "appleArtistId": "1658668651",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ode-to-legends/1728775922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Perspective:R"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:40.512Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/69/b2/4169b2a2-2d19-bf88-a571-621c0f482380/mzaf_5140649383441288582.plus.aac.p.m4a",
+          "sha256": "7596e9b084dee85af204b3f5ba66ef7aff7597e5919d8b01e3d546524a347793",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017415,
+            "pcmBytes": 10590144
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "78379b0f7f23bb73c3f6506113dbdf2cd9e98ffa9979d7544df3389cb384eaee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2823642510257884,
+          "checkedAt": "2026-12-18T06:11:40.512Z",
+          "recordingId": "apple_music:1728775928",
+          "artist": "Perspective:R",
+          "song": "Ode to Legends",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/41/69/b2/4169b2a2-2d19-bf88-a571-621c0f482380/mzaf_5140649383441288582.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3948ce9208b5bf9e08866a76b12dca186405b4ad25dd53169a60f0c996d55623",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd97d8488a49e8d8035a2a215aaef7437468815b5e881df16bf15afe04310e22",
+        "publisherSha256": "eea4aff943dd6069b05d14e4c6b35e0374a29122440898bd5bbf1b316a1f4cf7",
+        "publisherCredit": "Perspective:R",
+        "publisherSeconds": 420,
+        "publisherTrackUrl": "https://codenamercrds.bandcamp.com/track/ode-to-legends"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Configure",
+        "song": "Talisman",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/94/fa/b5/94fab563-e5f2-0f4a-5fc6-bc16de101162/mzaf_6942725070741926968.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/b4/42/d7b442be-9b72-fbf6-9321-dcb18084794d/5056686088431.png/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "328.21",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "source_url": "https://music.apple.com/us/album/talisman/1728775922?i=1728775930&uo=4",
+        "recording_id": "apple_music:1728775930",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Configure",
+        "song": "Talisman",
+        "recordingUrl": "https://music.apple.com/us/album/talisman/1728775922?i=1728775930&uo=4",
+        "recordingId": "apple_music:1728775930",
+        "provider": "apple_music",
+        "appleTrackId": "1728775930",
+        "releaseTitle": "Look to the Future Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/94/fa/b5/94fab563-e5f2-0f4a-5fc6-bc16de101162/mzaf_6942725070741926968.plus.aac.p.m4a",
+        "evidenceUrl": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "evidenceLabel": "Bandcamp · Look To The Future Volume 1 · atmospheric jungle · Con-Figure — Talisman",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728775922",
+        "appleArtistId": "1215489282",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/talisman/1728775922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Configure"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:40.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/94/fa/b5/94fab563-e5f2-0f4a-5fc6-bc16de101162/mzaf_6942725070741926968.plus.aac.p.m4a",
+          "sha256": "937b382a3a8c9e41acacab1d535825c351f8c12bdfd98edb06a9ceec244ed028",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "78379b0f7f23bb73c3f6506113dbdf2cd9e98ffa9979d7544df3389cb384eaee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.330206573001976,
+          "checkedAt": "2026-12-18T06:11:40.272Z",
+          "recordingId": "apple_music:1728775930",
+          "artist": "Configure",
+          "song": "Talisman",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/94/fa/b5/94fab563-e5f2-0f4a-5fc6-bc16de101162/mzaf_6942725070741926968.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbe3450c1beadf8e98ccc2d191dc812cc06c44bafc7c75b11a0ead397f7a8f31",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd97d8488a49e8d8035a2a215aaef7437468815b5e881df16bf15afe04310e22",
+        "publisherSha256": "eea4aff943dd6069b05d14e4c6b35e0374a29122440898bd5bbf1b316a1f4cf7",
+        "publisherCredit": "Con-Figure",
+        "publisherSeconds": 328,
+        "publisherTrackUrl": "https://codenamercrds.bandcamp.com/track/talisman"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Marc OFX",
+        "song": "Hot Concrete",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/36/d7/4036d729-8311-5854-ed9f-bd198bcda0fe/mzaf_14794001679676119777.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/b4/42/d7b442be-9b72-fbf6-9321-dcb18084794d/5056686088431.png/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "284.64",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "source_url": "https://music.apple.com/us/album/hot-concrete/1728775922?i=1728775932&uo=4",
+        "recording_id": "apple_music:1728775932",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Marc OFX",
+        "song": "Hot Concrete",
+        "recordingUrl": "https://music.apple.com/us/album/hot-concrete/1728775922?i=1728775932&uo=4",
+        "recordingId": "apple_music:1728775932",
+        "provider": "apple_music",
+        "appleTrackId": "1728775932",
+        "releaseTitle": "Look to the Future Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/36/d7/4036d729-8311-5854-ed9f-bd198bcda0fe/mzaf_14794001679676119777.plus.aac.p.m4a",
+        "evidenceUrl": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "evidenceLabel": "Bandcamp · Look To The Future Volume 1 · atmospheric jungle · Marc OFX — Hot Concrete",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728775922",
+        "appleArtistId": "443706783",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hot-concrete/1728775922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marc OFX"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:39.961Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/36/d7/4036d729-8311-5854-ed9f-bd198bcda0fe/mzaf_14794001679676119777.plus.aac.p.m4a",
+          "sha256": "f92b2edeb0e5308a4c56063c678c5477bb2f351bfee40a2bfb9df5ffa43a73c0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.008798,
+            "pcmBytes": 10587104
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "78379b0f7f23bb73c3f6506113dbdf2cd9e98ffa9979d7544df3389cb384eaee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1527241310054155,
+          "checkedAt": "2026-12-18T06:11:39.961Z",
+          "recordingId": "apple_music:1728775932",
+          "artist": "Marc OFX",
+          "song": "Hot Concrete",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/36/d7/4036d729-8311-5854-ed9f-bd198bcda0fe/mzaf_14794001679676119777.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81c5e8f41b542e3e4eeb54bf2a45629844d6d660053dbed0a241d3775f3f2af8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd97d8488a49e8d8035a2a215aaef7437468815b5e881df16bf15afe04310e22",
+        "publisherSha256": "eea4aff943dd6069b05d14e4c6b35e0374a29122440898bd5bbf1b316a1f4cf7",
+        "publisherCredit": "Marc OFX",
+        "publisherSeconds": 284,
+        "publisherTrackUrl": "https://codenamercrds.bandcamp.com/track/hot-concrete"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Digital Altair",
+        "song": "Auras",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/25/a5/f525a558-ff77-c8a3-47e2-3b56d1491422/mzaf_17189334382048259077.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/b4/42/d7b442be-9b72-fbf6-9321-dcb18084794d/5056686088431.png/600x600bb.jpg",
+        "release_date": "2024-03-15",
+        "duration_sec": "339.86",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "source_url": "https://music.apple.com/us/album/auras/1728775922?i=1728775933&uo=4",
+        "recording_id": "apple_music:1728775933",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Digital Altair",
+        "song": "Auras",
+        "recordingUrl": "https://music.apple.com/us/album/auras/1728775922?i=1728775933&uo=4",
+        "recordingId": "apple_music:1728775933",
+        "provider": "apple_music",
+        "appleTrackId": "1728775933",
+        "releaseTitle": "Look to the Future Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/25/a5/f525a558-ff77-c8a3-47e2-3b56d1491422/mzaf_17189334382048259077.plus.aac.p.m4a",
+        "evidenceUrl": "https://codenamercrds.bandcamp.com/album/look-to-the-future-volume-1",
+        "evidenceLabel": "Bandcamp · Look To The Future Volume 1 · atmospheric jungle · Digital Altair — Auras",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1728775922",
+        "appleArtistId": "1659954755",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/auras/1728775922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Digital Altair"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:37.084Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/25/a5/f525a558-ff77-c8a3-47e2-3b56d1491422/mzaf_17189334382048259077.plus.aac.p.m4a",
+          "sha256": "214bdaa2ae4031536a1b6ad30169bc8ddceced6ea162f283800ceaa250f30d67",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.010612,
+            "pcmBytes": 10587744
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "78379b0f7f23bb73c3f6506113dbdf2cd9e98ffa9979d7544df3389cb384eaee",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.23487123102605,
+          "checkedAt": "2026-12-18T06:11:37.084Z",
+          "recordingId": "apple_music:1728775933",
+          "artist": "Digital Altair",
+          "song": "Auras",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/25/a5/f525a558-ff77-c8a3-47e2-3b56d1491422/mzaf_17189334382048259077.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e0df4fb291fc6b84cbfed136e1549e3a191c3a32ee9cfebecc577929f78cb6a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "dd97d8488a49e8d8035a2a215aaef7437468815b5e881df16bf15afe04310e22",
+        "publisherSha256": "eea4aff943dd6069b05d14e4c6b35e0374a29122440898bd5bbf1b316a1f4cf7",
+        "publisherCredit": "Digital Altair",
+        "publisherSeconds": 339,
+        "publisherTrackUrl": "https://codenamercrds.bandcamp.com/track/auras"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Fanu",
+        "song": "Kool Soul Savior",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a9/64/c0a964d0-960f-914a-a09f-dfee4146e86d/mzaf_17756157723384380743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/72/25/88722526-e584-a8f6-24ce-f55f617796c2/612891077186.jpg/600x600bb.jpg",
+        "release_date": "2025-03-30",
+        "duration_sec": "307.317",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "source_url": "https://music.apple.com/us/album/kool-soul-savior/6779287941?i=6779287944&uo=4",
+        "recording_id": "apple_music:6779287944",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Fanu",
+        "song": "Kool Soul Savior",
+        "recordingUrl": "https://music.apple.com/us/album/kool-soul-savior/6779287941?i=6779287944&uo=4",
+        "recordingId": "apple_music:6779287944",
+        "provider": "apple_music",
+        "appleTrackId": "6779287944",
+        "releaseTitle": "The Odyssey Begins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a9/64/c0a964d0-960f-914a-a09f-dfee4146e86d/mzaf_17756157723384380743.plus.aac.p.m4a",
+        "evidenceUrl": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "evidenceLabel": "Bandcamp · The Odyssey Begins · atmospheric jungle · Fanu — Kool Soul Savior",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6779287941",
+        "appleArtistId": "193568980",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/kool-soul-savior/6779287941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fanu"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:33.367Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a9/64/c0a964d0-960f-914a-a09f-dfee4146e86d/mzaf_17756157723384380743.plus.aac.p.m4a",
+          "sha256": "d6aea8772d57157f3243de3d4cf3bc7fa6421373f9214ba5a429760e4b2ba898",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67ce827553eea8cf2f34cf77877f797f4ad42b3c1ac6a8aeda9ca1b36b0fe5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3532174469926126,
+          "checkedAt": "2026-12-18T06:11:33.367Z",
+          "recordingId": "apple_music:6779287944",
+          "artist": "Fanu",
+          "song": "Kool Soul Savior",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a9/64/c0a964d0-960f-914a-a09f-dfee4146e86d/mzaf_17756157723384380743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ea2a9b751019aac30a57563c44a9b573f2afec6d57d068c304c761c3e449852",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d7848d039936de1e0794f0a31d9e9c10a77ebf4fba491e82edd9935c6ad2677",
+        "publisherSha256": "9564aee4d297704c5c4778f20ceb6ca8107768b322efdc82d69b88886abfe0eb",
+        "publisherCredit": "Fanu",
+        "publisherSeconds": 307,
+        "publisherTrackUrl": "https://eabe.bandcamp.com/track/kool-soul-savior-2"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Cadence",
+        "song": "Eclipser",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/c6/42/cec64239-7987-9753-43f9-8b182f220e36/mzaf_7721098884687828183.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/72/25/88722526-e584-a8f6-24ce-f55f617796c2/612891077186.jpg/600x600bb.jpg",
+        "release_date": "2025-06-30",
+        "duration_sec": "421.5",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "source_url": "https://music.apple.com/us/album/eclipser/6779287941?i=6779287950&uo=4",
+        "recording_id": "apple_music:6779287950",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Cadence",
+        "song": "Eclipser",
+        "recordingUrl": "https://music.apple.com/us/album/eclipser/6779287941?i=6779287950&uo=4",
+        "recordingId": "apple_music:6779287950",
+        "provider": "apple_music",
+        "appleTrackId": "6779287950",
+        "releaseTitle": "The Odyssey Begins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/c6/42/cec64239-7987-9753-43f9-8b182f220e36/mzaf_7721098884687828183.plus.aac.p.m4a",
+        "evidenceUrl": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "evidenceLabel": "Bandcamp · The Odyssey Begins · atmospheric jungle · Cadence — Eclipser",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6779287941",
+        "appleArtistId": "1824351336",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/eclipser/6779287941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cadence"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:33.279Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/c6/42/cec64239-7987-9753-43f9-8b182f220e36/mzaf_7721098884687828183.plus.aac.p.m4a",
+          "sha256": "a7ebdb10dcdaea2352b3f2a5330c1b43d438468647889ab0149da9db9b8de870",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67ce827553eea8cf2f34cf77877f797f4ad42b3c1ac6a8aeda9ca1b36b0fe5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4316295549953613,
+          "checkedAt": "2026-12-18T06:11:33.279Z",
+          "recordingId": "apple_music:6779287950",
+          "artist": "Cadence",
+          "song": "Eclipser",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/c6/42/cec64239-7987-9753-43f9-8b182f220e36/mzaf_7721098884687828183.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8fc8363390601a9d0b62bc188282019e4dffa514c8b5490be4a33df21a05e823",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d7848d039936de1e0794f0a31d9e9c10a77ebf4fba491e82edd9935c6ad2677",
+        "publisherSha256": "9564aee4d297704c5c4778f20ceb6ca8107768b322efdc82d69b88886abfe0eb",
+        "publisherCredit": "Cadence",
+        "publisherSeconds": 421,
+        "publisherTrackUrl": "https://eabe.bandcamp.com/track/eclipser-2"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "ODJ Pirkka",
+        "song": "Luigi's Awakening",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/d2/fb/ddd2fbf4-76eb-2b53-eacb-b04746bcf6f9/mzaf_16440714371240595575.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/72/25/88722526-e584-a8f6-24ce-f55f617796c2/612891077186.jpg/600x600bb.jpg",
+        "release_date": "2025-07-20",
+        "duration_sec": "471.724",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "source_url": "https://music.apple.com/us/album/luigis-awakening/6779287941?i=6779287951&uo=4",
+        "recording_id": "apple_music:6779287951",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "ODJ Pirkka",
+        "song": "Luigi's Awakening",
+        "recordingUrl": "https://music.apple.com/us/album/luigis-awakening/6779287941?i=6779287951&uo=4",
+        "recordingId": "apple_music:6779287951",
+        "provider": "apple_music",
+        "appleTrackId": "6779287951",
+        "releaseTitle": "The Odyssey Begins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/d2/fb/ddd2fbf4-76eb-2b53-eacb-b04746bcf6f9/mzaf_16440714371240595575.plus.aac.p.m4a",
+        "evidenceUrl": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "evidenceLabel": "Bandcamp · The Odyssey Begins · atmospheric jungle · ODJ Pirkka — Luigi's Awakening",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6779287941",
+        "appleArtistId": "1271666240",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/luigis-awakening/6779287941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ODJ Pirkka"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:33.291Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/d2/fb/ddd2fbf4-76eb-2b53-eacb-b04746bcf6f9/mzaf_16440714371240595575.plus.aac.p.m4a",
+          "sha256": "47afb43ec3ddd90161d26bf5fb50ce78b31cc9d1eaabe8cc16961a07858fb96a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67ce827553eea8cf2f34cf77877f797f4ad42b3c1ac6a8aeda9ca1b36b0fe5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.292422935979945,
+          "checkedAt": "2026-12-18T06:11:33.291Z",
+          "recordingId": "apple_music:6779287951",
+          "artist": "ODJ Pirkka",
+          "song": "Luigi's Awakening",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/d2/fb/ddd2fbf4-76eb-2b53-eacb-b04746bcf6f9/mzaf_16440714371240595575.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71d928960e1d2337e2aa85a417dc9a66180b252db50b75d2cbbe72037f2c7b08",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d7848d039936de1e0794f0a31d9e9c10a77ebf4fba491e82edd9935c6ad2677",
+        "publisherSha256": "9564aee4d297704c5c4778f20ceb6ca8107768b322efdc82d69b88886abfe0eb",
+        "publisherCredit": "ODJ Pirkka",
+        "publisherSeconds": 471,
+        "publisherTrackUrl": "https://eabe.bandcamp.com/track/luigis-awakening-2"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Unlimited Vibes",
+        "song": "Galactic Funk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/00/ec/6f00ec81-2c6b-cebc-74d5-b5ef51329fea/mzaf_15537552374600563986.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/72/25/88722526-e584-a8f6-24ce-f55f617796c2/612891077186.jpg/600x600bb.jpg",
+        "release_date": "2025-09-01",
+        "duration_sec": "457.441",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "source_url": "https://music.apple.com/us/album/galactic-funk/6779287941?i=6779287952&uo=4",
+        "recording_id": "apple_music:6779287952",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Unlimited Vibes",
+        "song": "Galactic Funk",
+        "recordingUrl": "https://music.apple.com/us/album/galactic-funk/6779287941?i=6779287952&uo=4",
+        "recordingId": "apple_music:6779287952",
+        "provider": "apple_music",
+        "appleTrackId": "6779287952",
+        "releaseTitle": "The Odyssey Begins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/00/ec/6f00ec81-2c6b-cebc-74d5-b5ef51329fea/mzaf_15537552374600563986.plus.aac.p.m4a",
+        "evidenceUrl": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "evidenceLabel": "Bandcamp · The Odyssey Begins · atmospheric jungle · Unlimited Vibes — Galactic Funk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6779287941",
+        "appleArtistId": "1750865264",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/galactic-funk/6779287941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Unlimited Vibes"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:33.474Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/00/ec/6f00ec81-2c6b-cebc-74d5-b5ef51329fea/mzaf_15537552374600563986.plus.aac.p.m4a",
+          "sha256": "8b1639fd920362e4d3ea822b17594f3ada79506f94bfcb5d83810eaf82034218",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67ce827553eea8cf2f34cf77877f797f4ad42b3c1ac6a8aeda9ca1b36b0fe5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.40646928402049,
+          "checkedAt": "2026-12-18T06:11:33.474Z",
+          "recordingId": "apple_music:6779287952",
+          "artist": "Unlimited Vibes",
+          "song": "Galactic Funk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/00/ec/6f00ec81-2c6b-cebc-74d5-b5ef51329fea/mzaf_15537552374600563986.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22b3de5e3de29bf55f674c3bcf33894bcd5b7b465612c250486f5a7bde230e46",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d7848d039936de1e0794f0a31d9e9c10a77ebf4fba491e82edd9935c6ad2677",
+        "publisherSha256": "9564aee4d297704c5c4778f20ceb6ca8107768b322efdc82d69b88886abfe0eb",
+        "publisherCredit": "Unlimited Vibes",
+        "publisherSeconds": 457,
+        "publisherTrackUrl": "https://eabe.bandcamp.com/track/galactic-funk-2"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Agit",
+        "song": "Above the Clouds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c6/21/25c62149-3925-9c60-4041-aad0826ac37f/mzaf_15847101589948797868.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/72/25/88722526-e584-a8f6-24ce-f55f617796c2/612891077186.jpg/600x600bb.jpg",
+        "release_date": "2026-01-30",
+        "duration_sec": "354.0",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "source_url": "https://music.apple.com/us/album/above-the-clouds/6779287941?i=6779287954&uo=4",
+        "recording_id": "apple_music:6779287954",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Agit",
+        "song": "Above the Clouds",
+        "recordingUrl": "https://music.apple.com/us/album/above-the-clouds/6779287941?i=6779287954&uo=4",
+        "recordingId": "apple_music:6779287954",
+        "provider": "apple_music",
+        "appleTrackId": "6779287954",
+        "releaseTitle": "The Odyssey Begins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c6/21/25c62149-3925-9c60-4041-aad0826ac37f/mzaf_15847101589948797868.plus.aac.p.m4a",
+        "evidenceUrl": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "evidenceLabel": "Bandcamp · The Odyssey Begins · atmospheric jungle · Agit — Above the Clouds",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6779287941",
+        "appleArtistId": "1836013184",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/above-the-clouds/6779287941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Agit"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:33.471Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c6/21/25c62149-3925-9c60-4041-aad0826ac37f/mzaf_15847101589948797868.plus.aac.p.m4a",
+          "sha256": "0b95e02906fd4e0906028724d8811239d0f6daa622221ec337c8903626fb421e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67ce827553eea8cf2f34cf77877f797f4ad42b3c1ac6a8aeda9ca1b36b0fe5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.149128966985053,
+          "checkedAt": "2026-12-18T06:11:33.471Z",
+          "recordingId": "apple_music:6779287954",
+          "artist": "Agit",
+          "song": "Above the Clouds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c6/21/25c62149-3925-9c60-4041-aad0826ac37f/mzaf_15847101589948797868.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e4b73478209b4a8a2ecc4279b54c24cca7af7a5fbc7f952882f2977e7e13acb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d7848d039936de1e0794f0a31d9e9c10a77ebf4fba491e82edd9935c6ad2677",
+        "publisherSha256": "9564aee4d297704c5c4778f20ceb6ca8107768b322efdc82d69b88886abfe0eb",
+        "publisherCredit": "Agit",
+        "publisherSeconds": 354,
+        "publisherTrackUrl": "https://eabe.bandcamp.com/track/above-the-clouds-2"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Sindri J.",
+        "song": "Tear Wan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/84/9b/b8849b41-b62a-3b0f-45e6-1b91c46773f6/mzaf_10907417708692854400.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/72/25/88722526-e584-a8f6-24ce-f55f617796c2/612891077186.jpg/600x600bb.jpg",
+        "release_date": "2026-02-01",
+        "duration_sec": "234.146",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "source_url": "https://music.apple.com/us/album/tear-wan/6779287941?i=6779287955&uo=4",
+        "recording_id": "apple_music:6779287955",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Sindri J.",
+        "song": "Tear Wan",
+        "recordingUrl": "https://music.apple.com/us/album/tear-wan/6779287941?i=6779287955&uo=4",
+        "recordingId": "apple_music:6779287955",
+        "provider": "apple_music",
+        "appleTrackId": "6779287955",
+        "releaseTitle": "The Odyssey Begins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/84/9b/b8849b41-b62a-3b0f-45e6-1b91c46773f6/mzaf_10907417708692854400.plus.aac.p.m4a",
+        "evidenceUrl": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "evidenceLabel": "Bandcamp · The Odyssey Begins · atmospheric jungle · Sindri J. — Tear Wan",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6779287941",
+        "appleArtistId": "1871107526",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tear-wan/6779287941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sindri J."
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:36.984Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/84/9b/b8849b41-b62a-3b0f-45e6-1b91c46773f6/mzaf_10907417708692854400.plus.aac.p.m4a",
+          "sha256": "5c24f7f45efa869f15584f7585a31c60367786508b60de5f7cadb0f9eeda7825",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67ce827553eea8cf2f34cf77877f797f4ad42b3c1ac6a8aeda9ca1b36b0fe5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.130984513986939,
+          "checkedAt": "2026-12-18T06:11:36.984Z",
+          "recordingId": "apple_music:6779287955",
+          "artist": "Sindri J.",
+          "song": "Tear Wan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/84/9b/b8849b41-b62a-3b0f-45e6-1b91c46773f6/mzaf_10907417708692854400.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c025294a6d7677dc0f7a9b8c3080cfff086fe8e51bad98d655e59e1f631dc76f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d7848d039936de1e0794f0a31d9e9c10a77ebf4fba491e82edd9935c6ad2677",
+        "publisherSha256": "9564aee4d297704c5c4778f20ceb6ca8107768b322efdc82d69b88886abfe0eb",
+        "publisherCredit": "Sindri J.",
+        "publisherSeconds": 234,
+        "publisherTrackUrl": "https://eabe.bandcamp.com/track/tear-wan-2"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "Park Shadow",
+        "song": "Revive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/02/04/04020467-a29d-c640-81bc-d8859d9db85e/mzaf_1079460255551128194.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/72/25/88722526-e584-a8f6-24ce-f55f617796c2/612891077186.jpg/600x600bb.jpg",
+        "release_date": "2025-12-20",
+        "duration_sec": "362.927",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "source_url": "https://music.apple.com/us/album/revive/6779287941?i=6779288077&uo=4",
+        "recording_id": "apple_music:6779288077",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "Park Shadow",
+        "song": "Revive",
+        "recordingUrl": "https://music.apple.com/us/album/revive/6779287941?i=6779288077&uo=4",
+        "recordingId": "apple_music:6779288077",
+        "provider": "apple_music",
+        "appleTrackId": "6779288077",
+        "releaseTitle": "The Odyssey Begins",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/02/04/04020467-a29d-c640-81bc-d8859d9db85e/mzaf_1079460255551128194.plus.aac.p.m4a",
+        "evidenceUrl": "https://eabe.bandcamp.com/album/the-odyssey-begins",
+        "evidenceLabel": "Bandcamp · The Odyssey Begins · atmospheric jungle · Park Shadow — Revive",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6779287941",
+        "appleArtistId": "1632317115",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/revive/6779287941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Park Shadow"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:11:36.975Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/02/04/04020467-a29d-c640-81bc-d8859d9db85e/mzaf_1079460255551128194.plus.aac.p.m4a",
+          "sha256": "dba570c5576f0eb290ab63643bbc8161653d3cb01e0bdefcc8f8e42d37e087fc",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67ce827553eea8cf2f34cf77877f797f4ad42b3c1ac6a8aeda9ca1b36b0fe5e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.341299348000678,
+          "checkedAt": "2026-12-18T06:11:36.975Z",
+          "recordingId": "apple_music:6779288077",
+          "artist": "Park Shadow",
+          "song": "Revive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/02/04/04020467-a29d-c640-81bc-d8859d9db85e/mzaf_1079460255551128194.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0cfc7c546e98755e52641b88ddc29b69208a85d0138d143aae7699063ee1f18b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9d7848d039936de1e0794f0a31d9e9c10a77ebf4fba491e82edd9935c6ad2677",
+        "publisherSha256": "9564aee4d297704c5c4778f20ceb6ca8107768b322efdc82d69b88886abfe0eb",
+        "publisherCredit": "Park Shadow",
+        "publisherSeconds": 362,
+        "publisherTrackUrl": "https://eabe.bandcamp.com/track/revive"
+      }
+    },
+    {
+      "row": {
+        "style": "atmospheric_jungle",
+        "artist": "DJ BÜCK",
+        "song": "Stellar City — Racing Atmospheric Jungle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/83/a7/7483a7e5-8f88-13ef-e27b-3c828cc5a667/mzaf_2919715287392164686.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/03/f3/0e03f35d-203b-40bd-7018-aa3217cda3d4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-07-29",
+        "duration_sec": "214.8",
+        "artist_genre": "atmospheric jungle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/stellar-city-racing-atmospheric-jungle/6796093674?i=6796093675&uo=4",
+        "source_url": "https://music.apple.com/gb/album/stellar-city-racing-atmospheric-jungle/6796093674?i=6796093675&uo=4",
+        "recording_id": "apple_music:6796093675",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "atmospheric_jungle",
+        "artist": "DJ BÜCK",
+        "song": "Stellar City — Racing Atmospheric Jungle",
+        "recordingUrl": "https://music.apple.com/gb/album/stellar-city-racing-atmospheric-jungle/6796093674?i=6796093675&uo=4",
+        "recordingId": "apple_music:6796093675",
+        "provider": "apple_music",
+        "appleTrackId": "6796093675",
+        "releaseTitle": "Junglist Circuit 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/83/a7/7483a7e5-8f88-13ef-e27b-3c828cc5a667/mzaf_2919715287392164686.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/stellar-city-racing-atmospheric-jungle/6796093674?i=6796093675&uo=4",
+        "evidenceLabel": "Apple Music · Junglist Circuit 2 · Stellar City — Racing Atmospheric Jungle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6796093674",
+        "appleArtistId": "6791732901",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/stellar-city-racing-atmospheric-jungle/6796093674",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ BÜCK"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:58.102Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/83/a7/7483a7e5-8f88-13ef-e27b-3c828cc5a667/mzaf_2919715287392164686.plus.aac.p.m4a",
+          "sha256": "3aa034df7028b0f44b60070c3b745ed29e7ec504ac6b09c1df0b82d8a41a30c1",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bd629ea0e36959f65730b2f1820f24caa6edbace1419361e62fee209a394838f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1359403610140153,
+          "checkedAt": "2026-12-18T06:03:58.102Z",
+          "recordingId": "apple_music:6796093675",
+          "artist": "DJ BÜCK",
+          "song": "Stellar City — Racing Atmospheric Jungle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/83/a7/7483a7e5-8f88-13ef-e27b-3c828cc5a667/mzaf_2919715287392164686.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54d1372da0d3e39a42d65c5bcee4acc438e0fe16ac4017d8634bb6e20973b2e7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "6222a43c23f9263058aeddfc566046731ffc697979d2e016bae24272113e3934"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:19:23.302Z",
+  "checkedAt": "2026-12-18T06:11:40.512Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6764618109",

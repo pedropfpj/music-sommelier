@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient_techno",
-  "checkedAt": "2026-12-18T05:18:58.103Z",
+  "checkedAt": "2026-12-18T06:14:52.251Z",
   "records": [
     {
       "row": {
@@ -6695,6 +6695,456 @@
         "anchorRecordingId": "apple_music:925906287",
         "anchorArtistName": "Ultramarine",
         "anchorTrackName": "Stella"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Sun Electric",
+        "song": "Beauty O'locco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/2c/4d/a92c4d02-23a3-1495-ef65-e3eb1fc6f8a7/mzaf_10852606103399522197.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/cb/86/df/cb86df15-5d43-b2b6-0b43-1fe58a64bc07/cover.jpg/600x600bb.jpg",
+        "release_date": "1992-12-29",
+        "duration_sec": "354.324",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://clone.nl/item54235.html",
+        "source_url": "https://music.apple.com/us/album/beauty-olocco/1115727391?i=1115729445&uo=4",
+        "recording_id": "apple_music:1115729445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Sun Electric",
+        "song": "Beauty O'locco",
+        "recordingUrl": "https://music.apple.com/us/album/beauty-olocco/1115727391?i=1115729445&uo=4",
+        "recordingId": "apple_music:1115729445",
+        "provider": "apple_music",
+        "appleTrackId": "1115729445",
+        "releaseTitle": "Kitchen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/2c/4d/a92c4d02-23a3-1495-ef65-e3eb1fc6f8a7/mzaf_10852606103399522197.plus.aac.p.m4a",
+        "evidenceUrl": "https://clone.nl/item54235.html",
+        "evidenceLabel": "De:tuned · Ambient Techno artists DE:10.02 · Sun Electric · Kitchen",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1115727391",
+        "appleArtistId": "40725194",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/beauty-olocco/1115727391",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sun Electric"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:49.677Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/2c/4d/a92c4d02-23a3-1495-ef65-e3eb1fc6f8a7/mzaf_10852606103399522197.plus.aac.p.m4a",
+          "sha256": "a5a3a2b506aca27c31495ffd08aea6dd57a3972ada8680d50893a276b05439c8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dd53acd35334065705ba4e3edfcd4ae117419afc09f83477678fec90e4a38671",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3301229480017107,
+          "checkedAt": "2026-12-18T06:14:49.677Z",
+          "recordingId": "apple_music:1115729445",
+          "artist": "Sun Electric",
+          "song": "Beauty O'locco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/2c/4d/a92c4d02-23a3-1495-ef65-e3eb1fc6f8a7/mzaf_10852606103399522197.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "259e7913271eb94182da6c395674019de172837942c05cdf6ff2c2339758e2ee",
+          "playbackRate": 3
+        },
+        "metadataSha256": "af4722af3d6bd7bf445d320f828c3fc96165f56e79243a45341b195334586a6e"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Higher Intelligence Agency",
+        "song": "Spectral",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/df/60/d4df6017-6199-a71f-f5e8-57424132ffa6/mzaf_6381401653162011894.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/dd/3d/bbdd3d7c-eae2-eef9-86c9-65184f504017/5050580993228.png/600x600bb.jpg",
+        "release_date": "1993-01-01",
+        "duration_sec": "421.0",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/ambient-techno-ma0000012032/artists",
+        "source_url": "https://music.apple.com/us/album/spectral/157212562?i=157212675&uo=4",
+        "recording_id": "apple_music:157212675",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Higher Intelligence Agency",
+        "song": "Spectral",
+        "recordingUrl": "https://music.apple.com/us/album/spectral/157212562?i=157212675&uo=4",
+        "recordingId": "apple_music:157212675",
+        "provider": "apple_music",
+        "appleTrackId": "157212675",
+        "releaseTitle": "Colourform",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/df/60/d4df6017-6199-a71f-f5e8-57424132ffa6/mzaf_6381401653162011894.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/ambient-techno-ma0000012032/artists",
+        "evidenceLabel": "AllMusic · Ambient Techno · Higher Intelligence Agency · Colourform",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "157212562",
+        "appleArtistId": "35757906",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/spectral/157212562",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Higher Intelligence Agency"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:47.502Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/df/60/d4df6017-6199-a71f-f5e8-57424132ffa6/mzaf_6381401653162011894.plus.aac.p.m4a",
+          "sha256": "839238a3cf169e388fa181620dadd7a3de34217b8d15925f48d6337ea22a4958",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "97e22df4c086825f13695decd34277940b4b2b2e58615de1407fee07567de007",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2034810170157364,
+          "checkedAt": "2026-12-18T06:14:47.502Z",
+          "recordingId": "apple_music:157212675",
+          "artist": "Higher Intelligence Agency",
+          "song": "Spectral",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/df/60/d4df6017-6199-a71f-f5e8-57424132ffa6/mzaf_6381401653162011894.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a14491cb0bd97d7c854be390c82f86904b6c42f0f7e2fe313d110758e08edf30",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1d4521d73c9e4973ec29541e9a24803b6a9b221f4e2e022c829853ed416c51c9"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Voices from The Lake",
+        "song": "Vega",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/8e/df/998edf2f-ece5-3dba-eea5-760248b59c21/mzaf_9427000429612791331.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0b/f1/88/0bf188bf-0adf-5900-6907-d08da1f9205e/8720246793116.jpg/600x600bb.jpg",
+        "release_date": "2023-04-17",
+        "duration_sec": "515.51",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/artist/voices-from-the-lake-mn0002839257",
+        "source_url": "https://music.apple.com/gb/album/vega/1679051624?i=1679052106&uo=4",
+        "recording_id": "apple_music:1679052106",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Voices from The Lake",
+        "song": "Vega",
+        "recordingUrl": "https://music.apple.com/gb/album/vega/1679051624?i=1679052106&uo=4",
+        "recordingId": "apple_music:1679052106",
+        "provider": "apple_music",
+        "appleTrackId": "1679052106",
+        "releaseTitle": "Voices from the Lake (2023 Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/8e/df/998edf2f-ece5-3dba-eea5-760248b59c21/mzaf_9427000429612791331.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/artist/voices-from-the-lake-mn0002839257",
+        "evidenceLabel": "AllMusic · Ambient Techno · Voices from The Lake · Voices from the Lake (2023 Edition)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1679051624",
+        "appleArtistId": "445466424",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/vega/1679051624",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Voices from The Lake"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:52.251Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/8e/df/998edf2f-ece5-3dba-eea5-760248b59c21/mzaf_9427000429612791331.plus.aac.p.m4a",
+          "sha256": "a13a87e469925d5bea21fd108ad67ce5f2270687ea3a0de9c62c23fe473b8fae",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000998,
+            "pcmBytes": 10584352
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "52aa1fb0bb6782bd1267052be9d9ea37cdbc44aceecfac43bf197c6aa501b5a8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3696502140000253,
+          "checkedAt": "2026-12-18T06:14:52.251Z",
+          "recordingId": "apple_music:1679052106",
+          "artist": "Voices from The Lake",
+          "song": "Vega",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/8e/df/998edf2f-ece5-3dba-eea5-760248b59c21/mzaf_9427000429612791331.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab5b60a17692480bbf5d832d405e6f36af2362626e5adbf7405f120630e39852",
+          "playbackRate": 3
+        },
+        "metadataSha256": "858277f1086af9b74624b6e2825a24e77fbf60ee7b6486859808d29755080b09"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "The Black Dog",
+        "song": "Riphead v2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/2f/27/c52f2766-db8b-efd8-5f13-b9e50ca8e99d/mzaf_18189240117283283456.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/07/e8/3d/mzi.sqygxsvw.tif/600x600bb.jpg",
+        "release_date": "2006-05-07",
+        "duration_sec": "482.333",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/ambient-techno-ma0000012032/artists",
+        "source_url": "https://music.apple.com/gb/album/riphead-v2/203885083?i=203885137&uo=4",
+        "recording_id": "apple_music:203885137",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "The Black Dog",
+        "song": "Riphead v2",
+        "recordingUrl": "https://music.apple.com/gb/album/riphead-v2/203885083?i=203885137&uo=4",
+        "recordingId": "apple_music:203885137",
+        "provider": "apple_music",
+        "appleTrackId": "203885137",
+        "releaseTitle": "Soma Compilation 2006",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/2f/27/c52f2766-db8b-efd8-5f13-b9e50ca8e99d/mzaf_18189240117283283456.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/ambient-techno-ma0000012032/artists",
+        "evidenceLabel": "AllMusic · Ambient Techno · The Black Dog · Soma Compilation 2006",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "203885083",
+        "appleArtistId": "137162588",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/riphead-v2/203885083",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Black Dog"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:47.414Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/2f/27/c52f2766-db8b-efd8-5f13-b9e50ca8e99d/mzaf_18189240117283283456.plus.aac.p.m4a",
+          "sha256": "882fcd798619e086e3cf99cb68857aecd537a1ae8df8907b3595363b3c780c85",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8618897dcf851f1f8ead8199602923f69d7a1080882caec5d0a15201b3187de5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.197453891970465,
+          "checkedAt": "2026-12-18T06:14:47.414Z",
+          "recordingId": "apple_music:203885137",
+          "artist": "The Black Dog",
+          "song": "Riphead v2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c5/2f/27/c52f2766-db8b-efd8-5f13-b9e50ca8e99d/mzaf_18189240117283283456.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c3121a83e85e62a8d639fb6689bd2347873fc6b0f91645b8a93951ec94181a5e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cceec58d7eea5c11cebd1f2d33b6cec8e7789112f80d4bf847283237ac4da491"
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Autechre",
+        "song": "Crystel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/05/c9/a905c9f1-565e-2c68-6f50-501d4afc9b18/mzaf_13001817624962923026.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ac/a1/cb/aca1cbf4-cb98-888d-c2aa-d579d5d6b384/0801061000639.png/600x600bb.jpg",
+        "release_date": "1992-07-06",
+        "duration_sec": "277.44",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://warprecords.bandcamp.com/album/artificial-intelligence",
+        "source_url": "https://music.apple.com/us/album/crystel/303978999?i=303979100&uo=4",
+        "recording_id": "apple_music:303979100",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Autechre",
+        "song": "Crystel",
+        "recordingUrl": "https://music.apple.com/us/album/crystel/303978999?i=303979100&uo=4",
+        "recordingId": "apple_music:303979100",
+        "provider": "apple_music",
+        "appleTrackId": "303979100",
+        "releaseTitle": "Artificial Intelligence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/05/c9/a905c9f1-565e-2c68-6f50-501d4afc9b18/mzaf_13001817624962923026.plus.aac.p.m4a",
+        "evidenceUrl": "https://warprecords.bandcamp.com/album/artificial-intelligence",
+        "evidenceLabel": "Artificial Intelligence · Autechre — Crystel",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "303978999",
+        "appleArtistId": "4526913",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/crystel/303978999",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Autechre"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:03.031Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/05/c9/a905c9f1-565e-2c68-6f50-501d4afc9b18/mzaf_13001817624962923026.plus.aac.p.m4a",
+          "sha256": "303a95d0a5fc5871f78cdab543395e87353ddfa4faf65662ac09df20f0502f0e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "451cbd3213238a674668a26b99325ef3e9abe4db52df2bbfec16982aa2dec172",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3011362860134894,
+          "checkedAt": "2026-12-18T06:09:03.031Z",
+          "recordingId": "apple_music:303979100",
+          "artist": "Autechre",
+          "song": "Crystel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/05/c9/a905c9f1-565e-2c68-6f50-501d4afc9b18/mzaf_13001817624962923026.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4c1c1a92e612e96f60c07234933a94dbb14f79c5627d6a3bd62e681d3452080",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
       }
     }
   ],

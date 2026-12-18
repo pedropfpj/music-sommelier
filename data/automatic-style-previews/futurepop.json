@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "futurepop",
-  "checkedAt": "2026-12-18T05:19:28.419Z",
+  "checkedAt": "2026-12-18T06:18:24.840Z",
   "records": [
     {
       "row": {
@@ -6464,6 +6464,1176 @@
         "anchorRecordingId": "apple_music:6804785674",
         "anchorArtistName": "mind.in.a.box",
         "anchorTrackName": "Rebuild"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Iris",
+        "song": "Vacant",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/dc/d7/81/dcd78159-22fa-17d6-7e1e-a9a445275e34/mzaf_6456494488650914395.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/93/99/91/9399912b-1f42-bd67-20b1-8273ba6a48f2/1437.jpg/600x600bb.jpg",
+        "release_date": "2001-03-28",
+        "duration_sec": "287.973",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/vacant/1555450756?i=1555451054&uo=4",
+        "recording_id": "apple_music:1555451054",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Iris",
+        "song": "Vacant",
+        "recordingUrl": "https://music.apple.com/us/album/vacant/1555450756?i=1555451054&uo=4",
+        "recordingId": "apple_music:1555451054",
+        "provider": "apple_music",
+        "appleTrackId": "1555451054",
+        "releaseTitle": "Awakening",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/dc/d7/81/dcd78159-22fa-17d6-7e1e-a9a445275e34/mzaf_6456494488650914395.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Iris · Awakening",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555450756",
+        "appleArtistId": "934803875",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vacant/1555450756",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Iris"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:40.812Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/dc/d7/81/dcd78159-22fa-17d6-7e1e-a9a445275e34/mzaf_6456494488650914395.plus.aac.p.m4a",
+          "sha256": "82734ae7903f6075fef7d01801190ae9620695abf2aac0f280ce67b13f2db905",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "122d774648894c432d0216b69b508bdc307489d079ad10a07993a2f4d4f08910",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.333418302016504,
+          "checkedAt": "2026-12-18T06:17:40.812Z",
+          "recordingId": "apple_music:1555451054",
+          "artist": "Iris",
+          "song": "Vacant",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/dc/d7/81/dcd78159-22fa-17d6-7e1e-a9a445275e34/mzaf_6456494488650914395.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5c969943b467bad2c6f687263ef8aac08570cf854cbfff7ab3153176fddf55a4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f1ca32bce6d0bf9776a6f63c21ff22639399077225fbcb624aa258fde50f7e01"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Pride and Fall",
+        "song": "Elements of Silence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/1d/3e/41/1d3e41b3-edbb-58fc-aa7a-907171da4116/mzaf_369350865107837190.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/22/82/31/2282317d-6170-160b-7265-1093ca0c9b64/1549.jpg/600x600bb.jpg",
+        "release_date": "2006-01-20",
+        "duration_sec": "330.16",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/elements-of-silence/1555477094?i=1555477207&uo=4",
+        "recording_id": "apple_music:1555477207",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Pride and Fall",
+        "song": "Elements of Silence",
+        "recordingUrl": "https://music.apple.com/us/album/elements-of-silence/1555477094?i=1555477207&uo=4",
+        "recordingId": "apple_music:1555477207",
+        "provider": "apple_music",
+        "appleTrackId": "1555477207",
+        "releaseTitle": "Elements of Silence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/1d/3e/41/1d3e41b3-edbb-58fc-aa7a-907171da4116/mzaf_369350865107837190.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Pride and Fall · Elements of Silence",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555477094",
+        "appleArtistId": "79616186",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/elements-of-silence/1555477094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pride and Fall"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:22.011Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/1d/3e/41/1d3e41b3-edbb-58fc-aa7a-907171da4116/mzaf_369350865107837190.plus.aac.p.m4a",
+          "sha256": "6317932a9e44360861a30899e1edc3e4154ee3579f9d5dea69cdf10c377b6f6e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "430898bb7542d73b721f95d975bd6312211d83bbf652bc5adf94b32259c21d7a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1510245459824753,
+          "checkedAt": "2026-12-18T06:18:22.011Z",
+          "recordingId": "apple_music:1555477207",
+          "artist": "Pride and Fall",
+          "song": "Elements of Silence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/1d/3e/41/1d3e41b3-edbb-58fc-aa7a-907171da4116/mzaf_369350865107837190.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "50b11e16b5e02f98f0f25e732cd36fc15f67ab4f899744b3fa6b666cf3ea5c50",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "NamNamBulu",
+        "song": "Memories",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c3/79/c2/c379c2d5-4361-9b80-920f-69a47439fa62/mzaf_14955267346969034220.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/bc/a6/8fbca621-182a-dff4-245f-1326e10bf943/cover_4064832990089.jpg/600x600bb.jpg",
+        "release_date": "2001-03-28",
+        "duration_sec": "362.453",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/memories/1623996099?i=1623996100&uo=4",
+        "recording_id": "apple_music:1623996100",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "NamNamBulu",
+        "song": "Memories",
+        "recordingUrl": "https://music.apple.com/us/album/memories/1623996099?i=1623996100&uo=4",
+        "recordingId": "apple_music:1623996100",
+        "provider": "apple_music",
+        "appleTrackId": "1623996100",
+        "releaseTitle": "Distances",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c3/79/c2/c379c2d5-4361-9b80-920f-69a47439fa62/mzaf_14955267346969034220.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · NamNamBulu · Distances",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623996099",
+        "appleArtistId": "7575952",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/memories/1623996099",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NamNamBulu"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:24.312Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c3/79/c2/c379c2d5-4361-9b80-920f-69a47439fa62/mzaf_14955267346969034220.plus.aac.p.m4a",
+          "sha256": "e85651acaec516764204501049702a914fe560c2c4dfb5a29fc448dc05dbf7b4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e0483e1125e0b6b4d8bee5a59f3a5d56ce579b27cf5986af1961f3149a509cbc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1399003039665825,
+          "checkedAt": "2026-12-18T06:18:24.312Z",
+          "recordingId": "apple_music:1623996100",
+          "artist": "NamNamBulu",
+          "song": "Memories",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c3/79/c2/c379c2d5-4361-9b80-920f-69a47439fa62/mzaf_14955267346969034220.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "129de14946efb865bbe6c7104a452099142c9265bdd8868bd2c0ef8ece0db6b9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Solitary Experiments",
+        "song": "Delight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/80/d3/1080d3ea-1fa7-84e4-6a9d-84c07c56f9c4/mzaf_17003589500662679447.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/8d/7e/d48d7e35-a6ca-9bbc-7cf0-37685ecb0f45/cover.jpg/600x600bb.jpg",
+        "release_date": "2005-09-12",
+        "duration_sec": "268.707",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/delight/1675732012?i=1675732022&uo=4",
+        "recording_id": "apple_music:1675732022",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Solitary Experiments",
+        "song": "Delight",
+        "recordingUrl": "https://music.apple.com/us/album/delight/1675732012?i=1675732022&uo=4",
+        "recordingId": "apple_music:1675732022",
+        "provider": "apple_music",
+        "appleTrackId": "1675732022",
+        "releaseTitle": "Mind over Matter",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/80/d3/1080d3ea-1fa7-84e4-6a9d-84c07c56f9c4/mzaf_17003589500662679447.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Solitary Experiments · Mind over Matter",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1675732012",
+        "appleArtistId": "100584807",
+        "applePrimaryGenre": "Goth Rock",
+        "metadataUrl": "https://music.apple.com/us/album/delight/1675732012",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Solitary Experiments"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:24.794Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/80/d3/1080d3ea-1fa7-84e4-6a9d-84c07c56f9c4/mzaf_17003589500662679447.plus.aac.p.m4a",
+          "sha256": "cfe758324b29b9d2e045711f7267c5d1072d126b2552265730e7bca7ea888726",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b75e85d9d6f83b86f53bb80e3f3acd65e4d996ff978f5325e59274b6d0e41897",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3118059620064466,
+          "checkedAt": "2026-12-18T06:18:24.794Z",
+          "recordingId": "apple_music:1675732022",
+          "artist": "Solitary Experiments",
+          "song": "Delight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/80/d3/1080d3ea-1fa7-84e4-6a9d-84c07c56f9c4/mzaf_17003589500662679447.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0b85dbe9282fe96dbbb8c94155abd41d6f9c782943a6b5cf6d60cbef71696b90",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Frozen Plasma",
+        "song": "Earthling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/1c/62/861c62e5-3457-fd2c-1953-67e4872a3932/mzaf_15918555832295471966.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/14/7a/b9147adf-9f19-a8c2-672d-c5fc74baf903/cover.jpg/600x600bb.jpg",
+        "release_date": "2009-01-01",
+        "duration_sec": "333.573",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/earthling/1848841980?i=1848842212&uo=4",
+        "recording_id": "apple_music:1848842212",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Frozen Plasma",
+        "song": "Earthling",
+        "recordingUrl": "https://music.apple.com/us/album/earthling/1848841980?i=1848842212&uo=4",
+        "recordingId": "apple_music:1848842212",
+        "provider": "apple_music",
+        "appleTrackId": "1848842212",
+        "releaseTitle": "Monumentum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/1c/62/861c62e5-3457-fd2c-1953-67e4872a3932/mzaf_15918555832295471966.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Frozen Plasma · Monumentum",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1848841980",
+        "appleArtistId": "161066497",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/earthling/1848841980",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frozen Plasma"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:41.572Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/1c/62/861c62e5-3457-fd2c-1953-67e4872a3932/mzaf_15918555832295471966.plus.aac.p.m4a",
+          "sha256": "c9c374c41a6f6bfb9d9f7bce4c88b003c7b1ef8ce1be8d27465ebbf44ca01a74",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "db4e0cedaf76656bc78d9bd312c10ed016983f4df614068374a80f3acdf09fb0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309906600015738,
+          "checkedAt": "2026-12-18T06:17:41.572Z",
+          "recordingId": "apple_music:1848842212",
+          "artist": "Frozen Plasma",
+          "song": "Earthling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/1c/62/861c62e5-3457-fd2c-1953-67e4872a3932/mzaf_15918555832295471966.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b0a36c2203e5ebe88fb869a790d65098a174be3e6d29bd8a029f0efd73bb324f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7606995d29965b4015acf6864253e56964910cee255dbfe8c4c119319d14c109"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Ayria",
+        "song": "The Gun Song (Shooting Blanks)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/cb/aa/e6cbaa53-2401-6c21-8341-dd3e3526714a/mzaf_14497018942533646265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/41/b1/1a/mzi.sdooetbb.jpg/600x600bb.jpg",
+        "release_date": "2006-09-19",
+        "duration_sec": "280.627",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/the-gun-song-shooting-blanks/200569499?i=200570783&uo=4",
+        "recording_id": "apple_music:200570783",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Ayria",
+        "song": "The Gun Song (Shooting Blanks)",
+        "recordingUrl": "https://music.apple.com/us/album/the-gun-song-shooting-blanks/200569499?i=200570783&uo=4",
+        "recordingId": "apple_music:200570783",
+        "provider": "apple_music",
+        "appleTrackId": "200570783",
+        "releaseTitle": "Re: Connected 2.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/cb/aa/e6cbaa53-2401-6c21-8341-dd3e3526714a/mzaf_14497018942533646265.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Ayria · Re: Connected 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "200569499",
+        "appleArtistId": "112212166",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-gun-song-shooting-blanks/200569499",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ayria"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:41.788Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/cb/aa/e6cbaa53-2401-6c21-8341-dd3e3526714a/mzaf_14497018942533646265.plus.aac.p.m4a",
+          "sha256": "84a108ac42c44a98e419219c236cd1989d9ae6072116840e8344c169300b6a39",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d20401dfc40006a7d7038edceb03d84fc1cbef248eb40a1e0d355eb157c68439",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2005496190103937,
+          "checkedAt": "2026-12-18T06:17:41.788Z",
+          "recordingId": "apple_music:200570783",
+          "artist": "Ayria",
+          "song": "The Gun Song (Shooting Blanks)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/cb/aa/e6cbaa53-2401-6c21-8341-dd3e3526714a/mzaf_14497018942533646265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2f80c43633da99dcba30d8f12d344427c132020aee3f6d6d3d0b5a683b85ee3a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "60bbc03c007ba05511aa1f4f9ec001356b817ceea1c1b63a1cd4015d13edd40b"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Syrian",
+        "song": "Supernova",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/76/b8/0b/76b80bf7-155c-624f-0cca-25af019d4ffb/mzaf_2180581676463196170.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/83/e7/7c/mzi.qyophboe.tif/600x600bb.jpg",
+        "release_date": "2007-03-26",
+        "duration_sec": "366.0",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.spacetalk.net/",
+        "source_url": "https://music.apple.com/us/album/supernova/251303047?i=251303053&uo=4",
+        "recording_id": "apple_music:251303053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Syrian",
+        "song": "Supernova",
+        "recordingUrl": "https://music.apple.com/us/album/supernova/251303047?i=251303053&uo=4",
+        "recordingId": "apple_music:251303053",
+        "provider": "apple_music",
+        "appleTrackId": "251303053",
+        "releaseTitle": "Alien Nation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/76/b8/0b/76b80bf7-155c-624f-0cca-25af019d4ffb/mzaf_2180581676463196170.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.spacetalk.net/",
+        "evidenceLabel": "Syrian · Official artist site · Futurepop · Syrian · Alien Nation",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "251303047",
+        "appleArtistId": "6374785",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/supernova/251303047",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Syrian"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:24.840Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/76/b8/0b/76b80bf7-155c-624f-0cca-25af019d4ffb/mzaf_2180581676463196170.plus.aac.p.m4a",
+          "sha256": "0c2da0ac0a3c76106f99b540ce9e363d2639691f6fccfa5cf4bd1044d5a40b4c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7106dcd4f32623437175dd40e07deb1a263fdb85ef16e20f89ac7507da1e877e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199067455988163,
+          "checkedAt": "2026-12-18T06:18:24.840Z",
+          "recordingId": "apple_music:251303053",
+          "artist": "Syrian",
+          "song": "Supernova",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/76/b8/0b/76b80bf7-155c-624f-0cca-25af019d4ffb/mzaf_2180581676463196170.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57f7021686ef7168850ccb49188e3c11d1659d5355307341c15f282e263da897",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Neuroticfish",
+        "song": "Velocity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/aa/0b/13aa0b08-57f5-b518-6f98-868b415b9ff0/mzaf_9863609733765840017.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/2b/cd/78/mzi.kyjetazw.jpg/600x600bb.jpg",
+        "release_date": "2008-07-08",
+        "duration_sec": "299.627",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/velocity/286294279?i=286294643&uo=4",
+        "recording_id": "apple_music:286294643",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Neuroticfish",
+        "song": "Velocity",
+        "recordingUrl": "https://music.apple.com/us/album/velocity/286294279?i=286294643&uo=4",
+        "recordingId": "apple_music:286294643",
+        "provider": "apple_music",
+        "appleTrackId": "286294643",
+        "releaseTitle": "A Greater Good - History 1998-2008",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/aa/0b/13aa0b08-57f5-b518-6f98-868b415b9ff0/mzaf_9863609733765840017.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Neuroticfish · A Greater Good - History 1998-2008",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "286294279",
+        "appleArtistId": "15661182",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/velocity/286294279",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Neuroticfish"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:21.339Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/aa/0b/13aa0b08-57f5-b518-6f98-868b415b9ff0/mzaf_9863609733765840017.plus.aac.p.m4a",
+          "sha256": "b2d467436bfebb6a7658ff2102444cf69402eb0e42f21c4940518377d8bbac0a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "225de3319b62c8d56162aa402ce01e7deb06a8a6fbd12515033471ee0e4445b7",
+          "width": 600,
+          "height": 597,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.182080789003679,
+          "checkedAt": "2026-12-18T06:18:21.339Z",
+          "recordingId": "apple_music:286294643",
+          "artist": "Neuroticfish",
+          "song": "Velocity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/aa/0b/13aa0b08-57f5-b518-6f98-868b415b9ff0/mzaf_9863609733765840017.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2f026fdd856452b92f83497ccb34b4a8f19bd4e07dfeae3102e613f1011ad4d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Seabound",
+        "song": "Scorch the Ground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/81/99/e38199a6-1def-6083-7a60-1a232ff20df1/mzaf_15780707379936603423.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/41/0b/27/mzi.cwctzshj.jpg/600x600bb.jpg",
+        "release_date": "2006-10-27",
+        "duration_sec": "256.733",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/scorch-the-ground/413204836?i=413204839&uo=4",
+        "recording_id": "apple_music:413204839",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Seabound",
+        "song": "Scorch the Ground",
+        "recordingUrl": "https://music.apple.com/us/album/scorch-the-ground/413204836?i=413204839&uo=4",
+        "recordingId": "apple_music:413204839",
+        "provider": "apple_music",
+        "appleTrackId": "413204839",
+        "releaseTitle": "Double-Crosser",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/81/99/e38199a6-1def-6083-7a60-1a232ff20df1/mzaf_15780707379936603423.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Seabound · Double-Crosser",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "413204836",
+        "appleArtistId": "59425629",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/scorch-the-ground/413204836",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Seabound"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:21.677Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/81/99/e38199a6-1def-6083-7a60-1a232ff20df1/mzaf_15780707379936603423.plus.aac.p.m4a",
+          "sha256": "19d986b026fc6ddf27893dd89b313995916095fdb2a87c3269dc642f76eed0ff",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b4344f0869b583016f074f31494248170ea7642dd93d35f5d71713f16c64d68",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1798726040174743,
+          "checkedAt": "2026-12-18T06:18:21.677Z",
+          "recordingId": "apple_music:413204839",
+          "artist": "Seabound",
+          "song": "Scorch the Ground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/81/99/e38199a6-1def-6083-7a60-1a232ff20df1/mzaf_15780707379936603423.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83915938746fbccda7c97aa21da07f98b0213c4e121f9aed4194b64c6bbb76fa",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Imperative Reaction",
+        "song": "As We Fall",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/fc/76/42fc76e8-3c72-afe7-1c75-4f684e2e210f/mzaf_10917176772197578446.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d0/21/d8/d021d8b7-d3c6-e477-2667-8900e0a7c531/782388045865_Cover.jpg/600x600bb.jpg",
+        "release_date": "2006-11-07",
+        "duration_sec": "274.587",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/as-we-fall/413207015?i=413207026&uo=4",
+        "recording_id": "apple_music:413207026",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Imperative Reaction",
+        "song": "As We Fall",
+        "recordingUrl": "https://music.apple.com/us/album/as-we-fall/413207015?i=413207026&uo=4",
+        "recordingId": "apple_music:413207026",
+        "provider": "apple_music",
+        "appleTrackId": "413207026",
+        "releaseTitle": "As We Fall",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/fc/76/42fc76e8-3c72-afe7-1c75-4f684e2e210f/mzaf_10917176772197578446.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Imperative Reaction · As We Fall",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "413207015",
+        "appleArtistId": "56766438",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/as-we-fall/413207015",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Imperative Reaction"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:24.417Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/fc/76/42fc76e8-3c72-afe7-1c75-4f684e2e210f/mzaf_10917176772197578446.plus.aac.p.m4a",
+          "sha256": "67a3a13e9a9b22b9f7e8009d3bd7445e458a3cdf5a9f34fd27e413ec2dc3c574",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "904d2ac7eeced86a0b8c4ca4066d906b7b18a816b71e0239bbc70067bb83ec9c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2077781560284753,
+          "checkedAt": "2026-12-18T06:18:24.417Z",
+          "recordingId": "apple_music:413207026",
+          "artist": "Imperative Reaction",
+          "song": "As We Fall",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/fc/76/42fc76e8-3c72-afe7-1c75-4f684e2e210f/mzaf_10917176772197578446.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "771dae71ec82f9e971e40f902460ed5eeb7b1c10b1ad69aede618fb32772b746",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Informatik",
+        "song": "Perfect Stranger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/e6/ae/abe6ae9c-aefb-d8f0-d04f-481499353341/mzaf_5913117033631270188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bf/01/62/bf016210-898a-1f16-544b-9d2d5cb0e8aa/782388022163_Cover.jpg/600x600bb.jpg",
+        "release_date": "2002-04-09",
+        "duration_sec": "401.0",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/perfect-stranger/414389617?i=414389689&uo=4",
+        "recording_id": "apple_music:414389689",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Informatik",
+        "song": "Perfect Stranger",
+        "recordingUrl": "https://music.apple.com/us/album/perfect-stranger/414389617?i=414389689&uo=4",
+        "recordingId": "apple_music:414389689",
+        "provider": "apple_music",
+        "appleTrackId": "414389689",
+        "releaseTitle": "Nymphomatik",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/e6/ae/abe6ae9c-aefb-d8f0-d04f-481499353341/mzaf_5913117033631270188.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Informatik · Nymphomatik",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "414389617",
+        "appleArtistId": "79035576",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/perfect-stranger/414389617",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Informatik"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:41.869Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/e6/ae/abe6ae9c-aefb-d8f0-d04f-481499353341/mzaf_5913117033631270188.plus.aac.p.m4a",
+          "sha256": "fb8049b5ff9d31befa6ab75c7b70774a409f93ae5d6c4c031d51f2a70e56ad73",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "322fd1a6a809f8d0ff583c0123bd579220aa24b089b999e523fdb3156bb61fc5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185950522032194,
+          "checkedAt": "2026-12-18T06:17:41.869Z",
+          "recordingId": "apple_music:414389689",
+          "artist": "Informatik",
+          "song": "Perfect Stranger",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/e6/ae/abe6ae9c-aefb-d8f0-d04f-481499353341/mzaf_5913117033631270188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c13ffe54441a4cdd542b13bbbb974f2541eb0ce32b314cd573a95b6094656d82",
+          "playbackRate": 3
+        },
+        "metadataSha256": "1eeda6fef9da19b7f422e9842d6c1ebb2c771ea2c004e74681b12e8e6d644fb2"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Rotersand",
+        "song": "Merging Oceans",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/b3/1b/cfb31b10-1943-ad4e-20ab-e12ee895edfd/mzaf_7443081591916041036.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/03/52/bd035297-b3d3-ce3b-17a6-c8a9451172b9/782388035866_Cover.jpg/600x600bb.jpg",
+        "release_date": "2004-11-23",
+        "duration_sec": "456.16",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/merging-oceans/415826103?i=415826203&uo=4",
+        "recording_id": "apple_music:415826203",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Rotersand",
+        "song": "Merging Oceans",
+        "recordingUrl": "https://music.apple.com/us/album/merging-oceans/415826103?i=415826203&uo=4",
+        "recordingId": "apple_music:415826203",
+        "provider": "apple_music",
+        "appleTrackId": "415826203",
+        "releaseTitle": "Truth Is Fanatic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/b3/1b/cfb31b10-1943-ad4e-20ab-e12ee895edfd/mzaf_7443081591916041036.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Rotersand · Truth Is Fanatic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "415826103",
+        "appleArtistId": "72849790",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/merging-oceans/415826103",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rotersand"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:20.885Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/b3/1b/cfb31b10-1943-ad4e-20ab-e12ee895edfd/mzaf_7443081591916041036.plus.aac.p.m4a",
+          "sha256": "154e6272bcc4f137c7fd63c42be7951f9dc87e2e2c6d565e5887b8528e8e0573",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "07790ba2cc9b26048039f3b366fa29dbd9d68005f231c495b0667d4f19bba099",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.342867931004394,
+          "checkedAt": "2026-12-18T06:18:20.885Z",
+          "recordingId": "apple_music:415826203",
+          "artist": "Rotersand",
+          "song": "Merging Oceans",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/b3/1b/cfb31b10-1943-ad4e-20ab-e12ee895edfd/mzaf_7443081591916041036.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca700f054b78799be1bf27d701c18a08e3391f42398c3418c20abdecda2159d8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Angels & Agony",
+        "song": "Watchers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/94/c0/c894c011-c60b-0ce2-fd10-1587c77aab9f/mzaf_4638165920287906332.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/97/61/ab/9761abde-044f-65d5-81d8-b226990565e9/782388047166_Cover.jpg/600x600bb.jpg",
+        "release_date": "2007-01-26",
+        "duration_sec": "317.56",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.listchallenges.com/futurepop-music",
+        "source_url": "https://music.apple.com/us/album/watchers/415828613?i=415828651&uo=4",
+        "recording_id": "apple_music:415828651",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Angels & Agony",
+        "song": "Watchers",
+        "recordingUrl": "https://music.apple.com/us/album/watchers/415828613?i=415828651&uo=4",
+        "recordingId": "apple_music:415828651",
+        "provider": "apple_music",
+        "appleTrackId": "415828651",
+        "releaseTitle": "Unison",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/94/c0/c894c011-c60b-0ce2-fd10-1587c77aab9f/mzaf_4638165920287906332.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.listchallenges.com/futurepop-music",
+        "evidenceLabel": "Futurepop Music · Synthpop, Trance and EBM · Angels & Agony · Unison",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "415828613",
+        "appleArtistId": "78988425",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/watchers/415828613",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Angels & Agony"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:21.641Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/94/c0/c894c011-c60b-0ce2-fd10-1587c77aab9f/mzaf_4638165920287906332.plus.aac.p.m4a",
+          "sha256": "5458ceed66305b82c1c6fd7be87e1501382176f24085421ecbbdac701a646d79",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38167daf3d890b75a15aa695d7e3c724ba85a29b807bc329ad3c9545f476f49c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.327814804987864,
+          "checkedAt": "2026-12-18T06:18:21.641Z",
+          "recordingId": "apple_music:415828651",
+          "artist": "Angels & Agony",
+          "song": "Watchers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/94/c0/c894c011-c60b-0ce2-fd10-1587c77aab9f/mzaf_4638165920287906332.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1923fa488f706a1aac2257c18217513bbd83ee038be66b4c906c07c39e58a466",
+          "playbackRate": 3
+        },
+        "metadataSha256": "a1e571ba629d5c3307c340629b8c6185703ddcc49e86a8fcb63734ec3d96bf9d"
       }
     }
   ],

@@ -86,7 +86,7 @@ async function verifyReviewedStyle(style, { providers, artistsWithDepth }) {
   // This VM tests the original catalog without the web-only preview packs.
   // The web scenario and its additional playback receipts run in test-artist-depth.
   const webExtras = bundled.records.filter(({ row }) => row.source === 'style_depth_reviewed_20261210');
-  assert.equal(webExtras.length, { batida: 29, bleep_techno: 5, french_house: 15 }[style]);
+  assert.equal(webExtras.length, { batida: 30, bleep_techno: 15, french_house: 15 }[style]);
   assert.equal(bundled.records.length, expectedCount + webExtras.length);
 
   const { app, requests } = makeApp(fixture, { failure: "unavailable" });

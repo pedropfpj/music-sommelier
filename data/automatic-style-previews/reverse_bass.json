@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "reverse_bass",
-  "checkedAt": "2026-12-18T05:16:01.078Z",
+  "checkedAt": "2026-12-18T06:25:43.721Z",
   "records": [
     {
       "row": {
@@ -2442,6 +2442,996 @@
         "anchorRecordingId": "apple_music:440663900",
         "anchorArtistName": "TNT",
         "anchorTrackName": "First Match 2011"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "DJ Isaac",
+        "song": "Let There Be Hardstyle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b5/60/a5b560d9-feb4-83c7-0fd7-187cf848e588/mzaf_3572221255892518278.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/01/8e/4a/018e4a3a-331d-fec9-03fd-c24203e11b33/5407003776447.png/600x600bb.jpg",
+        "release_date": "2018-01-22",
+        "duration_sec": "196.8",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=_0gQcmlrOvQ",
+        "source_url": "https://music.apple.com/us/album/let-there-be-hardstyle/1421764941?i=1421765624&uo=4",
+        "recording_id": "apple_music:1421765624",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "DJ Isaac",
+        "song": "Let There Be Hardstyle",
+        "recordingUrl": "https://music.apple.com/us/album/let-there-be-hardstyle/1421764941?i=1421765624&uo=4",
+        "recordingId": "apple_music:1421765624",
+        "provider": "apple_music",
+        "appleTrackId": "1421765624",
+        "releaseTitle": "The Qontinent 2018",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b5/60/a5b560d9-feb4-83c7-0fd7-187cf848e588/mzaf_3572221255892518278.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=_0gQcmlrOvQ",
+        "evidenceLabel": "Q-dance · Praise The Reverse Bass · DEDIQATED · DJ Isaac · The Qontinent 2018",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1421764941",
+        "appleArtistId": "37746822",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/let-there-be-hardstyle/1421764941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Isaac"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:43.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b5/60/a5b560d9-feb4-83c7-0fd7-187cf848e588/mzaf_3572221255892518278.plus.aac.p.m4a",
+          "sha256": "8cdf864c698d31d849ead3bfbe43deeb494d4901043923421e8960e8e20e46e4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ddf58d8d1053ed2a948f7913e9383a48d4e8a889feccfd4e98e187b9aba1a1a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.359711838014135,
+          "checkedAt": "2026-12-18T06:25:43.721Z",
+          "recordingId": "apple_music:1421765624",
+          "artist": "DJ Isaac",
+          "song": "Let There Be Hardstyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/b5/60/a5b560d9-feb4-83c7-0fd7-187cf848e588/mzaf_3572221255892518278.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ec0e7540601cf5a45636a8a8ed35907d2adc85b95de5564ca1f5329d2930aa4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "83fe036cf1a32c3338ff936174388497a053a3e2d54e7cad79852880ff3fbb60"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Wildstylez",
+        "song": "Deeper Than the Ocean",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/94/f8/1794f89e-2044-c0f2-fe03-7e1834f3f801/mzaf_16502250200256081710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/74/3d/f9/743df971-3dcf-3d8b-1384-c7a4493abf2c/8715576194245_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-07-16",
+        "duration_sec": "214.4",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://podimo.com/es/shows/100-reverse-bass-hardstyle-podcast/episode/3f6e756b-291c-4909-aa32-b897ecaa9d3e",
+        "source_url": "https://music.apple.com/gb/album/deeper-than-the-ocean/1519445483?i=1519445490&uo=4",
+        "recording_id": "apple_music:1519445490",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Wildstylez",
+        "song": "Deeper Than the Ocean",
+        "recordingUrl": "https://music.apple.com/gb/album/deeper-than-the-ocean/1519445483?i=1519445490&uo=4",
+        "recordingId": "apple_music:1519445490",
+        "provider": "apple_music",
+        "appleTrackId": "1519445490",
+        "releaseTitle": "Deeper Than the Ocean - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/94/f8/1794f89e-2044-c0f2-fe03-7e1834f3f801/mzaf_16502250200256081710.plus.aac.p.m4a",
+        "evidenceUrl": "https://podimo.com/es/shows/100-reverse-bass-hardstyle-podcast/episode/3f6e756b-291c-4909-aa32-b897ecaa9d3e",
+        "evidenceLabel": "MKN · 100% Reverse Bass · Episode 56 · Wildstylez · Deeper Than the Ocean - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1519445483",
+        "appleArtistId": "411671099",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/deeper-than-the-ocean/1519445483",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wildstylez"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:43.298Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/94/f8/1794f89e-2044-c0f2-fe03-7e1834f3f801/mzaf_16502250200256081710.plus.aac.p.m4a",
+          "sha256": "0452830666e3b4f17dbfcf7d4ec0fd0b911c58a05bc5b110ad16f45272876b0e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7aa0a0e8e2ed2f756d1a261471678269053c93532e35294ba6543a799a07c34a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3658353190007424,
+          "checkedAt": "2026-12-18T06:25:43.298Z",
+          "recordingId": "apple_music:1519445490",
+          "artist": "Wildstylez",
+          "song": "Deeper Than the Ocean",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/94/f8/1794f89e-2044-c0f2-fe03-7e1834f3f801/mzaf_16502250200256081710.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "16005efc88890bbe1bd363e8b3242a3ebc6c09a9b572856594940f52257ee67e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "12b8391b9bf6a9d7162da025540ea8255b888c46e3530d153b47d715686a325a"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Kryonix",
+        "song": "Freakin' Out Reverse Bass (Reverse Bass)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6e/6c/8f6e6caa-e936-1ca5-563f-b694d817b48f/mzaf_2786715940234459521.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7d/f6/9e/7df69ed2-3738-41d4-197c-d1c44a9a630b/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-09-10",
+        "duration_sec": "206.4",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/freakin-out-reverse-bass-reverse-bass/1585307342?i=1585307343&uo=4",
+        "source_url": "https://music.apple.com/us/album/freakin-out-reverse-bass-reverse-bass/1585307342?i=1585307343&uo=4",
+        "recording_id": "apple_music:1585307343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Kryonix",
+        "song": "Freakin' Out Reverse Bass (Reverse Bass)",
+        "recordingUrl": "https://music.apple.com/us/album/freakin-out-reverse-bass-reverse-bass/1585307342?i=1585307343&uo=4",
+        "recordingId": "apple_music:1585307343",
+        "provider": "apple_music",
+        "appleTrackId": "1585307343",
+        "releaseTitle": "Freakin' Out - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6e/6c/8f6e6caa-e936-1ca5-563f-b694d817b48f/mzaf_2786715940234459521.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/freakin-out-reverse-bass-reverse-bass/1585307342?i=1585307343&uo=4",
+        "evidenceLabel": "Apple Music · Freakin' Out - Single · Freakin' Out Reverse Bass (Reverse Bass)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1585307342",
+        "appleArtistId": "1855955466",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/freakin-out-reverse-bass-reverse-bass/1585307342",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kryonix"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:40.017Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6e/6c/8f6e6caa-e936-1ca5-563f-b694d817b48f/mzaf_2786715940234459521.plus.aac.p.m4a",
+          "sha256": "04298676127c97c9d692229dbfbb4f31c535132a3348d28b59ace4d3db539953",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5540952dbbf107dca61df6ea51b21b95f3ca8276bbe53f1b0600a95d1fd8c8f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1421366969770728,
+          "checkedAt": "2026-12-18T06:07:40.017Z",
+          "recordingId": "apple_music:1585307343",
+          "artist": "Kryonix",
+          "song": "Freakin' Out Reverse Bass (Reverse Bass)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6e/6c/8f6e6caa-e936-1ca5-563f-b694d817b48f/mzaf_2786715940234459521.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22cd4e3d3214b1c569b5d37035a6430d6a1f6d3cb7dbb42669bf131f65f11458",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "HardRiot",
+        "song": "Reverse Bass Boys",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/51/5e/a5515ee6-6fe2-ed3a-54ae-40398743dfe2/mzaf_9137666353218913596.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/38/7f/7a387f37-3bc4-04ed-5c05-416e88a42609/055855819604.png/600x600bb.jpg",
+        "release_date": "2023-09-14",
+        "duration_sec": "165.4",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/reverse-bass-boys/1773209699?i=1773209701&uo=4",
+        "source_url": "https://music.apple.com/gb/album/reverse-bass-boys/1773209699?i=1773209701&uo=4",
+        "recording_id": "apple_music:1773209701",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "HardRiot",
+        "song": "Reverse Bass Boys",
+        "recordingUrl": "https://music.apple.com/gb/album/reverse-bass-boys/1773209699?i=1773209701&uo=4",
+        "recordingId": "apple_music:1773209701",
+        "provider": "apple_music",
+        "appleTrackId": "1773209701",
+        "releaseTitle": "Rebels - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/51/5e/a5515ee6-6fe2-ed3a-54ae-40398743dfe2/mzaf_9137666353218913596.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/reverse-bass-boys/1773209699?i=1773209701&uo=4",
+        "evidenceLabel": "Apple Music · Rebels - EP · Reverse Bass Boys",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1773209699",
+        "appleArtistId": "1739551094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/reverse-bass-boys/1773209699",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "HardRiot"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:39.958Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/51/5e/a5515ee6-6fe2-ed3a-54ae-40398743dfe2/mzaf_9137666353218913596.plus.aac.p.m4a",
+          "sha256": "68444f056ee6f0d734bed0c0eba51ef6aaf4fb9cdd90906dd947df2df9b5ffbf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "da83451a40feedc9eae9307664b46397aefdec23db4f2b2478d96ce31e31badf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3473306989966454,
+          "checkedAt": "2026-12-18T06:07:39.958Z",
+          "recordingId": "apple_music:1773209701",
+          "artist": "HardRiot",
+          "song": "Reverse Bass Boys",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/51/5e/a5515ee6-6fe2-ed3a-54ae-40398743dfe2/mzaf_9137666353218913596.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eb094f8a9796cb699b2999b65b4e35d5691cd61635ffa333d4e72ac14b6c1f40",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de0f1824d6e69e3dc5349081008d8d1ee81620648a200a7f8a13264610a88078"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Frontliner",
+        "song": "Praise the Reverse Bass 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/0f/0c/f70f0c91-dbfd-093b-2185-7cec8ad9c2ca/mzaf_7220586407938079407.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/89/e0/aa89e0a7-2141-e1b0-7c68-19d6a35d4fea/8719244865758.png/600x600bb.jpg",
+        "release_date": "2024-11-29",
+        "duration_sec": "130.479",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/praise-the-reverse-bass-2/1782254094?i=1782254098&uo=4",
+        "source_url": "https://music.apple.com/us/album/praise-the-reverse-bass-2/1782254094?i=1782254098&uo=4",
+        "recording_id": "apple_music:1782254098",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Frontliner",
+        "song": "Praise the Reverse Bass 2",
+        "recordingUrl": "https://music.apple.com/us/album/praise-the-reverse-bass-2/1782254094?i=1782254098&uo=4",
+        "recordingId": "apple_music:1782254098",
+        "provider": "apple_music",
+        "appleTrackId": "1782254098",
+        "releaseTitle": "Echoes of Euphoria",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/0f/0c/f70f0c91-dbfd-093b-2185-7cec8ad9c2ca/mzaf_7220586407938079407.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/praise-the-reverse-bass-2/1782254094?i=1782254098&uo=4",
+        "evidenceLabel": "Apple Music · Echoes of Euphoria · Praise the Reverse Bass 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1782254094",
+        "appleArtistId": "282296872",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/praise-the-reverse-bass-2/1782254094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frontliner"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:41.728Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/0f/0c/f70f0c91-dbfd-093b-2185-7cec8ad9c2ca/mzaf_7220586407938079407.plus.aac.p.m4a",
+          "sha256": "dc6aeb01a15f7386162918ebd7e3d1e7cc077089660afe0502814b69e4958609",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004989,
+            "pcmBytes": 10585760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dde7a866ad21fe8202b28432f1195f9bf8a585fb8346a9a6f2df2d0f4e8f0714",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3419631780083345,
+          "checkedAt": "2026-12-18T06:07:41.728Z",
+          "recordingId": "apple_music:1782254098",
+          "artist": "Frontliner",
+          "song": "Praise the Reverse Bass 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/0f/0c/f70f0c91-dbfd-093b-2185-7cec8ad9c2ca/mzaf_7220586407938079407.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66f5126ebb1bcafa013a39476e19f7b9aabcb39ae7d504037e6aef7c0acaa469",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Ed E.T & Trypdø",
+        "song": "Reverse Bass Master",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/ec/00/0cec001c-81d0-b00e-8137-d786f148fabc/mzaf_3967027183196325701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/ab/2d/7eab2dfd-7c13-6aee-efc1-d574b2db36e4/4065328751139.png/600x600bb.jpg",
+        "release_date": "2025-09-26",
+        "duration_sec": "360.0",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reverse-bass-master/1839858212?i=1839858215&uo=4",
+        "source_url": "https://music.apple.com/us/album/reverse-bass-master/1839858212?i=1839858215&uo=4",
+        "recording_id": "apple_music:1839858215",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Ed E.T & Trypdø",
+        "song": "Reverse Bass Master",
+        "recordingUrl": "https://music.apple.com/us/album/reverse-bass-master/1839858212?i=1839858215&uo=4",
+        "recordingId": "apple_music:1839858215",
+        "provider": "apple_music",
+        "appleTrackId": "1839858215",
+        "releaseTitle": "Revised Rebels, Vol. 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/ec/00/0cec001c-81d0-b00e-8137-d786f148fabc/mzaf_3967027183196325701.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reverse-bass-master/1839858212?i=1839858215&uo=4",
+        "evidenceLabel": "Apple Music · Revised Rebels, Vol. 5 · Reverse Bass Master",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1839858212",
+        "appleArtistId": "372280534",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/reverse-bass-master/1839858212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ed E.T & Trypdø"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:56.744Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/ec/00/0cec001c-81d0-b00e-8137-d786f148fabc/mzaf_3967027183196325701.plus.aac.p.m4a",
+          "sha256": "96c9507f8a4903d92656f16630e4e75208f01c89c7ee56a00c9b6a7c57533048",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.016599,
+            "pcmBytes": 10589856
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7eeea3fdd140c0deb88fbf02e9f6f370db13076ad5f7598d141f8b752a3342e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.222480402017627,
+          "checkedAt": "2026-12-18T06:16:56.744Z",
+          "recordingId": "apple_music:1839858215",
+          "artist": "Ed E.T & Trypdø",
+          "song": "Reverse Bass Master",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/ec/00/0cec001c-81d0-b00e-8137-d786f148fabc/mzaf_3967027183196325701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f5067d62d6d56c072f4682df407a3cbc060d963acaf381214a94c5f5ce96c1b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Tenko TheFallen",
+        "song": "Reverse Bass 2.0",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/9e/cb/ea9ecbd8-3ec0-17a6-66d9-57ac6b66ab78/mzaf_15095345856547148215.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/ab/24/8fab2431-f340-1102-4cbc-2721d164d377/822299824774-copy-028926b3.png/600x600bb.jpg",
+        "release_date": "2026-02-24",
+        "duration_sec": "240.327",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/reverse-bass-2-0/1891849461?i=1891849502&uo=4",
+        "source_url": "https://music.apple.com/gb/album/reverse-bass-2-0/1891849461?i=1891849502&uo=4",
+        "recording_id": "apple_music:1891849502",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Tenko TheFallen",
+        "song": "Reverse Bass 2.0",
+        "recordingUrl": "https://music.apple.com/gb/album/reverse-bass-2-0/1891849461?i=1891849502&uo=4",
+        "recordingId": "apple_music:1891849502",
+        "provider": "apple_music",
+        "appleTrackId": "1891849502",
+        "releaseTitle": "Revolution Of Mr. xMotox",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/9e/cb/ea9ecbd8-3ec0-17a6-66d9-57ac6b66ab78/mzaf_15095345856547148215.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/reverse-bass-2-0/1891849461?i=1891849502&uo=4",
+        "evidenceLabel": "Apple Music · Revolution Of Mr. xMotox · Reverse Bass 2.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1891849461",
+        "appleArtistId": "1878385802",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/reverse-bass-2-0/1891849461",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tenko TheFallen"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:37.617Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/9e/cb/ea9ecbd8-3ec0-17a6-66d9-57ac6b66ab78/mzaf_15095345856547148215.plus.aac.p.m4a",
+          "sha256": "b9281d562ca2c4591bd47bd67f1852b7b94baf2c360da4fee79bd5b236d52633",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "32da5b5a2049964ed265663264fc4425a2586dbc6609f890adf0366bcf4fe616",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.229362762006253,
+          "checkedAt": "2026-12-18T06:07:37.617Z",
+          "recordingId": "apple_music:1891849502",
+          "artist": "Tenko TheFallen",
+          "song": "Reverse Bass 2.0",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/9e/cb/ea9ecbd8-3ec0-17a6-66d9-57ac6b66ab78/mzaf_15095345856547148215.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "751ab1be6cd204d2f1bad2a2cb63f5122cd4fc7e53c841b3c79088bcbd0e0178",
+          "playbackRate": 3
+        },
+        "metadataSha256": "de0f1824d6e69e3dc5349081008d8d1ee81620648a200a7f8a13264610a88078"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Brennan Heart",
+        "song": "Van Halen Is a Rockstar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9f/ea/7d/9fea7dbe-17f3-68c3-fda8-12f439fbbf2d/mzaf_5350892208220853173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c4/c9/c5/mzi.mrbsrtiq.jpg/600x600bb.jpg",
+        "release_date": "2010-10-15",
+        "duration_sec": "222.613",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=_0gQcmlrOvQ",
+        "source_url": "https://music.apple.com/gb/album/van-halen-is-a-rockstar/397590061?i=397590108&uo=4",
+        "recording_id": "apple_music:397590108",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Brennan Heart",
+        "song": "Van Halen Is a Rockstar",
+        "recordingUrl": "https://music.apple.com/gb/album/van-halen-is-a-rockstar/397590061?i=397590108&uo=4",
+        "recordingId": "apple_music:397590108",
+        "provider": "apple_music",
+        "appleTrackId": "397590108",
+        "releaseTitle": "Galaxie (Electronic Music Radio)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9f/ea/7d/9fea7dbe-17f3-68c3-fda8-12f439fbbf2d/mzaf_5350892208220853173.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=_0gQcmlrOvQ",
+        "evidenceLabel": "Q-dance · Praise The Reverse Bass · DEDIQATED · Brennan Heart · Galaxie (Electronic Music Radio)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "397590061",
+        "appleArtistId": "258174147",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/van-halen-is-a-rockstar/397590061",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Brennan Heart"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:43.405Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9f/ea/7d/9fea7dbe-17f3-68c3-fda8-12f439fbbf2d/mzaf_5350892208220853173.plus.aac.p.m4a",
+          "sha256": "78232073a446105683f2ae53d04b21c0d403393625ff976bec689192d8496106",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6bab53cb32e6980a4df89be597e55e6cfc1de51f36e70994f698094ddf5a211c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179737828972846,
+          "checkedAt": "2026-12-18T06:25:43.405Z",
+          "recordingId": "apple_music:397590108",
+          "artist": "Brennan Heart",
+          "song": "Van Halen Is a Rockstar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9f/ea/7d/9fea7dbe-17f3-68c3-fda8-12f439fbbf2d/mzaf_5350892208220853173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d3cbca700803e8a284b03144069f952c3b2f186809c451d74e47d8351d6c0448",
+          "playbackRate": 3
+        },
+        "metadataSha256": "254b57ad6c86bd7b3c26d4d100c7771ba49a619a9d9bd19b0d21003de53d4185"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Showtek",
+        "song": "Fts",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/1a/78/1a1a78f2-67f4-b3a8-1857-31583725a46a/mzaf_15327524994892061061.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d0/0e/1a/mzi.sqvuksnt.jpg/600x600bb.jpg",
+        "release_date": "2007-01-07",
+        "duration_sec": "327.4",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=Vmy1BSQ7O68",
+        "source_url": "https://music.apple.com/us/album/fts/446464393?i=446464618&uo=4",
+        "recording_id": "apple_music:446464618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Showtek",
+        "song": "Fts",
+        "recordingUrl": "https://music.apple.com/us/album/fts/446464393?i=446464618&uo=4",
+        "recordingId": "apple_music:446464618",
+        "provider": "apple_music",
+        "appleTrackId": "446464618",
+        "releaseTitle": "Biggest Hardstyle Anthems Ever",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/1a/78/1a1a78f2-67f4-b3a8-1857-31583725a46a/mzaf_15327524994892061061.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=Vmy1BSQ7O68",
+        "evidenceLabel": "MKN · 100% Reverse Bass · Episode 2 · Showtek · Biggest Hardstyle Anthems Ever",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "446464393",
+        "appleArtistId": "74062258",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fts/446464393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Showtek"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:43.299Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/1a/78/1a1a78f2-67f4-b3a8-1857-31583725a46a/mzaf_15327524994892061061.plus.aac.p.m4a",
+          "sha256": "56d6868f68d954125fd00b0862a9ab8abfde18426f2587ca681846cbed992ac2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dcb1e18eca50229e3c84fc08847d7709d5967c3855f053fd5df08cd0e2fbb05f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.115147779011497,
+          "checkedAt": "2026-12-18T06:25:43.299Z",
+          "recordingId": "apple_music:446464618",
+          "artist": "Showtek",
+          "song": "Fts",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/1a/78/1a1a78f2-67f4-b3a8-1857-31583725a46a/mzaf_15327524994892061061.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4888cba8a44919a97c9016d5f74a9ad0b40e6ba137cb92019bbf722e8ee1f93",
+          "playbackRate": 3
+        },
+        "metadataSha256": "fa4c22069f6625103bf3ef0c3284c14b58026f4a786080dcc10fd1f9974d72db"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "DJ H.B.K Hard Bass Kid",
+        "song": "Bad & Sexy (Reverse Bass Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/9f/19/3a9f198c-2389-0207-e3b5-8ad8202cb71a/mzaf_3741984291754481426.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/e7/62/02e762b8-a636-7886-a782-98a38641ddf7/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-15",
+        "duration_sec": "293.213",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bad-sexy-reverse-bass-edit/6773227213?i=6773227224&uo=4",
+        "source_url": "https://music.apple.com/us/album/bad-sexy-reverse-bass-edit/6773227213?i=6773227224&uo=4",
+        "recording_id": "apple_music:6773227224",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "DJ H.B.K Hard Bass Kid",
+        "song": "Bad & Sexy (Reverse Bass Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/bad-sexy-reverse-bass-edit/6773227213?i=6773227224&uo=4",
+        "recordingId": "apple_music:6773227224",
+        "provider": "apple_music",
+        "appleTrackId": "6773227224",
+        "releaseTitle": "New Early Hardstyle Sounds Part 1/2: The Known",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/9f/19/3a9f198c-2389-0207-e3b5-8ad8202cb71a/mzaf_3741984291754481426.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bad-sexy-reverse-bass-edit/6773227213?i=6773227224&uo=4",
+        "evidenceLabel": "Apple Music · New Early Hardstyle Sounds Part 1/2: The Known · Bad & Sexy (Reverse Bass Edit)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6773227213",
+        "appleArtistId": "1896626220",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bad-sexy-reverse-bass-edit/6773227213",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ H.B.K Hard Bass Kid"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:55.510Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/9f/19/3a9f198c-2389-0207-e3b5-8ad8202cb71a/mzaf_3741984291754481426.plus.aac.p.m4a",
+          "sha256": "218b527a51295084b6e446cd0be3faf56f1dee20c72283adefccb69506cf0aa0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8eb8673ceb0a831bcd17f1704e54f236a3d8247d81e1c76d4f4b3c305ec021e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.365668329035595,
+          "checkedAt": "2026-12-18T06:16:55.510Z",
+          "recordingId": "apple_music:6773227224",
+          "artist": "DJ H.B.K Hard Bass Kid",
+          "song": "Bad & Sexy (Reverse Bass Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/9f/19/3a9f198c-2389-0207-e3b5-8ad8202cb71a/mzaf_3741984291754481426.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1c68fee77225bbe7a5a2485c86ee7c3147373013ad70417fd04b3795d52c9caf",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Sensation",
+        "song": "Total Destruction (Reverse Bass Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/ed/61/45/ed614533-42a8-d91b-c5dd-cc790f31027a/mzaf_2200640926231765509.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/cd/75/90/cd759063-aae7-146f-30bd-836b1f1e13d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-11-04",
+        "duration_sec": "289.617",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/total-destruction-reverse-bass-edit/721074806?i=721074808&uo=4",
+        "source_url": "https://music.apple.com/us/album/total-destruction-reverse-bass-edit/721074806?i=721074808&uo=4",
+        "recording_id": "apple_music:721074808",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Sensation",
+        "song": "Total Destruction (Reverse Bass Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/total-destruction-reverse-bass-edit/721074806?i=721074808&uo=4",
+        "recordingId": "apple_music:721074808",
+        "provider": "apple_music",
+        "appleTrackId": "721074808",
+        "releaseTitle": "Total Destruction - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/ed/61/45/ed614533-42a8-d91b-c5dd-cc790f31027a/mzaf_2200640926231765509.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/total-destruction-reverse-bass-edit/721074806?i=721074808&uo=4",
+        "evidenceLabel": "Apple Music · Total Destruction - Single · Total Destruction (Reverse Bass Edit)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "721074806",
+        "appleArtistId": "31551940",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/total-destruction-reverse-bass-edit/721074806",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sensation"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:54.634Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/ed/61/45/ed614533-42a8-d91b-c5dd-cc790f31027a/mzaf_2200640926231765509.plus.aac.p.m4a",
+          "sha256": "9ccc3626b441d6b75132aa4409f78e488ba7167c1762c5c909a51dfce29b541e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68ae223b5671246ebc9fb6dc709a21ba24b635414ba5a2f91acdaff969ab2d57",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2964683959900043,
+          "checkedAt": "2026-12-18T06:16:54.634Z",
+          "recordingId": "apple_music:721074808",
+          "artist": "Sensation",
+          "song": "Total Destruction (Reverse Bass Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/ed/61/45/ed614533-42a8-d91b-c5dd-cc790f31027a/mzaf_2200640926231765509.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4cebbcc0594bbd46bc1818afc36d2c1ff5cb5b07789fc892d132284b14a96ea2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "720222ef31a7ebbbb67a6fb9831bf6605f194157ae54259420f06b648f72699a"
       }
     }
   ],

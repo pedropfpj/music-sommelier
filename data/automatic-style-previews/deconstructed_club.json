@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deconstructed_club",
-  "checkedAt": "2026-12-18T05:19:28.488Z",
+  "checkedAt": "2026-12-18T06:18:29.871Z",
   "records": [
     {
       "row": {
@@ -4343,6 +4343,1176 @@
         "anchorRecordingId": "apple_music:965640891",
         "anchorArtistName": "Lotic",
         "anchorTrackName": "Heterocetera"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "J-lin",
+        "song": "Enigma",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/84/de/3a84ded2-f502-f0d6-a090-0050bca2922e/mzaf_11086399605834864357.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a5/36/99/a5369985-16c1-0df6-3b72-9606cfd1ecb1/12359.jpg/600x600bb.jpg",
+        "release_date": "2017-05-19",
+        "duration_sec": "228.263",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/enigma/1213453132?i=1213453138&uo=4",
+        "recording_id": "apple_music:1213453138",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "J-lin",
+        "song": "Enigma",
+        "recordingUrl": "https://music.apple.com/us/album/enigma/1213453132?i=1213453138&uo=4",
+        "recordingId": "apple_music:1213453138",
+        "provider": "apple_music",
+        "appleTrackId": "1213453138",
+        "releaseTitle": "Black Origami",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/84/de/3a84ded2-f502-f0d6-a090-0050bca2922e/mzaf_11086399605834864357.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · J-lin · Black Origami",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1213453132",
+        "appleArtistId": "978807589",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/enigma/1213453132",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "J-lin"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:27.868Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/84/de/3a84ded2-f502-f0d6-a090-0050bca2922e/mzaf_11086399605834864357.plus.aac.p.m4a",
+          "sha256": "c800c689c4cd55c7e16d1d5771cd3fcddd0650e910a624b7073c4bdf31cc3f7b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9fc56ea44e50edcee09841ce254fb39c8abd486934e15e4aa3e1c1cb34a3c4b7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168614628003082,
+          "checkedAt": "2026-12-18T06:17:27.868Z",
+          "recordingId": "apple_music:1213453138",
+          "artist": "J-lin",
+          "song": "Enigma",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/84/de/3a84ded2-f502-f0d6-a090-0050bca2922e/mzaf_11086399605834864357.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15ee4ff92d19967445abe543f7ed25f1056d7a02a5193b3c42e19d2bc515018d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "97d67602bf32864ee4ea01fe87b5beed25235ec3fa56702cfdd756c256d30fee"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Visionist",
+        "song": "No Idols",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/50/fb/0a50fb57-d87f-043e-4f39-4bb481c7421d/mzaf_4289469792503863676.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/78/1c/08/781c087b-84fa-fb06-cbc6-e11a77d70825/5054429119824.png/600x600bb.jpg",
+        "release_date": "2017-10-20",
+        "duration_sec": "227.76",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/no-idols/1271714055?i=1271714072&uo=4",
+        "recording_id": "apple_music:1271714072",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Visionist",
+        "song": "No Idols",
+        "recordingUrl": "https://music.apple.com/us/album/no-idols/1271714055?i=1271714072&uo=4",
+        "recordingId": "apple_music:1271714072",
+        "provider": "apple_music",
+        "appleTrackId": "1271714072",
+        "releaseTitle": "Value",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/50/fb/0a50fb57-d87f-043e-4f39-4bb481c7421d/mzaf_4289469792503863676.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Visionist · Value",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1271714055",
+        "appleArtistId": "443223559",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/no-idols/1271714055",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Visionist"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:28.932Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/50/fb/0a50fb57-d87f-043e-4f39-4bb481c7421d/mzaf_4289469792503863676.plus.aac.p.m4a",
+          "sha256": "5b8e9ec3ba1570157c8f6b91196f9259e22284c2543718ffafbc212d630ae326",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d2cf579dab95a40d6a64a463b8ff5a8a17b431e28fe74c030dd78279f67e90d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187788060997585,
+          "checkedAt": "2026-12-18T06:18:28.932Z",
+          "recordingId": "apple_music:1271714072",
+          "artist": "Visionist",
+          "song": "No Idols",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/50/fb/0a50fb57-d87f-043e-4f39-4bb481c7421d/mzaf_4289469792503863676.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d7ae45c9e5f7bba3c25d4b449cb6b15310d6050c38cc09a5792072eb6c58c2d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1f007582bdb6a9dad1c2b3f2f7a1a92c62dd60794d9545966d46152d4687f24"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Mechatok",
+        "song": "12 Years",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/2e/56/c82e56a0-7ea2-8528-5f44-7c1c61306b5e/mzaf_15699993913893884552.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/32/01/13/3201131b-4428-4709-29ba-3560b1c08033/5050580687219.png/600x600bb.jpg",
+        "release_date": "2018-05-25",
+        "duration_sec": "233.397",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/12-years/1378576272?i=1378576276&uo=4",
+        "recording_id": "apple_music:1378576276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Mechatok",
+        "song": "12 Years",
+        "recordingUrl": "https://music.apple.com/us/album/12-years/1378576272?i=1378576276&uo=4",
+        "recordingId": "apple_music:1378576276",
+        "provider": "apple_music",
+        "appleTrackId": "1378576276",
+        "releaseTitle": "All My Time - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/2e/56/c82e56a0-7ea2-8528-5f44-7c1c61306b5e/mzaf_15699993913893884552.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Mechatok · All My Time - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1378576272",
+        "appleArtistId": "779921573",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/12-years/1378576272",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mechatok"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:29.747Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/2e/56/c82e56a0-7ea2-8528-5f44-7c1c61306b5e/mzaf_15699993913893884552.plus.aac.p.m4a",
+          "sha256": "12f255201f4259fd318caac3437af8aed392885110cc7be06114ee285c69b9e9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d7fca4be97533bde14b7544bed6d2f83d729f621e60c736e7b98019fe1090c2e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1751671479981103,
+          "checkedAt": "2026-12-18T06:17:29.747Z",
+          "recordingId": "apple_music:1378576276",
+          "artist": "Mechatok",
+          "song": "12 Years",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/2e/56/c82e56a0-7ea2-8528-5f44-7c1c61306b5e/mzaf_15699993913893884552.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2eaedab96c1530d532fa04c804c03d6263728d5c94b7905c4d3336bf8cc2a202",
+          "playbackRate": 3
+        },
+        "metadataSha256": "292f610625a3ac3b0cc7f42ffeeed270a53850b99e10a5fa60db5e2e83028523"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Swan Meat",
+        "song": "Alucard",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/8a/20/498a204a-b3b5-b3cd-da49-b3c0639c0d62/mzaf_6133794126003633032.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/23/9e/e7/239ee795-28f9-0a7e-45de-c73d5b034446/810762036373_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-11-07",
+        "duration_sec": "312.0",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/alucard/1440523868?i=1440523922&uo=4",
+        "recording_id": "apple_music:1440523922",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Swan Meat",
+        "song": "Alucard",
+        "recordingUrl": "https://music.apple.com/us/album/alucard/1440523868?i=1440523922&uo=4",
+        "recordingId": "apple_music:1440523922",
+        "provider": "apple_music",
+        "appleTrackId": "1440523922",
+        "releaseTitle": "Tame - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/8a/20/498a204a-b3b5-b3cd-da49-b3c0639c0d62/mzaf_6133794126003633032.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Swan Meat · Tame - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440523868",
+        "appleArtistId": "1183917293",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/alucard/1440523868",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Swan Meat"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:28.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/8a/20/498a204a-b3b5-b3cd-da49-b3c0639c0d62/mzaf_6133794126003633032.plus.aac.p.m4a",
+          "sha256": "c75fe0d81737afec2015a03c34194d74af47f7e55e6f380199853b2906d16b39",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a45989b1b317d15f2c356d5a122033900b3a9dccc3fb4867a0e322f2b1662322",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2002587070092163,
+          "checkedAt": "2026-12-18T06:17:28.475Z",
+          "recordingId": "apple_music:1440523922",
+          "artist": "Swan Meat",
+          "song": "Alucard",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/49/8a/20/498a204a-b3b5-b3cd-da49-b3c0639c0d62/mzaf_6133794126003633032.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "07c1640f97a589dcb30707f4d7886ee05ea8f8ac35be78a864105f41e7d7cf87",
+          "playbackRate": 3
+        },
+        "metadataSha256": "292f610625a3ac3b0cc7f42ffeeed270a53850b99e10a5fa60db5e2e83028523"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Lorenzo Senni",
+        "song": "Canone Infinito",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/55/50/48/5550488e-b851-dd01-23f2-0e9bcf32e205/mzaf_831606456298729276.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1b/5d/e7/1b5de7f8-620d-c0f6-36e0-2c132df0e6a8/0801061031138.jpg/600x600bb.jpg",
+        "release_date": "2020-04-24",
+        "duration_sec": "299.413",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/canone-infinito/1494929187?i=1494929191&uo=4",
+        "recording_id": "apple_music:1494929191",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Lorenzo Senni",
+        "song": "Canone Infinito",
+        "recordingUrl": "https://music.apple.com/us/album/canone-infinito/1494929187?i=1494929191&uo=4",
+        "recordingId": "apple_music:1494929191",
+        "provider": "apple_music",
+        "appleTrackId": "1494929191",
+        "releaseTitle": "Scacco Matto",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/55/50/48/5550488e-b851-dd01-23f2-0e9bcf32e205/mzaf_831606456298729276.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Lorenzo Senni · Scacco Matto",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1494929187",
+        "appleArtistId": "350746138",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/canone-infinito/1494929187",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lorenzo Senni"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:30.857Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/55/50/48/5550488e-b851-dd01-23f2-0e9bcf32e205/mzaf_831606456298729276.plus.aac.p.m4a",
+          "sha256": "71cfa2744308d8e2e4fede4dc81a8300792c7e59c9b1c184ae08d990ad424f45",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4a450ab2fa5951ec9ddd6f8958a4d4fcfe49d74a013232fb5fe2e6b5ba728033",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1724725249677754,
+          "checkedAt": "2026-12-18T06:17:30.857Z",
+          "recordingId": "apple_music:1494929191",
+          "artist": "Lorenzo Senni",
+          "song": "Canone Infinito",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/55/50/48/5550488e-b851-dd01-23f2-0e9bcf32e205/mzaf_831606456298729276.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "105c3bb8eb60f775a46937b3be902192069639002df8f3f7a9cd94afb51031c0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "292f610625a3ac3b0cc7f42ffeeed270a53850b99e10a5fa60db5e2e83028523"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Abyss X",
+        "song": "Animosity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/d9/3f/47d93f3b-06e6-3844-cd9b-cb5c83ef6a10/mzaf_16070419383695904851.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/b0/cf/dab0cf85-fb8e-498a-6c33-40844d2345b6/810025348151_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-07-31",
+        "duration_sec": "184.25",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/animosity/1516432193?i=1516432570&uo=4",
+        "recording_id": "apple_music:1516432570",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Abyss X",
+        "song": "Animosity",
+        "recordingUrl": "https://music.apple.com/us/album/animosity/1516432193?i=1516432570&uo=4",
+        "recordingId": "apple_music:1516432570",
+        "provider": "apple_music",
+        "appleTrackId": "1516432570",
+        "releaseTitle": "Innuendo",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/d9/3f/47d93f3b-06e6-3844-cd9b-cb5c83ef6a10/mzaf_16070419383695904851.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Abyss X · Innuendo",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1516432193",
+        "appleArtistId": "1015992430",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/animosity/1516432193",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Abyss X"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:31.781Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/d9/3f/47d93f3b-06e6-3844-cd9b-cb5c83ef6a10/mzaf_16070419383695904851.plus.aac.p.m4a",
+          "sha256": "81b03b47bd7e65754e074885cbf4f1cc5d385cbe59a40eb7d16239a6d2d11247",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "73f58439e5b6a35ded9edc924069fdd39bc94bd5616ace2bd4861b52aef575a1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.129725557969474,
+          "checkedAt": "2026-12-18T06:17:31.781Z",
+          "recordingId": "apple_music:1516432570",
+          "artist": "Abyss X",
+          "song": "Animosity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/d9/3f/47d93f3b-06e6-3844-cd9b-cb5c83ef6a10/mzaf_16070419383695904851.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "73dc9a689d02565bdffe89e69df9a2759b4914934e536b4e54227e8af73a1a68",
+          "playbackRate": 3
+        },
+        "metadataSha256": "292f610625a3ac3b0cc7f42ffeeed270a53850b99e10a5fa60db5e2e83028523"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Loraine James",
+        "song": "Simple Stuff",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/0b/52/930b52af-c46b-6707-ac20-f3637bb3a463/mzaf_11943954006377836712.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e5/17/41/e51741ea-b0ca-dd51-6e12-23c12bb9a755/12887.jpg/600x600bb.jpg",
+        "release_date": "2021-03-10",
+        "duration_sec": "206.987",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/simple-stuff/1555796411?i=1555796414&uo=4",
+        "recording_id": "apple_music:1555796414",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Loraine James",
+        "song": "Simple Stuff",
+        "recordingUrl": "https://music.apple.com/us/album/simple-stuff/1555796411?i=1555796414&uo=4",
+        "recordingId": "apple_music:1555796414",
+        "provider": "apple_music",
+        "appleTrackId": "1555796414",
+        "releaseTitle": "Reflection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/0b/52/930b52af-c46b-6707-ac20-f3637bb3a463/mzaf_11943954006377836712.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Loraine James · Reflection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555796411",
+        "appleArtistId": "1368596163",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/simple-stuff/1555796411",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Loraine James"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:28.349Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/0b/52/930b52af-c46b-6707-ac20-f3637bb3a463/mzaf_11943954006377836712.plus.aac.p.m4a",
+          "sha256": "d2da8da1690436f97d897b63f3c91278a7b198a3189e4aa56f1d93cb53cece44",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "971ff8080616dbcef3eb6c5a8d099cf294e615af1062f843c130d752bfe7aa98",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2277595010223052,
+          "checkedAt": "2026-12-18T06:18:28.349Z",
+          "recordingId": "apple_music:1555796414",
+          "artist": "Loraine James",
+          "song": "Simple Stuff",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/93/0b/52/930b52af-c46b-6707-ac20-f3637bb3a463/mzaf_11943954006377836712.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e9f4fabedd4b0d7dc3a207a55eff8d11890132ba6f0b3303ad730e5b45234e1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1f007582bdb6a9dad1c2b3f2f7a1a92c62dd60794d9545966d46152d4687f24"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Slikback",
+        "song": "Klout",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/72/12/a2/7212a2aa-65e8-d838-6e90-5452b689328b/mzaf_11981383607992808603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/38/49/b0384901-33e9-849a-cb4b-ccf522a74370/4062548025712_3000.jpg/600x600bb.jpg",
+        "release_date": "2021-06-04",
+        "duration_sec": "194.6",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/klout/1558704925?i=1558704931&uo=4",
+        "recording_id": "apple_music:1558704931",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Slikback",
+        "song": "Klout",
+        "recordingUrl": "https://music.apple.com/us/album/klout/1558704925?i=1558704931&uo=4",
+        "recordingId": "apple_music:1558704931",
+        "provider": "apple_music",
+        "appleTrackId": "1558704931",
+        "releaseTitle": "Quoios/Klout - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/72/12/a2/7212a2aa-65e8-d838-6e90-5452b689328b/mzaf_11981383607992808603.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Slikback · Quoios/Klout - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1558704925",
+        "appleArtistId": "1350660653",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/klout/1558704925",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Slikback"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:26.790Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/72/12/a2/7212a2aa-65e8-d838-6e90-5452b689328b/mzaf_11981383607992808603.plus.aac.p.m4a",
+          "sha256": "89d1c00c94d131c34b4bcf397d3768594628a9d2603c795ef9a4b288f174df57",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0f26d3a250267644cca89aea6367ffd83996289f8d53f10d88e7f27a96e70367",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1540467820137232,
+          "checkedAt": "2026-12-18T06:18:26.790Z",
+          "recordingId": "apple_music:1558704931",
+          "artist": "Slikback",
+          "song": "Klout",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/72/12/a2/7212a2aa-65e8-d838-6e90-5452b689328b/mzaf_11981383607992808603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "57c4a4ba1c474fa13564c4de5b571cb5cde992ee12808aa597781a494afc94f5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1f007582bdb6a9dad1c2b3f2f7a1a92c62dd60794d9545966d46152d4687f24"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Dinamarca",
+        "song": "Prins",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ae/ca/09aeca28-4291-ad94-ccfd-f748c4df70b8/mzaf_11666195602935629765.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/44/7b/b5447bd5-4d23-9aed-3109-20def9e01a51/194491508319_Cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-10",
+        "duration_sec": "125.106",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/prins/1633702901?i=1633702904&uo=4",
+        "recording_id": "apple_music:1633702904",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Dinamarca",
+        "song": "Prins",
+        "recordingUrl": "https://music.apple.com/us/album/prins/1633702901?i=1633702904&uo=4",
+        "recordingId": "apple_music:1633702904",
+        "provider": "apple_music",
+        "appleTrackId": "1633702904",
+        "releaseTitle": "Fantasilandia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ae/ca/09aeca28-4291-ad94-ccfd-f748c4df70b8/mzaf_11666195602935629765.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Dinamarca · Fantasilandia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1633702901",
+        "appleArtistId": "943853620",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/prins/1633702901",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dinamarca"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:29.124Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ae/ca/09aeca28-4291-ad94-ccfd-f748c4df70b8/mzaf_11666195602935629765.plus.aac.p.m4a",
+          "sha256": "d84fc6267f27c8dcce15ec1396191ab4f16e1f43e2b61095b418415d2a20af05",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8fc84593cdd152f59561fbf771b0e4b8f561a20a89a22a45c63132a2b51c1806",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.353807188963031,
+          "checkedAt": "2026-12-18T06:17:29.124Z",
+          "recordingId": "apple_music:1633702904",
+          "artist": "Dinamarca",
+          "song": "Prins",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ae/ca/09aeca28-4291-ad94-ccfd-f748c4df70b8/mzaf_11666195602935629765.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5bd391673c02a12ca4e3751a8fb29fbc71e5fc9479c34b16b0fb1353104ccc20",
+          "playbackRate": 3
+        },
+        "metadataSha256": "292f610625a3ac3b0cc7f42ffeeed270a53850b99e10a5fa60db5e2e83028523"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Shapednoise",
+        "song": "Deep Core Consciousness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/3e/5b/f83e5bf6-aba1-a2e7-dc2b-ff72aaec3ae7/mzaf_8658128234198118505.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/bb/1a/b1bb1a88-f082-a75e-25cd-48e8878fd67e/5060165482634.png/600x600bb.jpg",
+        "release_date": "2016-11-18",
+        "duration_sec": "168.853",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/deep-core-consciousness/1681304587?i=1681304965&uo=4",
+        "recording_id": "apple_music:1681304965",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Shapednoise",
+        "song": "Deep Core Consciousness",
+        "recordingUrl": "https://music.apple.com/us/album/deep-core-consciousness/1681304587?i=1681304965&uo=4",
+        "recordingId": "apple_music:1681304965",
+        "provider": "apple_music",
+        "appleTrackId": "1681304965",
+        "releaseTitle": "Mumdance & Logos Present Different Circles",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/3e/5b/f83e5bf6-aba1-a2e7-dc2b-ff72aaec3ae7/mzaf_8658128234198118505.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Shapednoise · Mumdance & Logos Present Different Circles",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1681304587",
+        "appleArtistId": "481179270",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/deep-core-consciousness/1681304587",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shapednoise"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:29.871Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/3e/5b/f83e5bf6-aba1-a2e7-dc2b-ff72aaec3ae7/mzaf_8658128234198118505.plus.aac.p.m4a",
+          "sha256": "3bf29d9171a2209d29d636dbe6a9474447b1df4c67ecd87469693e9fb8ea247d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b9f490e2b54c7bbda1180a682566ae23c94537d2c4e41eb579c71961a0ee76a0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179720563987741,
+          "checkedAt": "2026-12-18T06:18:29.871Z",
+          "recordingId": "apple_music:1681304965",
+          "artist": "Shapednoise",
+          "song": "Deep Core Consciousness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/3e/5b/f83e5bf6-aba1-a2e7-dc2b-ff72aaec3ae7/mzaf_8658128234198118505.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac7707c5eb4e274308ae98de6238b7e21915cbf1a077404939ad726ebfd6182e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "57e3a93748a8e173cd4854b569ea1f1c6be2d7a1f03b6af709660eba08313538"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Zora Jones",
+        "song": "Money Cat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/a0/15/87a0150d-e121-920a-9b2f-26d1675ef30f/mzaf_4439903614515959245.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/66/dc/94/66dc94f0-9000-44b1-a9c8-f50ff905562b/4050486092088_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-02-18",
+        "duration_sec": "280.943",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/money-cat/598909897?i=598909900&uo=4",
+        "recording_id": "apple_music:598909900",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Zora Jones",
+        "song": "Money Cat",
+        "recordingUrl": "https://music.apple.com/us/album/money-cat/598909897?i=598909900&uo=4",
+        "recordingId": "apple_music:598909900",
+        "provider": "apple_music",
+        "appleTrackId": "598909900",
+        "releaseTitle": "Feathers",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/a0/15/87a0150d-e121-920a-9b2f-26d1675ef30f/mzaf_4439903614515959245.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Zora Jones · Feathers",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "598909897",
+        "appleArtistId": "598909901",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/money-cat/598909897",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zora Jones"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:30.012Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/a0/15/87a0150d-e121-920a-9b2f-26d1675ef30f/mzaf_4439903614515959245.plus.aac.p.m4a",
+          "sha256": "8695469d10198bb9b77e51c9b62d2cbabfdd66c7284b75a249869232029e5ab3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "74de433d61557d5ca1ce5caa247f8cb98a5f860e7dee57e5d00456e76c857c6d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2010695809997105,
+          "checkedAt": "2026-12-18T06:17:30.012Z",
+          "recordingId": "apple_music:598909900",
+          "artist": "Zora Jones",
+          "song": "Money Cat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/a0/15/87a0150d-e121-920a-9b2f-26d1675ef30f/mzaf_4439903614515959245.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1bdeb17463cff218843bfbfd3eef268ccf8ab7bc4b1ead2cd058c142eb75ac4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "292f610625a3ac3b0cc7f42ffeeed270a53850b99e10a5fa60db5e2e83028523"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Evian Christ",
+        "song": "Salt Carousel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/c8/10/5ac81057-038c-11dc-6c18-c453c8515630/mzaf_9224509339287126103.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/d8/c3/29d8c39e-9c9f-f4a4-7a91-ef1f2a43b77e/656605513263.jpg/600x600bb.jpg",
+        "release_date": "2013-11-20",
+        "duration_sec": "238.192",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://noisedex.com/genre/deconstructedclub",
+        "source_url": "https://music.apple.com/us/album/salt-carousel/785613622?i=785613631&uo=4",
+        "recording_id": "apple_music:785613631",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Evian Christ",
+        "song": "Salt Carousel",
+        "recordingUrl": "https://music.apple.com/us/album/salt-carousel/785613622?i=785613631&uo=4",
+        "recordingId": "apple_music:785613631",
+        "provider": "apple_music",
+        "appleTrackId": "785613631",
+        "releaseTitle": "Waterfall - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/c8/10/5ac81057-038c-11dc-6c18-c453c8515630/mzaf_9224509339287126103.plus.aac.p.m4a",
+        "evidenceUrl": "https://noisedex.com/genre/deconstructedclub",
+        "evidenceLabel": "Noisedex · Deconstructed Club artists · Evian Christ · Waterfall - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "785613622",
+        "appleArtistId": "762832940",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/salt-carousel/785613622",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Evian Christ"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:27.443Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/c8/10/5ac81057-038c-11dc-6c18-c453c8515630/mzaf_9224509339287126103.plus.aac.p.m4a",
+          "sha256": "f8584a55400b4d17e4d3578c00b16c947ebfc6b51b26f1e3e8a82ae44b9b5b68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e2d022136f7f9c3782a763f0bb63fd6d87d3bffa702ebbbeca24bd7ce5e8deea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3193603899777226,
+          "checkedAt": "2026-12-18T06:18:27.443Z",
+          "recordingId": "apple_music:785613631",
+          "artist": "Evian Christ",
+          "song": "Salt Carousel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/c8/10/5ac81057-038c-11dc-6c18-c453c8515630/mzaf_9224509339287126103.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e42dc76e37f4d479ab442273f459ab84599bdf658e34f9d62887a764afbbf53c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e1f007582bdb6a9dad1c2b3f2f7a1a92c62dd60794d9545966d46152d4687f24"
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Holly Herndon",
+        "song": "Chorus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/5f/9a/275f9a63-2d03-de60-dbd4-7beb11d329ed/mzaf_6475851092126829593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/ed/98/eaed9899-da6b-c75d-9307-815b9cfadd21/652637350357.png/600x600bb.jpg",
+        "release_date": "2014-01-21",
+        "duration_sec": "354.642",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://equipboard.com/genres/deconstructed-club",
+        "source_url": "https://music.apple.com/us/album/chorus/972395123?i=972395125&uo=4",
+        "recording_id": "apple_music:972395125",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Holly Herndon",
+        "song": "Chorus",
+        "recordingUrl": "https://music.apple.com/us/album/chorus/972395123?i=972395125&uo=4",
+        "recordingId": "apple_music:972395125",
+        "provider": "apple_music",
+        "appleTrackId": "972395125",
+        "releaseTitle": "Platform",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/5f/9a/275f9a63-2d03-de60-dbd4-7beb11d329ed/mzaf_6475851092126829593.plus.aac.p.m4a",
+        "evidenceUrl": "https://equipboard.com/genres/deconstructed-club",
+        "evidenceLabel": "Equipboard · Deconstructed Club artists · Holly Herndon · Platform",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "972395123",
+        "appleArtistId": "572695199",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/chorus/972395123",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Holly Herndon"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:43.609Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/5f/9a/275f9a63-2d03-de60-dbd4-7beb11d329ed/mzaf_6475851092126829593.plus.aac.p.m4a",
+          "sha256": "565b62e079127a79aba67c7d33db8162a710624794d777e53002df47c11f2cc3",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "de40a4d2ce68b61bfa01b5b257c8563723e5a2c71c3100f15ccdcaf069a8d54d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.28628903300947,
+          "checkedAt": "2026-12-18T06:17:43.609Z",
+          "recordingId": "apple_music:972395125",
+          "artist": "Holly Herndon",
+          "song": "Chorus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/5f/9a/275f9a63-2d03-de60-dbd4-7beb11d329ed/mzaf_6475851092126829593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2819bbfb0e31c50e01899e71bb1710606d18dc4eab49c33fd8166d4164f77cac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b32a53b1a0e29b8d63349281b70ac8c2a27423ce6a4cf9f7b62eeb3b1c95c5f4"
       }
     }
   ],

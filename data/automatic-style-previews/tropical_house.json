@@ -1892,12 +1892,594 @@
           "sha256": "37f6a8d0c58380c79f23364b770d72e738270de4fbb31388efa916521447bf9e"
         }
       }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "RÜFÜS DU SOL",
+        "song": "You Were Right",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/30/0c/e6300cc7-85f9-572b-1fe6-447c43b45f1d/mzaf_9954085669359916375.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/aa/5f/d8/aa5fd889-4c2e-7e24-e8b2-428beaf9d4fe/SWEATA009.jpg/600x600bb.jpg",
+        "release_date": "2015-06-26",
+        "duration_sec": "239.418",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "source_url": "https://music.apple.com/us/album/you-were-right/1058740883?i=1058740887&uo=4",
+        "recording_id": "apple_music:1058740887",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "RÜFÜS DU SOL",
+        "song": "You Were Right",
+        "recordingUrl": "https://music.apple.com/us/album/you-were-right/1058740883?i=1058740887&uo=4",
+        "recordingId": "apple_music:1058740887",
+        "provider": "apple_music",
+        "appleTrackId": "1058740887",
+        "releaseTitle": "Bloom",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/30/0c/e6300cc7-85f9-572b-1fe6-447c43b45f1d/mzaf_9954085669359916375.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "evidenceLabel": "Apple Music Dance · Tropical House Essentials · You Were Right",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1058740883",
+        "appleArtistId": "799587823",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/you-were-right/1058740883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RÜFÜS DU SOL"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:58.609Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/30/0c/e6300cc7-85f9-572b-1fe6-447c43b45f1d/mzaf_9954085669359916375.plus.aac.p.m4a",
+          "sha256": "3656923be783754ebfb7504f27ff8bd3b958c93ceea1c71bcdf44a23cf7544a5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfd9eecd3ead4fea1fc5debeb9f62f96c0f59f3ea79088286e0b5a1ae86c9807",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3533414900205787,
+          "checkedAt": "2026-12-18T06:07:58.609Z",
+          "recordingId": "apple_music:1058740887",
+          "artist": "RÜFÜS DU SOL",
+          "song": "You Were Right",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/30/0c/e6300cc7-85f9-572b-1fe6-447c43b45f1d/mzaf_9954085669359916375.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cac8cf0d92ddd30a3966eb1e16862df7d00a65193ef548a80c600784078ec112",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Tropical House Essentials",
+          "url": "https://music.apple.com/us/song/you-were-right/1058740887",
+          "sha256": "d026f94dacd778e30357079c0e89002f5c91135b30fe59387e708111f90973a5",
+          "position": 9,
+          "observedAt": "2026-12-18T05:59:56.151Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Poolside",
+        "song": "Harvest Moon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/3a/7f/db3a7f68-0aee-3bf7-d954-0aeaf6aa7760/mzaf_7871029785575868147.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/f2/28/bbf22859-cf2c-f0ab-9a10-ca9351e7e28d/859708548983_PacificStandardTime.jpg/600x600bb.jpg",
+        "release_date": "2012-07-09",
+        "duration_sec": "368.774",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "source_url": "https://music.apple.com/us/album/harvest-moon/1216384091?i=1216384317&uo=4",
+        "recording_id": "apple_music:1216384317",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Poolside",
+        "song": "Harvest Moon",
+        "recordingUrl": "https://music.apple.com/us/album/harvest-moon/1216384091?i=1216384317&uo=4",
+        "recordingId": "apple_music:1216384317",
+        "provider": "apple_music",
+        "appleTrackId": "1216384317",
+        "releaseTitle": "Pacific Standard Time",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/3a/7f/db3a7f68-0aee-3bf7-d954-0aeaf6aa7760/mzaf_7871029785575868147.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "evidenceLabel": "Apple Music Dance · Tropical House Essentials · Harvest Moon",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1216384091",
+        "appleArtistId": "317847592",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/harvest-moon/1216384091",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Poolside"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:56.404Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/3a/7f/db3a7f68-0aee-3bf7-d954-0aeaf6aa7760/mzaf_7871029785575868147.plus.aac.p.m4a",
+          "sha256": "c63b7fc3f6a29088aa959420489e712425849eb9bf2a57540fa9e0a2ed47fe30",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0f7c27ae50d881cd02f4d1529baa3b634effe4c250a5408285fc9cc64cdedafe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.139330813984271,
+          "checkedAt": "2026-12-18T06:07:56.404Z",
+          "recordingId": "apple_music:1216384317",
+          "artist": "Poolside",
+          "song": "Harvest Moon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/3a/7f/db3a7f68-0aee-3bf7-d954-0aeaf6aa7760/mzaf_7871029785575868147.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "414b5bd7d674f9430cb3c3862e037910794674e8ff7e9864268357fca123772a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Tropical House Essentials",
+          "url": "https://music.apple.com/us/song/harvest-moon/1216384317",
+          "sha256": "d026f94dacd778e30357079c0e89002f5c91135b30fe59387e708111f90973a5",
+          "position": 78,
+          "observedAt": "2026-12-18T05:59:56.151Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Alex Mattson",
+        "song": "Complicated Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/97/8a/f9978a71-2955-32fb-98ce-98339acac7f0/mzaf_6849952621050876312.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b6/da/c2/b6dac203-40e4-3b0a-69d0-0db348068db5/886447105832.jpg/600x600bb.jpg",
+        "release_date": "2018-02-23",
+        "duration_sec": "160.588",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "source_url": "https://music.apple.com/us/album/complicated-love/1383756688?i=1383757010&uo=4",
+        "recording_id": "apple_music:1383757010",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Alex Mattson",
+        "song": "Complicated Love",
+        "recordingUrl": "https://music.apple.com/us/album/complicated-love/1383756688?i=1383757010&uo=4",
+        "recordingId": "apple_music:1383757010",
+        "provider": "apple_music",
+        "appleTrackId": "1383757010",
+        "releaseTitle": "Eleven - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/97/8a/f9978a71-2955-32fb-98ce-98339acac7f0/mzaf_6849952621050876312.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "evidenceLabel": "Apple Music Dance · Tropical House Essentials · Complicated Love",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1383756688",
+        "appleArtistId": "911786504",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/complicated-love/1383756688",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alex Mattson"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:56.602Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/97/8a/f9978a71-2955-32fb-98ce-98339acac7f0/mzaf_6849952621050876312.plus.aac.p.m4a",
+          "sha256": "95c93180422e9efc7cc8c04a2bc088d85c2e727496f694f0e85f9f47a005809f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e237236da925b7273cd49a6ebf0c4fb8b89806ad13c9a88f76bcd5a1a461b373",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.224265312009659,
+          "checkedAt": "2026-12-18T06:07:56.602Z",
+          "recordingId": "apple_music:1383757010",
+          "artist": "Alex Mattson",
+          "song": "Complicated Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/97/8a/f9978a71-2955-32fb-98ce-98339acac7f0/mzaf_6849952621050876312.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15c58d6c15e1a4d9cf0fc5a31555f27ff0e086e0f63acb2a112a9f6ceefb8923",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Tropical House Essentials",
+          "url": "https://music.apple.com/us/song/complicated-love/1383757010",
+          "sha256": "d026f94dacd778e30357079c0e89002f5c91135b30fe59387e708111f90973a5",
+          "position": 72,
+          "observedAt": "2026-12-18T05:59:56.151Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Hayden James",
+        "song": "Something About You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/a6/c5/69a6c5f3-3490-43ed-955d-1306cbd8e366/mzaf_17822547771550236675.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c8/1a/5a/c81a5ae6-3302-9bfe-8794-4137980f99e9/00602547318121.rgb.jpg/600x600bb.jpg",
+        "release_date": "2014-12-12",
+        "duration_sec": "225.181",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "source_url": "https://music.apple.com/us/album/something-about-you/1445041231?i=1445041235&uo=4",
+        "recording_id": "apple_music:1445041235",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Hayden James",
+        "song": "Something About You",
+        "recordingUrl": "https://music.apple.com/us/album/something-about-you/1445041231?i=1445041235&uo=4",
+        "recordingId": "apple_music:1445041235",
+        "provider": "apple_music",
+        "appleTrackId": "1445041235",
+        "releaseTitle": "Something About You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/a6/c5/69a6c5f3-3490-43ed-955d-1306cbd8e366/mzaf_17822547771550236675.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "evidenceLabel": "Apple Music Dance · Tropical House Essentials · Something About You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445041231",
+        "appleArtistId": "348788533",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/something-about-you/1445041231",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hayden James"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:58.525Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/a6/c5/69a6c5f3-3490-43ed-955d-1306cbd8e366/mzaf_17822547771550236675.plus.aac.p.m4a",
+          "sha256": "480d93efdc0390d388ade383e9a0c84daf7fc33b5d1817c91ad05fce6b89920c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "337b3460be08cf31fe7d0c4795f65da05618c54e4436fddf070da3ba83ac812e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.286056304974791,
+          "checkedAt": "2026-12-18T06:07:58.525Z",
+          "recordingId": "apple_music:1445041235",
+          "artist": "Hayden James",
+          "song": "Something About You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/a6/c5/69a6c5f3-3490-43ed-955d-1306cbd8e366/mzaf_17822547771550236675.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0f8751c6fe344a372ea6c0b323e077f81491fb067e215557460c2c8083dcfd1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Tropical House Essentials",
+          "url": "https://music.apple.com/us/song/something-about-you/1445041235",
+          "sha256": "d026f94dacd778e30357079c0e89002f5c91135b30fe59387e708111f90973a5",
+          "position": 68,
+          "observedAt": "2026-12-18T05:59:56.151Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Duke Dumont",
+        "song": "Ocean Drive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/e9/6e/ace96e21-2ca1-5025-163e-f7fef4c571c2/mzaf_2524713449260103639.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5c/10/0e/5c100e40-fb5d-f974-7abb-9d0c3eebef9e/19UMGIM92121.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-07-31",
+        "duration_sec": "206.32",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "source_url": "https://music.apple.com/us/album/ocean-drive/1499516437?i=1499516628&uo=4",
+        "recording_id": "apple_music:1499516628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Duke Dumont",
+        "song": "Ocean Drive",
+        "recordingUrl": "https://music.apple.com/us/album/ocean-drive/1499516437?i=1499516628&uo=4",
+        "recordingId": "apple_music:1499516628",
+        "provider": "apple_music",
+        "appleTrackId": "1499516628",
+        "releaseTitle": "Duality",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/e9/6e/ace96e21-2ca1-5025-163e-f7fef4c571c2/mzaf_2524713449260103639.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "evidenceLabel": "Apple Music Dance · Tropical House Essentials · Ocean Drive",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1499516437",
+        "appleArtistId": "257148267",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ocean-drive/1499516437",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Duke Dumont"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:49.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/e9/6e/ace96e21-2ca1-5025-163e-f7fef4c571c2/mzaf_2524713449260103639.plus.aac.p.m4a",
+          "sha256": "163012b4f16179dc3c318b3ef017b188b67e1af6078a5bd0b2fdd1d83de2212b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015964,
+            "pcmBytes": 10589632
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a3b366fcbef0064c502cf8ed1bbb44a29dc8f11d1ed0bab9b71ae3f8011ea463",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.300317431000474,
+          "checkedAt": "2026-12-18T06:10:49.454Z",
+          "recordingId": "apple_music:1499516628",
+          "artist": "Duke Dumont",
+          "song": "Ocean Drive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/e9/6e/ace96e21-2ca1-5025-163e-f7fef4c571c2/mzaf_2524713449260103639.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ef5abb393b629dca81697bf3609e26d0c628c2dd4b3e98ffa4f2668e0b44550",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Tropical House Essentials",
+          "url": "https://music.apple.com/us/song/ocean-drive/1499516628",
+          "sha256": "d026f94dacd778e30357079c0e89002f5c91135b30fe59387e708111f90973a5",
+          "position": 41,
+          "observedAt": "2026-12-18T05:59:56.151Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tropical_house",
+        "artist": "Michael Calfan",
+        "song": "Treasured Soul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/d2/8f/47d28fb5-2837-1cae-8d3f-347d7d5fbaa6/mzaf_8783160528697846880.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/5a/86/445a8604-4293-0912-8552-54fae54c3435/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-04-09",
+        "duration_sec": "177.6",
+        "artist_genre": "tropical house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "source_url": "https://music.apple.com/us/album/treasured-soul/1786173471?i=1786173472&uo=4",
+        "recording_id": "apple_music:1786173472",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tropical_house",
+        "artist": "Michael Calfan",
+        "song": "Treasured Soul",
+        "recordingUrl": "https://music.apple.com/us/album/treasured-soul/1786173471?i=1786173472&uo=4",
+        "recordingId": "apple_music:1786173472",
+        "provider": "apple_music",
+        "appleTrackId": "1786173472",
+        "releaseTitle": "Treasured Soul - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/d2/8f/47d28fb5-2837-1cae-8d3f-347d7d5fbaa6/mzaf_8783160528697846880.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/tropical-house-essentials/pl.dafca2dcd39f41ecaa245ea231ed71f8",
+        "evidenceLabel": "Apple Music Dance · Tropical House Essentials · Treasured Soul",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786173471",
+        "appleArtistId": "270581852",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/treasured-soul/1786173471",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Michael Calfan"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:57.579Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/d2/8f/47d28fb5-2837-1cae-8d3f-347d7d5fbaa6/mzaf_8783160528697846880.plus.aac.p.m4a",
+          "sha256": "cfd33d8f63ff1c54e2c7b3b4bb683657e43fba75c8f2aaa6a774e469a5a39d1a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.001995,
+            "pcmBytes": 10584704
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c428aeb9a2b8e4c5f5f43c40c6b5dae72a180e4fd5da703adac024ce334ce019",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3167490209908106,
+          "checkedAt": "2026-12-18T06:07:57.579Z",
+          "recordingId": "apple_music:1786173472",
+          "artist": "Michael Calfan",
+          "song": "Treasured Soul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/d2/8f/47d28fb5-2837-1cae-8d3f-347d7d5fbaa6/mzaf_8783160528697846880.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "319a7a3a95bcba9081f32e644299467f5f9e75fafcd7629c37873d8d05593ea0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Tropical House Essentials",
+          "url": "https://music.apple.com/us/song/treasured-soul/1786173472",
+          "sha256": "d026f94dacd778e30357079c0e89002f5c91135b30fe59387e708111f90973a5",
+          "position": 10,
+          "observedAt": "2026-12-18T05:59:56.151Z"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T04:50:30.328Z",
+  "checkedAt": "2026-12-18T06:10:49.454Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1506867530",

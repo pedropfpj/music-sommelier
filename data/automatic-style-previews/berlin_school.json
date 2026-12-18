@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "berlin_school",
-  "checkedAt": "2026-12-18T05:19:33.998Z",
+  "checkedAt": "2026-12-18T06:20:32.688Z",
   "records": [
     {
       "row": {
@@ -8408,6 +8408,1086 @@
         "anchorRecordingId": "apple_music:724168965",
         "anchorArtistName": "Tangerine Dream",
         "anchorTrackName": "Choronzon"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Bernd Kistenmacher",
+        "song": "On the Edge of Existence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/88/5d/93/885d933f-8301-6f9c-9e78-8721303631ed/mzaf_5702539368027606670.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/f2/4f/47/f24f4792-a504-3481-1710-7ca8db8d85d9/190374719926.jpg/600x600bb.jpg",
+        "release_date": "2016-06-24",
+        "duration_sec": "436.133",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/on-the-edge-of-existence/1114600914?i=1114602593&uo=4",
+        "recording_id": "apple_music:1114602593",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Bernd Kistenmacher",
+        "song": "On the Edge of Existence",
+        "recordingUrl": "https://music.apple.com/us/album/on-the-edge-of-existence/1114600914?i=1114602593&uo=4",
+        "recordingId": "apple_music:1114602593",
+        "provider": "apple_music",
+        "appleTrackId": "1114602593",
+        "releaseTitle": "E-Scape 2016",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/88/5d/93/885d933f-8301-6f9c-9e78-8721303631ed/mzaf_5702539368027606670.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Bernd Kistenmacher · E-Scape 2016",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1114600914",
+        "appleArtistId": "192529706",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/on-the-edge-of-existence/1114600914",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bernd Kistenmacher"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:26.457Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/88/5d/93/885d933f-8301-6f9c-9e78-8721303631ed/mzaf_5702539368027606670.plus.aac.p.m4a",
+          "sha256": "4d7c4d7c6a28c38d2b4bb43fb173d98dd00daaa74e55caf2cd86e6d8d623b0ba",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa79a83dea40d9adcebdbb38b7b29debdac93fa7e2a3b1f412d54de7a203951d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181629608982423,
+          "checkedAt": "2026-12-18T06:18:26.457Z",
+          "recordingId": "apple_music:1114602593",
+          "artist": "Bernd Kistenmacher",
+          "song": "On the Edge of Existence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/88/5d/93/885d933f-8301-6f9c-9e78-8721303631ed/mzaf_5702539368027606670.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "039a0bcca3d0887cf353bf85ea8cc6966c3789ee536febe15f074cdd6c35d7d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "88aabc6acbeb9638b314d243b999a4f3ae09b2033baa466d8824644c3eb072bb"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Mark Shreeve",
+        "song": "Embryo (Extract)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/3a/b2/bf/3ab2bfa2-d1d5-d7f0-467c-583b944ed0a6/mzaf_3527267269733819701.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e4/17/b8/e417b86e-902c-0c7b-3325-36d761095a54/190374751926.jpg/600x600bb.jpg",
+        "release_date": "2016-05-17",
+        "duration_sec": "373.773",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/embryo-extract/1117012978?i=1117016386&uo=4",
+        "recording_id": "apple_music:1117016386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Mark Shreeve",
+        "song": "Embryo (Extract)",
+        "recordingUrl": "https://music.apple.com/us/album/embryo-extract/1117012978?i=1117016386&uo=4",
+        "recordingId": "apple_music:1117016386",
+        "provider": "apple_music",
+        "appleTrackId": "1117016386",
+        "releaseTitle": "Close to the Noise Floor: Formative UK Electronica 1975-1984",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/3a/b2/bf/3ab2bfa2-d1d5-d7f0-467c-583b944ed0a6/mzaf_3527267269733819701.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Mark Shreeve · Close to the Noise Floor: Formative UK Electronica 1975-1984",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1117012978",
+        "appleArtistId": "42259372",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/embryo-extract/1117012978",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mark Shreeve"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:56.745Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/3a/b2/bf/3ab2bfa2-d1d5-d7f0-467c-583b944ed0a6/mzaf_3527267269733819701.plus.aac.p.m4a",
+          "sha256": "8bda40078199c088599b7e67eb2b73a9931a0b48136175aebc78bd134f845909",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "adcf391ff7b577ff319e84439d8aab6d3ba4eaadb65ab159a47d30695574f858",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.287350621984925,
+          "checkedAt": "2026-12-18T06:14:56.745Z",
+          "recordingId": "apple_music:1117016386",
+          "artist": "Mark Shreeve",
+          "song": "Embryo (Extract)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/3a/b2/bf/3ab2bfa2-d1d5-d7f0-467c-583b944ed0a6/mzaf_3527267269733819701.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b9f6937ef0ce1bdd03e9df8a77f2534e381fd56332621e58edd6750639c289f9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "c766881fe2595d8963882c70f990f06c5ad17036056330634fc6c753a573a05d"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Adelbert Von Deyen",
+        "song": "Silverrain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/e6/5d/99e65d7e-4235-ad08-1143-53b42c4bb9be/mzaf_9102326746717471970.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/67/25/ac672501-bee8-d6a7-8a90-ab50de265b88/4015698006421_cover.jpg/600x600bb.jpg",
+        "release_date": "1980-01-01",
+        "duration_sec": "277.267",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/silverrain/1168581710?i=1168581721&uo=4",
+        "recording_id": "apple_music:1168581721",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Adelbert Von Deyen",
+        "song": "Silverrain",
+        "recordingUrl": "https://music.apple.com/us/album/silverrain/1168581710?i=1168581721&uo=4",
+        "recordingId": "apple_music:1168581721",
+        "provider": "apple_music",
+        "appleTrackId": "1168581721",
+        "releaseTitle": "Atmosphere",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/e6/5d/99e65d7e-4235-ad08-1143-53b42c4bb9be/mzaf_9102326746717471970.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Adelbert Von Deyen · Atmosphere",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1168581710",
+        "appleArtistId": "193755566",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/silverrain/1168581710",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adelbert Von Deyen"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:31.099Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/e6/5d/99e65d7e-4235-ad08-1143-53b42c4bb9be/mzaf_9102326746717471970.plus.aac.p.m4a",
+          "sha256": "d0a04c8a817a40f5e8c02ee27cfe640d2b3b283de793aae113c56137f68e12ef",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c847795b7bdbe3dae8eb30fe83a913fb4789c8b61077c9c5aed53a9173cf2528",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1647049269709755,
+          "checkedAt": "2026-12-18T06:20:31.099Z",
+          "recordingId": "apple_music:1168581721",
+          "artist": "Adelbert Von Deyen",
+          "song": "Silverrain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/e6/5d/99e65d7e-4235-ad08-1143-53b42c4bb9be/mzaf_9102326746717471970.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31906d92369db05b66ee9ba3492ae5b2ea43f8957ab83cfa19a2327337ec125d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0b6ca8edf6ccd353db99ebd3791d2b3b7775cbba9eb24fdacfb977643f25595d"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Cluster",
+        "song": "Sowiesoso",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/13/2f/ca132fbf-e88d-00df-6190-a0ae55da7637/mzaf_4233356517982029742.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/0d/71/140d710c-f120-c263-3309-2cd1d30ef2ba/4050486801123.jpg/600x600bb.jpg",
+        "release_date": "1976-01-01",
+        "duration_sec": "491.4",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/sowiesoso/1184958769?i=1184958870&uo=4",
+        "recording_id": "apple_music:1184958870",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Cluster",
+        "song": "Sowiesoso",
+        "recordingUrl": "https://music.apple.com/us/album/sowiesoso/1184958769?i=1184958870&uo=4",
+        "recordingId": "apple_music:1184958870",
+        "provider": "apple_music",
+        "appleTrackId": "1184958870",
+        "releaseTitle": "Sowiesoso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/13/2f/ca132fbf-e88d-00df-6190-a0ae55da7637/mzaf_4233356517982029742.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Cluster · Sowiesoso",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1184958769",
+        "appleArtistId": "13139865",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sowiesoso/1184958769",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cluster"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:42.332Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/13/2f/ca132fbf-e88d-00df-6190-a0ae55da7637/mzaf_4233356517982029742.plus.aac.p.m4a",
+          "sha256": "655610a5a40a38e5433369853e0ad31ed011b190bca03218bc190502aa374913",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "20d9d4f248fd7d01ab95541518986082e08960fac0ee46e2c7884b8c20401a39",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2978039340060543,
+          "checkedAt": "2026-12-18T06:17:42.332Z",
+          "recordingId": "apple_music:1184958870",
+          "artist": "Cluster",
+          "song": "Sowiesoso",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/13/2f/ca132fbf-e88d-00df-6190-a0ae55da7637/mzaf_4233356517982029742.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e12b54e9190c0f9fc4110ebaf3bd895ca7b6219fd8326bb300c2c3813afe48c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f47fd23411e770d121dbacf8acf4eb0196ec688bad6e70213c9f43e19659522f"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Harald Grosskopf",
+        "song": "So Weit, So Gut",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/2d/62/832d6258-b876-27a3-d794-734ed7edd76c/mzaf_16357123410445164947.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/33/7f/2a/337f2ab3-3d58-9636-74a3-8cf7809b9a58/4050486801420_cover.jpg/600x600bb.jpg",
+        "release_date": "1980-01-01",
+        "duration_sec": "328.427",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://cod.ckcufm.com/programs/479/26293.html",
+        "source_url": "https://music.apple.com/us/album/so-weit-so-gut/1185047376?i=1185047751&uo=4",
+        "recording_id": "apple_music:1185047751",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Harald Grosskopf",
+        "song": "So Weit, So Gut",
+        "recordingUrl": "https://music.apple.com/us/album/so-weit-so-gut/1185047376?i=1185047751&uo=4",
+        "recordingId": "apple_music:1185047751",
+        "provider": "apple_music",
+        "appleTrackId": "1185047751",
+        "releaseTitle": "Synthesist",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/2d/62/832d6258-b876-27a3-d794-734ed7edd76c/mzaf_16357123410445164947.plus.aac.p.m4a",
+        "evidenceUrl": "https://cod.ckcufm.com/programs/479/26293.html",
+        "evidenceLabel": "CKCU · The Oort Cloud · Electronic and Berlin School · Harald Grosskopf · Synthesist",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1185047376",
+        "appleArtistId": "270756061",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/so-weit-so-gut/1185047376",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harald Grosskopf"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:55.653Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/2d/62/832d6258-b876-27a3-d794-734ed7edd76c/mzaf_16357123410445164947.plus.aac.p.m4a",
+          "sha256": "792855187245e50ff82948e9e1144c2640e72020fc39e78f1a67d3d43dc33e25",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eccd4ef9d1e30c1bb3591a4b5e14649bfcfe74665c5ef8085bf094a7a49e963e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3386603779762605,
+          "checkedAt": "2026-12-18T06:14:55.653Z",
+          "recordingId": "apple_music:1185047751",
+          "artist": "Harald Grosskopf",
+          "song": "So Weit, So Gut",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/2d/62/832d6258-b876-27a3-d794-734ed7edd76c/mzaf_16357123410445164947.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a650d6f97e186238dc6d3b80eb64f667b6113c2858d11af3b6f018d320a50849",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f47fd23411e770d121dbacf8acf4eb0196ec688bad6e70213c9f43e19659522f"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Tyndall",
+        "song": "Elektronen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/35/81/f4/3581f461-6bbf-a487-d5da-6d795a0d06ab/mzaf_6450010439854644298.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5a/b9/4b/5ab94b9e-4b41-5ae6-8579-533ef0bdc9c6/4015698014075_cover.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "189.52",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/elektronen/1363102803?i=1363103242&uo=4",
+        "recording_id": "apple_music:1363103242",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Tyndall",
+        "song": "Elektronen",
+        "recordingUrl": "https://music.apple.com/us/album/elektronen/1363102803?i=1363103242&uo=4",
+        "recordingId": "apple_music:1363103242",
+        "provider": "apple_music",
+        "appleTrackId": "1363103242",
+        "releaseTitle": "Reflexionen",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/35/81/f4/3581f461-6bbf-a487-d5da-6d795a0d06ab/mzaf_6450010439854644298.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Tyndall · Reflexionen",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1363102803",
+        "appleArtistId": "291684955",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/elektronen/1363102803",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tyndall"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:29.462Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/35/81/f4/3581f461-6bbf-a487-d5da-6d795a0d06ab/mzaf_6450010439854644298.plus.aac.p.m4a",
+          "sha256": "0bc4ca86af3c31fcafd0c0b8cbc68949d7e480507990c76c6530a455d69a8f34",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "217004652679128bf2e5e1b7e47a409c79546eecda1d6c85a4fa19bb5315737f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3700293900218403,
+          "checkedAt": "2026-12-18T06:20:29.462Z",
+          "recordingId": "apple_music:1363103242",
+          "artist": "Tyndall",
+          "song": "Elektronen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/35/81/f4/3581f461-6bbf-a487-d5da-6d795a0d06ab/mzaf_6450010439854644298.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df1724c0dde8464e677f9e218e3c493865e14426de14f9adcce990a381df73b4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0b6ca8edf6ccd353db99ebd3791d2b3b7775cbba9eb24fdacfb977643f25595d"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Conrad Schnitzler",
+        "song": "Ballet Statique",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/dc/44/cedc449a-fb7b-3485-be12-f8492d91f1c4/mzaf_6220896128324027647.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/58/6f/2c/586f2ccf-fde1-5240-7b1d-6efe2c4aeb6d/4015698369755.jpg/600x600bb.jpg",
+        "release_date": "1978-01-01",
+        "duration_sec": "303.24",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/ballet-statique/1523917226?i=1523917233&uo=4",
+        "recording_id": "apple_music:1523917233",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Conrad Schnitzler",
+        "song": "Ballet Statique",
+        "recordingUrl": "https://music.apple.com/us/album/ballet-statique/1523917226?i=1523917233&uo=4",
+        "recordingId": "apple_music:1523917233",
+        "provider": "apple_music",
+        "appleTrackId": "1523917233",
+        "releaseTitle": "Con",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/dc/44/cedc449a-fb7b-3485-be12-f8492d91f1c4/mzaf_6220896128324027647.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Conrad Schnitzler · Con",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1523917226",
+        "appleArtistId": "147717255",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/ballet-statique/1523917226",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Conrad Schnitzler"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:32.376Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/dc/44/cedc449a-fb7b-3485-be12-f8492d91f1c4/mzaf_6220896128324027647.plus.aac.p.m4a",
+          "sha256": "16a3be0c2a1c4053368882986f34e92db6061785c7bc2ac34ab5f7afbc3fe1d2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8b0df80ea30c2f7cf3d15580315fd705425e9c30f2ba5e33daea9b61124b19cd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1547707129791385,
+          "checkedAt": "2026-12-18T06:20:32.376Z",
+          "recordingId": "apple_music:1523917233",
+          "artist": "Conrad Schnitzler",
+          "song": "Ballet Statique",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/dc/44/cedc449a-fb7b-3485-be12-f8492d91f1c4/mzaf_6220896128324027647.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a86083b2da5da2de6b7f29a7115cdac86a64ed1b74f7792b7ad5f4776bfd50fe",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0b6ca8edf6ccd353db99ebd3791d2b3b7775cbba9eb24fdacfb977643f25595d"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Rüdiger Lorenz",
+        "song": "The Sun of Shangrila",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/96/30/1196307f-817d-d5f1-5139-742649bd49a3/mzaf_12471971162977412901.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/3d/e8/ec3de849-fd05-ad91-10da-a00a27536423/184923600568_cover.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "395.391",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/the-sun-of-shangrila/1775793774?i=1775793775&uo=4",
+        "recording_id": "apple_music:1775793775",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Rüdiger Lorenz",
+        "song": "The Sun of Shangrila",
+        "recordingUrl": "https://music.apple.com/us/album/the-sun-of-shangrila/1775793774?i=1775793775&uo=4",
+        "recordingId": "apple_music:1775793775",
+        "provider": "apple_music",
+        "appleTrackId": "1775793775",
+        "releaseTitle": "Invisible Voices",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/96/30/1196307f-817d-d5f1-5139-742649bd49a3/mzaf_12471971162977412901.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Rüdiger Lorenz · Invisible Voices",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1775793774",
+        "appleArtistId": "900041806",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-sun-of-shangrila/1775793774",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rüdiger Lorenz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:32.688Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/96/30/1196307f-817d-d5f1-5139-742649bd49a3/mzaf_12471971162977412901.plus.aac.p.m4a",
+          "sha256": "9866dc9166422821f699e83cd2f023af092994ba60f5dca2c9712bda06ef10e0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f6fc837d4485cf5d75f779c5935f41dbad376384a8a9fa4522996d1765e36e15",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3136592469990966,
+          "checkedAt": "2026-12-18T06:20:32.688Z",
+          "recordingId": "apple_music:1775793775",
+          "artist": "Rüdiger Lorenz",
+          "song": "The Sun of Shangrila",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/96/30/1196307f-817d-d5f1-5139-742649bd49a3/mzaf_12471971162977412901.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e4d2457713fde20ddb392db70edb3afbfb7716afb3541bea23656a60b5eb5a1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0b6ca8edf6ccd353db99ebd3791d2b3b7775cbba9eb24fdacfb977643f25595d"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Steve Jolliffe",
+        "song": "Solitary Journeys",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/bb/95/9ebb95e8-f252-7956-be95-8d067ba71316/mzaf_5542038053587660065.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/25/2f/23252fda-02e8-cc6f-f3ae-3da9926cf3e5/5060683671480.png/600x600bb.jpg",
+        "release_date": "2023-07-10",
+        "duration_sec": "545.39",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/solitary-journeys/1814133264?i=1814133270&uo=4",
+        "recording_id": "apple_music:1814133270",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Steve Jolliffe",
+        "song": "Solitary Journeys",
+        "recordingUrl": "https://music.apple.com/us/album/solitary-journeys/1814133264?i=1814133270&uo=4",
+        "recordingId": "apple_music:1814133270",
+        "provider": "apple_music",
+        "appleTrackId": "1814133270",
+        "releaseTitle": "Magical - In Memory of Tangerine Dream's Edgar Froese",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/bb/95/9ebb95e8-f252-7956-be95-8d067ba71316/mzaf_5542038053587660065.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Steve Jolliffe · Magical - In Memory of Tangerine Dream's Edgar Froese",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1814133264",
+        "appleArtistId": "125740590",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/solitary-journeys/1814133264",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Steve Jolliffe"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:58.010Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/bb/95/9ebb95e8-f252-7956-be95-8d067ba71316/mzaf_5542038053587660065.plus.aac.p.m4a",
+          "sha256": "736be79c63d405e69ba022cb1aac54c7c61c01297cc5be8b372ef368292bf43e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "18625515fb4a51a828e49b0a0d2d2546f2665ae9aecca1957d7afbe2aa28f66a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2415432279861074,
+          "checkedAt": "2026-12-18T06:14:58.010Z",
+          "recordingId": "apple_music:1814133270",
+          "artist": "Steve Jolliffe",
+          "song": "Solitary Journeys",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/bb/95/9ebb95e8-f252-7956-be95-8d067ba71316/mzaf_5542038053587660065.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4990a7bbc242df412c4c671c32fd47d276978776d15c05437dcf0a4aa94bc833",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cfece1b49c7b9b0c727d3a7112d2a7b2876872cea2afcf282a6768b1fe1cefa5"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Rolf Trostel",
+        "song": "Hope Is the Answer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/c3/df/f9c3dfbe-d236-59af-bd1c-c89c4ed87b02/mzaf_1932232067222412841.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/36/b7/4536b7c0-7452-1ff0-9fbf-3fbd4aa635e8/4015698280159.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "277.544",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/hope-is-the-answer/1823983830?i=1823983834&uo=4",
+        "recording_id": "apple_music:1823983834",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Rolf Trostel",
+        "song": "Hope Is the Answer",
+        "recordingUrl": "https://music.apple.com/us/album/hope-is-the-answer/1823983830?i=1823983834&uo=4",
+        "recordingId": "apple_music:1823983834",
+        "provider": "apple_music",
+        "appleTrackId": "1823983834",
+        "releaseTitle": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/c3/df/f9c3dfbe-d236-59af-bd1c-c89c4ed87b02/mzaf_1932232067222412841.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Rolf Trostel · Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823983830",
+        "appleArtistId": "1185029113",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/hope-is-the-answer/1823983830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rolf Trostel"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:58.361Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/c3/df/f9c3dfbe-d236-59af-bd1c-c89c4ed87b02/mzaf_1932232067222412841.plus.aac.p.m4a",
+          "sha256": "ae47e5170c624478b4092e16a5f28c90deb43153418c8c18d3862daaad6e9465",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8373b26b7e1907e416d29b8ef23f650d8a5670d13592e92eaa423b1c2e8857f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.26911632500382,
+          "checkedAt": "2026-12-18T06:14:58.361Z",
+          "recordingId": "apple_music:1823983834",
+          "artist": "Rolf Trostel",
+          "song": "Hope Is the Answer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/c3/df/f9c3dfbe-d236-59af-bd1c-c89c4ed87b02/mzaf_1932232067222412841.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b98a7e0ae3ce49be181caeb4e70fb958d0e523fe3ddf92ae1e6b452db63fdb2c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ab7005f8ff211cd2bd0bc140900c24c59cc5b4cbfe98e643466b00890c707097"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Majeure",
+        "song": "Extreme Northern Lights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/77/73/b37773ca-6579-84b1-2b6e-dcea589407ac/mzaf_269857717490317505.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c6/35/1f/c6351f30-5fc9-a92a-cc6c-31bde9dbde72/trr212.jpg/600x600bb.jpg",
+        "release_date": "2012-10-15",
+        "duration_sec": "504.48",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.earwander.com/g/berlinschool",
+        "source_url": "https://music.apple.com/us/album/extreme-northern-lights/561066080?i=561066124&uo=4",
+        "recording_id": "apple_music:561066124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Majeure",
+        "song": "Extreme Northern Lights",
+        "recordingUrl": "https://music.apple.com/us/album/extreme-northern-lights/561066080?i=561066124&uo=4",
+        "recordingId": "apple_music:561066124",
+        "provider": "apple_music",
+        "appleTrackId": "561066124",
+        "releaseTitle": "Solar Maximum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/77/73/b37773ca-6579-84b1-2b6e-dcea589407ac/mzaf_269857717490317505.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.earwander.com/g/berlinschool",
+        "evidenceLabel": "Earwander · Berlin School · Majeure · Solar Maximum",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "561066080",
+        "appleArtistId": "336615414",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/extreme-northern-lights/561066080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Majeure"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:28.172Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/77/73/b37773ca-6579-84b1-2b6e-dcea589407ac/mzaf_269857717490317505.plus.aac.p.m4a",
+          "sha256": "4dd5d192173f951ffd57a61ac7b26e2e75e71600abe8c72e562ad4141da0bd26",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ddc56a758904c291a1cb4b406eda8615b624f78d18229abca5f85dda962696a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3318153849819083,
+          "checkedAt": "2026-12-18T06:20:28.172Z",
+          "recordingId": "apple_music:561066124",
+          "artist": "Majeure",
+          "song": "Extreme Northern Lights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b3/77/73/b37773ca-6579-84b1-2b6e-dcea589407ac/mzaf_269857717490317505.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a7adc97d69cb2c1b7355e73fdd0c8dab28dc35cb367af8db561d669ef1cd677",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0b6ca8edf6ccd353db99ebd3791d2b3b7775cbba9eb24fdacfb977643f25595d"
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Ashra",
+        "song": "Deep Distance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/46/e8/3846e830-5845-10d1-6dc3-f1251695a678/mzaf_17068922695901858050.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/cb/80/82cb8026-99cb-540b-033a-58b7bb1c87ee/00077778708056.tif/600x600bb.jpg",
+        "release_date": "1976-01-01",
+        "duration_sec": "349.667",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://cod.ckcufm.com/programs/479/26293.html",
+        "source_url": "https://music.apple.com/us/album/deep-distance/724260783?i=724261417&uo=4",
+        "recording_id": "apple_music:724261417",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Ashra",
+        "song": "Deep Distance",
+        "recordingUrl": "https://music.apple.com/us/album/deep-distance/724260783?i=724261417&uo=4",
+        "recordingId": "apple_music:724261417",
+        "provider": "apple_music",
+        "appleTrackId": "724261417",
+        "releaseTitle": "New Age of Earth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/46/e8/3846e830-5845-10d1-6dc3-f1251695a678/mzaf_17068922695901858050.plus.aac.p.m4a",
+        "evidenceUrl": "https://cod.ckcufm.com/programs/479/26293.html",
+        "evidenceLabel": "CKCU · The Oort Cloud · Electronic and Berlin School · Ashra · New Age of Earth",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "724260783",
+        "appleArtistId": "14570243",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/deep-distance/724260783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ashra"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:14:54.924Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/46/e8/3846e830-5845-10d1-6dc3-f1251695a678/mzaf_17068922695901858050.plus.aac.p.m4a",
+          "sha256": "fcac7fe0981548f303f8018c3f0ada29b661d4c49f4205e83ee0e74f3bb88705",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8cd3e79dcc9ca6630070b23af8f69ded12ca82497d19fc76dede0c499ee645b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2003503270069507,
+          "checkedAt": "2026-12-18T06:14:54.924Z",
+          "recordingId": "apple_music:724261417",
+          "artist": "Ashra",
+          "song": "Deep Distance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/38/46/e8/3846e830-5845-10d1-6dc3-f1251695a678/mzaf_17068922695901858050.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08633f59e69a25aa1b00097ab6848a67cb3165e2af5c580c2896ec70d5932800",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f47fd23411e770d121dbacf8acf4eb0196ec688bad6e70213c9f43e19659522f"
       }
     }
   ],

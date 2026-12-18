@@ -62,10 +62,30 @@ for (const [id, [style]] of quarantined) {
   assert.ok(binding && expected.delete(key(binding)), id);
   assert.ok(app.trackBlockedForStyle(style, { recording_id: id }));
 }
-const all = [], depth = new Map();
+// Count playable choices independently of the display credit. A collaboration
+// consumes every participant and a second edition can share a recording key.
+function independentChoices(tracks) {
+  const choices = tracks.map(track => ({
+    artists: [...app.reviewedCatalogArtistKeys(track)],
+    keys: [...app.recordingIdentityKeys(track), ...app.catalogTrackRecordingIds(track),
+      app.recommendationTrackKey(track), track.previewUrl]
+  })).sort((a, b) => a.artists.length - b.artists.length);
+  const artists = new Set(), used = new Set();
+  let count = 0;
+  for (const choice of choices) {
+    if (!choice.artists.length || choice.artists.some(k => artists.has(k)) ||
+        choice.keys.some(k => used.has(k))) continue;
+    choice.artists.forEach(k => artists.add(k));
+    choice.keys.forEach(k => used.add(k));
+    if (++count === 30) break;
+  }
+  return count;
+}
+const all = [], depth = new Map(), independent = new Map();
 for (const style of styles) {
   const ready = app.styleScopedEligibleTracks({ style, bpm: '' }).filter(app.trackHasAutomaticDiscoveryPreview);
   assert.ok(ready.length, 'No direct playback in ' + style);
+  independent.set(style, independentChoices(ready));
   depth.set(style, new Set(ready.map(track => app.artistMatchKey(track.artist)).filter(Boolean)).size);
   const ids = new Set(), urls = new Set();
   for (const track of ready) {
@@ -103,15 +123,17 @@ for (const [style, control] of quarantined.values()) {
 const automaticTitles = new Set(all.map(track => app.recommendationTrackKey(track)));
 const recordings = new Set(all.map(track => app.catalogTrackRecordingIds(track)[0]));
 const atLeastThirty = [...depth.values()].filter(count => count >= 30).length;
+const withThirtyChoices = [...independent.values()].filter(count => count >= 30).length;
+assert.ok(styles.length >= 216, 'Missing discovery styles');
 assert.ok(automaticTitles.size >= 15000 && recordings.size >= 15000, 'Automatic catalog below 15,000');
-assert.ok(atLeastThirty >= 142, 'Artist depth regression');
-for (const style of ['slambient', 'psycore', 'batida', 'microsound']) {
+for (const style of styles) {
+  assert.equal(independent.get(style), 30, style + ' needs 30 independent choices');
   assert.ok(depth.get(style) >= 30, style + ' needs at least 30 distinct artist credits');
 }
 assert.equal(styles.length, manifest.catalogSummary.styleCount);
 assert.equal(expected.size, 0, 'Unreachable verified bindings: ' + [...expected.keys()].slice(0, 8).join(', '));
 console.log(JSON.stringify({
-  styles: styles.length, memberships: all.length, verifiedBindings: bindings.length - quarantined.size, quarantined: quarantined.size,
+  styles: styles.length, withThirtyChoices, memberships: all.length, verifiedBindings: bindings.length - quarantined.size, quarantined: quarantined.size,
   artistCredits: new Set(all.map(track => app.artistMatchKey(track.artist))).size,
   artistAndTitle: automaticTitles.size, recordingIds: recordings.size, stylesWithThirtyCredits: atLeastThirty,
   scope: 'automatic playback eligibility across all loaded styles, no media requests'

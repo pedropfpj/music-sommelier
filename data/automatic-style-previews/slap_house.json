@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "slap_house",
-  "checkedAt": "2026-12-18T05:12:20.255Z",
+  "checkedAt": "2026-12-18T06:20:51.996Z",
   "records": [
     {
       "row": {
@@ -1613,6 +1613,1267 @@
           "playbackRate": 3
         },
         "metadataSha256": "256575cdbe01cb7198fe10e4cdcd959e92f02ea6f5577965639e4760ffcb16a3"
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Lucky Luke",
+        "song": "Cooler Than Me (Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/62/27/4662279a-3ada-e6ca-c86f-9b796d5f7c33/mzaf_17077195497958665624.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3c/47/85/3c4785a7-a02e-5603-88d5-daf1e994b78d/886447716250.jpg/600x600bb.jpg",
+        "release_date": "2019-05-17",
+        "duration_sec": "179.76",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/cooler-than-me-radio-edit/1462752396?i=1462752404&uo=4",
+        "recording_id": "apple_music:1462752404",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Lucky Luke",
+        "song": "Cooler Than Me (Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/cooler-than-me-radio-edit/1462752396?i=1462752404&uo=4",
+        "recordingId": "apple_music:1462752404",
+        "provider": "apple_music",
+        "appleTrackId": "1462752404",
+        "releaseTitle": "Cooler Than Me (Radio Edit) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/62/27/4662279a-3ada-e6ca-c86f-9b796d5f7c33/mzaf_17077195497958665624.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Cooler Than Me (Radio Edit)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1462752396",
+        "appleArtistId": "213228010",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/cooler-than-me-radio-edit/1462752396",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lucky Luke"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:46.845Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/62/27/4662279a-3ada-e6ca-c86f-9b796d5f7c33/mzaf_17077195497958665624.plus.aac.p.m4a",
+          "sha256": "3b985e296915901beeb0cbaaafc04bb4e56200978c706748963c6284e9fb5ed7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7d32cde5df2692382133392f14cab77ba80922dc953fb12407d62a0bd8b70c98",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3351855460187214,
+          "checkedAt": "2026-12-18T06:20:46.845Z",
+          "recordingId": "apple_music:1462752404",
+          "artist": "Lucky Luke",
+          "song": "Cooler Than Me (Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/62/27/4662279a-3ada-e6ca-c86f-9b796d5f7c33/mzaf_17077195497958665624.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab3ca157b2a2068fccd71df8777d9dcfd18cad84b7b911c4a1dbf38f0e2e1c96",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/cooler-than-me-radio-edit/1462752404",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 10,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Topic & A7S",
+        "song": "Breaking Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/98/51/1998518e-4d51-fe7e-6259-a29c66562b8a/mzaf_13039807513016356064.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/f5/c6/31f5c650-8439-c8b1-e64e-e7e95b4d458c/19UM1IM02929.rgb.jpg/600x600bb.jpg",
+        "release_date": "2020-01-17",
+        "duration_sec": "166.794",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/breaking-me/1490348545?i=1490348552&uo=4",
+        "recording_id": "apple_music:1490348552",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Topic & A7S",
+        "song": "Breaking Me",
+        "recordingUrl": "https://music.apple.com/us/album/breaking-me/1490348545?i=1490348552&uo=4",
+        "recordingId": "apple_music:1490348552",
+        "provider": "apple_music",
+        "appleTrackId": "1490348552",
+        "releaseTitle": "Breaking Me - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/98/51/1998518e-4d51-fe7e-6259-a29c66562b8a/mzaf_13039807513016356064.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Breaking Me",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1490348545",
+        "appleArtistId": "1075860684",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/breaking-me/1490348545",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Topic & A7S"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:48.943Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/98/51/1998518e-4d51-fe7e-6259-a29c66562b8a/mzaf_13039807513016356064.plus.aac.p.m4a",
+          "sha256": "7c7c811b3ebb09a8ce53daff42e3aeaaf89deefafc6248ac596bd1bd48e33209",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.017415,
+            "pcmBytes": 10590144
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "399334d11f507170a9c2937dd1282d5b6c1805998c8b7f67781e5d3775cc5418",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.24417825997361,
+          "checkedAt": "2026-12-18T06:20:48.943Z",
+          "recordingId": "apple_music:1490348552",
+          "artist": "Topic & A7S",
+          "song": "Breaking Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/98/51/1998518e-4d51-fe7e-6259-a29c66562b8a/mzaf_13039807513016356064.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "956fc4a4fb77296310df67897d312e98254e5a9538b6e4ecab43fef0229ed8b4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/breaking-me/1490348552",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 22,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Regard & RAYE",
+        "song": "Secrets",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/36/93/34369367-964f-a6f8-684e-c7a589a1d53e/mzaf_14518993787640020557.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/de/91/15de914f-cfbc-5d0d-8fc2-d2d9d92cc181/886448405788.jpg/600x600bb.jpg",
+        "release_date": "2020-04-24",
+        "duration_sec": "176.767",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/secrets/1506786986?i=1506786991&uo=4",
+        "recording_id": "apple_music:1506786991",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Regard & RAYE",
+        "song": "Secrets",
+        "recordingUrl": "https://music.apple.com/us/album/secrets/1506786986?i=1506786991&uo=4",
+        "recordingId": "apple_music:1506786991",
+        "provider": "apple_music",
+        "appleTrackId": "1506786991",
+        "releaseTitle": "Secrets - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/36/93/34369367-964f-a6f8-684e-c7a589a1d53e/mzaf_14518993787640020557.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Secrets",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506786986",
+        "appleArtistId": "951024217",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/secrets/1506786986",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Regard & RAYE"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:47.738Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/36/93/34369367-964f-a6f8-684e-c7a589a1d53e/mzaf_14518993787640020557.plus.aac.p.m4a",
+          "sha256": "f2ed4c271af9e2ce307ad308223feffd968842aa614e6e314e0309fbbb832b8b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01898,
+            "pcmBytes": 10590696
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "154879e266793a884bc7e58bc828164cb95f3980812ba9a8a34475dd1bc9bfd8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2160948439960473,
+          "checkedAt": "2026-12-18T06:20:47.738Z",
+          "recordingId": "apple_music:1506786991",
+          "artist": "Regard & RAYE",
+          "song": "Secrets",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/36/93/34369367-964f-a6f8-684e-c7a589a1d53e/mzaf_14518993787640020557.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c56303f27dd23495f65f639e671cd9b85863c8b8186cd5f394ea1d8bca4dcad6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/secrets/1506786991",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 6,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Parah Dice & Brianna",
+        "song": "Breathe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/c7/a5/63c7a526-4cb4-2309-a3e4-12f1207d53d6/mzaf_6606750178298506276.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bf/a2/d2/bfa2d221-f74d-f7a6-f99b-0212080622db/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-06",
+        "duration_sec": "169.18",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/breathe/1536578266?i=1536578274&uo=4",
+        "recording_id": "apple_music:1536578274",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Parah Dice & Brianna",
+        "song": "Breathe",
+        "recordingUrl": "https://music.apple.com/us/album/breathe/1536578266?i=1536578274&uo=4",
+        "recordingId": "apple_music:1536578274",
+        "provider": "apple_music",
+        "appleTrackId": "1536578274",
+        "releaseTitle": "Breathe - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/c7/a5/63c7a526-4cb4-2309-a3e4-12f1207d53d6/mzaf_6606750178298506276.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Breathe",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1536578266",
+        "appleArtistId": "1469092438",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/breathe/1536578266",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Parah Dice & Brianna"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:49.777Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/c7/a5/63c7a526-4cb4-2309-a3e4-12f1207d53d6/mzaf_6606750178298506276.plus.aac.p.m4a",
+          "sha256": "5916ee713a44c31ca1df1b758d6e6b1d88c2dce20c824ccd5e2df1a0d0000876",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1925b5fb9dbc2e5a6c6ca10fe054c8cb3b4b2d8559cdb206dfb54b74865d51b1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1894711669989477,
+          "checkedAt": "2026-12-18T06:20:49.777Z",
+          "recordingId": "apple_music:1536578274",
+          "artist": "Parah Dice & Brianna",
+          "song": "Breathe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/c7/a5/63c7a526-4cb4-2309-a3e4-12f1207d53d6/mzaf_6606750178298506276.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b6f82779d32332c4d312e833712195e8599a46a57c5a276738616099c9570432",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/breathe/1536578274",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 61,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Anthony Keyrouz & Glaceo",
+        "song": "Last Melody",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ff/23/89ff2360-50b3-710d-f725-d02bfcc937b4/mzaf_10238507701300455016.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/61/9a/2f619a17-24a1-b1c8-50d4-fb224cc2dcf7/5059806502206_cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-16",
+        "duration_sec": "148.397",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/last-melody/1572681705?i=1572681706&uo=4",
+        "recording_id": "apple_music:1572681706",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Anthony Keyrouz & Glaceo",
+        "song": "Last Melody",
+        "recordingUrl": "https://music.apple.com/us/album/last-melody/1572681705?i=1572681706&uo=4",
+        "recordingId": "apple_music:1572681706",
+        "provider": "apple_music",
+        "appleTrackId": "1572681706",
+        "releaseTitle": "Last Melody - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ff/23/89ff2360-50b3-710d-f725-d02bfcc937b4/mzaf_10238507701300455016.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Last Melody",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1572681705",
+        "appleArtistId": "1131859745",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/last-melody/1572681705",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anthony Keyrouz & Glaceo"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:49.544Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ff/23/89ff2360-50b3-710d-f725-d02bfcc937b4/mzaf_10238507701300455016.plus.aac.p.m4a",
+          "sha256": "446d5af8911ae57debcc6f53df1ec2c3c7c07dcb4254bb9a4c176cbecd8d0333",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a457d080a0dbb0a8219e800bb6872c13ae3e5bfefea56abebf525afa040560e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.262180301012764,
+          "checkedAt": "2026-12-18T06:20:49.544Z",
+          "recordingId": "apple_music:1572681706",
+          "artist": "Anthony Keyrouz & Glaceo",
+          "song": "Last Melody",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ff/23/89ff2360-50b3-710d-f725-d02bfcc937b4/mzaf_10238507701300455016.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f63b69364f1eaba9f70f3bab2066e725acc420f3bb0cd2d6a585f98e77d0666b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/last-melody/1572681706",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 66,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Harris & Ford, Ian Storm & SilkandStones",
+        "song": "Jeanny",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/0d/62/6b0d62bf-308f-6512-ada4-38418ad28c03/mzaf_13531161453889564474.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/4a/30/da4a303d-50f7-5d74-fa98-1695e81b3151/190296488474.jpg/600x600bb.jpg",
+        "release_date": "2021-09-10",
+        "duration_sec": "167.195",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "source_url": "https://music.apple.com/us/album/jeanny/1581793267?i=1581793292&uo=4",
+        "recording_id": "apple_music:1581793292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Harris & Ford, Ian Storm & SilkandStones",
+        "song": "Jeanny",
+        "recordingUrl": "https://music.apple.com/us/album/jeanny/1581793267?i=1581793292&uo=4",
+        "recordingId": "apple_music:1581793292",
+        "provider": "apple_music",
+        "appleTrackId": "1581793292",
+        "releaseTitle": "Jeanny - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/0d/62/6b0d62bf-308f-6512-ada4-38418ad28c03/mzaf_13531161453889564474.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "evidenceLabel": "Spinnin’ Records · Slap House  · Jeanny",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581793267",
+        "appleArtistId": "1474764871",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/jeanny/1581793267",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harris & Ford, Ian Storm & SilkandStones"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:05.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/0d/62/6b0d62bf-308f-6512-ada4-38418ad28c03/mzaf_13531161453889564474.plus.aac.p.m4a",
+          "sha256": "47540deb393d7a6acc31f029aee2daaa81e4f6c0effdb9db20a1a333e291e45e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2b372bce341cc2d811d535820b9d5d3b8ad3489127e17223122c5200be7d7b00",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.22559100097746,
+          "checkedAt": "2026-12-18T06:17:05.620Z",
+          "recordingId": "apple_music:1581793292",
+          "artist": "Harris & Ford, Ian Storm & SilkandStones",
+          "song": "Jeanny",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/0d/62/6b0d62bf-308f-6512-ada4-38418ad28c03/mzaf_13531161453889564474.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7bac6ce0dc06461b096060d4cfbaad74a09cc71da31d99f98030a055d3d02c9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Slap House ",
+          "url": "https://music.apple.com/us/song/jeanny/1581793292",
+          "sha256": "5d5882c1751686879112120fd370272aa2b64c245cc90f0817ce9c27fc776eb4",
+          "position": 32,
+          "observedAt": "2026-12-18T06:00:05.691Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Raven & Kreyn",
+        "song": "Telephone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/0b/8b/380b8b08-2759-b9e7-f2e7-4aa191a382b0/mzaf_17262367554862144983.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7f/eb/50/7feb501c-6fe2-4ec9-a0d0-be2c6620781e/190296471582.jpg/600x600bb.jpg",
+        "release_date": "2021-09-24",
+        "duration_sec": "141.231",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "source_url": "https://music.apple.com/us/album/telephone/1583586220?i=1583586228&uo=4",
+        "recording_id": "apple_music:1583586228",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Raven & Kreyn",
+        "song": "Telephone",
+        "recordingUrl": "https://music.apple.com/us/album/telephone/1583586220?i=1583586228&uo=4",
+        "recordingId": "apple_music:1583586228",
+        "provider": "apple_music",
+        "appleTrackId": "1583586228",
+        "releaseTitle": "Telephone - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/0b/8b/380b8b08-2759-b9e7-f2e7-4aa191a382b0/mzaf_17262367554862144983.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-house/pl.5a26f19f6bb94f73b3d2c129541de197",
+        "evidenceLabel": "Spinnin’ Records · Slap House  · Telephone",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1583586220",
+        "appleArtistId": "1129216273",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/telephone/1583586220",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Raven & Kreyn"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:17:05.234Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/0b/8b/380b8b08-2759-b9e7-f2e7-4aa191a382b0/mzaf_17262367554862144983.plus.aac.p.m4a",
+          "sha256": "232e1890d43d7f7119696c36178c6e7ac4a4377ebd78ae5ec8b5b19cce0470b9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "731a7efc3937d1ea71e163e7aedcad12f0483c1f1735f8414f30f96c38c4ad95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3427198519839636,
+          "checkedAt": "2026-12-18T06:17:05.234Z",
+          "recordingId": "apple_music:1583586228",
+          "artist": "Raven & Kreyn",
+          "song": "Telephone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/38/0b/8b/380b8b08-2759-b9e7-f2e7-4aa191a382b0/mzaf_17262367554862144983.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d820958ffa08b4311554750df3cd70f957f5984df35eec8fd0886c0cedb8909f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Slap House ",
+          "url": "https://music.apple.com/us/song/telephone/1583586228",
+          "sha256": "5d5882c1751686879112120fd370272aa2b64c245cc90f0817ce9c27fc776eb4",
+          "position": 7,
+          "observedAt": "2026-12-18T06:00:05.691Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Timmy Trumpet",
+        "song": "Just In Case",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/7d/d3/477dd3b0-6b0a-6835-60b8-5cb767ff65fa/mzaf_14292376748036805985.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/da/85/87da850d-234e-4e6d-cb62-25d50b228998/190296152955.jpg/600x600bb.jpg",
+        "release_date": "2022-04-08",
+        "duration_sec": "163.832",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/just-in-case/1613783122?i=1613783123&uo=4",
+        "recording_id": "apple_music:1613783123",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Timmy Trumpet",
+        "song": "Just In Case",
+        "recordingUrl": "https://music.apple.com/us/album/just-in-case/1613783122?i=1613783123&uo=4",
+        "recordingId": "apple_music:1613783123",
+        "provider": "apple_music",
+        "appleTrackId": "1613783123",
+        "releaseTitle": "Just In Case - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/7d/d3/477dd3b0-6b0a-6835-60b8-5cb767ff65fa/mzaf_14292376748036805985.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Just In Case",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1613783122",
+        "appleArtistId": "270602804",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/just-in-case/1613783122",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Timmy Trumpet"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:47.653Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/7d/d3/477dd3b0-6b0a-6835-60b8-5cb767ff65fa/mzaf_14292376748036805985.plus.aac.p.m4a",
+          "sha256": "2a283d08adae1843dbf38680be65f487df07ff3ed177b751cc5424e27bf89804",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.003537,
+            "pcmBytes": 10585248
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21ee096652f844b9ae0f1dd0ee4d1db25117d2ae25eaeb950a819545a819dd95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2075855829953275,
+          "checkedAt": "2026-12-18T06:20:47.653Z",
+          "recordingId": "apple_music:1613783123",
+          "artist": "Timmy Trumpet",
+          "song": "Just In Case",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/7d/d3/477dd3b0-6b0a-6835-60b8-5cb767ff65fa/mzaf_14292376748036805985.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "884bd1e4673ca43ac98fc511b74923e11941d60200b2505de4f7a41ecd74a8d4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/just-in-case/1613783123",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 68,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Neptunica & Matthew Clanton",
+        "song": "Living Life, in the Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/b3/db/eab3dbbc-c97e-093d-d244-dd3ccc519200/mzaf_2810520635228032378.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0b/a4/0b/0ba40b2b-f2e8-de64-c819-89d2f4bb6be0/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-29",
+        "duration_sec": "123.288",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/living-life-in-the-night/1617672593?i=1617672597&uo=4",
+        "recording_id": "apple_music:1617672597",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Neptunica & Matthew Clanton",
+        "song": "Living Life, in the Night",
+        "recordingUrl": "https://music.apple.com/us/album/living-life-in-the-night/1617672593?i=1617672597&uo=4",
+        "recordingId": "apple_music:1617672597",
+        "provider": "apple_music",
+        "appleTrackId": "1617672597",
+        "releaseTitle": "Living Life, in the Night - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/b3/db/eab3dbbc-c97e-093d-d244-dd3ccc519200/mzaf_2810520635228032378.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Living Life, in the Night",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1617672593",
+        "appleArtistId": "1049806286",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/living-life-in-the-night/1617672593",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Neptunica & Matthew Clanton"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:51.228Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/b3/db/eab3dbbc-c97e-093d-d244-dd3ccc519200/mzaf_2810520635228032378.plus.aac.p.m4a",
+          "sha256": "c0eb769edcb4523cd60881b2fae2125242949982d7abe9fb8b97463955258440",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.004989,
+            "pcmBytes": 10585760
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a97f1f76cf68c3af1b51e7db894e91ed63d1a571c663674d9f41324f729efc96",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19196230698065,
+          "checkedAt": "2026-12-18T06:20:51.228Z",
+          "recordingId": "apple_music:1617672597",
+          "artist": "Neptunica & Matthew Clanton",
+          "song": "Living Life, in the Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/b3/db/eab3dbbc-c97e-093d-d244-dd3ccc519200/mzaf_2810520635228032378.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2da5a9932da8655576482ce1d4693bdb4a49f39fcc1fb88534a91cc362f0ec88",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/living-life-in-the-night/1617672597",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 32,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Bassjackers",
+        "song": "Wrong or Right (The Riddle)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/a7/8f/eda78f2f-8f2c-2f6f-6aa0-86aee5ded8bb/mzaf_1329783937542325201.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/69/8a/ee698a38-ca03-427a-7df1-959cee1ee09a/5054197605062.jpg/600x600bb.jpg",
+        "release_date": "2023-03-24",
+        "duration_sec": "154.62",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/wrong-or-right-the-riddle/1675323362?i=1675323364&uo=4",
+        "recording_id": "apple_music:1675323364",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Bassjackers",
+        "song": "Wrong or Right (The Riddle)",
+        "recordingUrl": "https://music.apple.com/us/album/wrong-or-right-the-riddle/1675323362?i=1675323364&uo=4",
+        "recordingId": "apple_music:1675323364",
+        "provider": "apple_music",
+        "appleTrackId": "1675323364",
+        "releaseTitle": "Wrong or Right (The Riddle) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/a7/8f/eda78f2f-8f2c-2f6f-6aa0-86aee5ded8bb/mzaf_1329783937542325201.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Wrong or Right (The Riddle)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1675323362",
+        "appleArtistId": "277100418",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/wrong-or-right-the-riddle/1675323362",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bassjackers"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:47.470Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/a7/8f/eda78f2f-8f2c-2f6f-6aa0-86aee5ded8bb/mzaf_1329783937542325201.plus.aac.p.m4a",
+          "sha256": "65b1c7adb5600aa59ffe171c54b2c01e21859e479911b98b56f1bc2f35e0adfe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6efc0c8a92b46d2555736c701140203030e98b0b53186d3154c9c3af7c0e30e1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1794227350099065,
+          "checkedAt": "2026-12-18T06:20:47.470Z",
+          "recordingId": "apple_music:1675323364",
+          "artist": "Bassjackers",
+          "song": "Wrong or Right (The Riddle)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ed/a7/8f/eda78f2f-8f2c-2f6f-6aa0-86aee5ded8bb/mzaf_1329783937542325201.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c9609f8161e5aa73cb629503eae96fcc05ffbc693d2d44a16353c81612ad9e0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/wrong-or-right-the-riddle/1675323364",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 26,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Lew Heart, FAVIA & Luc Rushmere",
+        "song": "Heart Dance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/f9/d5/49f9d5bd-ce67-47d7-94d9-6ded2a2beec5/mzaf_13351299580384033250.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/34/e4/eb34e4cc-06c3-95ed-1498-2dd281609e7c/5063473036681_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-05-31",
+        "duration_sec": "175.102",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/heart-dance/1736960855?i=1736960857&uo=4",
+        "recording_id": "apple_music:1736960857",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Lew Heart, FAVIA & Luc Rushmere",
+        "song": "Heart Dance",
+        "recordingUrl": "https://music.apple.com/us/album/heart-dance/1736960855?i=1736960857&uo=4",
+        "recordingId": "apple_music:1736960857",
+        "provider": "apple_music",
+        "appleTrackId": "1736960857",
+        "releaseTitle": "Heart Dance - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/f9/d5/49f9d5bd-ce67-47d7-94d9-6ded2a2beec5/mzaf_13351299580384033250.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Heart Dance",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1736960855",
+        "appleArtistId": "1625079321",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/heart-dance/1736960855",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lew Heart, FAVIA & Luc Rushmere"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:51.996Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/f9/d5/49f9d5bd-ce67-47d7-94d9-6ded2a2beec5/mzaf_13351299580384033250.plus.aac.p.m4a",
+          "sha256": "40c3f89d2a0e419a17907668d45ffbbfe7994b419bd860714d6298301fbf54c2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "94fcf8766896d111c0c9b3dfa978a31d9631a213a8e2fb0be875f74d7f60a61a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193074185986955,
+          "checkedAt": "2026-12-18T06:20:51.996Z",
+          "recordingId": "apple_music:1736960857",
+          "artist": "Lew Heart, FAVIA & Luc Rushmere",
+          "song": "Heart Dance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/f9/d5/49f9d5bd-ce67-47d7-94d9-6ded2a2beec5/mzaf_13351299580384033250.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81df682e24fbc7865e1410b7bca6c278df76da0faef4a4f833635feb9ed0e921",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/heart-dance/1736960857",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 83,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Goodscandal",
+        "song": "Crazy What Love Can Do",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ce/9f/59ce9f96-0375-f2c3-e0c5-f783b2f10d8b/mzaf_9121534864480927181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/1a/2b/a71a2b80-19bb-57b3-a647-4aab2df3591e/5063113067617_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-05-29",
+        "duration_sec": "146.341",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/crazy-what-love-can-do/1739114842?i=1739114843&uo=4",
+        "recording_id": "apple_music:1739114843",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Goodscandal",
+        "song": "Crazy What Love Can Do",
+        "recordingUrl": "https://music.apple.com/us/album/crazy-what-love-can-do/1739114842?i=1739114843&uo=4",
+        "recordingId": "apple_music:1739114843",
+        "provider": "apple_music",
+        "appleTrackId": "1739114843",
+        "releaseTitle": "Crazy What Love Can Do - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ce/9f/59ce9f96-0375-f2c3-e0c5-f783b2f10d8b/mzaf_9121534864480927181.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Crazy What Love Can Do",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1739114842",
+        "appleArtistId": "1621125207",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/crazy-what-love-can-do/1739114842",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Goodscandal"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:48.329Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ce/9f/59ce9f96-0375-f2c3-e0c5-f783b2f10d8b/mzaf_9121534864480927181.plus.aac.p.m4a",
+          "sha256": "e4b872ccb0fa2719c8b64fc14bc5fee30a6e6a9158ee44a95271111908defc71",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ba7d8a09a5124558cc81651fa1f121c6ced2826962966fcf0ef26252f4b8473d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1969874040035484,
+          "checkedAt": "2026-12-18T06:20:48.329Z",
+          "recordingId": "apple_music:1739114843",
+          "artist": "Goodscandal",
+          "song": "Crazy What Love Can Do",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/ce/9f/59ce9f96-0375-f2c3-e0c5-f783b2f10d8b/mzaf_9121534864480927181.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "467d2a1ca49a696eb08e7315e0e12bb2a22704b53b60b428de6ccab391d62d8b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/crazy-what-love-can-do/1739114843",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 31,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slap_house",
+        "artist": "Eniru & Sohbek",
+        "song": "Favourite Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/0a/45/ad0a4548-c564-b502-d8d3-c15be71f5d15/mzaf_1586206234395577875.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/d1/1c/09d11c8b-87fc-77fe-4b0d-7b547369cc30/5063501625160_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-28",
+        "duration_sec": "157.619",
+        "artist_genre": "slap house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "source_url": "https://music.apple.com/us/album/favourite-song/1742635681?i=1742635682&uo=4",
+        "recording_id": "apple_music:1742635682",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slap_house",
+        "artist": "Eniru & Sohbek",
+        "song": "Favourite Song",
+        "recordingUrl": "https://music.apple.com/us/album/favourite-song/1742635681?i=1742635682&uo=4",
+        "recordingId": "apple_music:1742635682",
+        "provider": "apple_music",
+        "appleTrackId": "1742635682",
+        "releaseTitle": "Favourite Song - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/0a/45/ad0a4548-c564-b502-d8d3-c15be71f5d15/mzaf_1586206234395577875.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/slap-time-2024-slap-house/pl.1f0b0e1fa36242b3aaae5544f08b79bc",
+        "evidenceLabel": "Magic Records · Slap Time 2024 Slap House · Favourite Song",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1742635681",
+        "appleArtistId": "1676892334",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/favourite-song/1742635681",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eniru & Sohbek"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:20:50.482Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/0a/45/ad0a4548-c564-b502-d8d3-c15be71f5d15/mzaf_1586206234395577875.plus.aac.p.m4a",
+          "sha256": "d8961f6eefd966482ae7f14eea4408d088b56da9d6d0263845b25cbaa9912414",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4b199aa8abc9b1826a43f5d4b28d30ff8ea1a17fa464daef501a92f2f9470813",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2511730300038186,
+          "checkedAt": "2026-12-18T06:20:50.482Z",
+          "recordingId": "apple_music:1742635682",
+          "artist": "Eniru & Sohbek",
+          "song": "Favourite Song",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/0a/45/ad0a4548-c564-b502-d8d3-c15be71f5d15/mzaf_1586206234395577875.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17ace26816b1ec17d83a64e6ddaf53e514ad0a7c1bfaeacbe5cecc66e3748bd4",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bb0071c240762ec4698034c8211a4d829cca905ef1be44322e3888320ec57e98",
+        "playlist": {
+          "name": "Slap Time 2024 Slap House",
+          "url": "https://music.apple.com/us/song/favourite-song/1742635682",
+          "sha256": "138f19223bf57bfca8deb50a68e61f0e01772a35381bf02887f7b923bf15e4ae",
+          "position": 70,
+          "observedAt": "2026-12-18T06:17:46.428Z"
+        }
       }
     }
   ],

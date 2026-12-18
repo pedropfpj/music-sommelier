@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kosmische_musik",
-  "checkedAt": "2026-12-18T05:12:21.831Z",
+  "checkedAt": "2026-12-18T06:09:05.330Z",
   "records": [
     {
       "row": {
@@ -1750,6 +1750,996 @@
           "playbackRate": 3
         },
         "metadataSha256": "4ee631e2902929c2d09c9f54a8ead115c3cad9dfe43bd0f7786393ae43a53c73"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Pyrolator",
+        "song": "180°",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/c9/ae/e8c9ae99-c0d8-403c-1f64-778b7c38b196/mzaf_14172893489809638978.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/6a/ee/106aeeeb-4159-08fb-b392-4431c4c5161b/4015698649017.jpg/600x600bb.jpg",
+        "release_date": "2023-06-16",
+        "duration_sec": "172.72",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/180/1677274159",
+        "source_url": "https://music.apple.com/us/album/180/1677274159?i=1677274839&uo=4",
+        "recording_id": "apple_music:1677274839",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Pyrolator",
+        "song": "180°",
+        "recordingUrl": "https://music.apple.com/us/album/180/1677274159?i=1677274839&uo=4",
+        "recordingId": "apple_music:1677274839",
+        "provider": "apple_music",
+        "appleTrackId": "1677274839",
+        "releaseTitle": "Silberland, Vol. 2 - The Driving Side of Kosmische Musik 1974-1984",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/c9/ae/e8c9ae99-c0d8-403c-1f64-778b7c38b196/mzaf_14172893489809638978.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/180/1677274159",
+        "evidenceLabel": "Silberland, Vol. 2 - The Driving Side of Kosmische Musik 1974-1984 · Pyrolator — 180°",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1677274159",
+        "appleArtistId": "47474514",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/180/1677274159",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pyrolator"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:51.553Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/c9/ae/e8c9ae99-c0d8-403c-1f64-778b7c38b196/mzaf_14172893489809638978.plus.aac.p.m4a",
+          "sha256": "d6e72d35b2c89e3ff90e95d6fbaaadfa8f4d7ce67049c5692cd4385e9fc42a23",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f008c0290ce803fd9bec85c2b6094973f367b9ddb2c752dca3698b3067b2d2c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4023786070023294,
+          "checkedAt": "2026-12-18T06:08:51.553Z",
+          "recordingId": "apple_music:1677274839",
+          "artist": "Pyrolator",
+          "song": "180°",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/c9/ae/e8c9ae99-c0d8-403c-1f64-778b7c38b196/mzaf_14172893489809638978.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7e2350f4df8c1515954451c1a53d72a72300723c9170c7a3141fa209fed48f8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b50762446561e3af91812f4ec7ee3db2d77390c5ed7459f865a321837245e30e"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Tungsten Mountain",
+        "song": "Twilight Flights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/5a/ec/e75aec85-3727-22cd-c580-27b63f88ba69/mzaf_12799379744448274810.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/4b/a3/224ba3c3-c5a7-f6c8-5f93-1e67ecf7c5d8/669158548224_Cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-02",
+        "duration_sec": "304.453",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/twilight-flights/1707626248",
+        "source_url": "https://music.apple.com/us/album/twilight-flights/1707626248?i=1707626253&uo=4",
+        "recording_id": "apple_music:1707626253",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Tungsten Mountain",
+        "song": "Twilight Flights",
+        "recordingUrl": "https://music.apple.com/us/album/twilight-flights/1707626248?i=1707626253&uo=4",
+        "recordingId": "apple_music:1707626253",
+        "provider": "apple_music",
+        "appleTrackId": "1707626253",
+        "releaseTitle": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/5a/ec/e75aec85-3727-22cd-c580-27b63f88ba69/mzaf_12799379744448274810.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/twilight-flights/1707626248",
+        "evidenceLabel": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space · Tungsten Mountain — Twilight Flights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1707626248",
+        "appleArtistId": "1217547838",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/twilight-flights/1707626248",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tungsten Mountain"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:56.412Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/5a/ec/e75aec85-3727-22cd-c580-27b63f88ba69/mzaf_12799379744448274810.plus.aac.p.m4a",
+          "sha256": "a1fc2fc53b992dbada53829aa2633214fa3bacfa9b5c98d334a8afb8e9bd817b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d4a84ff4b846572501c894d7104fbc44260b92aecd363a716d1c64ed7f9793",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3783892440059566,
+          "checkedAt": "2026-12-18T06:08:56.412Z",
+          "recordingId": "apple_music:1707626253",
+          "artist": "Tungsten Mountain",
+          "song": "Twilight Flights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/5a/ec/e75aec85-3727-22cd-c580-27b63f88ba69/mzaf_12799379744448274810.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a2a7a657b71cf51dee5490cbabbeb40685145372da0116ef2e45e50b97b3fe9",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Lisa Bella Donna",
+        "song": "Rahmenerzählung",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ef/5e/3a/ef5e3a7f-4ce4-a4ed-db2d-e818e0491f6c/mzaf_5098792317139181492.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/4b/a3/224ba3c3-c5a7-f6c8-5f93-1e67ecf7c5d8/669158548224_Cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-02",
+        "duration_sec": "649.452",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rahmenerz%C3%A4hlung/1707626248",
+        "source_url": "https://music.apple.com/us/album/rahmenerz%C3%A4hlung/1707626248?i=1707626256&uo=4",
+        "recording_id": "apple_music:1707626256",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Lisa Bella Donna",
+        "song": "Rahmenerzählung",
+        "recordingUrl": "https://music.apple.com/us/album/rahmenerz%C3%A4hlung/1707626248?i=1707626256&uo=4",
+        "recordingId": "apple_music:1707626256",
+        "provider": "apple_music",
+        "appleTrackId": "1707626256",
+        "releaseTitle": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ef/5e/3a/ef5e3a7f-4ce4-a4ed-db2d-e818e0491f6c/mzaf_5098792317139181492.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rahmenerz%C3%A4hlung/1707626248",
+        "evidenceLabel": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space · Lisa Bella Donna — Rahmenerzählung",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1707626248",
+        "appleArtistId": "1456458820",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/rahmenerz%C3%A4hlung/1707626248",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lisa Bella Donna"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:00.060Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ef/5e/3a/ef5e3a7f-4ce4-a4ed-db2d-e818e0491f6c/mzaf_5098792317139181492.plus.aac.p.m4a",
+          "sha256": "9461d8fd7f5606a54f675220306b82712df011960b191c82f9853f4a119c8ee5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d4a84ff4b846572501c894d7104fbc44260b92aecd363a716d1c64ed7f9793",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21775900000633,
+          "checkedAt": "2026-12-18T06:09:00.060Z",
+          "recordingId": "apple_music:1707626256",
+          "artist": "Lisa Bella Donna",
+          "song": "Rahmenerzählung",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ef/5e/3a/ef5e3a7f-4ce4-a4ed-db2d-e818e0491f6c/mzaf_5098792317139181492.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b55c153e1a57a4732c11c6a2b36f80534ff3fc6591deb1e0630dc43c9f1a480c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Polypores",
+        "song": "Foil",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8e/cc/8f/8ecc8f78-ef6d-ae7b-5697-310323c6d53b/mzaf_2817394794112564306.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/4b/a3/224ba3c3-c5a7-f6c8-5f93-1e67ecf7c5d8/669158548224_Cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-02",
+        "duration_sec": "300.164",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/foil/1707626248",
+        "source_url": "https://music.apple.com/us/album/foil/1707626248?i=1707626262&uo=4",
+        "recording_id": "apple_music:1707626262",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Polypores",
+        "song": "Foil",
+        "recordingUrl": "https://music.apple.com/us/album/foil/1707626248?i=1707626262&uo=4",
+        "recordingId": "apple_music:1707626262",
+        "provider": "apple_music",
+        "appleTrackId": "1707626262",
+        "releaseTitle": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8e/cc/8f/8ecc8f78-ef6d-ae7b-5697-310323c6d53b/mzaf_2817394794112564306.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/foil/1707626248",
+        "evidenceLabel": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space · Polypores — Foil",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1707626248",
+        "appleArtistId": "1117749860",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/foil/1707626248",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Polypores"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:02.716Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8e/cc/8f/8ecc8f78-ef6d-ae7b-5697-310323c6d53b/mzaf_2817394794112564306.plus.aac.p.m4a",
+          "sha256": "b7a7ffbc15c838c12779ad442c43c00ad5d438846d12e0e33eccf9f8c59b3087",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d4a84ff4b846572501c894d7104fbc44260b92aecd363a716d1c64ed7f9793",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3475438949950296,
+          "checkedAt": "2026-12-18T06:09:02.716Z",
+          "recordingId": "apple_music:1707626262",
+          "artist": "Polypores",
+          "song": "Foil",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8e/cc/8f/8ecc8f78-ef6d-ae7b-5697-310323c6d53b/mzaf_2817394794112564306.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd25101aac6837ad0e63565e702bf385fd8b5e1032f5f6084afd73ab53e8df04",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Ian Boddy",
+        "song": "Omicron",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/db/a4/5a/dba45a4e-8eb4-cd65-c29d-7f5d3d0d5525/mzaf_18105427997852120671.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/4b/a3/224ba3c3-c5a7-f6c8-5f93-1e67ecf7c5d8/669158548224_Cover.jpg/600x600bb.jpg",
+        "release_date": "2020-06-02",
+        "duration_sec": "378.029",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/omicron/1707626248",
+        "source_url": "https://music.apple.com/us/album/omicron/1707626248?i=1707626265&uo=4",
+        "recording_id": "apple_music:1707626265",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Ian Boddy",
+        "song": "Omicron",
+        "recordingUrl": "https://music.apple.com/us/album/omicron/1707626248?i=1707626265&uo=4",
+        "recordingId": "apple_music:1707626265",
+        "provider": "apple_music",
+        "appleTrackId": "1707626265",
+        "releaseTitle": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/db/a4/5a/dba45a4e-8eb4-cd65-c29d-7f5d3d0d5525/mzaf_18105427997852120671.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/omicron/1707626248",
+        "evidenceLabel": "Portals: A Kosmische Journey Through Outer Worlds and Inner Space · Ian Boddy — Omicron",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1707626248",
+        "appleArtistId": "65017152",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/omicron/1707626248",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ian Boddy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:05.330Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/db/a4/5a/dba45a4e-8eb4-cd65-c29d-7f5d3d0d5525/mzaf_18105427997852120671.plus.aac.p.m4a",
+          "sha256": "16882281fbce1378bee45e5db455a088e90f86b914f2efa19185e8647203a8bf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91d4a84ff4b846572501c894d7104fbc44260b92aecd363a716d1c64ed7f9793",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2817621570125084,
+          "checkedAt": "2026-12-18T06:09:05.330Z",
+          "recordingId": "apple_music:1707626265",
+          "artist": "Ian Boddy",
+          "song": "Omicron",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/db/a4/5a/dba45a4e-8eb4-cd65-c29d-7f5d3d0d5525/mzaf_18105427997852120671.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa49f4adb380b4ae790fc1995d9fe9c293871a90f9bf526e36acf3941cd4ea74",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Roedelius",
+        "song": "Veilchenwurzeln",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/b7/b0/61b7b000-f13e-d652-a2cc-18e28bcd40d9/mzaf_16118701460448885085.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/36/b7/4536b7c0-7452-1ff0-9fbf-3fbd4aa635e8/4015698280159.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "304.2",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/veilchenwurzeln/1823983830",
+        "source_url": "https://music.apple.com/us/album/veilchenwurzeln/1823983830?i=1823983832&uo=4",
+        "recording_id": "apple_music:1823983832",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Roedelius",
+        "song": "Veilchenwurzeln",
+        "recordingUrl": "https://music.apple.com/us/album/veilchenwurzeln/1823983830?i=1823983832&uo=4",
+        "recordingId": "apple_music:1823983832",
+        "provider": "apple_music",
+        "appleTrackId": "1823983832",
+        "releaseTitle": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/b7/b0/61b7b000-f13e-d652-a2cc-18e28bcd40d9/mzaf_16118701460448885085.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/veilchenwurzeln/1823983830",
+        "evidenceLabel": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986 · Roedelius — Veilchenwurzeln",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823983830",
+        "appleArtistId": "5899385",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/veilchenwurzeln/1823983830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Roedelius"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:51.268Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/b7/b0/61b7b000-f13e-d652-a2cc-18e28bcd40d9/mzaf_16118701460448885085.plus.aac.p.m4a",
+          "sha256": "d586e4432cd023c02b67a8acf71626351c3855cec73979187f0de185a0969a64",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8373b26b7e1907e416d29b8ef23f650d8a5670d13592e92eaa423b1c2e8857f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2283372729877504,
+          "checkedAt": "2026-12-18T06:08:51.268Z",
+          "recordingId": "apple_music:1823983832",
+          "artist": "Roedelius",
+          "song": "Veilchenwurzeln",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/b7/b0/61b7b000-f13e-d652-a2cc-18e28bcd40d9/mzaf_16118701460448885085.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d552e015d2288821fb9cfa864e87c9a16266b46157c914e3bd0832a8614fae5a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ab7005f8ff211cd2bd0bc140900c24c59cc5b4cbfe98e643466b00890c707097"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Vono",
+        "song": "Hitze",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/b5/b8/e1b5b84c-605c-96dc-6c5a-f8c993b5c9a8/mzaf_5595987334709896674.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/36/b7/4536b7c0-7452-1ff0-9fbf-3fbd4aa635e8/4015698280159.jpg/600x600bb.jpg",
+        "release_date": "2017-11-24",
+        "duration_sec": "161.16",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hitze/1823983830",
+        "source_url": "https://music.apple.com/us/album/hitze/1823983830?i=1823983838&uo=4",
+        "recording_id": "apple_music:1823983838",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Vono",
+        "song": "Hitze",
+        "recordingUrl": "https://music.apple.com/us/album/hitze/1823983830?i=1823983838&uo=4",
+        "recordingId": "apple_music:1823983838",
+        "provider": "apple_music",
+        "appleTrackId": "1823983838",
+        "releaseTitle": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/b5/b8/e1b5b84c-605c-96dc-6c5a-f8c993b5c9a8/mzaf_5595987334709896674.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hitze/1823983830",
+        "evidenceLabel": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986 · Vono — Hitze",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823983830",
+        "appleArtistId": "876049865",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/hitze/1823983830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vono"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:51.257Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/b5/b8/e1b5b84c-605c-96dc-6c5a-f8c993b5c9a8/mzaf_5595987334709896674.plus.aac.p.m4a",
+          "sha256": "4664cd77b490934c65578d3c04c46d42caaf25632686100e46ff9e7a14dbd54d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8373b26b7e1907e416d29b8ef23f650d8a5670d13592e92eaa423b1c2e8857f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.403208276031545,
+          "checkedAt": "2026-12-18T06:08:51.257Z",
+          "recordingId": "apple_music:1823983838",
+          "artist": "Vono",
+          "song": "Hitze",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/b5/b8/e1b5b84c-605c-96dc-6c5a-f8c993b5c9a8/mzaf_5595987334709896674.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fd5668f6d2cd8066a341c728ffcc32e5bedc5569d50f3d3f783288a4cab6f56",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ab7005f8ff211cd2bd0bc140900c24c59cc5b4cbfe98e643466b00890c707097"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Serge Blenner",
+        "song": "Phrase IV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/35/7d/c0357d1c-3ddb-69a3-e4c9-fcafbe5044f9/mzaf_9189352651549415503.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/36/b7/4536b7c0-7452-1ff0-9fbf-3fbd4aa635e8/4015698280159.jpg/600x600bb.jpg",
+        "release_date": "1980-01-01",
+        "duration_sec": "242.96",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phrase-iv/1823983830",
+        "source_url": "https://music.apple.com/us/album/phrase-iv/1823983830?i=1823983845&uo=4",
+        "recording_id": "apple_music:1823983845",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Serge Blenner",
+        "song": "Phrase IV",
+        "recordingUrl": "https://music.apple.com/us/album/phrase-iv/1823983830?i=1823983845&uo=4",
+        "recordingId": "apple_music:1823983845",
+        "provider": "apple_music",
+        "appleTrackId": "1823983845",
+        "releaseTitle": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/35/7d/c0357d1c-3ddb-69a3-e4c9-fcafbe5044f9/mzaf_9189352651549415503.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phrase-iv/1823983830",
+        "evidenceLabel": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986 · Serge Blenner — Phrase IV",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823983830",
+        "appleArtistId": "3989919",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/phrase-iv/1823983830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Serge Blenner"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:51.346Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/35/7d/c0357d1c-3ddb-69a3-e4c9-fcafbe5044f9/mzaf_9189352651549415503.plus.aac.p.m4a",
+          "sha256": "f5df374b0b789d10917414fa1bf035ac510cc7d289d240c93d4fbc77fbf8ebdf",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8373b26b7e1907e416d29b8ef23f650d8a5670d13592e92eaa423b1c2e8857f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.289038018009248,
+          "checkedAt": "2026-12-18T06:08:51.346Z",
+          "recordingId": "apple_music:1823983845",
+          "artist": "Serge Blenner",
+          "song": "Phrase IV",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/35/7d/c0357d1c-3ddb-69a3-e4c9-fcafbe5044f9/mzaf_9189352651549415503.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a6bae78eb70141657da9dee80508ea7fc81f9c2ac508b63fe8f89ab4661d2d3d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ab7005f8ff211cd2bd0bc140900c24c59cc5b4cbfe98e643466b00890c707097"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Riechmann",
+        "song": "Abendlicht",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/79/63/97796382-bdf9-f32e-810f-73f150a225d0/mzaf_17934886150733402889.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/36/b7/4536b7c0-7452-1ff0-9fbf-3fbd4aa635e8/4015698280159.jpg/600x600bb.jpg",
+        "release_date": "1978-01-01",
+        "duration_sec": "262.221",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/abendlicht/1823983830",
+        "source_url": "https://music.apple.com/us/album/abendlicht/1823983830?i=1823984163&uo=4",
+        "recording_id": "apple_music:1823984163",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Riechmann",
+        "song": "Abendlicht",
+        "recordingUrl": "https://music.apple.com/us/album/abendlicht/1823983830?i=1823984163&uo=4",
+        "recordingId": "apple_music:1823984163",
+        "provider": "apple_music",
+        "appleTrackId": "1823984163",
+        "releaseTitle": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/79/63/97796382-bdf9-f32e-810f-73f150a225d0/mzaf_17934886150733402889.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/abendlicht/1823983830",
+        "evidenceLabel": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986 · Riechmann — Abendlicht",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823983830",
+        "appleArtistId": "318146870",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/abendlicht/1823983830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Riechmann"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:51.444Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/79/63/97796382-bdf9-f32e-810f-73f150a225d0/mzaf_17934886150733402889.plus.aac.p.m4a",
+          "sha256": "0c23f31d3d85564b06cf6a9f42ac8cd114b5be0d4faf14195ee14ff100cfd92d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8373b26b7e1907e416d29b8ef23f650d8a5670d13592e92eaa423b1c2e8857f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3427553720126717,
+          "checkedAt": "2026-12-18T06:08:51.444Z",
+          "recordingId": "apple_music:1823984163",
+          "artist": "Riechmann",
+          "song": "Abendlicht",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/79/63/97796382-bdf9-f32e-810f-73f150a225d0/mzaf_17934886150733402889.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d07cf89255f0ed2a8d886fb50012cc6cbf14b87e2251e0d79d684cd52e17d7db",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ab7005f8ff211cd2bd0bc140900c24c59cc5b4cbfe98e643466b00890c707097"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Thomas Dinger",
+        "song": "Alleewalzer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/5e/6e/0b5e6e06-0f39-2c0b-48c2-391a3989ff0a/mzaf_10687286986993782407.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/36/b7/4536b7c0-7452-1ff0-9fbf-3fbd4aa635e8/4015698280159.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "183.613",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alleewalzer/1823983830",
+        "source_url": "https://music.apple.com/us/album/alleewalzer/1823983830?i=1823984286&uo=4",
+        "recording_id": "apple_music:1823984286",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Thomas Dinger",
+        "song": "Alleewalzer",
+        "recordingUrl": "https://music.apple.com/us/album/alleewalzer/1823983830?i=1823984286&uo=4",
+        "recordingId": "apple_music:1823984286",
+        "provider": "apple_music",
+        "appleTrackId": "1823984286",
+        "releaseTitle": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/5e/6e/0b5e6e06-0f39-2c0b-48c2-391a3989ff0a/mzaf_10687286986993782407.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alleewalzer/1823983830",
+        "evidenceLabel": "Silberland, Vol. 3 - The Ambient Side of Kosmische Musik 1972-1986 · Thomas Dinger — Alleewalzer",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1823983830",
+        "appleArtistId": "670031501",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/alleewalzer/1823983830",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thomas Dinger"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:54.780Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/5e/6e/0b5e6e06-0f39-2c0b-48c2-391a3989ff0a/mzaf_10687286986993782407.plus.aac.p.m4a",
+          "sha256": "6bbc3c11b495eefa40dc223b836e9ce3640aed18530ebbd41a498621a6344ca6",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8373b26b7e1907e416d29b8ef23f650d8a5670d13592e92eaa423b1c2e8857f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2989634619704975,
+          "checkedAt": "2026-12-18T06:08:54.780Z",
+          "recordingId": "apple_music:1823984286",
+          "artist": "Thomas Dinger",
+          "song": "Alleewalzer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/5e/6e/0b5e6e06-0f39-2c0b-48c2-391a3989ff0a/mzaf_10687286986993782407.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b335ecad9462fd16eb8abf6c385b8a793f52d8e7c5501757a45c9363af0f9662",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ab7005f8ff211cd2bd0bc140900c24c59cc5b4cbfe98e643466b00890c707097"
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Dominique Grimaldi",
+        "song": "Kosmische Musik, Pt. 1",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/99/c7/6d99c7f7-4c62-a0f7-ea18-a7f27bd1c55d/mzaf_4953102148789811271.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/eb/f2/edebf26b-3907-88d9-ca97-547128958b4c/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-02-12",
+        "duration_sec": "138.0",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kosmische-musik-pt-1/1876974837",
+        "source_url": "https://music.apple.com/us/album/kosmische-musik-pt-1/1876974837?i=1876974841&uo=4",
+        "recording_id": "apple_music:1876974841",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Dominique Grimaldi",
+        "song": "Kosmische Musik, Pt. 1",
+        "recordingUrl": "https://music.apple.com/us/album/kosmische-musik-pt-1/1876974837?i=1876974841&uo=4",
+        "recordingId": "apple_music:1876974841",
+        "provider": "apple_music",
+        "appleTrackId": "1876974841",
+        "releaseTitle": "Kosmische Musik - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/99/c7/6d99c7f7-4c62-a0f7-ea18-a7f27bd1c55d/mzaf_4953102148789811271.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kosmische-musik-pt-1/1876974837",
+        "evidenceLabel": "Kosmische Musik - EP · Dominique Grimaldi — Kosmische Musik, Pt. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1876974837",
+        "appleArtistId": "273306774",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/kosmische-musik-pt-1/1876974837",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dominique Grimaldi"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:56.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/99/c7/6d99c7f7-4c62-a0f7-ea18-a7f27bd1c55d/mzaf_4953102148789811271.plus.aac.p.m4a",
+          "sha256": "3e77bdc3b8b7d1de6050dc1f3d64ed5a5aff78124bf717dc42e1e6c77e217929",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000181,
+            "pcmBytes": 10584064
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3683cb5f43478fdefd63ea482558932696dd388d5e995f30220df15e7c9080d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.231064173007161,
+          "checkedAt": "2026-12-18T06:08:56.311Z",
+          "recordingId": "apple_music:1876974841",
+          "artist": "Dominique Grimaldi",
+          "song": "Kosmische Musik, Pt. 1",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/99/c7/6d99c7f7-4c62-a0f7-ea18-a7f27bd1c55d/mzaf_4953102148789811271.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b6ca423665c8aa2dea73c0730d79a554e8bcfcbbf0018fe82c9c5be464d5692e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "b50762446561e3af91812f4ec7ee3db2d77390c5ed7459f865a321837245e30e"
       }
     }
   ],

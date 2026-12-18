@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "breakcore",
-  "checkedAt": "2026-12-18T05:14:30.169Z",
+  "checkedAt": "2026-12-18T06:16:51.038Z",
   "records": [
     {
       "row": {
@@ -4232,6 +4232,463 @@
         "anchorRecordingId": "apple_music:911319278",
         "anchorArtistName": "Aphex Twin",
         "anchorTrackName": "180db_ [130]"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Coakira",
+        "song": "Breakcore Hawaiian",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/9b/39/05/9b390504-8662-2c99-e41f-af2e6df1fe19/mzaf_5670911035218598662.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/79/9f/2d/799f2d44-509b-5b54-816a-e02d2ba81e02/FIR001_COAKIRA.jpg/600x600bb.jpg",
+        "release_date": "2016-06-15",
+        "duration_sec": "137.788",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/breakcore-hawaiian/1123602919?i=1123602938&uo=4",
+        "source_url": "https://music.apple.com/us/album/breakcore-hawaiian/1123602919?i=1123602938&uo=4",
+        "recording_id": "apple_music:1123602938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Coakira",
+        "song": "Breakcore Hawaiian",
+        "recordingUrl": "https://music.apple.com/us/album/breakcore-hawaiian/1123602919?i=1123602938&uo=4",
+        "recordingId": "apple_music:1123602938",
+        "provider": "apple_music",
+        "appleTrackId": "1123602938",
+        "releaseTitle": "Suicidegirls.jp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/9b/39/05/9b390504-8662-2c99-e41f-af2e6df1fe19/mzaf_5670911035218598662.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/breakcore-hawaiian/1123602919?i=1123602938&uo=4",
+        "evidenceLabel": "Apple Music · Suicidegirls.jp · Breakcore Hawaiian",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1123602919",
+        "appleArtistId": "877289404",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/breakcore-hawaiian/1123602919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Coakira"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:51.038Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/9b/39/05/9b390504-8662-2c99-e41f-af2e6df1fe19/mzaf_5670911035218598662.plus.aac.p.m4a",
+          "sha256": "4394ec5095490a231bc898bc3a6180fb60bc05738692496fb35288515c0f65f9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5b7e0ae15512ee3d0a6b27dd92eefb218a16f34617a4e4f59829d6d3a6db0910",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2600209879925885,
+          "checkedAt": "2026-12-18T06:16:51.038Z",
+          "recordingId": "apple_music:1123602938",
+          "artist": "Coakira",
+          "song": "Breakcore Hawaiian",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/9b/39/05/9b390504-8662-2c99-e41f-af2e6df1fe19/mzaf_5670911035218598662.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7eeba98c9d6b1f70ff98cc26ae000d44c6fe2c8c1ac7e0fcaabf7f5538a162ca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "24ddaee1aad28770c41f97fe2db9e934eaaf90807e909051a5fb78c4bedc5c77"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "usedcvnt",
+        "song": "Sorry Mom, I'm Making Breakcore xd",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/57/3d/d6/573dd679-ca45-f14e-5d6a-b20955282659/mzaf_3926267406254653549.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/98/bc/3a/98bc3a3c-446b-1c78-1beb-22368f75f302/197388593856_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-11-30",
+        "duration_sec": "115.49",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sorry-mom-im-making-breakcore-xd/1659980852?i=1659980854&uo=4",
+        "source_url": "https://music.apple.com/us/album/sorry-mom-im-making-breakcore-xd/1659980852?i=1659980854&uo=4",
+        "recording_id": "apple_music:1659980854",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "usedcvnt",
+        "song": "Sorry Mom, I'm Making Breakcore xd",
+        "recordingUrl": "https://music.apple.com/us/album/sorry-mom-im-making-breakcore-xd/1659980852?i=1659980854&uo=4",
+        "recordingId": "apple_music:1659980854",
+        "provider": "apple_music",
+        "appleTrackId": "1659980854",
+        "releaseTitle": "Sorry Mom, I'm Making Breakcore xd - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/57/3d/d6/573dd679-ca45-f14e-5d6a-b20955282659/mzaf_3926267406254653549.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sorry-mom-im-making-breakcore-xd/1659980852?i=1659980854&uo=4",
+        "evidenceLabel": "Apple Music · Sorry Mom, I'm Making Breakcore xd - Single · Sorry Mom, I'm Making Breakcore xd",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659980852",
+        "appleArtistId": "1657072508",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sorry-mom-im-making-breakcore-xd/1659980852",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "usedcvnt"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:48.962Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/57/3d/d6/573dd679-ca45-f14e-5d6a-b20955282659/mzaf_3926267406254653549.plus.aac.p.m4a",
+          "sha256": "4fc166225cfc8000724db0ea3de36299f15199b54550b2b9aa2f5c4b50d9be12",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e18bece8f0d576aa1f8952f3cd8f210bc8db2b663f0798bfa301b80e3e49be3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175215179985717,
+          "checkedAt": "2026-12-18T06:16:48.962Z",
+          "recordingId": "apple_music:1659980854",
+          "artist": "usedcvnt",
+          "song": "Sorry Mom, I'm Making Breakcore xd",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/57/3d/d6/573dd679-ca45-f14e-5d6a-b20955282659/mzaf_3926267406254653549.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bcdbd7f660d0717ff660da82c1e5d9043647297344bf2e95f227eaacf4ba04ad",
+          "playbackRate": 3
+        },
+        "metadataSha256": "24ddaee1aad28770c41f97fe2db9e934eaaf90807e909051a5fb78c4bedc5c77"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Acidgvrl",
+        "song": "Breakcore Is Dumb",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6d/e3/f2/6de3f228-ba5e-e51c-0742-0687d322ff51/mzaf_4350827125040688420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/9a/b5/c89ab58c-fc0f-32be-5445-8c134bfc068c/7321170631119.png/600x600bb.jpg",
+        "release_date": "2023-05-19",
+        "duration_sec": "81.838",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/breakcore-is-dumb/1678341995?i=1678341996&uo=4",
+        "source_url": "https://music.apple.com/us/album/breakcore-is-dumb/1678341995?i=1678341996&uo=4",
+        "recording_id": "apple_music:1678341996",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Acidgvrl",
+        "song": "Breakcore Is Dumb",
+        "recordingUrl": "https://music.apple.com/us/album/breakcore-is-dumb/1678341995?i=1678341996&uo=4",
+        "recordingId": "apple_music:1678341996",
+        "provider": "apple_music",
+        "appleTrackId": "1678341996",
+        "releaseTitle": "Breakcore Is Dumb - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6d/e3/f2/6de3f228-ba5e-e51c-0742-0687d322ff51/mzaf_4350827125040688420.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/breakcore-is-dumb/1678341995?i=1678341996&uo=4",
+        "evidenceLabel": "Apple Music · Breakcore Is Dumb - Single · Breakcore Is Dumb",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678341995",
+        "appleArtistId": "1587733943",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/breakcore-is-dumb/1678341995",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Acidgvrl"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:48.865Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6d/e3/f2/6de3f228-ba5e-e51c-0742-0687d322ff51/mzaf_4350827125040688420.plus.aac.p.m4a",
+          "sha256": "357e87459442e33b674e5fc0e5d02d4ad79e4ea4dbea1b306c345656d20024d0",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e85a2d6abcaff590f95a1e8cd1ba7b9be5d683f0a06f36a790e631f3cd585b8c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1327505759633656,
+          "checkedAt": "2026-12-18T06:16:48.865Z",
+          "recordingId": "apple_music:1678341996",
+          "artist": "Acidgvrl",
+          "song": "Breakcore Is Dumb",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6d/e3/f2/6de3f228-ba5e-e51c-0742-0687d322ff51/mzaf_4350827125040688420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b0330ff0c4ecf8e725ad86bc89caa6c83004ca197eb454d7c6ccf6e4ccdfe77b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "24ddaee1aad28770c41f97fe2db9e934eaaf90807e909051a5fb78c4bedc5c77"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Dj Shuriken666",
+        "song": "Breakcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/7a/33/997a331f-bc99-af87-c129-2e6abb598652/mzaf_5702517262090378665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/85/54/eb855420-706e-153e-9a7d-70115bc92f78/5063916118042_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-10-30",
+        "duration_sec": "124.866",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/breakcore/1878410927?i=1878410929&uo=4",
+        "source_url": "https://music.apple.com/us/album/breakcore/1878410927?i=1878410929&uo=4",
+        "recording_id": "apple_music:1878410929",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Dj Shuriken666",
+        "song": "Breakcore",
+        "recordingUrl": "https://music.apple.com/us/album/breakcore/1878410927?i=1878410929&uo=4",
+        "recordingId": "apple_music:1878410929",
+        "provider": "apple_music",
+        "appleTrackId": "1878410929",
+        "releaseTitle": "Breakcore - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/7a/33/997a331f-bc99-af87-c129-2e6abb598652/mzaf_5702517262090378665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/breakcore/1878410927?i=1878410929&uo=4",
+        "evidenceLabel": "Apple Music · Breakcore - Single · Breakcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1878410927",
+        "appleArtistId": "1573291092",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/breakcore/1878410927",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Shuriken666"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:48.553Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/7a/33/997a331f-bc99-af87-c129-2e6abb598652/mzaf_5702517262090378665.plus.aac.p.m4a",
+          "sha256": "a2bb32da3db88379a31933b80fe28e3251f5a5c2064245c275e9b0493afec94c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1b312d9b1d06328ce583a326718dbeca517c0867c974f1d2a0214839065e64fa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.219721321990119,
+          "checkedAt": "2026-12-18T06:16:48.553Z",
+          "recordingId": "apple_music:1878410929",
+          "artist": "Dj Shuriken666",
+          "song": "Breakcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/7a/33/997a331f-bc99-af87-c129-2e6abb598652/mzaf_5702517262090378665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64c5acf21dc198101ecb1e0bf6ba824dc3074c9b13e324fe9d96ba3fa45c0dac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "24ddaee1aad28770c41f97fe2db9e934eaaf90807e909051a5fb78c4bedc5c77"
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Ove NaXx",
+        "song": "Oodanhodoh Jya Massive Shoco-Shocore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/0a/49/710a49d7-96cd-cb17-4361-1a7ccb9bdeda/mzaf_3308100268866098759.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/08/62/mzi.gbjdnfho.jpg/600x600bb.jpg",
+        "release_date": "2006-04-03",
+        "duration_sec": "269.107",
+        "artist_genre": "breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/oodanhodoh-jya-massive-shoco-shocore/289307055?i=289307139&uo=4",
+        "recording_id": "apple_music:289307139",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Ove NaXx",
+        "song": "Oodanhodoh Jya Massive Shoco-Shocore",
+        "recordingUrl": "https://music.apple.com/us/album/oodanhodoh-jya-massive-shoco-shocore/289307055?i=289307139&uo=4",
+        "recordingId": "apple_music:289307139",
+        "provider": "apple_music",
+        "appleTrackId": "289307139",
+        "releaseTitle": "Ove-Chan Dancehall - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/0a/49/710a49d7-96cd-cb17-4361-1a7ccb9bdeda/mzaf_3308100268866098759.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "evidenceLabel": "Apple Music · Best of Breakcore · Oodanhodoh Jya Massive Shoco-Shocore",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "289307055",
+        "appleArtistId": "34101558",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/oodanhodoh-jya-massive-shoco-shocore/289307055",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ove NaXx"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:16:46.922Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/0a/49/710a49d7-96cd-cb17-4361-1a7ccb9bdeda/mzaf_3308100268866098759.plus.aac.p.m4a",
+          "sha256": "4aa566ea4ceb0e6865b85ffb050e3ae528da879edb652adb19077c0d64b1b1ee",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bcc4cfa525e3fec4213f79f73468e56d8443228aecfb994f319bda557123c467",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19097433601435,
+          "checkedAt": "2026-12-18T06:16:46.922Z",
+          "recordingId": "apple_music:289307139",
+          "artist": "Ove NaXx",
+          "song": "Oodanhodoh Jya Massive Shoco-Shocore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/0a/49/710a49d7-96cd-cb17-4361-1a7ccb9bdeda/mzaf_3308100268866098759.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2edcf135381154d21b40debf13cd6b3be2be9ddcb94d3f45475ce1c55200b79c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "44ee75ef1a9786fc6adfb3ef1b42fcdf237fdc0d64c445ae1acff769a70069b8",
+        "playlist": {
+          "name": "Best of Breakcore",
+          "url": "https://music.apple.com/us/song/oodanhodoh-jya-massive-shoco-shocore/289307139",
+          "sha256": "7bfb9f7b5e8ada2ec7ae15c004f6a5544937e6a4c6038fbb7801f65801ab98cf",
+          "position": 14,
+          "observedAt": "2026-12-18T05:59:55.535Z"
+        }
       }
     }
   ],

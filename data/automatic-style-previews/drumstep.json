@@ -1703,12 +1703,732 @@
         },
         "metadataSha256": "73c4a32f00fadc81f46c351c8dfb89a4f3864fbdc11ccae87173fe5eb66143ac"
       }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Grabbitz",
+        "song": "Here With You Now",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/cf/21/b0cf21c6-8b6a-5e39-5048-02a9ff29c075/mzaf_14288378231499168533.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/28/08462861-8018-dea8-84d6-197f92bc9fae/859718895909_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-07-25",
+        "duration_sec": "273.38",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=cZYkSc5JG7o",
+        "source_url": "https://music.apple.com/gb/album/here-with-you-now/1185199402?i=1185199658&uo=4",
+        "recording_id": "apple_music:1185199658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Grabbitz",
+        "song": "Here With You Now",
+        "recordingUrl": "https://music.apple.com/gb/album/here-with-you-now/1185199402?i=1185199658&uo=4",
+        "recordingId": "apple_music:1185199658",
+        "provider": "apple_music",
+        "appleTrackId": "1185199658",
+        "releaseTitle": "Monstercat - Best of DnB & Drumstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/cf/21/b0cf21c6-8b6a-5e39-5048-02a9ff29c075/mzaf_14288378231499168533.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=cZYkSc5JG7o",
+        "evidenceLabel": "Monstercat · Official release · Drumstep · Grabbitz — Here With You Now",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1185199402",
+        "appleArtistId": "580230876",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/here-with-you-now/1185199402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grabbitz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:34.260Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/cf/21/b0cf21c6-8b6a-5e39-5048-02a9ff29c075/mzaf_14288378231499168533.plus.aac.p.m4a",
+          "sha256": "fe2ce6667dbd94159c116f7466ff92b7c6a651c5c04611ebf3acd08fe1b2dc05",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91460f7e4fce530ba2b0d572bca2709c915f28eb09dd32a3dd0ec2d466d25964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.295673134035569,
+          "checkedAt": "2026-12-18T06:23:34.260Z",
+          "recordingId": "apple_music:1185199658",
+          "artist": "Grabbitz",
+          "song": "Here With You Now",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/cf/21/b0cf21c6-8b6a-5e39-5048-02a9ff29c075/mzaf_14288378231499168533.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fdbec1530878e4ce9a9aab30bc88e93b24a3389916a8e186a0904fbed055b681",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b0009bab60f38caaf6518e7cf97b5b7ec8a4c885316394668ddc606e8da43cb"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Rootkit",
+        "song": "Do It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0f/c6/700fc613-a0c8-954b-e7b7-f0d561170ae7/mzaf_474597176971069901.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/28/08462861-8018-dea8-84d6-197f92bc9fae/859718895909_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-04-11",
+        "duration_sec": "222.069",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=QBXrhgg9s0c",
+        "source_url": "https://music.apple.com/gb/album/do-it/1185199402?i=1185199773&uo=4",
+        "recording_id": "apple_music:1185199773",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Rootkit",
+        "song": "Do It",
+        "recordingUrl": "https://music.apple.com/gb/album/do-it/1185199402?i=1185199773&uo=4",
+        "recordingId": "apple_music:1185199773",
+        "provider": "apple_music",
+        "appleTrackId": "1185199773",
+        "releaseTitle": "Monstercat - Best of DnB & Drumstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0f/c6/700fc613-a0c8-954b-e7b7-f0d561170ae7/mzaf_474597176971069901.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=QBXrhgg9s0c",
+        "evidenceLabel": "Monstercat · Official release · Drumstep · Rootkit — Do It",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1185199402",
+        "appleArtistId": "519597632",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/do-it/1185199402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rootkit"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:34.444Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0f/c6/700fc613-a0c8-954b-e7b7-f0d561170ae7/mzaf_474597176971069901.plus.aac.p.m4a",
+          "sha256": "03739ca60ecefdd4cfe63aaf0ae9b4ad62cdee0795e4b9c921b2f94c87cac4cd",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91460f7e4fce530ba2b0d572bca2709c915f28eb09dd32a3dd0ec2d466d25964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3356591449931723,
+          "checkedAt": "2026-12-18T06:23:34.444Z",
+          "recordingId": "apple_music:1185199773",
+          "artist": "Rootkit",
+          "song": "Do It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/0f/c6/700fc613-a0c8-954b-e7b7-f0d561170ae7/mzaf_474597176971069901.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a542fea343b01705234211c387dcb043b088c0e4219d5aac0cf577431cabc722",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b0009bab60f38caaf6518e7cf97b5b7ec8a4c885316394668ddc606e8da43cb"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Stonebank",
+        "song": "Soldier",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a0/1c/afa01c5a-afc8-f884-4be2-a3add0d309e5/mzaf_18330225221868221569.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/28/08462861-8018-dea8-84d6-197f92bc9fae/859718895909_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-06-22",
+        "duration_sec": "194.483",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youredm.com/2016/06/22/stonebank-soldier/",
+        "source_url": "https://music.apple.com/gb/album/soldier/1185199402?i=1185199917&uo=4",
+        "recording_id": "apple_music:1185199917",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Stonebank",
+        "song": "Soldier",
+        "recordingUrl": "https://music.apple.com/gb/album/soldier/1185199402?i=1185199917&uo=4",
+        "recordingId": "apple_music:1185199917",
+        "provider": "apple_music",
+        "appleTrackId": "1185199917",
+        "releaseTitle": "Monstercat - Best of DnB & Drumstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a0/1c/afa01c5a-afc8-f884-4be2-a3add0d309e5/mzaf_18330225221868221569.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youredm.com/2016/06/22/stonebank-soldier/",
+        "evidenceLabel": "Your EDM · Drumstep · Stonebank — Soldier",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1185199402",
+        "appleArtistId": "473649018",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/soldier/1185199402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stonebank"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:35.492Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a0/1c/afa01c5a-afc8-f884-4be2-a3add0d309e5/mzaf_18330225221868221569.plus.aac.p.m4a",
+          "sha256": "be874c811bfc95d836f6091a324962c195db48e90c9872fcfb078dae54287f8c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "91460f7e4fce530ba2b0d572bca2709c915f28eb09dd32a3dd0ec2d466d25964",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1517991669849814,
+          "checkedAt": "2026-12-18T06:23:35.492Z",
+          "recordingId": "apple_music:1185199917",
+          "artist": "Stonebank",
+          "song": "Soldier",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a0/1c/afa01c5a-afc8-f884-4be2-a3add0d309e5/mzaf_18330225221868221569.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66c36309336c14963d5df99665aad82f226aec66c87647bcfdb8e5afda4a395c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b0009bab60f38caaf6518e7cf97b5b7ec8a4c885316394668ddc606e8da43cb"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Bossfight",
+        "song": "Work",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/bd/a5/0fbda5c0-b1fa-165e-7f66-516efc8b1627/mzaf_14618697484724702579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b7/ef/93/b7ef9329-e229-bfc2-6da1-79ed1626c7d4/8718857531098.png/600x600bb.jpg",
+        "release_date": "2018-04-16",
+        "duration_sec": "240.0",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=UO8TQqheSBM",
+        "source_url": "https://music.apple.com/us/album/work/1395991322?i=1395991672&uo=4",
+        "recording_id": "apple_music:1395991672",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Bossfight",
+        "song": "Work",
+        "recordingUrl": "https://music.apple.com/us/album/work/1395991322?i=1395991672&uo=4",
+        "recordingId": "apple_music:1395991672",
+        "provider": "apple_music",
+        "appleTrackId": "1395991672",
+        "releaseTitle": "Work - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/bd/a5/0fbda5c0-b1fa-165e-7f66-516efc8b1627/mzaf_14618697484724702579.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=UO8TQqheSBM",
+        "evidenceLabel": "Monstercat · Official release · Drumstep · Bossfight — Work",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1395991322",
+        "appleArtistId": "1370818923",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/work/1395991322",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bossfight"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:47.822Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/bd/a5/0fbda5c0-b1fa-165e-7f66-516efc8b1627/mzaf_14618697484724702579.plus.aac.p.m4a",
+          "sha256": "322435b302a8a0c7d9b5a1fd00a64de10f8e5d7cc831d7807908a41f6527a70d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0caa9732f805ecf3163beb9d01fd5a994696fdb6ac0ec3ef803abea3e935cca8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1243978230072447,
+          "checkedAt": "2026-12-18T06:25:47.822Z",
+          "recordingId": "apple_music:1395991672",
+          "artist": "Bossfight",
+          "song": "Work",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/bd/a5/0fbda5c0-b1fa-165e-7f66-516efc8b1627/mzaf_14618697484724702579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aab4fa8bc6ccf19d0fe9ecf982760fe5f58e98496c74fcddd726a9804de5b70c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7daaf6e809c40138139d4cf454bce846123796874f6372e3674aae04fcd69ef2"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Dirtyphonics",
+        "song": "Walk in the Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/56/fa/2b56fa6c-d92c-b4ab-9a7e-5fd8418bee2b/mzaf_3530905886143484671.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/f2/7c/56f27cf2-1055-4639-f146-656c40203007/887845215710.png/600x600bb.jpg",
+        "release_date": "2013-02-12",
+        "duration_sec": "296.914",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://amajunglist.com/genres/drumstep",
+        "source_url": "https://music.apple.com/us/album/walk-in-the-fire/1439615536?i=1439615546&uo=4",
+        "recording_id": "apple_music:1439615546",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Dirtyphonics",
+        "song": "Walk in the Fire",
+        "recordingUrl": "https://music.apple.com/us/album/walk-in-the-fire/1439615536?i=1439615546&uo=4",
+        "recordingId": "apple_music:1439615546",
+        "provider": "apple_music",
+        "appleTrackId": "1439615546",
+        "releaseTitle": "Irreverence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/56/fa/2b56fa6c-d92c-b4ab-9a7e-5fd8418bee2b/mzaf_3530905886143484671.plus.aac.p.m4a",
+        "evidenceUrl": "https://amajunglist.com/genres/drumstep",
+        "evidenceLabel": "amajunglist · drumstep · Top tracks · Dirtyphonics — Walk in the Fire",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439615536",
+        "appleArtistId": "310927602",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/walk-in-the-fire/1439615536",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dirtyphonics"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:18:46.008Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/56/fa/2b56fa6c-d92c-b4ab-9a7e-5fd8418bee2b/mzaf_3530905886143484671.plus.aac.p.m4a",
+          "sha256": "ab9019583ae8e00bcec1cfd54d18e7793df070b458c79c6d4552673e908b7103",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.007982,
+            "pcmBytes": 10586816
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "507835c06d7d94297d1b5d3817912b21694a0bb4bdd2173a60f4af29ec93888b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.227235127984682,
+          "checkedAt": "2026-12-18T06:18:46.008Z",
+          "recordingId": "apple_music:1439615546",
+          "artist": "Dirtyphonics",
+          "song": "Walk in the Fire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/56/fa/2b56fa6c-d92c-b4ab-9a7e-5fd8418bee2b/mzaf_3530905886143484671.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fe7d2465268de7bcf776c77e30e90916e0e4a5ae6dd16eb211fa560ea1530c6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "101fb8c2989d780dba5fcccf277e57c6841081979e2a3eb28ab4af3fcf582393"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Day One",
+        "song": "Hieroglyph",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/f1/e9/f9f1e993-a0b7-78f4-22f0-a5c4b3f148eb/mzaf_18110512002385823017.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/d1/80/06d1803f-372d-fa5f-e5e3-5a68f322a93f/859708780185_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-12",
+        "duration_sec": "295.161",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=Sk9wu7XItiM",
+        "source_url": "https://music.apple.com/us/album/hieroglyph/556702750?i=556702834&uo=4",
+        "recording_id": "apple_music:556702834",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Day One",
+        "song": "Hieroglyph",
+        "recordingUrl": "https://music.apple.com/us/album/hieroglyph/556702750?i=556702834&uo=4",
+        "recordingId": "apple_music:556702834",
+        "provider": "apple_music",
+        "appleTrackId": "556702834",
+        "releaseTitle": "Monstercat 009 - Reunion",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/f1/e9/f9f1e993-a0b7-78f4-22f0-a5c4b3f148eb/mzaf_18110512002385823017.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=Sk9wu7XItiM",
+        "evidenceLabel": "Monstercat · Official release · Drumstep · Day One — Hieroglyph",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "556702750",
+        "appleArtistId": "739932070",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hieroglyph/556702750",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Day One"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:25:47.816Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/f1/e9/f9f1e993-a0b7-78f4-22f0-a5c4b3f148eb/mzaf_18110512002385823017.plus.aac.p.m4a",
+          "sha256": "2d887bfc8276a44f5ea2a84110fca6742cbec7510aa9e3f0b6a392b1813bd1f8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e3268622dff25cb9192a9097ff7815ad73208340beae3e7013ee6b35ff1004e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.357009564016093,
+          "checkedAt": "2026-12-18T06:25:47.816Z",
+          "recordingId": "apple_music:556702834",
+          "artist": "Day One",
+          "song": "Hieroglyph",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/f1/e9/f9f1e993-a0b7-78f4-22f0-a5c4b3f148eb/mzaf_18110512002385823017.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "32d897206b8d21652ec8a139e732e7d7519e124ca235d23ae7d10daf6b938e63",
+          "playbackRate": 3
+        },
+        "metadataSha256": "7daaf6e809c40138139d4cf454bce846123796874f6372e3674aae04fcd69ef2"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Acid bass sound",
+        "song": "Drumstep Blood",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3f/d8/c1/3fd8c19b-d0c8-9cdc-9285-f3df1a23009f/mzaf_5383974566104476857.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/3c/dc/37/3cdc37f8-2b15-3689-88c9-77895b72e496/811868268620_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-15",
+        "duration_sec": "237.102",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/drumstep-blood/625436087?i=625436633&uo=4",
+        "source_url": "https://music.apple.com/gb/album/drumstep-blood/625436087?i=625436633&uo=4",
+        "recording_id": "apple_music:625436633",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Acid bass sound",
+        "song": "Drumstep Blood",
+        "recordingUrl": "https://music.apple.com/gb/album/drumstep-blood/625436087?i=625436633&uo=4",
+        "recordingId": "apple_music:625436633",
+        "provider": "apple_music",
+        "appleTrackId": "625436633",
+        "releaseTitle": "Drumstep Blood E.P. - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3f/d8/c1/3fd8c19b-d0c8-9cdc-9285-f3df1a23009f/mzaf_5383974566104476857.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/drumstep-blood/625436087?i=625436633&uo=4",
+        "evidenceLabel": "Apple Music · Drumstep Blood E.P. - EP · Drumstep Blood",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "625436087",
+        "appleArtistId": "563597803",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/drumstep-blood/625436087",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Acid bass sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:23.494Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3f/d8/c1/3fd8c19b-d0c8-9cdc-9285-f3df1a23009f/mzaf_5383974566104476857.plus.aac.p.m4a",
+          "sha256": "5e0dd1f27b0b3db778f9f763e9f769b9804e4129fd9336c41a4eb8a678eaf3db",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1a9a973991a044e4ceefa3977dc128096312c773228e5c3a4de4a9f3cc5ca4d7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.286026880968904,
+          "checkedAt": "2026-12-18T06:08:23.494Z",
+          "recordingId": "apple_music:625436633",
+          "artist": "Acid bass sound",
+          "song": "Drumstep Blood",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/3f/d8/c1/3fd8c19b-d0c8-9cdc-9285-f3df1a23009f/mzaf_5383974566104476857.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e42166781c8a0d9cdd3990d13464fb0a07f42b7c5173d970ba76db93c912fb22",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b0009bab60f38caaf6518e7cf97b5b7ec8a4c885316394668ddc606e8da43cb"
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Tut Tut Child",
+        "song": "Maelstrom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/5d/6f/745d6f66-bba8-ef19-c4e4-1ba7812e0840/mzaf_18739607016966812.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/40/f0/1a40f07d-2377-0be6-1418-330a31305f66/859710224882_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-06-06",
+        "duration_sec": "238.621",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.youtube.com/watch?v=XN4WpPd-Ek0",
+        "source_url": "https://music.apple.com/gb/album/maelstrom/669260156?i=669260448&uo=4",
+        "recording_id": "apple_music:669260448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Tut Tut Child",
+        "song": "Maelstrom",
+        "recordingUrl": "https://music.apple.com/gb/album/maelstrom/669260156?i=669260448&uo=4",
+        "recordingId": "apple_music:669260448",
+        "provider": "apple_music",
+        "appleTrackId": "669260448",
+        "releaseTitle": "Monstercat - Best of DNB/Drumstep, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/5d/6f/745d6f66-bba8-ef19-c4e4-1ba7812e0840/mzaf_18739607016966812.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.youtube.com/watch?v=XN4WpPd-Ek0",
+        "evidenceLabel": "Monstercat · Official release · Drumstep · Tut Tut Child — Maelstrom",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "669260156",
+        "appleArtistId": "518871993",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/maelstrom/669260156",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tut Tut Child"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:23:35.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/5d/6f/745d6f66-bba8-ef19-c4e4-1ba7812e0840/mzaf_18739607016966812.plus.aac.p.m4a",
+          "sha256": "5e597699a699a8dc733b310af22bb3f85c1b4c394a6e8305773effd8d292e795",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55a01af0520ac8f44183f586094de028b5725b078bee0742038586c380fa398c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.189087477981813,
+          "checkedAt": "2026-12-18T06:23:35.931Z",
+          "recordingId": "apple_music:669260448",
+          "artist": "Tut Tut Child",
+          "song": "Maelstrom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/5d/6f/745d6f66-bba8-ef19-c4e4-1ba7812e0840/mzaf_18739607016966812.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6037e90a81925a4a9cfe696d76b2aa668e50691f0a08d4390882bdfa5c7da6ae",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4b0009bab60f38caaf6518e7cf97b5b7ec8a4c885316394668ddc606e8da43cb"
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-18T05:12:23.985Z",
+  "checkedAt": "2026-12-18T06:25:47.822Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1825738950",

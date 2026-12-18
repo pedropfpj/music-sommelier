@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "terrorcore",
-  "checkedAt": "2026-12-18T04:59:33.973Z",
+  "checkedAt": "2026-12-18T06:07:06.330Z",
   "records": [
     {
       "row": {
@@ -1457,6 +1457,1356 @@
         "anchorRecordingId": "apple_music:1622331402",
         "anchorArtistName": "Hypervuur",
         "anchorTrackName": "Industrial Death Terrorcore"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Imil",
+        "song": "What We Do",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/80/4d/6f804d00-5b73-db30-333e-2ffacd9a0574/mzaf_11042984664067034728.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3a/23/31/3a2331e2-8ea6-8bdc-e5bf-14e98461ca01/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-13",
+        "duration_sec": "212.011",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/what-we-do/1122715361?i=1122715699&uo=4",
+        "source_url": "https://music.apple.com/us/album/what-we-do/1122715361?i=1122715699&uo=4",
+        "recording_id": "apple_music:1122715699",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Imil",
+        "song": "What We Do",
+        "recordingUrl": "https://music.apple.com/us/album/what-we-do/1122715361?i=1122715699&uo=4",
+        "recordingId": "apple_music:1122715699",
+        "provider": "apple_music",
+        "appleTrackId": "1122715699",
+        "releaseTitle": "This Is Terror 001 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/80/4d/6f804d00-5b73-db30-333e-2ffacd9a0574/mzaf_11042984664067034728.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/what-we-do/1122715361?i=1122715699&uo=4",
+        "evidenceLabel": "Apple Music · This Is Terror 001 - EP · What We Do",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1122715361",
+        "appleArtistId": "423310318",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/what-we-do/1122715361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Imil"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:03.814Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/80/4d/6f804d00-5b73-db30-333e-2ffacd9a0574/mzaf_11042984664067034728.plus.aac.p.m4a",
+          "sha256": "aea456e7a1e380da67015d91c3ac9efc53d686d3565e7897065bb2601e56a648",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4838f02ab91cab89361a9b9d479fe8564f273cfa54ec134aaa2f21244b243111",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.258705021029384,
+          "checkedAt": "2026-12-18T06:07:03.814Z",
+          "recordingId": "apple_music:1122715699",
+          "artist": "Imil",
+          "song": "What We Do",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/80/4d/6f804d00-5b73-db30-333e-2ffacd9a0574/mzaf_11042984664067034728.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25975fe4e796912c83b3707fb6bf6aa4e2bcce15cc0b3f047e699b4ab0e48511",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Sicking Bitch",
+        "song": "Suicide Rage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b1/50/f6b1504e-b213-37ce-e21c-10fe0657a31c/mzaf_2579909090356171330.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3a/23/31/3a2331e2-8ea6-8bdc-e5bf-14e98461ca01/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-13",
+        "duration_sec": "281.585",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/suicide-rage/1122715361?i=1122715706&uo=4",
+        "source_url": "https://music.apple.com/us/album/suicide-rage/1122715361?i=1122715706&uo=4",
+        "recording_id": "apple_music:1122715706",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Sicking Bitch",
+        "song": "Suicide Rage",
+        "recordingUrl": "https://music.apple.com/us/album/suicide-rage/1122715361?i=1122715706&uo=4",
+        "recordingId": "apple_music:1122715706",
+        "provider": "apple_music",
+        "appleTrackId": "1122715706",
+        "releaseTitle": "This Is Terror 001 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b1/50/f6b1504e-b213-37ce-e21c-10fe0657a31c/mzaf_2579909090356171330.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/suicide-rage/1122715361?i=1122715706&uo=4",
+        "evidenceLabel": "Apple Music · This Is Terror 001 - EP · Suicide Rage",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1122715361",
+        "appleArtistId": "1122715707",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/suicide-rage/1122715361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sicking Bitch"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:03.716Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b1/50/f6b1504e-b213-37ce-e21c-10fe0657a31c/mzaf_2579909090356171330.plus.aac.p.m4a",
+          "sha256": "c3b7b80189d2696ce5684443979bfd34cdf5bf494fe5faef8897328d1cf192fe",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4838f02ab91cab89361a9b9d479fe8564f273cfa54ec134aaa2f21244b243111",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1332581629857126,
+          "checkedAt": "2026-12-18T06:07:03.716Z",
+          "recordingId": "apple_music:1122715706",
+          "artist": "Sicking Bitch",
+          "song": "Suicide Rage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/b1/50/f6b1504e-b213-37ce-e21c-10fe0657a31c/mzaf_2579909090356171330.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bae02a8b88244be2719d20d5b4bb7c5975cb323d1484d0a479e6c6484412dfb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "NSD",
+        "song": "Quirky Noise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/38/92/d2389275-0f51-97fd-511c-22eff17e137e/mzaf_13271631424968898101.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/3a/23/31/3a2331e2-8ea6-8bdc-e5bf-14e98461ca01/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-13",
+        "duration_sec": "200.056",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/quirky-noise/1122715361?i=1122715710&uo=4",
+        "source_url": "https://music.apple.com/us/album/quirky-noise/1122715361?i=1122715710&uo=4",
+        "recording_id": "apple_music:1122715710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "NSD",
+        "song": "Quirky Noise",
+        "recordingUrl": "https://music.apple.com/us/album/quirky-noise/1122715361?i=1122715710&uo=4",
+        "recordingId": "apple_music:1122715710",
+        "provider": "apple_music",
+        "appleTrackId": "1122715710",
+        "releaseTitle": "This Is Terror 001 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/38/92/d2389275-0f51-97fd-511c-22eff17e137e/mzaf_13271631424968898101.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/quirky-noise/1122715361?i=1122715710&uo=4",
+        "evidenceLabel": "Apple Music · This Is Terror 001 - EP · Quirky Noise",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1122715361",
+        "appleArtistId": "1707547785",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/quirky-noise/1122715361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NSD"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:03.904Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/38/92/d2389275-0f51-97fd-511c-22eff17e137e/mzaf_13271631424968898101.plus.aac.p.m4a",
+          "sha256": "92a6028de23c226fc73337468e11f126062e1bf90f2c2dc0b1eb929aca63aed8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4838f02ab91cab89361a9b9d479fe8564f273cfa54ec134aaa2f21244b243111",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3219250119797095,
+          "checkedAt": "2026-12-18T06:07:03.904Z",
+          "recordingId": "apple_music:1122715710",
+          "artist": "NSD",
+          "song": "Quirky Noise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/38/92/d2389275-0f51-97fd-511c-22eff17e137e/mzaf_13271631424968898101.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "72def10013f8c0ab0b56650dc97518b895b752633a1c3cbcb03cc6572b627d0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Underground Vandalz",
+        "song": "Everywhere We Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/26/18/41/261841cb-c2bc-dc71-7dd7-622858a690a1/mzaf_5545898137948948404.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/be/6b/8d/be6b8de6-4ef1-b072-c077-dd276528f422/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-08-24",
+        "duration_sec": "194.79",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/everywhere-we-go/1477182242?i=1477182243&uo=4",
+        "source_url": "https://music.apple.com/us/album/everywhere-we-go/1477182242?i=1477182243&uo=4",
+        "recording_id": "apple_music:1477182243",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Underground Vandalz",
+        "song": "Everywhere We Go",
+        "recordingUrl": "https://music.apple.com/us/album/everywhere-we-go/1477182242?i=1477182243&uo=4",
+        "recordingId": "apple_music:1477182243",
+        "provider": "apple_music",
+        "appleTrackId": "1477182243",
+        "releaseTitle": "SRB Presents This is Terror, Vol. 7 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/26/18/41/261841cb-c2bc-dc71-7dd7-622858a690a1/mzaf_5545898137948948404.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/everywhere-we-go/1477182242?i=1477182243&uo=4",
+        "evidenceLabel": "Apple Music · SRB Presents This is Terror, Vol. 7 - EP · Everywhere We Go",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1477182242",
+        "appleArtistId": "960774770",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/everywhere-we-go/1477182242",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Underground Vandalz"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:05.509Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/26/18/41/261841cb-c2bc-dc71-7dd7-622858a690a1/mzaf_5545898137948948404.plus.aac.p.m4a",
+          "sha256": "22f59dc992ed1a00d08ffed598b2f77727331c4c7ec23db24360ec6b3a78d9fb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9f628dda2712aa5157dcc840c169ad2bcf89032f738fa4d44a611b52386357a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.281099802003174,
+          "checkedAt": "2026-12-18T06:07:05.509Z",
+          "recordingId": "apple_music:1477182243",
+          "artist": "Underground Vandalz",
+          "song": "Everywhere We Go",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/26/18/41/261841cb-c2bc-dc71-7dd7-622858a690a1/mzaf_5545898137948948404.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f478d7d1103181de3352126468e1e267a70692d58d0db04df321ab673b0202a",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Pavel",
+        "song": "Terrorcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a0/35/1c/a0351c9c-29f2-f534-b8fb-c6d5004a9b76/mzaf_14833849985662153409.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/73/8a/b9738ae7-e58f-6f74-0261-a3b768540fec/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-03",
+        "duration_sec": "369.231",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/terrorcore/1481901822?i=1481901823&uo=4",
+        "source_url": "https://music.apple.com/us/album/terrorcore/1481901822?i=1481901823&uo=4",
+        "recording_id": "apple_music:1481901823",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Pavel",
+        "song": "Terrorcore",
+        "recordingUrl": "https://music.apple.com/us/album/terrorcore/1481901822?i=1481901823&uo=4",
+        "recordingId": "apple_music:1481901823",
+        "provider": "apple_music",
+        "appleTrackId": "1481901823",
+        "releaseTitle": "Busy Being Broken",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a0/35/1c/a0351c9c-29f2-f534-b8fb-c6d5004a9b76/mzaf_14833849985662153409.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/terrorcore/1481901822?i=1481901823&uo=4",
+        "evidenceLabel": "Apple Music · Busy Being Broken · Terrorcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1481901822",
+        "appleArtistId": "1448379981",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/terrorcore/1481901822",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pavel"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:06:56.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a0/35/1c/a0351c9c-29f2-f534-b8fb-c6d5004a9b76/mzaf_14833849985662153409.plus.aac.p.m4a",
+          "sha256": "e51ca2146a81259bcf8c5bf5573d57fe1823bfcc4890d14e8f27a54992748269",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6c4609a8eaf885640be8be3483ce1573e7e2a4b9ea3365ec6451e76b9b7cae83",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1453925569899233,
+          "checkedAt": "2026-12-18T06:06:56.475Z",
+          "recordingId": "apple_music:1481901823",
+          "artist": "Pavel",
+          "song": "Terrorcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a0/35/1c/a0351c9c-29f2-f534-b8fb-c6d5004a9b76/mzaf_14833849985662153409.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4345f4fb7a1c6571e605bd72c2b61fd7a45e4af1d4a183f344118cece1107bfc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfc184d0ca38f04c416aeef39aeacaa5504be80c79c017bd0e49c4578e6d9f96"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Dj-D.Chainsaw",
+        "song": "Put You Back on Solid Ground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/19/f3/1219f3ee-cec0-782d-58f5-93102d5be3dc/mzaf_17297747291895016473.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b3/80/72/b3807200-cd06-14a5-cd57-0122d2c3a723/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-08-24",
+        "duration_sec": "303.27",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/put-you-back-on-solid-ground/1520603147?i=1520603150&uo=4",
+        "source_url": "https://music.apple.com/us/album/put-you-back-on-solid-ground/1520603147?i=1520603150&uo=4",
+        "recording_id": "apple_music:1520603150",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Dj-D.Chainsaw",
+        "song": "Put You Back on Solid Ground",
+        "recordingUrl": "https://music.apple.com/us/album/put-you-back-on-solid-ground/1520603147?i=1520603150&uo=4",
+        "recordingId": "apple_music:1520603150",
+        "provider": "apple_music",
+        "appleTrackId": "1520603150",
+        "releaseTitle": "This Is Terror",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/19/f3/1219f3ee-cec0-782d-58f5-93102d5be3dc/mzaf_17297747291895016473.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/put-you-back-on-solid-ground/1520603147?i=1520603150&uo=4",
+        "evidenceLabel": "Apple Music · This Is Terror · Put You Back on Solid Ground",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1520603147",
+        "appleArtistId": "883479680",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/put-you-back-on-solid-ground/1520603147",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj-D.Chainsaw"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:00.286Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/19/f3/1219f3ee-cec0-782d-58f5-93102d5be3dc/mzaf_17297747291895016473.plus.aac.p.m4a",
+          "sha256": "e92cae07da318e0466edf0e66ff7a9ab1bef7209309c0c35bb13d08ef4a2b84d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff64b169868ce2e0672d9e5f3e14def5dd21338e4956d6216b7db8ee1e9fb2bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.24986116198712,
+          "checkedAt": "2026-12-18T06:07:00.286Z",
+          "recordingId": "apple_music:1520603150",
+          "artist": "Dj-D.Chainsaw",
+          "song": "Put You Back on Solid Ground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/12/19/f3/1219f3ee-cec0-782d-58f5-93102d5be3dc/mzaf_17297747291895016473.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4cfa2b0e13a77681c5bdf6a3ea7b693df05b343a8f6f4969aac0d605bd67423",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Hybridonhard",
+        "song": "Stricktly Hardcore Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/71/a2/68/71a268cf-de29-e1b8-fd83-e59cc4391f85/mzaf_17124903465503247101.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b3/80/72/b3807200-cd06-14a5-cd57-0122d2c3a723/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-09",
+        "duration_sec": "246.066",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stricktly-hardcore-underground/1520603147?i=1520603155&uo=4",
+        "source_url": "https://music.apple.com/us/album/stricktly-hardcore-underground/1520603147?i=1520603155&uo=4",
+        "recording_id": "apple_music:1520603155",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Hybridonhard",
+        "song": "Stricktly Hardcore Underground",
+        "recordingUrl": "https://music.apple.com/us/album/stricktly-hardcore-underground/1520603147?i=1520603155&uo=4",
+        "recordingId": "apple_music:1520603155",
+        "provider": "apple_music",
+        "appleTrackId": "1520603155",
+        "releaseTitle": "This Is Terror",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/71/a2/68/71a268cf-de29-e1b8-fd83-e59cc4391f85/mzaf_17124903465503247101.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stricktly-hardcore-underground/1520603147?i=1520603155&uo=4",
+        "evidenceLabel": "Apple Music · This Is Terror · Stricktly Hardcore Underground",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1520603147",
+        "appleArtistId": "534935304",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/stricktly-hardcore-underground/1520603147",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hybridonhard"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:00.184Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/71/a2/68/71a268cf-de29-e1b8-fd83-e59cc4391f85/mzaf_17124903465503247101.plus.aac.p.m4a",
+          "sha256": "d252d649f09d44a2b2d377c98300627fb313da1e4e21c477323643393b49220a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff64b169868ce2e0672d9e5f3e14def5dd21338e4956d6216b7db8ee1e9fb2bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.12274735400603,
+          "checkedAt": "2026-12-18T06:07:00.184Z",
+          "recordingId": "apple_music:1520603155",
+          "artist": "Hybridonhard",
+          "song": "Stricktly Hardcore Underground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/71/a2/68/71a268cf-de29-e1b8-fd83-e59cc4391f85/mzaf_17124903465503247101.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55123bcfc85ec55503c4288e80c1602573e0ef7215b468916a1cec65e1d6d66c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Sloperij Janssen",
+        "song": "Ik Wil Gewoon Toeteren",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/f5/29/79f529b7-cfe4-941a-560f-793b67e9bb96/mzaf_2574549656835589711.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b3/80/72/b3807200-cd06-14a5-cd57-0122d2c3a723/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-22",
+        "duration_sec": "291.495",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ik-wil-gewoon-toeteren/1520603147?i=1520603211&uo=4",
+        "source_url": "https://music.apple.com/us/album/ik-wil-gewoon-toeteren/1520603147?i=1520603211&uo=4",
+        "recording_id": "apple_music:1520603211",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Sloperij Janssen",
+        "song": "Ik Wil Gewoon Toeteren",
+        "recordingUrl": "https://music.apple.com/us/album/ik-wil-gewoon-toeteren/1520603147?i=1520603211&uo=4",
+        "recordingId": "apple_music:1520603211",
+        "provider": "apple_music",
+        "appleTrackId": "1520603211",
+        "releaseTitle": "This Is Terror",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/f5/29/79f529b7-cfe4-941a-560f-793b67e9bb96/mzaf_2574549656835589711.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ik-wil-gewoon-toeteren/1520603147?i=1520603211&uo=4",
+        "evidenceLabel": "Apple Music · This Is Terror · Ik Wil Gewoon Toeteren",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1520603147",
+        "appleArtistId": "982412091",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/ik-wil-gewoon-toeteren/1520603147",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sloperij Janssen"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:01.231Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/f5/29/79f529b7-cfe4-941a-560f-793b67e9bb96/mzaf_2574549656835589711.plus.aac.p.m4a",
+          "sha256": "f61b1cb2c684116d8f55d5f36b01726c96efbbe021fb0a971f405f748122ba41",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff64b169868ce2e0672d9e5f3e14def5dd21338e4956d6216b7db8ee1e9fb2bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2655697500275878,
+          "checkedAt": "2026-12-18T06:07:01.231Z",
+          "recordingId": "apple_music:1520603211",
+          "artist": "Sloperij Janssen",
+          "song": "Ik Wil Gewoon Toeteren",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/79/f5/29/79f529b7-cfe4-941a-560f-793b67e9bb96/mzaf_2574549656835589711.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8165be397b129ead8ddae210eb010f8dffce79ead8f5110a229d7bd6f5e24802",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Preacker",
+        "song": "This Is Terror",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/6b/c9/7b6bc95d-4107-4fa2-df19-e308bb27701c/mzaf_6230680142678833528.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/b5/4b/00b54bb6-498f-2deb-4c5e-11e58e56f47d/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-12-10",
+        "duration_sec": "258.52",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/this-is-terror/1593126628?i=1593126629&uo=4",
+        "source_url": "https://music.apple.com/us/album/this-is-terror/1593126628?i=1593126629&uo=4",
+        "recording_id": "apple_music:1593126629",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Preacker",
+        "song": "This Is Terror",
+        "recordingUrl": "https://music.apple.com/us/album/this-is-terror/1593126628?i=1593126629&uo=4",
+        "recordingId": "apple_music:1593126629",
+        "provider": "apple_music",
+        "appleTrackId": "1593126629",
+        "releaseTitle": "This Is Terror - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/6b/c9/7b6bc95d-4107-4fa2-df19-e308bb27701c/mzaf_6230680142678833528.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/this-is-terror/1593126628?i=1593126629&uo=4",
+        "evidenceLabel": "Apple Music · This Is Terror - Single · This Is Terror",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1593126628",
+        "appleArtistId": "648118865",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/this-is-terror/1593126628",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Preacker"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:06.330Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/6b/c9/7b6bc95d-4107-4fa2-df19-e308bb27701c/mzaf_6230680142678833528.plus.aac.p.m4a",
+          "sha256": "2902295004e058d63762c9ac560adb775d503cdbc2c78e20ef05daca1b3fa19f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e7c8e6190574d9728fb497e3ace989d0a6761fa5fd654a3632997863f98dc079",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.206517736992555,
+          "checkedAt": "2026-12-18T06:07:06.330Z",
+          "recordingId": "apple_music:1593126629",
+          "artist": "Preacker",
+          "song": "This Is Terror",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/6b/c9/7b6bc95d-4107-4fa2-df19-e308bb27701c/mzaf_6230680142678833528.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "274ec7e6272d59f683b2e17c181c4bcf7e8d65e6474fea7f3956ac3ae2241a58",
+          "playbackRate": 3
+        },
+        "metadataSha256": "94fb260d52b46368effd1aa3c3c6750633235bec93db80b477402a3d4ec8a65b"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Analobotomy",
+        "song": "Esoteric Terrorcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/64/f8/76/64f87649-1eb6-4d8e-b5a8-2902b403f7d7/mzaf_3169132793074699008.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/19/cb/f7/19cbf769-29c7-f204-63c3-d991fa4bf6b1/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-01-21",
+        "duration_sec": "181.463",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/esoteric-terrorcore/1727887381?i=1727887391&uo=4",
+        "source_url": "https://music.apple.com/us/album/esoteric-terrorcore/1727887381?i=1727887391&uo=4",
+        "recording_id": "apple_music:1727887391",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Analobotomy",
+        "song": "Esoteric Terrorcore",
+        "recordingUrl": "https://music.apple.com/us/album/esoteric-terrorcore/1727887381?i=1727887391&uo=4",
+        "recordingId": "apple_music:1727887391",
+        "provider": "apple_music",
+        "appleTrackId": "1727887391",
+        "releaseTitle": "Animal Husbandry",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/64/f8/76/64f87649-1eb6-4d8e-b5a8-2902b403f7d7/mzaf_3169132793074699008.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/esoteric-terrorcore/1727887381?i=1727887391&uo=4",
+        "evidenceLabel": "Apple Music · Animal Husbandry · Esoteric Terrorcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1727887381",
+        "appleArtistId": "1727276847",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/esoteric-terrorcore/1727887381",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Analobotomy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:06:56.702Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/64/f8/76/64f87649-1eb6-4d8e-b5a8-2902b403f7d7/mzaf_3169132793074699008.plus.aac.p.m4a",
+          "sha256": "3db7841cdfac096fd09f7b20d47b41577993fbb459aec85e060d3e7be68f25b5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1edfe7bd8aeb2ea408f0ff33e2bcf8aa8f5a3320814ebced6cf87939df972c8d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.362427284993895,
+          "checkedAt": "2026-12-18T06:06:56.702Z",
+          "recordingId": "apple_music:1727887391",
+          "artist": "Analobotomy",
+          "song": "Esoteric Terrorcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/64/f8/76/64f87649-1eb6-4d8e-b5a8-2902b403f7d7/mzaf_3169132793074699008.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33ce87918da7974bf91177ee8ea6531e0039dea0a20ac94b8db378821734e679",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfc184d0ca38f04c416aeef39aeacaa5504be80c79c017bd0e49c4578e6d9f96"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Hellcreator",
+        "song": "Straight up Terrorcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/aa/97/33aa97e9-54cf-0daf-191d-c47aec6d476a/mzaf_4903342556650979482.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/55/06/07550658-a872-c5de-9882-4d1dc853aa29/5054282541350_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-20",
+        "duration_sec": "249.6",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/straight-up-terrorcore/1729183594?i=1729183596&uo=4",
+        "source_url": "https://music.apple.com/us/album/straight-up-terrorcore/1729183594?i=1729183596&uo=4",
+        "recording_id": "apple_music:1729183596",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Hellcreator",
+        "song": "Straight up Terrorcore",
+        "recordingUrl": "https://music.apple.com/us/album/straight-up-terrorcore/1729183594?i=1729183596&uo=4",
+        "recordingId": "apple_music:1729183596",
+        "provider": "apple_music",
+        "appleTrackId": "1729183596",
+        "releaseTitle": "Rest in Darkness - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/aa/97/33aa97e9-54cf-0daf-191d-c47aec6d476a/mzaf_4903342556650979482.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/straight-up-terrorcore/1729183594?i=1729183596&uo=4",
+        "evidenceLabel": "Apple Music · Rest in Darkness - EP · Straight up Terrorcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729183594",
+        "appleArtistId": "992478964",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/straight-up-terrorcore/1729183594",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hellcreator"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:01.124Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/aa/97/33aa97e9-54cf-0daf-191d-c47aec6d476a/mzaf_4903342556650979482.plus.aac.p.m4a",
+          "sha256": "8d6d3b8a295fc179ab0ae8d0756336b549efa1771b26369757684a37da05c8de",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "eb49ebe54b8676b3af2e2317ffb9497b27b10cf5c6b2bc8b938d562ae4ad0306",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1980034810187132,
+          "checkedAt": "2026-12-18T06:07:01.124Z",
+          "recordingId": "apple_music:1729183596",
+          "artist": "Hellcreator",
+          "song": "Straight up Terrorcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/33/aa/97/33aa97e9-54cf-0daf-191d-c47aec6d476a/mzaf_4903342556650979482.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e9d72698998b8e01b769f157510e057547713fb9c7b3d38b89987bf2d488adff",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfc184d0ca38f04c416aeef39aeacaa5504be80c79c017bd0e49c4578e6d9f96"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "leeet",
+        "song": "Funny Terrorcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/b6/25/adb62515-39e0-2801-4208-4739103299d6/mzaf_3302207691532849833.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/27/4d/bd274d2f-9553-50cf-6756-a24efb63ad96/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-06-02",
+        "duration_sec": "126.731",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/funny-terrorcore/1821888744?i=1821888842&uo=4",
+        "source_url": "https://music.apple.com/us/album/funny-terrorcore/1821888744?i=1821888842&uo=4",
+        "recording_id": "apple_music:1821888842",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "leeet",
+        "song": "Funny Terrorcore",
+        "recordingUrl": "https://music.apple.com/us/album/funny-terrorcore/1821888744?i=1821888842&uo=4",
+        "recordingId": "apple_music:1821888842",
+        "provider": "apple_music",
+        "appleTrackId": "1821888842",
+        "releaseTitle": "Techno-start - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/b6/25/adb62515-39e0-2801-4208-4739103299d6/mzaf_3302207691532849833.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/funny-terrorcore/1821888744?i=1821888842&uo=4",
+        "evidenceLabel": "Apple Music · Techno-start - EP · Funny Terrorcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1821888744",
+        "appleArtistId": "1813407807",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/funny-terrorcore/1821888744",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "leeet"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:06:56.762Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/b6/25/adb62515-39e0-2801-4208-4739103299d6/mzaf_3302207691532849833.plus.aac.p.m4a",
+          "sha256": "a031023b4a94725e0379c4c1b4a9ae834c040e1d55f45d2f19346b26c14c8f1a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.015692,
+            "pcmBytes": 10589536
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38a0b7c8586279d78cf363c347812b86fd331da54067313481a80d74345d5ecc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1619742559902724,
+          "checkedAt": "2026-12-18T06:06:56.762Z",
+          "recordingId": "apple_music:1821888842",
+          "artist": "leeet",
+          "song": "Funny Terrorcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/b6/25/adb62515-39e0-2801-4208-4739103299d6/mzaf_3302207691532849833.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "108b431c9ebdf151bae917510fe9209bfb4f630b097c21406e63ee0f0a4b6fbd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfc184d0ca38f04c416aeef39aeacaa5504be80c79c017bd0e49c4578e6d9f96"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Cyllum",
+        "song": "JIVE TERRORCORE BOP",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/f3/d1f0f373-3e5a-d79f-c108-4a2ff5399e3b/mzaf_17662692460252398202.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/50/93/a950935e-5d5d-18db-690b-597c86de9f2f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-02-18",
+        "duration_sec": "217.536",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jive-terrorcore-bop/1879347010?i=1879347018&uo=4",
+        "source_url": "https://music.apple.com/us/album/jive-terrorcore-bop/1879347010?i=1879347018&uo=4",
+        "recording_id": "apple_music:1879347018",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Cyllum",
+        "song": "JIVE TERRORCORE BOP",
+        "recordingUrl": "https://music.apple.com/us/album/jive-terrorcore-bop/1879347010?i=1879347018&uo=4",
+        "recordingId": "apple_music:1879347018",
+        "provider": "apple_music",
+        "appleTrackId": "1879347018",
+        "releaseTitle": "CYLLUMTEKK - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/f3/d1f0f373-3e5a-d79f-c108-4a2ff5399e3b/mzaf_17662692460252398202.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jive-terrorcore-bop/1879347010?i=1879347018&uo=4",
+        "evidenceLabel": "Apple Music · CYLLUMTEKK - EP · JIVE TERRORCORE BOP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1879347010",
+        "appleArtistId": "1612599533",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/jive-terrorcore-bop/1879347010",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyllum"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:06:56.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/f3/d1f0f373-3e5a-d79f-c108-4a2ff5399e3b/mzaf_17662692460252398202.plus.aac.p.m4a",
+          "sha256": "5441b352f52dbb31f1f777efc5c0a787205b1b6659d6be3f0b89f854e78b9af7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "085ff9dcaad98b817c1deeb8c5a8a38ff24c3ec1aa39c070de8550f4aaab755a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1077518500193695,
+          "checkedAt": "2026-12-18T06:06:56.704Z",
+          "recordingId": "apple_music:1879347018",
+          "artist": "Cyllum",
+          "song": "JIVE TERRORCORE BOP",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f0/f3/d1f0f373-3e5a-d79f-c108-4a2ff5399e3b/mzaf_17662692460252398202.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55ec6082ac9bfd9b2eb8f24affae213d86b3e276eb14c3507389e369cb20b01c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfc184d0ca38f04c416aeef39aeacaa5504be80c79c017bd0e49c4578e6d9f96"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Psionic Decibels",
+        "song": "WELCOME TO THE TERRORCORE!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/56/1a/33561ac2-7bc8-8059-a379-94bdf3d0f271/mzaf_11073000062212494711.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/9b/0f/3e9b0ff1-bd10-47fb-b9a5-10bad6649320/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-01",
+        "duration_sec": "194.96",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/welcome-to-the-terrorcore/6767452225?i=6767452241&uo=4",
+        "source_url": "https://music.apple.com/us/album/welcome-to-the-terrorcore/6767452225?i=6767452241&uo=4",
+        "recording_id": "apple_music:6767452241",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Psionic Decibels",
+        "song": "WELCOME TO THE TERRORCORE!",
+        "recordingUrl": "https://music.apple.com/us/album/welcome-to-the-terrorcore/6767452225?i=6767452241&uo=4",
+        "recordingId": "apple_music:6767452241",
+        "provider": "apple_music",
+        "appleTrackId": "6767452241",
+        "releaseTitle": "THE GHXST RIFF (JUST THE MUSIC VERSION)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/56/1a/33561ac2-7bc8-8059-a379-94bdf3d0f271/mzaf_11073000062212494711.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/welcome-to-the-terrorcore/6767452225?i=6767452241&uo=4",
+        "evidenceLabel": "Apple Music · THE GHXST RIFF (JUST THE MUSIC VERSION) · WELCOME TO THE TERRORCORE!",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6767452225",
+        "appleArtistId": "1514792245",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/welcome-to-the-terrorcore/6767452225",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psionic Decibels"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:01.056Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/56/1a/33561ac2-7bc8-8059-a379-94bdf3d0f271/mzaf_11073000062212494711.plus.aac.p.m4a",
+          "sha256": "73edc05891c03dcbc5ee2594cdf5f1776298d1c7117e94faf08e0d4452a720a7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000454,
+            "pcmBytes": 10584160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "39a81224c020e3ce3069ccc258d9e4af24c802856dd9e06cd48c3e997f3ff2ec",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.21393771202827,
+          "checkedAt": "2026-12-18T06:07:01.056Z",
+          "recordingId": "apple_music:6767452241",
+          "artist": "Psionic Decibels",
+          "song": "WELCOME TO THE TERRORCORE!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/56/1a/33561ac2-7bc8-8059-a379-94bdf3d0f271/mzaf_11073000062212494711.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0bd0780c9582634695861f734c4a0c6e2a4395a9d82170144db581446c131a8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfc184d0ca38f04c416aeef39aeacaa5504be80c79c017bd0e49c4578e6d9f96"
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Dilemzi",
+        "song": "Never sleep again V2 (Terrorcore)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/21/43/a32143ae-6164-1922-0a2b-267c0590de3f/mzaf_7899887197998222524.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/0f/74/370f74fa-5924-e521-618b-58823cb4a068/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-21",
+        "duration_sec": "143.32",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/never-sleep-again-v2-terrorcore/6822600489?i=6822600491&uo=4",
+        "source_url": "https://music.apple.com/us/album/never-sleep-again-v2-terrorcore/6822600489?i=6822600491&uo=4",
+        "recording_id": "apple_music:6822600491",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Dilemzi",
+        "song": "Never sleep again V2 (Terrorcore)",
+        "recordingUrl": "https://music.apple.com/us/album/never-sleep-again-v2-terrorcore/6822600489?i=6822600491&uo=4",
+        "recordingId": "apple_music:6822600491",
+        "provider": "apple_music",
+        "appleTrackId": "6822600491",
+        "releaseTitle": "Nightmare",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/21/43/a32143ae-6164-1922-0a2b-267c0590de3f/mzaf_7899887197998222524.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/never-sleep-again-v2-terrorcore/6822600489?i=6822600491&uo=4",
+        "evidenceLabel": "Apple Music · Nightmare · Never sleep again V2 (Terrorcore)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6822600489",
+        "appleArtistId": "6790993044",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/never-sleep-again-v2-terrorcore/6822600489",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dilemzi"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:06:56.554Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/21/43/a32143ae-6164-1922-0a2b-267c0590de3f/mzaf_7899887197998222524.plus.aac.p.m4a",
+          "sha256": "2062d046fd00bd8046f506615b1c1e2e86d5189e9c6823a1c281c0fb78edd087",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.018776,
+            "pcmBytes": 10590624
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a576efac21b1086c4341938d2a756b3e61aaf15214a92cf17cd15c1f2daf613d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.305263911962934,
+          "checkedAt": "2026-12-18T06:06:56.554Z",
+          "recordingId": "apple_music:6822600491",
+          "artist": "Dilemzi",
+          "song": "Never sleep again V2 (Terrorcore)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/21/43/a32143ae-6164-1922-0a2b-267c0590de3f/mzaf_7899887197998222524.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1abccecdd2b124402611ac088cb3ae27e0b06babde09cf04b233f67407d7389",
+          "playbackRate": 3
+        },
+        "metadataSha256": "bfc184d0ca38f04c416aeef39aeacaa5504be80c79c017bd0e49c4578e6d9f96"
       }
     }
   ],

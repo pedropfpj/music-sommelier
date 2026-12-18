@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "experimental_bass",
-  "checkedAt": "2026-12-18T05:19:47.542Z",
+  "checkedAt": "2026-12-18T06:08:30.599Z",
   "records": [
     {
       "row": {
@@ -5026,6 +5026,996 @@
         "anchorRecordingId": "apple_music:6778106440",
         "anchorArtistName": "Ippei Nakamura",
         "anchorTrackName": "Genya"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Deadcrow",
+        "song": "Veryrare",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/82/81/a1828106-e973-6f20-c70b-f3152385337e/mzaf_10701055637926112802.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "277.714",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/veryrare/1296804796?i=1296804804&uo=4",
+        "source_url": "https://music.apple.com/us/album/veryrare/1296804796?i=1296804804&uo=4",
+        "recording_id": "apple_music:1296804804",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Deadcrow",
+        "song": "Veryrare",
+        "recordingUrl": "https://music.apple.com/us/album/veryrare/1296804796?i=1296804804&uo=4",
+        "recordingId": "apple_music:1296804804",
+        "provider": "apple_music",
+        "appleTrackId": "1296804804",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/82/81/a1828106-e973-6f20-c70b-f3152385337e/mzaf_10701055637926112802.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/veryrare/1296804796?i=1296804804&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Veryrare",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "895430006",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/veryrare/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deadcrow"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:19.165Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/82/81/a1828106-e973-6f20-c70b-f3152385337e/mzaf_10701055637926112802.plus.aac.p.m4a",
+          "sha256": "17a9becfbeda0a5a61b40ac5ad0fcc098b9199654c18844606a7af13be844f76",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2448282169788842,
+          "checkedAt": "2026-12-18T06:04:19.165Z",
+          "recordingId": "apple_music:1296804804",
+          "artist": "Deadcrow",
+          "song": "Veryrare",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/82/81/a1828106-e973-6f20-c70b-f3152385337e/mzaf_10701055637926112802.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "51ba0ab030713d3fa2c50c83dea0745ca182109a51f9d45b62af441e81fd3347",
+          "playbackRate": 3
+        },
+        "metadataSha256": "50276684a96015e3836a2323b2ec7e55609581e4ad9e6b72d77bbc06c7a319e5"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Toadface",
+        "song": "Perpetually on One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/04/86/18/04861811-d9a5-9db9-b454-71e931c01c3f/mzaf_1156265478576059651.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "181.781",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/perpetually-on-one/1296804796?i=1296804808&uo=4",
+        "source_url": "https://music.apple.com/gb/album/perpetually-on-one/1296804796?i=1296804808&uo=4",
+        "recording_id": "apple_music:1296804808",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Toadface",
+        "song": "Perpetually on One",
+        "recordingUrl": "https://music.apple.com/gb/album/perpetually-on-one/1296804796?i=1296804808&uo=4",
+        "recordingId": "apple_music:1296804808",
+        "provider": "apple_music",
+        "appleTrackId": "1296804808",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/04/86/18/04861811-d9a5-9db9-b454-71e931c01c3f/mzaf_1156265478576059651.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/perpetually-on-one/1296804796?i=1296804808&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Perpetually on One",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "1186013646",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/perpetually-on-one/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Toadface"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:27.895Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/04/86/18/04861811-d9a5-9db9-b454-71e931c01c3f/mzaf_1156265478576059651.plus.aac.p.m4a",
+          "sha256": "519cbaa5626ee4b2b240485f7f2b496f98d962409f16089fb60d109ba5a20c2a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2685453900101757,
+          "checkedAt": "2026-12-18T06:08:27.895Z",
+          "recordingId": "apple_music:1296804808",
+          "artist": "Toadface",
+          "song": "Perpetually on One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/04/86/18/04861811-d9a5-9db9-b454-71e931c01c3f/mzaf_1156265478576059651.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d93fc822861a36c5d08cb7319785057ef87fe81fd42706864041a2e7d7f2c521",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Pixelord",
+        "song": "Boost",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7e/0a/23/7e0a233e-793f-d811-1ce4-0b5782986439/mzaf_8104420195238448069.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "291.094",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/boost/1296804796?i=1296804814&uo=4",
+        "source_url": "https://music.apple.com/gb/album/boost/1296804796?i=1296804814&uo=4",
+        "recording_id": "apple_music:1296804814",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Pixelord",
+        "song": "Boost",
+        "recordingUrl": "https://music.apple.com/gb/album/boost/1296804796?i=1296804814&uo=4",
+        "recordingId": "apple_music:1296804814",
+        "provider": "apple_music",
+        "appleTrackId": "1296804814",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7e/0a/23/7e0a233e-793f-d811-1ce4-0b5782986439/mzaf_8104420195238448069.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/boost/1296804796?i=1296804814&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Boost",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "422791875",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/boost/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pixelord"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:30.472Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7e/0a/23/7e0a233e-793f-d811-1ce4-0b5782986439/mzaf_8104420195238448069.plus.aac.p.m4a",
+          "sha256": "892583f89caaa27c97a2178e009f2eb979901d6e0bab5d83988d5b6b03a9995c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.346306136992132,
+          "checkedAt": "2026-12-18T06:08:30.472Z",
+          "recordingId": "apple_music:1296804814",
+          "artist": "Pixelord",
+          "song": "Boost",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7e/0a/23/7e0a233e-793f-d811-1ce4-0b5782986439/mzaf_8104420195238448069.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5776b72d9c2e59da42688ba929b5dfa5de069f1f83231ef85cdc7bda20394cbc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Doshy",
+        "song": "Don’t Trust in Incomplete Machines",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/c1/79/2cc17943-c46d-5310-65e0-9ca0e0646b2a/mzaf_8402387477000356052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "229.594",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/dont-trust-in-incomplete-machines/1296804796?i=1296804815&uo=4",
+        "source_url": "https://music.apple.com/gb/album/dont-trust-in-incomplete-machines/1296804796?i=1296804815&uo=4",
+        "recording_id": "apple_music:1296804815",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Doshy",
+        "song": "Don’t Trust in Incomplete Machines",
+        "recordingUrl": "https://music.apple.com/gb/album/dont-trust-in-incomplete-machines/1296804796?i=1296804815&uo=4",
+        "recordingId": "apple_music:1296804815",
+        "provider": "apple_music",
+        "appleTrackId": "1296804815",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/c1/79/2cc17943-c46d-5310-65e0-9ca0e0646b2a/mzaf_8402387477000356052.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/dont-trust-in-incomplete-machines/1296804796?i=1296804815&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Don’t Trust in Incomplete Machines",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "314931654",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/dont-trust-in-incomplete-machines/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Doshy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:30.599Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/c1/79/2cc17943-c46d-5310-65e0-9ca0e0646b2a/mzaf_8402387477000356052.plus.aac.p.m4a",
+          "sha256": "fc15bf5c6945bf2eb779c3193d938b6c635596e893b76fea85b71ec18b74095d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153894048966446,
+          "checkedAt": "2026-12-18T06:08:30.599Z",
+          "recordingId": "apple_music:1296804815",
+          "artist": "Doshy",
+          "song": "Don’t Trust in Incomplete Machines",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/c1/79/2cc17943-c46d-5310-65e0-9ca0e0646b2a/mzaf_8402387477000356052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca40ba245a5c6e66510c6aeac892b265052fec3f770fc2bab8a85a2a809f79b7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Jimmy Pé",
+        "song": "Plunker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d0/71/35/d07135d8-06f7-b601-ebfa-e458edb50a7f/mzaf_2839040313329457247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "166.594",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/plunker/1296804796?i=1296804926&uo=4",
+        "source_url": "https://music.apple.com/gb/album/plunker/1296804796?i=1296804926&uo=4",
+        "recording_id": "apple_music:1296804926",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Jimmy Pé",
+        "song": "Plunker",
+        "recordingUrl": "https://music.apple.com/gb/album/plunker/1296804796?i=1296804926&uo=4",
+        "recordingId": "apple_music:1296804926",
+        "provider": "apple_music",
+        "appleTrackId": "1296804926",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d0/71/35/d07135d8-06f7-b601-ebfa-e458edb50a7f/mzaf_2839040313329457247.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/plunker/1296804796?i=1296804926&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Plunker",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "607003995",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/plunker/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jimmy Pé"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:28.125Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d0/71/35/d07135d8-06f7-b601-ebfa-e458edb50a7f/mzaf_2839040313329457247.plus.aac.p.m4a",
+          "sha256": "20263f5f5ce1eea57310db811d8604de650905f56ae25841d1a52bd9ab7fbbb2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2009499250017424,
+          "checkedAt": "2026-12-18T06:08:28.125Z",
+          "recordingId": "apple_music:1296804926",
+          "artist": "Jimmy Pé",
+          "song": "Plunker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d0/71/35/d07135d8-06f7-b601-ebfa-e458edb50a7f/mzaf_2839040313329457247.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22890a1c54d42d0707e260bd7a23a74cdff83c017ce0cf4e8685d20fc66036b8",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Vorso",
+        "song": "Cephalopod",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/7c/2b/577c2bd5-3d22-40dd-1cb7-4bfd46a9b907/mzaf_10738597444678530349.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "273.094",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cephalopod/1296804796?i=1296804932&uo=4",
+        "source_url": "https://music.apple.com/gb/album/cephalopod/1296804796?i=1296804932&uo=4",
+        "recording_id": "apple_music:1296804932",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Vorso",
+        "song": "Cephalopod",
+        "recordingUrl": "https://music.apple.com/gb/album/cephalopod/1296804796?i=1296804932&uo=4",
+        "recordingId": "apple_music:1296804932",
+        "provider": "apple_music",
+        "appleTrackId": "1296804932",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/7c/2b/577c2bd5-3d22-40dd-1cb7-4bfd46a9b907/mzaf_10738597444678530349.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cephalopod/1296804796?i=1296804932&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Cephalopod",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "1171909116",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/cephalopod/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vorso"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:23.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/7c/2b/577c2bd5-3d22-40dd-1cb7-4bfd46a9b907/mzaf_10738597444678530349.plus.aac.p.m4a",
+          "sha256": "f14e845165d8bff369041daa6e43ac27067e5fe974857946809720f29e3d8d3a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2122850450057956,
+          "checkedAt": "2026-12-18T06:08:23.519Z",
+          "recordingId": "apple_music:1296804932",
+          "artist": "Vorso",
+          "song": "Cephalopod",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/7c/2b/577c2bd5-3d22-40dd-1cb7-4bfd46a9b907/mzaf_10738597444678530349.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ee7df03350e6857a3631a704279165a78220641cf56c03d9991c067da0332d0c",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Noer the Boy",
+        "song": "Slither",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/bd/43/1abd4337-a5fd-d2ff-bb61-10501ac35527/mzaf_8512080558967012743.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "161.719",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/slither/1296804796?i=1296804935&uo=4",
+        "source_url": "https://music.apple.com/gb/album/slither/1296804796?i=1296804935&uo=4",
+        "recording_id": "apple_music:1296804935",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Noer the Boy",
+        "song": "Slither",
+        "recordingUrl": "https://music.apple.com/gb/album/slither/1296804796?i=1296804935&uo=4",
+        "recordingId": "apple_music:1296804935",
+        "provider": "apple_music",
+        "appleTrackId": "1296804935",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/bd/43/1abd4337-a5fd-d2ff-bb61-10501ac35527/mzaf_8512080558967012743.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/slither/1296804796?i=1296804935&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Slither",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "1029514740",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/slither/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noer the Boy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:27.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/bd/43/1abd4337-a5fd-d2ff-bb61-10501ac35527/mzaf_8512080558967012743.plus.aac.p.m4a",
+          "sha256": "415faa1a9247d447477fd3a85155de98552c2af268c7a33360591c821ad2555a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.177038017990613,
+          "checkedAt": "2026-12-18T06:08:27.517Z",
+          "recordingId": "apple_music:1296804935",
+          "artist": "Noer the Boy",
+          "song": "Slither",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/1a/bd/43/1abd4337-a5fd-d2ff-bb61-10501ac35527/mzaf_8512080558967012743.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0310308b47d68a83ce82832561dcfc32887147739a2003dbc809f6714ca95e2",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Pigeon Hole",
+        "song": "Headnod",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ab/bf/94/abbf948d-b7f2-b330-7c4c-7e83d47aa0d7/mzaf_7790460560444287035.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "212.344",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/headnod/1296804796?i=1296804949&uo=4",
+        "source_url": "https://music.apple.com/gb/album/headnod/1296804796?i=1296804949&uo=4",
+        "recording_id": "apple_music:1296804949",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Pigeon Hole",
+        "song": "Headnod",
+        "recordingUrl": "https://music.apple.com/gb/album/headnod/1296804796?i=1296804949&uo=4",
+        "recordingId": "apple_music:1296804949",
+        "provider": "apple_music",
+        "appleTrackId": "1296804949",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ab/bf/94/abbf948d-b7f2-b330-7c4c-7e83d47aa0d7/mzaf_7790460560444287035.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/headnod/1296804796?i=1296804949&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Headnod",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "376132259",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/headnod/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pigeon Hole"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:27.169Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ab/bf/94/abbf948d-b7f2-b330-7c4c-7e83d47aa0d7/mzaf_7790460560444287035.plus.aac.p.m4a",
+          "sha256": "c907bc2670eed682915ef9bc52ff7c396f4407ef4739ecc56143bfdb0127dbd5",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137042971966303,
+          "checkedAt": "2026-12-18T06:08:27.169Z",
+          "recordingId": "apple_music:1296804949",
+          "artist": "Pigeon Hole",
+          "song": "Headnod",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ab/bf/94/abbf948d-b7f2-b330-7c4c-7e83d47aa0d7/mzaf_7790460560444287035.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4b79a84f22ff19360fb380f628c3567f5e9d53942c04ea5b057b848169a58ef",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Telemeter",
+        "song": "Pressure",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a1/7f/4c/a17f4cd5-723a-73f7-5ccc-e8d33f6c718a/mzaf_2618846898923646592.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "278.34",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pressure/1296804796?i=1296804977&uo=4",
+        "source_url": "https://music.apple.com/gb/album/pressure/1296804796?i=1296804977&uo=4",
+        "recording_id": "apple_music:1296804977",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Telemeter",
+        "song": "Pressure",
+        "recordingUrl": "https://music.apple.com/gb/album/pressure/1296804796?i=1296804977&uo=4",
+        "recordingId": "apple_music:1296804977",
+        "provider": "apple_music",
+        "appleTrackId": "1296804977",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a1/7f/4c/a17f4cd5-723a-73f7-5ccc-e8d33f6c718a/mzaf_2618846898923646592.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pressure/1296804796?i=1296804977&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Pressure",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "1121102728",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/pressure/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Telemeter"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:25.883Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a1/7f/4c/a17f4cd5-723a-73f7-5ccc-e8d33f6c718a/mzaf_2618846898923646592.plus.aac.p.m4a",
+          "sha256": "eba3635351ed8c19252f6540a517a05d00f9730639a87773918f1a635f82b4fb",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.110678881001276,
+          "checkedAt": "2026-12-18T06:08:25.883Z",
+          "recordingId": "apple_music:1296804977",
+          "artist": "Telemeter",
+          "song": "Pressure",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a1/7f/4c/a17f4cd5-723a-73f7-5ccc-e8d33f6c718a/mzaf_2618846898923646592.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1da55e3626b423f5fad7dfc785218636cfd15cbfe40c58be0c5dade937e704ca",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Chee",
+        "song": "Shwift",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bf/85/25/bf852523-c59f-aad4-c017-19cf37590a11/mzaf_5419326604451302231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "228.844",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/shwift/1296804796?i=1296804994&uo=4",
+        "source_url": "https://music.apple.com/gb/album/shwift/1296804796?i=1296804994&uo=4",
+        "recording_id": "apple_music:1296804994",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Chee",
+        "song": "Shwift",
+        "recordingUrl": "https://music.apple.com/gb/album/shwift/1296804796?i=1296804994&uo=4",
+        "recordingId": "apple_music:1296804994",
+        "provider": "apple_music",
+        "appleTrackId": "1296804994",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bf/85/25/bf852523-c59f-aad4-c017-19cf37590a11/mzaf_5419326604451302231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/shwift/1296804796?i=1296804994&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Shwift",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "1415062798",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/shwift/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chee"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:04:16.667Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bf/85/25/bf852523-c59f-aad4-c017-19cf37590a11/mzaf_5419326604451302231.plus.aac.p.m4a",
+          "sha256": "acd9e43f304430eb7767b839a1a44a429f4e2fcdceda3033ff704cda193014e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.163000097004231,
+          "checkedAt": "2026-12-18T06:04:16.667Z",
+          "recordingId": "apple_music:1296804994",
+          "artist": "Chee",
+          "song": "Shwift",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/bf/85/25/bf852523-c59f-aad4-c017-19cf37590a11/mzaf_5419326604451302231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c113dc9065e5c37762ab88ba350f0f3f1fad317bb16364b16a1a09bd6ed79226",
+          "playbackRate": 3
+        },
+        "metadataSha256": "0cd8c46c6e390923e938e8937f26d8798079acbe2e5d2e4ff189d083efcd06e8"
+      }
+    },
+    {
+      "row": {
+        "style": "experimental_bass",
+        "artist": "Fo-Real",
+        "song": "Mystic Rubber",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/be/75/29/be752996-c26b-3caa-3d01-94f1a32f5e03/mzaf_3331125633271575804.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/cb/14/56cb1429-5265-e6f4-ca15-21c0161cdeef/4011725516291_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-17",
+        "duration_sec": "204.094",
+        "artist_genre": "experimental bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/mystic-rubber/1296804796?i=1296804995&uo=4",
+        "source_url": "https://music.apple.com/gb/album/mystic-rubber/1296804796?i=1296804995&uo=4",
+        "recording_id": "apple_music:1296804995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "experimental_bass",
+        "artist": "Fo-Real",
+        "song": "Mystic Rubber",
+        "recordingUrl": "https://music.apple.com/gb/album/mystic-rubber/1296804796?i=1296804995&uo=4",
+        "recordingId": "apple_music:1296804995",
+        "provider": "apple_music",
+        "appleTrackId": "1296804995",
+        "releaseTitle": "SATURATED, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/be/75/29/be752996-c26b-3caa-3d01-94f1a32f5e03/mzaf_3331125633271575804.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/mystic-rubber/1296804796?i=1296804995&uo=4",
+        "evidenceLabel": "Apple Music · SATURATED, Vol. 6 · Mystic Rubber",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1296804796",
+        "appleArtistId": "1508634571",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/mystic-rubber/1296804796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fo-Real"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:27.293Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/be/75/29/be752996-c26b-3caa-3d01-94f1a32f5e03/mzaf_3331125633271575804.plus.aac.p.m4a",
+          "sha256": "0513375f09dee227826490eee58939ca98230b8597073b7cf9e23d899e9bc7d2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "933043604cd1e1565203feb1b87881fb486e6ae982cb478efa20403899faff50",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.192556245012975,
+          "checkedAt": "2026-12-18T06:08:27.293Z",
+          "recordingId": "apple_music:1296804995",
+          "artist": "Fo-Real",
+          "song": "Mystic Rubber",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/be/75/29/be752996-c26b-3caa-3d01-94f1a32f5e03/mzaf_3331125633271575804.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "644b00ff4fbd1fb7b81a34365521dcf0d29635a1ca9274f37956fd0c24993e6d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "e24c19849bce6f5bc5e6abcd8e4f66afb7250333a3cda36a9305b14427fdb751"
       }
     }
   ],

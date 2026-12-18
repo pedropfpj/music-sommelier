@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "full_on_morning",
-  "checkedAt": "2026-12-17T20:04:18.491Z",
+  "checkedAt": "2026-12-18T06:10:09.422Z",
   "records": [
     {
       "row": {
@@ -3406,6 +3406,1850 @@
           "extraPlayCalls": 0,
           "receiptSha256": "ae255832c718f799571b5cfd97dafceca6f2cda67c16ddcd4baa237b020298ec"
         }
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Life Extension",
+        "song": "Calling You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/46/6e/6d466e1a-e88c-72ad-b97f-3cfe35b8737e/mzaf_10178738360919572513.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/68/fa/e8/68fae800-c236-d5ba-5ef0-dcb0c34ac2d0/811868883694_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-01-26",
+        "duration_sec": "457.034",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/calling-you-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190576&uo=4",
+        "source_url": "https://music.apple.com/us/album/calling-you/1067080295?i=1067081764&uo=4",
+        "recording_id": "apple_music:1067081764",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Life Extension",
+        "song": "Calling You",
+        "recordingUrl": "https://music.apple.com/us/album/calling-you/1067080295?i=1067081764&uo=4",
+        "recordingId": "apple_music:1067081764",
+        "provider": "apple_music",
+        "appleTrackId": "1067081764",
+        "releaseTitle": "Psy Trance Treasures 2016 - 100 Best of Top Full-on, Progressive & Psychedelic Goa Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/46/6e/6d466e1a-e88c-72ad-b97f-3cfe35b8737e/mzaf_10178738360919572513.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/calling-you-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190576&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Life Extension — Calling You · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1067080295",
+        "appleArtistId": "213532514",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/calling-you/1067080295",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Life Extension"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:16.266Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/46/6e/6d466e1a-e88c-72ad-b97f-3cfe35b8737e/mzaf_10178738360919572513.plus.aac.p.m4a",
+          "sha256": "686c6a9244b172b81d100a67ef21942e0bfe4fb9bc6777f115af4bf632d7ada8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "951b01825ec345fbe30b3c1252327838ddf51765e0937b1edafd438feb4b1167",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.955236300983969,
+          "checkedAt": "2026-12-18T06:03:16.266Z",
+          "recordingId": "apple_music:1067081764",
+          "artist": "Life Extension",
+          "song": "Calling You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/46/6e/6d466e1a-e88c-72ad-b97f-3cfe35b8737e/mzaf_10178738360919572513.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ecb9304036bf8828d7252acf5a07dec3c885da88401454837ee7ca8d05d9d421",
+          "playbackRate": 3
+        },
+        "metadataSha256": "4bb4cbd864fc94dea924f1f24b4a7404805f4973bd3eea5eb808e81f0549ecba",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/calling-you-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190576&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Twofaces",
+        "song": "UFO Is Real",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/77/6d/2a776d99-13f8-61e6-b8cc-f5c82ca68c88/mzaf_4185414270027958735.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/74/6e/f6/746ef671-4bdd-ba03-d6d0-5106cdc1bc4b/191079168040_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-10-24",
+        "duration_sec": "453.799",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ufo-is-real-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190573&uo=4",
+        "source_url": "https://music.apple.com/us/album/ufo-is-real/1178253056?i=1178253234&uo=4",
+        "recording_id": "apple_music:1178253234",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Twofaces",
+        "song": "UFO Is Real",
+        "recordingUrl": "https://music.apple.com/us/album/ufo-is-real/1178253056?i=1178253234&uo=4",
+        "recordingId": "apple_music:1178253234",
+        "provider": "apple_music",
+        "appleTrackId": "1178253234",
+        "releaseTitle": "Psytrance 2017 - Best of Top Electronic Dance, Acid Techno, Hard House, Rave Festival Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/77/6d/2a776d99-13f8-61e6-b8cc-f5c82ca68c88/mzaf_4185414270027958735.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ufo-is-real-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190573&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Twofaces — UFO Is Real · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1178253056",
+        "appleArtistId": "974922983",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ufo-is-real/1178253056",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Twofaces"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:16.262Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/77/6d/2a776d99-13f8-61e6-b8cc-f5c82ca68c88/mzaf_4185414270027958735.plus.aac.p.m4a",
+          "sha256": "1112956c8b19a706e6826013ece9bcdc2e1430962cf40d052243cdc7dc2c3e68",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bb7c1b633d00b46e3925bd6308b4cd7dcb9b1602504d9c19b1ab739ebb5d970c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.649610603034661,
+          "checkedAt": "2026-12-18T06:03:16.262Z",
+          "recordingId": "apple_music:1178253234",
+          "artist": "Twofaces",
+          "song": "UFO Is Real",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/77/6d/2a776d99-13f8-61e6-b8cc-f5c82ca68c88/mzaf_4185414270027958735.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2752b5291ca20bb93fc9780378ef71251ebcb58df3cc23a780327aab6376ddd7",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93dd850c0eeb1703c0b471614b07d59af16a17bc403e9981ddca1a4b9e0ada3e",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/ufo-is-real-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190573&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Trinodia",
+        "song": "Cross Over",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/28/20/1c28204b-a98f-fa84-a35b-d3e4733ee26d/mzaf_4374946355527177219.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/99/57/e7995740-53e9-e81c-9822-bd8d2a3d181b/191079196357_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-08-10",
+        "duration_sec": "385.306",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cross-over-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190568&uo=4",
+        "source_url": "https://music.apple.com/us/album/cross-over/1184215325?i=1184217602&uo=4",
+        "recording_id": "apple_music:1184217602",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Trinodia",
+        "song": "Cross Over",
+        "recordingUrl": "https://music.apple.com/us/album/cross-over/1184215325?i=1184217602&uo=4",
+        "recordingId": "apple_music:1184217602",
+        "provider": "apple_music",
+        "appleTrackId": "1184217602",
+        "releaseTitle": "Psy Trance Treasures 2017 - 100 Best of Top Full-on, Progressive & Psychedelic Goa Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/28/20/1c28204b-a98f-fa84-a35b-d3e4733ee26d/mzaf_4374946355527177219.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cross-over-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190568&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Trinodia — Cross Over · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1184215325",
+        "appleArtistId": "283651468",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/cross-over/1184215325",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trinodia"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:28.468Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/28/20/1c28204b-a98f-fa84-a35b-d3e4733ee26d/mzaf_4374946355527177219.plus.aac.p.m4a",
+          "sha256": "878ceab6074b1d6d4375b854d22a7c06413df79474d8358adb9d4f66d76adf43",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c6d63ed6fbc973eb05f1c9d9f32d0484d7ce6a524fa37647bbc1339706f84ad0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2953934050089564,
+          "checkedAt": "2026-12-18T06:03:28.468Z",
+          "recordingId": "apple_music:1184217602",
+          "artist": "Trinodia",
+          "song": "Cross Over",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/28/20/1c28204b-a98f-fa84-a35b-d3e4733ee26d/mzaf_4374946355527177219.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17c00010561dd57f8a0b37523429d9be0837aee710553d12d9fec10d42ddf7c1",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/cross-over-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190568&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Tetuna",
+        "song": "Rounding Origin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/3d/00/4d3d00ed-34f3-351a-5f7d-0bb142aa927d/mzaf_2189959297523748828.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/55/91/64/5591640f-7c56-2a61-64ef-15ee964fffee/191079955398_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-25",
+        "duration_sec": "486.621",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rounding-origin-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190574&uo=4",
+        "source_url": "https://music.apple.com/us/album/rounding-origin/1323180309?i=1323180700&uo=4",
+        "recording_id": "apple_music:1323180700",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Tetuna",
+        "song": "Rounding Origin",
+        "recordingUrl": "https://music.apple.com/us/album/rounding-origin/1323180309?i=1323180700&uo=4",
+        "recordingId": "apple_music:1323180700",
+        "provider": "apple_music",
+        "appleTrackId": "1323180700",
+        "releaseTitle": "Goa Psy Trance - 2018 Top 40 Hits Psychedelic Fullon Trance Progressive Techno Dance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/3d/00/4d3d00ed-34f3-351a-5f7d-0bb142aa927d/mzaf_2189959297523748828.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rounding-origin-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190574&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Tetuna — Rounding Origin · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1323180309",
+        "appleArtistId": "295700999",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/rounding-origin/1323180309",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tetuna"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:23.706Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/3d/00/4d3d00ed-34f3-351a-5f7d-0bb142aa927d/mzaf_2189959297523748828.plus.aac.p.m4a",
+          "sha256": "0a124e9bc0b5ca3e37bbacefaa7410f6e56d49ec4fdde5c7753bf3d5b7627375",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "66c1b0de63543821c3f26b8069f085fc485658cff36e7bdf8c7731703e6b3c91",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.23659722199942,
+          "checkedAt": "2026-12-18T06:03:23.706Z",
+          "recordingId": "apple_music:1323180700",
+          "artist": "Tetuna",
+          "song": "Rounding Origin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/3d/00/4d3d00ed-34f3-351a-5f7d-0bb142aa927d/mzaf_2189959297523748828.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d9b45e02365d9acfdc653d54a974012fce305ec0150a0d67804bca92de22f18",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93dd850c0eeb1703c0b471614b07d59af16a17bc403e9981ddca1a4b9e0ada3e",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/rounding-origin-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190574&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Quality Sound",
+        "song": "Onshitsu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/36/2c/db/362cdb5c-e284-c05e-8c9e-b0bdb20602a8/mzaf_6893971939518851159.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d9/22/e2/d922e20b-cab4-d0e3-dc77-7fcdd4137618/859711009310_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-10-27",
+        "duration_sec": "431.02",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/onshitsu-mixed/1638947382?i=1638947739&uo=4",
+        "source_url": "https://music.apple.com/us/album/onshitsu/1514829886?i=1514830160&uo=4",
+        "recording_id": "apple_music:1514830160",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Quality Sound",
+        "song": "Onshitsu",
+        "recordingUrl": "https://music.apple.com/us/album/onshitsu/1514829886?i=1514830160&uo=4",
+        "recordingId": "apple_music:1514830160",
+        "provider": "apple_music",
+        "appleTrackId": "1514830160",
+        "releaseTitle": "101 Psychedelic Goa Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/36/2c/db/362cdb5c-e284-c05e-8c9e-b0bdb20602a8/mzaf_6893971939518851159.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/onshitsu-mixed/1638947382?i=1638947739&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psytrance Morning Fullon Vibes (DJ Mix) · Quality Sound — Onshitsu · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1514829886",
+        "appleArtistId": "288014823",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/onshitsu/1514829886",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Quality Sound"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:23.686Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/36/2c/db/362cdb5c-e284-c05e-8c9e-b0bdb20602a8/mzaf_6893971939518851159.plus.aac.p.m4a",
+          "sha256": "25533625da2ad46845414ed85d8711fb5e009cc0f5067c78e552aca57df9e59f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f60afc9b071110c4fd6f521316aa756d673109467e68957af771b1f45f955a52",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7175473830182195,
+          "checkedAt": "2026-12-18T06:03:23.686Z",
+          "recordingId": "apple_music:1514830160",
+          "artist": "Quality Sound",
+          "song": "Onshitsu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/36/2c/db/362cdb5c-e284-c05e-8c9e-b0bdb20602a8/mzaf_6893971939518851159.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7ebbcc5b7ce6a6b83d91c4cb93f7a1ada18c004908dbc5a9bf2071a1a3fa490f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93dd850c0eeb1703c0b471614b07d59af16a17bc403e9981ddca1a4b9e0ada3e",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/onshitsu-mixed/1638947382?i=1638947739&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Inner Mind",
+        "song": "Morning for Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/3b/99/923b991b-60ac-737e-66c5-110f651214d7/mzaf_17712856480029219005.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/ed/6e/62ed6e6d-74cf-46e6-bf8f-354c42de6bf7/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-04-13",
+        "duration_sec": "479.999",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://yunrecordz.bandcamp.com/album/inner-mind-faces-of-melody",
+        "source_url": "https://music.apple.com/us/album/morning-for-life/1678112189?i=1678112238&uo=4",
+        "recording_id": "apple_music:1678112238",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Inner Mind",
+        "song": "Morning for Life",
+        "recordingUrl": "https://music.apple.com/us/album/morning-for-life/1678112189?i=1678112238&uo=4",
+        "recordingId": "apple_music:1678112238",
+        "provider": "apple_music",
+        "appleTrackId": "1678112238",
+        "releaseTitle": "Faces of Melody",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/3b/99/923b991b-60ac-737e-66c5-110f651214d7/mzaf_17712856480029219005.plus.aac.p.m4a",
+        "evidenceUrl": "https://yunrecordz.bandcamp.com/album/inner-mind-faces-of-melody",
+        "evidenceLabel": "Inner Mind - Faces of Melody · Full On Morning · Inner Mind — Morning for Life (7:59)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678112189",
+        "appleArtistId": "1544417961",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/morning-for-life/1678112189",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Inner Mind"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:09.422Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/3b/99/923b991b-60ac-737e-66c5-110f651214d7/mzaf_17712856480029219005.plus.aac.p.m4a",
+          "sha256": "885d80f9740c7674a92bb9568516efb0888193063ba27f1d0ac26632514643c2",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6cfae8c7499f8e13e2767b2dc0b9a265423f5924efd4976ea4ad0bff3229f884",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1936348180001164,
+          "checkedAt": "2026-12-18T06:10:09.422Z",
+          "recordingId": "apple_music:1678112238",
+          "artist": "Inner Mind",
+          "song": "Morning for Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/92/3b/99/923b991b-60ac-737e-66c5-110f651214d7/mzaf_17712856480029219005.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "213c656cccd2ed1a5058fb6f339e4976a5eaecb6595975281a8ffb455f986dbd",
+          "playbackRate": 3
+        },
+        "metadataSha256": "13578a38e76791470dabbf55722f40cd851ae698aadcfd88357829f895366177",
+        "publisherSeconds": 479,
+        "publisherSha256": "bf5ca187d78f8e9b8d353f4cdd98ac373566718d2dfdf6ac2fc8935474ad439d",
+        "publisherTrackUrl": "https://yunrecordz.bandcamp.com/track/inner-mind-morning-for-life",
+        "publisherCredit": "Inner Mind - Morning for Life"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Spectro Boy",
+        "song": "Cyborg Jesus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/40/0e/56400ed6-5f72-d9b4-0032-7304aad110ab/mzaf_3925924786298074059.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c3/9f/e9/c39fe91a-7222-b40b-b169-befea3ed0642/889326100522_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-09-25",
+        "duration_sec": "465.579",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cyborg-jesus-mixed/1638947382?i=1638947737&uo=4",
+        "source_url": "https://music.apple.com/us/album/cyborg-jesus/1729918941?i=1729918943&uo=4",
+        "recording_id": "apple_music:1729918943",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Spectro Boy",
+        "song": "Cyborg Jesus",
+        "recordingUrl": "https://music.apple.com/us/album/cyborg-jesus/1729918941?i=1729918943&uo=4",
+        "recordingId": "apple_music:1729918943",
+        "provider": "apple_music",
+        "appleTrackId": "1729918943",
+        "releaseTitle": "PsyTrance Revolution",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/40/0e/56400ed6-5f72-d9b4-0032-7304aad110ab/mzaf_3925924786298074059.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cyborg-jesus-mixed/1638947382?i=1638947737&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psytrance Morning Fullon Vibes (DJ Mix) · Spectro Boy — Cyborg Jesus · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729918941",
+        "appleArtistId": "914130457",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/cyborg-jesus/1729918941",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Spectro Boy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:16.264Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/40/0e/56400ed6-5f72-d9b4-0032-7304aad110ab/mzaf_3925924786298074059.plus.aac.p.m4a",
+          "sha256": "aea11d0a131d8cec50a8abd8ebce3f2969fdf3501a44089051cf91c4020248a9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e64d8479e546ce44dd467b747251af8a3a3b6c5da673eccc5b8a982fe8c0c7b8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 6.21008567502042,
+          "checkedAt": "2026-12-18T06:03:16.264Z",
+          "recordingId": "apple_music:1729918943",
+          "artist": "Spectro Boy",
+          "song": "Cyborg Jesus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/40/0e/56400ed6-5f72-d9b4-0032-7304aad110ab/mzaf_3925924786298074059.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd7a488fcf31522f857150a5eea55fd8878b6f8674c60f0f17f87d7f6d33827e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d33b903959d9d34b152c5ce36e279bea647a8f7e77c6dd732ce1d5ddc4839b62",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/cyborg-jesus-mixed/1638947382?i=1638947737&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Shalys",
+        "song": "Alien Contact",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ef/1e/6eef1e51-2f65-8f7e-8293-6d7139e74d4d/mzaf_16402605584115690211.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/64/f4/34/64f4344f-3062-b3e4-9a66-03b19f47ac4f/881034501417_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-09-02",
+        "duration_sec": "498.207",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/alien-contact-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190570&uo=4",
+        "source_url": "https://music.apple.com/us/album/alien-contact/1730776202?i=1730776210&uo=4",
+        "recording_id": "apple_music:1730776210",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Shalys",
+        "song": "Alien Contact",
+        "recordingUrl": "https://music.apple.com/us/album/alien-contact/1730776202?i=1730776210&uo=4",
+        "recordingId": "apple_music:1730776210",
+        "provider": "apple_music",
+        "appleTrackId": "1730776210",
+        "releaseTitle": "Magnetik Attraction",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ef/1e/6eef1e51-2f65-8f7e-8293-6d7139e74d4d/mzaf_16402605584115690211.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/alien-contact-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190570&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Shalys — Alien Contact · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1730776202",
+        "appleArtistId": "446991800",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/alien-contact/1730776202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shalys"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:29.003Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ef/1e/6eef1e51-2f65-8f7e-8293-6d7139e74d4d/mzaf_16402605584115690211.plus.aac.p.m4a",
+          "sha256": "04a37750f87cffa750c133d7d0da30eb34a3585ad9ddcc040b12030a73564f7c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6250942c0ead655e54a6b8b6e736e6273635f5752a5e5f86aecee9bfbaee5db8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.344137883994834,
+          "checkedAt": "2026-12-18T06:03:29.003Z",
+          "recordingId": "apple_music:1730776210",
+          "artist": "Shalys",
+          "song": "Alien Contact",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ef/1e/6eef1e51-2f65-8f7e-8293-6d7139e74d4d/mzaf_16402605584115690211.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b53681abb6adf107c27d500a4d77b720fb3d3f04fd015c1e74386d2318c534f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationUrl": "https://music.apple.com/us/album/alien-contact-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190570&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Chronomirage",
+        "song": "Radial Velocity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/ed/ca/e1edcab2-6c43-3983-6117-305408dec7e7/mzaf_6653364411110511543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/53/a6/a9/53a6a919-4f31-821d-8469-5ac5caa29b87/191515386311_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-22",
+        "duration_sec": "406.531",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/radial-velocity-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190563&uo=4",
+        "source_url": "https://music.apple.com/us/album/radial-velocity/1731028824?i=1731028827&uo=4",
+        "recording_id": "apple_music:1731028827",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Chronomirage",
+        "song": "Radial Velocity",
+        "recordingUrl": "https://music.apple.com/us/album/radial-velocity/1731028824?i=1731028827&uo=4",
+        "recordingId": "apple_music:1731028827",
+        "provider": "apple_music",
+        "appleTrackId": "1731028827",
+        "releaseTitle": "Interactive Simulation - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/ed/ca/e1edcab2-6c43-3983-6117-305408dec7e7/mzaf_6653364411110511543.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/radial-velocity-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190563&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Chronomirage — Radial Velocity · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731028824",
+        "appleArtistId": "565897161",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/radial-velocity/1731028824",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chronomirage"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:28.367Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/ed/ca/e1edcab2-6c43-3983-6117-305408dec7e7/mzaf_6653364411110511543.plus.aac.p.m4a",
+          "sha256": "619a51a5b781790b1b71549775830d0f16da873fe79a8c3d39c9279e611b3d4d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9cfd5b233e9f521fea5de5f3c9e6a1e7071c8898bd4a76ac8ff192b4c7ac69f7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4084098249977473,
+          "checkedAt": "2026-12-18T06:03:28.367Z",
+          "recordingId": "apple_music:1731028827",
+          "artist": "Chronomirage",
+          "song": "Radial Velocity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e1/ed/ca/e1edcab2-6c43-3983-6117-305408dec7e7/mzaf_6653364411110511543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b37d803b1612e0e284721f558b850d6edd82eefbbdb07434ad2bb95a2f39e2cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationUrl": "https://music.apple.com/us/album/radial-velocity-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190563&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "mizophonic",
+        "song": "Utopia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f4/c5/25/f4c525a6-18c6-f047-b001-afbbeaa74031/mzaf_7645380400016043283.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2c/56/c3/2c56c377-7bc1-bf34-39ab-3fed4508ef1a/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-03-01",
+        "duration_sec": "386.899",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://neurotrance.bandcamp.com/album/mizophonic-utopia",
+        "source_url": "https://music.apple.com/us/album/utopia/1731202864?i=1731202865&uo=4",
+        "recording_id": "apple_music:1731202865",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "mizophonic",
+        "song": "Utopia",
+        "recordingUrl": "https://music.apple.com/us/album/utopia/1731202864?i=1731202865&uo=4",
+        "recordingId": "apple_music:1731202865",
+        "provider": "apple_music",
+        "appleTrackId": "1731202865",
+        "releaseTitle": "Utopia - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f4/c5/25/f4c525a6-18c6-f047-b001-afbbeaa74031/mzaf_7645380400016043283.plus.aac.p.m4a",
+        "evidenceUrl": "https://neurotrance.bandcamp.com/album/mizophonic-utopia",
+        "evidenceLabel": "mizophonic - Utopia · Full On Morning · mizophonic — Utopia (6:26)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731202864",
+        "appleArtistId": "1605826634",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/utopia/1731202864",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mizophonic"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:03.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f4/c5/25/f4c525a6-18c6-f047-b001-afbbeaa74031/mzaf_7645380400016043283.plus.aac.p.m4a",
+          "sha256": "e0fcb34003f0a991770b2cb18135f0e56607cb7a34bd5eea7fe2cbaf6eb88578",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "525d14f70e95807ce76dacf1ce3505a96e5b9102f41447a2a7db990e2aa9962b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2293348570006475,
+          "checkedAt": "2026-12-18T06:10:03.283Z",
+          "recordingId": "apple_music:1731202865",
+          "artist": "mizophonic",
+          "song": "Utopia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f4/c5/25/f4c525a6-18c6-f047-b001-afbbeaa74031/mzaf_7645380400016043283.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7dc6798f567aa1a25ce4fa9010508e604a85bae679417789cd8b653f8d3e50b",
+          "playbackRate": 3
+        },
+        "metadataSha256": "442f618efe5eda0f4c0875acb257fd5d1b764a8d6790a31eb9e42ebfd34a9d6f",
+        "publisherSeconds": 386,
+        "publisherSha256": "37f722241df0fe757936bbf083b81338f8c502a340775b6f39ef3fde836bde22",
+        "publisherTrackUrl": "https://neurotrance.bandcamp.com/track/mizophonic-utopia",
+        "publisherCredit": "mizophonic - Utopia"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Acid prophecy",
+        "song": "Theatre of Acid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/27/4a/d2274a5b-cae5-c051-a069-00d5a709d471/mzaf_1803205932371156681.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e7/27/3e/e7273ef2-e053-5b80-a135-5571e8f4007b/887158147937_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-08-09",
+        "duration_sec": "516.414",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/theatre-of-acid-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190556&uo=4",
+        "source_url": "https://music.apple.com/us/album/theatre-of-acid/1731248566?i=1731248747&uo=4",
+        "recording_id": "apple_music:1731248747",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Acid prophecy",
+        "song": "Theatre of Acid",
+        "recordingUrl": "https://music.apple.com/us/album/theatre-of-acid/1731248566?i=1731248747&uo=4",
+        "recordingId": "apple_music:1731248747",
+        "provider": "apple_music",
+        "appleTrackId": "1731248747",
+        "releaseTitle": "Theatre of Acid - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/27/4a/d2274a5b-cae5-c051-a069-00d5a709d471/mzaf_1803205932371156681.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/theatre-of-acid-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190556&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Acid prophecy — Theatre of Acid · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731248566",
+        "appleArtistId": "295699417",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/theatre-of-acid/1731248566",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Acid prophecy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:32.378Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/27/4a/d2274a5b-cae5-c051-a069-00d5a709d471/mzaf_1803205932371156681.plus.aac.p.m4a",
+          "sha256": "2ad92d86d01e8ca7ee5cecd8fe451775f2d52c683b115549a55b8a7ebf3d0f13",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "389a6f3cb267bf6cdcf627d26ed38710e1a0cde3a9c9db15ccd4d67071e965fe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1384647509802663,
+          "checkedAt": "2026-12-18T06:03:32.378Z",
+          "recordingId": "apple_music:1731248747",
+          "artist": "Acid prophecy",
+          "song": "Theatre of Acid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d2/27/4a/d2274a5b-cae5-c051-a069-00d5a709d471/mzaf_1803205932371156681.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "689cf2aac7aa3e842143ca9ff6cd62d4397cd3179e692b66f65da0e0e9f42d19",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cdcdff29e0013ca2a77607cd2fd50a13fdeb96b463540ccd996e7b04033497af",
+        "corroborationSha256": "cdcdff29e0013ca2a77607cd2fd50a13fdeb96b463540ccd996e7b04033497af",
+        "corroborationUrl": "https://music.apple.com/us/album/theatre-of-acid-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190556&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Innovation Modification",
+        "song": "Sticky Jam",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/94/d0/9c/94d09c68-d37e-a770-9f65-87294a26ec23/mzaf_1173519484125238400.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/52/d2/2e/52d22ee7-f17a-7df3-77ef-73f00f9ea9d8/881034956521_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-02-14",
+        "duration_sec": "412.603",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sticky-jam-mixed/1638947382?i=1638947740&uo=4",
+        "source_url": "https://music.apple.com/us/album/sticky-jam/1731420448?i=1731420450&uo=4",
+        "recording_id": "apple_music:1731420450",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Innovation Modification",
+        "song": "Sticky Jam",
+        "recordingUrl": "https://music.apple.com/us/album/sticky-jam/1731420448?i=1731420450&uo=4",
+        "recordingId": "apple_music:1731420450",
+        "provider": "apple_music",
+        "appleTrackId": "1731420450",
+        "releaseTitle": "Apocalypse 2012 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/94/d0/9c/94d09c68-d37e-a770-9f65-87294a26ec23/mzaf_1173519484125238400.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sticky-jam-mixed/1638947382?i=1638947740&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psytrance Morning Fullon Vibes (DJ Mix) · Innovation Modification — Sticky Jam · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731420448",
+        "appleArtistId": "377741226",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/sticky-jam/1731420448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Innovation Modification"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:15.943Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/94/d0/9c/94d09c68-d37e-a770-9f65-87294a26ec23/mzaf_1173519484125238400.plus.aac.p.m4a",
+          "sha256": "0deb759a95c2cf278a8d0a5ecb5ec74178c7b5b2ba38d22e4da2d3eee6850c78",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "34980704dbd763e484b533beee4f70b66bf7e775d9e236d65e5a8d61f26821d5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.7882244759615857,
+          "checkedAt": "2026-12-18T06:03:15.943Z",
+          "recordingId": "apple_music:1731420450",
+          "artist": "Innovation Modification",
+          "song": "Sticky Jam",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/94/d0/9c/94d09c68-d37e-a770-9f65-87294a26ec23/mzaf_1173519484125238400.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17eb1087a8bcdc810bbcdab868cd03582ded7a3f518e56a85e4786a24413f414",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d33b903959d9d34b152c5ce36e279bea647a8f7e77c6dd732ce1d5ddc4839b62",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/sticky-jam-mixed/1638947382?i=1638947740&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Sentinel",
+        "song": "Dreamcatcher",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/a6/51/51a651ee-56ab-870c-3c33-a4f96e020be1/mzaf_3889781266997755454.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/50/f3/50/50f35096-b24f-f69c-5ff5-33f1cc30b394/889326021278_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-10-28",
+        "duration_sec": "395.204",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamcatcher-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190569&uo=4",
+        "source_url": "https://music.apple.com/us/album/dreamcatcher/1732077484?i=1732077485&uo=4",
+        "recording_id": "apple_music:1732077485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Sentinel",
+        "song": "Dreamcatcher",
+        "recordingUrl": "https://music.apple.com/us/album/dreamcatcher/1732077484?i=1732077485&uo=4",
+        "recordingId": "apple_music:1732077485",
+        "provider": "apple_music",
+        "appleTrackId": "1732077485",
+        "releaseTitle": "Tlazocamati - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/a6/51/51a651ee-56ab-870c-3c33-a4f96e020be1/mzaf_3889781266997755454.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamcatcher-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190569&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Sentinel — Dreamcatcher · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732077484",
+        "appleArtistId": "980767930",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dreamcatcher/1732077484",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sentinel"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:32.472Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/a6/51/51a651ee-56ab-870c-3c33-a4f96e020be1/mzaf_3889781266997755454.plus.aac.p.m4a",
+          "sha256": "17454f52ddc5e21184c8a9a658f01f190ca9392e1a120ae536ed9fa9af09bb16",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b1b7e6c6d3ef6e6ffbd55a46d2b4c88c9bfeb64b84dc3a7a772ae719cbd51b6f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.238479433008314,
+          "checkedAt": "2026-12-18T06:03:32.472Z",
+          "recordingId": "apple_music:1732077485",
+          "artist": "Sentinel",
+          "song": "Dreamcatcher",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/a6/51/51a651ee-56ab-870c-3c33-a4f96e020be1/mzaf_3889781266997755454.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e0ba79972b52c74ade5699adeefc354f68c0335584a3daa5fa1e208c5ad0ed0",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cdcdff29e0013ca2a77607cd2fd50a13fdeb96b463540ccd996e7b04033497af",
+        "corroborationSha256": "cdcdff29e0013ca2a77607cd2fd50a13fdeb96b463540ccd996e7b04033497af",
+        "corroborationUrl": "https://music.apple.com/us/album/dreamcatcher-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190569&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Argon Sphere",
+        "song": "Drive Or Die",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f5/3e/b9/f53eb9a4-b970-26d0-9b60-ef999c8508de/mzaf_6624626879074721370.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/55/a3/1a/55a31ab4-92a4-7e51-6ae0-3eb66651e9af/881034110077_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-12-27",
+        "duration_sec": "482.139",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/drive-or-die-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190566&uo=4",
+        "source_url": "https://music.apple.com/us/album/drive-or-die/1732096003?i=1732096006&uo=4",
+        "recording_id": "apple_music:1732096006",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Argon Sphere",
+        "song": "Drive Or Die",
+        "recordingUrl": "https://music.apple.com/us/album/drive-or-die/1732096003?i=1732096006&uo=4",
+        "recordingId": "apple_music:1732096006",
+        "provider": "apple_music",
+        "appleTrackId": "1732096006",
+        "releaseTitle": "Another World",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f5/3e/b9/f53eb9a4-b970-26d0-9b60-ef999c8508de/mzaf_6624626879074721370.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/drive-or-die-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190566&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Argon Sphere — Drive or Die · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732096003",
+        "appleArtistId": "311383769",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/drive-or-die/1732096003",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Argon Sphere"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:32.370Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f5/3e/b9/f53eb9a4-b970-26d0-9b60-ef999c8508de/mzaf_6624626879074721370.plus.aac.p.m4a",
+          "sha256": "1797aeb3abc8c8602106db898aaeaea1c5b795e23863f71e2c493be9717447b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68b904ad2184638061062595d9ec20853671b2137540f4cfb1c5b6c8199e5392",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2978315350010496,
+          "checkedAt": "2026-12-18T06:03:32.370Z",
+          "recordingId": "apple_music:1732096006",
+          "artist": "Argon Sphere",
+          "song": "Drive Or Die",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f5/3e/b9/f53eb9a4-b970-26d0-9b60-ef999c8508de/mzaf_6624626879074721370.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56f19597f71632e5a664490abbebf9a2414c915a97378b050958741a584d0d5e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "cdcdff29e0013ca2a77607cd2fd50a13fdeb96b463540ccd996e7b04033497af",
+        "corroborationSha256": "cdcdff29e0013ca2a77607cd2fd50a13fdeb96b463540ccd996e7b04033497af",
+        "corroborationUrl": "https://music.apple.com/us/album/drive-or-die-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190566&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Mind Portal",
+        "song": "Black Paradize",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/17/ec/09/17ec0926-5b5f-2728-86f6-a98cd2655fb2/mzaf_15663837321267526147.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fc/06/73/fc0673b1-724b-adc5-6dcf-1fe659e9a1c0/881034152541_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-04-15",
+        "duration_sec": "444.498",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/black-paradize-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190564&uo=4",
+        "source_url": "https://music.apple.com/us/album/black-paradize/1732468344?i=1732468353&uo=4",
+        "recording_id": "apple_music:1732468353",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Mind Portal",
+        "song": "Black Paradize",
+        "recordingUrl": "https://music.apple.com/us/album/black-paradize/1732468344?i=1732468353&uo=4",
+        "recordingId": "apple_music:1732468353",
+        "provider": "apple_music",
+        "appleTrackId": "1732468353",
+        "releaseTitle": "Ascension",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/17/ec/09/17ec0926-5b5f-2728-86f6-a98cd2655fb2/mzaf_15663837321267526147.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/black-paradize-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190564&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Mind Portal — Black Paradize · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732468344",
+        "appleArtistId": "411974589",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/black-paradize/1732468344",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mind Portal"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:28.572Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/17/ec/09/17ec0926-5b5f-2728-86f6-a98cd2655fb2/mzaf_15663837321267526147.plus.aac.p.m4a",
+          "sha256": "ed7d3dfef01492a4613a4901e2c039891c8fb7c24b0449b4ef7ca048197aeb4a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fb889a3ac53de91c64bbbaa6c36646f750d3008a0ad8efbb11e3029152854fbf",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.351950862008002,
+          "checkedAt": "2026-12-18T06:03:28.572Z",
+          "recordingId": "apple_music:1732468353",
+          "artist": "Mind Portal",
+          "song": "Black Paradize",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/17/ec/09/17ec0926-5b5f-2728-86f6-a98cd2655fb2/mzaf_15663837321267526147.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e63d835e47a7af01d73ba788cfa11206b7be68987160d8acc7e33b1671044c0d",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationUrl": "https://music.apple.com/us/album/black-paradize-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190564&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Faradize",
+        "song": "Devil's Playground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/92/23/ab/9223ab8a-58ec-b588-5a73-3a7828dc14a5/mzaf_3744226035213038959.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/98/6f/51/986f5172-f50f-7393-6d81-7ce2fc293ae3/881034573193_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-09-14",
+        "duration_sec": "416.757",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/devils-playground-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190583&uo=4",
+        "source_url": "https://music.apple.com/us/album/devils-playground/1732568690?i=1732568693&uo=4",
+        "recording_id": "apple_music:1732568693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Faradize",
+        "song": "Devil's Playground",
+        "recordingUrl": "https://music.apple.com/us/album/devils-playground/1732568690?i=1732568693&uo=4",
+        "recordingId": "apple_music:1732568693",
+        "provider": "apple_music",
+        "appleTrackId": "1732568693",
+        "releaseTitle": "Psycho Therapy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/92/23/ab/9223ab8a-58ec-b588-5a73-3a7828dc14a5/mzaf_3744226035213038959.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/devils-playground-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190583&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Faradize — Devil's Playground · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732568690",
+        "appleArtistId": "388277505",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/devils-playground/1732568690",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Faradize"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:23.355Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/92/23/ab/9223ab8a-58ec-b588-5a73-3a7828dc14a5/mzaf_3744226035213038959.plus.aac.p.m4a",
+          "sha256": "195edc5cde87cee7a8c20483521b9c5222a5266aaeb5bb86bfb4253b7cea84f4",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "03a6c83008935515f6e3ba932c821b244c8aa934796dbc727db39b017d47724d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.5128459049787546,
+          "checkedAt": "2026-12-18T06:03:23.355Z",
+          "recordingId": "apple_music:1732568693",
+          "artist": "Faradize",
+          "song": "Devil's Playground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/92/23/ab/9223ab8a-58ec-b588-5a73-3a7828dc14a5/mzaf_3744226035213038959.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "316a562b6ded1b39aa2b7698b2115c74572a0ec9d039ce029a198f1e4b3497ab",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93dd850c0eeb1703c0b471614b07d59af16a17bc403e9981ddca1a4b9e0ada3e",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/devils-playground-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190583&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Vaktun",
+        "song": "Lucid Dreams",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d1/12/e6/d112e63f-4900-528a-1397-3102a69bd59e/mzaf_9560552023048891874.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e4/e0/b9/e4e0b9e9-2a03-ac5a-4bec-ba0c48b6ef09/889326048381_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-11-25",
+        "duration_sec": "423.724",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lucid-dreams-mixed/1638947382?i=1638947735&uo=4",
+        "source_url": "https://music.apple.com/us/album/lucid-dreams/1732587667?i=1732587668&uo=4",
+        "recording_id": "apple_music:1732587668",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Vaktun",
+        "song": "Lucid Dreams",
+        "recordingUrl": "https://music.apple.com/us/album/lucid-dreams/1732587667?i=1732587668&uo=4",
+        "recordingId": "apple_music:1732587668",
+        "provider": "apple_music",
+        "appleTrackId": "1732587668",
+        "releaseTitle": "Lucid Dreams - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d1/12/e6/d112e63f-4900-528a-1397-3102a69bd59e/mzaf_9560552023048891874.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lucid-dreams-mixed/1638947382?i=1638947735&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psytrance Morning Fullon Vibes (DJ Mix) · Vaktun — Lucid Dreams · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732587667",
+        "appleArtistId": "340303729",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/lucid-dreams/1732587667",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vaktun"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:16.267Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d1/12/e6/d112e63f-4900-528a-1397-3102a69bd59e/mzaf_9560552023048891874.plus.aac.p.m4a",
+          "sha256": "0d75f808bb7c7d2994078daf86623269f05c6b08e45eb42cf67c66efa7d1254f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e0f18dec13423f1259791e49bd5624b222a494ff70b29f0d0590f766d5867589",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 5.444274603999751,
+          "checkedAt": "2026-12-18T06:03:16.267Z",
+          "recordingId": "apple_music:1732587668",
+          "artist": "Vaktun",
+          "song": "Lucid Dreams",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d1/12/e6/d112e63f-4900-528a-1397-3102a69bd59e/mzaf_9560552023048891874.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bea0e7e7500d96a8cc15bd1fb99c5dca509fc837be84e79232f8a8ee3de62317",
+          "playbackRate": 3
+        },
+        "metadataSha256": "d33b903959d9d34b152c5ce36e279bea647a8f7e77c6dd732ce1d5ddc4839b62",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/lucid-dreams-mixed/1638947382?i=1638947735&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Psyman",
+        "song": "Armageddon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/77/71/18/777118e3-1a3e-ba5c-ee6a-901cd42167ce/mzaf_12902558975947802685.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/ea/72/b3ea7242-a86c-2e5a-94e5-cbf92cffb7ea/889326527015_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-25",
+        "duration_sec": "407.172",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/armageddon-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190572&uo=4",
+        "source_url": "https://music.apple.com/us/album/armageddon/1732705127?i=1732705135&uo=4",
+        "recording_id": "apple_music:1732705135",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Psyman",
+        "song": "Armageddon",
+        "recordingUrl": "https://music.apple.com/us/album/armageddon/1732705127?i=1732705135&uo=4",
+        "recordingId": "apple_music:1732705135",
+        "provider": "apple_music",
+        "appleTrackId": "1732705135",
+        "releaseTitle": "Adventures - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/77/71/18/777118e3-1a3e-ba5c-ee6a-901cd42167ce/mzaf_12902558975947802685.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/armageddon-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190572&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Psyman — Armageddon · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732705127",
+        "appleArtistId": "545703184",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/armageddon/1732705127",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psyman"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:23.691Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/77/71/18/777118e3-1a3e-ba5c-ee6a-901cd42167ce/mzaf_12902558975947802685.plus.aac.p.m4a",
+          "sha256": "26405586dd0e0a14659f5bc8ebc6dae8570c1403fdbef8dc6a9883931f34e28d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0d50fa3db543e84c8e7dc5bd4f827a17f77cc3b790943f16f0506e6ac030dec6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.9996753769926108,
+          "checkedAt": "2026-12-18T06:03:23.691Z",
+          "recordingId": "apple_music:1732705135",
+          "artist": "Psyman",
+          "song": "Armageddon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/77/71/18/777118e3-1a3e-ba5c-ee6a-901cd42167ce/mzaf_12902558975947802685.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "11eaacb04fb7077f7279503402537786d61589a09a5a8e54a135434746f60714",
+          "playbackRate": 3
+        },
+        "metadataSha256": "93dd850c0eeb1703c0b471614b07d59af16a17bc403e9981ddca1a4b9e0ada3e",
+        "corroborationSha256": "597bf13ab3bebdb2d69da33e3e69b12a65965c65b4b24296ed3105e5f4e5e3f5",
+        "corroborationUrl": "https://music.apple.com/us/album/armageddon-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190572&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Wisenevil",
+        "song": "Kreko",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/de/ae/e9deae85-81ab-71b2-a450-1fea8d37ab43/mzaf_7655612004359475653.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/50/1e/f8501eef-2021-f7c1-4764-9b52eb9f7c08/887158875168_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-05-31",
+        "duration_sec": "370.514",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kreko-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190567&uo=4",
+        "source_url": "https://music.apple.com/us/album/kreko/1747800558?i=1747800870&uo=4",
+        "recording_id": "apple_music:1747800870",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Wisenevil",
+        "song": "Kreko",
+        "recordingUrl": "https://music.apple.com/us/album/kreko/1747800558?i=1747800870&uo=4",
+        "recordingId": "apple_music:1747800870",
+        "provider": "apple_music",
+        "appleTrackId": "1747800870",
+        "releaseTitle": "Geomagnetic Records Goa Psy Fullon Progressive Trance EP's 133 - 142",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/de/ae/e9deae85-81ab-71b2-a450-1fea8d37ab43/mzaf_7655612004359475653.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kreko-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190567&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psy Trance Morning Fullon, Vol. 3 (DJ Mix) · Wisenevil — Kreko · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1747800558",
+        "appleArtistId": "466853049",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/kreko/1747800558",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wisenevil"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:28.377Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/de/ae/e9deae85-81ab-71b2-a450-1fea8d37ab43/mzaf_7655612004359475653.plus.aac.p.m4a",
+          "sha256": "91e24727e3b97778ec43adffd57e5d858f3f4365dda60f11b871c6f7948c899c",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000544,
+            "pcmBytes": 10584192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c9b730942ace316f49b61f22f27da11b1cae0284a41f652cba98910f2ddf8cf9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2235369139756513,
+          "checkedAt": "2026-12-18T06:03:28.377Z",
+          "recordingId": "apple_music:1747800870",
+          "artist": "Wisenevil",
+          "song": "Kreko",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/de/ae/e9deae85-81ab-71b2-a450-1fea8d37ab43/mzaf_7655612004359475653.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33797fa66d5c467572b36760a8c7d0b7d48fb9c84a04b83384501afa8f0e8003",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationSha256": "f4ab3caad228cabd2b319a3600449c242e566dc31234ddbb587b77483c61a0f4",
+        "corroborationUrl": "https://music.apple.com/us/album/kreko-goa-psy-trance-morning-fullon-dj-mixed/1612190225?i=1612190567&uo=4"
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "BPM",
+        "song": "The Tribe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/54/01/59/54015905-8b8e-db19-41d2-16b91f364374/mzaf_4668128590811306133.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a3/46/6b/a3466ba6-0e8d-2b9d-596c-5836705299e9/811868567297_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-09-15",
+        "duration_sec": "562.51",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-tribe-mixed/1638947382?i=1638947729&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-tribe/951752604?i=951752609&uo=4",
+        "recording_id": "apple_music:951752609",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "BPM",
+        "song": "The Tribe",
+        "recordingUrl": "https://music.apple.com/us/album/the-tribe/951752604?i=951752609&uo=4",
+        "recordingId": "apple_music:951752609",
+        "provider": "apple_music",
+        "appleTrackId": "951752609",
+        "releaseTitle": "Fullon Trance 2015: 30 Top Best of Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/54/01/59/54015905-8b8e-db19-41d2-16b91f364374/mzaf_4668128590811306133.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-tribe-mixed/1638947382?i=1638947729&uo=4",
+        "evidenceLabel": "Apple Music · Goa Psytrance Morning Fullon Vibes (DJ Mix) · BPM — The Tribe · style reference only. Separate unmixed edition, same Apple artist ID and title.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "951752604",
+        "appleArtistId": "286136516",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-tribe/951752604",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BPM"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:03:23.704Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/54/01/59/54015905-8b8e-db19-41d2-16b91f364374/mzaf_4668128590811306133.plus.aac.p.m4a",
+          "sha256": "d0dc34fb945bde0d3cb2b701c1cec11cf73a0b431864b73161ae339d3636b2b8",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51b7361e1f6e414f73d8d2c627b226fdf4fe40d1b505a781a0d12e5a711b6d6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.4922128629903066,
+          "checkedAt": "2026-12-18T06:03:23.704Z",
+          "recordingId": "apple_music:951752609",
+          "artist": "BPM",
+          "song": "The Tribe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/54/01/59/54015905-8b8e-db19-41d2-16b91f364374/mzaf_4668128590811306133.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28dd46007748800af9c8687cbf8352e09fa8f5dae56c80d0788df4fae50ab10f",
+          "playbackRate": 3
+        },
+        "metadataSha256": "875698bb4512cfa8c26cd7f423e63c55e14e018418ae6d5ca077f9dd6df435fe",
+        "corroborationSha256": "875698bb4512cfa8c26cd7f423e63c55e14e018418ae6d5ca077f9dd6df435fe",
+        "corroborationUrl": "https://music.apple.com/us/album/the-tribe-mixed/1638947382?i=1638947729&uo=4"
       }
     }
   ],

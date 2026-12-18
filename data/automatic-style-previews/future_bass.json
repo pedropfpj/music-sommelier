@@ -3386,6 +3386,186 @@
         },
         "metadataSha256": "fd220c069b71b3588b77c69b8ba2ecf8ed1d38967d9e9c1e9bb639e89fd835c7"
       }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "Damian Rhodes",
+        "song": "Silk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/38/59/603859e7-d2f8-3b6d-ad4f-2a039b89fab4/mzaf_9316659995068662306.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/1d/7c/1a1d7c5c-267c-a93b-9a5f-1e1aa2d59eb2/191018890858.jpg/600x600bb.jpg",
+        "release_date": "2016-12-23",
+        "duration_sec": "118.217",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/silk/1236873258?i=1236873652&uo=4",
+        "source_url": "https://music.apple.com/us/album/silk/1236873258?i=1236873652&uo=4",
+        "recording_id": "apple_music:1236873652",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "Damian Rhodes",
+        "song": "Silk",
+        "recordingUrl": "https://music.apple.com/us/album/silk/1236873258?i=1236873652&uo=4",
+        "recordingId": "apple_music:1236873652",
+        "provider": "apple_music",
+        "appleTrackId": "1236873652",
+        "releaseTitle": "Future Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/38/59/603859e7-d2f8-3b6d-ad4f-2a039b89fab4/mzaf_9316659995068662306.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/silk/1236873258?i=1236873652&uo=4",
+        "evidenceLabel": "Apple Music · Future Bass · Silk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1236873258",
+        "appleArtistId": "1147117979",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/silk/1236873258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Damian Rhodes"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:59.495Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/38/59/603859e7-d2f8-3b6d-ad4f-2a039b89fab4/mzaf_9316659995068662306.plus.aac.p.m4a",
+          "sha256": "f8e55ac4ae846a6fec0ca0a09b583aa81c767912f18e3c8b59183d0aef09eca7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a7796173768177e2099329dde5dbb098954e82f219b822183f4e527c741ad21",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.395796610995564,
+          "checkedAt": "2026-12-18T06:07:59.495Z",
+          "recordingId": "apple_music:1236873652",
+          "artist": "Damian Rhodes",
+          "song": "Silk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/38/59/603859e7-d2f8-3b6d-ad4f-2a039b89fab4/mzaf_9316659995068662306.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "095bedfc1536a3d96c89fffaa77b04dddb79611dabd327561cca0173185f9f12",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f732a397ad43d409a25b27e0bbd916ef08be00c73666c69c21afba91f32ab1cc"
+      }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "ZEEKO",
+        "song": "Fireworks",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/b4/c5/0fb4c5a5-80e3-861e-aa0e-c87314efb15e/mzaf_15088900584448718125.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/1d/7c/1a1d7c5c-267c-a93b-9a5f-1e1aa2d59eb2/191018890858.jpg/600x600bb.jpg",
+        "release_date": "2016-12-23",
+        "duration_sec": "157.018",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fireworks/1236873258?i=1236873826&uo=4",
+        "source_url": "https://music.apple.com/us/album/fireworks/1236873258?i=1236873826&uo=4",
+        "recording_id": "apple_music:1236873826",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "ZEEKO",
+        "song": "Fireworks",
+        "recordingUrl": "https://music.apple.com/us/album/fireworks/1236873258?i=1236873826&uo=4",
+        "recordingId": "apple_music:1236873826",
+        "provider": "apple_music",
+        "appleTrackId": "1236873826",
+        "releaseTitle": "Future Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/b4/c5/0fb4c5a5-80e3-861e-aa0e-c87314efb15e/mzaf_15088900584448718125.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fireworks/1236873258?i=1236873826&uo=4",
+        "evidenceLabel": "Apple Music · Future Bass · Fireworks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1236873258",
+        "appleArtistId": "1550300434",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/fireworks/1236873258",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ZEEKO"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:07:59.075Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/b4/c5/0fb4c5a5-80e3-861e-aa0e-c87314efb15e/mzaf_15088900584448718125.plus.aac.p.m4a",
+          "sha256": "92f715bc8862b38e4b7d50c3379585712da507b3ab6bb28160148494580a3499",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8a7796173768177e2099329dde5dbb098954e82f219b822183f4e527c741ad21",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2086481049920055,
+          "checkedAt": "2026-12-18T06:07:59.075Z",
+          "recordingId": "apple_music:1236873826",
+          "artist": "ZEEKO",
+          "song": "Fireworks",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/b4/c5/0fb4c5a5-80e3-861e-aa0e-c87314efb15e/mzaf_15088900584448718125.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1bf2e52e3f5da305f427450b63706860f8925bfc3b93af83379b091da8bcf7b5",
+          "playbackRate": 3
+        },
+        "metadataSha256": "f732a397ad43d409a25b27e0bbd916ef08be00c73666c69c21afba91f32ab1cc"
+      }
     }
   ],
   "identityAliases": [],
@@ -3424,7 +3604,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-18T05:19:29.701Z",
+  "checkedAt": "2026-12-18T06:07:59.495Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:679247788",

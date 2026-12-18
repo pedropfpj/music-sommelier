@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_hardcore",
-  "checkedAt": "2026-12-18T05:14:52.547Z",
+  "checkedAt": "2026-12-18T06:10:52.409Z",
   "records": [
     {
       "row": {
@@ -2703,6 +2703,456 @@
           "playbackRate": 3
         },
         "metadataSha256": "70610b7436f61ce227c67358767565b0ebc6f30873bf7780260aee2c3c50a120"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Surg3",
+        "song": "The Beginning",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/b9/0c/a8/b90ca8be-5b11-229b-cf0a-4002a203617f/mzaf_1982409195122155587.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/6f/ef/dd/6fefdd67-4edf-6eeb-376c-813dde101e85/5054960144798_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-19",
+        "duration_sec": "287.347",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-beginning/1155532656?i=1155532803&uo=4",
+        "source_url": "https://music.apple.com/us/album/the-beginning/1155532656?i=1155532803&uo=4",
+        "recording_id": "apple_music:1155532803",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Surg3",
+        "song": "The Beginning",
+        "recordingUrl": "https://music.apple.com/us/album/the-beginning/1155532656?i=1155532803&uo=4",
+        "recordingId": "apple_music:1155532803",
+        "provider": "apple_music",
+        "appleTrackId": "1155532803",
+        "releaseTitle": "The Beginning / UK Hardcore - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/b9/0c/a8/b90ca8be-5b11-229b-cf0a-4002a203617f/mzaf_1982409195122155587.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-beginning/1155532656?i=1155532803&uo=4",
+        "evidenceLabel": "Apple Music · The Beginning / UK Hardcore - Single · The Beginning",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1155532656",
+        "appleArtistId": "780767449",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-beginning/1155532656",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Surg3"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:10:52.409Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/b9/0c/a8/b90ca8be-5b11-229b-cf0a-4002a203617f/mzaf_1982409195122155587.plus.aac.p.m4a",
+          "sha256": "553c49aad255bf14156472a77216260eaef941ab8b755466ff349a1dd5cd381d",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "323507a89ca24790d9516961ee45a07a9f9cd574ae579542b5440d79cd986cf5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2080035739982433,
+          "checkedAt": "2026-12-18T06:10:52.409Z",
+          "recordingId": "apple_music:1155532803",
+          "artist": "Surg3",
+          "song": "The Beginning",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/b9/0c/a8/b90ca8be-5b11-229b-cf0a-4002a203617f/mzaf_1982409195122155587.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ab24edb0551bf1b47b81fb5ffa8b57fbd3e75d7561931c8e11f9a955f6d60cc",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ffb5e47a3c4a4bf8bb4a22387e5842495c0182d0a849961116888cd600aa4bb3"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Virtual_boy",
+        "song": "Won't 4Get",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/02/48/ad/0248adf3-ffa7-7ab1-b067-adfd0a129a86/mzaf_3689914111402829966.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/80/76/49/807649cd-1617-60aa-b714-5f6d8b39e8a3/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-04-07",
+        "duration_sec": "246.241",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wont-4get/1507827007?i=1507827013&uo=4",
+        "source_url": "https://music.apple.com/us/album/wont-4get/1507827007?i=1507827013&uo=4",
+        "recording_id": "apple_music:1507827013",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Virtual_boy",
+        "song": "Won't 4Get",
+        "recordingUrl": "https://music.apple.com/us/album/wont-4get/1507827007?i=1507827013&uo=4",
+        "recordingId": "apple_music:1507827013",
+        "provider": "apple_music",
+        "appleTrackId": "1507827013",
+        "releaseTitle": "UK Hardcore - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/02/48/ad/0248adf3-ffa7-7ab1-b067-adfd0a129a86/mzaf_3689914111402829966.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wont-4get/1507827007?i=1507827013&uo=4",
+        "evidenceLabel": "Apple Music · UK Hardcore - EP · Won't 4Get",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1507827007",
+        "appleArtistId": "1483425222",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/wont-4get/1507827007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Virtual_boy"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:05.219Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/02/48/ad/0248adf3-ffa7-7ab1-b067-adfd0a129a86/mzaf_3689914111402829966.plus.aac.p.m4a",
+          "sha256": "91ca079819c912bf7014b72867d0aa356c8ec01785cf38318c71bcc84c9f842a",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1dab8d17dd6784591b28d627ca584197003d676d831e3d76260efb0b8c7688dd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2036254380022546,
+          "checkedAt": "2026-12-18T06:08:05.219Z",
+          "recordingId": "apple_music:1507827013",
+          "artist": "Virtual_boy",
+          "song": "Won't 4Get",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/02/48/ad/0248adf3-ffa7-7ab1-b067-adfd0a129a86/mzaf_3689914111402829966.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1c57cff96e6f021a36e6707aec998d99f1b18953a2a2f9588d51b01240c73fac",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ffb5e47a3c4a4bf8bb4a22387e5842495c0182d0a849961116888cd600aa4bb3"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Gregor Le Dahl",
+        "song": "UK Hardcore Kingdom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/2b/1e/6e2b1e9d-d2ff-846d-1399-477be2e34f4b/mzaf_773193651558622284.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a2/c4/65/a2c46509-6e3c-d06c-8dbd-507558fae299/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-09-30",
+        "duration_sec": "321.168",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/uk-hardcore-kingdom/1659007743?i=1659008211&uo=4",
+        "source_url": "https://music.apple.com/us/album/uk-hardcore-kingdom/1659007743?i=1659008211&uo=4",
+        "recording_id": "apple_music:1659008211",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Gregor Le Dahl",
+        "song": "UK Hardcore Kingdom",
+        "recordingUrl": "https://music.apple.com/us/album/uk-hardcore-kingdom/1659007743?i=1659008211&uo=4",
+        "recordingId": "apple_music:1659008211",
+        "provider": "apple_music",
+        "appleTrackId": "1659008211",
+        "releaseTitle": "Dancing on a Sunbeam (The Album)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/2b/1e/6e2b1e9d-d2ff-846d-1399-477be2e34f4b/mzaf_773193651558622284.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/uk-hardcore-kingdom/1659007743?i=1659008211&uo=4",
+        "evidenceLabel": "Apple Music · Dancing on a Sunbeam (The Album) · UK Hardcore Kingdom",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659007743",
+        "appleArtistId": "474402915",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/uk-hardcore-kingdom/1659007743",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gregor Le Dahl"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:02.936Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/2b/1e/6e2b1e9d-d2ff-846d-1399-477be2e34f4b/mzaf_773193651558622284.plus.aac.p.m4a",
+          "sha256": "c09edba5de047556d3e83862b8bd9b9809b3227219a7a143ee41ec0bcc96a321",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 29.92907,
+            "pcmBytes": 10558976
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f5212d8fdf37d7215743ad81ebec04968bbe53f91022302a575b7cd1518f4474",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.377838437994096,
+          "checkedAt": "2026-12-18T06:08:02.936Z",
+          "recordingId": "apple_music:1659008211",
+          "artist": "Gregor Le Dahl",
+          "song": "UK Hardcore Kingdom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/2b/1e/6e2b1e9d-d2ff-846d-1399-477be2e34f4b/mzaf_773193651558622284.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a9e1f82d71586599aa95f5925fcbb85298e94c384b9f2d934207ed7e0959736",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ffb5e47a3c4a4bf8bb4a22387e5842495c0182d0a849961116888cd600aa4bb3"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Crossways Frequencies",
+        "song": "UK Hardcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/a2/23/c4a22382-ec15-7165-204c-901139e35877/mzaf_18315668094138094241.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/d8/34/a6d83400-86c3-8f3c-9a36-2ba869a7466f/198412104826.jpg/600x600bb.jpg",
+        "release_date": "2024-04-17",
+        "duration_sec": "200.229",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/uk-hardcore/1745858191?i=1745858194&uo=4",
+        "source_url": "https://music.apple.com/us/album/uk-hardcore/1745858191?i=1745858194&uo=4",
+        "recording_id": "apple_music:1745858194",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Crossways Frequencies",
+        "song": "UK Hardcore",
+        "recordingUrl": "https://music.apple.com/us/album/uk-hardcore/1745858191?i=1745858194&uo=4",
+        "recordingId": "apple_music:1745858194",
+        "provider": "apple_music",
+        "appleTrackId": "1745858194",
+        "releaseTitle": "Rave Revolution Drum n Bass Odyssey - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/a2/23/c4a22382-ec15-7165-204c-901139e35877/mzaf_18315668094138094241.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/uk-hardcore/1745858191?i=1745858194&uo=4",
+        "evidenceLabel": "Apple Music · Rave Revolution Drum n Bass Odyssey - EP · UK Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745858191",
+        "appleArtistId": "1745689325",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/uk-hardcore/1745858191",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crossways Frequencies"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:04.651Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/a2/23/c4a22382-ec15-7165-204c-901139e35877/mzaf_18315668094138094241.plus.aac.p.m4a",
+          "sha256": "0fe424c1c6e41003e151fb960efaa3337510ca02584d5483f61bd72d9391049e",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30,
+            "pcmBytes": 10584000
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "95f8dc43baac96fc82061212937637765ae45aa204557c2cc8457729d9f19957",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.268380348992218,
+          "checkedAt": "2026-12-18T06:08:04.651Z",
+          "recordingId": "apple_music:1745858194",
+          "artist": "Crossways Frequencies",
+          "song": "UK Hardcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/a2/23/c4a22382-ec15-7165-204c-901139e35877/mzaf_18315668094138094241.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6eaccc113114362db7dda55f14545a58e2df2c1bc143fb88d9c385e162d5835e",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ffb5e47a3c4a4bf8bb4a22387e5842495c0182d0a849961116888cd600aa4bb3"
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Shimon_Harbig",
+        "song": "Japanese UK Hardcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/25/b5/2125b51c-5090-a7ef-55fa-e816daee43f7/mzaf_12530166401149992836.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/20/bf/8c20bf08-5c8c-2d36-f9d3-c791dd447dd3/bigup13945935.jpg/600x600bb.jpg",
+        "release_date": "2024-12-01",
+        "duration_sec": "307.425",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/japanese-uk-hardcore/1777277365?i=1777277371&uo=4",
+        "source_url": "https://music.apple.com/us/album/japanese-uk-hardcore/1777277365?i=1777277371&uo=4",
+        "recording_id": "apple_music:1777277371",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Shimon_Harbig",
+        "song": "Japanese UK Hardcore",
+        "recordingUrl": "https://music.apple.com/us/album/japanese-uk-hardcore/1777277365?i=1777277371&uo=4",
+        "recordingId": "apple_music:1777277371",
+        "provider": "apple_music",
+        "appleTrackId": "1777277371",
+        "releaseTitle": "21-24 Psychologic Cultureshock",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/25/b5/2125b51c-5090-a7ef-55fa-e816daee43f7/mzaf_12530166401149992836.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/japanese-uk-hardcore/1777277365?i=1777277371&uo=4",
+        "evidenceLabel": "Apple Music · 21-24 Psychologic Cultureshock · Japanese UK Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1777277365",
+        "appleArtistId": "1544197995",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/japanese-uk-hardcore/1777277365",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shimon_Harbig"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:02.924Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/25/b5/2125b51c-5090-a7ef-55fa-e816daee43f7/mzaf_12530166401149992836.plus.aac.p.m4a",
+          "sha256": "14588c4d0ea2d66e5d18a0737fb11c6e4f40c5322be32532b20b60c3f251bd87",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011429,
+            "pcmBytes": 10588032
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fc94192958c76eb52bec3611a06a8e2d6fff3b61c6ebb7858ed430ef0f8dc3c2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.289765062012961,
+          "checkedAt": "2026-12-18T06:08:02.924Z",
+          "recordingId": "apple_music:1777277371",
+          "artist": "Shimon_Harbig",
+          "song": "Japanese UK Hardcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/25/b5/2125b51c-5090-a7ef-55fa-e816daee43f7/mzaf_12530166401149992836.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "63afa60746202a44d1572f54e823e698c049789bb3784ca62b16ff03ca1aa116",
+          "playbackRate": 3
+        },
+        "metadataSha256": "ffb5e47a3c4a4bf8bb4a22387e5842495c0182d0a849961116888cd600aa4bb3"
       }
     }
   ],

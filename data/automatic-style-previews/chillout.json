@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chillout",
-  "checkedAt": "2026-12-18T05:19:42.874Z",
+  "checkedAt": "2026-12-18T06:09:08.669Z",
   "records": [
     {
       "row": {
@@ -4183,6 +4183,636 @@
         "anchorRecordingId": "apple_music:6814505723",
         "anchorArtistName": "Igaxx",
         "anchorTrackName": "Something Like Astral"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Quadra Montres",
+        "song": "Harmonic Convergence",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/0a/42/d20a4258-e063-cc03-2578-c8c3bf64db44/mzaf_9987786357382635694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/f3/d3/7cf3d3cf-ab4f-f0e7-770b-2075ae021da3/4065328260259.png/600x600bb.jpg",
+        "release_date": "2023-07-21",
+        "duration_sec": "265.532",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/harmonic-convergence/1697316632",
+        "source_url": "https://music.apple.com/us/album/harmonic-convergence/1697316632?i=1697316633&uo=4",
+        "recording_id": "apple_music:1697316633",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Quadra Montres",
+        "song": "Harmonic Convergence",
+        "recordingUrl": "https://music.apple.com/us/album/harmonic-convergence/1697316632?i=1697316633&uo=4",
+        "recordingId": "apple_music:1697316633",
+        "provider": "apple_music",
+        "appleTrackId": "1697316633",
+        "releaseTitle": "Ibiza Summer Chillout Essentials 2023",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/0a/42/d20a4258-e063-cc03-2578-c8c3bf64db44/mzaf_9987786357382635694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/harmonic-convergence/1697316632",
+        "evidenceLabel": "Ibiza Summer Chillout Essentials 2023 · Quadra Montres — Harmonic Convergence",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1697316632",
+        "appleArtistId": "1377226975",
+        "applePrimaryGenre": "Lounge",
+        "metadataUrl": "https://music.apple.com/us/album/harmonic-convergence/1697316632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Quadra Montres"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:59.316Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/0a/42/d20a4258-e063-cc03-2578-c8c3bf64db44/mzaf_9987786357382635694.plus.aac.p.m4a",
+          "sha256": "860cffb14fd564fbc20de66764e976858ff98971ee404768ee6223a4ecfd69be",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.008526,
+            "pcmBytes": 10587008
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "902105fe8add39d089125afcec4f393c840c74fc951a6b61a72e94f34708d99c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.309977906989981,
+          "checkedAt": "2026-12-18T06:08:59.316Z",
+          "recordingId": "apple_music:1697316633",
+          "artist": "Quadra Montres",
+          "song": "Harmonic Convergence",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/0a/42/d20a4258-e063-cc03-2578-c8c3bf64db44/mzaf_9987786357382635694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4473f47aa48697ef5ad24d5ef56ee89df614ef0e1df12d5d29b9ec1ee77b1cb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Eulenspiegel",
+        "song": "Forbidden Desires",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/98/ad/d4/98add484-ef37-b961-f0cc-ab59d31abb69/mzaf_3380471270411531537.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/f3/d3/7cf3d3cf-ab4f-f0e7-770b-2075ae021da3/4065328260259.png/600x600bb.jpg",
+        "release_date": "2023-07-17",
+        "duration_sec": "265.532",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/forbidden-desires/1697316632",
+        "source_url": "https://music.apple.com/us/album/forbidden-desires/1697316632?i=1697316634&uo=4",
+        "recording_id": "apple_music:1697316634",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Eulenspiegel",
+        "song": "Forbidden Desires",
+        "recordingUrl": "https://music.apple.com/us/album/forbidden-desires/1697316632?i=1697316634&uo=4",
+        "recordingId": "apple_music:1697316634",
+        "provider": "apple_music",
+        "appleTrackId": "1697316634",
+        "releaseTitle": "Ibiza Summer Chillout Essentials 2023",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/98/ad/d4/98add484-ef37-b961-f0cc-ab59d31abb69/mzaf_3380471270411531537.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/forbidden-desires/1697316632",
+        "evidenceLabel": "Ibiza Summer Chillout Essentials 2023 · Eulenspiegel — Forbidden Desires",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1697316632",
+        "appleArtistId": "549433200",
+        "applePrimaryGenre": "Lounge",
+        "metadataUrl": "https://music.apple.com/us/album/forbidden-desires/1697316632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eulenspiegel"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:02.796Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/98/ad/d4/98add484-ef37-b961-f0cc-ab59d31abb69/mzaf_3380471270411531537.plus.aac.p.m4a",
+          "sha256": "864e61d15dc1a7f28a996cd1c7564407e910d16e740d6010386192c3909d9e4f",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000726,
+            "pcmBytes": 10584256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "902105fe8add39d089125afcec4f393c840c74fc951a6b61a72e94f34708d99c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.6125187099941822,
+          "checkedAt": "2026-12-18T06:09:02.796Z",
+          "recordingId": "apple_music:1697316634",
+          "artist": "Eulenspiegel",
+          "song": "Forbidden Desires",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/98/ad/d4/98add484-ef37-b961-f0cc-ab59d31abb69/mzaf_3380471270411531537.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a7770ab814003fbb27d7efb9a372c8a5ff1b980294634d63006496e8932c3ec6",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Fuchsgang",
+        "song": "Be Yourself",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/58/07/4258074a-48ae-3da8-d5a5-c3731ef2e443/mzaf_6544705763204436133.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/f3/d3/7cf3d3cf-ab4f-f0e7-770b-2075ae021da3/4065328260259.png/600x600bb.jpg",
+        "release_date": "2023-07-14",
+        "duration_sec": "269.388",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/be-yourself/1697316632",
+        "source_url": "https://music.apple.com/us/album/be-yourself/1697316632?i=1697316635&uo=4",
+        "recording_id": "apple_music:1697316635",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Fuchsgang",
+        "song": "Be Yourself",
+        "recordingUrl": "https://music.apple.com/us/album/be-yourself/1697316632?i=1697316635&uo=4",
+        "recordingId": "apple_music:1697316635",
+        "provider": "apple_music",
+        "appleTrackId": "1697316635",
+        "releaseTitle": "Ibiza Summer Chillout Essentials 2023",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/58/07/4258074a-48ae-3da8-d5a5-c3731ef2e443/mzaf_6544705763204436133.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/be-yourself/1697316632",
+        "evidenceLabel": "Ibiza Summer Chillout Essentials 2023 · Fuchsgang — Be Yourself",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1697316632",
+        "appleArtistId": "1507544315",
+        "applePrimaryGenre": "Lounge",
+        "metadataUrl": "https://music.apple.com/us/album/be-yourself/1697316632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fuchsgang"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:06.885Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/58/07/4258074a-48ae-3da8-d5a5-c3731ef2e443/mzaf_6544705763204436133.plus.aac.p.m4a",
+          "sha256": "8e69a17698d4d5feb6b30571cf0272e2bad75974c9ca15985357297b70c2c3e7",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.013991,
+            "pcmBytes": 10588936
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "902105fe8add39d089125afcec4f393c840c74fc951a6b61a72e94f34708d99c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.326254483028794,
+          "checkedAt": "2026-12-18T06:09:06.885Z",
+          "recordingId": "apple_music:1697316635",
+          "artist": "Fuchsgang",
+          "song": "Be Yourself",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/42/58/07/4258074a-48ae-3da8-d5a5-c3731ef2e443/mzaf_6544705763204436133.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b9e74992d0c28edd13b3dc97047b6e37872c9f864612ce73e2aba1e6d8cae81",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Leisure Pleasure",
+        "song": "Succinctly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/d9/1d/10d91d6b-7b08-ca65-8094-95f4ff02d844/mzaf_12159831047489005584.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/f3/d3/7cf3d3cf-ab4f-f0e7-770b-2075ae021da3/4065328260259.png/600x600bb.jpg",
+        "release_date": "2023-08-02",
+        "duration_sec": "265.532",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/succinctly/1697316632",
+        "source_url": "https://music.apple.com/us/album/succinctly/1697316632?i=1697316636&uo=4",
+        "recording_id": "apple_music:1697316636",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Leisure Pleasure",
+        "song": "Succinctly",
+        "recordingUrl": "https://music.apple.com/us/album/succinctly/1697316632?i=1697316636&uo=4",
+        "recordingId": "apple_music:1697316636",
+        "provider": "apple_music",
+        "appleTrackId": "1697316636",
+        "releaseTitle": "Ibiza Summer Chillout Essentials 2023",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/d9/1d/10d91d6b-7b08-ca65-8094-95f4ff02d844/mzaf_12159831047489005584.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/succinctly/1697316632",
+        "evidenceLabel": "Ibiza Summer Chillout Essentials 2023 · Leisure Pleasure — Succinctly",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1697316632",
+        "appleArtistId": "1251781842",
+        "applePrimaryGenre": "Lounge",
+        "metadataUrl": "https://music.apple.com/us/album/succinctly/1697316632",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Leisure Pleasure"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:08.669Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/d9/1d/10d91d6b-7b08-ca65-8094-95f4ff02d844/mzaf_12159831047489005584.plus.aac.p.m4a",
+          "sha256": "b501afc1ffb606d9f3db91b19e24c6e8eb062a209842acb43a3824c0957dea82",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.000907,
+            "pcmBytes": 10584320
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "902105fe8add39d089125afcec4f393c840c74fc951a6b61a72e94f34708d99c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.300350484003976,
+          "checkedAt": "2026-12-18T06:09:08.669Z",
+          "recordingId": "apple_music:1697316636",
+          "artist": "Leisure Pleasure",
+          "song": "Succinctly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/d9/1d/10d91d6b-7b08-ca65-8094-95f4ff02d844/mzaf_12159831047489005584.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf444e5ecfdf22414f63b8e8dc4661ff04d691a5f09043c9762e92758e77c9eb",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Von Gauss",
+        "song": "Invisible Verses",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b2/15/84/b2158456-acf8-1280-015b-54f6ede7e116/mzaf_4766562265633290520.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/95/99/bc959971-d269-2e11-8307-74907c554d50/cover_10294455.jpg/600x600bb.jpg",
+        "release_date": "2023-12-15",
+        "duration_sec": "260.0",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/invisible-verses/1719798181",
+        "source_url": "https://music.apple.com/us/album/invisible-verses/1719798181?i=1719798182&uo=4",
+        "recording_id": "apple_music:1719798182",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Von Gauss",
+        "song": "Invisible Verses",
+        "recordingUrl": "https://music.apple.com/us/album/invisible-verses/1719798181?i=1719798182&uo=4",
+        "recordingId": "apple_music:1719798182",
+        "provider": "apple_music",
+        "appleTrackId": "1719798182",
+        "releaseTitle": "Chillout Essentials 2024",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b2/15/84/b2158456-acf8-1280-015b-54f6ede7e116/mzaf_4766562265633290520.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/invisible-verses/1719798181",
+        "evidenceLabel": "Chillout Essentials 2024 · Von Gauss — Invisible Verses",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1719798181",
+        "appleArtistId": "1496504247",
+        "applePrimaryGenre": "Lounge",
+        "metadataUrl": "https://music.apple.com/us/album/invisible-verses/1719798181",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Von Gauss"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:08:56.556Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b2/15/84/b2158456-acf8-1280-015b-54f6ede7e116/mzaf_4766562265633290520.plus.aac.p.m4a",
+          "sha256": "aa4a679a42dda522d75630c28f0244c79f6b160f1f1363cc99cfe4d576195fa9",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.011791,
+            "pcmBytes": 10588160
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0644d742e89946bd628cd2bc406ea60e0549a275fd18de1605cf6eeb065e7959",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.3119174590416347,
+          "checkedAt": "2026-12-18T06:08:56.556Z",
+          "recordingId": "apple_music:1719798182",
+          "artist": "Von Gauss",
+          "song": "Invisible Verses",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b2/15/84/b2158456-acf8-1280-015b-54f6ede7e116/mzaf_4766562265633290520.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02026d535bb4146aea5859063edbbf042a20db9e0a76ad15e352a6597286dbe3",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Exquisite Frame",
+        "song": "Affable Smile",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2b/c5/fd/2bc5fd7b-17be-22bf-a6ca-a0caaad73ce1/mzaf_16303624449446574938.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/95/99/bc959971-d269-2e11-8307-74907c554d50/cover_10294455.jpg/600x600bb.jpg",
+        "release_date": "2023-12-29",
+        "duration_sec": "267.907",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/affable-smile/1719798181",
+        "source_url": "https://music.apple.com/us/album/affable-smile/1719798181?i=1719798183&uo=4",
+        "recording_id": "apple_music:1719798183",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Exquisite Frame",
+        "song": "Affable Smile",
+        "recordingUrl": "https://music.apple.com/us/album/affable-smile/1719798181?i=1719798183&uo=4",
+        "recordingId": "apple_music:1719798183",
+        "provider": "apple_music",
+        "appleTrackId": "1719798183",
+        "releaseTitle": "Chillout Essentials 2024",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2b/c5/fd/2bc5fd7b-17be-22bf-a6ca-a0caaad73ce1/mzaf_16303624449446574938.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/affable-smile/1719798181",
+        "evidenceLabel": "Chillout Essentials 2024 · Exquisite Frame — Affable Smile",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1719798181",
+        "appleArtistId": "1262614259",
+        "applePrimaryGenre": "Lounge",
+        "metadataUrl": "https://music.apple.com/us/album/affable-smile/1719798181",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Exquisite Frame"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:02.803Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2b/c5/fd/2bc5fd7b-17be-22bf-a6ca-a0caaad73ce1/mzaf_16303624449446574938.plus.aac.p.m4a",
+          "sha256": "9b6d537113e26ae2c41e1d22e90a43d687415173e717c97825d77fe5f6936c3b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.01161,
+            "pcmBytes": 10588096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0644d742e89946bd628cd2bc406ea60e0549a275fd18de1605cf6eeb065e7959",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1016752509857106,
+          "checkedAt": "2026-12-18T06:09:02.803Z",
+          "recordingId": "apple_music:1719798183",
+          "artist": "Exquisite Frame",
+          "song": "Affable Smile",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2b/c5/fd/2bc5fd7b-17be-22bf-a6ca-a0caaad73ce1/mzaf_16303624449446574938.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6038826458d7c228896ba04ef9f70e104cfaac274ee4505764778f64c18c7d17",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Kodium",
+        "song": "Natural Oscillations",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/0a/fa/100afa71-fd93-7636-b504-69f2eb3d64bd/mzaf_13567640506044738010.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/95/99/bc959971-d269-2e11-8307-74907c554d50/cover_10294455.jpg/600x600bb.jpg",
+        "release_date": "2024-01-02",
+        "duration_sec": "260.87",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/natural-oscillations/1719798181",
+        "source_url": "https://music.apple.com/us/album/natural-oscillations/1719798181?i=1719798184&uo=4",
+        "recording_id": "apple_music:1719798184",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261218c;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Kodium",
+        "song": "Natural Oscillations",
+        "recordingUrl": "https://music.apple.com/us/album/natural-oscillations/1719798181?i=1719798184&uo=4",
+        "recordingId": "apple_music:1719798184",
+        "provider": "apple_music",
+        "appleTrackId": "1719798184",
+        "releaseTitle": "Chillout Essentials 2024",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/0a/fa/100afa71-fd93-7636-b504-69f2eb3d64bd/mzaf_13567640506044738010.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/natural-oscillations/1719798181",
+        "evidenceLabel": "Chillout Essentials 2024 · Kodium — Natural Oscillations",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261218c",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1719798181",
+        "appleArtistId": "1473080898",
+        "applePrimaryGenre": "Lounge",
+        "metadataUrl": "https://music.apple.com/us/album/natural-oscillations/1719798181",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kodium"
+          }
+        ],
+        "checkedAt": "2026-12-18T06:09:05.056Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/0a/fa/100afa71-fd93-7636-b504-69f2eb3d64bd/mzaf_13567640506044738010.plus.aac.p.m4a",
+          "sha256": "58cba43de2a26de4539887702d8ad72edeff6632b4c8d4e060313f4cc0db301b",
+          "decode": {
+            "succeeded": true,
+            "method": "AudioToolbox",
+            "durationSec": 30.020862,
+            "pcmBytes": 10591360
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0644d742e89946bd628cd2bc406ea60e0549a275fd18de1605cf6eeb065e7959",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19626334203987,
+          "checkedAt": "2026-12-18T06:09:05.056Z",
+          "recordingId": "apple_music:1719798184",
+          "artist": "Kodium",
+          "song": "Natural Oscillations",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/10/0a/fa/100afa71-fd93-7636-b504-69f2eb3d64bd/mzaf_13567640506044738010.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04667e270bf2c173114c97c5c7ddd23a78b7c4fecd84f60fa214481ebb15e093",
+          "playbackRate": 3
+        },
+        "metadataSha256": "9c461c2b9f0213785526f31b57be4502dac5d77fe8ef713377b49704905352b4"
       }
     }
   ],
